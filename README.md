@@ -8,75 +8,76 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 07:20 UTC
+## Latest list — 2026-12-26 08:18 UTC
 
-New crates published between 2026-12-26 06:18 UTC and 2026-12-26 07:20 UTC.
+New crates published between 2026-12-26 07:20 UTC and 2026-12-26 08:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-26T07-20-31-087011Z.csv)
+[Full CSV](data/new-crates-2026-12-26T08-18-37-464486Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-26 06:19:03 | [ferrosky-framering](https://crates.io/crates/ferrosky-framering) | 0.2.32 | 0 | Shared-memory ring that hands camera frames from the Ferrosky daemon to plugins |
-| 2026-12-26 06:19:52 | [ferrosky-proto](https://crates.io/crates/ferrosky-proto) | 0.2.32 | 0 | Types of the Ferrosky REST and WebSocket API |
-| 2026-12-26 06:20:13 | [ferrosky-plugin-meta](https://crates.io/crates/ferrosky-plugin-meta) | 0.2.32 | 0 | Plugin manifest, catalogue and package verification types for Ferrosky |
-| 2026-12-26 06:21:43 | [ferrosky-plugin](https://crates.io/crates/ferrosky-plugin) | 0.2.32 | 0 | Write plugins for the Ferrosky astrophotography suite |
-| 2026-12-26 06:22:10 | [ugly-cli](https://crates.io/crates/ugly-cli) | 0.1.10 | 0 | Build and test Ugly SDK applications |
-| 2026-12-26 06:23:24 | [axutils-crypto](https://crates.io/crates/axutils-crypto) | 4.0.0 | 0 | AES encryption, legacy MD5 digest, and CSPRNG utilities for axutils |
-| 2026-12-26 06:23:43 | [keydo_splash](https://crates.io/crates/keydo_splash) | 0.1.0 | 0 | Animated start screen for Keydo |
-| 2026-12-26 06:25:28 | [etui-widgets](https://crates.io/crates/etui-widgets) | 0.1.0 | 0 | Widget tree, layout primitives and built-in controls for ETUI |
-| 2026-12-26 06:26:26 | [uuaid](https://crates.io/crates/uuaid) | 0.0.1 | 0 | Parse and validate UUAID identifiers. UUAID is the trust layer for AI agents. |
-| 2026-12-26 06:28:40 | [phronesis-syntax](https://crates.io/crates/phronesis-syntax) | 0.43.0 | 0 | Tree-sitter syntax facts and regex diff facts for phronesis: structural predica… |
-| 2026-12-26 06:29:02 | [scopes](https://crates.io/crates/scopes) | 0.0.1 | 0 | Typed scoped values for synchronous and asynchronous Rust. |
-| 2026-12-26 06:29:07 | [phronesis-drift](https://crates.io/crates/phronesis-drift) | 0.43.0 | 0 | Drift detection between written guidance (CLAUDE.md, memory, decision records)… |
-| 2026-12-26 06:29:32 | [phronesis-graph](https://crates.io/crates/phronesis-graph) | 0.43.0 | 0 | Structural code graph for phronesis: extraction, incremental sync, freshness, d… |
-| 2026-12-26 06:29:46 | [biolabrun](https://crates.io/crates/biolabrun) | 0.1.0 | 0 | Rust SDK for the BioLab.run public API |
-| 2026-12-26 06:29:52 | [pqsel](https://crates.io/crates/pqsel) | 0.0.0 | 0 | PQSEL, a post-quantum secure encryption layer (pre-release). |
-| 2026-12-26 06:29:55 | [phronesis-coverage](https://crates.io/crates/phronesis-coverage) | 0.43.0 | 0 | Per-test coverage evidence for phronesis: collection, import, region mapping, d… |
-| 2026-12-26 06:30:37 | [pqsel-envelope](https://crates.io/crates/pqsel-envelope) | 0.0.0 | 0 | PQSEL, a post-quantum secure encryption layer (pre-release). |
-| 2026-12-26 06:32:38 | [tunecraft-core](https://crates.io/crates/tunecraft-core) | 0.1.0 | 0 | Settings model, modules, init-system backends and executor for Tunecraft |
-| 2026-12-26 06:32:43 | [tunecraft-tui](https://crates.io/crates/tunecraft-tui) | 0.1.0 | 0 | Terminal UI for Tunecraft |
-| 2026-12-26 06:32:46 | [clione_audio](https://crates.io/crates/clione_audio) | 0.2.0 | 0 | Audio handling module for the Clione game engine |
-| 2026-12-26 06:32:48 | [tunecraft](https://crates.io/crates/tunecraft) | 0.1.0 | 0 | Inspect and tune Linux system settings from one place |
-| 2026-12-26 06:34:08 | [keydo_status_line](https://crates.io/crates/keydo_status_line) | 0.1.0 | 0 | Composable status line for Keydo |
-| 2026-12-26 06:34:10 | [axutils-jwt](https://crates.io/crates/axutils-jwt) | 4.0.0 | 0 | JWS signing, verification, and bounded decoding utilities for axutils |
-| 2026-12-26 06:35:06 | [etui-render-software](https://crates.io/crates/etui-render-software) | 0.1.0 | 0 | CPU software rasterizer for ETUI: rectangles, paths, clips and glyph runs |
-| 2026-12-26 06:38:26 | [pagedom-cli](https://crates.io/crates/pagedom-cli) | 0.4.0 | 0 | Command-line interface and flamegraph profiler for the Pagedom HTML+CSS to PDF… |
-| 2026-12-26 06:40:17 | [etui-webview](https://crates.io/crates/etui-webview) | 0.1.0 | 0 | Optional platform-backed web content widget for ETUI |
-| 2026-12-26 06:44:34 | [keydo_git](https://crates.io/crates/keydo_git) | 0.1.0 | 0 | Git diffs, blame and change navigation for Keydo |
-| 2026-12-26 06:44:55 | [axutils-log](https://crates.io/crates/axutils-log) | 4.0.0 | 0 | Structured console and rolling-file logging initialization for axutils |
-| 2026-12-26 06:46:21 | [flele](https://crates.io/crates/flele) | 0.0.1 | 0 | Game and mascot audio on XAudio2: BGM, voice, sound effect and ambience buses w… |
-| 2026-12-26 06:48:57 | [agent-trace-lance](https://crates.io/crates/agent-trace-lance) | 0.1.0 | 0 | Segment ATIF-v1.8 coding-agent trajectories and persist/compact them in Lance d… |
-| 2026-12-26 06:54:59 | [keydo_theme_picker](https://crates.io/crates/keydo_theme_picker) | 0.1.0 | 0 | Preview and switch themes in Keydo |
-| 2026-12-26 06:55:26 | [axutils-rt](https://crates.io/crates/axutils-rt) | 4.0.0 | 0 | Tokio runtime builders, shutdown signals, timeout helpers, and task groups for… |
-| 2026-12-26 07:02:52 | [brushy-brushy](https://crates.io/crates/brushy-brushy) | 0.1.0 | 0 | Lints Meow Meow Script: required type annotations, with a shrink-only list of e… |
-| 2026-12-26 07:03:40 | [ferro-auth-core](https://crates.io/crates/ferro-auth-core) | 0.1.0 | 0 | Core types, error codes, database schema/adapter abstractions, and request cont… |
-| 2026-12-26 07:03:59 | [teamrouter-rs](https://crates.io/crates/teamrouter-rs) | 0.2.0 | 0 | TeamRouter, formerly teamclaude-rs. Unofficial Rust port of TeamClaude: a local… |
-| 2026-12-26 07:04:12 | [ferro-auth-crypto](https://crates.io/crates/ferro-auth-crypto) | 0.1.0 | 0 | Pure-Rust authentication cryptography: scrypt, key rotation, signed cookies, co… |
-| 2026-12-26 07:04:43 | [ferro-auth-utils](https://crates.io/crates/ferro-auth-utils) | 0.1.0 | 0 | URL, host/IP/CIDR classification, wildcard matching, redirect-URI validation, a… |
-| 2026-12-26 07:05:23 | [ferro-auth-access](https://crates.io/crates/ferro-auth-access) | 0.1.0 | 0 | Role-based access control (RBAC) statements, roles, and multi-role permission e… |
-| 2026-12-26 07:05:25 | [keydo_unicode_input](https://crates.io/crates/keydo_unicode_input) | 0.1.0 | 0 | Type Unicode symbols by abbreviation in Keydo |
-| 2026-12-26 07:06:01 | [axutils-scheduler](https://crates.io/crates/axutils-scheduler) | 4.0.0 | 0 | Once, interval, and cron task scheduler for axutils |
-| 2026-12-26 07:06:33 | [miltertrum](https://crates.io/crates/miltertrum) | 0.1.0-alpha.1 | 0 | An asynchronous Milter protocol server library for Sendmail and Postfix |
-| 2026-12-26 07:06:36 | [ferro-auth-i18n](https://crates.io/crates/ferro-auth-i18n) | 0.1.0 | 0 | RFC 9110 Accept-Language negotiation and 23 built-in localization packs for Fer… |
-| 2026-12-26 07:09:30 | [servo-agent-plugin-reviewer](https://crates.io/crates/servo-agent-plugin-reviewer) | 0.15.0 | 0 | Servo agent harness command reviewer built-in plugin |
-| 2026-12-26 07:10:35 | [hyperlane-plugin-geoip](https://crates.io/crates/hyperlane-plugin-geoip) | 24.13.0 | 0 | Zero-allocation hot-path IPv4/IPv6 CIDR GeoIP and ASN policy enforcement and he… |
-| 2026-12-26 07:10:36 | [mindcore-nshm](https://crates.io/crates/mindcore-nshm) | 0.0.0 | 0 | Placeholder crate for Mindcore Trusted Publishing setup. |
-| 2026-12-26 07:10:38 | [mindcore-cli](https://crates.io/crates/mindcore-cli) | 0.0.0 | 0 | Placeholder crate for Mindcore Trusted Publishing setup. |
-| 2026-12-26 07:13:08 | [ginger-compact](https://crates.io/crates/ginger-compact) | 0.1.0 | 0 | Rust bindings for the optional Berkeley C compact device models used by Ginger… |
-| 2026-12-26 07:13:09 | [ginger-devices](https://crates.io/crates/ginger-devices) | 0.1.0 | 0 | Semiconductor device equations and operating-point data for Ginger Spice |
-| 2026-12-26 07:13:10 | [ginger-lu](https://crates.io/crates/ginger-lu) | 0.1.0 | 0 | Sparse and dense linear solvers for modified nodal analysis in Ginger Spice |
-| 2026-12-26 07:13:45 | [tinybvh-rust](https://crates.io/crates/tinybvh-rust) | 0.1.0 | 0 | Safe, dependency-free Rust port of TinyBVH for building and querying bounding v… |
-| 2026-12-26 07:14:13 | [ferro-auth-telemetry](https://crates.io/crates/ferro-auth-telemetry) | 0.1.0 | 0 | Sanitized opt-out runtime, framework, database, and CI telemetry detectors for… |
-| 2026-12-26 07:14:44 | [instow](https://crates.io/crates/instow) | 0.0.0-alpha.0 | 0 | install apps + stow (manage symlinks and NTFS junctions) |
-| 2026-12-26 07:15:37 | [reforge-adduser-pool](https://crates.io/crates/reforge-adduser-pool) | 0.1.0 | 0 | Preview Debian adduser UID and GID pool files, preserving ID spelling, optional… |
-| 2026-12-26 07:15:50 | [keydo_vim_movement](https://crates.io/crates/keydo_vim_movement) | 0.1.0 | 0 | Vim-style modes, operators and keybindings for Keydo |
-| 2026-12-26 07:16:10 | [oxicord-model](https://crates.io/crates/oxicord-model) | 0.1.0 | 0 | Discord API types for oxicord: REST, Gateway, Voice Gateway, interactions and W… |
-| 2026-12-26 07:16:13 | [oxicord-gateway](https://crates.io/crates/oxicord-gateway) | 0.1.0 | 0 | Discord Gateway client for oxicord: zlib-stream/zstd-stream compression, ETF an… |
-| 2026-12-26 07:16:15 | [oxicord-rest](https://crates.io/crates/oxicord-rest) | 0.1.0 | 0 | Discord REST API client for oxicord: every OpenAPI operation, rate limits and O… |
-| 2026-12-26 07:16:16 | [oxicord-voice](https://crates.io/crates/oxicord-voice) | 0.1.0 | 0 | Discord voice connections for oxicord: Voice Gateway, RTP, transport encryption… |
-| 2026-12-26 07:16:17 | [oxicord-webhook-server](https://crates.io/crates/oxicord-webhook-server) | 0.1.0 | 0 | Receiver for Discord HTTP interactions and Webhook Events: Ed25519 verification… |
-| 2026-12-26 07:16:34 | [axutils-redis](https://crates.io/crates/axutils-redis) | 4.0.0 | 0 | Orthogonal sync and async Redis standalone, cluster, lock, and invalidation cli… |
-| 2026-12-26 07:19:45 | [bald-macho-atom-pieces](https://crates.io/crates/bald-macho-atom-pieces) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-26 07:22:28 | [modelcruise-core](https://crates.io/crates/modelcruise-core) | 0.1.0 | 0 | Core schemas, validation, version schemes, and resolution for ModelCruise. |
+| 2026-12-26 07:23:03 | [modelcruise-store](https://crates.io/crates/modelcruise-store) | 0.1.0 | 0 | Filesystem store, atomic writes, and content-addressed blob storage for ModelCr… |
+| 2026-12-26 07:23:15 | [hyperlane-plugin-range](https://crates.io/crates/hyperlane-plugin-range) | 24.13.0 | 0 | Zero-allocation hot-path RFC 9110 HTTP Range Requests and Partial Content middl… |
+| 2026-12-26 07:23:17 | [modelcruise-engines](https://crates.io/crates/modelcruise-engines) | 0.1.0 | 0 | Engine and driver command assembly and config template rendering for ModelCruis… |
+| 2026-12-26 07:23:38 | [modelcruise-sources](https://crates.io/crates/modelcruise-sources) | 0.1.0 | 0 | Registry loading, Git sources, model fetching, and package installation for Mod… |
+| 2026-12-26 07:23:55 | [modelcruise-runtime](https://crates.io/crates/modelcruise-runtime) | 0.1.0 | 0 | Supervised engine and driver processes and HTTP inference proxying for ModelCru… |
+| 2026-12-26 07:24:22 | [ferro-auth-oauth2](https://crates.io/crates/ferro-auth-oauth2) | 0.1.0 | 0 | OAuth 2.0 and OIDC helpers for FerroAuth: PKCE, JWS/JWKS caching, DPoP (RFC 944… |
+| 2026-12-26 07:24:24 | [rinko-talk](https://crates.io/crates/rinko-talk) | 0.7.2 | 0 | What Rinko, which changes a Rust program while it runs, and a program that runs… |
+| 2026-12-26 07:24:26 | [rinko](https://crates.io/crates/rinko) | 0.7.2 | 0 | Hot reload for Rust: save a file, and the running program goes on with the new… |
+| 2026-12-26 07:26:15 | [keydo_which_key](https://crates.io/crates/keydo_which_key) | 0.1.0 | 0 | Shows the keys that can follow the ones typed in Keydo |
+| 2026-12-26 07:27:06 | [axutils-sql](https://crates.io/crates/axutils-sql) | 4.0.0 | 0 | Typed and dynamic SQLx database clients and managed transactions for axutils |
+| 2026-12-26 07:27:20 | [onerm-calc](https://crates.io/crates/onerm-calc) | 1.0.0 | 0 | One Rep Max (1RM) calculator library supporting Epley, Brzycki, Lombardi, O'Con… |
+| 2026-12-26 07:27:45 | [oxicord](https://crates.io/crates/oxicord) | 0.1.0 | 0 | A Discord bot library: one handle for the Gateway, REST and voice, with shardin… |
+| 2026-12-26 07:27:54 | [fileledger](https://crates.io/crates/fileledger) | 1.1.0 | 0 | Content-addressed file indexing, hashing, read tracking, search, and symbol out… |
+| 2026-12-26 07:31:23 | [modelcruise-app](https://crates.io/crates/modelcruise-app) | 0.1.0 | 0 | Application services for the ModelCruise catalog, packages, models, and runtime. |
+| 2026-12-26 07:32:28 | [chematic-names-en](https://crates.io/crates/chematic-names-en) | 1.3.15 | 0 | Offline English compound-name dictionary (from Wikidata, CC0) for chematic-reso… |
+| 2026-12-26 07:34:10 | [reforge-adduser-arguments](https://crates.io/crates/reforge-adduser-arguments) | 0.1.0 | 0 | Preview five Debian adduser and deluser character checks on ASCII arguments and… |
+| 2026-12-26 07:35:30 | [ferro-auth-client](https://crates.io/crates/ferro-auth-client) | 0.1.0 | 0 | HTTP and in-process authentication client with RFC 6265 scoped cookie jar, SSR… |
+| 2026-12-26 07:37:42 | [axutils-axum](https://crates.io/crates/axutils-axum) | 4.0.0 | 0 | Axum HTTP server builder, middleware layers, and graceful shutdown helpers for… |
+| 2026-12-26 07:41:21 | [modelcruise-api](https://crates.io/crates/modelcruise-api) | 0.1.0 | 0 | Axum HTTP API for ModelCruise management and inference. |
+| 2026-12-26 07:41:25 | [xinzhi](https://crates.io/crates/xinzhi) | 0.0.1 | 0 | Logic and limits for any actor, as data: triggered from outside, deterministic… |
+| 2026-12-26 07:41:28 | [biota](https://crates.io/crates/biota) | 0.0.1 | 0 | Biomes as streamed models: terrain, rocks, trees and plants, on the MotherBox k… |
+| 2026-12-26 07:41:31 | [spatia](https://crates.io/crates/spatia) | 0.0.1 | 0 | Layout generator: decides what goes where, from footprints, limits and a seed |
+| 2026-12-26 07:41:36 | [mahal](https://crates.io/crates/mahal) | 0.0.1 | 0 | All-quad topology for architecture: one streamed model per object, on MotherBox |
+| 2026-12-26 07:43:25 | [cryptarch-groups](https://crates.io/crates/cryptarch-groups) | 0.1.0-alpha.2 | 0 | EXPERIMENTAL, unaudited post-quantum group chats for cryptarch: MLS (RFC 9420,… |
+| 2026-12-26 07:44:06 | [ferro-auth-adapters](https://crates.io/crates/ferro-auth-adapters) | 0.1.0 | 0 | Database adapters, SQLite/Postgres/MySQL DDL migrations, internal adapter, and… |
+| 2026-12-26 07:45:31 | [ferroflate](https://crates.io/crates/ferroflate) | 0.2.1 | 0 | Fast DEFLATE, zlib and gzip compression and decompression in safe Rust. |
+| 2026-12-26 07:46:23 | [tensa-qwen3](https://crates.io/crates/tensa-qwen3) | 0.12.0 | 0 | Backend-generic Metal / iOS / CUDA quantized Qwen3 causal & bidirectional infer… |
+| 2026-12-26 07:46:26 | [tensa-qwen3-asr](https://crates.io/crates/tensa-qwen3-asr) | 0.12.0 | 0 | Backend-generic Metal / iOS / CUDA Qwen3-ASR engine (AuT Conv2d + Windowed Audi… |
+| 2026-12-26 07:48:39 | [ginger-netlist](https://crates.io/crates/ginger-netlist) | 0.1.0 | 0 | SPICE netlist parsing, expressions, measurements and waveform formats for Ginge… |
+| 2026-12-26 07:48:40 | [ginger-osdi](https://crates.io/crates/ginger-osdi) | 0.1.0 | 0 | Pure-Rust OSDI 0.5 compact-model host with optional native loading, static CMC… |
+| 2026-12-26 07:48:41 | [ginger-veriloga](https://crates.io/crates/ginger-veriloga) | 0.1.0 | 0 | Pure-Rust Behavioral Verilog-A LRM 2.4 compiler, CSE forward-mode Auto-Diff SSA… |
+| 2026-12-26 07:48:44 | [ginger-core](https://crates.io/crates/ginger-core) | 0.1.0 | 0 | Shared core types, diagnostics, limits, solver configuration, and telemetry for… |
+| 2026-12-26 07:48:45 | [ginger-digital](https://crates.io/crates/ginger-digital) | 0.1.0 | 0 | Event-driven Verilog simulation and mixed-signal bridges for Ginger Spice |
+| 2026-12-26 07:51:20 | [modelcruise-cli](https://crates.io/crates/modelcruise-cli) | 0.1.0 | 0 | Command-line interface and server daemon for ModelCruise. |
+| 2026-12-26 07:54:19 | [ferro-auth-cimd](https://crates.io/crates/ferro-auth-cimd) | 0.1.0 | 0 | OAuth Client ID Metadata Documents (CIMD) resolution with DNS/IP-pinning SSRF d… |
+| 2026-12-26 07:56:04 | [axum-cloud-codegen](https://crates.io/crates/axum-cloud-codegen) | 0.1.0 | 0 | Procedural macros for Axum Cloud. |
+| 2026-12-26 07:56:35 | [axum-cloud](https://crates.io/crates/axum-cloud) | 0.1.0 | 0 | Axum Cloud is an all-in-one web framework based on Axum. |
+| 2026-12-26 07:56:57 | [pite-mcp](https://crates.io/crates/pite-mcp) | 0.7.0 | 0 | Model Context Protocol (MCP) server for agentic game development in Pite. |
+| 2026-12-26 07:58:39 | [rtb-config-json](https://crates.io/crates/rtb-config-json) | 0.7.0 | 0 | JSON files and defaults for rtb-config. Part of the phpboyscout Rust toolkit. |
+| 2026-12-26 07:58:40 | [rtb-config-yaml](https://crates.io/crates/rtb-config-yaml) | 0.7.0 | 0 | YAML files and defaults for rtb-config. Part of the phpboyscout Rust toolkit. |
+| 2026-12-26 07:59:04 | [ginger-network](https://crates.io/crates/ginger-network) | 0.1.0 | 0 | Unified circuit assembly, adaptive streaming/batch MNA solver, nonlinear analys… |
+| 2026-12-26 08:00:30 | [nav-rs](https://crates.io/crates/nav-rs) | 0.3.0 | 0 | Navigation stack: costmap, A*, regulated pure pursuit, MPPI, safety guard, goal… |
+| 2026-12-26 08:00:54 | [grapharch-rdf-io](https://crates.io/crates/grapharch-rdf-io) | 0.3.34 | 0 | How GraphArch reads and writes RDF and OWL: syntax detection and one streaming… |
+| 2026-12-26 08:00:57 | [grapharch-yaml](https://crates.io/crates/grapharch-yaml) | 0.3.34 | 0 | The YAML reader and writer of GraphArch: front matter, configuration, manifests… |
+| 2026-12-26 08:01:09 | [grapharch-class-diagram](https://crates.io/crates/grapharch-class-diagram) | 0.3.34 | 0 | The class diagram of an ontology term: a bounded OWL neighbourhood read from th… |
+| 2026-12-26 08:01:21 | [thin-rust-sha3](https://crates.io/crates/thin-rust-sha3) | 0.0.0 | 0 | Name holder for thin-rust-sha3; the first usable version is 0.1.0 |
+| 2026-12-26 08:01:32 | [grapharch-known-vocabularies](https://crates.io/crates/grapharch-known-vocabularies) | 0.3.34 | 0 | The published vocabularies GraphArch knows, and whether an ontology found in a… |
+| 2026-12-26 08:02:10 | [dot-code-protocol](https://crates.io/crates/dot-code-protocol) | 0.0.0 | 0 | Protocol v1 wire types, framing and the worker SDK for dot-code code modes |
+| 2026-12-26 08:02:18 | [dot-code-peering](https://crates.io/crates/dot-code-peering) | 0.0.0 | 0 | Lock-free file peering (presence, plans, messages, conflicts) for dot-code |
+| 2026-12-26 08:02:49 | [dot-code-core](https://crates.io/crates/dot-code-core) | 0.0.0 | 0 | Agent loop, transcript store, provider clients and code-mode runtime for dot-co… |
+| 2026-12-26 08:02:55 | [dot-code-host](https://crates.io/crates/dot-code-host) | 0.0.0 | 0 | Home/config, session metadata and magpie discovery for dot-code |
+| 2026-12-26 08:02:57 | [dot-code-acp](https://crates.io/crates/dot-code-acp) | 0.0.0 | 0 | ACP v1 stdio server for dot-code |
+| 2026-12-26 08:06:01 | [ferro-auth-social-providers](https://crates.io/crates/ferro-auth-social-providers) | 0.1.0 | 0 | 36 built-in OAuth 2.0 and OIDC social sign-in providers for FerroAuth |
+| 2026-12-26 08:07:42 | [vietgeo](https://crates.io/crates/vietgeo) | 0.7.1 | 0 | VietGeo Public API client SDK for Rust |
+| 2026-12-26 08:08:23 | [SphynX](https://crates.io/crates/SphynX) | 0.1.0 | 0 | Lightweight async robotics control framework with seamless sim/real GPIO abstra… |
+| 2026-12-26 08:11:50 | [ponkan-core](https://crates.io/crates/ponkan-core) | 0.1.0 | 0 | Portable decoder for Loopy new 3DS XL video and stereo PCM |
+| 2026-12-26 08:11:53 | [ponkan-device](https://crates.io/crates/ponkan-device) | 0.1.0 | 0 | Direct video and PCM capture from Loopy new 3DS XL boards on Windows x64 |
+| 2026-12-26 08:14:45 | [ferro-auth](https://crates.io/crates/ferro-auth) | 0.1.0 | 0 | Pure-Rust authentication framework with Axum handler, sessions, CSRF, rate limi… |
+| 2026-12-26 08:15:25 | [mfn-mcp](https://crates.io/crates/mfn-mcp) | 0.1.14 | 0 | Streamable HTTP MCP client nodes for miniflow |
+| 2026-12-26 08:18:18 | [kos-emojis](https://crates.io/crates/kos-emojis) | 0.1.1 | 0 | A simple emoji picker |
+| 2026-12-26 08:18:35 | [bald-available-memory](https://crates.io/crates/bald-available-memory) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 

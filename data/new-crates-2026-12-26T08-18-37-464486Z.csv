@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T07:22:28.823166Z,modelcruise-core,0.1.0,0,0,https://github.com/zerodegress/modelcruise,"Core schemas, validation, version schemes, and resolution for ModelCruise."
+2026-12-26T07:23:03.755592Z,modelcruise-store,0.1.0,0,0,https://github.com/zerodegress/modelcruise,"Filesystem store, atomic writes, and content-addressed blob storage for ModelCruise."
+2026-12-26T07:23:15.534877Z,hyperlane-plugin-range,24.13.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path RFC 9110 HTTP Range Requests and Partial Content middleware for Hyperlane supporting Accept-Ranges advertisement, strict bytes Range parsing (start-end, suffix -N, open-ended…"
+2026-12-26T07:23:17.808866Z,modelcruise-engines,0.1.0,0,0,https://github.com/zerodegress/modelcruise,Engine and driver command assembly and config template rendering for ModelCruise.
+2026-12-26T07:23:38.627041Z,modelcruise-sources,0.1.0,0,0,https://github.com/zerodegress/modelcruise,"Registry loading, Git sources, model fetching, and package installation for ModelCruise."
+2026-12-26T07:23:55.851484Z,modelcruise-runtime,0.1.0,0,0,https://github.com/zerodegress/modelcruise,Supervised engine and driver processes and HTTP inference proxying for ModelCruise.
+2026-12-26T07:24:22.777306Z,ferro-auth-oauth2,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"OAuth 2.0 and OIDC helpers for FerroAuth: PKCE, JWS/JWKS caching, DPoP (RFC 9449), and private_key_jwt"
+2026-12-26T07:24:24.912069Z,rinko-talk,0.7.2,0,0,https://github.com/nokola/storvald,"What Rinko, which changes a Rust program while it runs, and a program that runs it say to each other: JSON lines."
+2026-12-26T07:24:26.240098Z,rinko,0.7.2,0,0,https://github.com/nokola/storvald,"Hot reload for Rust: save a file, and the running program goes on with the new code. Needs no macro and no change to your project"
+2026-12-26T07:26:15.464805Z,keydo_which_key,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Shows the keys that can follow the ones typed in Keydo
+2026-12-26T07:27:06.739464Z,axutils-sql,4.0.0,0,0,https://github.com/crx-96/axutils-rust,Typed and dynamic SQLx database clients and managed transactions for axutils
+2026-12-26T07:27:20.483154Z,onerm-calc,1.0.0,0,0,https://github.com/nbkdevs/1rm-calculator,"One Rep Max (1RM) calculator library supporting Epley, Brzycki, Lombardi, O'Conner, Mayhew, and Wathan formulas."
+2026-12-26T07:27:45.00426Z,oxicord,0.1.0,0,0,https://github.com/scolor-dev/oxicord,"A Discord bot library: one handle for the Gateway, REST and voice, with sharding and voice join handled for you"
+2026-12-26T07:27:54.696488Z,fileledger,1.1.0,0,0,https://github.com/Dastagirireddy/fileledger,"Content-addressed file indexing, hashing, read tracking, search, and symbol outlines for code and agent tools"
+2026-12-26T07:31:23.437469Z,modelcruise-app,0.1.0,0,0,https://github.com/zerodegress/modelcruise,"Application services for the ModelCruise catalog, packages, models, and runtime."
+2026-12-26T07:32:28.545492Z,chematic-names-en,1.3.15,0,0,https://github.com/kent-tokyo/chematic,"Offline English compound-name dictionary (from Wikidata, CC0) for chematic-resolver"
+2026-12-26T07:34:10.707299Z,reforge-adduser-arguments,0.1.0,0,0,,Preview five Debian adduser and deluser character checks on ASCII arguments and inspect the captured bytes.
+2026-12-26T07:35:30.491223Z,ferro-auth-client,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"HTTP and in-process authentication client with RFC 6265 scoped cookie jar, SSR helpers, and reactive atoms"
+2026-12-26T07:37:42.77509Z,axutils-axum,4.0.0,0,0,https://github.com/crx-96/axutils-rust,"Axum HTTP server builder, middleware layers, and graceful shutdown helpers for axutils"
+2026-12-26T07:41:21.229682Z,modelcruise-api,0.1.0,0,0,https://github.com/zerodegress/modelcruise,Axum HTTP API for ModelCruise management and inference.
+2026-12-26T07:41:25.03761Z,xinzhi,0.0.1,0,0,,"Logic and limits for any actor, as data: triggered from outside, deterministic and sparse"
+2026-12-26T07:41:28.342201Z,biota,0.0.1,0,0,,"Biomes as streamed models: terrain, rocks, trees and plants, on the MotherBox kernel"
+2026-12-26T07:41:31.747695Z,spatia,0.0.1,0,0,,"Layout generator: decides what goes where, from footprints, limits and a seed"
+2026-12-26T07:41:36.743637Z,mahal,0.0.1,0,0,,"All-quad topology for architecture: one streamed model per object, on MotherBox"
+2026-12-26T07:43:25.22002Z,cryptarch-groups,0.1.0-alpha.2,0,0,https://github.com/omnarchon/cryptarch,"EXPERIMENTAL, unaudited post-quantum group chats for cryptarch: MLS (RFC 9420, via OpenMLS) with an X-Wing (X25519 + ML-KEM-768) + ML-DSA cipher suite, and cryptarch's hybrid Ed25519 + ML-DSA-65 iden…"
+2026-12-26T07:44:06.657712Z,ferro-auth-adapters,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"Database adapters, SQLite/Postgres/MySQL DDL migrations, internal adapter, and secondary storage for FerroAuth"
+2026-12-26T07:45:31.456051Z,ferroflate,0.2.1,0,0,https://github.com/wolfiesch/ferroflate,"Fast DEFLATE, zlib and gzip compression and decompression in safe Rust."
+2026-12-26T07:46:23.426309Z,tensa-qwen3,0.12.0,0,0,https://github.com/tyrchen/tensa,Backend-generic Metal / iOS / CUDA quantized Qwen3 causal & bidirectional inference engine with Multi-LoRA and linear KV prefix caching
+2026-12-26T07:46:26.103709Z,tensa-qwen3-asr,0.12.0,0,0,https://github.com/tyrchen/tensa,Backend-generic Metal / iOS / CUDA Qwen3-ASR engine (AuT Conv2d + Windowed AudioTower + Qwen3 Decoder + Dual-Path LoRA + L1/L2 Audio & KV Prefix Cache)
+2026-12-26T07:48:39.937343Z,ginger-netlist,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,"SPICE netlist parsing, expressions, measurements and waveform formats for Ginger Spice"
+2026-12-26T07:48:40.796172Z,ginger-osdi,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,"Pure-Rust OSDI 0.5 compact-model host with optional native loading, static CMC models, and 4/8-wide SoA SIMD batching"
+2026-12-26T07:48:41.687003Z,ginger-veriloga,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,"Pure-Rust Behavioral Verilog-A LRM 2.4 compiler, CSE forward-mode Auto-Diff SSA IR, SoA SIMD VM, and W^X native JIT"
+2026-12-26T07:48:44.522076Z,ginger-core,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,"Shared core types, diagnostics, limits, solver configuration, and telemetry for Ginger Spice"
+2026-12-26T07:48:45.191939Z,ginger-digital,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,Event-driven Verilog simulation and mixed-signal bridges for Ginger Spice
+2026-12-26T07:51:20.499707Z,modelcruise-cli,0.1.0,0,0,https://github.com/zerodegress/modelcruise,Command-line interface and server daemon for ModelCruise.
+2026-12-26T07:54:19.19786Z,ferro-auth-cimd,0.1.0,0,0,https://github.com/signsecure/ferro-auth,OAuth Client ID Metadata Documents (CIMD) resolution with DNS/IP-pinning SSRF defenses and JWKS caching
+2026-12-26T07:56:04.118846Z,axum-cloud-codegen,0.1.0,0,0,https://github.com/MXWXZ/axum-cloud,Procedural macros for Axum Cloud.
+2026-12-26T07:56:35.946801Z,axum-cloud,0.1.0,0,0,https://github.com/MXWXZ/axum-cloud,Axum Cloud is an all-in-one web framework based on Axum.
+2026-12-26T07:56:57.853274Z,pite-mcp,0.7.0,0,0,https://github.com/piteengine/pite,Model Context Protocol (MCP) server for agentic game development in Pite.
+2026-12-26T07:58:39.928931Z,rtb-config-json,0.7.0,0,0,https://gitlab.com/phpboyscout/rust/config,JSON files and defaults for rtb-config. Part of the phpboyscout Rust toolkit.
+2026-12-26T07:58:40.333964Z,rtb-config-yaml,0.7.0,0,0,https://gitlab.com/phpboyscout/rust/config,YAML files and defaults for rtb-config. Part of the phpboyscout Rust toolkit.
+2026-12-26T07:59:04.736239Z,ginger-network,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,"Unified circuit assembly, adaptive streaming/batch MNA solver, nonlinear analysis, and behavioral Verilog-A for Ginger Spice"
+2026-12-26T08:00:30.074958Z,nav-rs,0.3.0,0,0,https://github.com/onirik-labs/nav-rs,"Navigation stack: costmap, A*, regulated pure pursuit, MPPI, safety guard, goal state machine, command mux, behaviors, frontiers and a kinematic simulator"
+2026-12-26T08:00:54.520425Z,grapharch-rdf-io,0.3.34,0,0,https://github.com/ekgf/grapharch,How GraphArch reads and writes RDF and OWL: syntax detection and one streaming reader and writer over the published rdf-*-codec and owl-*-codec crates
+2026-12-26T08:00:57.131713Z,grapharch-yaml,0.3.34,0,0,https://github.com/ekgf/grapharch,"The YAML reader and writer of GraphArch: front matter, configuration, manifests and data files by one set of YAML 1.2 core schema rules"
+2026-12-26T08:01:09.146882Z,grapharch-class-diagram,0.3.34,0,0,https://github.com/ekgf/grapharch,"The class diagram of an ontology term: a bounded OWL neighbourhood read from the GraphArch knowledge graph, with its UML notation and legend"
+2026-12-26T08:01:21.370432Z,thin-rust-sha3,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-sha3; the first usable version is 0.1.0
+2026-12-26T08:01:32.952176Z,grapharch-known-vocabularies,0.3.34,0,0,https://github.com/ekgf/grapharch,"The published vocabularies GraphArch knows, and whether an ontology found in a repository is a vendored copy of one"
+2026-12-26T08:02:10.789431Z,dot-code-protocol,0.0.0,0,0,https://github.com/Yuze0101/dot-code,"Protocol v1 wire types, framing and the worker SDK for dot-code code modes"
+2026-12-26T08:02:18.329279Z,dot-code-peering,0.0.0,0,0,https://github.com/Yuze0101/dot-code,"Lock-free file peering (presence, plans, messages, conflicts) for dot-code"
+2026-12-26T08:02:49.958797Z,dot-code-core,0.0.0,0,0,https://github.com/Yuze0101/dot-code,"Agent loop, transcript store, provider clients and code-mode runtime for dot-code"
+2026-12-26T08:02:55.351939Z,dot-code-host,0.0.0,0,0,https://github.com/Yuze0101/dot-code,"Home/config, session metadata and magpie discovery for dot-code"
+2026-12-26T08:02:57.574686Z,dot-code-acp,0.0.0,0,0,https://github.com/Yuze0101/dot-code,ACP v1 stdio server for dot-code
+2026-12-26T08:06:01.235766Z,ferro-auth-social-providers,0.1.0,0,0,https://github.com/signsecure/ferro-auth,36 built-in OAuth 2.0 and OIDC social sign-in providers for FerroAuth
+2026-12-26T08:07:42.386705Z,vietgeo,0.7.1,0,0,https://github.com/NhatHaoDev3324/vietgeo_api,VietGeo Public API client SDK for Rust
+2026-12-26T08:08:23.078422Z,SphynX,0.1.0,0,0,https://github.com,Lightweight async robotics control framework with seamless sim/real GPIO abstraction
+2026-12-26T08:11:50.813561Z,ponkan-core,0.1.0,0,0,https://github.com/niart120/ponkan-driver,Portable decoder for Loopy new 3DS XL video and stereo PCM
+2026-12-26T08:11:53.216439Z,ponkan-device,0.1.0,0,0,https://github.com/niart120/ponkan-driver,Direct video and PCM capture from Loopy new 3DS XL boards on Windows x64
+2026-12-26T08:14:45.248352Z,ferro-auth,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"Pure-Rust authentication framework with Axum handler, sessions, CSRF, rate limiting, and social OAuth"
+2026-12-26T08:15:25.935534Z,mfn-mcp,0.1.14,0,0,https://github.com/linw1995/miniflow,Streamable HTTP MCP client nodes for miniflow
+2026-12-26T08:18:18.219571Z,kos-emojis,0.1.1,0,0,https://gitlab.com/kazamOS/apps/kos-emojis,A simple emoji picker
+2026-12-26T08:18:35.756162Z,bald-available-memory,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
