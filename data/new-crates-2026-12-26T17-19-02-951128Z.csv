@@ -1,0 +1,145 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T16:19:12.049773Z,mihengir-kernel,0.1.0,0,0,https://github.com/yenilikci/mihengir,Exact B-rep kernel of the mihengir solid-modelling engine
+2026-12-26T16:19:12.527428Z,aperture-store-mapped,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). The graph as files that are mapped into memory
+2026-12-26T16:19:15.311582Z,mihengir-io,0.1.0,0,0,https://github.com/yenilikci/mihengir,File import and export for the mihengir solid-modelling engine
+2026-12-26T16:19:15.873126Z,mihengir-render,0.1.0,0,0,https://github.com/yenilikci/mihengir,Deterministic renderer and drawings for the mihengir solid-modelling engine
+2026-12-26T16:19:16.716068Z,mihengir-script,0.1.0,0,0,https://github.com/yenilikci/mihengir,Starlark scripting front-end of the mihengir solid-modelling engine
+2026-12-26T16:19:19.818214Z,mihengir,0.1.0,0,0,https://github.com/yenilikci/mihengir,Solid-modelling engine for AI agents: exact B-rep geometry with verified results
+2026-12-26T16:19:22.801815Z,mihengir-cli,0.1.0,0,0,https://github.com/yenilikci/mihengir,Command-line interface and MCP server of the mihengir solid-modelling engine
+2026-12-26T16:21:14.97555Z,norsty_data,0.1.0-mvp.13,0,0,https://github.com/northelks/norsty,"The local market data store: Parquet and SQLite files, the downloads that fill them, the demo market"
+2026-12-26T16:22:15.604657Z,landfall-core,1.0.1,0,0,https://github.com/kyroco/landfall,"An internal part of Landfall: the flow of landing work, and the points every other part plugs into."
+2026-12-26T16:22:17.113878Z,elysia-net-fw,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std stateful nftables firewall, conntrack, NAT, rpfilter, and netlink codec for Elysia"
+2026-12-26T16:22:23.688577Z,elysia-net-msg,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std sendmsg/recvmsg SCM_RIGHTS ancillary control-message parsing and encoding
+2026-12-26T16:22:30.408279Z,landfall-checks,1.0.1,0,0,https://github.com/kyroco/landfall,An internal part of Landfall: running the checks a repository lists in landfall.toml.
+2026-12-26T16:22:30.569484Z,elysia-net-sockopt,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std SOL_SOCKET option constants, send/recv flags, buffer clamping, and ucred encoding"
+2026-12-26T16:22:34.113949Z,landfall-door,1.0.1,0,0,https://github.com/kyroco/landfall,"An internal part of Landfall: how work gets in and answers get out, through the repository's own remote."
+2026-12-26T16:22:37.851577Z,elysia-net-unix,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe AF_UNIX address parsing, datagram queue, endpoint registry, and socket state machine"
+2026-12-26T16:22:39.01652Z,landfall-folder,1.0.1,0,0,https://github.com/kyroco/landfall,An internal part of Landfall: giving each agent a folder to work in.
+2026-12-26T16:22:41.777445Z,landfall-git,1.0.1,0,0,https://github.com/kyroco/landfall,"An internal part of Landfall: the git work, done with a git library that is built in."
+2026-12-26T16:22:44.863602Z,elysia-net-wg,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std WireGuard protocol core: Noise_IKpsk2 state machine, timers, cookie MAC1/MAC2 DoS mitigation, RFC 6479 replay window, AllowedIPs radix trie, key zeroization, and netlink codecs"
+2026-12-26T16:23:43.462507Z,ravust-os,0.1.0,0,0,https://github.com/tahakuzgun/ravust,The two calls of Windows that ravust needs and the standard library does not have
+2026-12-26T16:24:08.368693Z,ravust,0.1.0,0,0,https://github.com/tahakuzgun/ravust,"Keeps cargo from compiling twice: dependents stay when only the inside of a function changed, and every folder shares what was compiled"
+2026-12-26T16:25:21.231661Z,srktnc-assetguard,0.1.0,0,0,https://github.com/srktnc/assetguard,"Scan Git paths, local asset references and Unity metadata"
+2026-12-26T16:25:24.093481Z,srktnc-gitpulse,0.1.0,0,0,https://github.com/srktnc/gitpulse,Offline Git activity dashboards and SVG reports
+2026-12-26T16:25:47.942102Z,feruscad-check,0.1.0,0,0,https://github.com/praveenperera/feruscad,Judges finished files without any code of the engine
+2026-12-26T16:25:48.871632Z,feruscad-trig,0.1.0,0,0,https://github.com/praveenperera/feruscad,"Sines, roots and powers with the same bits on every machine"
+2026-12-26T16:25:51.121908Z,feruscad-kernel,0.1.0,0,0,https://github.com/praveenperera/feruscad,"The geometry engine: closed solids, drawings and Booleans in plain numbers"
+2026-12-26T16:25:52.197848Z,feruscad-units,0.1.0,0,0,https://github.com/praveenperera/feruscad,"Physical quantities, dimensions and units"
+2026-12-26T16:25:53.218769Z,feruscad-files,0.1.0,0,0,https://github.com/praveenperera/feruscad,"Reads and writes the files of other programs, in plain numbers"
+2026-12-26T16:28:28.727272Z,esp-agent-entity-resolution,0.10.0,0,0,https://github.com/veeso/esp-agent,Entity resolution for esp-agent: catalogs of firmware entities and scoped resolution of informal references on bare-metal ESP32 chips
+2026-12-26T16:28:32.057731Z,esp-agent-corpus-packer,0.10.0,0,0,https://github.com/veeso/esp-agent,Packs documents into a read-only corpus artifact that esp-agent firmware searches in flash
+2026-12-26T16:28:32.429201Z,esp-agent-evidence,0.10.0,0,0,https://github.com/veeso/esp-agent,Verbatim evidence extraction for esp-agent: attributed sentences and passages from search hits on bare-metal ESP32 chips
+2026-12-26T16:28:36.037306Z,esp-agent-corpus-packer-macros,0.10.0,0,0,https://github.com/veeso/esp-agent,Compile-time corpus packing for esp-agent
+2026-12-26T16:29:26.421584Z,aperture-store-memory,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). In-memory stores
+2026-12-26T16:30:57.755246Z,ashley-dict,0.3.0,0,0,https://github.com/balthild/ashley,Structured dictionary entries and provider abstraction
+2026-12-26T16:30:59.052875Z,ashley-store,0.3.0,0,0,https://github.com/balthild/ashley,Crash-safe atomic file helpers and multi-process JSONL journal store with snapshot compaction
+2026-12-26T16:31:01.706446Z,ashley-core,0.3.0,0,0,https://github.com/balthild/ashley,Platform-independent launcher state machine and view protocol
+2026-12-26T16:31:05.004225Z,ashley-platform,0.3.0,0,0,https://github.com/balthild/ashley,"OS-specific discovery, window switching, dictionary, and effect adapters"
+2026-12-26T16:31:32.80164Z,norsty_cli,0.1.0-mvp.13,0,0,https://github.com/northelks/norsty,"The `norsty` binary of Norsty Terminal: data, the live feed, strategies, paper trading, agents, keys, the kill switch"
+2026-12-26T16:33:06.011734Z,landfall-merge,1.0.1,0,0,https://github.com/kyroco/landfall,"An internal part of Landfall: combining work that conflicts, and testing what landed."
+2026-12-26T16:34:15.181711Z,feruscad-view,0.1.0,0,0,https://github.com/praveenperera/feruscad,"Pictures of parts as PNG files, drawn in plain numbers"
+2026-12-26T16:35:07.303041Z,berm-abi,0.2.5,0,0,https://github.com/crabtalk/crabtalk,The contract between a CrabTalk service and the host that runs it
+2026-12-26T16:36:01.45277Z,berm-build,0.2.5,0,0,https://github.com/crabtalk/crabtalk,Builds a CrabTalk service from its Rust crate into the WebAssembly image a host runs
+2026-12-26T16:36:12.623752Z,rustchem-sar,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,Matched molecular pairs (Hussain & Rea fragment indexing) and activity cliffs
+2026-12-26T16:36:44.739132Z,crab-html,0.2.5,0,0,https://github.com/crabtalk/crabtalk,"Text out of HTML: the fields feeds and APIs carry, and the meta of a page."
+2026-12-26T16:36:47.897129Z,crab-robots,0.2.5,0,0,https://github.com/crabtalk/crabtalk,"Read robots.txt as RFC 9309 says: groups, rules and sitemaps."
+2026-12-26T16:36:52.430587Z,crab-sitemap,0.2.5,0,0,https://github.com/crabtalk/crabtalk,Read Sitemap XML files and sitemap indexes.
+2026-12-26T16:37:22.584319Z,rustchem-search,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Similarity, substructure and superstructure search over a molecule library"
+2026-12-26T16:38:27.677501Z,secant,0.0.1,0,0,https://github.com/d4mr/secant,"An embed-first, GPU-rendered UI framework: plain view functions, named state, first-class color."
+2026-12-26T16:38:29.866243Z,secant-term,0.0.1,0,0,https://github.com/d4mr/secant,"A thin safe binding to libghostty-vt (terminal state, rendering snapshot, key/mouse/paste encoding) and a pty, for Secant's terminal view."
+2026-12-26T16:38:32.819135Z,secant-ios,0.0.1,0,0,https://github.com/d4mr/secant,"A Secant surface as a UIView: frames, touches, text input and the device's facts, for a UIKit or SwiftUI app to embed."
+2026-12-26T16:38:33.732444Z,secant-kit,0.0.1,0,0,https://github.com/d4mr/secant,"Opinionated materials, elevation, finishes and components for Secant, built only on Secant's public API."
+2026-12-26T16:38:35.301337Z,secant-shell,0.0.1,0,0,https://github.com/d4mr/secant,"A window host for Secant apps and demos: one `cargo run`, no hand-written platform host."
+2026-12-26T16:38:36.573818Z,aperture-store-redb,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Persistent fact cache on redb
+2026-12-26T16:38:57.951635Z,rs-fints,0.1.0,0,0,https://github.com/imyumichan/rs-fints,Pure-Rust FinTS 3.0 PIN/TAN client library for German banks
+2026-12-26T16:39:00.134792Z,secant-editor,0.0.1,0,0,https://github.com/d4mr/secant,"Buffers, display maps, highlighting, diff and streaming text for Secant: a code editor and read-only code blocks."
+2026-12-26T16:39:11.887689Z,crab-openapi,0.2.5,0,0,https://github.com/crabtalk/crabtalk,Turn an OpenAPI document into Rust bindings and MCP tools for a CrabTalk service
+2026-12-26T16:39:15.759279Z,hyperlane-plugin-oauth2,24.20.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path RFC 6749/6750/7662/7636 OAuth 2.0 & OIDC Resource Server middleware plugin for Hyperlane with 16-byte NEON/SSE2 Bearer token extraction, 128-bit pre-compiled scope bitmask au…"
+2026-12-26T16:39:39.326922Z,reforge-setmode,0.1.1,0,0,,Compile BSD chmod expressions with an explicit umask and preview permissions without modifying files.
+2026-12-26T16:39:40.48735Z,nsh-inspector,0.1.0,0,0,https://github.com/jason-yau/nsh-inspector,"Standalone inspector for NSH development sessions: control tree, styles, and selection highlight."
+2026-12-26T16:41:28.930668Z,skillpedia,0.1.0,0,0,,"Read an agent skill before you install it: what it says it does, what it runs, which sites it reaches, and what to check."
+2026-12-26T16:42:12.885178Z,reforge-disklabel-scan,0.1.1,0,0,,Find a NetBSD amd64 disklabel in an image slice and check the 16-bit partition-dependent checksum.
+2026-12-26T16:42:43.49077Z,feruscad,0.1.0,0,0,https://github.com/praveenperera/feruscad,Typed SDK for parts that a 3D printer makes
+2026-12-26T16:43:20.086597Z,precedent,0.1.0,0,0,https://github.com/dariye/precedent,"Checks that rules, decisions, RFCs, code and tests agree."
+2026-12-26T16:43:29.56799Z,reforge-dns-loc,0.1.1,0,0,,Convert bounded DNS LOC text and 16-byte records with FreeBSD-style coordinate order and decimal formatting.
+2026-12-26T16:43:30.459695Z,landfall-news,1.0.1,0,0,https://github.com/kyroco/landfall,"An internal part of Landfall: the news waiting for each agent, and the tests that are broken on the shared branch."
+2026-12-26T16:44:56.687631Z,reforge-bsppp,0.1.1,0,0,,Convert clamped real B-splines to polynomial breakpoints and right derivatives in single or double precision.
+2026-12-26T16:46:08.920169Z,reforge-numval-f,0.1.1,0,0,,Validate 64-byte COBOL scientific notation fields and convert to a signed decimal receiver with 18 fractional digits.
+2026-12-26T16:47:27.119548Z,reforge-qng,0.1.1,0,0,,"Estimate definite integrals with nested 21, 43 and 87 point quadrature in single and double precision."
+2026-12-26T16:47:58.199528Z,furrier-hip,0.3.0,0,0,https://github.com/witchcraft-eda/furrier,"AMD HIP/ROCm GPU wave32/64-LDS FFT, RFFT, 2D/3D, convolution, STFT, Welch, torus, and NUFFT plans"
+2026-12-26T16:48:04.969244Z,crabkit,0.2.5,0,0,https://github.com/crabtalk/crabtalk,"Libraries for CrabTalk services, such as sign-in, Stripe and web crawling, one feature each"
+2026-12-26T16:48:15.013752Z,aperture-store-tantivy,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Ranked text search on Tantivy with an identifier-aware tokenizer
+2026-12-26T16:50:33.058069Z,axil-decide,0.1.0,0,0,https://github.com/FC4b/axildb,Small local models for Axil's judgement calls: a calibrated ONNX pair classifier
+2026-12-26T16:51:14.445785Z,sagui-derive,0.5.0,0,0,https://github.com/Levyks/sagui,Optional Store and Form derives for sagui
+2026-12-26T16:51:17.359628Z,sagui-i18n-macros,0.5.0,0,0,https://github.com/Levyks/sagui,The macro of sagui-i18n
+2026-12-26T16:51:24.333159Z,sagui-canvas,0.5.0,0,0,https://github.com/Levyks/sagui,Browser Canvas 2D renderer backend for sagui
+2026-12-26T16:51:30.198551Z,sagui-icons,0.5.0,0,0,https://github.com/Levyks/sagui,"Lucide icons for sagui, as compact data that is only linked when used"
+2026-12-26T16:51:35.339693Z,sagui-inspect,0.5.0,0,0,https://github.com/Levyks/sagui,Connects a running sagui application to its inspector
+2026-12-26T16:52:16.118808Z,hyperlane-plugin-redirect,24.20.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path URL redirect, canonicalization, and scheme/host/slash normalization middleware for Hyperlane with O(1) XxHash3_64 exact tables, segment-bounded prefix trie, pre-serialized fr…"
+2026-12-26T16:52:36.057563Z,reforge-sqlite-ieee754,0.1.1,0,0,,Inspect SQLite binary64 blobs and compose REAL values from integer mantissas and exponents in no_std Rust.
+2026-12-26T16:52:39.939177Z,feruscad-lang,0.1.0,0,0,https://github.com/praveenperera/feruscad,"The FerusCAD modeling language: checked before it runs, and never compiled"
+2026-12-26T16:54:28.525242Z,sagui-android,0.5.0,0,0,https://github.com/Levyks/sagui,Android host for sagui: draws with the system's Canvas in a View
+2026-12-26T16:54:56.268638Z,landfall-results,1.0.1,0,0,https://github.com/kyroco/landfall,"An internal part of Landfall: the result of each check, kept by the check and exactly what it read."
+2026-12-26T16:55:37.320912Z,rustchem-standardize,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Structure standardization: RDKit MolStandardize's normalizations, charges, fragments and parents"
+2026-12-26T16:56:10.969336Z,gemmstone-lowrank,0.4.0,0,0,https://github.com/witchcraft-eda/gemmstone,"Randomized SVD, Nyström approximation, ACA+, hierarchical matrices (H-LU), and HSS compression"
+2026-12-26T16:56:13.132203Z,gemmstone-tensor,0.4.0,0,0,https://github.com/witchcraft-eda/gemmstone,"Pure-Rust #![forbid(unsafe_code)] tensor decompositions: Tucker/HOSVD, CP-ALS, and Tensor-Train (TT-SVD)"
+2026-12-26T16:56:15.889683Z,gemmstone-hip,0.4.0,0,0,https://github.com/witchcraft-eda/gemmstone,"AMD HIP/ROCm GPU batched dense/taped LU, AMG/SPD solvers, and RDNA 4 FP16/BF16 WMMA 3-precision GMRES-IR"
+2026-12-26T16:56:49.085415Z,rustchem-cartridge,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"What rustchem's PostgreSQL extension computes, without PostgreSQL: stored molecules, fingerprints, GiST signatures and the RDKit-cartridge functions"
+2026-12-26T16:58:18.697403Z,cursive-syntax-view,0.1.0,0,0,https://github.com/mward25/cursive-syntax-view,Displays code with syntax highlighting in cursive (the rust tui library)!
+2026-12-26T16:58:32.93326Z,aperture-store-tsink,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Metric history on tsink
+2026-12-26T16:58:53.575976Z,arp-scan-rs,0.1.0,0,0,https://github.com/rangertaha/arp-scan-rs,"Find hosts on the local network with ARP requests, like arp-scan"
+2026-12-26T17:02:06.782875Z,diavolo-dialogue,0.0.1,0,0,https://github.com/diavolo-org/diavolo,"Data model, YAML format and JSON Schema for diavolo dialogue scripts"
+2026-12-26T17:02:09.771107Z,diavolo,0.0.1,0,0,https://github.com/diavolo-org/diavolo,"Runtime for diavolo dialogue scripts, evaluating their JavaScript with Boa"
+2026-12-26T17:02:11.967317Z,diavolo-player,0.0.1,0,0,https://github.com/diavolo-org/diavolo,"Plays diavolo dialogues in an app or game: sessions, events and views"
+2026-12-26T17:02:14.041079Z,bevy-diavolo,0.0.1,0,0,https://github.com/diavolo-org/diavolo,Bevy plugin for running diavolo dialogues
+2026-12-26T17:02:14.516994Z,diavolo-tester,0.0.1,0,0,https://github.com/diavolo-org/diavolo,Terminal UI for playing and testing diavolo dialogue files
+2026-12-26T17:02:26.274785Z,feruscad-cli,0.1.0,0,0,https://github.com/praveenperera/feruscad,The feruscad command
+2026-12-26T17:02:34.010223Z,rutilium,0.0.0,0,0,https://github.com/rutilium/oxyde,"Rutilium, navigateur web écrit en Rust."
+2026-12-26T17:02:40.527455Z,brookite,0.0.0,0,0,https://github.com/rutilium/oxyde,"Brookite, moteur de style CSS du navigateur Rutilium : syntaxe, sélecteurs, cascade, styles calculés."
+2026-12-26T17:02:46.562243Z,reforge-pchic,0.1.1,0,0,,Estimate piecewise monotone Hermite derivatives with SLATEC endpoint adjustments and extremum control in single or double precision.
+2026-12-26T17:02:49.821573Z,sagenite,0.0.0,0,0,https://github.com/rutilium/oxyde,"Sagenite, pile réseau du navigateur Rutilium : HTTP/1.1 et HTTP/2 sur TLS."
+2026-12-26T17:02:57.337692Z,anatase,0.0.0,0,0,https://github.com/rutilium/oxyde,"Anatase, moteur JavaScript du navigateur Rutilium : analyseur, bytecode à registres, interpréteur, ramasse-miettes."
+2026-12-26T17:04:11.82692Z,purchases-tauri,0.2.6,0,0,https://github.com/org-408/purchases-tauri,RevenueCat for Tauri 2 on iOS and Android: a port of @revenuecat/purchases-capacitor on purchases-hybrid-common
+2026-12-26T17:04:16.519228Z,purchases-tauri-ui,0.2.6,0,0,https://github.com/org-408/purchases-tauri,RevenueCat's paywalls and Customer Center for Tauri 2 on iOS and Android: a port of @revenuecat/purchases-capacitor-ui
+2026-12-26T17:04:30.047949Z,canframe,0.2.0,0,0,https://github.com/Ellops/canframe,"CAN and CAN FD signal codec for no_std: Intel and Motorola bit order, scaling, IEEE 754 signals"
+2026-12-26T17:04:40.673861Z,canframe-cli,0.2.0,0,0,https://github.com/Ellops/canframe,"Reads DBC files: checks them, generates no_std Rust code and decodes candump logs"
+2026-12-26T17:04:48.326969Z,sagui-i18n,0.5.0,0,0,https://github.com/Levyks/sagui,Typed translations for sagui applications
+2026-12-26T17:05:20.782322Z,landfall-work,1.0.1,0,0,https://github.com/kyroco/landfall,"An internal part of Landfall: the work each agent has open, so that it outlives a restart of the server."
+2026-12-26T17:06:24.693888Z,crunch-rs,0.1.0,0,0,https://github.com/rangertaha/crunch-rs,Generate wordlists from character sets and patterns.
+2026-12-26T17:06:47.68497Z,dig-rs,0.1.0,0,0,https://github.com/rangertaha/dig-rs,"DNS lookup tool with dig's command line and output, and a library for building DNS queries."
+2026-12-26T17:07:55.744157Z,kawanan-core,0.1.0,0,0,https://github.com/nizarfadlan/kawanan,"Kawanan core: backtest engine, robustness gate and strategy DSL"
+2026-12-26T17:07:57.846804Z,kawanan-app,0.1.0,0,0,https://github.com/nizarfadlan/kawanan,"Kawanan app layer: market data, news, calendar, pipeline and broker execution"
+2026-12-26T17:07:59.681689Z,kawanan,0.1.0,0,0,https://github.com/nizarfadlan/kawanan,Kawanan: an LLM agent swarm that hunts trading strategies (crypto and IDX)
+2026-12-26T17:08:09.418347Z,krisix,0.1.0,0,0,https://github.com/Latias94/krisix,"Deterministic, #![no_std], #![forbid(unsafe_code)] game AI decision microkernel and Wire v1 contracts"
+2026-12-26T17:08:14.253279Z,dnsrecon-rs,0.1.0,0,0,https://github.com/rangertaha/dnsrecon-rs,"DNS enumeration tool with dnsrecon's options and output: standard records, zone transfers, brute force, reverse sweeps and NSEC zone walking."
+2026-12-26T17:08:14.479275Z,tauri-plugin-firebase-analytics,0.2.3,0,0,https://github.com/org-408/firebase-tauri,Firebase Analytics for Tauri 2 on iOS and Android: a port of @capacitor-firebase/analytics with the same API
+2026-12-26T17:08:19.707656Z,krisix-crowd,0.1.0,0,0,https://github.com/Latias94/krisix,Deterministic #![no_std] high-scale mass-crowd AI extension (10k-50k units) for Krisix
+2026-12-26T17:08:28.931065Z,krisix-htn,0.1.0,0,0,https://github.com/Latias94/krisix,Bounded #![no_std] deterministic total-order HTN planner for Krisix
+2026-12-26T17:08:38.695954Z,krisix-spatial,0.1.0,0,0,https://github.com/Latias94/krisix,"Bounded #![no_std] 2.5D influence grids, sliced reverse-Dijkstra flow fields, tactical graphs, and EQS for Krisix"
+2026-12-26T17:08:46.341454Z,aperture-vcs-git,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). History through the git program
+2026-12-26T17:08:48.03959Z,krisix-cook,0.1.0,0,0,https://github.com/Latias94/krisix,"Offline authoring builders, compiler diagnostics, Wire v1 bundling, and checkpoint diffing for Krisix"
+2026-12-26T17:08:57.652889Z,fping-rs,0.1.1,0,0,https://github.com/rangertaha/fping-rs,Ping many hosts in parallel with ICMP echo or ARP
+2026-12-26T17:09:09.679234Z,agg-path-edit,0.1.0,0,0,https://github.com/larsbrubaker/agg-gui,Contour and Bezier symmetry for AGG GUI and CAD path editors
+2026-12-26T17:09:30.58459Z,hashid-rs,0.1.1,0,0,https://github.com/rangertaha/hashid-rs,Identify the likely type of a hash.
+2026-12-26T17:10:02.708257Z,thaum-materials,0.2.0,0,0,https://github.com/witchcraft-eda/thaum,"Typed temperature- and frequency-dependent foundry conductor, causal dielectric, and semiconductor material laws"
+2026-12-26T17:10:08.646486Z,thaum-expr,0.2.0,0,0,https://github.com/witchcraft-eda/thaum,"Compiled dimensional expressions, symbolic differentiation, Signal Temporal Logic robustness, and Buckingham Pi analysis"
+2026-12-26T17:10:09.45525Z,thaum-geometry,0.2.0,0,0,https://github.com/witchcraft-eda/thaum,"Frame-checked points, rotations and rigid transforms for physical quantities"
+2026-12-26T17:10:10.120806Z,web-locks-api,0.1.0,0,0,,"Native Rust implementation of the Web Locks API for asynchronous, named locks within and across processes"
+2026-12-26T17:11:02.077901Z,hotn,0.1.0,0,0,https://github.com/Jodoktus/hotn,"Hack old things new: a small 3D renderer with the look of old consoles, for Vulkan and browsers"
+2026-12-26T17:12:37.81245Z,reforge-icc-pcs,0.1.1,0,0,,"Encode and decode 16-bit ICC Lab v2, Lab v4 and XYZ triples with Little CMS compatible rounding, without allocation."
+2026-12-26T17:15:04.105806Z,rustchem-compliance,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Regulatory screening: controlled substances, drug and explosives precursors, CWC schedules"
+2026-12-26T17:15:04.550448Z,sagui-native,0.5.0,0,0,https://github.com/Levyks/sagui,"Implementation detail of sagui: the renderers of its `native` feature, chosen by target. Depend on `sagui` instead."
+2026-12-26T17:15:36.131885Z,elysia-ntsync,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std NT synchronization object semantics (Linux ntsync uAPI): mutex, semaphore, events, wait-any and wait-all"
+2026-12-26T17:15:42.29683Z,elysia-nvme-core,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std NVMe protective MBR/GPT parser and Host Memory Buffer (HMB) state machine
+2026-12-26T17:15:49.12838Z,elysia-oci-sandbox,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std Elysia rootless OCI sandbox core (zero-SUID SubIdGrant, pod.sock peer/pidfd auth, 3-tier containment)"
+2026-12-26T17:15:50.933887Z,landfall,1.0.1,0,0,https://github.com/kyroco/landfall,"Lets many AI coding agents land their finished work on one git branch at the same time, and tests it after it lands."
+2026-12-26T17:15:55.866016Z,elysia-open-flags,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std open-file status flag merging and poll readiness helpers
+2026-12-26T17:16:02.712846Z,elysia-perf,0.2.2,0,0,https://github.com/tyler274/Elysia,"Pure-safe AMD Zen 5 PMU/IBS/PQM, Linux perf_event_open ABI, SPSC sample ring, and log2 latency histograms"
+2026-12-26T17:17:54.638376Z,kernoid-core,0.0.0,0,0,https://github.com/kernoid/kernoid,"The core of kernoid's foundation: canonical JSON, hashes, identities of spaces"
+2026-12-26T17:18:02.184359Z,kernoid-runtime,0.0.0,0,0,https://github.com/kernoid/kernoid,"What every program needs to run, each a feature: its command line, settings from TOML and the environment, errors with context, logs, and serving HTTP"
+2026-12-26T17:18:06.154685Z,aktujo-service,0.0.0,0,0,https://github.com/aktujo/aktujo,"The workspace of aktujo – a person's archive on a device: spaces, documents, kinds, reading, search, sync, export – the one layer every interface and app uses"
+2026-12-26T17:18:09.846743Z,aktujo-i18n,0.0.0,0,0,https://github.com/aktujo/aktujo,"The texts of aktujo's web app and terminal interface, one JSON file per language"
+2026-12-26T17:18:13.445011Z,omaflake-client,0.0.0,0,0,https://github.com/omaflake/omaflake,"Talk to omaflake: the client of its service (omaf serve), an interface's session, design tokens and the API's types"
+2026-12-26T17:18:14.164485Z,tauri-plugin-firebase-crashlytics,0.2.3,0,0,https://github.com/org-408/firebase-tauri,Firebase Crashlytics for Tauri 2 on iOS and Android: a port of @capacitor-firebase/crashlytics with the same API
+2026-12-26T17:18:16.314526Z,rustchem-confgen,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Conformer ensembles for rustchem: ring conformations, a torsion library and an ant colony search over the torsions, and strain scores for a geometry that comes from outside"
+2026-12-26T17:19:02.841427Z,aperture-analysis-compiler,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Findings that only a language's own compiler can give
