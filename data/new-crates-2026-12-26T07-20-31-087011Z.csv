@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T06:19:03.52501Z,ferrosky-framering,0.2.32,0,0,https://github.com/acocalypso/ferrosky,Shared-memory ring that hands camera frames from the Ferrosky daemon to plugins
+2026-12-26T06:19:52.195097Z,ferrosky-proto,0.2.32,0,0,https://github.com/acocalypso/ferrosky,Types of the Ferrosky REST and WebSocket API
+2026-12-26T06:20:13.03738Z,ferrosky-plugin-meta,0.2.32,0,0,https://github.com/acocalypso/ferrosky,"Plugin manifest, catalogue and package verification types for Ferrosky"
+2026-12-26T06:21:43.130431Z,ferrosky-plugin,0.2.32,0,0,https://github.com/acocalypso/ferrosky,Write plugins for the Ferrosky astrophotography suite
+2026-12-26T06:22:10.685891Z,ugly-cli,0.1.10,0,0,,Build and test Ugly SDK applications
+2026-12-26T06:23:24.83056Z,axutils-crypto,4.0.0,0,0,https://github.com/crx-96/axutils-rust,"AES encryption, legacy MD5 digest, and CSPRNG utilities for axutils"
+2026-12-26T06:23:43.210787Z,keydo_splash,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Animated start screen for Keydo
+2026-12-26T06:25:28.386634Z,etui-widgets,0.1.0,0,0,https://github.com/scorpionlegend/etui,"Widget tree, layout primitives and built-in controls for ETUI"
+2026-12-26T06:26:26.180759Z,uuaid,0.0.1,0,0,https://github.com/uuaid/uuaid,Parse and validate UUAID identifiers. UUAID is the trust layer for AI agents.
+2026-12-26T06:28:40.275123Z,phronesis-syntax,0.43.0,0,0,https://github.com/awaterma/phronesis,"Tree-sitter syntax facts and regex diff facts for phronesis: structural predicates over Rust, Swift, Python and TypeScript source."
+2026-12-26T06:29:02.716336Z,scopes,0.0.1,0,0,https://github.com/monotelemetry/scopes,Typed scoped values for synchronous and asynchronous Rust.
+2026-12-26T06:29:07.512533Z,phronesis-drift,0.43.0,0,0,https://github.com/awaterma/phronesis,"Drift detection between written guidance (CLAUDE.md, memory, decision records) and phronesis enforcement rules."
+2026-12-26T06:29:32.604099Z,phronesis-graph,0.43.0,0,0,https://github.com/awaterma/phronesis,"Structural code graph for phronesis: extraction, incremental sync, freshness, derived relations and hydration of architectural facts."
+2026-12-26T06:29:46.782312Z,biolabrun,0.1.0,0,0,,Rust SDK for the BioLab.run public API
+2026-12-26T06:29:52.277371Z,pqsel,0.0.0,0,0,,"PQSEL, a post-quantum secure encryption layer (pre-release)."
+2026-12-26T06:29:55.62645Z,phronesis-coverage,0.43.0,0,0,https://github.com/awaterma/phronesis,"Per-test coverage evidence for phronesis: collection, import, region mapping, demand-gated hydration and change-based test selection."
+2026-12-26T06:30:37.929327Z,pqsel-envelope,0.0.0,0,0,,"PQSEL, a post-quantum secure encryption layer (pre-release)."
+2026-12-26T06:32:38.934354Z,tunecraft-core,0.1.0,0,0,https://github.com/ghimiresdp/tunecraft,"Settings model, modules, init-system backends and executor for Tunecraft"
+2026-12-26T06:32:43.976253Z,tunecraft-tui,0.1.0,0,0,https://github.com/ghimiresdp/tunecraft,Terminal UI for Tunecraft
+2026-12-26T06:32:46.808048Z,clione_audio,0.2.0,0,0,https://github.com/kazanefu/clione,Audio handling module for the Clione game engine
+2026-12-26T06:32:48.453149Z,tunecraft,0.1.0,0,0,https://github.com/ghimiresdp/tunecraft,Inspect and tune Linux system settings from one place
+2026-12-26T06:34:08.915714Z,keydo_status_line,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Composable status line for Keydo
+2026-12-26T06:34:10.401047Z,axutils-jwt,4.0.0,0,0,https://github.com/crx-96/axutils-rust,"JWS signing, verification, and bounded decoding utilities for axutils"
+2026-12-26T06:35:06.573692Z,etui-render-software,0.1.0,0,0,https://github.com/scorpionlegend/etui,"CPU software rasterizer for ETUI: rectangles, paths, clips and glyph runs"
+2026-12-26T06:38:26.607785Z,pagedom-cli,0.4.0,0,0,https://github.com/pagedom/pagedom,Command-line interface and flamegraph profiler for the Pagedom HTML+CSS to PDF engine
+2026-12-26T06:40:17.968463Z,etui-webview,0.1.0,0,0,https://github.com/scorpionlegend/etui,Optional platform-backed web content widget for ETUI
+2026-12-26T06:44:34.085546Z,keydo_git,0.1.0,0,0,https://github.com/SilasMarvin/keydo,"Git diffs, blame and change navigation for Keydo"
+2026-12-26T06:44:55.075805Z,axutils-log,4.0.0,0,0,https://github.com/crx-96/axutils-rust,Structured console and rolling-file logging initialization for axutils
+2026-12-26T06:46:21.691073Z,flele,0.0.1,0,0,https://github.com/ekicyou/areka,"Game and mascot audio on XAudio2: BGM, voice, sound effect and ambience buses with loops, fades and ducking"
+2026-12-26T06:48:57.824734Z,agent-trace-lance,0.1.0,0,0,https://github.com/dentiny/agent-trace-lance,Segment ATIF-v1.8 coding-agent trajectories and persist/compact them in Lance datasets
+2026-12-26T06:54:59.306562Z,keydo_theme_picker,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Preview and switch themes in Keydo
+2026-12-26T06:55:26.79797Z,axutils-rt,4.0.0,0,0,https://github.com/crx-96/axutils-rust,"Tokio runtime builders, shutdown signals, timeout helpers, and task groups for axutils"
+2026-12-26T07:02:52.371957Z,brushy-brushy,0.1.0,0,0,https://github.com/rei-kurzweil/mittens,"Lints Meow Meow Script: required type annotations, with a shrink-only list of exempt files"
+2026-12-26T07:03:40.76505Z,ferro-auth-core,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"Core types, error codes, database schema/adapter abstractions, and request context for FerroAuth"
+2026-12-26T07:03:59.198297Z,teamrouter-rs,0.2.0,0,0,https://github.com/tapyard/teamrouter-rs,"TeamRouter, formerly teamclaude-rs. Unofficial Rust port of TeamClaude: a local proxy for Claude Code and Codex that pools your own Claude and ChatGPT accounts and moves on to the next one when a quo…"
+2026-12-26T07:04:12.645028Z,ferro-auth-crypto,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"Pure-Rust authentication cryptography: scrypt, key rotation, signed cookies, cookie caches, and JWS/JWE"
+2026-12-26T07:04:43.933854Z,ferro-auth-utils,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"URL, host/IP/CIDR classification, wildcard matching, redirect-URI validation, and Fetch Metadata helpers for FerroAuth"
+2026-12-26T07:05:23.16774Z,ferro-auth-access,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"Role-based access control (RBAC) statements, roles, and multi-role permission evaluation for FerroAuth"
+2026-12-26T07:05:25.32348Z,keydo_unicode_input,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Type Unicode symbols by abbreviation in Keydo
+2026-12-26T07:06:01.752043Z,axutils-scheduler,4.0.0,0,0,https://github.com/crx-96/axutils-rust,"Once, interval, and cron task scheduler for axutils"
+2026-12-26T07:06:33.26045Z,miltertrum,0.1.0-alpha.1,0,0,https://github.com/photom/miltertrum,An asynchronous Milter protocol server library for Sendmail and Postfix
+2026-12-26T07:06:36.489198Z,ferro-auth-i18n,0.1.0,0,0,https://github.com/signsecure/ferro-auth,RFC 9110 Accept-Language negotiation and 23 built-in localization packs for FerroAuth
+2026-12-26T07:09:30.586681Z,servo-agent-plugin-reviewer,0.15.0,0,0,https://github.com/brandonburrus/servo,Servo agent harness command reviewer built-in plugin
+2026-12-26T07:10:35.585865Z,hyperlane-plugin-geoip,24.13.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path IPv4/IPv6 CIDR GeoIP and ASN policy enforcement and header enrichment middleware for Hyperlane with DIR-16 IPv4 fast root lookup, compressed IPv6 radix intervals, 88-byte L1-…"
+2026-12-26T07:10:36.660361Z,mindcore-nshm,0.0.0,0,0,https://github.com/42ch-dev/mindcore,Placeholder crate for Mindcore Trusted Publishing setup.
+2026-12-26T07:10:38.723377Z,mindcore-cli,0.0.0,0,0,https://github.com/42ch-dev/mindcore,Placeholder crate for Mindcore Trusted Publishing setup.
+2026-12-26T07:13:08.46085Z,ginger-compact,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,Rust bindings for the optional Berkeley C compact device models used by Ginger Spice
+2026-12-26T07:13:09.640843Z,ginger-devices,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,Semiconductor device equations and operating-point data for Ginger Spice
+2026-12-26T07:13:10.243396Z,ginger-lu,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,Sparse and dense linear solvers for modified nodal analysis in Ginger Spice
+2026-12-26T07:13:45.003481Z,tinybvh-rust,0.1.0,0,0,https://github.com/larsbrubaker/tinybvh-rust,"Safe, dependency-free Rust port of TinyBVH for building and querying bounding volume hierarchies in single or double precision"
+2026-12-26T07:14:13.825295Z,ferro-auth-telemetry,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"Sanitized opt-out runtime, framework, database, and CI telemetry detectors for FerroAuth"
+2026-12-26T07:14:44.042798Z,instow,0.0.0-alpha.0,0,0,https://github.com/2cd/instow,install apps + stow (manage symlinks and NTFS junctions)
+2026-12-26T07:15:37.081454Z,reforge-adduser-pool,0.1.0,0,0,,"Preview Debian adduser UID and GID pool files, preserving ID spelling, optional fields and skipped line numbers."
+2026-12-26T07:15:50.239149Z,keydo_vim_movement,0.1.0,0,0,https://github.com/SilasMarvin/keydo,"Vim-style modes, operators and keybindings for Keydo"
+2026-12-26T07:16:10.698128Z,oxicord-model,0.1.0,0,0,https://github.com/scolor-dev/oxicord,"Discord API types for oxicord: REST, Gateway, Voice Gateway, interactions and Webhook Events"
+2026-12-26T07:16:13.56809Z,oxicord-gateway,0.1.0,0,0,https://github.com/scolor-dev/oxicord,"Discord Gateway client for oxicord: zlib-stream/zstd-stream compression, ETF and sharding"
+2026-12-26T07:16:15.075276Z,oxicord-rest,0.1.0,0,0,https://github.com/scolor-dev/oxicord,"Discord REST API client for oxicord: every OpenAPI operation, rate limits and OAuth2"
+2026-12-26T07:16:16.44381Z,oxicord-voice,0.1.0,0,0,https://github.com/scolor-dev/oxicord,"Discord voice connections for oxicord: Voice Gateway, RTP, transport encryption and DAVE E2EE"
+2026-12-26T07:16:17.639393Z,oxicord-webhook-server,0.1.0,0,0,https://github.com/scolor-dev/oxicord,"Receiver for Discord HTTP interactions and Webhook Events: Ed25519 verification, typed bodies and an optional server"
+2026-12-26T07:16:34.776526Z,axutils-redis,4.0.0,0,0,https://github.com/crx-96/axutils-rust,"Orthogonal sync and async Redis standalone, cluster, lock, and invalidation clients for axutils"
+2026-12-26T07:19:45.01362Z,bald-macho-atom-pieces,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
