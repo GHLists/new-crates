@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T09:19:48.279381Z,laravel-rust-tenancy-pro,0.1.0-beta.1,0,0,https://github.com/rahee554/LaravelRustTenancyPro,Isolated database-per-tenant multitenancy for the Laravel Rust framework
+2026-12-26T09:25:14.132078Z,atome-data,0.1.0,0,0,https://github.com/atome-project/atome-nuclear,Pure GPU-ready flat FP64 SoA/CSR domain and NuclearDataBundle structs (zero IO)
+2026-12-26T09:25:56.064085Z,ferro-auth-sso,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"Enterprise SSO plugin for FerroAuth: SAML 2.0 XML-DSig (Exc-C14N, XSW defenses), OIDC SSO, and DNS TXT domain verification"
+2026-12-26T09:26:46.558475Z,syntax-highlight,0.1.0,0,0,https://github.com/spanlane/syntax-highlight,Zero-dependency no_std + alloc syntax highlighter and ANSI SGR parser
+2026-12-26T09:26:50.039461Z,iconcore-types,0.2.0,0,0,https://github.com/spanlane/iconcore,Framework-neutral #![no_std] SVG icon vector IR and zero-parse path command primitives for iconcore.
+2026-12-26T09:26:53.227858Z,storycore-derive,0.1.0,0,0,https://github.com/spanlane/storycore,"Procedural #[derive(StoryControls)], #[derive(StoryChoice)], and #[derive(Substory)] macros for storycore."
+2026-12-26T09:27:16.687926Z,storycore,0.1.0,0,0,https://github.com/spanlane/storycore,"Host-neutral, #![no_std] story metadata, opt-in controls, presets, library-default RSX codegen, URL/CLI query codec, event log, and verification schemas."
+2026-12-26T09:27:23.34548Z,storybooxus-macros,0.1.0,0,0,https://github.com/spanlane/storybooxus,Single-source-of-truth `story_rsx!` procedural macro for storybooxus live rendering and headless RSX codegen.
+2026-12-26T09:30:35.948379Z,axum-cloud-extra-macros,0.1.0,0,0,https://github.com/MXWXZ/axum-cloud-extra,Proc macros for Axum Cloud Extra.
+2026-12-26T09:31:00.093608Z,axum-cloud-extra,0.1.0,0,0,https://github.com/MXWXZ/axum-cloud-extra,Extra tools for Axum Cloud.
+2026-12-26T09:34:31.854175Z,ferro-auth-oauth-provider,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"Full OAuth 2.1 and OIDC Provider plugin for FerroAuth with PKCE, DCR, DPoP, private_key_jwt, pairwise subjects, and logout"
+2026-12-26T09:35:51.373243Z,atome-io,0.1.0,0,0,https://github.com/atome-project/atome-nuclear,"Sole IO boundary for Atome: filesystem, HDF5, JSON manifest, and SHA-256 verification"
+2026-12-26T09:36:42.434359Z,storybooxus,0.1.0,0,0,https://github.com/spanlane/storybooxus,"Dual-host embedded story spec, GPU-safe interactive workbench, library-default RSX codegen, event log, and headless verification shell for Dioxus."
+2026-12-26T09:44:41.487195Z,reforge-adduser-syslog,0.1.0,0,0,,Diagnose missing text in Debian adduser syslog messages by previewing three ASCII fields before logger runs.
+2026-12-26T09:44:50.268595Z,ferro-auth-scim,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"SCIM 2.0 directory provisioning plugin for FerroAuth with RFC 7644 filters, PATCH, org role projection, and SSO sync"
+2026-12-26T09:46:34.390156Z,atome-neutronics,0.1.0,0,0,https://github.com/atome-project/atome-nuclear,"SP3/P1 FVM, Trigonal-Z NEM, eigenvalue, adjoint, and PCQM solvers for Atome"
+2026-12-26T09:52:19.017579Z,format198x-fat12,0.1.0,0,0,https://github.com/format198x/format198x,"FAT12 floppy disk images, as used by MS-DOS, MSX and Atari ST: make one from files, or list and read the files on one, with no dependencies."
+2026-12-26T09:52:36.401354Z,rust_mysql,0.1.0,0,0,https://github.com/myyrakle/mysql-binlog-rs,MySQL replication (binlog) client and CDC engine in pure Rust
+2026-12-26T09:54:03.077077Z,ferro-auth-mcp,0.1.0,0,0,https://github.com/signsecure/ferro-auth,Model Context Protocol (MCP) OAuth 2.1 protected resource metadata and bearer authentication for FerroAuth
+2026-12-26T09:56:56.404853Z,artefact,0.0.1,0,0,,"Props as streamed models: furniture, containers, tools and vehicles, on the MotherBox kernel"
+2026-12-26T09:57:15.771414Z,atome-depletion,0.1.0,0,0,https://github.com/atome-project/atome-nuclear,Substepped CRAM-14/16 depletion engine and burnup coupling for Atome
+2026-12-26T10:01:06.199086Z,elysia-asym-sched,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std firmware-assisted asymmetric scheduler arbitration, misfit, asym_packing, and EAS delta-E"
+2026-12-26T10:01:13.452974Z,elysia-bpf,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std eBPF RFC 9669 ISA, BTF index, tnum/interval verifier, and bounded reference interpreter for Elysia"
+2026-12-26T10:01:19.629373Z,elysia-caps,0.1.0,0,0,https://github.com/tyler274/Elysia,POSIX capability bitmask and enforcement primitives for Elysia
+2026-12-26T10:01:26.107369Z,elysia-clone,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std Linux clone(2) and unshare(2) flag definitions and validation planner
+2026-12-26T10:01:32.178772Z,elysia-copy-range,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std copy_file_range(2) validation, chunking, and partial-progress error policy"
+2026-12-26T10:04:25.427856Z,ferro-auth-cli,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"CLI for FerroAuth: Prisma/Drizzle/Kysely/SeaORM schema generation, SQL migrations, secrets, and admin bootstrap"
+2026-12-26T10:04:51.021936Z,hostic,0.1.0,0,0,https://gitlab.com/jarkkojs/hostic,Manage Backrest instances on Linux hosts over SSH
+2026-12-26T10:05:08.694728Z,codegraph-tree-sitter-zig,1.2.0,0,0,https://github.com/twn39/tree-sitter-zig,"Zig grammar for tree-sitter (ABI 15, Zig 0.15-0.17 support) maintained for codegraph-gen"
+2026-12-26T10:06:27.069819Z,rustchem-core,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Molecule graph, elements and basic properties for rustchem"
+2026-12-26T10:06:34.222218Z,rustchem-model,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Supervised models, validation and applicability domain for chemical data"
+2026-12-26T10:06:54.024875Z,rustchem-io,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,Molecule file formats for rustchem (SMILES first)
+2026-12-26T10:07:02.295977Z,rustchem-opt,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,Hyperparameter search and multi-objective optimization for chemical models
+2026-12-26T10:07:10.932821Z,rustchem-coord,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Coordination chemistry: oxidation states, electron counts, ligand fields, geometry at the metal"
+2026-12-26T10:07:46.55509Z,atome-th,0.1.0,0,0,https://github.com/atome-project/atome-nuclear,"Radial MOX pin TDMA, liquid-sodium channel TH, and Picard AA coupling for Atome"
+2026-12-26T10:09:07.353605Z,sabra-semantic,0.2.0,0,0,https://github.com/saberra-ai/sabra,"Local Quick, Balanced and Accuracy search profiles for Sabra"
+2026-12-26T10:10:41.722199Z,spdx2-model,0.6.0,0,0,https://tangled.org/mantoshikin.bsky.social/spdx2-model,Parsing and data model for SPDX 2.3 documents
+2026-12-26T10:12:23.180348Z,mulciber-particles,0.1.0,0,0,https://github.com/fairhill1/mulciber,"Particles for Mulciber games: bursts and streams of smoke, fire, sparks and drops, and rain and snow round the eye"
+2026-12-26T10:14:07.31033Z,reforge-adduser-routing,0.1.0,0,0,,Predict which console stream and syslog priority Debian adduser selects from its three logging thresholds.
+2026-12-26T10:14:27.648912Z,ferro-auth-server,0.1.0,0,0,https://github.com/signsecure/ferro-auth,Unified Axum HTTP server binary and library wiring FerroAuth core and all 24 plugins onto SQLite
+2026-12-26T10:17:33.874876Z,scia-lspctl,0.2.0,0,0,https://github.com/alfatm/lspctl,The fork of lspctl that scia embeds: a client for Language Server Protocol servers
+2026-12-26T10:18:04.416958Z,chitta,0.0.1,0,0,,"Character-specific game AI: one unique character's mind, abilities, powers, knowledge and answers, as data"
+2026-12-26T10:18:13.365411Z,libpixlstash,0.1.0,0,0,https://github.com/pikselkroken/libpixlstash,"PixlStash's image and ML preprocessing, byte for byte as Pillow and OpenCV do it"
+2026-12-26T10:18:28.284269Z,atome-cuda,0.1.0,0,0,https://github.com/atome-project/atome-nuclear,Isolated CUDA / cudarc Blackwell RTX backend scaffold and NVRTC PTX cache for Atome

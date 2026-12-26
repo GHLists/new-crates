@@ -8,76 +8,58 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 09:18 UTC
+## Latest list — 2026-12-26 10:19 UTC
 
-New crates published between 2026-12-26 08:18 UTC and 2026-12-26 09:18 UTC.
+New crates published between 2026-12-26 09:18 UTC and 2026-12-26 10:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-26T09-18-49-855364Z.csv)
+[Full CSV](data/new-crates-2026-12-26T10-19-10-818092Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-26 08:19:32 | [mago-server](https://crates.io/crates/mago-server) | 1.70.0 | 0 | A transport-agnostic backend for Mago's editor features (completion, hover, dia… |
-| 2026-12-26 08:24:38 | [ferro-auth-plugins-auth](https://crates.io/crates/ferro-auth-plugins-auth) | 0.1.0 | 0 | Authentication plugins for FerroAuth: 2FA/TOTP, JWT/JWKS, bearer, multi-session… |
-| 2026-12-26 08:26:05 | [atoll-attributes](https://crates.io/crates/atoll-attributes) | 0.1.0 | 0 | Proc macro for creating dynamic attribute lists for Dioxus elements |
-| 2026-12-26 08:26:38 | [laravel-jalali](https://crates.io/crates/laravel-jalali) | 0.1.0 | 0 | Jalali (Shamsi, Persian) dates for Laravel Rust: model fields, JSON, forms, val… |
-| 2026-12-26 08:26:51 | [atoll-primitives](https://crates.io/crates/atoll-primitives) | 0.1.0 | 0 | Accessible, unstyled Dioxus primitives: DioxusLabs/components primitives with t… |
-| 2026-12-26 08:27:00 | [atoll-form-derive](https://crates.io/crates/atoll-form-derive) | 0.1.0 | 0 | `#[derive(Form)]` for the Atoll kit: fields, validation and accessible errors f… |
-| 2026-12-26 08:27:22 | [ginger-rf](https://crates.io/crates/ginger-rf) | 0.1.0 | 0 | Periodic steady state, harmonic balance and noise analysis for Ginger Spice |
-| 2026-12-26 08:27:36 | [atoll-motion](https://crates.io/crates/atoll-motion) | 0.1.0 | 0 | Motion helpers for the Atoll kit: spring presets, reduced-motion handling and p… |
-| 2026-12-26 08:27:54 | [dex-inspector](https://crates.io/crates/dex-inspector) | 0.1.0 | 0 | Read-only Linux network inspection library and CLI |
-| 2026-12-26 08:28:23 | [ukku-runtime](https://crates.io/crates/ukku-runtime) | 0.2.0 | 0 | ukku Runtime SDK for server applications |
-| 2026-12-26 08:28:25 | [ukku-control](https://crates.io/crates/ukku-control) | 0.2.0 | 0 | ukku Control SDK for server applications |
-| 2026-12-26 08:28:35 | [atoll-ui](https://crates.io/crates/atoll-ui) | 0.1.0 | 0 | Atoll: accessible, animated shadcn-style components for Dioxus apps on the web,… |
-| 2026-12-26 08:34:59 | [ferro-auth-plugins-org](https://crates.io/crates/ferro-auth-plugins-org) | 0.1.0 | 0 | Multi-tenant organization, team, invitation, dynamic RBAC, admin, and custom-se… |
-| 2026-12-26 08:36:32 | [komagif](https://crates.io/crates/komagif) | 0.1.0 | 0 | A zero-dependency GIF encoder and decoder for Rust and WebAssembly. |
-| 2026-12-26 08:36:51 | [ginger-program](https://crates.io/crates/ginger-program) | 0.1.0 | 0 | SPICE control scripts, parameter sweeps and Monte Carlo analysis for Ginger Spi… |
-| 2026-12-26 08:37:37 | [ginger-verify](https://crates.io/crates/ginger-verify) | 0.1.0 | 0 | Compare Ginger Spice simulations with an external ngspice installation |
-| 2026-12-26 08:38:19 | [ginger-spice](https://crates.io/crates/ginger-spice) | 0.1.0 | 0 | Pure-Rust SPICE, RF (PSS/HB), and mixed-signal Verilog-A circuit simulator libr… |
-| 2026-12-26 08:38:56 | [atoll-cli](https://crates.io/crates/atoll-cli) | 0.1.0 | 0 | The atoll command: create an Atoll app, copy components into it, update them, a… |
-| 2026-12-26 08:40:32 | [kawim](https://crates.io/crates/kawim) | 0.3.0 | 0 | Behavioral contract diffing for closed-source binaries |
-| 2026-12-26 08:44:53 | [underkill](https://crates.io/crates/underkill) | 0.1.0 | 0 | A minimal agent harness in Rust with a 129-line core you can modify and benchma… |
-| 2026-12-26 08:46:06 | [ferro-auth-plugins-web](https://crates.io/crates/ferro-auth-plugins-web) | 0.1.0 | 0 | Web, OAuth, Web3, and security plugins for FerroAuth: anonymous, captcha, devic… |
-| 2026-12-26 08:49:13 | [ginger-spice-cli](https://crates.io/crates/ginger-spice-cli) | 0.1.0 | 0 | Command-line interface for the Ginger Spice circuit simulator |
-| 2026-12-26 08:49:32 | [pi_file_block_device](https://crates.io/crates/pi_file_block_device) | 0.1.1 | 0 | Async file-backed block-device backend |
-| 2026-12-26 08:50:19 | [keres-memlock](https://crates.io/crates/keres-memlock) | 0.9.1 | 0 | Minimal page locking and core-dump exclusion for Keres master keys. |
-| 2026-12-26 08:51:15 | [pi_superblock](https://crates.io/crates/pi_superblock) | 0.1.2 | 0 | Durable superblock metadata and transaction state |
-| 2026-12-26 08:52:42 | [agentmailer-cli](https://crates.io/crates/agentmailer-cli) | 0.1.0 | 0 | Official command-line interface for AgentMailer |
-| 2026-12-26 08:54:14 | [ferro-auth-api-key](https://crates.io/crates/ferro-auth-api-key) | 0.1.0 | 0 | API key authentication plugin for FerroAuth with SHA-256 hashing, rate limits,… |
-| 2026-12-26 08:58:19 | [lakegate](https://crates.io/crates/lakegate) | 0.0.1 | 0 | Early development. Tells whether an Apache Iceberg REST catalog can commit seve… |
-| 2026-12-26 08:59:42 | [rightkit-a11y-win](https://crates.io/crates/rightkit-a11y-win) | 0.1.0 | 0 | UI Automation provider for self-painted Win32 windows: publish an element tree… |
-| 2026-12-26 09:00:14 | [hyperlane-plugin-bot-guard](https://crates.io/crates/hyperlane-plugin-bot-guard) | 24.14.0 | 0 | Zero-allocation hot-path enterprise bot and scraper mitigation middleware for H… |
-| 2026-12-26 09:01:10 | [bench-harness](https://crates.io/crates/bench-harness) | 0.2.1 | 0 | Instruction-count bench harness for Rust, on Gungraun. A run fails when it meas… |
-| 2026-12-26 09:01:12 | [cargo-bench-harness](https://crates.io/crates/cargo-bench-harness) | 0.2.1 | 0 | Benchmarks your change against any commit on the same CPUs and gives a verdict… |
-| 2026-12-26 09:01:55 | [mystia](https://crates.io/crates/mystia) | 0.0.0 | 0 | Name reserved for a planned Open Gensokyo Network project. |
-| 2026-12-26 09:02:20 | [daun-macros](https://crates.io/crates/daun-macros) | 0.5.0 | 0 | Derive macros for daun: Rust types and functions to DaUN schema assertions |
-| 2026-12-26 09:03:55 | [solid-mpsc](https://crates.io/crates/solid-mpsc) | 1.3.0 | 0 | Bounded multi-producer single-consumer mailbox: single-use opening, closing lin… |
-| 2026-12-26 09:03:55 | [solid-spsc](https://crates.io/crates/solid-spsc) | 1.3.0 | 0 | Bounded SPSC lane with a linearized seal and a wake-up gateway (G3-b1); experim… |
-| 2026-12-26 09:03:56 | [solid-wal](https://crates.io/crates/solid-wal) | 1.3.0 | 0 | Segmented write-ahead log with CRC32-framed records, crash-safe segment creatio… |
-| 2026-12-26 09:03:59 | [solid-snapshot](https://crates.io/crates/solid-snapshot) | 1.3.0 | 0 | Atomic CRC32-checked shard snapshots: publication (temporary file, sync, rename… |
-| 2026-12-26 09:04:12 | [ferro-auth-passkey](https://crates.io/crates/ferro-auth-passkey) | 0.1.0 | 0 | Pure-Rust WebAuthn Passkey plugin for FerroAuth supporting CBOR/COSE registrati… |
-| 2026-12-26 09:04:31 | [everygenai_studio](https://crates.io/crates/everygenai_studio) | 0.1.0 | 0 | Capability registry, aspect-ratio normalizer, and backoff helpers for multi-mod… |
-| 2026-12-26 09:04:37 | [forgegfx_safezone](https://crates.io/crates/forgegfx_safezone) | 0.1.0 | 0 | Safe-zone bounding validation and WCAG contrast helpers for 16:9 Roblox thumbna… |
-| 2026-12-26 09:04:43 | [forgegui_presets](https://crates.io/crates/forgegui_presets) | 0.1.0 | 0 | Genre visual style tokens and multi-resolution typography scaling for 1920x1080… |
-| 2026-12-26 09:06:01 | [trames-tcpip-wire](https://crates.io/crates/trames-tcpip-wire) | 0.1.0 | 0 | Borrowed packet views, emitters and checksums for Ethernet, IP and transport pr… |
-| 2026-12-26 09:06:02 | [trames-tcpip-core](https://crates.io/crates/trames-tcpip-core) | 0.1.0 | 0 | Caller-driven TCP, UDP, ICMP and raw IP sockets for no_std networking |
-| 2026-12-26 09:08:48 | [rings-identity](https://crates.io/crates/rings-identity) | 1.0.1 | 0 | DID ring arithmetic, post-quantum hybrid delegation, domain-separated signing,… |
-| 2026-12-26 09:09:17 | [daun-lsp](https://crates.io/crates/daun-lsp) | 0.1.0 | 0 | Language server for DaUN (.daun) files |
-| 2026-12-26 09:09:22 | [rings-storage](https://crates.io/crates/rings-storage) | 1.0.1 | 0 | Authoritative and disposable key-value storage backends (file, memory, IndexedD… |
-| 2026-12-26 09:09:33 | [rings-sphinx](https://crates.io/crates/rings-sphinx) | 1.0.1 | 0 | Hybrid post-quantum KEM-Sphinx onion cells, loop shapes, signatures, and AEZ ca… |
-| 2026-12-26 09:11:00 | [rings-chunk](https://crates.io/crates/rings-chunk) | 1.0.1 | 0 | Whole-message chunk framing and bounded out-of-order reassembly for Rings |
-| 2026-12-26 09:13:04 | [certal](https://crates.io/crates/certal) | 0.0.1 | 0 | Online enterprise CA platform for service, device, and user intermediate CAs |
-| 2026-12-26 09:13:10 | [vaulton](https://crates.io/crates/vaulton) | 0.0.1 | 0 | Isolated HSM-backed signing and key custody center for code, artifacts, and doc… |
-| 2026-12-26 09:13:17 | [keylet](https://crates.io/crates/keylet) | 0.0.1 | 0 | Endpoint certificate enrollment and silent renewal agent |
-| 2026-12-26 09:14:16 | [atome-kernel](https://crates.io/crates/atome-kernel) | 0.1.0 | 0 | Creusot-verified pure discrete and algebraic kernels for Atome (C1-C47) |
-| 2026-12-26 09:14:19 | [atome-viz](https://crates.io/crates/atome-viz) | 0.1.0 | 0 | Hybrid 2D Plotters, VTU/PVD 3D ParaView export, and CSV telemetry for Atome |
-| 2026-12-26 09:14:25 | [atome-uq](https://crates.io/crates/atome-uq) | 0.1.0 | 0 | Ensemble engine for Atome: seeded sampling (C19), correlated covariance factors… |
-| 2026-12-26 09:14:30 | [atome-mesh](https://crates.io/crates/atome-mesh) | 0.1.0 | 0 | Unified RZ, Hex2D, and HexZ mesh topology and thermal expansion for Atome |
-| 2026-12-26 09:14:37 | [warpin-harness-core](https://crates.io/crates/warpin-harness-core) | 0.1.0 | 0 | Core traits, tool registry, resource envelopes, read window budgets, and scope… |
-| 2026-12-26 09:14:48 | [atome-nuclear-kernel](https://crates.io/crates/atome-nuclear-kernel) | 0.1.0 | 0 | Creusot-verified pure nuclear physics and solver control kernels for Atome |
-| 2026-12-26 09:15:03 | [ferro-auth-stripe](https://crates.io/crates/ferro-auth-stripe) | 0.1.0 | 0 | Stripe billing and subscription plugin for FerroAuth with seat-based org billin… |
-| 2026-12-26 09:15:17 | [warpin-harness-policy](https://crates.io/crates/warpin-harness-policy) | 0.1.0 | 0 | Deterministic permission evaluation, URL exfiltration guard, and physical budge… |
-| 2026-12-26 09:15:31 | [warpin-content-extract](https://crates.io/crates/warpin-content-extract) | 0.1.0 | 0 | Pure-Rust media sniffing and windowed content extractors (text, image, spreadsh… |
-| 2026-12-26 09:15:51 | [warpin-web-fetch](https://crates.io/crates/warpin-web-fetch) | 0.1.0 | 0 | Pluggable web search providers, connection-layer SSRF guard, HTML-to-Markdown e… |
+| 2026-12-26 09:19:48 | [laravel-rust-tenancy-pro](https://crates.io/crates/laravel-rust-tenancy-pro) | 0.1.0-beta.1 | 0 | Isolated database-per-tenant multitenancy for the Laravel Rust framework |
+| 2026-12-26 09:25:14 | [atome-data](https://crates.io/crates/atome-data) | 0.1.0 | 0 | Pure GPU-ready flat FP64 SoA/CSR domain and NuclearDataBundle structs (zero IO) |
+| 2026-12-26 09:25:56 | [ferro-auth-sso](https://crates.io/crates/ferro-auth-sso) | 0.1.0 | 0 | Enterprise SSO plugin for FerroAuth: SAML 2.0 XML-DSig (Exc-C14N, XSW defenses)… |
+| 2026-12-26 09:26:46 | [syntax-highlight](https://crates.io/crates/syntax-highlight) | 0.1.0 | 0 | Zero-dependency no_std + alloc syntax highlighter and ANSI SGR parser |
+| 2026-12-26 09:26:50 | [iconcore-types](https://crates.io/crates/iconcore-types) | 0.2.0 | 0 | Framework-neutral #![no_std] SVG icon vector IR and zero-parse path command pri… |
+| 2026-12-26 09:26:53 | [storycore-derive](https://crates.io/crates/storycore-derive) | 0.1.0 | 0 | Procedural #[derive(StoryControls)], #[derive(StoryChoice)], and #[derive(Subst… |
+| 2026-12-26 09:27:16 | [storycore](https://crates.io/crates/storycore) | 0.1.0 | 0 | Host-neutral, #![no_std] story metadata, opt-in controls, presets, library-defa… |
+| 2026-12-26 09:27:23 | [storybooxus-macros](https://crates.io/crates/storybooxus-macros) | 0.1.0 | 0 | Single-source-of-truth `story_rsx!` procedural macro for storybooxus live rende… |
+| 2026-12-26 09:30:35 | [axum-cloud-extra-macros](https://crates.io/crates/axum-cloud-extra-macros) | 0.1.0 | 0 | Proc macros for Axum Cloud Extra. |
+| 2026-12-26 09:31:00 | [axum-cloud-extra](https://crates.io/crates/axum-cloud-extra) | 0.1.0 | 0 | Extra tools for Axum Cloud. |
+| 2026-12-26 09:34:31 | [ferro-auth-oauth-provider](https://crates.io/crates/ferro-auth-oauth-provider) | 0.1.0 | 0 | Full OAuth 2.1 and OIDC Provider plugin for FerroAuth with PKCE, DCR, DPoP, pri… |
+| 2026-12-26 09:35:51 | [atome-io](https://crates.io/crates/atome-io) | 0.1.0 | 0 | Sole IO boundary for Atome: filesystem, HDF5, JSON manifest, and SHA-256 verifi… |
+| 2026-12-26 09:36:42 | [storybooxus](https://crates.io/crates/storybooxus) | 0.1.0 | 0 | Dual-host embedded story spec, GPU-safe interactive workbench, library-default… |
+| 2026-12-26 09:44:41 | [reforge-adduser-syslog](https://crates.io/crates/reforge-adduser-syslog) | 0.1.0 | 0 | Diagnose missing text in Debian adduser syslog messages by previewing three ASC… |
+| 2026-12-26 09:44:50 | [ferro-auth-scim](https://crates.io/crates/ferro-auth-scim) | 0.1.0 | 0 | SCIM 2.0 directory provisioning plugin for FerroAuth with RFC 7644 filters, PAT… |
+| 2026-12-26 09:46:34 | [atome-neutronics](https://crates.io/crates/atome-neutronics) | 0.1.0 | 0 | SP3/P1 FVM, Trigonal-Z NEM, eigenvalue, adjoint, and PCQM solvers for Atome |
+| 2026-12-26 09:52:19 | [format198x-fat12](https://crates.io/crates/format198x-fat12) | 0.1.0 | 0 | FAT12 floppy disk images, as used by MS-DOS, MSX and Atari ST: make one from fi… |
+| 2026-12-26 09:52:36 | [rust_mysql](https://crates.io/crates/rust_mysql) | 0.1.0 | 0 | MySQL replication (binlog) client and CDC engine in pure Rust |
+| 2026-12-26 09:54:03 | [ferro-auth-mcp](https://crates.io/crates/ferro-auth-mcp) | 0.1.0 | 0 | Model Context Protocol (MCP) OAuth 2.1 protected resource metadata and bearer a… |
+| 2026-12-26 09:56:56 | [artefact](https://crates.io/crates/artefact) | 0.0.1 | 0 | Props as streamed models: furniture, containers, tools and vehicles, on the Mot… |
+| 2026-12-26 09:57:15 | [atome-depletion](https://crates.io/crates/atome-depletion) | 0.1.0 | 0 | Substepped CRAM-14/16 depletion engine and burnup coupling for Atome |
+| 2026-12-26 10:01:06 | [elysia-asym-sched](https://crates.io/crates/elysia-asym-sched) | 0.1.0 | 0 | Pure-safe no_std firmware-assisted asymmetric scheduler arbitration, misfit, as… |
+| 2026-12-26 10:01:13 | [elysia-bpf](https://crates.io/crates/elysia-bpf) | 0.1.0 | 0 | Pure-safe no_std eBPF RFC 9669 ISA, BTF index, tnum/interval verifier, and boun… |
+| 2026-12-26 10:01:19 | [elysia-caps](https://crates.io/crates/elysia-caps) | 0.1.0 | 0 | POSIX capability bitmask and enforcement primitives for Elysia |
+| 2026-12-26 10:01:26 | [elysia-clone](https://crates.io/crates/elysia-clone) | 0.1.0 | 0 | Pure-safe no_std Linux clone(2) and unshare(2) flag definitions and validation… |
+| 2026-12-26 10:01:32 | [elysia-copy-range](https://crates.io/crates/elysia-copy-range) | 0.1.0 | 0 | Pure-safe no_std copy_file_range(2) validation, chunking, and partial-progress… |
+| 2026-12-26 10:04:25 | [ferro-auth-cli](https://crates.io/crates/ferro-auth-cli) | 0.1.0 | 0 | CLI for FerroAuth: Prisma/Drizzle/Kysely/SeaORM schema generation, SQL migratio… |
+| 2026-12-26 10:04:51 | [hostic](https://crates.io/crates/hostic) | 0.1.0 | 0 | Manage Backrest instances on Linux hosts over SSH |
+| 2026-12-26 10:05:08 | [codegraph-tree-sitter-zig](https://crates.io/crates/codegraph-tree-sitter-zig) | 1.2.0 | 0 | Zig grammar for tree-sitter (ABI 15, Zig 0.15-0.17 support) maintained for code… |
+| 2026-12-26 10:06:27 | [rustchem-core](https://crates.io/crates/rustchem-core) | 0.4.0 | 0 | Molecule graph, elements and basic properties for rustchem |
+| 2026-12-26 10:06:34 | [rustchem-model](https://crates.io/crates/rustchem-model) | 0.4.0 | 0 | Supervised models, validation and applicability domain for chemical data |
+| 2026-12-26 10:06:54 | [rustchem-io](https://crates.io/crates/rustchem-io) | 0.4.0 | 0 | Molecule file formats for rustchem (SMILES first) |
+| 2026-12-26 10:07:02 | [rustchem-opt](https://crates.io/crates/rustchem-opt) | 0.4.0 | 0 | Hyperparameter search and multi-objective optimization for chemical models |
+| 2026-12-26 10:07:10 | [rustchem-coord](https://crates.io/crates/rustchem-coord) | 0.4.0 | 0 | Coordination chemistry: oxidation states, electron counts, ligand fields, geome… |
+| 2026-12-26 10:07:46 | [atome-th](https://crates.io/crates/atome-th) | 0.1.0 | 0 | Radial MOX pin TDMA, liquid-sodium channel TH, and Picard AA coupling for Atome |
+| 2026-12-26 10:09:07 | [sabra-semantic](https://crates.io/crates/sabra-semantic) | 0.2.0 | 0 | Local Quick, Balanced and Accuracy search profiles for Sabra |
+| 2026-12-26 10:10:41 | [spdx2-model](https://crates.io/crates/spdx2-model) | 0.6.0 | 0 | Parsing and data model for SPDX 2.3 documents |
+| 2026-12-26 10:12:23 | [mulciber-particles](https://crates.io/crates/mulciber-particles) | 0.1.0 | 0 | Particles for Mulciber games: bursts and streams of smoke, fire, sparks and dro… |
+| 2026-12-26 10:14:07 | [reforge-adduser-routing](https://crates.io/crates/reforge-adduser-routing) | 0.1.0 | 0 | Predict which console stream and syslog priority Debian adduser selects from it… |
+| 2026-12-26 10:14:27 | [ferro-auth-server](https://crates.io/crates/ferro-auth-server) | 0.1.0 | 0 | Unified Axum HTTP server binary and library wiring FerroAuth core and all 24 pl… |
+| 2026-12-26 10:17:33 | [scia-lspctl](https://crates.io/crates/scia-lspctl) | 0.2.0 | 0 | The fork of lspctl that scia embeds: a client for Language Server Protocol serv… |
+| 2026-12-26 10:18:04 | [chitta](https://crates.io/crates/chitta) | 0.0.1 | 0 | Character-specific game AI: one unique character's mind, abilities, powers, kno… |
+| 2026-12-26 10:18:13 | [libpixlstash](https://crates.io/crates/libpixlstash) | 0.1.0 | 0 | PixlStash's image and ML preprocessing, byte for byte as Pillow and OpenCV do it |
+| 2026-12-26 10:18:28 | [atome-cuda](https://crates.io/crates/atome-cuda) | 0.1.0 | 0 | Isolated CUDA / cudarc Blackwell RTX backend scaffold and NVRTC PTX cache for A… |
 
 ## Data source
 
