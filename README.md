@@ -8,77 +8,106 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 13:20 UTC
+## Latest list — 2026-12-26 14:18 UTC
 
-New crates published between 2026-12-26 12:22 UTC and 2026-12-26 13:20 UTC.
+New crates published between 2026-12-26 13:20 UTC and 2026-12-26 14:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-26T13-20-27-06255Z.csv)
+[Full CSV](data/new-crates-2026-12-26T14-18-38-685248Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-26 12:23:58 | [filter_design](https://crates.io/crates/filter_design) | 0.2.0 | 0 | Digital IIR (SOS, filtfilt) and real passive LC filter design, 3-way loudspeake… |
-| 2026-12-26 12:25:31 | [rustchem-depict](https://crates.io/crates/rustchem-depict) | 0.4.0 | 0 | 2D coordinates and publication-quality SVG drawings of molecules |
-| 2026-12-26 12:25:34 | [rdf-n3-codec](https://crates.io/crates/rdf-n3-codec) | 0.0.1 | 0 | Async streaming Notation3 (N3) codec |
-| 2026-12-26 12:25:47 | [just-texture-packer](https://crates.io/crates/just-texture-packer) | 0.1.0 | 0 | Pack a folder of images into an optimized texture atlas plus engine manifests (… |
-| 2026-12-26 12:26:16 | [metastrudel-core](https://crates.io/crates/metastrudel-core) | 0.2.1 | 0 | Kernel types, codecs, store traits and the single commit driver. No I/O, no clo… |
-| 2026-12-26 12:26:19 | [metastrudel-id](https://crates.io/crates/metastrudel-id) | 0.2.1 | 0 | Monotonic ULID id generator and system clock. |
-| 2026-12-26 12:26:22 | [metastrudel-types](https://crates.io/crates/metastrudel-types) | 0.2.1 | 0 | The FastChecker (checker `fast`): signature views, derived typing, the typing r… |
-| 2026-12-26 12:26:24 | [metastrudel-store-mem](https://crates.io/crates/metastrudel-store-mem) | 0.2.1 | 0 | In-memory Metastrudel store. |
-| 2026-12-26 12:26:28 | [metastrudel-store-redb](https://crates.io/crates/metastrudel-store-redb) | 0.2.1 | 0 | Durable Metastrudel store on redb. |
-| 2026-12-26 12:26:41 | [rustchem-fp](https://crates.io/crates/rustchem-fp) | 0.4.0 | 0 | Molecular fingerprints for rustchem, bit-compatible with RDKit |
-| 2026-12-26 12:26:49 | [cpclib-locomotive](https://crates.io/crates/cpclib-locomotive) | 0.12.0 | 0 | Command line tool for Locomotive BASIC manipulation |
-| 2026-12-26 12:28:50 | [plucky](https://crates.io/crates/plucky) | 0.1.0 | 0 | Pick strings out of what the terminal has already shown, from the keyboard |
-| 2026-12-26 12:31:39 | [metastrudel-store-sqlite](https://crates.io/crates/metastrudel-store-sqlite) | 0.2.1 | 0 | Durable Metastrudel store on SQLite. |
-| 2026-12-26 12:32:24 | [arabic-match](https://crates.io/crates/arabic-match) | 0.7.1 | 0 | Arabic text normalization and fuzzy matching: spelling variants, typos, wrong k… |
-| 2026-12-26 12:36:48 | [cpclib-catart](https://crates.io/crates/cpclib-catart) | 0.12.0 | 0 | Catart-related functionality for Amstrad CPC demos |
-| 2026-12-26 12:41:45 | [rust-qt](https://crates.io/crates/rust-qt) | 0.0.1 | 0 | Rust bindings for Qt 6 Widgets - a Q-first, slot-friendly minimal binding |
-| 2026-12-26 12:42:04 | [metastrudel-query](https://crates.io/crates/metastrudel-query) | 0.2.1 | 0 | Metastrudel query engine: safety check, planner and executor (design D5-D7 of a… |
-| 2026-12-26 12:44:40 | [reforge-adduser-id-choice](https://crates.io/crates/reforge-adduser-id-choice) | 0.1.0 | 0 | Replay Debian adduser single ID selection from a pool suggestion, reserved IDs… |
-| 2026-12-26 12:44:59 | [litert-android](https://crates.io/crates/litert-android) | 0.1.0 | 0 | Safe Rust bindings for the LiteRT runtime on Android |
-| 2026-12-26 12:45:05 | [rustchem-gnn-data](https://crates.io/crates/rustchem-gnn-data) | 0.4.0 | 0 | Trained graph neural networks for rustchem-gnn: aqueous solubility, logD and th… |
-| 2026-12-26 12:45:38 | [anarchitects-governance-cli](https://crates.io/crates/anarchitects-governance-cli) | 0.0.1 | 0 | Standalone agov command-line host for Governance Core |
-| 2026-12-26 12:45:43 | [msgpack-inspector](https://crates.io/crates/msgpack-inspector) | 0.1.0 | 0 | Parse and dump MessagePack messages as Elixir or JSON with timestamp and decima… |
-| 2026-12-26 12:46:26 | [idiomatic-sh-ryo-bash](https://crates.io/crates/idiomatic-sh-ryo-bash) | 0.0.0 | 0 | Bootstrap placeholder for idiomatic-sh-ryo-bash (OIDC trusted publishing setup) |
-| 2026-12-26 12:46:28 | [idiomatic-sh-ryo-elixir](https://crates.io/crates/idiomatic-sh-ryo-elixir) | 0.0.0 | 0 | Bootstrap placeholder for idiomatic-sh-ryo-elixir (OIDC trusted publishing setu… |
-| 2026-12-26 12:46:31 | [idiomatic-sh-ryo-haskell](https://crates.io/crates/idiomatic-sh-ryo-haskell) | 0.0.0 | 0 | Bootstrap placeholder for idiomatic-sh-ryo-haskell (OIDC trusted publishing set… |
-| 2026-12-26 12:46:33 | [idiomatic-sh-ryo-sql](https://crates.io/crates/idiomatic-sh-ryo-sql) | 0.0.0 | 0 | Bootstrap placeholder for idiomatic-sh-ryo-sql (OIDC trusted publishing setup) |
-| 2026-12-26 12:46:35 | [idiomatic-sh-ryo-yaml](https://crates.io/crates/idiomatic-sh-ryo-yaml) | 0.0.0 | 0 | Bootstrap placeholder for idiomatic-sh-ryo-yaml (OIDC trusted publishing setup) |
-| 2026-12-26 12:46:49 | [cpclib-asmfmt](https://crates.io/crates/cpclib-asmfmt) | 0.12.0 | 0 | Assembly source code formatter for basm Z80 assembly |
-| 2026-12-26 12:46:56 | [karyo](https://crates.io/crates/karyo) | 0.1.0 | 0 | The kernel of an agent: one step in, a list of wants out. No clock, no thread,… |
-| 2026-12-26 12:47:15 | [hyperlane-plugin-chaos](https://crates.io/crates/hyperlane-plugin-chaos) | 24.16.0 | 0 | Zero-allocation hot-path resilience and chaos engineering fault injection engin… |
-| 2026-12-26 12:47:16 | [hashcheck](https://crates.io/crates/hashcheck) | 0.1.0 | 0 | Verify a file against a hash copied from a web page: hashcheck <FILE> <HASH> |
-| 2026-12-26 12:47:39 | [talechime-ort](https://crates.io/crates/talechime-ort) | 0.1.0 | 0 | Shared ONNX Runtime environment for TaleChime model sessions |
-| 2026-12-26 12:47:53 | [streamlog-core](https://crates.io/crates/streamlog-core) | 1.0.0-beta.11 | 0 | The core language of StreamLog: syntax trees, values, canonical order and unifi… |
-| 2026-12-26 12:47:56 | [streamlog-memory](https://crates.io/crates/streamlog-memory) | 1.0.0-beta.11 | 0 | The memory limit of a StreamLog process, and how many threads it can run (insid… |
-| 2026-12-26 12:47:59 | [streamlog-signal](https://crates.io/crates/streamlog-signal) | 1.0.0-beta.11 | 0 | The request to end a StreamLog process, and the end of a blocked call (inside o… |
-| 2026-12-26 12:48:05 | [streamlog-syntax](https://crates.io/crates/streamlog-syntax) | 1.0.0-beta.11 | 0 | The parsers and printers of StreamLog, and its standard library (inside of stre… |
-| 2026-12-26 12:48:08 | [streamlog-check](https://crates.io/crates/streamlog-check) | 1.0.0-beta.11 | 0 | The type, mode and linearity checker of StreamLog (inside of streamlog-host) |
-| 2026-12-26 12:48:16 | [rustchem-groups](https://crates.io/crates/rustchem-groups) | 0.4.0 | 0 | Names for the functional groups, ring systems and biomolecules in a structure,… |
-| 2026-12-26 12:50:56 | [elysia-fs-anon](https://crates.io/crates/elysia-fs-anon) | 0.1.0 | 0 | Pure-safe no_std memfd sealing/seek and eventfd counter/semaphore state machines |
-| 2026-12-26 12:51:00 | [elysia-fs-bcachefs](https://crates.io/crates/elysia-fs-bcachefs) | 0.1.0 | 0 | Clean-room pure-safe no_std read/write bcachefs filesystem implementation |
-| 2026-12-26 12:51:06 | [elysia-fs-ceph](https://crates.io/crates/elysia-fs-ceph) | 0.1.0 | 0 | Pure-safe no_std CephFS/RADOS client and MON/OSD/MDS server daemons for Elysia |
-| 2026-12-26 12:51:10 | [elysia-fs-exfat](https://crates.io/crates/elysia-fs-exfat) | 0.1.0 | 0 | Pure-safe no_std RW exFAT filesystem implementation for Elysia |
-| 2026-12-26 12:51:15 | [elysia-fs-f2fs](https://crates.io/crates/elysia-fs-f2fs) | 0.1.0 | 0 | Clean-room pure-safe no_std RW F2FS filesystem with dual superblocks, ping-pong… |
-| 2026-12-26 12:52:26 | [metastrudel-reason-datalog](https://crates.io/crates/metastrudel-reason-datalog) | 0.2.1 | 0 | The semi-naive, stratified Datalog reasoner of add-reasoning (design D6). Depen… |
-| 2026-12-26 12:55:18 | [gpak](https://crates.io/crates/gpak) | 0.1.8 | 0 | Gempub army knife |
-| 2026-12-26 12:56:49 | [cpclib-basmdoc](https://crates.io/crates/cpclib-basmdoc) | 0.12.0 | 0 | Amstrad CPC crossdev toolchain |
-| 2026-12-26 12:59:19 | [streamlog-harness](https://crates.io/crates/streamlog-harness) | 1.0.0-beta.11 | 0 | Scripts and test cases shared by the machines of StreamLog (inside of streamlog… |
-| 2026-12-26 13:02:33 | [super-ics](https://crates.io/crates/super-ics) | 0.1.0 | 0 | A list of events to the text of an iCalendar (.ics) file. No dependencies, no s… |
-| 2026-12-26 13:02:55 | [metastrudel-lean-sys](https://crates.io/crates/metastrudel-lean-sys) | 0.2.1 | 0 | Links the Lean codec (lean/, `lake build metastrudel_lean`) and the Lean runtim… |
-| 2026-12-26 13:06:49 | [cpclib-catalog](https://crates.io/crates/cpclib-catalog) | 0.12.0 | 0 | Amsdos catalog manipulation tool |
-| 2026-12-26 13:08:22 | [metastrudel-codec](https://crates.io/crates/metastrudel-codec) | 0.2.1 | 0 | The query codec over the Lean exports: the wire format, LeanCodec: Codec, and l… |
-| 2026-12-26 13:09:34 | [streamlog-delta](https://crates.io/crates/streamlog-delta) | 1.0.0-beta.11 | 0 | The bulk engine of StreamLog: Datalog queries in batches on a device (inside of… |
-| 2026-12-26 13:10:29 | [rustgeek-http-client](https://crates.io/crates/rustgeek-http-client) | 1.2.3 | 0 | Outbound HTTP client for the RustGeek framework |
-| 2026-12-26 13:10:31 | [vorca](https://crates.io/crates/vorca) | 0.0.1 | 0 | Verifier-driven Orchestrator for Recursive Coding Agents |
-| 2026-12-26 13:12:31 | [pakt-scheduler](https://crates.io/crates/pakt-scheduler) | 0.0.0-preview.3 | 0 | Bounded ordered parallel scheduling primitives shared by Pakt |
-| 2026-12-26 13:13:11 | [ukiwa](https://crates.io/crates/ukiwa) | 0.0.0 | 0 | Userspace and Kernel in WASM |
-| 2026-12-26 13:13:32 | [orionml](https://crates.io/crates/orionml) | 0.1.0 | 0 | A simple, efficient, and tightly integrated markup language |
-| 2026-12-26 13:14:39 | [reforge-adduser-home-mode](https://crates.io/crates/reforge-adduser-home-mode) | 0.1.0 | 0 | Preview Debian adduser home directory permission modes from octal configuration… |
-| 2026-12-26 13:16:50 | [reyin-paths](https://crates.io/crates/reyin-paths) | 0.1.0-alpha.4 | 0 | The one rule that names Reyin's data folder, for the command line, the service… |
-| 2026-12-26 13:16:50 | [cpclib-emucontrol](https://crates.io/crates/cpclib-emucontrol) | 0.12.0 | 0 | Control of Amstrad CPC emulators, from a command line or a CSL script |
-| 2026-12-26 13:17:00 | [calivene](https://crates.io/crates/calivene) | 1.0.0 | 0 | Calivene generates Dart and Flutter bindings for Rust APIs |
-| 2026-12-26 13:18:46 | [metastrudel-dsl-elpi](https://crates.io/crates/metastrudel-dsl-elpi) | 0.2.1 | 0 | The Metastrudel DSL front end: ElpiFrontend: Frontend, where compile is the Lea… |
-| 2026-12-26 13:19:53 | [streamlog-pim](https://crates.io/crates/streamlog-pim) | 1.0.0-beta.11 | 0 | The parallel runtime of StreamLog (inside of streamlog-host) |
+| 2026-12-26 13:20:33 | [rainremote](https://crates.io/crates/rainremote) | 0.1.0 | 0 | Embeddable, transport-independent remote desktop host and client with adaptive… |
+| 2026-12-26 13:21:04 | [majestix-display](https://crates.io/crates/majestix-display) | 0.1.0 | 0 | What a monitor, its OS and compositor say about HDR and colour: EDID, DXGI, Dis… |
+| 2026-12-26 13:21:04 | [majestix-dxgi](https://crates.io/crates/majestix-dxgi) | 0.1.0 | 0 | DXGI for graphics backends: adapters, the video memory budget, flip-model swap… |
+| 2026-12-26 13:21:07 | [majestix-hlsl](https://crates.io/crates/majestix-hlsl) | 0.1.0 | 0 | SPIR-V to DXIL and DXBC for Direct3D backends: SPIRV-Cross with DXC or Windows'… |
+| 2026-12-26 13:21:11 | [majestix-dx11](https://crates.io/crates/majestix-dx11) | 0.1.0 | 0 | A safe Direct3D 11 call layer from feature level 11_0 up, with the majestix han… |
+| 2026-12-26 13:21:12 | [majestix-dx12](https://crates.io/crates/majestix-dx12) | 0.1.0 | 0 | A safe Direct3D 12 call layer from feature level 11_0 up, with the majestix han… |
+| 2026-12-26 13:22:27 | [orionml-cli](https://crates.io/crates/orionml-cli) | 0.1.1 | 0 | Command-line tool for OrionML, a simple, efficient, and tightly integrated mark… |
+| 2026-12-26 13:22:40 | [equrv](https://crates.io/crates/equrv) | 0.3.2 | 0 | A 10-band PipeWire equalizer with a terminal UI |
+| 2026-12-26 13:24:01 | [binaryen-next](https://crates.io/crates/binaryen-next) | 0.1.1 | 0 | Safe wrapper over Binaryen, the WebAssembly compiler and optimizer library: bui… |
+| 2026-12-26 13:24:21 | [ppef](https://crates.io/crates/ppef) | 3.0.0 | 0 | Claim-driven, deterministic evaluation framework for experiments |
+| 2026-12-26 13:26:49 | [cpclib-asmoptim](https://crates.io/crates/cpclib-asmoptim) | 0.12.0 | 0 | Z80 peephole optimization pattern engine (mdlz80optimizer-compatible rule forma… |
+| 2026-12-26 13:28:06 | [streamlog-devices](https://crates.io/crates/streamlog-devices) | 1.0.0-beta.11 | 0 | The GPU devices of StreamLog: Metal, OpenCL and CUDA, without an SDK (inside of… |
+| 2026-12-26 13:29:10 | [metastrudel-frontends](https://crates.io/crates/metastrudel-frontends) | 0.2.1 | 0 | The SPARQL and Cypher front-ends of add-query-frontends (design D2): marshallin… |
+| 2026-12-26 13:35:57 | [wiper](https://crates.io/crates/wiper) | 0.1.0 | 0 | Delete your own Mattermost posts and Telegram messages |
+| 2026-12-26 13:36:49 | [cpclib-basmopt](https://crates.io/crates/cpclib-basmopt) | 0.12.0 | 0 | Z80 peephole optimization advisor/fixer for basm sources (cpclib-asmoptim's eng… |
+| 2026-12-26 13:38:23 | [streamlog-host](https://crates.io/crates/streamlog-host) | 1.0.0-beta.11 | 0 | Run programs in StreamLog, a concurrent logic language in the tradition of KL1,… |
+| 2026-12-26 13:39:33 | [metastrudel-reason-elpi](https://crates.io/crates/metastrudel-reason-elpi) | 0.2.1 | 0 | The lean-elpi reasoner of add-reasoning (design D7, D8): solves run in-process… |
+| 2026-12-26 13:40:52 | [boatramp-sdk-macros](https://crates.io/crates/boatramp-sdk-macros) | 0.79.0 | 0 | Procedural macros for boatramp-sdk, the boatramp handler-authoring SDK. Use boa… |
+| 2026-12-26 13:40:54 | [boatramp-sdk](https://crates.io/crates/boatramp-sdk) | 0.79.0 | 0 | The boatramp handler-authoring SDK: ergonomic Rust bindings for every native bo… |
+| 2026-12-26 13:40:57 | [boatramp-sdk-build](https://crates.io/crates/boatramp-sdk-build) | 0.79.0 | 0 | build.rs codegen for the boatramp handler SDK: Connect service traits + serve m… |
+| 2026-12-26 13:43:33 | [elysia-fs-nfs](https://crates.io/crates/elysia-fs-nfs) | 0.1.0 | 0 | Pure-safe no_std NFSv3/v4.x client and server, Kerberos/RPCSEC_GSS verifier, an… |
+| 2026-12-26 13:43:39 | [elysia-fs-ntfs](https://crates.io/crates/elysia-fs-ntfs) | 0.1.0 | 0 | Pure-safe no_std RW NTFS (ntfs3-compatible) filesystem implementation for Elysia |
+| 2026-12-26 13:43:44 | [elysia-fs-xfs](https://crates.io/crates/elysia-fs-xfs) | 0.1.0 | 0 | Pure-safe no_std-compatible RW XFS v5 filesystem with CRC32C, AG allocators, B+… |
+| 2026-12-26 13:43:50 | [elysia-ftmr](https://crates.io/crates/elysia-ftmr) | 0.2.2 | 0 | Pure-safe no_std redundancy voters for Elysia: exact 2oo3/2oo2, mid-value selec… |
+| 2026-12-26 13:43:55 | [elysia-futex](https://crates.io/crates/elysia-futex) | 0.1.0 | 0 | Pure-safe no_std Linux futex and futex2 opcode decoding, flag validation, and d… |
+| 2026-12-26 13:45:28 | [eleganceui-macros](https://crates.io/crates/eleganceui-macros) | 0.1.0 | 0 | The elg! DSL and #[component] for the eleganceui crate |
+| 2026-12-26 13:45:29 | [elg-core](https://crates.io/crates/elg-core) | 0.1.0 | 0 | Errors, logging and UI task scheduling for Elegance |
+| 2026-12-26 13:45:31 | [elg-geometry](https://crates.io/crates/elg-geometry) | 0.1.0 | 0 | Points, rectangles, transforms and paths for Elegance |
+| 2026-12-26 13:45:31 | [elg-net](https://crates.io/crates/elg-net) | 0.1.0 | 0 | HTTP fetching and caching for Elegance |
+| 2026-12-26 13:45:32 | [elg-reactive](https://crates.io/crates/elg-reactive) | 0.1.0 | 0 | Reactive state, bindings, computed values and effects for Elegance |
+| 2026-12-26 13:46:07 | [pare-image](https://crates.io/crates/pare-image) | 0.1.1 | 0 | Measure how compressing input images changes an object detector's results, and… |
+| 2026-12-26 13:46:50 | [cpclib-bndbuild-ratatui](https://crates.io/crates/cpclib-bndbuild-ratatui) | 0.12.0 | 0 | Terminal interface of bndbuild |
+| 2026-12-26 13:47:17 | [soulshale-wasm-gen](https://crates.io/crates/soulshale-wasm-gen) | 0.1.5 | 0 | Generates the WIT, the host glue and the guest adapter of the Soulshale WebAsse… |
+| 2026-12-26 13:47:20 | [soulshale-wasm-guest](https://crates.io/crates/soulshale-wasm-guest) | 0.1.5 | 0 | Runs a native Soulshale plugin (Rust SDK or soulshale.h) as a WebAssembly compo… |
+| 2026-12-26 13:48:09 | [format198x-atari-st-degas](https://crates.io/crates/format198x-atari-st-degas) | 0.1.0 | 0 | Atari ST DEGAS and DEGAS Elite pictures (.pi1 to .pi3, .pc1 to .pc3) — dependen… |
+| 2026-12-26 13:48:12 | [format198x-atari-st-neochrome](https://crates.io/crates/format198x-atari-st-neochrome) | 0.1.0 | 0 | Atari ST NEOchrome pictures (.neo) — dependency-free, no_std, panic-free readin… |
+| 2026-12-26 13:48:38 | [streamlog-psi](https://crates.io/crates/streamlog-psi) | 1.0.0-beta.11 | 0 | The sequential reference machine of StreamLog, with its validator (inside of th… |
+| 2026-12-26 13:49:57 | [metastrudel-tx](https://crates.io/crates/metastrudel-tx) | 0.2.1 | 0 | The composed Checker of add-certified-checking (design D5): the tx guard, the F… |
+| 2026-12-26 13:50:29 | [elg-animation](https://crates.io/crates/elg-animation) | 0.1.0 | 0 | Frame timing, easing curves and spring animations for Elegance |
+| 2026-12-26 13:50:46 | [clione_pxphysics](https://crates.io/crates/clione_pxphysics) | 0.3.0 | 0 | Falling-sand pixel physics for the Clione game engine |
+| 2026-12-26 13:51:03 | [laravel-sql-loader](https://crates.io/crates/laravel-sql-loader) | 0.1.0 | 0 | Load files into Oracle with SQL*Loader from Laravel for Rust |
+| 2026-12-26 13:52:52 | [shortify](https://crates.io/crates/shortify) | 0.1.0 | 0 | Asynchronous Shortify v1 server SDK |
+| 2026-12-26 13:54:55 | [zvidlib-alac-encoder](https://crates.io/crates/zvidlib-alac-encoder) | 0.5.1024 | 0 | Pure-Rust Apple Lossless (ALAC) encoder for zvidlib |
+| 2026-12-26 13:56:01 | [synop-dtype](https://crates.io/crates/synop-dtype) | 0.1.0 | 0 | SynOP v1.3 #![no_std] zero-dependency storage formats, pure-integer SoftFloat,… |
+| 2026-12-26 13:56:10 | [sc-script](https://crates.io/crates/sc-script) | 0.8.0 | 0 | Endpoint declarations for application Monty and Python scripts. |
+| 2026-12-26 13:56:28 | [synop-opschema](https://crates.io/crates/synop-opschema) | 0.1.0 | 0 | SynOP v1.3 L0 operator schema, 64B OpDescriptor, symbolic shape inference, and… |
+| 2026-12-26 13:56:48 | [cotl-core](https://crates.io/crates/cotl-core) | 0.1.0-alpha.50 | 0 | The language cotl for a host: reads a file, checks it, lists what it may do, an… |
+| 2026-12-26 13:56:50 | [cpclib-project](https://crates.io/crates/cpclib-project) | 0.12.0 | 0 | What a source file belongs to: project discovery, configuration, entry resoluti… |
+| 2026-12-26 13:56:51 | [cotl-lsp](https://crates.io/crates/cotl-lsp) | 0.1.0-alpha.50 | 0 | The language server of the language cotl: diagnostics, fixes, semantic tokens,… |
+| 2026-12-26 13:56:51 | [cotl-std](https://crates.io/crates/cotl-std) | 0.1.0-alpha.50 | 0 | The standard packs of the language cotl for a host: the clock, the environment… |
+| 2026-12-26 13:56:54 | [cotl-run](https://crates.io/crates/cotl-run) | 0.1.0-alpha.50 | 0 | The hosts `cotl run`, for scripts, and `cotl serve`, for rules, of the language… |
+| 2026-12-26 13:56:56 | [cotl](https://crates.io/crates/cotl) | 0.1.0-alpha.50 | 0 | The tool of the language cotl: see what a script may do before it runs, check i… |
+| 2026-12-26 13:56:57 | [synop-hal](https://crates.io/crates/synop-hal) | 0.1.0 | 0 | SynOP v1.3 L0 Hardware Abstraction Layer — zero-external-dep PAL dynamic loader… |
+| 2026-12-26 13:57:15 | [silka-paint](https://crates.io/crates/silka-paint) | 0.1.0 | 0 | UI draw-command vocabulary: quads, corners, shadows, glyphs and clips — no GPU… |
+| 2026-12-26 13:57:26 | [silka-text](https://crates.io/crates/silka-text) | 0.1.0 | 0 | Text shaping, glyph atlas, measurement and editing model, wrapping cosmic-text |
+| 2026-12-26 13:57:29 | [silka-theme](https://crates.io/crates/silka-theme) | 0.1.0 | 0 | Semantic design tokens with first-party Cupertino and Tailwind/shadcn presets |
+| 2026-12-26 13:57:32 | [synop-compute](https://crates.io/crates/synop-compute) | 0.1.0 | 0 | SynOP v1.3 L1 compute engine — caching block allocator, DenseTensor, and fused… |
+| 2026-12-26 13:57:37 | [silka-core](https://crates.io/crates/silka-core) | 0.1.0 | 0 | Signals, view-diff, arena render tree, box constraints, springs, input and acce… |
+| 2026-12-26 13:57:41 | [silka-renderer](https://crates.io/crates/silka-renderer) | 0.1.0 | 0 | wgpu backend with a UI-specific SDF shader implementing the silka-paint vocabul… |
+| 2026-12-26 13:58:03 | [synop-tensor](https://crates.io/crates/synop-tensor) | 0.1.0 | 0 | SynOP Layer 2: Standalone Matrix, Einsum, ScaledBlas/GroupedMM, Exact/Iterative… |
+| 2026-12-26 13:58:58 | [ream-core](https://crates.io/crates/ream-core) | 0.2.0 | 0 | DOCX to PDF engine: ZIP/XML parsing, line layout, TrueType subsetting, PDF 1.7… |
+| 2026-12-26 13:58:58 | [streamlog](https://crates.io/crates/streamlog) | 1.0.0-beta.11 | 0 | The command line of StreamLog, a concurrent logic language in the tradition of… |
+| 2026-12-26 13:59:23 | [cpal_duplex](https://crates.io/crates/cpal_duplex) | 0.1.0 | 0 | Low-latency microphone-to-output streams on cpal that do not crackle, on Androi… |
+| 2026-12-26 14:00:03 | [ream-cli](https://crates.io/crates/ream-cli) | 0.2.0 | 0 | Command line front end for the Ream engine: DOCX in, PDF out |
+| 2026-12-26 14:00:20 | [metastrudel-engine](https://crates.io/crates/metastrudel-engine) | 0.2.1 | 0 | RoutedReasoner (add-reasoning design D5): routes each SCC of a rule base, solve… |
+| 2026-12-26 14:01:51 | [lumeter](https://crates.io/crates/lumeter) | 0.1.0 | 0 | Native, read-only monitor for coding agents on macOS |
+| 2026-12-26 14:03:20 | [meow-code-core](https://crates.io/crates/meow-code-core) | 0.1.0 | 0 | Pure data model for the meow editor: Buffer, Position, Mode, EditorCommand, Lan… |
+| 2026-12-26 14:03:53 | [socket-core](https://crates.io/crates/socket-core) | 0.1.0 | 0 | Core traits and types for socket-rs |
+| 2026-12-26 14:04:06 | [socket-macro](https://crates.io/crates/socket-macro) | 0.1.0 | 0 | Procedural macros for socket-rs |
+| 2026-12-26 14:04:18 | [meow-code-lsp](https://crates.io/crates/meow-code-lsp) | 0.1.0 | 0 | Pure-Rust 12-language LSP client for meow over stdio: LspManager, LspClient, tr… |
+| 2026-12-26 14:04:23 | [socket-rs](https://crates.io/crates/socket-rs) | 0.1.0 | 0 | a Websocket library for Rust |
+| 2026-12-26 14:04:37 | [meow-code-luna](https://crates.io/crates/meow-code-luna) | 0.1.0 | 0 | Provider-agnostic BYOK AI agent for meow: LLM providers (OpenAI-compatible / NV… |
+| 2026-12-26 14:06:23 | [rustchem-nmr-data](https://crates.io/crates/rustchem-nmr-data) | 0.4.0 | 0 | 13C, 1H, 19F and 31P shift tables for rustchem-nmr, learnt from nmrshiftdb2 (da… |
+| 2026-12-26 14:06:30 | [rustchem-react](https://crates.io/crates/rustchem-react) | 0.4.0 | 0 | Reaction SMARTS: running reactions, enumerating libraries, breaking molecules o… |
+| 2026-12-26 14:06:30 | [silka-dist](https://crates.io/crates/silka-dist) | 0.1.0 | 0 | Release distribution: update feeds, staged installs, and crash report files |
+| 2026-12-26 14:06:35 | [rustchem-rgroup](https://crates.io/crates/rustchem-rgroup) | 0.4.0 | 0 | Cores and side chains: ReplaceCore, ReplaceSidechains, molzip and R-group decom… |
+| 2026-12-26 14:06:40 | [rustchem-shape](https://crates.io/crates/rustchem-shape) | 0.4.0 | 0 | Comparing molecules by their shape in 3D: USR, USRCAT and Gaussian shape overlay |
+| 2026-12-26 14:06:45 | [rustchem-stereo](https://crates.io/crates/rustchem-stereo) | 0.4.0 | 0 | Enumerating the stereoisomers a molecule leaves open |
+| 2026-12-26 14:06:50 | [cpclib-dap](https://crates.io/crates/cpclib-dap) | 0.12.0 | 0 | Debug Adapter Protocol adapter for Amstrad CPC assembly: source-level debugging… |
+| 2026-12-26 14:06:51 | [rustchem-cluster](https://crates.io/crates/rustchem-cluster) | 0.4.0 | 0 | Picking a diverse subset and clustering a set of molecules |
+| 2026-12-26 14:08:22 | [pixel_surface](https://crates.io/crates/pixel_surface) | 0.9.0 | 0 | Present CPU rendered pixels to a window with as few copies as the platform allo… |
+| 2026-12-26 14:08:27 | [meow-code-engine](https://crates.io/crates/meow-code-engine) | 0.1.0 | 0 | Vim engine + workspace + Luna engine adapter for meow. Imports meow-core only. |
+| 2026-12-26 14:10:26 | [chronogit-core](https://crates.io/crates/chronogit-core) | 0.11.0 | 0 | Bounded Git history, diff, search and worktree access for Rust applications |
+| 2026-12-26 14:10:41 | [metastrudel-cli](https://crates.io/crates/metastrudel-cli) | 0.2.1 | 0 | The `metastrudel` command line: `metastrudel query --lang sparql\|cypher` runs a… |
+| 2026-12-26 14:11:25 | [synop-io](https://crates.io/crates/synop-io) | 0.1.0 | 0 | SynOP v1.3 native zero-dependency Safetensors v1 and GGUF v3 checkpoint/weight… |
+| 2026-12-26 14:11:45 | [noglobe-client](https://crates.io/crates/noglobe-client) | 0.4.0 | 0 | Client for the management API of noglobe, a self-hosted object store |
+| 2026-12-26 14:13:59 | [mira-core](https://crates.io/crates/mira-core) | 0.1.0 | 0 | Read-only Markdown repositories, source snapshots, search and optional change d… |
+| 2026-12-26 14:14:11 | [y901-backend-wayland](https://crates.io/crates/y901-backend-wayland) | 0.16.0 | 0 | Experimental native Wayland backend for Y901. |
+| 2026-12-26 14:16:50 | [cpclib-lsp](https://crates.io/crates/cpclib-lsp) | 0.12.0 | 0 | Language Server Protocol implementation for Amstrad CPC development with basm a… |
+| 2026-12-26 14:17:39 | [silka-platform](https://crates.io/crates/silka-platform) | 0.1.0 | 0 | winit shell, native OS integration and the official platform escape hatch |
+| 2026-12-26 14:18:09 | [ocha](https://crates.io/crates/ocha) | 0.0.0 | 0 | Async / Await Runtime For Rust |
+| 2026-12-26 14:18:12 | [ame](https://crates.io/crates/ame) | 0.0.0 | 0 | A zero-dependency SMP async OS in Rust running standard WASI 0.3 / Component Mo… |
 
 ## Data source
 

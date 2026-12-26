@@ -1,0 +1,93 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T13:20:33.910809Z,rainremote,0.1.0,0,0,https://github.com/lib-x/rainremote,"Embeddable, transport-independent remote desktop host and client with adaptive streaming"
+2026-12-26T13:21:04.32109Z,majestix-display,0.1.0,0,0,https://github.com/zinedinp/majestix,"What a monitor, its OS and compositor say about HDR and colour: EDID, DXGI, DisplayConfig, Wayland"
+2026-12-26T13:21:04.851422Z,majestix-dxgi,0.1.0,0,0,https://github.com/zinedinp/majestix,"DXGI for graphics backends: adapters, the video memory budget, flip-model swap chains with HDR10 and HDR10+"
+2026-12-26T13:21:07.872828Z,majestix-hlsl,0.1.0,0,0,https://github.com/zinedinp/majestix,"SPIR-V to DXIL and DXBC for Direct3D backends: SPIRV-Cross with DXC or Windows' compiler, at build or run time, and what a shader binds"
+2026-12-26T13:21:11.965725Z,majestix-dx11,0.1.0,0,0,https://github.com/zinedinp/majestix,"A safe Direct3D 11 call layer from feature level 11_0 up, with the majestix handle and frame rules"
+2026-12-26T13:21:12.776904Z,majestix-dx12,0.1.0,0,0,https://github.com/zinedinp/majestix,"A safe Direct3D 12 call layer from feature level 11_0 up, with the majestix handle and frame rules"
+2026-12-26T13:22:27.641655Z,orionml-cli,0.1.1,0,0,https://github.com/UntilMarsAgain/orionml,"Command-line tool for OrionML, a simple, efficient, and tightly integrated markup language"
+2026-12-26T13:22:40.906775Z,equrv,0.3.2,0,0,https://github.com/axshx/equrv,A 10-band PipeWire equalizer with a terminal UI
+2026-12-26T13:24:01.950099Z,binaryen-next,0.1.1,0,0,https://github.com/play-horizon/binaryen-next,"Safe wrapper over Binaryen, the WebAssembly compiler and optimizer library: build, validate, optimize and write modules with Wasm GC and exception handling"
+2026-12-26T13:24:21.622015Z,ppef,3.0.0,0,0,https://github.com/Mearman/PPEF,"Claim-driven, deterministic evaluation framework for experiments"
+2026-12-26T13:26:49.343456Z,cpclib-asmoptim,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Z80 peephole optimization pattern engine (mdlz80optimizer-compatible rule format)
+2026-12-26T13:28:06.3472Z,streamlog-devices,1.0.0-beta.11,0,0,https://github.com/bojingler/StreamLog,"The GPU devices of StreamLog: Metal, OpenCL and CUDA, without an SDK (inside of streamlog-host)"
+2026-12-26T13:29:10.800337Z,metastrudel-frontends,0.2.1,0,0,https://github.com/Volland/metastrudel,"The SPARQL and Cypher front-ends of add-query-frontends (design D2): marshalling over the Lean exports, name tables from a view, unstored runs and row assembly. Translation lives in Lean."
+2026-12-26T13:35:57.350932Z,wiper,0.1.0,0,0,https://gitlab.com/jarkkojs/wiper,Delete your own Mattermost posts and Telegram messages
+2026-12-26T13:36:49.112055Z,cpclib-basmopt,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Z80 peephole optimization advisor/fixer for basm sources (cpclib-asmoptim's engine as a CLI tool)
+2026-12-26T13:38:23.867358Z,streamlog-host,1.0.0-beta.11,0,0,https://github.com/bojingler/StreamLog,"Run programs in StreamLog, a concurrent logic language in the tradition of KL1, from a host in Rust"
+2026-12-26T13:39:33.524851Z,metastrudel-reason-elpi,0.2.1,0,0,https://github.com/Volland/metastrudel,"The lean-elpi reasoner of add-reasoning (design D7, D8): solves run in-process on Lean workers through Elpi.Host. Depends on metastrudel-core, metastrudel-codec and metastrudel-lean-sys only."
+2026-12-26T13:40:52.373623Z,boatramp-sdk-macros,0.79.0,0,0,https://github.com/BoatRamp/BoatRamp,"Procedural macros for boatramp-sdk, the boatramp handler-authoring SDK. Use boatramp-sdk, which re-exports them."
+2026-12-26T13:40:54.800009Z,boatramp-sdk,0.79.0,0,0,https://github.com/BoatRamp/BoatRamp,The boatramp handler-authoring SDK: ergonomic Rust bindings for every native boatramp:handlers capability (wasm32-wasip2 components).
+2026-12-26T13:40:57.372671Z,boatramp-sdk-build,0.79.0,0,0,https://github.com/BoatRamp/BoatRamp,build.rs codegen for the boatramp handler SDK: Connect service traits + serve macros (and clients) from your .proto files
+2026-12-26T13:43:33.255144Z,elysia-fs-nfs,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std NFSv3/v4.x client and server, Kerberos/RPCSEC_GSS verifier, and elysia-zfs export interop"
+2026-12-26T13:43:39.037935Z,elysia-fs-ntfs,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std RW NTFS (ntfs3-compatible) filesystem implementation for Elysia
+2026-12-26T13:43:44.314706Z,elysia-fs-xfs,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std-compatible RW XFS v5 filesystem with CRC32C, AG allocators, B+tree extents, journal framing, and xfstests-compatible oracle"
+2026-12-26T13:43:50.450202Z,elysia-ftmr,0.2.2,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std redundancy voters for Elysia: exact 2oo3/2oo2, mid-value select, monotone quorum degradation and OM(1)/SM(1) agreement"
+2026-12-26T13:43:55.617527Z,elysia-futex,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std Linux futex and futex2 opcode decoding, flag validation, and deadline classification"
+2026-12-26T13:45:28.536174Z,eleganceui-macros,0.1.0,0,0,https://github.com/EleganceUI/elegance,The elg! DSL and #[component] for the eleganceui crate
+2026-12-26T13:45:29.257754Z,elg-core,0.1.0,0,0,https://github.com/EleganceUI/elegance,"Errors, logging and UI task scheduling for Elegance"
+2026-12-26T13:45:31.207919Z,elg-geometry,0.1.0,0,0,https://github.com/EleganceUI/elegance,"Points, rectangles, transforms and paths for Elegance"
+2026-12-26T13:45:31.690342Z,elg-net,0.1.0,0,0,https://github.com/EleganceUI/elegance,HTTP fetching and caching for Elegance
+2026-12-26T13:45:32.3701Z,elg-reactive,0.1.0,0,0,https://github.com/EleganceUI/elegance,"Reactive state, bindings, computed values and effects for Elegance"
+2026-12-26T13:46:07.633256Z,pare-image,0.1.1,0,0,https://github.com/kreasol/pare,"Measure how compressing input images changes an object detector's results, and find the cheapest setting"
+2026-12-26T13:46:50.162371Z,cpclib-bndbuild-ratatui,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Terminal interface of bndbuild
+2026-12-26T13:47:17.21146Z,soulshale-wasm-gen,0.1.5,0,0,https://github.com/hthoene/soulshale-wasm,"Generates the WIT, the host glue and the guest adapter of the Soulshale WebAssembly plugin layer from the plugin ABI's definition."
+2026-12-26T13:47:20.375927Z,soulshale-wasm-guest,0.1.5,0,0,https://github.com/hthoene/soulshale-wasm,Runs a native Soulshale plugin (Rust SDK or soulshale.h) as a WebAssembly component: emulates the native C tables over the WIT imports.
+2026-12-26T13:48:09.096326Z,format198x-atari-st-degas,0.1.0,0,0,https://github.com/format198x/format198x,"Atari ST DEGAS and DEGAS Elite pictures (.pi1 to .pi3, .pc1 to .pc3) — dependency-free, no_std, panic-free reading, with colour cycling."
+2026-12-26T13:48:12.275931Z,format198x-atari-st-neochrome,0.1.0,0,0,https://github.com/format198x/format198x,"Atari ST NEOchrome pictures (.neo) — dependency-free, no_std, panic-free reading, with colour cycling."
+2026-12-26T13:48:38.214814Z,streamlog-psi,1.0.0-beta.11,0,0,https://github.com/bojingler/StreamLog,"The sequential reference machine of StreamLog, with its validator (inside of the command line streamlog)"
+2026-12-26T13:49:57.038146Z,metastrudel-tx,0.2.1,0,0,https://github.com/Volland/metastrudel,"The composed Checker of add-certified-checking (design D5): the tx guard, the FastChecker and the ElpiChecker in order, the Ledger of Verdicts and the offline checker. Mirrors lean/Metastrudel/Check/…"
+2026-12-26T13:50:29.836906Z,elg-animation,0.1.0,0,0,https://github.com/EleganceUI/elegance,"Frame timing, easing curves and spring animations for Elegance"
+2026-12-26T13:50:46.554028Z,clione_pxphysics,0.3.0,0,0,https://github.com/kazanefu/clione,Falling-sand pixel physics for the Clione game engine
+2026-12-26T13:51:03.645757Z,laravel-sql-loader,0.1.0,0,0,https://github.com/yajra/laravel-sql-loader-rust,Load files into Oracle with SQL*Loader from Laravel for Rust
+2026-12-26T13:52:52.298926Z,shortify,0.1.0,0,0,https://github.com/shortify/shortify-sdk,Asynchronous Shortify v1 server SDK
+2026-12-26T13:54:55.957415Z,zvidlib-alac-encoder,0.5.1024,0,0,https://github.com/lsegal/zvidlib,Pure-Rust Apple Lossless (ALAC) encoder for zvidlib
+2026-12-26T13:56:01.70266Z,synop-dtype,0.1.0,0,0,https://github.com/synop-rs/SynOP,"SynOP v1.3 #![no_std] zero-dependency storage formats, pure-integer SoftFloat, FP8, BitPacked1, and block quantization codecs"
+2026-12-26T13:56:10.529992Z,sc-script,0.8.0,0,0,https://github.com/randlee/sc-runtime,Endpoint declarations for application Monty and Python scripts.
+2026-12-26T13:56:28.614616Z,synop-opschema,0.1.0,0,0,https://github.com/synop-rs/SynOP,"SynOP v1.3 L0 operator schema, 64B OpDescriptor, symbolic shape inference, and 14 domain op specs (no_std, zero external deps)"
+2026-12-26T13:56:48.347583Z,cotl-core,0.1.0-alpha.50,0,0,https://github.com/nowa/cotl,"The language cotl for a host: reads a file, checks it, lists what it may do, and runs it step by step, with each action handed to your code. No dependencies, no unsafe."
+2026-12-26T13:56:50.196616Z,cpclib-project,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,"What a source file belongs to: project discovery, configuration, entry resolution and source maps, shared by the LSP and the debug adapter"
+2026-12-26T13:56:51.194569Z,cotl-lsp,0.1.0-alpha.50,0,0,https://github.com/nowa/cotl,"The language server of the language cotl: diagnostics, fixes, semantic tokens, hover and completion."
+2026-12-26T13:56:51.625175Z,cotl-std,0.1.0-alpha.50,0,0,https://github.com/nowa/cotl,"The standard packs of the language cotl for a host: the clock, the environment and files, as declarations and as facts."
+2026-12-26T13:56:54.125126Z,cotl-run,0.1.0-alpha.50,0,0,https://github.com/nowa/cotl,"The hosts `cotl run`, for scripts, and `cotl serve`, for rules, of the language cotl."
+2026-12-26T13:56:56.750497Z,cotl,0.1.0-alpha.50,0,0,https://github.com/nowa/cotl,"The tool of the language cotl: see what a script may do before it runs, check it, try it, and run it."
+2026-12-26T13:56:57.158717Z,synop-hal,0.1.0,0,0,https://github.com/synop-rs/SynOP,"SynOP v1.3 L0 Hardware Abstraction Layer — zero-external-dep PAL dynamic loader, dyn-compatible device traits, and runtime-loaded CUDA Driver/NVRTC backend."
+2026-12-26T13:57:15.489222Z,silka-paint,0.1.0,0,0,https://github.com/advancedynamic/silka,"UI draw-command vocabulary: quads, corners, shadows, glyphs and clips — no GPU types in the public API"
+2026-12-26T13:57:26.249411Z,silka-text,0.1.0,0,0,https://github.com/advancedynamic/silka,"Text shaping, glyph atlas, measurement and editing model, wrapping cosmic-text"
+2026-12-26T13:57:29.863538Z,silka-theme,0.1.0,0,0,https://github.com/advancedynamic/silka,Semantic design tokens with first-party Cupertino and Tailwind/shadcn presets
+2026-12-26T13:57:32.060358Z,synop-compute,0.1.0,0,0,https://github.com/synop-rs/SynOP,"SynOP v1.3 L1 compute engine — caching block allocator, DenseTensor, and fused CPU (AVX2+FMA) & GPU (CUDA NVRTC/cuBLASLt) deep learning kernels (zero external deps)"
+2026-12-26T13:57:37.732122Z,silka-core,0.1.0,0,0,https://github.com/advancedynamic/silka,"Signals, view-diff, arena render tree, box constraints, springs, input and accessibility"
+2026-12-26T13:57:41.973346Z,silka-renderer,0.1.0,0,0,https://github.com/advancedynamic/silka,wgpu backend with a UI-specific SDF shader implementing the silka-paint vocabulary
+2026-12-26T13:58:03.444755Z,synop-tensor,0.1.0,0,0,https://github.com/synop-rs/SynOP,"SynOP Layer 2: Standalone Matrix, Einsum, ScaledBlas/GroupedMM, Exact/Iterative/Randomized Linear Algebra (cuSOLVER + CPU), Sparse CSR/COO & Spatial kNN (Zero-NN-Dep)"
+2026-12-26T13:58:58.231594Z,ream-core,0.2.0,0,0,https://github.com/tanlei888/ream,"DOCX to PDF engine: ZIP/XML parsing, line layout, TrueType subsetting, PDF 1.7 output"
+2026-12-26T13:58:58.603066Z,streamlog,1.0.0-beta.11,0,0,https://github.com/bojingler/StreamLog,"The command line of StreamLog, a concurrent logic language in the tradition of KL1: check, run, query, test"
+2026-12-26T13:59:23.103526Z,cpal_duplex,0.1.0,0,0,https://github.com/marcomq/guitar_pal,"Low-latency microphone-to-output streams on cpal that do not crackle, on Android, macOS, Linux and Windows"
+2026-12-26T14:00:03.120238Z,ream-cli,0.2.0,0,0,https://github.com/tanlei888/ream,"Command line front end for the Ream engine: DOCX in, PDF out"
+2026-12-26T14:00:20.741901Z,metastrudel-engine,0.2.1,0,0,https://github.com/Volland/metastrudel,"RoutedReasoner (add-reasoning design D5): routes each SCC of a rule base, solves Datalog SCCs on metastrudel-reason-datalog with metastrudel-types' Typer, and hands lean-elpi SCCs to a pluggable lean…"
+2026-12-26T14:01:51.315584Z,lumeter,0.1.0,0,0,https://github.com/pbtkhoa/lumeter,"Native, read-only monitor for coding agents on macOS"
+2026-12-26T14:03:20.332615Z,meow-code-core,0.1.0,0,0,https://github.com/SachinyadavAug20/Meow,"Pure data model for the meow editor: Buffer, Position, Mode, EditorCommand, Language, SyntaxHighlighter, undo/redo and cursor motion. Zero GUI dependencies."
+2026-12-26T14:03:53.681725Z,socket-core,0.1.0,0,0,,Core traits and types for socket-rs
+2026-12-26T14:04:06.956538Z,socket-macro,0.1.0,0,0,,Procedural macros for socket-rs
+2026-12-26T14:04:18.161806Z,meow-code-lsp,0.1.0,0,0,https://github.com/SachinyadavAug20/Meow,"Pure-Rust 12-language LSP client for meow over stdio: LspManager, LspClient, transport and registry. ZERO tokio, ZERO gpui, ZERO rmpv, ZERO nvim."
+2026-12-26T14:04:23.667809Z,socket-rs,0.1.0,0,0,,a Websocket library for Rust
+2026-12-26T14:04:37.01847Z,meow-code-luna,0.1.0,0,0,https://github.com/SachinyadavAug20/Meow,"Provider-agnostic BYOK AI agent for meow: LLM providers (OpenAI-compatible / NVIDIA NIM, Anthropic, Gemini, Ollama), agent loop runner, tool executor, RAG index and session store."
+2026-12-26T14:06:23.230996Z,rustchem-nmr-data,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"13C, 1H, 19F and 31P shift tables for rustchem-nmr, learnt from nmrshiftdb2 (data under the nmrshiftdb2 Database License)"
+2026-12-26T14:06:30.465024Z,rustchem-react,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Reaction SMARTS: running reactions, enumerating libraries, breaking molecules on bonds"
+2026-12-26T14:06:30.894051Z,silka-dist,0.1.0,0,0,https://github.com/advancedynamic/silka,"Release distribution: update feeds, staged installs, and crash report files"
+2026-12-26T14:06:35.436619Z,rustchem-rgroup,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Cores and side chains: ReplaceCore, ReplaceSidechains, molzip and R-group decomposition"
+2026-12-26T14:06:40.408433Z,rustchem-shape,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Comparing molecules by their shape in 3D: USR, USRCAT and Gaussian shape overlay"
+2026-12-26T14:06:45.052638Z,rustchem-stereo,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,Enumerating the stereoisomers a molecule leaves open
+2026-12-26T14:06:50.225705Z,cpclib-dap,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Debug Adapter Protocol adapter for Amstrad CPC assembly: source-level debugging on top of an emulator that speaks DAP in addresses
+2026-12-26T14:06:51.641995Z,rustchem-cluster,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,Picking a diverse subset and clustering a set of molecules
+2026-12-26T14:08:22.369719Z,pixel_surface,0.9.0,0,0,https://github.com/Speedy37/pixel_surface,Present CPU rendered pixels to a window with as few copies as the platform allows.
+2026-12-26T14:08:27.766789Z,meow-code-engine,0.1.0,0,0,https://github.com/SachinyadavAug20/Meow,Vim engine + workspace + Luna engine adapter for meow. Imports meow-core only.
+2026-12-26T14:10:26.574817Z,chronogit-core,0.11.0,0,0,https://github.com/karanabe/chronogit,"Bounded Git history, diff, search and worktree access for Rust applications"
+2026-12-26T14:10:41.471718Z,metastrudel-cli,0.2.1,0,0,https://github.com/Volland/metastrudel,The `metastrudel` command line: `metastrudel query --lang sparql|cypher` runs a front-end query over a durable store (add-query-frontends task 7.4).
+2026-12-26T14:11:25.113049Z,synop-io,0.1.0,0,0,https://github.com/synop-rs/SynOP,SynOP v1.3 native zero-dependency Safetensors v1 and GGUF v3 checkpoint/weight I/O
+2026-12-26T14:11:45.021835Z,noglobe-client,0.4.0,0,0,https://github.com/noglobeio/noglobe-rust,"Client for the management API of noglobe, a self-hosted object store"
+2026-12-26T14:13:59.55659Z,mira-core,0.1.0,0,0,https://github.com/karanabe/mira,"Read-only Markdown repositories, source snapshots, search and optional change detection"
+2026-12-26T14:14:11.049692Z,y901-backend-wayland,0.16.0,0,0,https://github.com/901548/y901,Experimental native Wayland backend for Y901.
+2026-12-26T14:16:50.30193Z,cpclib-lsp,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Language Server Protocol implementation for Amstrad CPC development with basm and bndbuild
+2026-12-26T14:17:39.326545Z,silka-platform,0.1.0,0,0,https://github.com/advancedynamic/silka,"winit shell, native OS integration and the official platform escape hatch"
+2026-12-26T14:18:09.752461Z,ocha,0.0.0,0,0,https://github.com/momonpya/ocha,Async / Await Runtime For Rust
+2026-12-26T14:18:12.679332Z,ame,0.0.0,0,0,https://github.com/momonpya/ame,"A zero-dependency SMP async OS in Rust running standard WASI 0.3 / Component Model Async binaries across RISC-V, ARM64, and Wasm64"
