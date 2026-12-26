@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T02:21:00.999669Z,reforge-cobol-date,0.1.0,0,0,,Convert COBOL YYYYMMDD and YYYYDDD fields to and from integer dates counted from 1601-01-01.
+2026-12-26T02:22:40.973729Z,craft_renderer,0.2.0,0,0,https://github.com/craft-gui/craft,Rendering commands and CPU and GPU backends for the Craft GUI framework.
+2026-12-26T02:27:41.065915Z,bgustalgorithms,0.1.0,0,0,https://github.com/B-GUST/bgustalgorithms,"Reusable statistical, optimization, and parallel Rust algorithm forge microservice for B-GUST Ecosystem"
+2026-12-26T02:31:41.72354Z,reforge-cobol-inspect,0.1.0,0,0,,"Count, replace and convert byte patterns in fixed-width records using COBOL INSPECT rules."
+2026-12-26T02:32:37.233179Z,core_anafis,0.1.0,0,0,https://github.com/CokieMiner/CoreAnaFis,Native limb types and the parallel execution engine shared by the AnaFis arithmetic crates
+2026-12-26T02:32:50.540869Z,trix-lang,1.7.0,0,0,https://github.com/F4R0F4/Trix,"Statically typed, readable programming language (.txr) that transpiles to zero-overhead JavaScript ESModules with reactive let, typed extern interop, and pure-Rust Source Maps v3."
+2026-12-26T02:33:04.40883Z,trix-lsp,1.7.0,0,0,https://github.com/F4R0F4/Trix,Language Server Protocol (LSP) server for the Trix programming language (.txr).
+2026-12-26T02:33:13.547059Z,trix-desktop,1.7.0,0,0,https://github.com/F4R0F4/Trix,Lightweight native WebView desktop shell for the Trix programming language (.txr).
+2026-12-26T02:33:46.924686Z,craft_builder,0.2.0,0,0,https://github.com/craft-gui/craft,Builder traits and components for the Craft GUI framework.
+2026-12-26T02:34:47.475699Z,dronerefly-map,0.1.0,0,0,https://github.com/dronerefly/dronerefly,"The map in 3D: the terrain with aerial imagery or a painted map on it, and lines and models over it, as a renderer draws them"
+2026-12-26T02:35:02.673933Z,dronerefly-flight-map,0.1.0,0,0,https://github.com/dronerefly/dronerefly,"A flight on the map: its track on the land, the aircraft, the home point and the photos as models, and the ground under it"
+2026-12-26T02:35:29.433537Z,dronerefly-map-text,0.1.0,0,0,https://github.com/dronerefly/dronerefly,"The names of the map, laid out and cut in triangles by epaint in the fonts of its host"
+2026-12-26T02:35:51.7616Z,dronerefly-map-wgpu,0.1.0,0,0,https://github.com/dronerefly/dronerefly,"The map in 3D drawn with wgpu, into an image its host shows"
+2026-12-26T02:36:46.240713Z,dronerefly-flight-views,0.1.0,0,0,https://github.com/dronerefly/dronerefly,"The views of a flight log viewer as egui widgets: the map in 3D, the charts and the instruments, on one clock"
+2026-12-26T02:38:58.562206Z,cargo-du-t3,0.1.0,0,0,https://github.com/levzlotnik/du-t3,"Unified rustc_driver verifier, Cargo wrapper, typed-hole query CLI, LSP, and 13-tool MCP binary (`cargo-du-t3`) for du-t3"
+2026-12-26T02:38:59.262816Z,du-t3-builtins,0.1.0,0,0,https://github.com/levzlotnik/du-t3,"Builtin Peano, fixed-width uint, byte-string, and radix literal proc-macros for du-t3"
+2026-12-26T02:38:59.735794Z,du-t3-core,0.1.0,0,0,https://github.com/levzlotnik/du-t3,Minimal hand-written kernel for du-t3 (Dependent Uniform Type Theory in Traits)
+2026-12-26T02:39:00.47392Z,du-t3-macros,0.1.0,0,0,https://github.com/levzlotnik/du-t3,Proc-macro compiler (`program!`) for du-t3 (Dependent Uniform Type Theory in Traits)
+2026-12-26T02:39:01.266474Z,du-t3,0.1.0,0,0,https://github.com/levzlotnik/du-t3,"Dependent Uniform Type Theory in Traits — type-level computation, indexed GADTs, and zero-overhead dependent records in Rust"
+2026-12-26T02:39:33.187141Z,bgustengineer,0.1.0,0,0,https://github.com/B-GUST/bgustengineer,"High-throughput native Rust ETL, Polars zero-copy normalization, and tokenization pipeline for B-GUST Ecosystem"
+2026-12-26T02:41:50.6385Z,thin-rust-block,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-block; the first usable version is 0.1.0
+2026-12-26T02:41:57.604264Z,thin-rust-testkit,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-testkit; the first usable version is 0.1.0
+2026-12-26T02:42:06.413947Z,thin-rust-sha1,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-sha1; the first usable version is 0.1.0
+2026-12-26T02:46:59.080227Z,grapharch-collectors-git,0.3.31,0,0,https://github.com/ekgf/grapharch,"GraphArch Git Collector Suite: Git discovery and provenance, configured Git dependencies, umbrella sources and source checkouts"
+2026-12-26T02:47:00.380778Z,agentmailer,0.1.0,0,0,https://github.com/aadi-labs/agentmailer-plugins,Official Rust SDK for the AgentMailer API.
+2026-12-26T02:48:40.474109Z,reforge-cobol-substitute,0.1.0,0,0,,Replace ordered byte patterns in legacy text with bounded output using COBOL SUBSTITUTE and SUBSTITUTE-CASE rules.
+2026-12-26T02:50:24.827184Z,openkeri-tsp-net,0.1.0,0,0,https://github.com/bizarc/openkeri,"Transports for the Trust Spanning Protocol: a message over TCP, TLS, HTTP and HTTPS, in the forms tsp_sdk reads and writes."
+2026-12-26T02:51:06.920439Z,bgustserver,0.2.0,0,0,https://github.com/B-GUST/bgustserver,"Central task-graph orchestrator, event pipeline coordinator, and web backend for B-GUST Ecosystem"
+2026-12-26T02:54:47.429729Z,halley-cli,0.10.2,0,0,https://github.com/saltnpepper97/halley,Command-line interface for interacting with and controlling the Halley Wayland compositor
+2026-12-26T02:54:50.337735Z,keydo_stdx,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Shared text and system utilities for Keydo
+2026-12-26T02:54:50.764199Z,keydo_types,0.1.0,0,0,https://github.com/SilasMarvin/keydo,"The data types Keydo's engine, server and client share"
+2026-12-26T02:54:51.737338Z,keydo_loader,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Keydo's directories and workspace lookup
+2026-12-26T02:54:51.938915Z,keydo_server_common,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Shared RPC protocol for the Keydo client and server
+2026-12-26T02:54:52.858167Z,keydo_core,0.1.0,0,0,https://github.com/SilasMarvin/keydo,"Editing primitives, widgets and plugin API for Keydo"
+2026-12-26T03:01:29.3909Z,resmil-usvg,0.23.1,0,0,https://github.com/synthronyx/resmil,Patched fork of usvg 0.23.0 used by resmil for SVG animation rendering.
+2026-12-26T03:01:51.450041Z,resmil-core,3.0.4,0,0,https://github.com/synthronyx/resmil,"SMIL and CSS timeline evaluator (parse once, state_at(t) per frame). WASM-safe: no renderer, no fs, no clock."
+2026-12-26T03:02:08.589254Z,pockettsql-engine,0.1.0,0,0,https://github.com/Pouchware/pockettsql,Execute T-SQL batches in process with a SQLite-backed Rust database engine
+2026-12-26T03:02:10.374036Z,pockettsql,0.1.0,0,0,https://github.com/Pouchware/pockettsql,"An embedded T-SQL database for Rust, backed by SQLite"
+2026-12-26T03:02:10.563956Z,pockettsql-tds,0.1.0,0,0,https://github.com/Pouchware/pockettsql,TDS wire protocol support for PocketTSQL and SQL Server clients
+2026-12-26T03:02:11.454418Z,pockettsql-server,0.1.0,0,0,https://github.com/Pouchware/pockettsql,Run a local T-SQL database for SQL Server clients and integration tests without Docker
+2026-12-26T03:02:13.061356Z,pockettsql-migrate,0.1.0,0,0,https://github.com/Pouchware/pockettsql,Assess T-SQL schemas and import SQL Server data into PocketTSQL
+2026-12-26T03:02:22.646919Z,resmil,3.0.4,0,0,https://github.com/synthronyx/resmil,High-performance SMIL & CSS animation rendering in Rust for server-side SVG-to-video conversion.
+2026-12-26T03:05:04.395901Z,neuroimg,0.1.0,0,0,https://github.com/Tariq-Hattab/neuroimg-rs,"Reads and writes NIfTI volumes, GIFTI surfaces and dense CIFTI matrices. Reads MGH, NRRD and MetaImage volumes."
+2026-12-26T03:05:20.870739Z,keydo,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Build a modal terminal editor from Rust plugins
+2026-12-26T03:06:33.568498Z,bgustsimulator,0.1.0,0,0,https://github.com/B-GUST/bgustsimulator,Monte Carlo simulation and token-cost risk evaluation microservice built in Rust with Axum
+2026-12-26T03:08:08.22764Z,gesso,0.1.3,0,0,https://github.com/yangqg1014/Gesso,"Gesso — a tiny, dependency-free, retained-mode Rust UI toolkit that renders pixel-perfect interfaces to PNG"
+2026-12-26T03:09:43.764499Z,santaql,0.0.1,0,0,https://github.com/pinkfloyda/SantaQL,"A typed, read-only query language for tables and nested data"
+2026-12-26T03:10:39.1623Z,netrai,0.2.0,0,0,https://github.com/MadhuKoppu/netrai,A headless browser for AI agents that can prove what it read
+2026-12-26T03:11:47.472051Z,oscal-bindings,0.0.0,0,0,https://github.com/cairn-proofs/oscal-bindings-rust,Placeholder for the OSCAL bindings for Rust. Not yet usable.
+2026-12-26T03:16:00.625128Z,keydo_clipboard,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Registers and system clipboard support for Keydo
+2026-12-26T03:17:29.642257Z,pwart_core,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwart,"Shapes, paints and the recorder of drawing commands. Internal part of pwart"
+2026-12-26T03:17:30.396815Z,pwart_hal,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwart,What pwart needs from a graphics API. Internal part of pwart
+2026-12-26T03:17:32.260643Z,pwart_metal,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwart,Backend of pwart that draws with Metal. Internal part of pwart
+2026-12-26T03:17:33.18779Z,pwart_raster,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwart,"CPU renderer, and the rasterizer for paths. Internal part of pwart"
+2026-12-26T03:17:34.648307Z,pwart_text,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwart,Reads fonts and turns text into glyphs. Internal part of pwart
+2026-12-26T03:19:16.318998Z,xidl-rust,0.117.0,0,0,https://github.com/xidl/xidl,Core runtime types for Rust code generated by xidlc.
+2026-12-26T03:19:34.573277Z,diskghost-core,0.14.0,0,0,https://github.com/kingchenc/diskghost,Fast parallel disk scanning and duplicate detection — the engine behind Diskghost.
+2026-12-26T03:19:36.933681Z,diskghost,0.14.0,0,0,https://github.com/kingchenc/diskghost,"Fast disk usage and duplicate finder for the command line, with JSON output."
+2026-12-26T03:19:39.251653Z,diskghost-gui,0.14.0,0,0,https://github.com/kingchenc/diskghost,"Diskghost, the desktop app: see what fills a disk, find duplicates, compare scans."
