@@ -1,0 +1,64 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T12:23:58.163603Z,filter_design,0.2.0,0,0,https://github.com/AlfredWeirich/filter_design,"Digital IIR (SOS, filtfilt) and real passive LC filter design, 3-way loudspeaker crossover current/loss simulation, schematics, and chifit optimization."
+2026-12-26T12:25:31.60855Z,rustchem-depict,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,2D coordinates and publication-quality SVG drawings of molecules
+2026-12-26T12:25:34.7969Z,rdf-n3-codec,0.0.1,0,0,https://github.com/legra-ai/rdf-n3-codec,Async streaming Notation3 (N3) codec
+2026-12-26T12:25:47.348667Z,just-texture-packer,0.1.0,0,0,https://github.com/DamirLut/just-texture-packer,Pack a folder of images into an optimized texture atlas plus engine manifests (PixiJS first).
+2026-12-26T12:26:16.617826Z,metastrudel-core,0.2.1,0,0,https://github.com/Volland/metastrudel,"Kernel types, codecs, store traits and the single commit driver. No I/O, no clock, no randomness."
+2026-12-26T12:26:19.763543Z,metastrudel-id,0.2.1,0,0,https://github.com/Volland/metastrudel,Monotonic ULID id generator and system clock.
+2026-12-26T12:26:22.302056Z,metastrudel-types,0.2.1,0,0,https://github.com/Volland/metastrudel,"The FastChecker (checker `fast`): signature views, derived typing, the typing rules, affected contexts and the rule-table cache. Mirrors lean/Metastrudel/{Sig,Typing,FastCheck}.lean."
+2026-12-26T12:26:24.959549Z,metastrudel-store-mem,0.2.1,0,0,https://github.com/Volland/metastrudel,In-memory Metastrudel store.
+2026-12-26T12:26:28.594154Z,metastrudel-store-redb,0.2.1,0,0,https://github.com/Volland/metastrudel,Durable Metastrudel store on redb.
+2026-12-26T12:26:41.382052Z,rustchem-fp,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Molecular fingerprints for rustchem, bit-compatible with RDKit"
+2026-12-26T12:26:49.08985Z,cpclib-locomotive,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Command line tool for Locomotive BASIC manipulation
+2026-12-26T12:28:50.156052Z,plucky,0.1.0,0,0,https://github.com/sambrightman/plucky,"Pick strings out of what the terminal has already shown, from the keyboard"
+2026-12-26T12:31:39.527506Z,metastrudel-store-sqlite,0.2.1,0,0,https://github.com/Volland/metastrudel,Durable Metastrudel store on SQLite.
+2026-12-26T12:32:24.592924Z,arabic-match,0.7.1,0,0,https://github.com/adawat-ar/arabic-match,"Arabic text normalization and fuzzy matching: spelling variants, typos, wrong keyboard layout, and Arabic/English names (Mohammed = محمد)"
+2026-12-26T12:36:48.831036Z,cpclib-catart,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Catart-related functionality for Amstrad CPC demos
+2026-12-26T12:41:45.561896Z,rust-qt,0.0.1,0,0,https://github.com/Silent-Studio-CN/Rust-Qt,"Rust bindings for Qt 6 Widgets - a Q-first, slot-friendly minimal binding"
+2026-12-26T12:42:04.448761Z,metastrudel-query,0.2.1,0,0,https://github.com/Volland/metastrudel,"Metastrudel query engine: safety check, planner and executor (design D5-D7 of add-query-engine)."
+2026-12-26T12:44:40.381995Z,reforge-adduser-id-choice,0.1.0,0,0,,"Replay Debian adduser single ID selection from a pool suggestion, reserved IDs and an offline occupancy snapshot."
+2026-12-26T12:44:59.044384Z,litert-android,0.1.0,0,0,https://github.com/paulzhang5511/LiteRTAndroid,Safe Rust bindings for the LiteRT runtime on Android
+2026-12-26T12:45:05.599408Z,rustchem-gnn-data,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Trained graph neural networks for rustchem-gnn: aqueous solubility, logD and the Tox21 assays (the weights are a derivative of the measurements they were fitted on)"
+2026-12-26T12:45:38.040645Z,anarchitects-governance-cli,0.0.1,0,0,https://github.com/anarchitects/anarchitecture-governance,Standalone agov command-line host for Governance Core
+2026-12-26T12:45:43.873247Z,msgpack-inspector,0.1.0,0,0,https://git.sr.ht/~nabijaczleweli/msgpack-inspector,Parse and dump MessagePack messages as Elixir or JSON with timestamp and decimal extensions
+2026-12-26T12:46:26.311476Z,idiomatic-sh-ryo-bash,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Bootstrap placeholder for idiomatic-sh-ryo-bash (OIDC trusted publishing setup)
+2026-12-26T12:46:28.841902Z,idiomatic-sh-ryo-elixir,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Bootstrap placeholder for idiomatic-sh-ryo-elixir (OIDC trusted publishing setup)
+2026-12-26T12:46:31.35482Z,idiomatic-sh-ryo-haskell,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Bootstrap placeholder for idiomatic-sh-ryo-haskell (OIDC trusted publishing setup)
+2026-12-26T12:46:33.51975Z,idiomatic-sh-ryo-sql,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Bootstrap placeholder for idiomatic-sh-ryo-sql (OIDC trusted publishing setup)
+2026-12-26T12:46:35.828487Z,idiomatic-sh-ryo-yaml,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Bootstrap placeholder for idiomatic-sh-ryo-yaml (OIDC trusted publishing setup)
+2026-12-26T12:46:49.611441Z,cpclib-asmfmt,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Assembly source code formatter for basm Z80 assembly
+2026-12-26T12:46:56.01304Z,karyo,0.1.0,0,0,https://github.com/Kohaku-Lab/Karyo,"The kernel of an agent: one step in, a list of wants out. No clock, no thread, no dependency"
+2026-12-26T12:47:15.980634Z,hyperlane-plugin-chaos,24.16.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path resilience and chaos engineering fault injection engine for Hyperlane with integer basis-point xoroshiro128++ and deterministic XxHash3_64 sampling, lock-free AtomicBool kill…"
+2026-12-26T12:47:16.975375Z,hashcheck,0.1.0,0,0,https://github.com/paperlefthand/hashcheck,Verify a file against a hash copied from a web page: hashcheck <FILE> <HASH>
+2026-12-26T12:47:39.534837Z,talechime-ort,0.1.0,0,0,https://github.com/yexiyue/talechime,Shared ONNX Runtime environment for TaleChime model sessions
+2026-12-26T12:47:53.633419Z,streamlog-core,1.0.0-beta.11,0,0,https://github.com/bojingler/StreamLog,"The core language of StreamLog: syntax trees, values, canonical order and unification (inside of streamlog-host)"
+2026-12-26T12:47:56.59381Z,streamlog-memory,1.0.0-beta.11,0,0,https://github.com/bojingler/StreamLog,"The memory limit of a StreamLog process, and how many threads it can run (inside of streamlog-host)"
+2026-12-26T12:47:59.87758Z,streamlog-signal,1.0.0-beta.11,0,0,https://github.com/bojingler/StreamLog,"The request to end a StreamLog process, and the end of a blocked call (inside of streamlog-host)"
+2026-12-26T12:48:05.328151Z,streamlog-syntax,1.0.0-beta.11,0,0,https://github.com/bojingler/StreamLog,"The parsers and printers of StreamLog, and its standard library (inside of streamlog-host)"
+2026-12-26T12:48:08.888962Z,streamlog-check,1.0.0-beta.11,0,0,https://github.com/bojingler/StreamLog,"The type, mode and linearity checker of StreamLog (inside of streamlog-host)"
+2026-12-26T12:48:16.528418Z,rustchem-groups,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Names for the functional groups, ring systems and biomolecules in a structure, from an annotated pattern collection"
+2026-12-26T12:50:56.161633Z,elysia-fs-anon,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std memfd sealing/seek and eventfd counter/semaphore state machines
+2026-12-26T12:51:00.541087Z,elysia-fs-bcachefs,0.1.0,0,0,https://github.com/tyler274/Elysia,Clean-room pure-safe no_std read/write bcachefs filesystem implementation
+2026-12-26T12:51:06.020292Z,elysia-fs-ceph,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std CephFS/RADOS client and MON/OSD/MDS server daemons for Elysia
+2026-12-26T12:51:10.595826Z,elysia-fs-exfat,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std RW exFAT filesystem implementation for Elysia
+2026-12-26T12:51:15.626412Z,elysia-fs-f2fs,0.1.0,0,0,https://github.com/tyler274/Elysia,"Clean-room pure-safe no_std RW F2FS filesystem with dual superblocks, ping-pong checkpoints, SIT/NAT/SSA, 6-log allocator, inline data/dentry/xattr, fsync roll-forward recovery, TRIM/discard, and cas…"
+2026-12-26T12:52:26.537299Z,metastrudel-reason-datalog,0.2.1,0,0,https://github.com/Volland/metastrudel,"The semi-naive, stratified Datalog reasoner of add-reasoning (design D6). Depends on metastrudel-core only."
+2026-12-26T12:55:18.093035Z,gpak,0.1.8,0,0,https://codeberg.org/cipres/gempub-rs,Gempub army knife
+2026-12-26T12:56:49.756157Z,cpclib-basmdoc,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Amstrad CPC crossdev toolchain
+2026-12-26T12:59:19.111445Z,streamlog-harness,1.0.0-beta.11,0,0,https://github.com/bojingler/StreamLog,Scripts and test cases shared by the machines of StreamLog (inside of streamlog-host)
+2026-12-26T13:02:33.314851Z,super-ics,0.1.0,0,0,https://github.com/Super-Solution/super-ics,"A list of events to the text of an iCalendar (.ics) file. No dependencies, no storage, no reminders."
+2026-12-26T13:02:55.081827Z,metastrudel-lean-sys,0.2.1,0,0,https://github.com/Volland/metastrudel,"Links the Lean codec (lean/, `lake build metastrudel_lean`) and the Lean runtime, and exposes the C ABI of lean/ffi/metastrudel.c."
+2026-12-26T13:06:49.469134Z,cpclib-catalog,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Amsdos catalog manipulation tool
+2026-12-26T13:08:22.494343Z,metastrudel-codec,0.2.1,0,0,https://github.com/Volland/metastrudel,"The query codec over the Lean exports: the wire format, LeanCodec: Codec, and loading stored queries from a view. The codec logic lives in Lean."
+2026-12-26T13:09:34.006897Z,streamlog-delta,1.0.0-beta.11,0,0,https://github.com/bojingler/StreamLog,The bulk engine of StreamLog: Datalog queries in batches on a device (inside of streamlog-host)
+2026-12-26T13:10:29.662827Z,rustgeek-http-client,1.2.3,0,0,https://github.com/brothergiez/rustgeek,Outbound HTTP client for the RustGeek framework
+2026-12-26T13:10:31.249103Z,vorca,0.0.1,0,0,,Verifier-driven Orchestrator for Recursive Coding Agents
+2026-12-26T13:12:31.433199Z,pakt-scheduler,0.0.0-preview.3,0,0,https://github.com/ashes68/pakt,Bounded ordered parallel scheduling primitives shared by Pakt
+2026-12-26T13:13:11.997777Z,ukiwa,0.0.0,0,0,https://github.com/momonpya/ukiwa,Userspace and Kernel in WASM
+2026-12-26T13:13:32.49535Z,orionml,0.1.0,0,0,https://github.com/UntilMarsAgain/orionml,"A simple, efficient, and tightly integrated markup language"
+2026-12-26T13:14:39.866777Z,reforge-adduser-home-mode,0.1.0,0,0,,Preview Debian adduser home directory permission modes from octal configuration and legacy SETGID_HOME settings.
+2026-12-26T13:16:50.391626Z,reyin-paths,0.1.0-alpha.4,0,0,https://github.com/Ayni-Commons/reyin,"The one rule that names Reyin's data folder, for the command line, the service and the editor."
+2026-12-26T13:16:50.694462Z,cpclib-emucontrol,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,"Control of Amstrad CPC emulators, from a command line or a CSL script"
+2026-12-26T13:17:00.855796Z,calivene,1.0.0,0,0,https://github.com/blueokanna/Calivene,Calivene generates Dart and Flutter bindings for Rust APIs
+2026-12-26T13:18:46.11698Z,metastrudel-dsl-elpi,0.2.1,0,0,https://github.com/Volland/metastrudel,"The Metastrudel DSL front end: ElpiFrontend: Frontend, where compile is the Lean parse then encode."
+2026-12-26T13:19:53.093212Z,streamlog-pim,1.0.0-beta.11,0,0,https://github.com/bojingler/StreamLog,The parallel runtime of StreamLog (inside of streamlog-host)
