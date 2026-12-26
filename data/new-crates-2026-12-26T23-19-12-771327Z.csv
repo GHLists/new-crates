@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T22:23:44.743903Z,androidtv-remote,0.1.0,0,0,https://github.com/davo20019/androidtv-remote,"Pair with an Android TV or Google TV, hear when it turns on or off or changes app or volume, and control it (Android TV Remote protocol v2)"
+2026-12-26T22:24:01.053404Z,clyote-mysql,0.1.1,0,0,https://github.com/clyote/clyote,The MySQL destination of Clyote.
+2026-12-26T22:24:24.234648Z,id_vagent,0.1.0,0,0,https://github.com/Industrial/id_vagent,"One microVM per agent session: start a slot, attach over ssh/vsock, export the branch, tear down; written in Voltaic on id_effect"
+2026-12-26T22:27:40.351809Z,trash2,5.5.0,0,0,https://github.com/kingchenc/trash2,"The maintained successor of trash: moves files and folders to the recycle bin on Windows, Linux and macOS, lists and restores them on Windows and Linux"
+2026-12-26T22:27:54.701043Z,wesley-sqlite,0.1.0,0,0,https://github.com/flyingrobots/wesley-sqlite,Wesley target for SQLite: reads Wesley IR 1.0.0 and emits STRICT SQLite DDL
+2026-12-26T22:28:19.692028Z,aperture-lang-python,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Python
+2026-12-26T22:28:23.30302Z,cortexkit-causes,0.1.0,0,0,https://github.com/cortexkit/commons,Facts about what went wrong: causes and their published lists for cortexkit.causes/v1.
+2026-12-26T22:29:18.290645Z,vid-eds-mcp,0.6.0,0,0,https://github.com/AVilums/vid-eds-mcp,"Unofficial MCP server for Latvia’s VID EDS reports, tax documents, attachments and draft preparation"
+2026-12-26T22:30:41.602978Z,hadirchat,0.1.1,0,0,https://github.com/alaa-hany-elsaid/hadir-rust,"Official Rust SDK for the Hadir Chat API v1 (commerce and messaging): signing, safe retries, webhook verification."
+2026-12-26T22:32:16.597384Z,hyperlane-plugin-request-id,24.34.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path enterprise distributed request ID and correlation ID middleware for Hyperlane with monotonic RFC 9562 UUIDv7, Crockford Base32 ULID, Stripe-style prefixed Base62/Hex, and cus…"
+2026-12-26T22:32:32.241339Z,egypt-heritage-tickets,1.0.0,0,0,,"Offline Egyptian museum and monument ticket calculations with shared admissions, using dated EGP observations"
+2026-12-26T22:33:28.169926Z,imbolo-certificates,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,Certificats des processus d'une même application
+2026-12-26T22:33:30.847516Z,imbolo-icons,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,"Dessins des pages, choisis d'après un nom"
+2026-12-26T22:33:34.042314Z,imbolo-manifest,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,Lecture et validation du manifeste fw.toml
+2026-12-26T22:33:37.285614Z,imbolo-template,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,"Gabarits à la syntaxe de Vue, traduits pour Askama pendant la compilation."
+2026-12-26T22:33:41.843506Z,imbolo-arch,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,Règles d'architecture et contrôle des dépendances
+2026-12-26T22:34:02.059781Z,clyote-postgres,0.1.1,0,0,https://github.com/clyote/clyote,The PostgreSQL source and destination of Clyote.
+2026-12-26T22:34:17.899851Z,hitari-opentelemetry,0.3.2,0,0,https://github.com/hardbyte/hitari,Keeps the spans that Hītari's overrides add from pushing out a service's usual ones
+2026-12-26T22:38:34.742785Z,aperture-lang-rust,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Rust
+2026-12-26T22:40:12.348883Z,saboteur,0.1.0,0,0,https://github.com/minikin/saboteur,"Mutation testing for any language. An LLM plants small bugs in the code you just changed, and your tests must catch them"
+2026-12-26T22:40:51.282946Z,elysia-zfs-container-lease,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std delegated Elysia-ZFS container storage driver and crash-safe DatasetLease ephemeral auto-reaper
+2026-12-26T22:40:56.064582Z,elysia-zfs-ioctl,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std /dev/zfs ioctl and DRR send-stream ABI envelopes
+2026-12-26T22:41:00.942709Z,elysia-zswap,0.2.2,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std zswap pool: zsmalloc-style slab allocator, virtual swap slot table with same_filled dedup and large folios, split load/store accounting, batched free, and LRU writeback coalescing"
+2026-12-26T22:41:06.155317Z,elysia-bpf-jit,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std eBPF JIT compiler (x86_64 Zen 5 and multi-arch scaffolds) with OpenBSD-style W^X policy for Elysia
+2026-12-26T22:41:10.947214Z,elysia-core,0.2.2,0,0,https://github.com/tyler274/Elysia,"Core error, CPU, device descriptor, and Pod abstractions for elysia-lib"
+2026-12-26T22:41:47.457926Z,kiwikv,0.1.1,0,0,https://github.com/kiwikvhq/kiwikv-rust,"Client for kiwikv: a key-value store with version history, expiring keys, counters and compare-and-swap."
+2026-12-26T22:42:35.900606Z,agent-changeset,0.1.0,0,0,https://github.com/RooAGI/agent-changeset,"Isolate, merge and safely land file changes from parallel agents"
+2026-12-26T22:43:38.840955Z,retnd,0.0.1,0,0,https://github.com/retnd/retnd,"Placeholder for the Rust port of retnd, a NAS backup manager. Not usable yet."
+2026-12-26T22:43:59.639115Z,imbolo-codegen,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,Suivi et écriture des fichiers générés
+2026-12-26T22:43:59.819782Z,clyote-pubsub,0.1.1,0,0,https://github.com/clyote/clyote,"The Pub/Sub publisher for domain events: the topics:publish REST call behind the core's publish port, with ADC and the shared hardened HTTP builder."
+2026-12-26T22:48:23.670928Z,ruby-ir-core,0.1.0,0,0,https://github.com/esshka/ruby-ir,"Expression arenas, lexical bindings and source spans for Ruby IR"
+2026-12-26T22:48:25.967139Z,ruby-ir-analysis,0.1.0,0,0,https://github.com/esshka/ruby-ir,"Data flow, symbolic verification and refactoring analyses for Ruby IR"
+2026-12-26T22:48:26.425839Z,ruby-ir-prism,0.1.0,0,0,https://github.com/esshka/ruby-ir,Ruby Prism frontend for the Ruby IR static analysis toolkit
+2026-12-26T22:48:26.735256Z,ruby-ir-store,0.1.0,0,0,https://github.com/esshka/ruby-ir,Transactional SQLite storage for Ruby IR source snapshots
+2026-12-26T22:48:29.266576Z,ruby-ir-engine,0.1.0,0,0,https://github.com/esshka/ruby-ir,Project indexing and query orchestration for Ruby IR
+2026-12-26T22:48:52.459807Z,aperture-lang-typescript,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). TypeScript and JavaScript
+2026-12-26T22:51:07.023513Z,open-golden,0.1.0,0,0,https://github.com/matthew-carroll/open_golden,"Cross-platform PNG metadata protocol for golden and snapshot testing. Losslessly reads, writes, strips, and validates OpenGolden iTXt chunks with zero runtime dependencies."
+2026-12-26T22:54:01.062324Z,clyote-redshift,0.1.1,0,0,https://github.com/clyote/clyote,"The Amazon Redshift destination: Data API client with SigV4, planner, control records and recovery."
+2026-12-26T22:54:12.921761Z,ruby-ir-cli,0.1.0,0,0,https://github.com/esshka/ruby-ir,"Local Ruby code analysis for developers and AI agents, with a JSON CLI and MCP server"
+2026-12-26T22:54:25.453067Z,imbolo-runtime,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,Briques communes aux applications générées
+2026-12-26T22:58:51.985029Z,pert-ui-core,0.3.220,0,0,https://github.com/pertyjons/pert-ui,Backend-independent numeric parameters and identities for the pert-ui GUI framework
+2026-12-26T22:59:00.459119Z,pert-ui-noto,0.3.220,0,0,https://github.com/pertyjons/pert-ui,Optional Noto Sans and Noto Sans Mono font assets for pert-ui
+2026-12-26T22:59:09.185264Z,pert-ui-scene,0.3.220,0,0,https://github.com/pertyjons/pert-ui,"Backend-independent retained display lists, analytic shapes, strokes, shadows, gradients and frame images for pert-ui"
+2026-12-26T22:59:13.497632Z,aperture-query,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Aperture's own query language (experimental)
+2026-12-26T22:59:20.927188Z,pert-ui-runtime,0.3.220,0,0,https://github.com/pertyjons/pert-ui,"Backend-independent retained UI runtime, drawing commands, state and inspection"
+2026-12-26T22:59:35.368208Z,pert-ui-system-fonts,0.3.220,0,0,https://github.com/pertyjons/pert-ui,Operating-system font discovery adapter for pert-ui
+2026-12-26T23:01:19.221508Z,tab-ai,0.1.0,0,0,https://github.com/ewiger/tab,"The Tab local application: the command line, the HTTP API, and the server for the web UI"
+2026-12-26T23:03:07.609486Z,subvert,3.0.0,0,0,https://github.com/slaxor/subvert,"Search and replace that keeps naming styles, after the :Subvert command of vim-abolish"
+2026-12-26T23:03:09.820126Z,subvert-review,3.0.0,0,0,https://github.com/slaxor/subvert,What the full screen and the desktop version of subvert share; not meant for other programs
+2026-12-26T23:03:12.119229Z,subvert-cli,3.0.0,0,0,https://github.com/slaxor/subvert,"Replaces text in files and their names and keeps naming styles, on the command line or full screen"
+2026-12-26T23:04:01.452603Z,clyote-aws-secrets,0.1.1,0,0,https://github.com/clyote/clyote,"AWS Secrets Manager access with version pins and the secret reference syntax, over the shared HTTP stack and AWS Signature Version 4."
+2026-12-26T23:05:00.191006Z,imbolo-admin,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,Espace d'administration des applications générées
+2026-12-26T23:05:12.16262Z,blabs,0.2.1,0,0,https://github.com/codenz92/blabs,Finds what a program gives away about whoever built it
+2026-12-26T23:06:33.276691Z,scindere,0.4.0,0,0,https://github.com/Thokas99/scindere,"Resource-aware RNA splicing quantification for single-cell transcriptomics, written in Rust."
+2026-12-26T23:09:31.692915Z,aperture-query-flow,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). data path and execution path for the query language
+2026-12-26T23:10:27.143044Z,pert-ui-widgets,0.3.220,0,0,https://github.com/pertyjons/pert-ui,"Built-in widgets, layout containers and controllers for pert-ui"
+2026-12-26T23:14:02.751913Z,clyote-secret-manager,0.1.1,0,0,https://github.com/clyote/clyote,"Google Secret Manager access with version pins, the secret reference syntax and the credential rotation guard."
+2026-12-26T23:15:31.631652Z,imbolo-data,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,Connexion et migrations de base de données
+2026-12-26T23:17:59.768569Z,aperture-lib,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). The assembled library
+2026-12-26T23:19:12.09199Z,ccstatusline-rust,0.1.0,0,0,https://github.com/dominion525/ccstatusline-rust,"Rust port of ccstatusline, a status line formatter for Claude Code"
