@@ -1,0 +1,78 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T15:24:02.634368Z,bones-engine-ai,7.0.0-pre.1,0,0,https://github.com/an-dr/bones,"Set up AI coding tools: place a product's skills in each tool or in one repository, keep the copies current, and remove them without touching the user's own."
+2026-12-26T15:24:03.366638Z,bones-engine-build,7.0.0-pre.1,0,0,https://github.com/an-dr/bones,"Build a bones extension for wasm32-wasip2 and find the .wasm cargo produced; shared by xtask, bones-develop, and bones-engine-test."
+2026-12-26T15:24:04.050976Z,bones-engine-game-components,7.0.0-pre.1,0,0,https://github.com/an-dr/bones,Named component storage shared by game engine modules. Internal part of bones-engine; depend on that instead.
+2026-12-26T15:24:04.433068Z,bones-engine-kernel-launch,7.0.0-pre.1,0,0,https://github.com/an-dr/bones,"Start a program in a folder, detached, or open a terminal there: PATH and PATHEXT resolution and a table of known terminals. Internal part of bones-engine; depend on that instead."
+2026-12-26T15:24:05.280849Z,bones-engine-kernel-watch,7.0.0-pre.1,0,0,https://github.com/an-dr/bones,"Watch folders and report debounced changes on a thread of its own: bursts coalesced, non-mutating access ignored. Internal part of bones-engine; depend on that instead."
+2026-12-26T15:24:15.298888Z,rucher-store,0.2.0,0,0,https://github.com/mattdef/rucher,"Persistance SQLite event-sourced (projections, outbox, migrations) pour Rucher"
+2026-12-26T15:25:33.513267Z,i10,0.1.0,0,0,https://github.com/i10-tech/rust,Official Rust SDK for the i10 email API.
+2026-12-26T15:26:04.291402Z,libhss,0.1.0,0,0,https://github.com/altqx/libhss,"HikariSub Source File (.hss) parser, model, writer, merger, importer, and ASS compiler"
+2026-12-26T15:26:30.595717Z,i10-laravel,0.1.0,0,0,https://github.com/i10-tech/laravel-rust,i10 mail transport and service provider for Laravel for Rust.
+2026-12-26T15:26:49.948045Z,protoarc-view,0.8.0,0,0,https://github.com/quneiform/protoarc,"Values read out of bytes in a protoarc tree, each with the region that it was read from"
+2026-12-26T15:26:52.268066Z,protoarc-arcstar,0.8.0,0,0,https://github.com/quneiform/protoarc,Proto field options and lowerings that describe values held in DER and C structure layouts
+2026-12-26T15:26:53.695615Z,protoarc-der,0.8.0,0,0,https://github.com/quneiform/protoarc,"Strict DER to and from a protoarc tree, under a proto schema and a lowering"
+2026-12-26T15:26:55.60346Z,protoarc-layout,0.8.0,0,0,https://github.com/quneiform/protoarc,Decodes C structure bytes into a protoarc tree under an ABI or stated offsets
+2026-12-26T15:28:31.687248Z,elysia-itimer,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std POSIX interval timer types, TimeVal validation, and alarm rounding arithmetic"
+2026-12-26T15:28:36.756563Z,elysia-linuxkpi,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std LinuxKPI compatibility models for Elysia driver shims (errno, GFP, sync, workqueue, DMA scatter-gather, MMIO windows, dev_t, ioctl encoding)"
+2026-12-26T15:28:42.081153Z,elysia-macros,0.1.0,0,0,https://github.com/tyler274/Elysia,Procedural macros for the Elysia kernel
+2026-12-26T15:28:47.235494Z,elysia-media,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std Cyrene audio and video stack cores: UAC1/UAC2, iso PCM ring, Intel HDA, UVC 1.5, and v4l2loopback"
+2026-12-26T15:28:52.849702Z,elysia-mount,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std Linux mount(2) flags, filesystem name normalization, and ZFS mount option formatting"
+2026-12-26T15:31:58.574261Z,dot-code-cli,0.1.2,0,0,https://github.com/Yuze0101/dot-code,"Token-efficient coding agent harness with a TUI, ACP v1 server and Bash / JavaScript / SQL code modes"
+2026-12-26T15:33:48.842038Z,rucher-tui,0.2.0,0,0,https://github.com/mattdef/rucher,TUI ratatui/crossterm pour piloter les threads d'agents de Rucher
+2026-12-26T15:35:39.70025Z,rustchem-scaffold,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Murcko scaffolds, molecular frameworks, and the BRICS and RECAP fragmentations"
+2026-12-26T15:35:41.57479Z,etui,0.1.0,0,0,https://github.com/scorpionlegend/etui,"A pure-Rust, extensible desktop UI framework"
+2026-12-26T15:36:49.691054Z,rustchem-sketch,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"The document model of a structure editor: atoms and bonds as drawn, edits, undo and molfile/SMILES/SVG exchange"
+2026-12-26T15:37:29.972365Z,aperture-model,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Core data types
+2026-12-26T15:37:33.80354Z,aperture-sidecar,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Asks another process one question
+2026-12-26T15:37:36.197735Z,aperture-store-api,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Storage ports
+2026-12-26T15:37:40.070712Z,aperture-module-api,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Extension ports
+2026-12-26T15:37:42.366325Z,aperture-store-arcadedb,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Graph and text on an ArcadeDB server, over HTTP"
+2026-12-26T15:38:29.583537Z,elg-ui,0.1.0,0,0,https://github.com/EleganceUI/elegance,"Views, layout, styling, events and accessibility for Elegance"
+2026-12-26T15:38:32.783804Z,elg-app,0.1.0,0,0,https://github.com/EleganceUI/elegance,"Application lifecycle, window management and event loop for Elegance"
+2026-12-26T15:38:34.079399Z,eleganceui,0.1.0,0,0,https://github.com/EleganceUI/elegance,"Elegance, a declarative GPU UI framework, with a SwiftUI-style DSL (elg!)"
+2026-12-26T15:38:36.259943Z,eleganceui-wgpu,0.1.0,0,0,https://github.com/EleganceUI/elegance,"Shows what an app draws with wgpu in an Elegance view, through memory that both devices share and without a copy through the CPU"
+2026-12-26T15:39:01.312864Z,etui-backend-winit,0.1.0,0,0,https://github.com/scorpionlegend/etui,winit platform backend for ETUI
+2026-12-26T15:39:22.108788Z,etui-openwrite,0.1.0,0,0,https://github.com/scorpionlegend/etui,Adapter between ETUI and the OpenWrite rich-text engine
+2026-12-26T15:40:03.045435Z,peer-nat-core,0.1.0,0,0,https://github.com/fakeshadow/peer-nat-core,"Dependency-free, protocol-agnostic NAT/endpoint normalization and anti-reflection helpers."
+2026-12-26T15:40:29.227624Z,etui-markup,0.1.0,0,0,https://github.com/scorpionlegend/etui,"The .etui markup frontend for ETUI: AST, parser and diagnostics"
+2026-12-26T15:42:10.325373Z,legoxide-dns-update,0.1.0,0,0,https://github.com/xoudini/legoxide,"The DNS providers of dns-update for legoxide, an async ACME client"
+2026-12-26T15:42:33.071475Z,laravel-rust-inflector,0.6.0,0,0,https://github.com/laravel/rust-framework,English inflection for Laravel's string helpers and model macros
+2026-12-26T15:43:54.087016Z,rucher-server,0.2.0,0,0,https://github.com/mattdef/rucher,"Orchestrateur, serveur HTTP/WebSocket JSON-RPC et workers d'effets pour Rucher"
+2026-12-26T15:47:50.859027Z,heliar,0.0.1,0,0,https://github.com/LukasLow/heliar,Heliar programming language CLI and native compiler with an embedded standard library
+2026-12-26T15:48:07.069246Z,aperture-store-duckdb,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Metric history in DuckDB
+2026-12-26T15:52:49.930453Z,trix-wasm,1.9.0,0,0,https://github.com/F4R0F4/Trix,"Pure-Rust zero-dependency WebAssembly v1 accelerator for pure Trix functions, list<num>, and scalar structs using Wasm linear memory."
+2026-12-26T15:53:06.611145Z,cotl-rules,0.1.0-alpha.53,0,0,https://github.com/nowa/cotl,"Sets off rules of the language cotl inside your own program: events, waits, `held`, `every`, answers, and a state that outlasts a restart."
+2026-12-26T15:53:57.99392Z,rucher,0.2.0,0,0,https://github.com/mattdef/rucher,"Serveur local, providers et TUI pour piloter des agents de code"
+2026-12-26T15:55:15.929562Z,hyperlane-plugin-decompression,24.20.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation bypass request body decompression and zip-bomb defense engine for Hyperlane supporting gzip, deflate, Brotli, Zstandard, and chained multi-encoding with streaming byte and expansion-r…"
+2026-12-26T15:55:16.960512Z,rustchem-descriptors,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Molecular descriptors for rustchem: RDKit's set reproduced, grouped, and more"
+2026-12-26T15:55:31.706953Z,rusty_ternary,0.1.1,0,0,https://github.com/Remade-With-Rust/rusty_ternary,"Ternary (BitNet b1.58) model weights: absmean quantisation, I2_S packing, the GGUF tensor types, and the scalar integer kernels every faster kernel is checked against."
+2026-12-26T15:56:27.905961Z,rustchem-fspace,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Combinatorial fragment spaces: building them, counting and enumerating products, and similarity search without enumeration"
+2026-12-26T15:58:19.375054Z,aperture-store-files,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Annotations as append-only JSON lines
+2026-12-26T16:00:16.225161Z,nostd-urlencoded,0.1.0,0,0,https://github.com/CarloTUM/nostd-urlencoded,"Heap-free, panic-free application/x-www-form-urlencoded parser and encoder for no_std, with optional serde"
+2026-12-26T16:00:25.006892Z,norsty_market,0.1.0-mvp.13,0,0,https://github.com/northelks/norsty,"What a market is: New York time, bars, the clock, tickers and the held-out date"
+2026-12-26T16:00:28.405595Z,norsty_proto,0.1.0-mvp.13,0,0,https://github.com/northelks/norsty,"The typed contract between the core and its clients: requests, answers and events"
+2026-12-26T16:00:30.930686Z,norsty_backtest,0.1.0-mvp.13,0,0,https://github.com/northelks/norsty,"Backtests of strategies in Rust on a group of stocks, with Alpaca's fees and a ledger of every variant tried"
+2026-12-26T16:00:36.722313Z,norsty_agents,0.1.0-mvp.13,0,0,https://github.com/northelks/norsty,"Agents: typed LLM functions with their golden cases, and the runtime that runs them as processes"
+2026-12-26T16:00:42.343802Z,norsty_alpaca,0.1.0-mvp.13,0,0,https://github.com/northelks/norsty,"Alpaca, the only broker: the order path with its hard limits, the market data and trading clients, the download client and the stream"
+2026-12-26T16:01:02.550252Z,streamscribe,3.3.0,0,0,https://github.com/mar3ksoftware/StreamScribe.Rust,"Schema-driven binary serialization — byte-compatible Rust port of StreamScribe (.NET wire format, golden-vector locked)"
+2026-12-26T16:01:25.352208Z,deltajson-openai,0.1.0,0,0,https://github.com/dz3ai/deltajson,async-openai adapter for deltajson: stream tool-call arguments fragment by fragment
+2026-12-26T16:01:35.055767Z,deltajson-anthropic,0.1.0,0,0,https://github.com/dz3ai/deltajson,Anthropic SSE wire types adapter for deltajson: stream tool-use input fragments
+2026-12-26T16:01:50.840657Z,browntls-crypto,0.1.0,0,0,https://github.com/OxiBelt/browntls,"Cryptographic primitives with portable, SIMD and hardware-accelerated backends for browntls"
+2026-12-26T16:01:52.338429Z,browntls-pki,0.1.0,0,0,https://github.com/OxiBelt/browntls,PKI types and X.509 certificate path validation for browntls
+2026-12-26T16:01:55.077864Z,browntls-core,0.1.0,0,0,https://github.com/OxiBelt/browntls,"The TLS 1.2 and TLS 1.3 protocol implementation of browntls, with a pluggable cryptography provider"
+2026-12-26T16:01:58.119511Z,browntls-tokio,0.1.0,0,0,https://github.com/OxiBelt/browntls,"Asynchronous TLS streams for Tokio, built on browntls"
+2026-12-26T16:02:01.13364Z,browntls-ktls,0.1.0,0,0,https://github.com/OxiBelt/browntls,Linux kernel TLS offload for browntls connections
+2026-12-26T16:05:59.874041Z,cauldrun-cluster,0.3.0,0,0,https://github.com/witchcraft-eda/cauldrun,"Safe distributed task offload, SHA-256 content-addressed blob cache, and remote cancellation for Cauldrun"
+2026-12-26T16:06:00.733519Z,cauldrun-hip,0.3.0,0,0,https://github.com/witchcraft-eda/cauldrun,"Dynamic-FFI AMD HIP/ROCm compute runtime, async flights, HSACO cache, and double-single float2 primitives"
+2026-12-26T16:08:52.646018Z,aperture-store-ladybug,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Code graph on Ladybug
+2026-12-26T16:10:57.312819Z,norsty_ui,0.1.0-mvp.13,0,0,https://github.com/northelks/norsty,"Norsty's graphics on GPUI: the look, components, motion, candles and the equity curve; knows no data source and no broker"
+2026-12-26T16:12:57.032945Z,ulo-db-conformance,0.1.0-alpha.4,0,0,https://github.com/ulo-rs/ulo,The conformance suite every Ulo database store runs
+2026-12-26T16:13:10.502093Z,ulo-http-conformance,0.1.0-alpha.4,0,0,https://github.com/ulo-rs/ulo,The embedding conformance suite every Ulo HTTP host runs
+2026-12-26T16:13:21.259183Z,ulo-ws-conformance,0.1.0-alpha.4,0,0,https://github.com/ulo-rs/ulo,"The conformance suite every Ulo WebSocket server runs, ulo-ws-hyper's standalone server as the reference"
+2026-12-26T16:14:15.787838Z,hyperlane-plugin-header-transform,24.20.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path enterprise request and response header transformation, normalization, and redaction middleware for Hyperlane with pre-compiled Set/Add/SetIfMissing/Remove/RemovePrefix/Rename…"
+2026-12-26T16:14:45.644885Z,heifer-deflate,1.0.0,0,0,https://github.com/HarpeLm/Heifer,"Pure-Rust Deflate and zlib compression and decompression for the Heifer codecs — no dependencies, no unsafe code"
+2026-12-26T16:14:46.998926Z,rustchem-mmff,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"MMFF94 and MMFF94s: atom types, charges and the force field"
+2026-12-26T16:14:47.754489Z,browntls,0.1.0,0,0,https://github.com/OxiBelt/browntls,"A TLS 1.2 and TLS 1.3 library with a pluggable cryptography provider, with optional Tokio streams and Linux kernel TLS offload"
+2026-12-26T16:15:00.891027Z,heifer-png,1.0.0,0,0,https://github.com/HarpeLm/Heifer,"Pure-Rust PNG and APNG decoder and encoder: every colour type, 1 to 16 bits, interlacing, animations and metadata — no third-party dependency, no unsafe code"
+2026-12-26T16:16:46.23986Z,sparkray,0.1.0,0,0,https://github.com/sparkray-ai/sparkray-rust,"Official Rust SDK for the SparkRay unified multimodal AI API (chat, image, video, audio, and free USD quotes)."
+2026-12-26T16:17:55.961248Z,rustchem-qm,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Semi-empirical quantum chemistry: AM1 (heats of formation, orbital energies, charges) and AM1-BCC partial charges"
