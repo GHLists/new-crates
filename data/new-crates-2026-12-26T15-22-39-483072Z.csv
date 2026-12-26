@@ -1,0 +1,68 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T14:18:38.981563Z,meow-code-ui,0.1.0,0,0,https://github.com/SachinyadavAug20/Meow,"gpui rendering for meow: EditorView, EditorCanvas, theme, tab bar, sidebar, status bar, overlays and keymap. Imports meow-core + meow-engine + gpui."
+2026-12-26T14:21:23.22318Z,openkeri-webs,0.1.0,0,0,https://github.com/bizarc/openkeri,"The did:webs DID method (Trust over IP, draft v0.10.3): a did:webs identifier read and written, and its DID document derived from a verified KERI event log."
+2026-12-26T14:22:32.136371Z,synop-graph,0.1.0,0,0,https://github.com/synop-rs/SynOP,"SynOP v1.3 L2 Static SSA Graph IR, Compiler Passes (DCE/CSE/Fusion), Static Memory Planner & CUDA Graph Capture/Replay"
+2026-12-26T14:22:36.342679Z,openkeri-webs-net,0.1.0,0,0,https://github.com/bizarc/openkeri,"The did:webs DID method over the web: did.json and keri.cesr fetched over HTTPS and resolved, and the two files of an identifier served."
+2026-12-26T14:25:08.48691Z,rustchem-conf,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,3D coordinates for rustchem: distance geometry embedding and the UFF force field
+2026-12-26T14:25:52.203426Z,gpui-theme-check,0.1.0,0,0,https://github.com/Khangdz82/gpui-theme-check,Headless contrast auditing for explicitly declared GPUI Kit theme colors
+2026-12-26T14:26:32.800355Z,silka-widgets,0.1.0,0,0,https://github.com/advancedynamic/silka,The silka component catalogue: Dart-style constructors with Tailwind-style utility styling
+2026-12-26T14:26:50.348024Z,cpclib-mcp,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,MCP (Model Context Protocol) server exposing cpclib's Amstrad CPC democoding tools to AI agents
+2026-12-26T14:28:20.318847Z,rustchem-groups-data,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,The SMARTChemist Pattern Collection for rustchem-groups (patterns under CC BY-ND 4.0)
+2026-12-26T14:32:57.963329Z,f-office-docs-collab,0.15.0,0,0,https://github.com/f-hq/f-office,"The shared document of F-Office Docs: one CRDT that every copy of a document edits, with the bridge to the edit engine."
+2026-12-26T14:35:15.230188Z,meneau-kernel,0.4.0,0,0,https://github.com/moltapy/Meneau,"Retained trees, input routing and frame transactions"
+2026-12-26T14:35:59.863284Z,elysia-fw-tables,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std firmware table cursor and parsers for ACPI, Intel MP, PVH, and FDT"
+2026-12-26T14:36:05.73436Z,elysia-inotify,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe Linux inotify event encoding, mask validation, watch state, and inode registry"
+2026-12-26T14:36:10.991417Z,elysia-input,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std Linux evdev and uinput ioctl decoding, capability bitsets, and bounded event queue"
+2026-12-26T14:36:16.298158Z,elysia-iov,0.1.0,0,0,https://github.com/tyler274/Elysia,POSIX iovec scatter/gather slice validation helpers for Elysia
+2026-12-26T14:36:28.134582Z,elysia-irq-core,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std interrupt descriptor types and duplicate-free claim registry
+2026-12-26T14:36:33.35063Z,rustchem-gtm,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,Generative Topographic Mapping for chemography
+2026-12-26T14:37:22.061535Z,silka-chart,0.1.0,0,0,https://github.com/advancedynamic/silka,"Line, area, bar and sparkline charts on silka's tokens, paint abstraction and overlay system"
+2026-12-26T14:38:19.337394Z,meow-code,0.1.0,0,0,https://github.com/SachinyadavAug20/Meow,"Meow — a modal, vim-inspired terminal editor with built-in LSP and BYOK AI (Luna). Installs the `meow` binary."
+2026-12-26T14:38:32.205659Z,meneau-editor,0.4.0,0,0,https://github.com/moltapy/Meneau,Versioned editing and document projections
+2026-12-26T14:40:18.160163Z,sigla-channel,0.1.0,0,0,https://github.com/sigla-lab/sigla-channel,"End-to-end encrypted, multiplexed channel over an untrusted relay (Noise NK, P-256)."
+2026-12-26T14:42:05.488719Z,meneau-view,0.4.0,0,0,https://github.com/moltapy/Meneau,"Application projections, actions and docking"
+2026-12-26T14:42:24.194168Z,openplatform-sdk,0.1.0,0,0,https://github.com/cregis-cdk/openplatform-rust,Cregis OpenPlatform SDK for Rust
+2026-12-26T14:45:52.942545Z,meneau-widgets,0.4.0,0,0,https://github.com/moltapy/Meneau,Reusable controls and virtual views
+2026-12-26T14:46:08.695143Z,aft-compress,0.75.0,0,0,https://github.com/cortexkit/aft,Shell output compression and filter registry for Agent Foundational Toolkit
+2026-12-26T14:46:20.897226Z,silka-testing,0.1.0,0,0,https://github.com/advancedynamic/silka,"Test harness: headless golden/snapshot rendering, input simulation, and frame-time budgets"
+2026-12-26T14:47:18.194555Z,aft-net,0.75.0,0,0,https://github.com/cortexkit/aft,URL fetching and secret mediation for Agent Foundational Toolkit
+2026-12-26T14:49:35.168402Z,elg-paint,0.1.0,0,0,https://github.com/EleganceUI/elegance,"Colors, gradients, shape styles and filters for Elegance"
+2026-12-26T14:49:36.144907Z,elg-text,0.1.0,0,0,https://github.com/EleganceUI/elegance,"Font handling, text shaping, layout and glyph caching for Elegance"
+2026-12-26T14:49:38.315012Z,elg-render,0.1.0,0,0,https://github.com/EleganceUI/elegance,Display lists and GPU rendering with wgpu for Elegance
+2026-12-26T14:49:39.917943Z,meneau-devtools,0.4.0,0,0,https://github.com/moltapy/Meneau,Structured kernel diagnostics
+2026-12-26T14:49:40.144906Z,elg-media,0.1.0,0,0,https://github.com/EleganceUI/elegance,"Audio playback, recording and video frame feeds for Elegance"
+2026-12-26T14:49:42.825849Z,elg-platform,0.1.0,0,0,https://github.com/EleganceUI/elegance,"Windowing, input and platform integration for Elegance"
+2026-12-26T14:54:28.210809Z,meneau-test,0.4.0,0,0,https://github.com/moltapy/Meneau,Headless interaction and rendering tests
+2026-12-26T14:54:48.753082Z,rustchem-markush,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Markush structures: enumeration, counting without enumerating, sampling and matching"
+2026-12-26T14:55:01.637169Z,vybe-core,0.0.2,0,0,https://github.com/sulram/vybe,"The core of the vybe creative-coding set on Rust + wgpu (WebGPU): device bring-up, bind groups, passes and targets. Opens no window, owns no loop."
+2026-12-26T14:55:02.176063Z,vybe-io,0.0.2,0,0,https://github.com/sulram/vybe,"vybe's doors to the outside: OSC in and out, and a projector's calibration on disk."
+2026-12-26T14:55:03.342758Z,vybe-egui,0.0.2,0,0,https://github.com/sulram/vybe,"An egui renderer on the vybe core, the Tekne DS theme, and the glue for a winit window."
+2026-12-26T14:55:04.445599Z,vybe-sketch,0.0.2,0,0,https://github.com/sulram/vybe,"The sugar of vybe: the Signal chain and the .vy patch language, with their window and loop — the patch is the product, the chain is how it is born."
+2026-12-26T14:55:04.792873Z,vybe-video,0.0.2,0,0,https://github.com/sulram/vybe,"vybe's video decoder: GStreamer behind the core's Clip seam — picture to a texture, sound to the speakers, the two kept in sync by GStreamer itself."
+2026-12-26T14:55:16.870192Z,diffguard-lib,0.2.0,0,0,https://github.com/sendilkumarn/diffguard,"Judges what an agent's action would do, rather than how its text looks"
+2026-12-26T14:55:17.884529Z,libproximity,0.1.263601230,0,0,https://github.com/LechnerSystems/libproximity,"Location and proximity features that resist tracking: fixed grid, distance bands, limits, private proximity test"
+2026-12-26T14:55:18.308106Z,diffguard-cli,0.2.0,0,0,https://github.com/sendilkumarn/diffguard,Catches common dangerous actions by coding agents before they run
+2026-12-26T14:57:22.563054Z,silka,0.1.0,0,0,https://github.com/advancedynamic/silka,"Declarative desktop GUI framework: one dependency, one prelude, one app()"
+2026-12-26T14:57:48.40708Z,hrc_lighting,0.1.0,0,0,https://github.com/elexisvenator/bevy-hrc-lighting,"2D global illumination on the GPU with holographic radiance cascades: soft shadows, bounce light, glass and fog, on plain wgpu"
+2026-12-26T14:57:54.180563Z,bevy_hrc_lighting,0.1.0,0,0,https://github.com/elexisvenator/bevy-hrc-lighting,"Bevy plugin for 2D global illumination with holographic radiance cascades: soft shadows, bounce light, fog, normal maps and ambient occlusion"
+2026-12-26T14:57:59.846431Z,rustchem-metabolism,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Prediction of drug metabolites by rules, with a score per metabolite"
+2026-12-26T15:03:59.122587Z,email-lint,0.1.0,0,0,https://github.com/WyattAu/email-lint,EMAIL-STYLE linter for WyattAu outbound email: rule ids E1..E18
+2026-12-26T15:05:29.05524Z,rgc-cli,2.13.1,0,0,https://github.com/vusiif/rgc-cli,"Fast, pure-Rust cross-platform screen capture CLI, persistent stdio pipe, and MCP server for humans and AI agents"
+2026-12-26T15:08:03.116079Z,fs_verity_uapi,1.0.0,0,0,https://github.com/hwjsnc/fs-verity-uapi-rs,bindings to the Linux fs-verity userspace API
+2026-12-26T15:09:20.711026Z,turna,0.1.0,0,0,https://github.com/yenilikci/turna,Shows the state of many git repositories at once and which ones a package change reaches
+2026-12-26T15:10:49.282117Z,zvidlib-ac3-encoder,0.5.1025,0,0,https://github.com/lsegal/zvidlib,"AC-3 (Dolby Digital) encoding for zvidlib: a pure-Rust encoder, or Media Foundation's on Windows"
+2026-12-26T15:13:58.31748Z,opset,1.0.0,0,0,https://github.com/mbr/opset,Replicated state machines from ordered operation sets
+2026-12-26T15:14:03.919737Z,rucher-protocol,0.2.0,0,0,https://github.com/mattdef/rucher,Protocole JSON-RPC 2.0 versionné (v2) et DTOs partagés pour Rucher
+2026-12-26T15:14:16.528521Z,rucher-core,0.2.0,0,0,https://github.com/mattdef/rucher,"Domaine pur et machines à états (threads, runs, permissions) pour Rucher"
+2026-12-26T15:14:22.045354Z,rucher-client,0.2.0,0,0,https://github.com/mattdef/rucher,"Client WebSocket asynchrone du protocole Rucher (notifications, reconnexion)"
+2026-12-26T15:14:28.247999Z,rucher-vcs,0.2.0,0,0,https://github.com/mattdef/rucher,"Worktrees Git, diff, commit, push, PR et checkpoints pour Rucher"
+2026-12-26T15:14:38.06876Z,rucher-providers,0.2.0,0,0,https://github.com/mattdef/rucher,"Providers d'agents de code (ACP, Codex, fake) et supervision pour Rucher"
+2026-12-26T15:14:46.427058Z,kenlm-core,0.1.0,0,0,https://github.com/RustedBytes/kenlm,"Load, score and write KenLM n-gram language models"
+2026-12-26T15:14:49.16354Z,kenlm-build,0.1.0,0,0,https://github.com/RustedBytes/kenlm,Count n-grams and estimate smoothed KenLM language models
+2026-12-26T15:14:49.608075Z,kenlm-filter,0.1.0,0,0,https://github.com/RustedBytes/kenlm,"Filter ARPA models, n-gram counts and phrase tables by vocabulary"
+2026-12-26T15:14:50.336616Z,kenlm-interpolate,0.1.0,0,0,https://github.com/RustedBytes/kenlm,Interpolate KenLM language models
+2026-12-26T15:14:52.94021Z,kenlm,0.1.0,0,0,https://github.com/RustedBytes/kenlm,"KenLM n-gram language models in pure Rust: load, score, estimate and convert"
+2026-12-26T15:16:16.872001Z,rustchem-protonate,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,Protonation states at a given pH: Dimorphite-DL rules plus a microstate model
+2026-12-26T15:16:18.251763Z,kenlm-cli,0.1.0,0,0,https://github.com/RustedBytes/kenlm,"Command-line tools to build, query and convert KenLM language models"
+2026-12-26T15:17:25.584605Z,rustchem-retro,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Reaction rules learnt from mapped reactions, reaction search, and retrosynthetic planning"
+2026-12-26T15:17:51.856224Z,tortu,0.1.0,0,0,https://github.com/yenilikci/tortu,Shows what is filling your disk as a terminal aquarium and helps you clean it up safely
