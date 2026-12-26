@@ -1,0 +1,77 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T21:22:11.799734Z,id_vrun,0.1.0,0,0,https://github.com/Industrial/id_vrun,"Run a command and print its output without the noise: progress and passes folded into counts, every error kept, the raw output one path away. Written in Voltaic on id_effect"
+2026-12-26T21:22:45.040924Z,bald-elf-lto-own-cache,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-26T21:24:03.960651Z,clyote-files,0.1.1,0,0,https://github.com/clyote/clyote,"The `files` source family: reads Parquet, CSV, JSON/JSONL, Avro, ORC and Excel (.xlsx) objects under local or object-storage prefixes."
+2026-12-26T21:25:03.85096Z,fastspice-core,1.0.4,0,0,https://github.com/xuio/fastspice,"Planner, assembly, step controller, Newton, guards, OP, T0/T1 runtimes, check mode"
+2026-12-26T21:26:16.549376Z,hyperlane-plugin-early-data,24.34.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path RFC 8470 TLS 0-RTT Early Data replay-protection middleware for Hyperlane with 16-byte NEON/SSE2 SIMD header inspection, bitmask safe-method allowlists, longest-prefix and exa…"
+2026-12-26T21:27:01.601451Z,dsplib,0.8.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,"Digital signal processing, state estimation, source separation and graph clustering"
+2026-12-26T21:28:31.454608Z,fallow-code-mode,4.0.1,0,0,https://github.com/fallow-rs/fallow,Embedded JavaScript/TypeScript code-config worker host and NDJSON protocol for fallow
+2026-12-26T21:28:40.782973Z,aperture-analysis-reported,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). What other tools found, read from the SARIF files that they write"
+2026-12-26T21:30:36.261622Z,tensa-flux-schnell,0.13.0,0,0,https://github.com/tyrchen/tensa,Pure-Rust FLUX.1-schnell (Apache 2.0) text-to-image & runtime safetensors LoRA adapter engine on tensa-core + tensa-ops
+2026-12-26T21:31:08.31325Z,flux-genome,0.1.0,0,0,https://github.com/SuperInstance/flux-genome-rs,Genetic algorithm framework for evolving musical traditions in dial space — Rust port of flux-genome
+2026-12-26T21:32:58.779951Z,keepwake,0.1.0,0,0,https://github.com/nixrajput/keepwake,"Keep the computer awake for a set time, on macOS, Linux and Windows"
+2026-12-26T21:33:02.96851Z,keepwake-tray,0.1.0,0,0,https://github.com/nixrajput/keepwake,"Tray menu and settings window for keepwake, which keeps the computer awake for a set time"
+2026-12-26T21:34:02.152096Z,clyote-s3-client,0.1.1,0,0,https://github.com/clyote/clyote,"Amazon S3 and S3-compatible object storage client: the object store's client port over the S3 REST API, with AWS Signature Version 4 signing, through the product's HTTP stack."
+2026-12-26T21:35:02.768026Z,fastspice-out,1.0.4,0,0,https://github.com/xuio/fastspice,"Outputs: modified trap, .meas, .step tables, LTspice .raw/.log"
+2026-12-26T21:36:20.469189Z,tpt-mathlib-core,0.1.0,0,0,https://github.com/tpt-solutions/tpt-mathlib,Canonical intermediate representation (IR) for formal linear-arithmetic specifications
+2026-12-26T21:36:33.84954Z,tpt-mathlib-smt,0.1.0,0,0,https://github.com/tpt-solutions/tpt-mathlib,QF_LRA constraint bridge: decides contract entailment exactly over the rationals and emits independently checkable certificates
+2026-12-26T21:36:39.880897Z,tpt-mathlib-agent,0.1.0,0,0,https://github.com/tpt-solutions/tpt-mathlib,"Auto-formalisation: a static LaTeX/docstring parser, a provider-agnostic LLM interface, and an LLM agent whose output must pass the solver gate"
+2026-12-26T21:36:44.467514Z,tpt-mathlib-ffi,0.1.0,0,0,https://github.com/tpt-solutions/tpt-mathlib,Code generation: emits Rust stubs and contract-checked wrappers from verified theorems
+2026-12-26T21:37:22.300062Z,seda-path,0.1.0,0,0,https://github.com/rommeld/seda,Path parsing and rendering for seda-web
+2026-12-26T21:37:36.65401Z,seda-writer,0.1.0,0,0,https://github.com/rommeld/seda,Single-use responses and bounded SSE streams for seda-web
+2026-12-26T21:38:00.534473Z,seda-macros,0.1.0,0,0,https://github.com/rommeld/seda,Typed route declarations for seda-web
+2026-12-26T21:38:27.008846Z,usage-ide-completions,0.1.0,0,0,https://github.com/MustCodeAl/usage-ide-completions,"Generate IDE-style terminal completions (Warp Terminal, Microsoft Inshellisense, Carapace, Nushell, Warp Workflows, and withfig/autocomplete Fig.Spec) from usage-rs CLIs."
+2026-12-26T21:38:27.462414Z,seda-web,0.1.0,0,0,https://github.com/rommeld/seda,Server-driven hypermedia with typed routes and bounded live responses
+2026-12-26T21:38:59.615032Z,aperture-analysis-review,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). What a change means
+2026-12-26T21:40:01.793591Z,leane,1.1.0,0,0,https://github.com/xerj-team/leane,"Zero-dependency LeanE (Extended Lean) wire protocol and AI prompt encoder, streaming parser, deterministic to_text explainer, CSV converter, and HTTP negotiator."
+2026-12-26T21:40:37.061201Z,tensa-unlimited-svg,0.13.0,0,0,https://github.com/tyrchen/tensa,Unlimited-SVG native Metal/CUDA image-to-SVG vectorization engine
+2026-12-26T21:41:37.380614Z,flux-census,0.1.0,0,0,https://github.com/SuperInstance/flux-census,"Population statistics in Rust: mean, median, standard deviation, percentiles, outliers and trend analysis"
+2026-12-26T21:41:55.306338Z,tpt-mathlib-graph,0.1.0,0,0,https://github.com/tpt-solutions/tpt-mathlib,"Integer shortest paths (Dijkstra over i64 weights, checked arithmetic) for contract-checked graph code"
+2026-12-26T21:42:12.654285Z,flatc-rs-compiler,0.1.0,0,0,https://github.com/Shuozeli/flatbuffers-rs,"FlatBuffers schema compiler as a library: parser, code generators, JSON and binary conversion, and Cargo build scripts"
+2026-12-26T21:42:14.127348Z,flatc-rs,0.1.0,0,0,https://github.com/Shuozeli/flatbuffers-rs,FlatBuffers schema compiler: a drop-in replacement for flatc in pure Rust
+2026-12-26T21:43:27.020239Z,usage-mcp-bridge,0.1.0,0,0,https://github.com/MustCodeAl/usage-mcp-bridge,"Auto-generate MCP tool schemas, live MCP servers, runtime CLI argv dispatchers, and Rust server code for both rmcp and rust-mcp-sdk from usage-rs and .usage.kdl specs."
+2026-12-26T21:43:48.991467Z,fast-serde-flatten-derive,0.1.0,0,0,https://github.com/westbot657/fast-serde-flatten,derive macro for fast-serde-flatten
+2026-12-26T21:44:01.868157Z,clyote-iceberg,0.1.1,0,0,https://github.com/clyote/clyote,"Apache Iceberg tables for Clyote: the table contract, the catalog port and snapshot publication."
+2026-12-26T21:44:14.814842Z,app-model,0.0.0,0,0,,"Reusable application-state infrastructure: query, command, readiness, and delivery lifecycles."
+2026-12-26T21:44:20.388854Z,fast-serde-flatten,0.1.0,0,0,https://github.com/westbot657/fast-serde-flatten,faster implementation of #[serde(flatten)] on structs
+2026-12-26T21:45:02.70774Z,fastspice-emi,1.0.4,0,0,https://github.com/xuio/fastspice,"Emulated CISPR 16-1-1 EMI receiver, CISPR 32 conducted limits and the final-measurement table (post-processing of transient waveforms; shared by the CLI and the wasm build)"
+2026-12-26T21:45:40.598836Z,thin-rust-blake3,0.1.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,"BLAKE3 hashing, keyed hashing, key derivation and extendable output, one-shot, streaming and in batches: no allocation, no thread, hardware paths beside a portable one"
+2026-12-26T21:48:17.48674Z,elysia-userfaultfd,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe Linux userfaultfd ABI constants, range tracking, event queue, and validation"
+2026-12-26T21:48:21.669184Z,pkls,0.1.1,0,0,https://github.com/radiosilence/pkls,"A language server for Pkl: diagnostics, completion, navigation, renaming and formatting in one binary"
+2026-12-26T21:48:22.139628Z,elysia-uts,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std POSIX uname(2) field constants, zero-padded C-string copy, and version format checks"
+2026-12-26T21:48:26.370059Z,elysia-vmm-nested-multi,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std multi-arch nested virtualization (VMCS12/eVMCS, ARM64 NV2/VNCR, RISC-V H-ext) and Hyper-V hv_vmbus/hv_sock"
+2026-12-26T21:48:31.184201Z,elysia-wait,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std wait4/waitid flags, event matching, status encoding, and SIGCHLD si_code helpers"
+2026-12-26T21:48:35.950791Z,elysia-wireless,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std MediaTek MT7925 Wi-Fi 7, btmtk USB Bluetooth, and rfkill lattice primitives for Elysia"
+2026-12-26T21:48:40.815292Z,elysia-xattr,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std Linux extended-attribute (xattr) flag, name, and value-size validation"
+2026-12-26T21:49:13.737451Z,aperture-analysis-risk,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Risk scores, made of signals that are registered elsewhere"
+2026-12-26T21:50:18.711107Z,lunette,0.1.0,0,0,,"Native Windows controls from safe Rust, with automatic layout, typed values and dark mode"
+2026-12-26T21:51:38.948575Z,tpt-mathlib-ml,0.1.0,0,0,https://github.com/tpt-solutions/tpt-mathlib,"Maps tpt-ml-proven contracts (.tptc) onto the core IR: linear clauses are proved by the solver, the rest is reported as unmapped"
+2026-12-26T21:54:02.110856Z,clyote-kafka,0.1.1,0,0,https://github.com/clyote/clyote,"The Kafka-compatible topic destination: one message per record, produced to Apache Kafka, Redpanda and other brokers that speak the Kafka protocol, over a client written in Rust."
+2026-12-26T21:55:05.057396Z,fastspice,1.0.4,0,0,https://github.com/xuio/fastspice,High-performance LTspice-compatible circuit simulator for parallel batch runs
+2026-12-26T21:56:17.516669Z,hyperlane-plugin-hsts,24.34.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path HTTP Strict-Transport-Security (RFC 6797), HSTS Preload, HTTP-to-HTTPS upgrade redirect, and RFC 7838 Alt-Svc HTTP/3 advertisement middleware plugin for Hyperlane with precom…"
+2026-12-26T21:57:01.670038Z,dtkn,0.1.0,0,0,https://github.com/TSxo/dtkn,"A parser for the W3C Design Tokens Format Module (DTCG) 2025.10, with its Color and Resolver modules"
+2026-12-26T21:57:04.165545Z,dtkn-export,0.1.0,0,0,https://github.com/TSxo/dtkn,"Write W3C design tokens (DTCG 2025.10) as CSS, Tailwind CSS themes, JavaScript, TypeScript, and JSON"
+2026-12-26T21:57:06.225946Z,dtkn-cli,0.1.0,0,0,https://github.com/TSxo/dtkn,"Check, resolve, and export W3C design tokens (DTCG 2025.10) from the command line"
+2026-12-26T21:59:29.731137Z,aperture-analysis-similarity,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Code of the same shape, whatever its names"
+2026-12-26T22:01:43.541433Z,tpt-mathlib-build,0.1.0,0,0,https://github.com/tpt-solutions/tpt-mathlib,build.rs helper: prove the theorems in a tpt-mathlib export and generate their checked Rust stubs at cargo build time
+2026-12-26T22:03:59.910126Z,clyote-local,0.1.1,0,0,https://github.com/clyote/clyote,A local directory as the object store of Clyote.
+2026-12-26T22:05:11.184657Z,irui-autoupdate,0.2.3,0,0,https://github.com/QromaDigital/IRUI-ImmediateRenderingUserInterface,"Framework-independent, signature-verified auto-updater with channels, staged rollouts, delta updates, offline packages, and crash rollback for IRUI apps."
+2026-12-26T22:05:14.134858Z,irui-bundle,0.2.3,0,0,https://github.com/QromaDigital/IRUI-ImmediateRenderingUserInterface,"Package, create delta/multi-file archives, sign, and publish verified update feeds for IRUI desktop apps."
+2026-12-26T22:05:34.465117Z,subrs-core,0.2.1,0,0,https://github.com/sharriffajar/subrs,"Pure-Rust ASS (Advanced SubStation Alpha) subtitle parser, layout engine, and analytic scanline rasterizer with zero C font dependencies"
+2026-12-26T22:05:37.468041Z,subrs-capi,0.2.1,0,0,https://github.com/sharriffajar/subrs,Drop-in libass.so.9 C ABI bindings for the pure-Rust subrs ASS subtitle engine
+2026-12-26T22:05:39.917506Z,subrs-gpu,0.2.1,0,0,https://github.com/sharriffajar/subrs,"Optional zero-unsafe wgpu GPU compositor, deferred effect pipeline, and tile-binned vector rasterizer for subrs"
+2026-12-26T22:05:43.392132Z,subrs,0.2.1,0,0,https://github.com/sharriffajar/subrs,Pure-Rust ASS (Advanced SubStation Alpha) subtitle renderer with zero C font/shaping dependencies and optional wgpu GPU backend
+2026-12-26T22:07:43.956825Z,aperture-analysis-structure,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). The shape of the whole
+2026-12-26T22:09:16.771165Z,hyperlane-plugin-permissions-policy,24.34.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path enterprise W3C Permissions-Policy, Cross-Origin Isolation (COOP/COEP/CORP), Origin-Agent-Cluster, Document-Policy, and Fetch Metadata (Sec-Fetch-Site/Mode/Dest) browser-sandb…"
+2026-12-26T22:09:48.936604Z,quotabar,0.1.0,0,0,https://github.com/imthor/quotabar,"Private local AI coding tool quota collector, dashboard, and read-only API"
+2026-12-26T22:11:00.234916Z,samhij-todo-app,0.1.1,0,0,https://github.com/Samhij/todo,A simple CLI todo app
+2026-12-26T22:11:39.159729Z,tpt-mathlib-tools,0.1.0,0,0,https://github.com/tpt-solutions/tpt-mathlib,"Developer tooling: theorem index and semantic search, parallel proof checking, dependency-graph analysis, and the tpt-mathlib CLI"
+2026-12-26T22:11:44.74959Z,teltonika-parser,0.1.0,0,0,https://github.com/mcelal/teltonika-parser,"Teltonika AVL paketlerini Rust tiplerine dönüştüren, framework'ten bağımsız kütüphane"
+2026-12-26T22:12:47.846907Z,roj-wiki,0.1.0,0,0,https://github.com/rojcarranza/roj,"Offline search over folders of Markdown files, by section, for AI agents that pay for every token"
+2026-12-26T22:14:01.583918Z,clyote-mssql,0.1.1,0,0,https://github.com/clyote/clyote,The SQL Server destination of Clyote.
+2026-12-26T22:16:21.675534Z,tessel-rs,0.1.2,0,0,https://github.com/HarshVz/tessel-rs,"Fast, compact Rust M4 vector search engine (2-level spherical pyramid + cross-parent seam graph)."
+2026-12-26T22:16:50.917167Z,isrepo-core,0.0.1,0,0,https://github.com/openislamicrepo/isrepo,"Catalog, search, download and text export for the Open Islamic Repo"
+2026-12-26T22:16:56.846929Z,isrepo,0.0.1,0,0,https://github.com/openislamicrepo/isrepo,"Search, download and convert Islamic scholarly works from the command line"
+2026-12-26T22:17:36.492055Z,format198x-atari-st-ym,0.1.0,0,0,https://github.com/format198x/format198x,"YM sound-chip recordings (.ym) from the Atari ST and others — dependency-free, no_std, panic-free reading, with timer effects."
+2026-12-26T22:18:02.229359Z,aperture-lang-go,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Go
+2026-12-26T22:21:16.305725Z,laravel-sluggable-fa,0.1.0,0,0,https://github.com/spirket/laravel-sluggable-fa,"URL slugs from Persian text for Laravel Rust models: Persian letters or Finglish, one slug for every keyboard."
