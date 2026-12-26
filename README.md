@@ -8,55 +8,64 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 11:18 UTC
+## Latest list — 2026-12-26 12:22 UTC
 
-New crates published between 2026-12-26 10:19 UTC and 2026-12-26 11:18 UTC.
+New crates published between 2026-12-26 11:18 UTC and 2026-12-26 12:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-26T11-18-38-409415Z.csv)
+[Full CSV](data/new-crates-2026-12-26T12-22-39-298859Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-26 10:20:43 | [bald-output-restored](https://crates.io/crates/bald-output-restored) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-26 10:22:45 | [elysia-cpu](https://crates.io/crates/elysia-cpu) | 0.2.2 | 0 | CPU feature masks, FPU/XSAVE state invariants, and fault recovery tables |
-| 2026-12-26 10:22:49 | [elysia-cpu-hotplug](https://crates.io/crates/elysia-cpu-hotplug) | 0.1.0 | 0 | Pure-safe no_std dynamic CPU hot-add and hot-remove state machine, topology cla… |
-| 2026-12-26 10:23:48 | [godot-toml](https://crates.io/crates/godot-toml) | 0.1.0 | 0 | TOML encoding/decoding for Godot |
-| 2026-12-26 10:23:49 | [yoru-core](https://crates.io/crates/yoru-core) | 0.1.0 | 0 | The core of the yoru GUI framework: elements, layout, input and the GPU renderer |
-| 2026-12-26 10:23:51 | [yoru](https://crates.io/crates/yoru) | 0.1.0 | 0 | A GPU-accelerated, retained-mode GUI framework |
-| 2026-12-26 10:25:26 | [rustchem-engines](https://crates.io/crates/rustchem-engines) | 0.4.0 | 0 | Inputs for and results from xtb, CREST and MOPAC (native or WebAssembly), and r… |
-| 2026-12-26 10:26:34 | [rustchem-gnn](https://crates.io/crates/rustchem-gnn) | 0.4.0 | 0 | Property prediction with a directed message-passing graph neural network, train… |
-| 2026-12-26 10:29:12 | [atome-sfr](https://crates.io/crates/atome-sfr) | 0.1.0 | 0 | Sodium-cooled Fast Reactor (SFR) family models, closures, and pipelines for Ato… |
-| 2026-12-26 10:33:07 | [whisper-api](https://crates.io/crates/whisper-api) | 0.1.0 | 0 | Client for transcribing audio with a whisper.cpp server. |
-| 2026-12-26 10:36:57 | [browze](https://crates.io/crates/browze) | 0.2.3 | 0 | One async API for hosted browser sessions (Steel, Browserbase, Kernel) and loca… |
-| 2026-12-26 10:37:00 | [browze-cli](https://crates.io/crates/browze-cli) | 0.2.3 | 0 | CLI and MCP server for browze: start, list and close hosted or local browser se… |
-| 2026-12-26 10:37:42 | [ferrlabs-archtest](https://crates.io/crates/ferrlabs-archtest) | 0.1.0 | 0 | Ready-made architecture tests for FerrLabs APIs, with a ratcheting baseline |
-| 2026-12-26 10:39:45 | [atome-sdk](https://crates.io/crates/atome-sdk) | 0.1.0 | 0 | Reactor-family-agnostic public facade SDK for Atome multiphysics models |
-| 2026-12-26 10:40:03 | [conmamba](https://crates.io/crates/conmamba) | 0.1.0 | 0 | Ukrainian, Russian and English speech recognition (ConMamba-uk CTC model) in pu… |
-| 2026-12-26 10:40:04 | [conmamba-convert](https://crates.io/crates/conmamba-convert) | 0.1.0 | 0 | Convert the ConMamba-uk ONNX speech recognition model to Burn code and weights… |
-| 2026-12-26 10:40:07 | [conmamba-cli](https://crates.io/crates/conmamba-cli) | 0.1.0 | 0 | Command-line speech recognition for Ukrainian, Russian and English with the con… |
-| 2026-12-26 10:44:46 | [rustchem-hash](https://crates.io/crates/rustchem-hash) | 0.4.0 | 0 | Molecule hashes: RDKit's MolHash functions |
-| 2026-12-26 10:48:03 | [rustchem-inchi](https://crates.io/crates/rustchem-inchi) | 0.4.0 | 0 | InChI and InChIKey through IUPAC's own library |
-| 2026-12-26 10:50:38 | [atome-cli](https://crates.io/crates/atome-cli) | 0.1.0 | 0 | Reactor-agnostic inspection CLI for the Atome multiphysics solver stack |
-| 2026-12-26 10:53:31 | [zvado_recon](https://crates.io/crates/zvado_recon) | 0.5.1 | 0 | zrecon: look up what public sources know of an IP address, a domain, the softwa… |
-| 2026-12-26 10:54:34 | [himalaya-maildir](https://crates.io/crates/himalaya-maildir) | 0.1.8 | 0 | Fetch messages through Himalaya CLI v3 and store them in Maildir format for not… |
-| 2026-12-26 10:56:15 | [pywui](https://crates.io/crates/pywui) | 0.0.1 | 0 | Native apps for computers and phones, in Python with a web page |
-| 2026-12-26 10:56:18 | [pywui-core](https://crates.io/crates/pywui-core) | 0.0.1 | 0 | The core of Pywui: native apps in Python with a web page |
-| 2026-12-26 10:56:22 | [pywui-ipc](https://crates.io/crates/pywui-ipc) | 0.0.1 | 0 | Calls between the page and Python, for Pywui |
-| 2026-12-26 11:01:45 | [carcurse-ng](https://crates.io/crates/carcurse-ng) | 0.1.8 | 0 | Calcurse with suitable calendar view and CalDAV synchronization in one binary |
-| 2026-12-26 11:02:31 | [nanoflash-flip](https://crates.io/crates/nanoflash-flip) | 0.3.3 | 0 | The FLIP v1 backend for nanoflash: the DFU bootloader protocol of Atmel AVR USB… |
-| 2026-12-26 11:03:21 | [cosplay-protocols-linux-dmabuf](https://crates.io/crates/cosplay-protocols-linux-dmabuf) | 0.0.2 | 0 | cosplay-scanner generated crate for the Linux DMA-BUF Wayland protocol. |
-| 2026-12-26 11:03:25 | [cosplay-client-linux-dmabuf](https://crates.io/crates/cosplay-client-linux-dmabuf) | 0.0.2 | 0 | Cosplay client handles for the Linux DMA-BUF Wayland protocol. |
-| 2026-12-26 11:06:03 | [blendshape-router-core](https://crates.io/crates/blendshape-router-core) | 0.1.1 | 0 | Core of BlendshapeRouter: filters, the search for the closest face and the rout… |
-| 2026-12-26 11:06:05 | [blendshape-router-build](https://crates.io/crates/blendshape-router-build) | 0.1.1 | 0 | Build-time compiler of protocol formulas for blendshape-router-core |
-| 2026-12-26 11:06:08 | [blendshape-router-general](https://crates.io/crates/blendshape-router-general) | 0.1.1 | 0 | Sends a tracked face to Unreal Engine (Live Link Face), Warudo (iFacialMocap) a… |
-| 2026-12-26 11:06:09 | [blendshape-router-vrcft](https://crates.io/crates/blendshape-router-vrcft) | 0.1.1 | 0 | Moves the face of an avatar in VRChat and ChilloutVR. A part of BlendshapeRouter |
-| 2026-12-26 11:06:25 | [rustchem-iupac](https://crates.io/crates/rustchem-iupac) | 0.4.0 | 0 | IUPAC names from structures, after the 2013 recommendations: chains, rings and… |
-| 2026-12-26 11:06:32 | [rustchem-learn](https://crates.io/crates/rustchem-learn) | 0.4.0 | 0 | Teaching mode: IUPAC names for the school subset (English and Slovenian), check… |
-| 2026-12-26 11:10:27 | [elysia-cpufreq-amd](https://crates.io/crates/elysia-cpufreq-amd) | 0.1.0 | 0 | Pure-safe no_std AMD CPPC/amd-pstate, prefcore, CAS, AMDI0101 3D V-Cache, AMDI0… |
-| 2026-12-26 11:10:32 | [elysia-cpufreq-intel](https://crates.io/crates/elysia-cpufreq-intel) | 0.1.0 | 0 | Pure-safe no_std Intel HWP, ITMT, Thread Director HFI parser, thermal APIC IRQ,… |
-| 2026-12-26 11:10:36 | [elysia-cve-proofs](https://crates.io/crates/elysia-cve-proofs) | 0.1.0 | 0 | Pure-safe no_std Elysia CVE and advisory regression proof models covering OpenZ… |
-| 2026-12-26 11:10:42 | [elysia-dm-crypt](https://crates.io/crates/elysia-dm-crypt) | 0.1.0 | 0 | Pure-safe no_std aes-xts-plain64 sector cipher, LUKS2 header/keyslot validator,… |
-| 2026-12-26 11:10:46 | [elysia-dmabuf-nvme](https://crates.io/crates/elysia-dmabuf-nvme) | 0.1.0 | 0 | Pure-safe Linux v7.4 io_uring dma-buf <-> nvme-pci P2P DMA state machine, PCIe… |
-| 2026-12-26 11:13:30 | [mandelbrot_wgpu](https://crates.io/crates/mandelbrot_wgpu) | 0.0.5 | 0 | Interactive GPU-accelerated Mandelbrot fractal explorer using wgpu compute shad… |
+| 2026-12-26 11:19:15 | [cpclib-amstrad-database](https://crates.io/crates/cpclib-amstrad-database) | 0.12.0 | 0 | Catalogues of Amstrad CPC / Amstrad Plus productions: Demozoo.org (with a local… |
+| 2026-12-26 11:19:16 | [nui-neon](https://crates.io/crates/nui-neon) | 0.1.0 | 0 | A Unix terminal multiplexer derived from authoritative KDL state and flexible n… |
+| 2026-12-26 11:19:17 | [cpclib-bemu-api](https://crates.io/crates/cpclib-bemu-api) | 0.12.0 | 0 | The types of the bemu emulator's debug API: what its requests take and its repl… |
+| 2026-12-26 11:19:19 | [cpclib-build-argv-derive](https://crates.io/crates/cpclib-build-argv-derive) | 0.12.0 | 0 | Derive macro that turns command line arguments back into the arguments' list |
+| 2026-12-26 11:19:21 | [cpclib-ocr](https://crates.io/crates/cpclib-ocr) | 0.12.0 | 0 | A naive OCR for Amstrad CPC screens: reads the text the firmware (or any progra… |
+| 2026-12-26 11:19:24 | [cpclib-chunks](https://crates.io/crates/cpclib-chunks) | 0.12.0 | 0 | cpclib libraries related to the debug information emulators read: breakpoints (… |
+| 2026-12-26 11:24:45 | [siopechat-protocol](https://crates.io/crates/siopechat-protocol) | 2.0.0 | 0 | Shared wire protocol, framing, handshake, error codes, and domain types for Sio… |
+| 2026-12-26 11:24:45 | [rustchem-mcs](https://crates.io/crates/rustchem-mcs) | 0.4.0 | 0 | The maximum common substructure of two or more molecules |
+| 2026-12-26 11:24:59 | [siopechat-client](https://crates.io/crates/siopechat-client) | 2.0.0 | 0 | Lightweight async Rust client SDK for siopechat-daemon (zero DB or provider dep… |
+| 2026-12-26 11:26:03 | [siopechat-backend](https://crates.io/crates/siopechat-backend) | 2.0.0 | 0 | Pure Rust core engine for SiopeChat (SQLite actor, WebAI providers, streaming,… |
+| 2026-12-26 11:26:25 | [siopechat-daemon](https://crates.io/crates/siopechat-daemon) | 2.0.0 | 0 | Single-instance local background service for SiopeChat Backend v2 |
+| 2026-12-26 11:27:55 | [rustchem-ms](https://crates.io/crates/rustchem-ms) | 0.4.0 | 0 | Mass spectrometry from structure: monoisotopic mass, adduct m/z, isotope patter… |
+| 2026-12-26 11:29:07 | [dashing-salesman](https://crates.io/crates/dashing-salesman) | 1.0.0 | 0 | A fast traveling salesman solver |
+| 2026-12-26 11:32:53 | [oxide-native](https://crates.io/crates/oxide-native) | 0.1.1 | 0 | Describe native Android views in Rust and update them through React Native Fabr… |
+| 2026-12-26 11:33:16 | [hyperlane-plugin-shadow](https://crates.io/crates/hyperlane-plugin-shadow) | 24.15.0 | 0 | Zero-allocation hot-path traffic shadowing and dark-launch mirroring middleware… |
+| 2026-12-26 11:38:56 | [topolayout](https://crates.io/crates/topolayout) | 0.1.0 | 0 | Dependency-free layered layout and orthogonal routing for directed multigraphs |
+| 2026-12-26 11:39:40 | [kaycue](https://crates.io/crates/kaycue) | 0.1.0 | 0 | Translates Kusto Query Language (KQL) into parameterized SQL, with row filters… |
+| 2026-12-26 11:39:42 | [talechime-hf-hub](https://crates.io/crates/talechime-hf-hub) | 1.0.1 | 0 | TaleChime fork of hf-hub with resumable HTTP and Xet downloads |
+| 2026-12-26 11:39:53 | [talechime-text](https://crates.io/crates/talechime-text) | 0.1.0 | 0 | Native byte FST execution and fixed WeText token serialization |
+| 2026-12-26 11:42:15 | [netzy](https://crates.io/crates/netzy) | 0.0.1 | 0 | A network engine: build a topology, type real device commands, and follow every… |
+| 2026-12-26 11:43:01 | [trengy](https://crates.io/crates/trengy) | 0.1.0 | 0 | Official client for the Trengy API: TRON Energy for USDT transfers. |
+| 2026-12-26 11:44:05 | [jstrid](https://crates.io/crates/jstrid) | 0.1.0 | 0 | just a simple epub reader |
+| 2026-12-26 11:44:56 | [reforge-adduser-conflicts](https://crates.io/crates/reforge-adduser-conflicts) | 0.1.0 | 0 | Replay Debian adduser user and group conflict checks from offline lookup result… |
+| 2026-12-26 11:46:09 | [rustchem-nmr](https://crates.io/crates/rustchem-nmr) | 0.4.0 | 0 | NMR chemical shift prediction from structure: HOSE codes and shift tables learn… |
+| 2026-12-26 11:47:17 | [rustchem-ocsr](https://crates.io/crates/rustchem-ocsr) | 0.4.0 | 0 | Structures read from pictures (optical chemical structure recognition) for clea… |
+| 2026-12-26 11:47:45 | [chronotriage](https://crates.io/crates/chronotriage) | 0.3.0 | 0 | Offline normalization and reporting of authorized incident timeline exports |
+| 2026-12-26 11:48:39 | [pywui-pyo3-utils](https://crates.io/crates/pywui-pyo3-utils) | 0.10.0 | 0 | Utilities for PyO3 |
+| 2026-12-26 11:49:06 | [flakemint](https://crates.io/crates/flakemint) | 0.1.0 | 0 | FlakeMint — High-performance, lock-free distributed ID generation for Rust. |
+| 2026-12-26 11:50:09 | [amule-ec](https://crates.io/crates/amule-ec) | 0.1.0 | 0 | Remote-control client for aMule / amuled over its External Connections (EC) pro… |
+| 2026-12-26 11:52:25 | [frigate-client](https://crates.io/crates/frigate-client) | 0.1.0 | 0 | Unofficial async Rust client for the Frigate NVR HTTP API: events, review items… |
+| 2026-12-26 11:52:58 | [rsconnect_vizia](https://crates.io/crates/rsconnect_vizia) | 0.5.0 | 0 | Vizia bindings for rsconnect signals-based state |
+| 2026-12-26 12:00:25 | [elysia-drm](https://crates.io/crates/elysia-drm) | 0.1.0 | 0 | Pure-safe no_std Elysia DRM core: gpuvm, sched, exec WW-mutex, GEM lifecycle, d… |
+| 2026-12-26 12:00:30 | [elysia-eac-lockdown](https://crates.io/crates/elysia-eac-lockdown) | 0.1.0 | 0 | Endpoint access-control lockdown policy engine for Elysia |
+| 2026-12-26 12:00:34 | [elysia-epoll](https://crates.io/crates/elysia-epoll) | 0.1.0 | 0 | Pure-safe Linux epoll interest table, ctl operations, and event wire layout |
+| 2026-12-26 12:00:39 | [elysia-exit-state](https://crates.io/crates/elysia-exit-state) | 0.1.0 | 0 | Process exit-state and wait-status tracking primitives for Elysia |
+| 2026-12-26 12:00:43 | [elysia-flock](https://crates.io/crates/elysia-flock) | 0.1.0 | 0 | Pure-safe no_std BSD flock(2) opcode decoding and per-inode lock state machine |
+| 2026-12-26 12:04:38 | [reforge-adduser-skel-mode](https://crates.io/crates/reforge-adduser-skel-mode) | 0.1.0 | 0 | Preview permission bits Debian adduser requests for files and directories copie… |
+| 2026-12-26 12:05:37 | [rustchem-smarts](https://crates.io/crates/rustchem-smarts) | 0.4.0 | 0 | SMARTS substructure search for rustchem with RDKit semantics |
+| 2026-12-26 12:06:52 | [rustchem-align](https://crates.io/crates/rustchem-align) | 0.4.0 | 0 | Superposing molecules and measuring how far apart they are |
+| 2026-12-26 12:07:55 | [tibero-sys](https://crates.io/crates/tibero-sys) | 0.4.0 | 0 | Raw tbCLI interface of Tibero, loaded at run time from the vendor client |
+| 2026-12-26 12:08:01 | [tibero](https://crates.io/crates/tibero) | 0.4.0 | 0 | Asynchronous Tibero client: connection pool, transactions, prepared statements… |
+| 2026-12-26 12:13:41 | [cpclib-csl](https://crates.io/crates/cpclib-csl) | 0.12.0 | 0 | CSL (CPC Script Language) parser and types for Amstrad CPC emulator control |
+| 2026-12-26 12:13:49 | [cpclib-cslcli](https://crates.io/crates/cpclib-cslcli) | 0.12.0 | 0 | Command line tool to parse and validate CSL files |
+| 2026-12-26 12:13:53 | [cpclib-snacli](https://crates.io/crates/cpclib-snacli) | 0.12.0 | 0 | Command line tool to manipulate Amstrad CPC snapshots |
+| 2026-12-26 12:14:03 | [cpclib-orgams-ascii](https://crates.io/crates/cpclib-orgams-ascii) | 0.12.0 | 0 | Orgams ASCII format support for Amstrad CPC |
+| 2026-12-26 12:14:05 | [cpclib-z80flow](https://crates.io/crates/cpclib-z80flow) | 0.12.0 | 0 | Control flow and instruction semantics over a Z80 token slice - shared by the t… |
+| 2026-12-26 12:15:01 | [reforge-adduser-home](https://crates.io/crates/reforge-adduser-home) | 0.1.0 | 0 | Predict Debian adduser home creation, skeleton copy intent and ownership warnin… |
+| 2026-12-26 12:16:48 | [cpclib-borgams](https://crates.io/crates/cpclib-borgams) | 0.12.0 | 0 | Amstrad CPC crossdev toolchain |
+| 2026-12-26 12:20:40 | [pkai](https://crates.io/crates/pkai) | 3.0.0 | 0 | PkAI v3.0: Strongly-typed, viewer-isolated, multi-mode Pokémon AI battle protoc… |
+| 2026-12-26 12:21:24 | [uqa-sql-types](https://crates.io/crates/uqa-sql-types) | 0.8.5 | 0 | Shared SQL parameters, row descriptors, results and asynchronous engine interfa… |
 
 ## Data source
 

@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T11:19:15.446069Z,cpclib-amstrad-database,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,"Catalogues of Amstrad CPC / Amstrad Plus productions: Demozoo.org (with a local cache), Pouet.net, CPC-Power and CPC-Rulez.fr"
+2026-12-26T11:19:16.536902Z,nui-neon,0.1.0,0,0,https://github.com/kindkitchen/nui-neon,A Unix terminal multiplexer derived from authoritative KDL state and flexible navigation layouts
+2026-12-26T11:19:17.69459Z,cpclib-bemu-api,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,"The types of the bemu emulator's debug API: what its requests take and its replies give, with their JSON schemas. Shared by bemu (the server) and cpclib-dap (a client)"
+2026-12-26T11:19:19.506786Z,cpclib-build-argv-derive,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Derive macro that turns command line arguments back into the arguments' list
+2026-12-26T11:19:21.687786Z,cpclib-ocr,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,A naive OCR for Amstrad CPC screens: reads the text the firmware (or any program using its font) printed in a picture of the screen
+2026-12-26T11:19:24.103312Z,cpclib-chunks,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,"cpclib libraries related to the debug information emulators read: breakpoints (REMU, ACE, WinAPE) and symbols, in a snapshot, a cartridge or a file"
+2026-12-26T11:24:45.023863Z,siopechat-protocol,2.0.0,0,0,https://github.com/TahsinCr/siopechat-backend,"Shared wire protocol, framing, handshake, error codes, and domain types for SiopeChat Backend v2"
+2026-12-26T11:24:45.394302Z,rustchem-mcs,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,The maximum common substructure of two or more molecules
+2026-12-26T11:24:59.133755Z,siopechat-client,2.0.0,0,0,https://github.com/TahsinCr/siopechat-backend,Lightweight async Rust client SDK for siopechat-daemon (zero DB or provider dependencies)
+2026-12-26T11:26:03.76728Z,siopechat-backend,2.0.0,0,0,https://github.com/TahsinCr/siopechat-backend,"Pure Rust core engine for SiopeChat (SQLite actor, WebAI providers, streaming, scheduler)"
+2026-12-26T11:26:25.214267Z,siopechat-daemon,2.0.0,0,0,https://github.com/TahsinCr/siopechat-backend,Single-instance local background service for SiopeChat Backend v2
+2026-12-26T11:27:55.475624Z,rustchem-ms,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Mass spectrometry from structure: monoisotopic mass, adduct m/z, isotope patterns, MS/MS fragments"
+2026-12-26T11:29:07.70192Z,dashing-salesman,1.0.0,0,0,https://github.com/RobKuebler/dashing-salesman,A fast traveling salesman solver
+2026-12-26T11:32:53.046501Z,oxide-native,0.1.1,0,0,https://github.com/ponzu07/oxide-native,Describe native Android views in Rust and update them through React Native Fabric
+2026-12-26T11:33:16.821474Z,hyperlane-plugin-shadow,24.15.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path traffic shadowing and dark-launch mirroring middleware for Hyperlane with deterministic XxHash3_64 and per-thread xoroshiro128++ basis-point sampling, lock-free bounded non-b…"
+2026-12-26T11:38:56.653325Z,topolayout,0.1.0,0,0,https://github.com/yaozh16/topolayout,Dependency-free layered layout and orthogonal routing for directed multigraphs
+2026-12-26T11:39:40.484471Z,kaycue,0.1.0,0,0,https://github.com/ndavrs/KayCue,"Translates Kusto Query Language (KQL) into parameterized SQL, with row filters that users cannot remove"
+2026-12-26T11:39:42.761196Z,talechime-hf-hub,1.0.1,0,0,https://github.com/yexiyue/hf-hub,TaleChime fork of hf-hub with resumable HTTP and Xet downloads
+2026-12-26T11:39:53.535107Z,talechime-text,0.1.0,0,0,https://github.com/yexiyue/talechime,Native byte FST execution and fixed WeText token serialization
+2026-12-26T11:42:15.178421Z,netzy,0.0.1,0,0,https://github.com/bayramkotan/netzy,"A network engine: build a topology, type real device commands, and follow every packet. Library, command line and JSON interface"
+2026-12-26T11:43:01.779016Z,trengy,0.1.0,0,0,https://github.com/trengy-io/trengy-rust,Official client for the Trengy API: TRON Energy for USDT transfers.
+2026-12-26T11:44:05.098396Z,jstrid,0.1.0,0,0,https://github.com/yusuf-suterwala/jstrid,just a simple epub reader
+2026-12-26T11:44:56.980606Z,reforge-adduser-conflicts,0.1.0,0,0,,Replay Debian adduser user and group conflict checks from offline lookup results to explain failure codes.
+2026-12-26T11:46:09.35268Z,rustchem-nmr,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,NMR chemical shift prediction from structure: HOSE codes and shift tables learnt from assigned spectra
+2026-12-26T11:47:17.356889Z,rustchem-ocsr,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,Structures read from pictures (optical chemical structure recognition) for clean computer-drawn structures
+2026-12-26T11:47:45.510795Z,chronotriage,0.3.0,0,0,https://github.com/harsh-h4x/ChronoTriage,Offline normalization and reporting of authorized incident timeline exports
+2026-12-26T11:48:39.012318Z,pywui-pyo3-utils,0.10.0,0,0,https://github.com/pywui/pywui/,Utilities for PyO3
+2026-12-26T11:49:06.796352Z,flakemint,0.1.0,0,0,https://github.com/houseme/flakemint,"FlakeMint — High-performance, lock-free distributed ID generation for Rust."
+2026-12-26T11:50:09.861331Z,amule-ec,0.1.0,0,0,https://github.com/polblancoo/amule-ec,"Remote-control client for aMule / amuled over its External Connections (EC) protocol: downloads, search, pause and resume, folders."
+2026-12-26T11:52:25.284585Z,frigate-client,0.1.0,0,0,https://github.com/happyx94/frigate-client-rs,"Unofficial async Rust client for the Frigate NVR HTTP API: events, review items, recordings, snapshots, stats"
+2026-12-26T11:52:58.692447Z,rsconnect_vizia,0.5.0,0,0,https://github.com/guitarino/rsconnect,Vizia bindings for rsconnect signals-based state
+2026-12-26T12:00:25.86807Z,elysia-drm,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std Elysia DRM core: gpuvm, sched, exec WW-mutex, GEM lifecycle, dma-buf export/import, and Linux v7.4 timeline drm_syncobj"
+2026-12-26T12:00:30.332934Z,elysia-eac-lockdown,0.1.0,0,0,https://github.com/tyler274/Elysia,Endpoint access-control lockdown policy engine for Elysia
+2026-12-26T12:00:34.717428Z,elysia-epoll,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe Linux epoll interest table, ctl operations, and event wire layout"
+2026-12-26T12:00:39.154945Z,elysia-exit-state,0.1.0,0,0,https://github.com/tyler274/Elysia,Process exit-state and wait-status tracking primitives for Elysia
+2026-12-26T12:00:43.491693Z,elysia-flock,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std BSD flock(2) opcode decoding and per-inode lock state machine
+2026-12-26T12:04:38.114082Z,reforge-adduser-skel-mode,0.1.0,0,0,,Preview permission bits Debian adduser requests for files and directories copied from a home skeleton.
+2026-12-26T12:05:37.210531Z,rustchem-smarts,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,SMARTS substructure search for rustchem with RDKit semantics
+2026-12-26T12:06:52.542903Z,rustchem-align,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,Superposing molecules and measuring how far apart they are
+2026-12-26T12:07:55.019768Z,tibero-sys,0.4.0,0,0,https://github.com/coimstark/tibero-rs,"Raw tbCLI interface of Tibero, loaded at run time from the vendor client"
+2026-12-26T12:08:01.913799Z,tibero,0.4.0,0,0,https://github.com/coimstark/tibero-rs,"Asynchronous Tibero client: connection pool, transactions, prepared statements and typed rows on the vendor's native client"
+2026-12-26T12:13:41.473599Z,cpclib-csl,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,CSL (CPC Script Language) parser and types for Amstrad CPC emulator control
+2026-12-26T12:13:49.007269Z,cpclib-cslcli,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Command line tool to parse and validate CSL files
+2026-12-26T12:13:53.934098Z,cpclib-snacli,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Command line tool to manipulate Amstrad CPC snapshots
+2026-12-26T12:14:03.343243Z,cpclib-orgams-ascii,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Orgams ASCII format support for Amstrad CPC
+2026-12-26T12:14:05.971527Z,cpclib-z80flow,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Control flow and instruction semantics over a Z80 token slice - shared by the timing analyses and the peephole optimizer
+2026-12-26T12:15:01.719393Z,reforge-adduser-home,0.1.0,0,0,,"Predict Debian adduser home creation, skeleton copy intent and ownership warnings from an offline snapshot."
+2026-12-26T12:16:48.458254Z,cpclib-borgams,0.12.0,0,0,https://github.com/cpcsdk/rust.cpclib,Amstrad CPC crossdev toolchain
+2026-12-26T12:20:40.010753Z,pkai,3.0.0,0,0,https://github.com/pokax/pkai,"PkAI v3.0: Strongly-typed, viewer-isolated, multi-mode Pokémon AI battle protocol, O(1) action codecs, streaming compressed JSONL I/O, and Pokémon Showdown adapter"
+2026-12-26T12:21:24.015064Z,uqa-sql-types,0.8.5,0,0,https://github.com/cognica-io/uqa-engine,"Shared SQL parameters, row descriptors, results and asynchronous engine interface"
