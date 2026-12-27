@@ -1,0 +1,75 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T10:18:46.445322Z,openpad-plus-engines,2.13.1,0,0,https://github.com/NullDev81/openpad-plus,"Syntax highlighting, diff, JSON, encoding, hex, autocomplete, and line-operation engines for OpenPad+"
+2026-12-27T10:19:29.934713Z,kesha,0.0.1,0,0,,"Hair as streamed models: hair, beards, brows, lashes, fur and manes, on the MotherBox kernel"
+2026-12-27T10:19:33.760631Z,ambara,0.0.1,0,0,,"Clothing as streamed models: garments, armour, capes and straps that follow a body, on the MotherBox kernel"
+2026-12-27T10:19:37.396175Z,phastos,0.0.1,0,0,,"Machines as streamed models: vehicles, robots, implants and mechanical limbs, on the MotherBox kernel"
+2026-12-27T10:19:40.099189Z,openpad-plus-ui,2.13.1,0,0,https://github.com/NullDev81/openpad-plus,Desktop UI shell for OpenPad+
+2026-12-27T10:19:40.751484Z,twacha,0.0.1,0,0,,"PBR materials for streamed models: colour, roughness, metalness and relief, made from a seed"
+2026-12-27T10:20:41.589983Z,bearing-uncertainty,0.1.0,0,0,https://github.com/SuperInstance/bearing-uncertainty,"Honest uncertainty for bearing-only estimation: verdicts on what cannot be known from this point of view, covariance ellipse, weak-geometry detection, required-baseline planning"
+2026-12-27T10:22:58.252917Z,cascette-protocol,0.3.1,0,0,https://github.com/wowemulation-dev/cascette-rs,NGDP/CASC protocol implementation with Ribbit/TACT service discovery and CDN content delivery
+2026-12-27T10:24:03.834726Z,sync-value,0.1.0,0,0,https://github.com/RasmusBruhn/sync-value,This package implements a SyncValue which hooks a value up to a storage like a file ensuring that the storage is kept up to date
+2026-12-27T10:24:15.798899Z,hyperlane-plugin-trailing-slash,24.69.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation SEO canonical URL trailing-slash normalizer and open-redirect-safe redirector middleware plugin for Hyperlane with 16-byte NEON/SSE2 and 8-byte SWAR path safety validation, file-exten…"
+2026-12-27T10:24:27.982536Z,reforge-deluser-mode,0.1.0,0,0,,"Inspect Debian deluser and delgroup mode selection, captured names and early argument failures offline."
+2026-12-27T10:26:31.716381Z,zan-build,0.0.13,0,0,https://github.com/tamnd/zan,Build the modules of a Lake workspace with the same files that Lake writes.
+2026-12-27T10:27:00.368556Z,zan-pack,0.0.13,0,0,https://github.com/tamnd/zan,"The bundle format of `zan pack`: write a bundle, read an untrusted one, and check each part."
+2026-12-27T10:27:15.591353Z,hyperlane-plugin-vary-normalize,24.69.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Zero-allocation hot-path CDN and reverse-proxy cache-hit-ratio optimizer (Vary and cache-key header normalization) middleware plugin for Hyperlane with canonical Accept-Encoding/Accept-Language/Save-…
+2026-12-27T10:28:40.173091Z,hitechcloud-pdp,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-pdp-sdk,Official Rust SDK for HiTechCloud PDP Suite — Consent API
+2026-12-27T10:29:46.51348Z,remotesync-noq-proto,1.7.0,0,0,https://github.com/sunipkm/remotesync,"noq-proto 1.7.0 with RemoteSync's changes: congestion control by stream priority, send buffers limited by priority, and paths sent in turn"
+2026-12-27T10:29:54.175403Z,remotesync-noq,1.7.0,0,0,https://github.com/sunipkm/remotesync,"noq 1.7.0, unchanged, on RemoteSync's noq-proto (remotesync-noq-proto): a QUIC implementation"
+2026-12-27T10:30:16.460772Z,remotesync-iroh-relay,1.7.0,0,0,https://github.com/sunipkm/remotesync,"iroh-relay 1.7.0, unchanged, on RemoteSync's noq (remotesync-noq): iroh's relay server and client"
+2026-12-27T10:30:41.574971Z,spectral-gap,0.1.0,0,0,https://github.com/SuperInstance/spectral-gap,"Spectral gap (lambda2 / algebraic connectivity) estimation with residual certificates: Lanczos with deflation, normalized gap, Cheeger bounds, Fiedler sweep conductance"
+2026-12-27T10:32:59.6865Z,cascette-installation,0.3.1,0,0,https://github.com/wowemulation-dev/cascette-rs,"CASC installation pipeline: install, extract, verify, and repair operations"
+2026-12-27T10:38:19.688083Z,cinis-http-router,0.1.0,0,0,https://github.com/CinisBorn/http-router,Small HTTP/1.1 router
+2026-12-27T10:38:55.205908Z,ruza,0.1.0-alpha.1,0,0,https://github.com/clipslip-beat/ruza,"Durable agent runtime for Rust: agents, workflows, tool approvals and crash recovery on SQLite"
+2026-12-27T10:38:59.978749Z,ruza-tools,0.1.0-alpha.1,0,0,https://github.com/clipslip-beat/ruza,"Built-in local tools for Ruza agents: sandboxed file reads, search, edits and shell commands"
+2026-12-27T10:39:02.048144Z,ruza-client,0.1.0-alpha.1,0,0,https://github.com/clipslip-beat/ruza,Typed HTTP and WebSocket client for the Ruza /v1 protocol
+2026-12-27T10:39:04.731891Z,ruza-server,0.1.0-alpha.1,0,0,https://github.com/clipslip-beat/ruza,HTTP and WebSocket server for the Ruza /v1 protocol
+2026-12-27T10:39:07.08063Z,ruza-tui,0.1.0-alpha.1,0,0,https://github.com/clipslip-beat/ruza,"Terminal interface for Ruza agents: streaming replies, tool approvals and resumable sessions over /v1"
+2026-12-27T10:39:07.183996Z,hitechcloud-pki,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-pki-sdk,Official Rust SDK for HiTechCloud Private PKI — Public Repository
+2026-12-27T10:40:43.382085Z,fuel-meter,0.1.0,0,0,https://github.com/SuperInstance/fuel-meter,"Fuel-metered execution primitives: atomic charge-before-work, hierarchical split/refund budgets with conservation invariant, deterministic cost tables, metered iteration, thread-safe shared fuel"
+2026-12-27T10:42:43.664508Z,reforge-adduser-local-account,0.1.0,0,0,,Diagnose account parameter checks in the Debian adduser.local example hook offline from saved lookup results.
+2026-12-27T10:42:44.929424Z,cascette-maintenance,0.3.1,0,0,https://github.com/wowemulation-dev/cascette-rs,Maintenance operations for local CASC installations
+2026-12-27T10:46:09.747064Z,cuno-engine,0.8.0,0,0,https://github.com/itsakeyfut/cuno,"The build graph's types and their execution: running steps in parallel, change detection's records, and the headers a compiler reports."
+2026-12-27T10:49:14.521051Z,ruza-cli,0.1.0-alpha.1,0,0,https://github.com/clipslip-beat/ruza,"The `ruza` command for the Ruza agent runtime: /v1 server, project tools and an example terminal coding agent"
+2026-12-27T10:49:36.282974Z,hitechcloud-rdap,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-rdap-sdk,Official Rust SDK for HiTechCloud RDAP
+2026-12-27T10:49:48.972434Z,mapsql-sys,2.2.0,0,0,https://github.com/Once-1296/Custom_SQL_Journey,"Raw bindings to MapSQL's C API, with MapSQL compiled in from its amalgamation"
+2026-12-27T10:49:51.642154Z,mapsql,2.2.0,0,0,https://github.com/Once-1296/Custom_SQL_Journey,MapSQL for Rust: a SQL database whose storage layout you choose
+2026-12-27T10:50:41.069608Z,trit-algebra,0.1.0,0,0,https://github.com/SuperInstance/trit-algebra,"Balanced ternary as one algebra: Trit/Z3, exact balanced-ternary integers, 5-trits-per-byte packing, lattice logic, polynomials and a trit trie. Zero dependencies."
+2026-12-27T10:51:10.303033Z,tencent-cloud-common-derive,0.2.0,0,0,https://github.com/jefferywang/tencent-cloud-sdk,Derive macros for Tencent Cloud SDK common types
+2026-12-27T10:51:18.610535Z,tencent-cloud-dnspod,0.2.0,0,0,https://github.com/jefferywang/tencent-cloud-sdk,Tencent Cloud DNSPod Rust SDK
+2026-12-27T10:51:24.162398Z,tencent-cloud-ssl,0.2.0,0,0,https://github.com/jefferywang/tencent-cloud-sdk,Tencent Cloud SSL Certificate Rust SDK
+2026-12-27T10:51:35.278862Z,tencent-cloud,0.2.0,0,0,https://github.com/jefferywang/tencent-cloud-sdk,Tencent Cloud Rust SDK facade with per-product features
+2026-12-27T10:55:22.061694Z,record_filter,0.1.0,0,0,https://github.com/ifeanyi-ugwu/winston_logger_rs,"A serializable filter over structured records, with exact pushdown to a store"
+2026-12-27T10:55:24.530218Z,winston_streams,0.1.0,0,0,https://github.com/ifeanyi-ugwu/winston_logger_rs,WHATWG streams adapters for winston transports
+2026-12-27T10:57:49.082695Z,monotelemetry-core,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,"Shared event, scope, and sink types for MonoTelemetry."
+2026-12-27T10:57:51.611368Z,monotelemetry-macros,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,Field parsing for the MonoTelemetry event macro.
+2026-12-27T10:58:18.389451Z,hyperlane-plugin-accept-patch,24.77.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation RFC 5789 Accept-Patch, Linked Data Accept-Post, and Allow capability enforcement and advertisement middleware plugin for Hyperlane with 6-instruction NEON vqtbl1q_u8 and 16-byte SSE2/…"
+2026-12-27T10:58:23.770324Z,qedra-cartridge-python-firestore,0.2.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed cartridge: Python repositories storing a model's classes in Google Cloud Firestore
+2026-12-27T10:58:25.791409Z,qedra-cartridge-python-mcp,0.2.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed cartridge: a Python MCP server serving the model's operations as tools
+2026-12-27T10:58:28.079308Z,qedra-cartridge-python-types,0.2.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed cartridge: the types of a model's data as a typed Python package
+2026-12-27T10:58:38.820659Z,qedra-cartridge-typescript-types,0.2.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed cartridge: the types of a model's data as a typed TypeScript package
+2026-12-27T10:58:48.737699Z,qedra-ask,0.2.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"Questions asked of a model in controlled language, answered from the model with its own sentences"
+2026-12-27T10:59:28.869246Z,pgx2-raster,1.1.2,0,0,https://github.com/AquilaXk/pgx2,Pure-Rust 4x4 POPCNT antialiasing CPU rasterizer and dirty-tile compositor
+2026-12-27T10:59:34.746642Z,pgx2,1.1.2,0,0,https://github.com/AquilaXk/pgx2,Pure-Rust IWA (.pages) archive document engine facade
+2026-12-27T11:00:04.383441Z,hitechcloud-software-licenses,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-software-licenses-sdk,Official Rust SDK for HiTechCloud Software Licenses
+2026-12-27T11:00:55.874479Z,docx4-flate,0.9.0,0,0,https://github.com/AquilaXk/docx4,Pure-Rust spec-compliant RFC 1950/1951 deflate/zlib codec and Slicing-by-4 IEEE 802.3 CRC-32
+2026-12-27T11:00:59.477259Z,docx4-image,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Pure-Rust spec-compliant PNG, APNG, JPEG, GIF, BMP, TIFF, WebP, ICO, TGA, and PNM decoder"
+2026-12-27T11:01:03.733454Z,docx4-metafile,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Pure-Rust spec-compliant WMF, EMF, and EMF+ vector metafile decoder"
+2026-12-27T11:01:25.344909Z,math-agent-core,0.1.0,0,0,https://github.com/SuperInstance/math-agent-core,"One agent runtime, mathematics as plug-in domains: free probability, information geometry and optimal transport as trait impls with theorems as tests"
+2026-12-27T11:01:32.519667Z,qedra-evaluate,0.2.0,0,0,https://github.com/Alter-Ego-Eng/qedra,The rules of a checked model evaluated on facts that may be partly unknown
+2026-12-27T11:04:36.023227Z,monotelemetry,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,Structured events with scoped context for Rust.
+2026-12-27T11:04:45.253523Z,monotelemetry-batch,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,Batch delivery for MonoTelemetry sinks.
+2026-12-27T11:04:54.317052Z,monotelemetry-log,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,Translate dependency log records into MonoTelemetry events.
+2026-12-27T11:05:02.926373Z,monotelemetry-tracing,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,Translate dependency tracing events into MonoTelemetry events.
+2026-12-27T11:07:03.882635Z,lightkeel-core,0.6.0,0,0,https://github.com/lightkeel/lightkeel,Scheduler and task types shared by the Lightkeel server and its Rust SDK
+2026-12-27T11:07:05.505282Z,lightkeel-sdk,0.6.0,0,0,https://github.com/lightkeel/lightkeel,"Client and worker for Lightkeel: queues, limits, retries and workflows on PostgreSQL"
+2026-12-27T11:07:09.098764Z,tlp-pd-rs,1.11.0,0,0,https://github.com/Unknown2077/tlp-pd-rs,Rust implementation of TLP Profiles Daemon (tlp-pd)
+2026-12-27T11:08:38.677517Z,monotelemetry-opentelemetry,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,Capture OpenTelemetry spans and export MonoTelemetry events as log records.
+2026-12-27T11:10:32.941713Z,hitechcloud-storage,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-storage-sdk,Official Rust SDK for HiTechCloud Storage
+2026-12-27T11:10:40.476592Z,symbolic-music-core,0.1.0,0,0,https://github.com/SuperInstance/symbolic-music-core,"One symbolic-music representation — events on a tempo map — with PLR harmony, tensor views and exact MIDI wire round-trip as views of the same events"
+2026-12-27T11:11:32.374764Z,qedra-core,0.2.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"qed as a library: read, check, change and generate from models held in memory"
+2026-12-27T11:12:05.34461Z,reforge-adduser-local-modes,0.1.0,0,0,,"Audit Debian adduser.local service directory and file modes, fallback values and warnings from saved settings."
+2026-12-27T11:14:00.441671Z,base-conformance,0.1.0,0,0,https://github.com/base-rs/base-conformance,"Shared case model, interpreter, wire driver and runner for conformance suites of protocol implementations"
+2026-12-27T11:14:07.968884Z,bake-conformance,0.1.0,0,0,https://github.com/base-rs/base-conformance,Bake tasks for conformance suites built on base-conformance: corpus updates and the independence check
+2026-12-27T11:14:24.826086Z,opensearch-cli,0.3.4,0,0,https://github.com/aparo/opensearch-client-rs,Command line interface for OpenSearch
+2026-12-27T11:15:16.157107Z,hyperlane-plugin-clickjacking-guard,24.77.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Zero-allocation hot-path enterprise OWASP Clickjacking and UI Redressing defense middleware for Hyperlane combining request-phase Sec-Fetch-Dest/Sec-Fetch-Site/Origin/Referer frame-embedding inspecti…
