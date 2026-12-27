@@ -1,0 +1,131 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T18:21:59.38351Z,reforge-adequate-conffiles,0.1.0,0,0,,Find obsolete Debian configuration files in saved dpkg-query reports using adequate ownership and local change rules.
+2026-12-27T18:22:10.320467Z,tk-linux-mount,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Bounded mount namespace topology and transaction planning contracts
+2026-12-27T18:23:33.474467Z,rumi-mesh-tet,0.1.0,0,0,https://github.com/ELEOptics/rumi,Delaunay tetrahedral meshes of point sets and of the inside of closed surfaces. Part of rumi: start with rumi-fea or rumi-cli
+2026-12-27T18:24:04.251677Z,scafra-config-google,2.0.0,0,0,https://github.com/Scafra/Scafra,Settings of Scafra applications from Google Secret Manager
+2026-12-27T18:25:37.350705Z,jibit,0.1.0,0,0,https://github.com/kfv/jibit-rs,"Unofficial client for Jibit: payment gateway, accounts, identity enquiries, biometrics, SMS and digital contracts"
+2026-12-27T18:29:15.583624Z,rondine-cli,0.0.1,0,0,https://github.com/aaaristo/rondine,"The rondine command: init, describe, start (local runtime with hot reload), test"
+2026-12-27T18:29:34.560331Z,proto-packet-codec,0.5.0,0,0,https://github.com/proto-packet/proto-packet,This library aids in reading and writing encoded ProtoPacket values without generated code.
+2026-12-27T18:29:36.080281Z,proto-packet-build,0.5.0,0,0,https://github.com/proto-packet/proto-packet,This library compiles ProtoPacket schemas in the build script of a crate.
+2026-12-27T18:30:22.305183Z,labeled-array,0.1.0,0,0,https://github.com/SuperInstance/labeled-array,"Labeled N-d arrays: named dimensions with coordinates, label alignment and broadcasting, selection, groupby, rolling, interpolation"
+2026-12-27T18:32:08.757436Z,tk-linux-fsnotify,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Bounded fsnotify watch and permission planning contracts
+2026-12-27T18:32:46.653327Z,reforge-adequate-copyright,0.1.0,0,0,,Find missing Debian copyright paths in a saved package inventory using adequate multiarch rules.
+2026-12-27T18:33:43.64168Z,rumi-parts,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Discs, lenses, barrels, spacers and retainers built from their dimensions, with named faces. Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T18:34:02.970483Z,scafra-config-vault,2.0.0,0,0,https://github.com/Scafra/Scafra,Settings of Scafra applications from HashiCorp Vault and OpenBao
+2026-12-27T18:35:34.867402Z,svod-plugin-sdk,0.2.0,0,0,https://github.com/svod-platform/svod-plugin-sdk,SVOD dynamic plugin client and server for Rust.
+2026-12-27T18:36:16.405429Z,cadmpeg-codec-zw3d,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,"Read ZW3D (.z3, .z3prt, .z3asm) and legacy VX CAD/CAM container files."
+2026-12-27T18:36:17.978165Z,cadmpeg-f3d-native,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,"Autodesk Fusion .f3d native record, history, and arena data types."
+2026-12-27T18:36:18.754899Z,cadmpeg-lower,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Lowering of cadmpeg CAD models to the constructs of a target format.
+2026-12-27T18:36:20.728529Z,solarix-reactivity,0.1.0,0,0,https://github.com/JudahAragao/solarix,"Fine-grained reactive system for Solarix: create_signal, create_effect, create_memo."
+2026-12-27T18:36:20.990329Z,cadmpeg-codec-3dxml,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Read Dassault Systemes 3DXML archives and standalone XML documents.
+2026-12-27T18:36:23.741985Z,cadmpeg-codec-dgn,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Read Bentley MicroStation DGN V7 and V8 design files.
+2026-12-27T18:36:47.218167Z,solarix-dom,0.1.0,0,0,https://github.com/JudahAragao/solarix,"Real DOM primitives for Solarix (template cloning, node navigation, text/attribute mutation, events)."
+2026-12-27T18:36:55.530696Z,solarix-ssr,0.1.0,0,0,https://github.com/JudahAragao/solarix,Solarix SSR generator: HTML strings with hydration markers.
+2026-12-27T18:37:07.309422Z,solarix-compiler,0.1.0,0,0,https://github.com/JudahAragao/solarix,Solarix transpiler: compiles .rsx into .rs (client web-sys and server HTML backends).
+2026-12-27T18:37:17.765169Z,solarix,0.1.0,0,0,https://github.com/JudahAragao/solarix,"Solarix meta-crate: re-exports solarix-reactivity, solarix-dom and solarix-ssr."
+2026-12-27T18:38:13.351534Z,toshi-vt-ratatui,0.1.0,0,0,https://github.com/toshicloud/term,ratatui-core embedded terminal widget backed by toshi-vt with incremental dirty-row diffing and paste/key encoding
+2026-12-27T18:39:12.035788Z,dad-venue-add-decimals,0.1.0,0,0,https://github.com/solana-dad/router,"The Saber (Decimals) module: wrappers that mint a token of more decimals against the one they hold and give it back, at a fixed rate."
+2026-12-27T18:39:18.360903Z,dad-venue-aldrin,0.1.0,0,0,https://github.com/solana-dad/router,The Aldrin module: the constant-product pools of its first AMM program.
+2026-12-27T18:39:23.070545Z,dad-venue-bankineco,0.1.0,0,0,https://github.com/solana-dad/router,"The Perena Star module: vaults whose share is minted and burnt for their base asset at what the vault says a share is worth, less a fee each way."
+2026-12-27T18:39:27.884172Z,dad-venue-bonkswap,0.1.0,0,0,https://github.com/solana-dad/router,"The Bonkswap module: constant-product pools on reserves the pool's own account keeps, and the base of the deploys built from its source."
+2026-12-27T18:39:32.789227Z,dad-venue-boop-fun,0.1.0,0,0,https://github.com/solana-dad/router,"Boop.fun as a protocol module: one launch curve per coin, paid in native SOL, priced from the curve's SOL alone."
+2026-12-27T18:40:31.522776Z,rustial-renderer-scena,0.9.1,0,0,https://github.com/federicomarcantognini/rustial,Scena scene-graph renderer for the rustial 2.5D map engine
+2026-12-27T18:41:30.281185Z,sinkhorn-core,0.1.0,0,0,https://github.com/SuperInstance/sinkhorn-core,"Optimal transport core: log-domain Sinkhorn with duality-gap certificates, exact EMD by min-cost flow, 1-D Wasserstein, sliced Wasserstein, barycenters"
+2026-12-27T18:42:10.410762Z,tensa-nemotron,0.16.0,0,0,https://github.com/tyrchen/tensa,Backend-generic Metal / CUDA hybrid Mamba-2 + ReLU^2 MoE + NoPE GQA inference engine for Nemotron-H (Nemotron-Labs Cascade-3-30B-A3B)
+2026-12-27T18:42:15.086183Z,tk-linux-pseudofs,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Linux procfs and sysfs nodes and text contracts for no_std kernels
+2026-12-27T18:43:55.072571Z,rumi-step,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Reader of STEP CAD files (AP203, AP214, AP242) into solids. Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T18:44:03.585489Z,reforge-adequate-debconf-tags,0.1.0,0,0,,Preview the Debian adequate debconf tag list and its 64 KiB fallback before command formatting.
+2026-12-27T18:44:03.738776Z,scafra-data-seaorm,2.0.0,0,0,https://github.com/Scafra/Scafra,"SeaORM in Scafra applications, in the same transactions as repositories"
+2026-12-27T18:45:28.925032Z,rih-core,0.1.0-alpha.1,0,0,https://github.com/geethudinoyt/rih,"Core reactive state, geometry, events, and theme primitives for RIH"
+2026-12-27T18:45:40.275259Z,rih-layout,0.1.0-alpha.1,0,0,https://github.com/geethudinoyt/rih,Custom Flexbox and Grid layout engine for RIH
+2026-12-27T18:45:51.193016Z,rih-text,0.1.0-alpha.1,0,0,https://github.com/geethudinoyt/rih,Backend-neutral text contracts and optional Cosmic Text shaping for RIH
+2026-12-27T18:46:03.507913Z,rih-render,0.1.0-alpha.1,0,0,https://github.com/geethudinoyt/rih,Platform-agnostic 2D scene graph and draw command list for RIH
+2026-12-27T18:47:45.549107Z,prizel-core,1.2.0,0,0,https://github.com/bartutpc/prizel,Offline-first file conversion core library supporting 56 formats and built-in PDF tools
+2026-12-27T18:47:53.6801Z,svod-plugin-rbac,0.1.0,0,0,https://github.com/svod-platform/svod-plugin-rbac,Check permissions for an action on a specific resource.
+2026-12-27T18:48:10.023929Z,dad-venue-crema,0.1.0,0,0,https://github.com/solana-dad/router,"Crema as a protocol module: its concentrated-liquidity pools, their tick arrays and the map of them, the walk of a swap tick by tick, and its swap instruction."
+2026-12-27T18:48:23.08193Z,prizel-cli,1.2.0,0,0,https://github.com/bartutpc/prizel,Offline-first CLI file converter supporting 56 formats across 9 categories
+2026-12-27T18:50:21.005396Z,rih-widgets,0.1.0-alpha.1,0,0,https://github.com/geethudinoyt/rih,Batteries-included standard widget library for RIH
+2026-12-27T18:50:52.975741Z,bloodgres-lib-x86_64-unknown-linux-gnu,0.5.0,0,0,https://github.com/bloodgres/bloodgres,Prebuilt Bloodgres native library for x86_64-unknown-linux-gnu
+2026-12-27T18:50:58.09639Z,bloodgres-lib-aarch64-unknown-linux-gnu,0.5.0,0,0,https://github.com/bloodgres/bloodgres,Prebuilt Bloodgres native library for aarch64-unknown-linux-gnu
+2026-12-27T18:51:03.364611Z,bloodgres-lib-aarch64-apple-darwin,0.5.0,0,0,https://github.com/bloodgres/bloodgres,Prebuilt Bloodgres native library for aarch64-apple-darwin
+2026-12-27T18:51:59.083746Z,baumix,0.1.0,0,0,https://github.com/zinedinp/baumix,Huffman and prefix codes sized for the CPU's caches: a fast format of its own and the entropy layer of common standards
+2026-12-27T18:52:00.453577Z,bloodgres-sys,0.5.0,0,0,https://github.com/bloodgres/bloodgres,Raw C-ABI bindings to the Bloodgres embedded PostgreSQL-dialect engine
+2026-12-27T18:52:08.223575Z,tk-linux-time,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Pure Linux clock and timex ABI policy
+2026-12-27T18:52:11.361912Z,rexkit-block,0.1.0,0,0,https://github.com/ZBGC/rexkit,Rust custom block harness and Rex 1.1.0-preview Lua shim generator
+2026-12-27T18:52:11.952681Z,rexkit-cli,0.1.0,0,0,https://github.com/ZBGC/rexkit,"Create, install, and live-reload Superlogical Rex blocks written in Rust"
+2026-12-27T18:52:12.196731Z,rexkit-osc,0.1.0,0,0,https://github.com/ZBGC/rexkit,Zero-dependency Rust implementation of Rex's OSC 7501 Program Status Protocol
+2026-12-27T18:52:13.576569Z,rexkit-api,0.1.0,0,0,https://github.com/ZBGC/rexkit,"Typed async Rust client, event stream, and schema codegen for Superlogical Rex's Server API"
+2026-12-27T18:52:13.90179Z,rexkit-usage,0.1.0,0,0,https://github.com/ZBGC/rexkit,Rex block with usage bars for Claude Code and Antigravity
+2026-12-27T18:52:16.369885Z,hyperlane-plugin-stale-while-revalidate,24.89.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Zero-allocation RFC 5861 stale-while-revalidate and stale-if-error Cache-Control directive compiler and middleware plugin for Hyperlane with 16-byte NEON/SSE2 and 8-byte SWAR existing Cache-Control i…
+2026-12-27T18:52:19.367332Z,bloodgres,0.5.0,0,0,https://github.com/bloodgres/bloodgres,"Embeddable, 10x-efficient PostgreSQL-dialect database written in Blood for Laravel Rust"
+2026-12-27T18:52:38.708408Z,symreg-core,0.1.0,0,0,https://github.com/SuperInstance/symreg-core,"Symbolic regression core: genetic programming over expression trees with Pareto accuracy/complexity frontier, linear-scaling constant fit, seeded determinism"
+2026-12-27T18:53:41.461396Z,apside,0.6.0,0,0,https://github.com/Siderust/apside,"Domain-agnostic Keplerian dynamics: typed anomaly solvers, elements, propagation, Lambert, and transfer search."
+2026-12-27T18:54:02.848668Z,jade-waz,0.1.0,0,0,https://github.com/genmeta/gmutils,"WAZ archives, package requirements and offline signature verification for Jade"
+2026-12-27T18:54:03.795708Z,scafra-grpc,2.0.0,0,0,https://github.com/Scafra/Scafra,"gRPC services and clients with tonic, for Scafra applications"
+2026-12-27T18:54:08.616488Z,rumi-mesh-inhouse,0.1.0,0,0,https://github.com/ELEOptics/rumi,"rumi's own mesher: STEP files or parts from dimensions to tetrahedra, and lens shapes to hexahedra and wedges. Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T18:54:37.920612Z,nalgo-charts-time,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"Moments, calendar dates and time zone tables for nalgo-charts"
+2026-12-27T18:54:43.169121Z,nalgo-charts-detect,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"Chart pattern detection on closed bars: pivots, lines, pattern rules, stages and quality"
+2026-12-27T18:54:45.872924Z,reforge-adequate-elf-path,0.1.0,0,0,,Reconstruct Debian adequate ELF diagnostic paths and suppress duplicate link reports from offline snapshots.
+2026-12-27T18:54:49.771825Z,nalgo-charts-core,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"Candle chart engine: bars, view, scales, panes, input, motion and layered painting"
+2026-12-27T18:54:57.07948Z,nalgo-charts-lang,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"The nalgo-charts indicator language: parser, checker, indicator functions and chart runner"
+2026-12-27T18:55:03.793413Z,nalgo-charts-alerts,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,Price alert lines for nalgo-charts
+2026-12-27T18:55:18.38227Z,bitmapsbrs-core,0.1.0,0,0,https://github.com/sharriffajar/bitmapsbrs,"Zero-dependency pure-Rust PGS, DVB-SUB, and VobSub bitmap subtitle decoder and alpha compositor"
+2026-12-27T18:55:21.317712Z,deintrs-core,0.1.0,0,0,https://github.com/sharriffajar/deintrs,"Pure-Rust core video deinterlacing engine (yadif, bwdif, estdif) with zero external crates"
+2026-12-27T18:55:28.960371Z,rnnoisers-core,0.1.0,0,0,https://github.com/sharriffajar/rnnoisers,Zero-dependency pure-Rust bs2b crossfeed and Bark-scale speech denoising core engine
+2026-12-27T18:55:30.263301Z,lamers-core,0.1.0,0,0,https://github.com/sharriffajar/lamers,Pure-Rust MPEG-1 Layer III MP3 encoder core engine for lamers
+2026-12-27T18:55:31.946973Z,bitmapsbrs,0.1.0,0,0,https://github.com/sharriffajar/bitmapsbrs,Pure-Rust Bitmap Subtitle Decoder & Compositor (PGS / DVB-SUB / VobSub)
+2026-12-27T18:55:45.420286Z,rih-studio,0.1.0-alpha.1,0,0,https://github.com/geethudinoyt/rih,Visual Form Designer and two-way UI schema for RIH
+2026-12-27T18:56:45.768003Z,dad-venue-dexlab,0.1.0,0,0,https://github.com/solana-dad/router,"The DexLab module: constant-product pools on its deploy of the token-swap program FluxBeam runs, Token-2022 mints included."
+2026-12-27T18:56:58.976186Z,x-tangent-lab-machine,0.1.0,0,0,https://github.com/x-tangent-lab/machine,"Describe state machines, combine them, check them, explore every path they can take, and run them."
+2026-12-27T18:57:16.634505Z,hyperlane-plugin-strict-origin-check,24.89.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path modern cross-origin and CSRF origin verification middleware plugin for Hyperlane combining single-pass Sec-Fetch-Site, Origin, Referer, Host, X-Forwarded-Host, X-Forwarded-Pr…"
+2026-12-27T18:58:10.47335Z,svod-plugin-sse,0.1.0,0,0,https://github.com/svod-platform/svod-plugin-sse,Authenticated server-sent events for SVOD applications.
+2026-12-27T18:59:24.164703Z,kalam-core,2.0.0,0,0,https://github.com/fahara02/symlab-kalam,"When an editor's derived work runs: after the paint, once per burst of typing, by priority, in slices, with per-listener timings. A pure state machine with no dependencies."
+2026-12-27T18:59:56.352166Z,kalam-ffi,2.0.0,0,0,https://github.com/fahara02/symlab-kalam,"Kalam's C ABI, also exported from WebAssembly: the scheduler for Dart, Swift, Kotlin and C hosts."
+2026-12-27T19:00:09.996935Z,ison-core,2.0.0,0,0,https://github.com/fahara02/symlab-ison,"Sound in at any rate, 16 kHz mono PCM16 frames out, every sample accounted for: framing, a windowed-sinc resampler, a bounded buffer pool and typed errors. No dependencies."
+2026-12-27T19:00:43.510446Z,ison-native,2.0.0,0,0,https://github.com/fahara02/symlab-ison,"Ison on the system microphone (WASAPI, Core Audio, ALSA, AAudio through cpal): 16 kHz mono PCM16 frames, sample-exact, with a typed error naming the first lost sample."
+2026-12-27T19:00:57.298785Z,portmirror,0.1.0,0,0,https://github.com/romnn/portmirror,Mirror every TCP port a remote Linux host listens on over one ssh connection
+2026-12-27T19:00:59.621233Z,rnnoisers,0.1.0,0,0,https://github.com/sharriffajar/rnnoisers,Pure-Rust audio restoration toolkit: drop-in libbs2b.so.0 crossfeed and Bark-scale speech denoising
+2026-12-27T19:01:17.926068Z,ison-shruti,2.0.0,0,0,https://github.com/fahara02/symlab-ison,"Ison's 16 kHz frames as a Shruti dictation's commands: parts cut where the host says, or at silence by a pluggable speech detector."
+2026-12-27T19:02:10.535744Z,tk-linux-cred,0.2.0,0,0,https://github.com/chenty2333/TheKernel,"Typed credential, namespace, exec, and commoncap policy for no_std Linux ABI kernels"
+2026-12-27T19:02:47.270665Z,rexkit,0.1.0,0,0,https://github.com/ZBGC/rexkit,"Idiomatic Rust SDK for Superlogical Rex: OSC 7501 status, typed Server API, events, and custom blocks"
+2026-12-27T19:02:56.313089Z,ferrijs-engine-sys,0.15.0,0,0,https://github.com/salamaashoush/rquickjs,"The C part of ferrijs-engine: quickjs-ng with patches, and its bindings"
+2026-12-27T19:03:04.644547Z,ferrijs-engine-core,0.15.0,0,0,https://github.com/salamaashoush/rquickjs,"The core of ferrijs-engine, a patched rquickjs"
+2026-12-27T19:03:13.668543Z,ferrijs-engine-macro,0.15.0,0,0,https://github.com/salamaashoush/rquickjs,"The procedural macros of ferrijs-engine, a patched rquickjs"
+2026-12-27T19:03:16.941221Z,ferrijs-engine,0.15.0,0,0,https://github.com/salamaashoush/rquickjs,The JavaScript engine of ferrijs: rquickjs and quickjs-ng with patches
+2026-12-27T19:03:48.144146Z,nuts-core,0.1.0,0,0,https://github.com/SuperInstance/nuts-core,"Probabilistic programming inference core: NUTS/HMC with dual-averaging and mass-matrix adaptation, divergence/R-hat/ESS diagnostics, mean-field VI"
+2026-12-27T19:04:03.648807Z,scafra-keys,2.0.0,0,0,https://github.com/Scafra/Scafra,"API keys for programs and passkeys for people, for Scafra applications"
+2026-12-27T19:04:35.809927Z,rumi-fem,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Finite elements for heat conduction and linear elasticity: assembly, constraints, sparse direct solves and natural frequencies. Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T19:04:50.01242Z,cargo-ndekoui,0.1.0,0,0,https://github.com/NdekoCode/ndekoui-rs,Copies ndekoui items into a Leptos or Dioxus project.
+2026-12-27T19:04:52.981489Z,cadmpeg-codec-prc,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Read ISO 14739-1 PRC streams and 3D PDF documents.
+2026-12-27T19:04:55.317304Z,cadmpeg-codec-rvt,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Read Autodesk Revit project (.rvt) and family (.rfa) files.
+2026-12-27T19:05:11.169956Z,nalgo-charts-compare,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"Other symbols as lines over a chart, a plugin of nalgo-charts"
+2026-12-27T19:05:26.363492Z,reforge-adequate-elf-dirs,0.1.0,0,0,,"List Debian adequate ELF search directories from saved ldconfig -p output, including the five built-in paths."
+2026-12-27T19:05:43.142253Z,rih-gpu,0.1.0-alpha.1,0,0,https://github.com/geethudinoyt/rih,GPU (wgpu) backend experiments for RIH
+2026-12-27T19:07:28.05863Z,dad-venue-gavel,0.1.0,0,0,https://github.com/solana-dad/router,"Gavel (Ellipsis Labs' Plasma AMM) as a protocol module: constant-product pools priced on what their account tracks, with the virtual limit order at the snapshot of each four-slot window, both sides p…"
+2026-12-27T19:08:17.914641Z,hyperlane-plugin-url-normalize,24.89.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Enterprise RFC 3986 URL normalization and canonicalization middleware plugin for Hyperlane with 16-byte NEON/SSE2 and 8-byte SWAR zero-allocation canonical fast paths, duplicate-slash collapsing, dot…"
+2026-12-27T19:08:21.196127Z,ison-ffi,2.0.0,0,0,https://github.com/fahara02/symlab-ison,"Ison's C ABI, also exported from WebAssembly: sample-exact 16 kHz PCM16 from any rate, for Dart, Swift, Kotlin and C hosts."
+2026-12-27T19:08:31.117195Z,iceberg-property-macro-arrow60,0.12.0,0,0,https://git.gunnar.rs/nordisk/skade,"Apache Iceberg Rust property macros (apache/iceberg-rust main 3cef7b69), internal to iceberg-arrow60; vendored because the crates.io name holds only a placeholder."
+2026-12-27T19:08:40.513809Z,iceberg-arrow60,0.12.0,0,0,https://git.gunnar.rs/nordisk/skade,"Apache Iceberg Rust (apache/iceberg-rust main 3cef7b69, arrow/parquet 60) plus skade's patches. Drop-in `iceberg` library (lib name unchanged); a stopgap until an upstream release ships on arrow 60."
+2026-12-27T19:08:44.594576Z,open-hrmonitor,0.1.0,0,0,https://github.com/befaci03/open-hrmonitor,"Follow a heart rate from Open HR Monitor, live"
+2026-12-27T19:08:51.489591Z,svod-plugin-event-notifications,0.1.0,0,0,https://github.com/svod-platform/svod-plugin-event-notifications,Personal SVOD subscriptions to module and integration events.
+2026-12-27T19:08:55.306779Z,iceberg-catalog-rest-arrow60,0.12.0,0,0,https://git.gunnar.rs/nordisk/skade,Apache Iceberg Rust REST catalog (apache/iceberg-rust main 3cef7b69) on iceberg-arrow60 / arrow 60. Drop-in `iceberg_catalog_rest` library.
+2026-12-27T19:09:05.569255Z,iceberg-datafusion-arrow60,0.12.0,0,0,https://git.gunnar.rs/nordisk/skade,"Apache Iceberg DataFusion integration (apache/datafusion-iceberg a2bc942, moved to datafusion 56 / arrow 60) on iceberg-arrow60, plus skade's patches. Drop-in `iceberg_datafusion` library."
+2026-12-27T19:10:15.656936Z,cargo-router,0.1.0,0,0,https://github.com/knandakumar25/cargo-router,Weather-aware cargo routing: assess a route's weather risk and recommend a safer one.
+2026-12-27T19:12:07.826149Z,tk-linux-net,0.2.0,0,0,https://github.com/chenty2333/TheKernel,"Linux socket addresses, ancillary data, netlink policy and port ownership"
+2026-12-27T19:13:39.101305Z,samvadini-aead,0.1.0-alpha.1,0,0,https://github.com/ericlagergren/hctr2-rs,"Samvadini authenticated encryption with Threefish, SHA-3 and MHASH"
+2026-12-27T19:13:49.908584Z,numkit,0.1.0-alpha.1,0,0,https://github.com/ericlagergren/numkit,"Fixed-point, floating-point and arbitrary-precision decimals, rationals, intervals and complex numbers"
+2026-12-27T19:14:04.255646Z,scafra-messaging,2.0.0,0,0,https://github.com/Scafra/Scafra,"Messages between services, with an outbox in the database"
+2026-12-27T19:14:11.508417Z,hctr4,0.1.0-alpha.1,0,0,https://github.com/ericlagergren/hctr2-rs,HCTR4 length-preserving encryption with AES and POLYVAL
+2026-12-27T19:14:24.333227Z,frit-markdown,0.2.0,0,0,https://github.com/plish-plash/frit,"A widget that shows Markdown for the frit GUI library, for text that arrives piece by piece too"
+2026-12-27T19:14:51.148735Z,rumi-structural,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Linear static thermo-elasticity, natural frequencies and random vibration of meshed parts. Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T19:14:59.509685Z,reactive-cells,0.1.0,0,0,https://github.com/SuperInstance/reactive-cells,"Reactive notebook core: cell dependency graph, incremental recomputation, cycle refusal, plain-text notebook format"
+2026-12-27T19:15:23.102016Z,nalgo-charts-drawings,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"Drawing tools for nalgo-charts: lines, shapes, retracements, positions, notes and the brush"
+2026-12-27T19:15:44.063657Z,rih-web,0.1.0-alpha.1,0,0,https://github.com/geethudinoyt/rih,WebAssembly (WASM) backend for RIH
+2026-12-27T19:16:07.088721Z,reforge-adequate-user-spec,0.1.0,0,0,,Preview Debian adequate --user arguments against saved user and group IDs without changing process credentials.
+2026-12-27T19:17:37.363937Z,bloodgres-lib-aarch64-unknown-linux-musl,0.5.0,0,0,https://github.com/bloodgres/bloodgres,Prebuilt Bloodgres native library for aarch64-unknown-linux-musl
+2026-12-27T19:17:43.233398Z,bloodgres-lib-x86_64-pc-windows-msvc,0.5.0,0,0,https://github.com/bloodgres/bloodgres,Prebuilt Bloodgres native library for x86_64-pc-windows-msvc
+2026-12-27T19:18:01.538679Z,virtualusb,0.1.0,0,0,https://github.com/PacAnimal/virtualusb,"Write USB devices in Rust and plug them into a Mac or a Linux computer, without hardware or a kernel driver"
+2026-12-27T19:18:09.667402Z,dad-venue-guacswap,0.1.0,0,0,https://github.com/solana-dad/router,The Guacswap module: constant-product pools on its deploy of Bonkswap's source.
+2026-12-27T19:18:48.136747Z,tfb-ta,0.1.0,0,0,https://github.com/IslamBaraka90/fintech-algorithms-rs,"Candlestick patterns, confirmed pivots and prior support and resistance levels"
+2026-12-27T19:19:40.069369Z,alertfold-sdk,0.0.1,0,0,https://github.com/AlertFold/alertfold,Event types and client for sending alerts to Alertfold
+2026-12-27T19:19:49.913349Z,alertfold,0.0.1,0,0,https://github.com/AlertFold/alertfold,Collects alerts from every tool and sends each one to the right place
