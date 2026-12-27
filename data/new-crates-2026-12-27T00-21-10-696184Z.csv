@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T23:21:07.30066Z,pert-ui-cpu,0.3.220,0,0,https://github.com/pertyjons/pert-ui,"CPU interpretation of pert-ui retained drawing commands, without a window or GPU"
+2026-12-26T23:21:29.974916Z,laravel-feedback-board,0.1.0,0,0,https://github.com/yousef-aman/laravel-feedback-board,"All Ears: a feedback board for Laravel for Rust. Your users send reports with screenshots, your developers answer them on a board."
+2026-12-26T23:22:21.36037Z,smith-auth,0.1.0,0,0,https://github.com/Hero472/cargo-smith,"Users, JWT or session logins, roles and permissions for Actix Web"
+2026-12-26T23:24:03.016645Z,clyote-runtime,0.1.1,0,0,https://github.com/clyote/clyote,Shared runtime plumbing and post-commit publication for the clyote and clyote-transform binaries.
+2026-12-26T23:24:53.942464Z,neomen,1.0.0,0,0,https://github.com/4DRIAN0RTIZ/neomen,"Command prediction and command palette for any terminal — ghost-text autosuggestions, AI assistant, and interactive TUI"
+2026-12-26T23:25:52.789796Z,imbolo-evolve,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,Évolution de l'architecture d'un projet
+2026-12-26T23:28:07.555558Z,roblox,0.0.0,0,0,,roblox
+2026-12-26T23:28:27.428947Z,veritmint,0.0.1,0,0,https://github.com/VeritMint,VeritMint. Nobody holds the wallet. Only you.
+2026-12-26T23:28:32.656559Z,aperture-service,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). One request format for every front end, and one owner per project index"
+2026-12-26T23:29:58.155519Z,cookie_agent_protocol_transport,0.4.0,0,0,https://github.com/cookie-agent/cookie-agent,"Protocol client, server loop, and WebSocket transports for Cookie Agent"
+2026-12-26T23:31:09.96461Z,cookie_agent_client_state,0.4.0,0,0,https://github.com/cookie-agent/cookie-agent,"Client state reduced from Cookie Agent protocol events, shared by its clients"
+2026-12-26T23:31:21.140347Z,cookie_agent_web_assets,0.4.0,0,0,https://github.com/cookie-agent/cookie-agent,"The Cookie Agent web client's built page, embedded for the daemon to serve"
+2026-12-26T23:31:40.367219Z,pert-ui-wgpu,0.3.220,0,0,https://github.com/pertyjons/pert-ui,Hardware wgpu adapter for pert-ui retained drawing commands
+2026-12-26T23:32:22.898081Z,utmost,0.1.0,0,0,https://github.com/a9lim/utmost,"Small Turing machine decidability and standard universality frontier engine, parser, and Lean 4 emitter"
+2026-12-26T23:33:59.690745Z,clyote-s3,0.1.1,0,0,https://github.com/clyote/clyote,"The Amazon S3 destination: its contract and document settings, and the client they build over the commit protocol's object store."
+2026-12-26T23:34:07.400139Z,hyperball-gpu,0.1.0,0,0,https://github.com/stiege/hyperball-gpu,"Closeness and harmonic centrality of every node of a large graph, estimated with HyperBall on the GPU"
+2026-12-26T23:36:16.015522Z,imbolo-mail,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,Envoi de messages électroniques des applications générées
+2026-12-26T23:36:53.459277Z,aster-record-ids,0.1.0,0,0,,"64-bit record ids that hold their data model and creation time, with a short text form."
+2026-12-26T23:39:10.936175Z,aperture-mcp,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Model Context Protocol over standard input and output
+2026-12-26T23:39:36.540519Z,dateme,0.2.1,0,0,https://github.com/1kbgz/dateme,Dates and intervals
+2026-12-26T23:43:22.773449Z,pert-ui,0.3.220,0,0,https://github.com/pertyjons/pert-ui,Public facade for a general Rust GUI framework designed for demanding desktop applications
+2026-12-26T23:44:01.436949Z,clyote-sheets,0.1.1,0,0,https://github.com/clyote/clyote,"The Google Sheets source adapter: each declared tab is one full-refresh stream, read with Application Default Credentials."
+2026-12-26T23:46:05.747518Z,mailo-template,0.1.1,0,0,https://github.com/gsoultan/mailo,"Handlebars and Go-style templates that render as panmail's do, with contextual HTML escaping"
+2026-12-26T23:46:06.675699Z,mailo-url,0.1.1,0,0,https://github.com/gsoultan/mailo,A small URL parser and printer that agrees with Go's net/url
+2026-12-26T23:46:08.828252Z,mailo-html,0.1.1,0,0,https://github.com/gsoultan/mailo,"Outlook-compatible HTML for mail bodies, as gsmail builds it"
+2026-12-26T23:46:10.73408Z,mailo-health,0.1.1,0,0,https://github.com/gsoultan/mailo,"Domain health checks for senders: MX, SPF, DKIM and DMARC records looked up and validated, and the published DKIM key compared with the signing key. Recipient address validation too."
+2026-12-26T23:46:13.591587Z,mailo-bounce,0.1.1,0,0,https://github.com/gsoultan/mailo,"Delivery status notification (RFC 3464) and abuse report (RFC 5965 ARF) parsing, with hard/soft classification"
+2026-12-26T23:46:39.249659Z,imbolo-scaffold,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,Création de projets
+2026-12-26T23:47:40.872369Z,aperture-code,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Code intelligence for people and agents: a command line tool and MCP server that answers questions about a codebase
+2026-12-26T23:49:17.708607Z,ferrijs-macros,0.14.0,0,0,https://github.com/salamaashoush/ferrijs,"The attributes of the ferrijs JavaScript runtime: classes, methods and mixins a host writes in Rust and a script uses. Reached through the `ferrijs` crate."
+2026-12-26T23:50:55.542768Z,vybe-window,0.0.5,0,0,https://github.com/sulram/vybe,"A window to draw in with wgpu, the loop that keeps it drawn, and the screens a show covers."
+2026-12-26T23:54:02.708562Z,clyote-snowflake,0.1.1,0,0,https://github.com/clyote/clyote,"The Snowflake destination: SQL API v2 client, planner, control records and publication."
+2026-12-26T23:54:32.111819Z,flux-compass,0.1.0,0,0,https://github.com/SuperInstance/flux-compass,"Heading and orientation engine with spring-damper physics, cardinal direction mapping, and distance calculations for FLUX agents"
+2026-12-26T23:54:45.60664Z,pert-ui-extras,0.3.220,0,0,https://github.com/pertyjons/pert-ui,Optional specialized controls for pert-ui
+2026-12-26T23:56:28.922835Z,mailo-webhook,0.1.1,0,0,https://github.com/gsoultan/mailo,"Provider webhooks: SNS/SES, SendGrid, Mailgun and Postmark event parsing and signature verification"
+2026-12-26T23:57:06.778515Z,imbolo,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,"Framework Rust multi-architecture : la commande fw crée un projet, puis le fait évoluer sans le réécrire"
+2026-12-26T23:59:45.644763Z,bails-convert,0.2.0,0,0,https://github.com/reiern70/bails,"Converts the HTML templates and the texts of an Apache Wicket application to those of Bails, and writes skeletons of its pages"
+2026-12-27T00:00:29.347277Z,ferrijs-test-runner,0.14.0,0,0,https://github.com/salamaashoush/ferrijs,"The engine of a Playwright-compatible test runner: plan, workers, fixtures, retries and reporters"
+2026-12-27T00:03:11.597829Z,cygnus-sntrup761,0.1.0,0,0,https://github.com/vonmusl/cygnus,"sntrup761 + X25519, the hybrid key exchange OpenSSH also uses, as a key exchange of a cygnus backend"
+2026-12-27T00:04:03.239999Z,clyote-view,0.1.1,0,0,https://github.com/clyote/clyote,The clyote-view source of Clyote: reads the committed views another pipeline wrote.
+2026-12-27T00:04:22.413556Z,flowmix,0.1.0,0,0,https://github.com/Eatgrapes/flowmix,"Content-aware, sample-accurate music transitions for PCM players"
+2026-12-27T00:04:49.593247Z,flux-dream-cycle,0.1.0,0,0,https://github.com/SuperInstance/flux-dream-cycle,"Priority-based task scheduler with recurring tasks, retry logic, and deadline tracking for FLUX agents"
+2026-12-27T00:05:11.396493Z,laravel-payamak,0.1.0,0,0,https://github.com/spirket/laravel-payamak,"Text messages for Laravel Rust through Kavenegar, sms.ir, Melipayamak, Farapayamak, FarazSMS, Payam Resan, NikSMS, Ghasedak, Magfa, IPPanel, Asanak, Amoot, MsgWay, Najva, Mediana, and Raygan SMS, wit…"
+2026-12-27T00:06:39.346824Z,mailo-send,0.1.1,0,0,https://github.com/gsoultan/mailo,"The layer above mailo's transports: one Sender trait, shared retries with jittered backoff, failover, rate limiting, OAuth token caching, a suppression list, RFC 8058 one-click unsubscribe and a back…"
+2026-12-27T00:07:02.299609Z,ded-editor,0.0.0,0,0,https://github.com/dedtext/editor,The ded code editor.
+2026-12-27T00:07:53.439711Z,imbolo-auth,0.1.0,0,0,https://github.com/dravelimbolo/imbolo,"Comptes, sessions et rôles des applications générées"
+2026-12-27T00:08:06.893542Z,agentsam-hooks,2.6.10,0,0,https://github.com/SamPrimeaux/agentsam-sdk,Language-neutral agentsam.hook.v1 contracts and callback runtime
+2026-12-27T00:08:16.431087Z,hyperlane-plugin-client-hints,24.40.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path RFC 8942 HTTP Client Hints negotiation and responsive-delivery middleware for Hyperlane with typed ClientHint presets, precompiled frozen Accept-CH/Critical-CH/Accept-CH-Life…"
+2026-12-27T00:11:08.155657Z,music-comp-discrete-maths,0.1.0,0,0,https://github.com/music-comp/discrete-maths,Discrete mathematical operations for music and other cyclic structures
+2026-12-27T00:13:23.371312Z,lowtide,0.1.6,0,0,https://github.com/spaceavenue/lowtide,A command-line audio visualizer
+2026-12-27T00:14:02.215247Z,clyote-destinations,0.1.1,0,0,https://github.com/clyote/clyote,"The destination runtimes that run through the commit protocol's object path (GCS, local directory, Amazon S3, Azure Blob Storage) and the one registration every binary calls."
+2026-12-27T00:15:10.423939Z,flux-energy,0.1.0,0,0,https://github.com/SuperInstance/flux-energy,"ATP energy system for the FLUX VM: a Rust library modelling biological energy dynamics with circadian rhythm modulation, instinct-driven resource management and apoptosis signalling"
+2026-12-27T00:16:51.33688Z,mailo-compose,0.1.1,0,0,https://github.com/gsoultan/mailo,"Message bodies from templates: HTML or text told apart by itself, Outlook fixes, and templates loaded from a URL or from Amazon S3 with limits on time and size and a guard against private addresses."
