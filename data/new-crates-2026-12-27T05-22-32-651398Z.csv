@@ -1,0 +1,90 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T04:23:09.379635Z,rpt-db-json,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"Pure-Rust, zero-new-dependency, WASM-portable JSON and CSV RowSource adapters for the rpt-data pipeline"
+2026-12-27T04:24:30.00077Z,zakura-recovery-primitives,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2026-12-27T04:24:39.835513Z,reforge-opus-soft-clip,0.1.1,0,0,,Soft-clip interleaved floating-point PCM with caller-owned channel state and libopus-compatible frame handling in no_std Rust.
+2026-12-27T04:25:58.597773Z,ryst-records,0.1.0,0,0,https://github.com/Real-GNOS/Ryst,"YTHT on-disk record layer: byte-exact readers and writers for .PASSWDS, .BOARDS and per-board .DIR"
+2026-12-27T04:26:03.369147Z,cellos-terminal,0.1.0,0,0,https://github.com/dxsl-org/cellos-terminal,Pure Safe-Rust no_std terminal surface renderer and Lipos TerminalView widget built on cellos-vt
+2026-12-27T04:26:55.192255Z,ryst-tui,0.1.0,0,0,https://github.com/Real-GNOS/Ryst,"YTHT 80x24 cell screen model, wide-character layout and the --More-- pager"
+2026-12-27T04:27:36.227092Z,ryst-admin,0.1.0,0,0,https://github.com/Real-GNOS/Ryst,站务权限：userlevel 位（libythtbbs/permissions.h）与版主判定（.BOARDS 的 bm[]）
+2026-12-27T04:28:06.041217Z,ryst-board,0.1.0,0,0,https://github.com/Real-GNOS/Ryst,"Read-only board/article browsing on top of ryst-records: board list, per-board .DIR, article bodies"
+2026-12-27T04:28:19.120111Z,cabasa-kernel,0.1.0,0,0,https://github.com/zimkk/cabasa,"Cabasa's safety core: budgets, verdicts and the life of a tool call"
+2026-12-27T04:28:20.786738Z,cabasa,0.1.0,0,0,https://github.com/zimkk/cabasa,"An agent framework with a machine-checked safety core, for Rattle and Rust"
+2026-12-27T04:28:32.7116Z,ryst-i18n,0.1.0,0,0,https://github.com/Real-GNOS/Ryst,Fluent-backed localisation for Ryst
+2026-12-27T04:30:53.146777Z,id_vgateway,0.1.0,0,0,https://github.com/Industrial/id_vgateway,"The host-side LLM gateway for agent microVMs: swaps a per-session bearer for the host's Anthropic credential, streams responses through, redacts secrets, enforces a session budget and writes an audit…"
+2026-12-27T04:31:26.103324Z,coakka-runtime-rust-native-linux-aarch64,3.4.2,0,0,https://github.com/phuong-tran/coakka-runtime-rust,Native library for CoAkka Runtime Rust on aarch64-unknown-linux-gnu
+2026-12-27T04:32:23.279736Z,pptx5-query,0.9.2,0,0,https://github.com/AquilaXk/pptx5,"Cost-based query optimizer, spatial indices, and ChartML/Table/Scene compilers for pptx5"
+2026-12-27T04:33:41.050385Z,rpt-db-xml,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"Pure-Rust, zero-new-dependency, WASM-portable XML and ADO.NET DataSet RowSource for the rpt-data pipeline"
+2026-12-27T04:34:42.545246Z,bit_math,0.1.0,0,0,,Minimal math library for 8-bit CPU applications
+2026-12-27T04:35:08.752518Z,reforge-adduser-home-path,0.1.0,0,0,,Preview the home path Debian adduser would assign to a regular account from overrides and layout settings.
+2026-12-27T04:36:02.245657Z,dom-arena,0.1.0,0,0,https://github.com/dxsl-org/ocel-core,Gosub-style no_std arena-backed DOM tree with NodeId and postcard DOM mutation protocol
+2026-12-27T04:37:05.760378Z,ryst-chat,0.1.0,0,0,https://github.com/Real-GNOS/Ryst,聊天室：YTHT src/chat.c 的房间/代号/话题语义（进程内实现，不跑 bbschatd）
+2026-12-27T04:37:06.203667Z,cccc-raku,1.11.1,0,0,https://github.com/moznion/cccc,Raku adapter that lowers source into the cccc-core complexity IR
+2026-12-27T04:38:15.957128Z,rsfx,0.1.0,0,0,https://github.com/ynishi/rsfx,"Pure Rust-based language with typed effects, linear resources, and verifiable contracts"
+2026-12-27T04:40:04.292418Z,servo-agent-plugin-copilot,0.18.0,0,0,https://github.com/brandonburrus/servo,Servo agent harness GitHub Copilot provider built-in plugin
+2026-12-27T04:41:24.019697Z,weavon-tex,0.3.3,0,0,https://github.com/weavon/weavon,Bounded TeX and e-TeX engine that builds pages
+2026-12-27T04:41:55.60257Z,coakka-runtime-rust-native-linux-x86_64,3.4.2,0,0,https://github.com/phuong-tran/coakka-runtime-rust,Native library for CoAkka Runtime Rust on x86_64-unknown-linux-gnu
+2026-12-27T04:42:04.071885Z,variantline-protocol,0.1.0,0,0,,"Request types, flag rules, and assignment for Variantline SDKs"
+2026-12-27T04:42:06.306867Z,variantline-server-sdk,0.1.0,0,0,,"Rust client for Variantline flags, backend events, and customer-owned browser relays"
+2026-12-27T04:43:24.524442Z,coakka-runtime-rust-native-macos-aarch64,3.4.2,0,0,https://github.com/phuong-tran/coakka-runtime-rust,Native library for CoAkka Runtime Rust on aarch64-apple-darwin
+2026-12-27T04:43:57.729935Z,pptx5-raster,0.9.2,0,0,https://github.com/AquilaXk/pptx5,"4x4 MSAA software rasterizer, dirty-tile bitboard, DrawingML effects, vector media, and WebGPU batching"
+2026-12-27T04:44:16.631476Z,rpt-layout,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"The layout engine: walks the report definition over the data instance tree, places objects, paginates, and emits the rpt-pages Page IR"
+2026-12-27T04:46:03.342708Z,ocel-readability,0.1.0,0,0,https://github.com/dxsl-org/ocel-core,"Pure Safe-Rust no_std HTML5-subset parser, Markdown/RSS/Atom parser, and Readability article extractor built on dom-arena"
+2026-12-27T04:46:27.154884Z,quantlinks-net-fastpath,1.3.0,0,0,https://github.com/quantlinks/quantlinks,"Authenticated QUIC fast paths, relay rendezvous, and direct/relay selection"
+2026-12-27T04:46:44.494655Z,ryst-edit,0.1.0,0,0,https://github.com/Real-GNOS/Ryst,整屏文章编辑器：YTHT src/edit.c 的 modeline/软折行/键位语义（无 IO）
+2026-12-27T04:48:11.245221Z,wasmoffice-sys,0.0.5,0,0,https://github.com/elliothux/wasmoffice,Low-level Rust FFI bindings for the WasmOffice native C ABI (ABI 19).
+2026-12-27T04:48:31.58695Z,wasmoffice-raster,0.0.5,0,0,https://github.com/elliothux/wasmoffice,Pure ODC2 flat scene CPU rasterizer for WasmOffice backed by tiny-skia.
+2026-12-27T04:48:57.739407Z,units-kit,0.2.0,0,0,https://github.com/WyattAu/units-kit,"Unit-scale constants: SI/binary byte sizes and exact time durations, one home, no silent re-derivation"
+2026-12-27T04:49:07.673163Z,wasmoffice-host,0.0.5,0,0,https://github.com/elliothux/wasmoffice,"Safe, thread-aware Rust host SDK for WasmOffice DOCX, XLSX, PPTX, and PDF engines."
+2026-12-27T04:49:15.543019Z,hyperlane-plugin-b3-propagation,24.57.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path Zipkin B3 Distributed Trace Propagation middleware for Hyperlane supporting Single-Header (b3) and Multi-Header (X-B3-TraceId, X-B3-SpanId, X-B3-ParentSpanId, X-B3-Sampled, X…"
+2026-12-27T04:49:17.607271Z,hyperlane-plugin-baggage,24.57.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path W3C Baggage distributed context propagation middleware plugin for Hyperlane with 16-byte NEON/SSE2 (+ 8-byte SWAR) token and percent-encoding validation, 512-byte stack Maybe…"
+2026-12-27T04:49:27.54286Z,leant,1.0.0,0,0,https://github.com/xerj-team/leant,"Zero-dependency LeanT (Extended Lean) wire protocol and AI prompt encoder, streaming parser, deterministic to_text and to_markdown serializers, CSV converter, and HTTP negotiator."
+2026-12-27T04:49:40.8031Z,wasmoffice-cli,0.0.5,0,0,https://github.com/elliothux/wasmoffice,"Standalone command-line tool for inspecting, converting, editing, and rendering Office and PDF documents."
+2026-12-27T04:50:15.699839Z,elysia-iommu,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std AMD-Vi IOMMU protocol, page-table, command-ring, and domain state machine"
+2026-12-27T04:50:20.195577Z,elysia-memory,0.2.2,0,0,https://github.com/tyler274/Elysia,"Typed addresses, regions, page allocators, paging traits, address spaces, and kbuf"
+2026-12-27T04:50:24.602304Z,elysia-nvme,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std NVMe controller, queue-pair, PRP-list, and HMB bring-up state machine"
+2026-12-27T04:50:29.444081Z,elysia-arch,0.2.2,0,0,https://github.com/tyler274/Elysia,Architecture-specific paging implementations for arm64 and x86_64
+2026-12-27T04:50:33.694627Z,elysia-hotplug-bus,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std PCIe SHPC/Native Hotplug, Thunderbolt/USB4 tunnel teardown, NVMe surprise-pull abort, CXL memory hot-swap, and IOMMU revocation state machines"
+2026-12-27T04:52:05.146132Z,queria-postgres,0.2.0,0,0,https://github.com/Levyks/queria,LINQ-style typed queries on Postgres
+2026-12-27T04:52:09.379763Z,queria-sqlite,0.2.0,0,0,https://github.com/Levyks/queria,LINQ-style typed queries on SQLite
+2026-12-27T04:53:09.271408Z,anycreate-core,0.1.0,0,0,https://github.com/urmzd/anycreate,"The film language of anycreate: runs a script and turns it into plain data, with layers, tracks, effects and markers"
+2026-12-27T04:53:11.317891Z,anycreate-render,0.1.0,0,0,https://github.com/urmzd/anycreate,"The engine of anycreate: draws films on the GPU, mixes their sound and exports them"
+2026-12-27T04:53:13.333389Z,anycreate,0.1.0,0,0,https://github.com/urmzd/anycreate,"Edit video, motion graphics, images and sound with code, in a window that draws every change at once"
+2026-12-27T04:53:24.591509Z,coakka-runtime-rust-native-windows-aarch64,3.4.2,0,0,https://github.com/phuong-tran/coakka-runtime-rust,Native library for CoAkka Runtime Rust on aarch64-pc-windows-msvc
+2026-12-27T04:53:59.043502Z,reforge-adduser-name-policy,0.1.0,0,0,,"Preview Debian adduser name checks for regular and system accounts, including relaxed policies and rejection reasons."
+2026-12-27T04:54:25.30266Z,id_vpilot,0.1.0,0,0,https://github.com/Industrial/id_vpilot,"Drive the real interactive Claude Code in a terminal it owns: type for the operator, read hook events and the transcript, serve many sessions over a local socket; written in Voltaic on id_effect"
+2026-12-27T04:54:51.157082Z,pptx5-engine,0.9.2,0,0,https://github.com/AquilaXk/pptx5,"Stateful PresentationSession, fluent authoring SDK, SMIL animations, and PDF/HTML/ODP/SVG exporters"
+2026-12-27T04:54:53.512515Z,rpt-query,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,SQL generation for the live-DB path — turns a report's decoded table/link graph into a joined SELECT (and pushes the translatable selection-formula subset into WHERE)
+2026-12-27T04:54:57.036307Z,pptx5,0.9.2,0,0,https://github.com/AquilaXk/pptx5,"Pure-Rust ECMA-376 PresentationML (.pptx) engine, renderer, query optimizer, and authoring facade"
+2026-12-27T04:55:14.236565Z,agenttabs,0.0.1,0,0,https://github.com/jon-lange/agenttabs,"One shared browser that many coding agents use to see, act on and verify their previews. In development."
+2026-12-27T04:56:04.296628Z,lipos-html,0.1.0,0,0,https://github.com/dxsl-org/ocel-core,"Pure Safe-Rust no_std CSS cascade, Taffy web layout engine, syntax highlighter, PixelTarget renderer, and Lipos HtmlView widget"
+2026-12-27T04:56:16.391326Z,hyperlane-plugin-cache-status,24.57.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path RFC 9211 Cache-Status structured response header middleware plugin for Hyperlane with stack MaybeUninit serializer, pre-baked frozen hit/miss fast paths, 16-byte NEON/SSE2 (+…"
+2026-12-27T04:56:29.920062Z,guiraffe-geometry,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"GPUI-free geometry shared by GUIraffe crates: points, drag axis locks, world coordinates, axes, the 2-D viewport and spatial indexes."
+2026-12-27T04:56:32.809519Z,guiraffe-widget-specs,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"The descriptions of GUIraffe's DataUi widgets, without GPUI. Internal: use guiraffe-ui."
+2026-12-27T04:56:43.948799Z,ryst-msg,0.1.0,0,0,https://github.com/Real-GNOS/Ryst,站内讯息（MSG）：libythtbbs/msg.c 的 msgindex/msgindex2/msgcontent 磁盘格式
+2026-12-27T04:57:28.284576Z,guiraffe-gpui,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"GUIraffe's GPUI facade: GPUI, its platform, element extensions and UI test observation. GUIraffe fork of gpui-kit 0.9.1."
+2026-12-27T04:57:33.065419Z,guiraffe-icons,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,Named Lucide and GUIraffe icons with full and compact GPUI asset bundles.
+2026-12-27T04:57:37.830158Z,guiraffe-motion,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Light, fluid motion for GPUI: easing curves, springs, transitions, presence and animated values."
+2026-12-27T04:59:33.258679Z,owl-canonical-form,0.0.1,0,0,https://github.com/legra-ai/owl-canonical-form,"Canonical order for writing OWL 2 ontologies: bounded memory, stable output, small diffs"
+2026-12-27T04:59:47.448007Z,weavon-trust,0.3.3,0,0,https://github.com/weavon/weavon,"PDF signatures: byte ranges, CMS verification, signing with key backends, and detection of changes after signing"
+2026-12-27T04:59:48.300806Z,weavon-typeset,0.3.3,0,0,https://github.com/weavon/weavon,Page layout with typed display lists for Weavon writers
+2026-12-27T05:02:37.559897Z,nsh-antd-mobile,0.1.0,0,0,https://github.com/yipanbo/nsh-antd-mobile,"Ant Design Mobile components for Native Shell (one Rust nshm, Rust + TSX)"
+2026-12-27T05:02:50.056447Z,guiraffe-core,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Theme tokens (Mantine-style palette, spacing, radius, shadows), style props and shared primitives."
+2026-12-27T05:03:40.518325Z,coakka-runtime-rust-native-windows-x86_64,3.4.2,0,0,https://github.com/phuong-tran/coakka-runtime-rust,Native library for CoAkka Runtime Rust on x86_64-pc-windows-msvc
+2026-12-27T05:05:26.536477Z,rpt-render-pdf,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,PDF output backend for the rpt-pages Page IR — a font-subsetting krilla writer
+2026-12-27T05:06:16.72119Z,ryst-mail,0.1.0,0,0,https://github.com/Real-GNOS/Ryst,站内信件：<bbshome>/mail/<X>/<userid>/.DIR + M.<filetime>.A（YTHT libythtbbs/mail.c 等价）
+2026-12-27T05:06:19.660559Z,xlsx6-grid,0.3.1,0,0,https://github.com/AquilaXk/xlsx6,"Pure-Rust sparse coordinate grid, extent tracker, and shared string interner for xlsx6"
+2026-12-27T05:11:20.76054Z,fuenzer-lock,0.1.0,0,0,https://github.com/Yogs4R/fuenzer-lock,Stop a Stellar smart contract from calling a dependency whose code has changed.
+2026-12-27T05:13:13.618915Z,guiraffe-layout,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Layout primitives: Stack, Group, Flex, Grid, SimpleGrid, Container, Center, AspectRatio, AppShell, Splitter."
+2026-12-27T05:13:29.473093Z,coakka-runtime-tauri,3.4.2,0,0,https://github.com/phuong-tran/coakka-runtime-tauri,JSON request and reply commands for Tauri with CoAkka Runtime
+2026-12-27T05:16:03.883898Z,rpt-render-winprint,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,Native Windows GDI printing PageBackend and offscreen HDC page renderer for rpt-pages
+2026-12-27T05:16:06.267183Z,ryst-telnet,0.1.0,0,0,https://github.com/Real-GNOS/Ryst,telnet 选项协商与 NAWS/TTYPE 解码，供 Ryst 会话层复用
+2026-12-27T05:16:15.464226Z,hyperlane-plugin-cross-origin-isolation,24.57.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path W3C/WHATWG Cross-Origin Isolation middleware plugin for Hyperlane emitting Cross-Origin-Opener-Policy (COOP), Cross-Origin-Embedder-Policy (COEP), Cross-Origin-Resource-Polic…"
+2026-12-27T05:16:23.587195Z,xlsx6-formula,0.3.1,0,0,https://github.com/AquilaXk/xlsx6,"Pure-Rust spreadsheet formula Pratt parser, dependency DAG, and incremental evaluator"
+2026-12-27T05:17:08.438308Z,crown-rustls,0.34.0,0,0,https://github.com/cathaysia/crown,rustls CryptoProvider and X.509 certificate verifiers backed by crown.
+2026-12-27T05:18:18.610559Z,hunter-sdk,0.1.0,0,0,https://github.com/KeplerQuant/hunter,Thin Rust SDK for writing sandboxed Hunter WASM strategies
+2026-12-27T05:20:06.268665Z,nihility-iq-ze,0.2.0,0,0,https://github.com/nihilityer/niq,Intel Level Zero FFI 动态加载与安全 RAII 封装（无 libsycl 依赖）
+2026-12-27T05:20:17.497123Z,nihility-iq-kernels,0.2.0,0,0,https://github.com/nihilityer/niq,Intel DG2 预编译 XMX/ESIMD 内核资产与算子启动封装
+2026-12-27T05:20:43.58129Z,nihility-iq-engine,0.2.0,0,0,https://github.com/nihilityer/niq,Qwen4 推理引擎：连续批调度、INT6 专家缓存、决策线性头与共享前缀约束生成
+2026-12-27T05:21:36.746904Z,seikika-connector-http,0.0.0,0,0,https://github.com/seikika/seikika,Reserved name for the Seikika http connector. No API.
+2026-12-27T05:21:41.557576Z,seikika-connector-kubernetes,0.0.0,0,0,https://github.com/seikika/seikika,Reserved name for the Seikika Kubernetes connector. No API.
+2026-12-27T05:22:15.857499Z,hyperlane-plugin-deprecation,24.57.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path RFC 9745 Deprecation, RFC 8594 Sunset, and RFC 8288 Link API lifecycle governance middleware plugin for Hyperlane with exact and segment-bounded prefix rules, HTTP method bit…"
