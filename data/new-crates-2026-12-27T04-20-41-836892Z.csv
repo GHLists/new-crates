@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T03:22:54.792861Z,decnum,0.1.0,0,0,https://github.com/deyanovich/decnum,"Decimal numbers of any length, held and computed exactly: a canonical form, exact sums, differences and products, a quotient where its digits end, rounding to a place"
+2026-12-27T03:25:17.708129Z,synop-framework,0.1.0,0,0,https://github.com/synop-rs/SynOP,"SynOP Layer 6: Thin composable training and universal RL framework (LLM RLHF/TRL, Image/Video Diffusion & Flow RL, General On/Off-Policy Control RL)"
+2026-12-27T03:26:02.311228Z,scsi-block,0.1.0,0,0,https://github.com/dxsl-org/scsi-block,"Zero-dependency Pure Safe-Rust no_std transport-independent SCSI block command layer (SPC-4/SBC-3) for virtio-scsi, PVSCSI, and storage drivers"
+2026-12-27T03:26:22.073255Z,rightkit-ingest-tauri,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Tauri side of a desktop ingestion app over rightkit-ingest-protocol: the window shell, its commands, the engine supervisor, licence, agreement, sync and diagnostics, over a host-supplied identity."
+2026-12-27T03:27:48.292251Z,lers-acme,0.1.0,0,0,https://github.com/NozdormuCDN/lers,"Pure-Rust ACME (RFC 8555/8737/8738/9773) client, challenge solvers, DNS providers, storage, and daemon powered by aws-lc-rs."
+2026-12-27T03:30:18.348904Z,rpt-render-csv,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"Pure-Rust, WASM-portable CSV, TSV, and JSON data-export backends for the rpt-pages Page IR"
+2026-12-27T03:30:58.441245Z,vfsi-seaweedfs,0.1.1,0,0,https://github.com/vmingchen/vnfs,Synchronous vector filesystem access to the SeaweedFS filer
+2026-12-27T03:31:55.613415Z,reforge-lacn2,0.1.1,0,0,,Estimate real matrix one-norms with LAPACK SLACN2 and DLACN2 using in-place operator callbacks.
+2026-12-27T03:33:03.68014Z,chutoro,0.1.0-alpha2,0,0,https://github.com/leynos/chutoro,Facade for chutoro FISHDBC clustering: the core API and the optional data-source providers.
+2026-12-27T03:33:12.527268Z,coakka-http-runtime-rust,2.5.2,0,0,https://github.com/phuong-tran/coakka-http-runtime-rust,Rust connector for CoAkka HTTP Runtime
+2026-12-27T03:33:14.892211Z,coakka-runtime-rust,3.4.1,0,0,https://github.com/phuong-tran/coakka-runtime-rust,"Named requests, replies and events with CoAkka Runtime for Rust"
+2026-12-27T03:35:20.277252Z,synop-ffi,0.1.0,0,0,https://github.com/synop-rs/SynOP,Pure C99 ABI + PanicFirewall + C++20 RAII bridge for SynOP
+2026-12-27T03:36:01.806711Z,opentick-core,0.1.0,0,0,https://github.com/dxsl-org/opentick-core,"Zero-dependency Pure Safe-Rust no_std trading, charting, technical indicator, orderbook DOM, and replay engine"
+2026-12-27T03:36:20.756031Z,rightkit-notch-settings,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"The settings of a Windows notch app: the file's schema, limits, rules and live copy."
+2026-12-27T03:38:17.312526Z,windlord,0.1.0,0,0,https://github.com/NozdormuCDN/windlord,"Pure fixed-point no_std zero-FPU SSCP-PROB congestion control engine, 6-ISA SIMD transport kernels, sans-IO UDP stack, and Quinn/Tokio adapters."
+2026-12-27T03:40:52.387267Z,rpt-render-svg,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"Pure-Rust, WASM-portable SVG and HTML preview backend for the rpt-pages Page IR"
+2026-12-27T03:41:36.672269Z,qtask,0.2.1,0,0,https://github.com/leofdezzz/qtask,"Tasks, focus and your PC's health on the screen next to you"
+2026-12-27T03:42:31.276089Z,reforge-pchsp,0.1.1,0,0,,Compute cubic spline derivatives at nonuniform knots with independent endpoint conditions in single or double precision.
+2026-12-27T03:46:00.826152Z,tree-sitter-lipos,0.5.2,0,0,https://github.com/dxsl-org/lipos,Lipos .lipos UI language grammar for the tree-sitter parsing library
+2026-12-27T03:46:21.833696Z,rightkit-device-link-host,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"The host of a device link: pairing, paired devices, the device circle, the mesh, the phone door, the mailbox and relay admission as one service. The app supplies names, words, settings and its own wo…"
+2026-12-27T03:46:51.44825Z,rip-ui,0.0.2,0,0,,"Weave: utility classes for Rust interfaces, parsed and checked at compile time. The first published piece of the Rust In Peace UI framework."
+2026-12-27T03:46:56.312035Z,rust-in-peace,0.0.2,0,0,,Umbrella crate of the Rust In Peace UI framework. Today it re-exports rip-ui: utility classes checked at compile time.
+2026-12-27T03:47:09.082071Z,tree-sitter-vba,0.19.0,0,0,https://github.com/harumiWeb/tree-sitter-vba,VBA and VB6 grammars for tree-sitter
+2026-12-27T03:51:23.084033Z,rpt-render-util,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"Shared primitives for rpt-pages render backends — unit constants, text-placement math, image decoding (WASM-safe, no platform deps)"
+2026-12-27T03:53:04.627715Z,reforge-lasv2,0.1.1,0,0,,Compute signed singular values and left and right rotations for real triangular two-by-two matrices in single or double precision.
+2026-12-27T03:54:36.62294Z,pptx5-opc,0.9.2,0,0,https://github.com/AquilaXk/pptx5,Fail-closed ZIP and ECMA-376 Open Packaging Conventions (OPC) reader and writer
+2026-12-27T03:54:39.106484Z,pptx5-xml,0.9.2,0,0,https://github.com/AquilaXk/pptx5,"Pure-Rust SWAR-accelerated XML parser, DOM, and serializer for ECMA-376 OpenXML"
+2026-12-27T03:54:41.759299Z,pptx5-geom,0.9.2,0,0,https://github.com/AquilaXk/pptx5,"OOXML 187 preset geometry evaluator, 41 WordArt warps, Bezier stroking, and 3D transforms"
+2026-12-27T03:54:44.506684Z,docx4-cfb,0.9.0,0,0,https://github.com/AquilaXk/docx4,Pure-Rust spec-compliant [MS-CFB] OLE2 Compound File Binary container reader and writer
+2026-12-27T03:54:45.532172Z,pptx5-model,0.9.2,0,0,https://github.com/AquilaXk/pptx5,"ECMA-376 PresentationML, DrawingML, ChartML, SmartArt, and Table domain models"
+2026-12-27T03:56:01.508476Z,cellos-fs,0.1.0,0,0,https://github.com/dxsl-org/cellos-fs,"Zero-dependency pure-Rust no_std extent filesystem with inline small files, dual CRC32C superblocks, and bounded partition disks"
+2026-12-27T03:56:18.295916Z,elysia-vmm,0.2.2,0,0,https://github.com/tyler274/Elysia,"Pure-safe AMD SVM (VMCB, VMEXIT, NPT) and KVM ABI primitives for Elysia"
+2026-12-27T03:56:23.124346Z,elysia-nested-svm,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std nested AMD SVM NPT walk, intercept routing, snapshot, and VMEXIT reflection policy"
+2026-12-27T03:56:28.360703Z,elysia-pci,0.2.2,0,0,https://github.com/tyler274/Elysia,"Architecture-independent PCIe ECAM, BAR decoding, MSI/MSI-X, and NVMe queue helpers"
+2026-12-27T03:56:33.005353Z,elysia-proc,0.2.2,0,0,https://github.com/tyler274/Elysia,Process identity (UID/GID) and Linux-compatible capability sets
+2026-12-27T03:56:37.730514Z,elysia-sync,0.2.2,0,0,https://github.com/tyler274/Elysia,"Async-aware spinlocks, mutexes, rwlocks, condvars, channels, and per-CPU storage"
+2026-12-27T04:01:55.647331Z,rpt-render-xlsx,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"Pure-Rust, zero-new-dependency, WASM-portable Excel (.xlsx / OOXML) backend for the rpt-pages Page IR"
+2026-12-27T04:03:35.330864Z,reforge-pglz,0.1.1,0,0,,Compress and decompress raw PostgreSQL PGLZ payloads with caller-provided buffers in safe no_std Rust.
+2026-12-27T04:06:00.081138Z,lipos-lsp,0.5.2,0,0,https://github.com/dxsl-org/lipos,Language Server Protocol (LSP) server for the Lipos .lipos UI language
+2026-12-27T04:06:35.860473Z,oriondocs,0.1.0,0,0,https://github.com/UntilMarsAgain/oriondocs,Static site generator built on OrionML
+2026-12-27T04:09:02.889926Z,hwp2x,0.5.2,0,0,https://github.com/AquilaXk/hwp2x,"Pure-Rust HWP 5.0 / HWP 3.x / HWPX / HML / PDF document engine with layout, rendering, validation, and WebAssembly support"
+2026-12-27T04:09:42.745038Z,pdf2epub-rs,0.1.0-alpha.4,0,0,https://github.com/abhinavtk97/pdf2epub-rs,"Fast, layout-aware PDF to EPUB 3 / Markdown converter (text-layer first, optional OCR/AI fallback)"
+2026-12-27T04:12:31.339233Z,rpt-text,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,Font-accurate text layout for rpt-forge: a cosmic-text-backed TextLayout (real hmtx advances + Unicode/CJK line-breaking + bidi + font fallback) plus a configurable FontProvider (OS fonts + local ove…
+2026-12-27T04:13:43.646212Z,crorust-path-policy,0.0.4,0,0,https://github.com/adi1ahmad/crorust,"Dependency-free path containment, normalization, and archive entry sanitization policy for CroRust."
+2026-12-27T04:14:08.362202Z,reforge-redis-geo-score,0.1.1,0,0,,Convert longitude and latitude to Redis GEOADD sorted set scores and decode cell centers in allocation-free no_std Rust.
+2026-12-27T04:14:15.620048Z,gps-types,0.2.2,0,0,https://github.com/charlieh0tel/gps-wire,"Receiver-neutral types for GPS receivers' wire formats: integer units, positions, dates and times, and codec terms; no_std"
+2026-12-27T04:14:16.992575Z,motorola-oncore,0.2.2,0,0,https://github.com/charlieh0tel/gps-wire,"Motorola Oncore binary messages: @@ framing, message IDs and lengths, and the host side of an M12+ timing receiver; no_std"
+2026-12-27T04:14:17.63272Z,ublox-ubx,0.2.2,0,0,https://github.com/charlieh0tel/gps-wire,"u-blox UBX messages: framing both ways, whole or streamed, the messages decoded field by field, and the configuration messages encoded; no_std"
+2026-12-27T04:16:02.439405Z,cellos-vt,0.1.0,0,0,https://github.com/dxsl-org/cellos-terminal,"Pure Safe-Rust no_std VT100/ANSI terminal emulator core (cellos-vt1 parser, scrollback grid, and mouse selection)"
+2026-12-27T04:18:18.695802Z,esp32_wrapper,0.1.0,0,0,https://github.com/MEKOU-projects/esp32_wrapper,"Ergonomic, low-boilerplate wrapper around esp-idf-svc / esp-idf-hal for ESP32"
+2026-12-27T04:19:20.795769Z,coakka-http-runtime-rust-native-linux-aarch64,2.5.2,0,0,https://github.com/phuong-tran/coakka-http-runtime-rust,Native library for CoAkka HTTP Runtime Rust on aarch64-unknown-linux-gnu
+2026-12-27T04:19:37.618663Z,coakka-http-runtime-rust-native-linux-x86_64,2.5.2,0,0,https://github.com/phuong-tran/coakka-http-runtime-rust,Native library for CoAkka HTTP Runtime Rust on x86_64-unknown-linux-gnu
+2026-12-27T04:19:53.12526Z,coakka-http-runtime-rust-native-macos-aarch64,2.5.2,0,0,https://github.com/phuong-tran/coakka-http-runtime-rust,Native library for CoAkka HTTP Runtime Rust on aarch64-apple-darwin
+2026-12-27T04:20:09.425448Z,boatramp-db-relay,0.80.0,0,0,https://github.com/BoatRamp/BoatRamp,"The host-side database relay for boatramp compute: guests reach a shared managed Postgres/MySQL server through it, each connection authorised by the guest's source identity and its project's tenancy,…"
+2026-12-27T04:20:10.113639Z,coakka-http-runtime-rust-native-windows-aarch64,2.5.2,0,0,https://github.com/phuong-tran/coakka-http-runtime-rust,Native library for CoAkka HTTP Runtime Rust on aarch64-pc-windows-msvc
+2026-12-27T04:20:27.151113Z,coakka-http-runtime-rust-native-windows-x86_64,2.5.2,0,0,https://github.com/phuong-tran/coakka-http-runtime-rust,Native library for CoAkka HTTP Runtime Rust on x86_64-pc-windows-msvc
+2026-12-27T04:20:41.251814Z,pptx5-layout,0.9.2,0,0,https://github.com/AquilaXk/pptx5,"Text shaping, UAX #9 BiDi, JIS X 4051 Kinsoku, OpenType variable fonts, math, and SmartArt layout"
