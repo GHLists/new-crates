@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T05:23:45.460571Z,guiraffe-text,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Text for GUIraffe: the text view, Markdown and HTML rendering, cross-element text selection, and the text input engine. Moved from GPUI Kit Base 0.9.1 (#299)."
+2026-12-27T05:25:17.776185Z,brigalow,0.1.0,0,0,https://github.com/taconotsandwich/brigalow,"Safe, no_std + alloc mesh parameterization (LSCM) and UV atlas packing crate with jpcy/xatlas parity"
+2026-12-27T05:25:22.178011Z,mulga,0.1.0,0,0,https://github.com/taconotsandwich/mulga,"Safe, no_std realtime transform & quantization math crate built on glam/glamx with RTM v2.4 behavioral parity"
+2026-12-27T05:26:13.157912Z,ryst-server,0.1.0,0,0,https://github.com/Real-GNOS/Ryst,Ryst 服务端装配：配置、banner、监听器与会话骨架（lib，不产 bin）
+2026-12-27T05:26:37.084764Z,rpt-text-directwrite,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"Native Windows DirectWrite TextLayout implementation for rpt-layout — measures, wraps, and reports glyph coverage using the Windows font stack"
+2026-12-27T05:27:39.677304Z,oxideav-hls,0.0.1,0,0,https://github.com/OxideAV/oxideav-hls,"Pure-Rust HTTP Live Streaming (RFC 8216) for oxideav: playlist model, segment-driven demuxer, variant selection"
+2026-12-27T05:27:56.137625Z,gidgee,0.1.0,0,0,https://github.com/taconotsandwich/gidgee,"Safe, no_std animation compression crate built on mulga with nfrechette/acl v2.2.0 binary and behavioral parity"
+2026-12-27T05:28:23.317765Z,xlsx6-ooxml,0.3.1,0,0,https://github.com/AquilaXk/xlsx6,Spec-compliant ECMA-376 OOXML reader/writer with pure-Rust ZIP OPC and unknown-part passthrough
+2026-12-27T05:33:53.567851Z,guiraffe-macros,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,Declarative GPUI view syntax for GUIraffe
+2026-12-27T05:36:02.161651Z,parallax-gpui-metal,0.3.1-parallax.0.gpui.20261226.1.gdae5f99,0,0,https://github.com/xuckless/parallax,Parallax's build of GPUI's gpui_renderer_metal: zed-industries/gpui 0.3.1-gpui.20261226.gdae5f99 (dae5f99) + Parallax patches
+2026-12-27T05:36:06.742782Z,gritton_macros,0.1.1,0,0,https://github.com/digiator42/gritton,Procedural attribute routing/DI/AOP macros for the Gritton web framework.
+2026-12-27T05:36:22.449775Z,ryst-cli,0.1.0,0,0,https://github.com/Real-GNOS/Ryst,Ryst command line entry point
+2026-12-27T05:37:13.146679Z,parallax-router,0.11.0,0,0,https://github.com/xuckless/parallax,"A typed router for GPUI apps: a table maps addresses to a page enum and back, over parallax-motion's page stack, with the browser's history, links and restoring the pages after the OS ends the app."
+2026-12-27T05:37:15.067105Z,rpt-cli,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"The `rpt` CLI for Crystal Reports (.rpt) inspection, SQL extraction, formula validation, JSON/KDL export, and byte-level write hygiene"
+2026-12-27T05:38:02.395618Z,parallax-inspect,0.11.0,0,0,https://github.com/xuckless/parallax,"How cargo parallax inspect sees and drives a running Parallax app: the protocol, the loopback listener and, for debug builds, the app's side."
+2026-12-27T05:38:29.196789Z,safe-webfont,1.0.1,0,0,https://github.com/jd1378/safe-webfont,"Turns a font file that somebody uploaded into a small, safe WOFF2: every table is read and written anew, code and unused letters are left out"
+2026-12-27T05:38:31.366663Z,gritton,0.1.0,0,0,https://github.com/digiator42/gritton,"A security-first, high-performance framework."
+2026-12-27T05:38:53.198288Z,simee-aapframe,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"Android Auto frame lengths and message reassembly bounds, proved in Lean with Aeneas."
+2026-12-27T05:38:56.076579Z,simee-emu-adbframe,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"adb's wire framing: message headers, payload checksums and shell,v2 and sync packet lengths, proved in Lean with Aeneas."
+2026-12-27T05:38:59.10082Z,simee-emu-blockmath,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"Sparse images and ext4: the zero-run scanner, block bitmaps, group spans and extent bounds, proved in Lean with Aeneas."
+2026-12-27T05:39:02.088458Z,simee-emu-diskmath,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"A virtual disk's guest-controlled range arithmetic (bounds, sectors, chunks, aligned interiors), proved in Lean with Aeneas."
+2026-12-27T05:39:06.334586Z,simee-emu-erofsmath,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"EROFS editing: the address arithmetic of the superblock, inode slots, inline data, xattrs and directory blocks, proved in Lean with Aeneas."
+2026-12-27T05:41:11.495051Z,simee-emu-gpumath,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"virtio-gpu's guest-controlled scanout geometry (sizes, strides, buffer lengths), proved in Lean with Aeneas."
+2026-12-27T05:41:44.134355Z,guiraffe-state,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Event-driven app state for GPUI (re-frame inspired): pure handlers, effects as data, interceptors, undo, memoized selections."
+2026-12-27T05:41:44.428565Z,brownian-motion,0.1.0,0,0,https://github.com/SuperInstance/brownian-motion,Brownian Motion — Rust implementation with the SuperInstance polyformalism canary wired in.
+2026-12-27T05:44:34.112119Z,elysia-ostd,0.1.0,0,0,https://github.com/tyler274/Elysia,Audited hardware-unsafe TCB for Elysia: safe APIs over DMA memory and other hardware resources
+2026-12-27T05:44:37.600743Z,elysia-vfs,0.2.2,0,0,https://github.com/tyler274/Elysia,"Architecture-independent VFS traits, paths, attributes, stats, and block I/O helpers"
+2026-12-27T05:44:41.826133Z,elysia-fs-cgroup,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std cgroup v2 hierarchy and control-file filesystem built on vfs and sync
+2026-12-27T05:44:46.16411Z,elysia-fs-dev,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std device virtual filesystem (devfs) built on vfs and sync
+2026-12-27T05:44:50.317129Z,elysia-fs-ext4,0.2.2,0,0,https://github.com/tyler274/Elysia,ext4 filesystem driver built on vfs and ext4plus
+2026-12-27T05:47:52.826011Z,rpt-db-mssql,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,Live SQL Server RowSource for the rpt-data pipeline — generates T-SQL from a report's table schema and executes it over TDS (native-only)
+2026-12-27T05:48:08.909174Z,tile-refiner,0.1.0,0,0,https://github.com/SuperInstance/tile-refiner-rs,Raw tiles to structured artifacts with dedup and TF-IDF keyword extraction — Rust port of the PyPI tile-refiner package
+2026-12-27T05:48:17.83897Z,mochie,0.1.0,0,0,,Official Mochie brand palette and WCAG 2.2 contrast checker.
+2026-12-27T05:48:50.362214Z,fy-i18n-lang-tag-core,0.3.0,0,0,https://github.com/Fengyang-Conglomerate/fy-i18n-lang-tag,Knowledge-free modern Unicode language tag syntax kernel built on fy-refine (no_std)
+2026-12-27T05:48:57.224535Z,fy-i18n-lang-tag-valid,0.3.0,0,0,https://github.com/Fengyang-Conglomerate/fy-i18n-lang-tag,"CLDR 49.1 registry validity, inference cache, and knowledge-based language tag matching built on fy-refine (no_std)"
+2026-12-27T05:49:01.023514Z,fy-i18n-lang-tag-macro,0.3.0,0,0,https://github.com/Fengyang-Conglomerate/fy-i18n-lang-tag,Compile-time checked language tag literal procedural macros for fy-i18n-lang-tag
+2026-12-27T05:50:02.995304Z,laracrust-transbank,0.1.0,0,0,https://github.com/Laracrust/Transbank,Integrate Transbank Webpay Plus and Oneclick Mall payments in Laravel Rust.
+2026-12-27T05:51:20.07035Z,simee-emu-guestclock,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"The guest clock's schedule (frozen, stepped and rated guest time over the host counter), proved monotonic in Lean with Aeneas."
+2026-12-27T05:52:16.868162Z,guiraffe-components,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,Mantine-inspired components not provided by GPUI Controls.
+2026-12-27T05:52:34.327733Z,thin-rust-ed25519,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-ed25519; the first usable version is 0.1.0
+2026-12-27T05:56:14.185432Z,trusty-summarizer-convert,0.3.0,0,0,https://github.com/bobmatnyc/trusty-tools,Converter worker for trusty-summarizer: Xberg behind a stdin/stdout protocol.
+2026-12-27T05:58:25.604893Z,rpt-db-odbc,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"Windows native ODBC RowSource for the rpt-data pipeline — connects to Windows System/User DSNs, SQL Server (Windows Auth), Access (.mdb/.accdb), Oracle, and any ODBC 3.8 driver"
+2026-12-27T06:00:26.1866Z,surtr,0.1.0,0,0,https://github.com/GustavoWidman/surtr,"A small, fast UEFI bootloader with a menu that's nice to look at, compatible with systemd-boot"
+2026-12-27T06:01:28.966608Z,simee-emu-ioapic,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"The x86 I/O APIC's redirection entries and delivery rules, proved in Lean with Aeneas."
+2026-12-27T06:02:45.291008Z,stashd-sdk,0.1.0,0,0,https://github.com/Lost-and-Fonds/stashd-rust-sdk,Guest runtime and authoring library for Stashd Plugin API v0.20.0
+2026-12-27T06:02:55.571094Z,guiraffe-calendar,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Virtualized year, month, week, and day calendar views for GUIraffe."
+2026-12-27T06:03:01.617299Z,parallax-animated-svg,0.11.0,0,0,https://github.com/xuckless/parallax,"SVG drawings styled and animated by CSS in a Parallax app: selectors, variables and @keyframes, painted by GPUI at any size."
+2026-12-27T06:04:38.72026Z,format7z,0.2.1,0,0,https://github.com/WangWindow/x,Safe Rust bindings to the embedded 7-Zip Format7zF SDK
+2026-12-27T06:06:13.985025Z,conservation-core,0.1.0,0,0,https://github.com/SuperInstance/conservation-core,"One conservation core: declare a budget, run transforms, audit the drift — ledger, two-term law, graph diffusion, spectral gap, entropy"
+2026-12-27T06:06:16.143409Z,mbel-wasmtime,0.5.5,0,0,https://github.com/dimon-83/mbel,Embed the MBEL expression engine in Rust through its portable C-ABI wasm artifact
+2026-12-27T06:09:09.462218Z,rpt-db-postgres,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,Live PostgreSQL RowSource for the rpt-data pipeline — generates SQL from a report's table schema and executes it (native-only)
+2026-12-27T06:09:10.793434Z,forest-cli,0.1.0,0,0,https://github.com/Jacka10086/Forest,A Rust library and CLI for managing Git repositories and worktrees with Nix
+2026-12-27T06:11:38.899485Z,simee-emu-lapic,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"An x86 local APIC for a software CPU: registers, priorities, EOI, IPIs and the timer, proved in Lean with Aeneas."
+2026-12-27T06:13:25.457746Z,guiraffe-windows,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Rock-solid multi-window management: registry, lifecycle, cross-window messaging, persistence."
+2026-12-27T06:15:04.826091Z,oxon-derive,0.0.2,0,0,https://github.com/cedrickcuencaalegsao/oxon,Derive macros for oxon
+2026-12-27T06:15:08.121287Z,oxon,0.0.2,0,0,https://github.com/cedrickcuencaalegsao/oxon,"JSON with Rust types on the keys, compiled to a compact binary format"
+2026-12-27T06:17:32.181987Z,tf2-utilities,0.1.0,0,0,https://github.com/dixon2004/rust-tf2-utilities,"Get information about TF2 items, effects, skins and more"
+2026-12-27T06:19:42.917901Z,rpt-db-sqlite,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"In-process SQLite RowSource for the rpt-data pipeline — generates SQL from a report's table schema and executes it against a bundled SQLite (native-only, zero external processes)"
+2026-12-27T06:20:07.172245Z,pintaildb-gpu,0.3.0,0,0,https://github.com/pintaildb/pintaildb,"GPU kernels of PintailDB, a Rust port of DuckDB, for GPUs that share memory with the CPU"
+2026-12-27T06:20:25.49345Z,pintaildb-ml,0.3.0,0,0,https://github.com/pintaildb/pintaildb,"Machine learning in SQL for PintailDB, a Rust port of DuckDB"
+2026-12-27T06:21:00.5759Z,intone,0.1.0,0,0,https://github.com/bgub/intone,"Fast, zero-ML-dependency multilingual TTS text normalizer, markup/tag handler, pronunciation lexicon, sentence chunker, and compact English POS tagger (native + WASM)"
+2026-12-27T06:21:46.57299Z,simee-emu-netpkt,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"The userspace network stack's IPv4, TCP and UDP length math and IPv4 fragmentation, proved in Lean with Aeneas."
