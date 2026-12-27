@@ -1,0 +1,85 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T09:18:42.323812Z,gpui-lamina,0.1.0,0,0,https://github.com/elementarystream/gpui-lamina,"Controls, colours, icons and menus of a desktop window, drawn with GPUI."
+2026-12-27T09:19:50.949173Z,glacier-markup,0.1.0,0,0,https://github.com/antoniofernandodj/glacier-ui,"A linguagem .gv do glacier-ui: parser, expressões e o compilador das telas. Sem iced nem Luau. Usado pelo motor e pelo glacier-build."
+2026-12-27T09:21:16.804619Z,information-geometry,0.1.0,0,0,https://github.com/SuperInstance/information-geometry,"Information geometry in Rust — Fisher information metric, statistical manifolds, natural gradient, exponential families, dual connections"
+2026-12-27T09:22:58.295465Z,guiraffe-tray,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"System tray icon: menus from the commands registry, click/double-click events, badges, minimize-to-tray."
+2026-12-27T09:23:42.625981Z,reforge-deluser-preflight,0.1.0,0,0,,Explain early exits and file option changes in Debian deluser from a saved account and configuration snapshot.
+2026-12-27T09:25:01.793901Z,reelback-trace,0.1.0,0,0,https://github.com/Latias94/reelback,Structured `#![no_std]` NetTrace binary recorder/reader and zero-dependency live SSE bridge for Reelback NetDbg.
+2026-12-27T09:25:21.754635Z,uwui-system-preferences,0.0.0,0,0,https://github.com/Slime-Corp/uwui,"uwui's reader of the system's preferences: light or dark, contrast, motion, the size of text. In development, not usable yet: this version only keeps the name."
+2026-12-27T09:25:54.237753Z,hitechcloud-id,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-id-sdk,Official Rust SDK for HiTechCloud ID (OAuth 2.0 / OpenID Connect)
+2026-12-27T09:26:13.55044Z,entailkit-ir,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,Typed theory representation with an occurrence table for the EntailKit logic engine
+2026-12-27T09:27:58.138338Z,moatvm-vm,0.1.0,0,0,https://github.com/moatvm/moat,Runs a session's microVM in a network that ends at the policy proxy
+2026-12-27T09:28:07.705369Z,tracecontext,0.0.1,0,0,https://github.com/monotelemetry/tracecontext,W3C Trace Context header parsing and forwarding for Rust
+2026-12-27T09:29:13.318064Z,clogd-spec,0.1.0,0,0,https://github.com/clogd/clogd-spec,"The CLOGD (Compact Log Directives) conformance vectors, for implementations' tests."
+2026-12-27T09:30:07.562837Z,ratcal,0.1.9,0,0,https://github.com/dabevlohn/ratcal,ratcal is calcurse clone with suitable calendar view and CalDAV synchronization in one binary
+2026-12-27T09:31:16.06557Z,hyperlane-plugin-method-override,24.69.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path enterprise HTTP Method Override middleware for Hyperlane supporting HTML forms, legacy clients, and restrictive proxies with strict source-method gating (POST-only default),…"
+2026-12-27T09:32:23.280843Z,lau-stochastic-processes,0.1.0,0,0,https://github.com/SuperInstance/lau-stochastic-processes,"Stochastic processes library: random walks, martingales, Brownian motion, Poisson processes, Markov chains, Itô calculus, Ornstein-Uhlenbeck, and agent behavioral modeling"
+2026-12-27T09:33:32.239508Z,guiraffe-tree,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,Virtualized tree lists and property grids for GUIraffe
+2026-12-27T09:33:57.641216Z,pgx2-chart,1.1.2,0,0,https://github.com/AquilaXk/pgx2,Vector chart layout solver and SVG/scene compiler for IWA (.pages) charts
+2026-12-27T09:33:57.773726Z,cellos-http,0.1.0,0,0,https://github.com/dxsl-org/cellos-http,"Pure Safe-Rust no_std HTTP/1.1 request/response framing, streaming chunked/content-length bodies, and JSON helpers"
+2026-12-27T09:34:05.143298Z,pgx2-model,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"IWA (.pages) document object graph, styles, tables, shapes, and rich runs"
+2026-12-27T09:34:10.56662Z,reforge-deluser-file-plan,0.1.0,0,0,,Audit Debian deluser backup list bytes and file removal order offline from an already selected inventory.
+2026-12-27T09:34:11.018452Z,pgx2-edit,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"UTF-16/UTF-8 rank-select text buffer, undo/redo transactions, and dirty tracking"
+2026-12-27T09:34:14.51326Z,pgx2-interop,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"Pure-Rust DOCX, HTML5, and EPUB 3.3 import/export converters for pgx2"
+2026-12-27T09:34:16.313317Z,cellos-attestation,0.1.0,0,0,https://github.com/dxsl-org/cellos-attestation,Allocation-free no_std DICE-style CDI derivation (HKDF-SHA256) and fixed-width P-256 attestation token wire format
+2026-12-27T09:34:35.969915Z,authority-protocol,0.1.0,0,0,https://github.com/dxsl-org/authority-protocol,"Closed no_std AP <-> STM32 authority protocol: fixed frames, fourteen typed operations, fail-closed state machine"
+2026-12-27T09:34:54.215271Z,cellos-render,0.1.0,0,0,https://github.com/dxsl-org/cellos-render,Pure Safe-Rust no_std deterministic tile raytracer and 3D scene geometry engine
+2026-12-27T09:34:55.997007Z,reelback-udp,0.1.0,0,0,https://github.com/Latias94/reelback,"Pure-Rust #![no_std] authenticated UDP TransportDriver for Reelback with stateless BLAKE3 anti-amplification cookies, ChaCha20-Poly1305 AEAD, 64-bit anti-replay, and 3-lane KCP-style selective ARQ."
+2026-12-27T09:35:13.766312Z,usb-hid-core,0.1.0,0,0,https://github.com/dxsl-org/usb-hid-core,"Zero-dependency Pure Safe-Rust no_std USB HID report descriptor parser, report decoder, evdev translator, and LED report encoder"
+2026-12-27T09:36:01.85198Z,mutable-globals,0.1.0,0,0,https://github.com/dxsl-org/mutable-globals,"AST-based writable-global ownership inventory, lock-rank verifier, and drift gate for Rust kernels and embedded firmware"
+2026-12-27T09:36:14.054356Z,entailkit-kernel,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,Independent checker of derivations and finite interpretations for the EntailKit logic engine
+2026-12-27T09:36:21.812799Z,hitechcloud-legaldocs,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-legaldocs-sdk,Official Rust SDK for HiTechCloud Legal Docs
+2026-12-27T09:37:15.449715Z,hyperlane-plugin-path-traversal-guard,24.69.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation OWASP path traversal, directory escape, and URL smuggling guard middleware plugin for Hyperlane with 16-byte NEON/SSE2 and 8-byte SWAR clean-path prefiltering, single- and double-perc…"
+2026-12-27T09:38:15.622813Z,moatvm-vmd,0.1.0,0,0,https://github.com/moatvm/moat,"Makes microVMs for users without root: the small privileged part of Moat, and the way to talk to it"
+2026-12-27T09:43:28.979898Z,lau-bridge-pattern-math,0.1.0,0,0,https://github.com/SuperInstance/lau-bridge-pattern-math,"Bridges the Grand Pattern system with deep math crates: spectral theory, sheaves, category theory, optimal transport, free probability, PDEs"
+2026-12-27T09:44:01.444906Z,guiraffe-ui,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Data-driven UI for GUIraffe: a document IR, pre-compiled templates with slot-indexed bindings, and a DataUi host embeddable anywhere in a static UI."
+2026-12-27T09:45:42.635915Z,reelback-webrtc,0.1.0,0,0,https://github.com/Latias94/reelback,"Isolated Sans-IO WebRTC (ICE-Lite + DTLS + SCTP) 3-lane TransportDriver for Reelback built on str0m (zero tokio, zero openssl-sys; ADR-0001, ADR-0003)."
+2026-12-27T09:46:01.428128Z,durable-charge-codec,0.1.0,0,0,https://github.com/dxsl-org/durable-charge,Allocation-free no_std structural DCO1 candidate codec with SHA-256 and Ed25519 proof bindings
+2026-12-27T09:46:16.18132Z,entailkit-rdf,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,Borrowed RDF 1.2 views and their reading into typed theories for the EntailKit logic engine
+2026-12-27T09:46:49.487347Z,hitechcloud-licensing,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-licensing-sdk,Official Rust SDK for HiTechCloud Licensing (ELMS)
+2026-12-27T09:48:17.187307Z,jibaya,0.1.0,0,0,https://github.com/bakissation/jibaya-rs,"Algerian taxes: VAT, stamp duty, IBS, IFU, penalties and CASNOS by year; income tax (IRG), social contributions and minimum wage of a salary by date"
+2026-12-27T09:48:37.631275Z,moatvm-session,0.1.0,0,0,https://github.com/moatvm/moat,"A Moat session: an agent in a microVM, its network and its workspace"
+2026-12-27T09:50:05.079342Z,tesrust,0.1.0,0,0,https://github.com/tiffank1802/tesrust,A Rust port of TESPy v0.11.4 — thermodynamic cycle simulation
+2026-12-27T09:51:03.546653Z,laminar-guard,0.1.0,0,0,https://github.com/SuperInstance/laminar-guard,Queueing-correct turbulence early warning: Kingman utilization x variability guard for latency phase transitions
+2026-12-27T09:51:11.399236Z,origin-centric-frames,0.1.0,0,0,https://github.com/SuperInstance/origin-centric-frames,"Relative reference frames between nodes: pairwise transforms, composition, cycle-consistency error bounds"
+2026-12-27T09:51:15.801445Z,cascette-crypto,0.3.1,0,0,https://github.com/wowemulation-dev/cascette-rs,Cryptographic operations for NGDP/CASC system
+2026-12-27T09:51:17.40734Z,cascette-proto,0.3.1,0,0,https://github.com/wowemulation-dev/cascette-rs,Generated protobuf types for Blizzard Agent protocol messages
+2026-12-27T09:51:21.212963Z,cascette-containerless,0.3.1,0,0,https://github.com/wowemulation-dev/cascette-rs,Containerless storage backend: loose files with encrypted SQLite metadata
+2026-12-27T09:51:24.862627Z,cascette-formats,0.3.1,0,0,https://github.com/wowemulation-dev/cascette-rs,File format parsers and builders for NGDP/CASC system
+2026-12-27T09:51:27.334808Z,cascette-import,0.3.1,0,0,https://github.com/wowemulation-dev/cascette-rs,Community data source integration for NGDP/CASC
+2026-12-27T09:53:09.030646Z,reforge-deluser-entry,0.1.0,0,0,,"Explain Debian deluser file selection, directory selection and pruning for one observed filesystem entry offline."
+2026-12-27T09:54:02.523963Z,cascette-cache,0.3.1,0,0,https://github.com/wowemulation-dev/cascette-rs,High-performance multi-layer caching for NGDP/CDN content distribution
+2026-12-27T09:54:32.232987Z,reelback-webtransport-native,0.1.0,0,0,https://github.com/Latias94/reelback,Native QUIC/WebTransport semantic 3-lane TransportDriver for Reelback with fixed 2..=4 bulk stream pool and clock-skew-safe self-signed identities (ADR-0003).
+2026-12-27T09:56:01.702133Z,durable-charge-journal,0.1.0,0,0,https://github.com/dxsl-org/durable-charge,Crash-resilient no_std DCO1 journal and lifecycle authority gates over cellos-fs BlockDevice
+2026-12-27T09:56:14.07901Z,entailkit-relations,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,"Sorted runs of dense ids, the batch step of a join and signed batches for the EntailKit logic engine"
+2026-12-27T09:57:16.938733Z,hitechcloud-managed-dns,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-managed-dns-sdk,Official Rust SDK for HiTechCloud Managed DNS
+2026-12-27T09:58:59.165232Z,moatvm,0.1.0,0,0,https://github.com/moatvm/moat,Run coding agents in a microVM with egress and ingress you control
+2026-12-27T10:01:00.83289Z,pythagorean-exact,0.1.0,0,0,https://github.com/SuperInstance/pythagorean-exact,"Exact rational rotation arithmetic from Pythagorean triples: i128 Gaussian-rational rotors, no floating point in the exact path, checked overflow instead of silent drift."
+2026-12-27T10:02:01.183961Z,garden-volume,1.0.0,0,0,https://github.com/ello-lithuania/garden-volume,"Soil, compost and mulch volumes for raised beds and pots"
+2026-12-27T10:02:03.077591Z,camp-battery,1.0.0,0,0,https://github.com/ello-lithuania/camp-battery,"How long a battery runs camping gear: lights, a cool box, a phone"
+2026-12-27T10:02:04.955382Z,appliance-cost,1.0.0,0,0,https://github.com/ello-lithuania/appliance-cost,Electricity use and running cost of home appliances
+2026-12-27T10:02:06.830718Z,workshop-units,1.0.0,0,0,https://github.com/ello-lithuania/workshop-units,"Workshop unit conversions: torque, pressure, air flow, power, mass and length"
+2026-12-27T10:02:15.279809Z,hyperlane-plugin-server-timing,24.69.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path W3C Server Timing middleware for Hyperlane emitting Server-Timing and optional Timing-Allow-Origin response headers with monotonic nanosecond request timing, custom per-stage…"
+2026-12-27T10:03:01.186565Z,toucanet,0.4.0,0,0,https://github.com/Bridiro/tuican,"The CAN engine behind tuican and Pelican: adapters, DBC decoding, rules, logging, replay and OpenBLT flashing"
+2026-12-27T10:03:05.017315Z,cascette-client-storage,0.3.1,0,0,https://github.com/wowemulation-dev/cascette-rs,Local CASC storage implementation for game installations
+2026-12-27T10:03:23.912773Z,pelican,0.4.0,0,0,https://github.com/Bridiro/tuican,"A desktop CAN bench: send, watch, plot, flash, and wire up rules across several networks"
+2026-12-27T10:03:30.979715Z,reforge-delgroup-preflight,0.1.0,0,0,,"Explain Debian delgroup preflight outcomes, exit codes and groupdel requests offline from saved group lookup results."
+2026-12-27T10:03:35.337178Z,telecan,0.4.0,0,0,https://github.com/Bridiro/tuican,"Puts a machine's CAN adapters on the network for tuican and Pelican, encrypted, behaving as if they were local"
+2026-12-27T10:04:29.837057Z,futuremail,0.1.0,0,0,https://github.com/futuremail-dev/futuremail-rust,"Async FutureMail client for sending, receiving and searching email, agent inboxes and webhook verification"
+2026-12-27T10:04:43.176119Z,reelback-ws,0.1.0,0,0,https://github.com/Latias94/reelback,Isolated native ws:// and wss:// ReliableFallback TransportDriver for Reelback (ADR-0003).
+2026-12-27T10:06:01.759412Z,text-engine,0.1.0,0,0,https://github.com/dxsl-org/text-engine,"Pure Safe-Rust no_std shell text-processing engine: ERE-lite matcher, grep, sed, awk, line editor, and typed record pipeline"
+2026-12-27T10:06:13.319038Z,entailkit-session,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,Step ledger and cancellation for one attempt of the EntailKit logic engine
+2026-12-27T10:07:44.101685Z,hitechcloud-managed-services,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-managed-services-sdk,Official Rust SDK for HiTechCloud Managed Services
+2026-12-27T10:09:17.918667Z,bytetrack-rs,0.1.0,0,0,https://github.com/agnanp/bytetrack-rs,Pure Rust ByteTrack multi-object tracker with optional Python bindings
+2026-12-27T10:10:43.420958Z,deadband-filter,0.1.0,0,0,https://github.com/SuperInstance/deadband-filter,"Exact-semantics deadband filters (report-on-exception, hysteresis, integer) for telemetry and control: strict boundary, bounded suppressed error, NaN-safe, zero dependencies, no_std"
+2026-12-27T10:11:29.289944Z,pgx2-layout,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"Fixed-point pagination, Knuth-Plass line breaking, tables, floats, and SVG output"
+2026-12-27T10:11:43.22006Z,pgx2-legacy09,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"Legacy '09 XML/Gzip .pages parser, writer, and bidirectional IWA migration bridge"
+2026-12-27T10:11:48.056959Z,pgx2-pdf,1.1.2,0,0,https://github.com/AquilaXk/pgx2,Pure-Rust PDF 1.7 vector and TrueType-subset exporter for pgx2 scenes
+2026-12-27T10:11:51.395552Z,pgx2-query,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"Cost-based incremental layout planner, Bloom256, and Block-Max WAND search"
+2026-12-27T10:13:02.433387Z,cascette-metadata,0.3.1,0,0,https://github.com/wowemulation-dev/cascette-rs,"File metadata, content categorization, and TACT key orchestration for NGDP/CASC"
+2026-12-27T10:13:56.808878Z,reforge-deluser-membership,0.1.0,0,0,,Preview Debian deluser supplementary group removal and the replacement member list offline from saved lookup results.
+2026-12-27T10:14:46.030459Z,reelback-webtransport-web,0.1.0,0,0,https://github.com/Latias94/reelback,Isolated Wasm32 WebTransport TransportDriver with zero-COOP/COEP Dedicated Web Worker (ADR-0003).
+2026-12-27T10:16:13.642255Z,entailkit-terms,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,Interned typed terms with binders up to fourth order for the EntailKit logic engine
+2026-12-27T10:16:13.790175Z,moocp,0.2.0,0,0,https://github.com/ImArjunJ/moocp,"Moodle MCP server for students: courses, deadlines, lecture PDFs, grades, and reviewed actions"
+2026-12-27T10:18:11.097252Z,hitechcloud-network,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-network-sdk,Official Rust SDK for HiTechCloud Network
+2026-12-27T10:18:25.250834Z,openpad-plus-core,2.13.0,0,0,https://github.com/NullDev81/openpad-plus,"Core rope document buffer, CRC32 write-ahead journal, undo tree, search, macro, and file I/O for OpenPad+"
