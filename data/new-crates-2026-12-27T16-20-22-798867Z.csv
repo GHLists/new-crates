@@ -1,0 +1,84 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T15:21:52.548682Z,midad-tzif,0.13.0,0,0,https://gitlab.com/midadlang/midad,The IANA time zone database reader the interpreter and the compiled runtime share
+2026-12-27T15:24:41.963192Z,docx4-mcp,0.9.1,0,0,https://github.com/AquilaXk/docx4,Dual-root confined Model Context Protocol JSON-RPC server for headless document automation
+2026-12-27T15:26:31.670554Z,rostra-ir,0.1.0,0,0,https://github.com/judexlabs/rostra,"Declarative scene IR, kinematic constraints, and deterministic frame hashing for Rostra"
+2026-12-27T15:26:37.01584Z,http-res-error-msg,0.0.0,0,0,https://github.com/Sruhvx-jpg/http-res-error-msg,Typed JSON HTTP success and error response envelopes for Actix-web with automatic 500 internal-message redaction and custom error codes.
+2026-12-27T15:26:39.810164Z,rostra-geom,0.1.0,0,0,https://github.com/judexlabs/rostra,"Parametric 3D geometry, watertight checks, stylized humanoid rig, and 2D SVG puppet kernel for Rostra"
+2026-12-27T15:26:48.601517Z,rostra-gate,0.1.0,0,0,https://github.com/judexlabs/rostra,"Deterministic geometry, spatial, framing, and continuity gate for Rostra"
+2026-12-27T15:26:56.973937Z,rostra-render,0.1.0,0,0,https://github.com/judexlabs/rostra,"Headless wgpu 3D renderer, vello_hybrid/vello_cpu 2D compositor, and Control Pack exporter for Rostra"
+2026-12-27T15:27:05.497592Z,rostra-cli,0.1.0,0,0,https://github.com/judexlabs/rostra,CLI and local stdio MCP server for Rostra
+2026-12-27T15:28:38.589665Z,plektaro-service,0.0.0,0,0,https://github.com/plektaro/plektaro,"The workspace of plektaro: every command and query, the one layer the interfaces use"
+2026-12-27T15:28:54.8733Z,reforge-adduser-local-symlink,0.1.0,0,0,,"Preview Debian adduser.local service symlink paths, dangling link handling and ownership requests from a saved filesystem snapshot."
+2026-12-27T15:29:23.658807Z,xl-s3,1.34.0,0,0,https://github.com/erikwang2013/oss,"S3 protocol layer for the oss object store: SigV4, bucket policies, SSE, access points and Object Lambda"
+2026-12-27T15:29:48.420476Z,aegisq,1.7.0,0,0,https://github.com/AC-Santiago/AegisQ,Post-quantum hybrid encryption: ML-KEM (FIPS 203) + AES-256-GCM
+2026-12-27T15:30:25.122392Z,escrow-crdt,0.1.1,0,0,https://github.com/SuperInstance/escrow-crdt,Invariant-preserving escrow CRDT: replicas spend from a shared budget under partition and merge without ever overdrawing it
+2026-12-27T15:32:22.096873Z,llmlint-ui,0.4.29,0,0,https://github.com/nickderobertis/llmlint,"Browse llmlint's rules, runs and rule history in a browser, and mount the API behind it in a server of your own."
+2026-12-27T15:33:09.206657Z,plavka,0.0.1,0,0,,Incremental build tool for Rust that remembers its work function by function.
+2026-12-27T15:33:11.186173Z,oss-server,1.34.0,0,0,https://github.com/erikwang2013/oss,"S3-compatible distributed object storage server (control plane, console API, Raft, jobs)"
+2026-12-27T15:33:13.02554Z,okalina,0.0.1,0,0,,"Live development kit for Rust: hot code replacement, restart on the same screen, fast checks."
+2026-12-27T15:34:16.186412Z,plotato-grammar,0.7.0,0,0,https://github.com/cvanelteren/plotato,Rust-native Arrow-compatible declarative grammar of graphics and FacetGrid engine for Plotato
+2026-12-27T15:34:32.039235Z,andvari,0.1.1,0,0,https://github.com/DuanTranHuy/andvari,"The account ledger of a spot exchange: free balances, nonces, agent grants, and chain inputs."
+2026-12-27T15:34:41.267553Z,roemer-core,0.16.1,0,0,https://github.com/ncnielsen/roemer,"The core of Roemer, the numerical-relativity software (cargo install roemer): black holes, neutron stars and gravitational waves; Z4c/CCZ4 with matter and Maxwell, mesh refinement, apparent horizons,…"
+2026-12-27T15:34:42.447866Z,docx4-zotero,0.9.1,0,0,https://github.com/AquilaXk/docx4,Loopback Zotero v3 citation wire protocol bridge and CSL processor
+2026-12-27T15:35:48.499233Z,roemer-gpu,0.16.1,0,0,https://github.com/ncnielsen/roemer,"GPU backend (CUDA and HIP) for Roemer, the numerical-relativity software: Z4c, mesh refinement and fluids on NVIDIA and AMD cards, with RAM expansion for grids larger than the card's memory, computat…"
+2026-12-27T15:35:56.544415Z,claude-code-launcher,1.2.4,0,0,https://github.com/BaranDev/claude-code-launcher,"Find, search and resume every Claude Code chat from every project. A session manager for your terminal that warns you before old chats are deleted. Unofficial."
+2026-12-27T15:38:01.943518Z,servo-agent-plugin-canvas,0.19.0,0,0,https://github.com/brandonburrus/servo,Placeholder for the Servo agent harness canvas plugin. No functionality yet.
+2026-12-27T15:38:04.165919Z,servo-agent-plugin-github,0.19.0,0,0,https://github.com/brandonburrus/servo,Placeholder for the Servo agent harness GitHub plugin. No functionality yet.
+2026-12-27T15:38:06.398617Z,servo-agent-plugin-memory,0.19.0,0,0,https://github.com/brandonburrus/servo,Placeholder for the Servo agent harness memory plugin. No functionality yet.
+2026-12-27T15:38:08.572677Z,servo-agent-plugin-reflection,0.19.0,0,0,https://github.com/brandonburrus/servo,Placeholder for the Servo agent harness reflection plugin. No functionality yet.
+2026-12-27T15:38:09.535754Z,servo-agent-plugin-web,0.19.0,0,0,https://github.com/brandonburrus/servo,Placeholder for the Servo agent harness web plugin. No functionality yet.
+2026-12-27T15:38:42.503126Z,weave-lume-diag,1.0.0-rc.1,0,0,https://github.com/DinoCDX/Lume,Diagnostics for the Lume compiler.
+2026-12-27T15:38:48.713633Z,plektaro-tui,0.0.0,0,0,https://github.com/plektaro/plektaro,The terminal interface of plektaro
+2026-12-27T15:39:30.109763Z,weave-lume-rt,1.0.0-rc.1,0,0,https://github.com/DinoCDX/Lume,Runtime support for Lume programs compiled to Rust.
+2026-12-27T15:40:18.406848Z,weave-lume-syntax,1.0.0-rc.1,0,0,https://github.com/DinoCDX/Lume,"Lexer, parser, and syntax tree for the Lume language."
+2026-12-27T15:41:06.625742Z,weave-lume-modules,1.0.0-rc.1,0,0,https://github.com/DinoCDX/Lume,Module loading and import resolution for the Lume compiler.
+2026-12-27T15:41:37.658294Z,appliance-cli,0.2.0,0,0,https://github.com/NameOfShadow/appliance-rs,Build and run Linux virtual appliances with the appliance-rs SDK
+2026-12-27T15:41:40.130189Z,iskele-macros,0.1.0,0,0,https://github.com/yenilikci/iskele,The Problem derive macro of the iskele crate
+2026-12-27T15:41:41.135467Z,proof-carrying-decision,0.1.1,0,0,https://github.com/SuperInstance/proof-carrying-decision,"Advisor-only constraint-native decisions: budget allocation feasible by construction, deadband snap timing, honest uncertainty bounds, and proof-carrying decision certificates a checker can verify in…"
+2026-12-27T15:41:42.553655Z,iskele,0.1.0,0,0,https://github.com/yenilikci/iskele,An API kit for axum: every error a handler can return is in its OpenAPI document
+2026-12-27T15:41:54.767259Z,weave-lume-ir,1.0.0-rc.1,0,0,https://github.com/DinoCDX/Lume,Shared typed intermediate representation (IR) for Lume compiler backends.
+2026-12-27T15:42:23.812537Z,cargo-eayui,0.29.0,0,0,https://github.com/Eay-Core/eayui,Project CLI for eayui. cargo eayui new scaffolds a starter app.
+2026-12-27T15:43:17.991617Z,api-res-error-msg,0.1.0,0,0,https://github.com/Sruhvx-jpg/api-res-error-msg,"Typed JSON API response and error envelopes for Actix-web with safe 500 redaction, diagnostic source preservation, response headers, and extractor error handlers."
+2026-12-27T15:44:43.663315Z,docx4,0.9.1,0,0,https://github.com/AquilaXk/docx4,"Ergonomic DX-friendly unified facade, fluent builder, cost-based BitChunk64 query API, DrawingML/SmartArt, ChartML, Office Math (m:oMath), sub-ms incremental relayout, interactive IME/OT session, 150…"
+2026-12-27T15:48:59.62368Z,uflosc-agent,0.0.0,0,0,https://github.com/uflosc/uflosc,"The agent of uflosc: runs in a virtual machine, makes it known to its cloud and applies its settings"
+2026-12-27T15:51:11.723178Z,marketfeed-cache,0.2.1,0,0,https://github.com/drmartinwimmer/marketfeed,"SQLite-backed cache, quota throttler, and bitemporal historical archive for marketfeed"
+2026-12-27T15:51:15.163489Z,marketfeed-series,0.2.1,0,0,https://github.com/drmartinwimmer/marketfeed,"Normalized time-series construction, adjustments, FX conversion, and pure validation for marketfeed"
+2026-12-27T15:51:16.892568Z,marketfeed-cli,0.2.1,0,0,https://github.com/drmartinwimmer/marketfeed,"Command-line interface for the marketfeed crates: query live APIs, parse exchange CSVs, manage local caches, compose time series, and validate data quality"
+2026-12-27T15:52:45.269294Z,evolving-state-ledger,0.1.1,0,0,https://github.com/SuperInstance/evolving-state-ledger,"Constraint-native evolving state: budget law gamma+H=C, floor, deadband-with-carry writes, snap-timed checks, dirty-cell tracking for incremental (quilt-style) recompute"
+2026-12-27T15:59:10.766622Z,uflosc-api,0.0.0,0,0,https://github.com/uflosc/uflosc,"The open API of uflosc: HTTP and JSON, described in OpenAPI, and the embedded web app"
+2026-12-27T16:00:32.51211Z,hasard-bk7238-pac,0.1.0,0,0,https://github.com/jorgeandrecastro/Hasard,"Peripheral Access Crate (PAC) for the Beken BK7238 (Wi-Fi + BLE SoC, Thumb-capable 32-bit core), standalone port in the Hasard repository layout"
+2026-12-27T16:01:32.852689Z,hasard-bk7238-hal,0.1.0,0,0,https://github.com/jorgeandrecastro/Hasard,"Minimal HAL for the Beken BK7238 (Wi-Fi + BLE): boot runtime, GPIO, polling I2C2, UART1/UART2, TIMER0 time driver and watchdog refresh"
+2026-12-27T16:02:34.676423Z,idiomatic-sh-ryo-parser,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Bootstrap placeholder for idiomatic-sh-ryo-parser (real release published via GitHub Actions OIDC)
+2026-12-27T16:03:19.908705Z,svod-host,0.4.0,0,0,https://github.com/svod-platform/svod-host,"Startup, HTTP routing and storage for SVOD applications."
+2026-12-27T16:03:20.974479Z,haplak-db-query,0.1.0,0,0,https://github.com/fadedbee/haplak,"The query language of haplak-db: its lexer, parser and planner, shared by the query! macro and the data console"
+2026-12-27T16:03:25.887988Z,laravel-card-to-card,0.4.0,0,0,https://github.com/spirket/laravel-card-to-card,"Card to card payments for Laravel Rust, confirmed by the bank's deposit SMS on the shop's own phone. A gateway of laravel-pardakht, for shops without a payment gateway."
+2026-12-27T16:03:51.078108Z,ternary-constraint,0.1.1,0,0,https://github.com/SuperInstance/ternary-constraint,"Constraint satisfaction for ternary variables in {-1, 0, +1}: domains, AC-3 arc consistency, backtracking search with MRV and forward checking"
+2026-12-27T16:04:07.265996Z,hd_stages_code,0.0.16,0,0,https://github.com/HerringtonDarkholme/hd-lang,"The optimizer's and the emitter's modules of `hd_stages` (hd compiler internals, no stable API; install `hd-lang`)"
+2026-12-27T16:04:10.908259Z,hd_stages,0.0.16,0,0,https://github.com/HerringtonDarkholme/hd-lang,"The compiler stages written in hd, as WebAssembly modules (hd compiler internals, no stable API; install `hd-lang`)"
+2026-12-27T16:04:17.691412Z,hd_iface,0.0.16,0,0,https://github.com/HerringtonDarkholme/hd-lang,"Unit interfaces and module scopes: their tables, encodings and hashes, and the lookups over them (hd compiler internals, no stable API; install `hd-lang`)"
+2026-12-27T16:04:26.769675Z,hd_native,0.0.16,0,0,https://github.com/HerringtonDarkholme/hd-lang,"hd's stages as machine code, for the shipped `hd` (hd compiler internals, no stable API; install `hd-lang`)"
+2026-12-27T16:04:28.947853Z,hd_stages_wasmtime,0.0.16,0,0,https://github.com/HerringtonDarkholme/hd-lang,"The runner of the compiler stages on Wasmtime (hd compiler internals, no stable API; install `hd-lang`)"
+2026-12-27T16:06:43.992671Z,nsh-reel,0.1.0,0,0,https://github.com/Sylinko/nsh-reel,"Deterministic native UI recording, motion review, and comparison tool for Native Shell (NSH)"
+2026-12-27T16:07:05.486411Z,scafra-dev,2.0.0,0,0,https://github.com/Scafra/Scafra,Containers and error pages for development with Scafra
+2026-12-27T16:07:23.908178Z,scafra-openapi,2.0.0,0,0,https://github.com/Scafra/Scafra,OpenAPI 3.1 descriptions generated from Scafra routes and Rust types
+2026-12-27T16:07:37.548999Z,scafra-grpc-build,2.0.0,0,0,https://github.com/Scafra/Scafra,"Turns .proto files into Rust for scafra-grpc, without protoc"
+2026-12-27T16:07:39.829738Z,scafra-plan,2.0.0,0,0,https://github.com/Scafra/Scafra,Types that Scafra applications and the macros share
+2026-12-27T16:08:07.420416Z,cratestack-codec-packed,0.26.0,0,0,https://github.com/cratestack/cratestack,"Packed wire format: the wire-shape digest, a reader and a writer for bodies that carry values and no names."
+2026-12-27T16:08:09.08663Z,ipsec-ike,0.3.0,0,0,https://github.com/ancwrd1/ipsec-ike,"IKEv2 initiator and ESP data path for IPsec VPN gateways, with IKEv1 for Check Point"
+2026-12-27T16:08:22.627495Z,scafra-telemetry,2.0.0,0,0,https://github.com/Scafra/Scafra,"Sends the logs, metrics and traces of a Scafra application with OpenTelemetry"
+2026-12-27T16:09:06.703293Z,badc_codegen,0.6.1,0,0,https://github.com/kromych/badc,"SSA, optimization, assembly and machine code generation for badc"
+2026-12-27T16:09:09.244531Z,badc_backend,0.6.1,0,0,https://github.com/kromych/badc,"Native objects, linker, archiver, JIT and interpreter for badc"
+2026-12-27T16:09:21.229947Z,uflosc-core,0.0.0,0,0,https://github.com/uflosc/uflosc,"The domain of uflosc: machines, networks and hosts, their rules and changes, without I/O"
+2026-12-27T16:10:01.850366Z,idiomatic-sh-ryo-parser-go,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Bootstrap placeholder for idiomatic-sh-ryo-parser-go (real release published via GitHub Actions OIDC)
+2026-12-27T16:10:04.37664Z,idiomatic-sh-ryo-parser-yaml,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Bootstrap placeholder for idiomatic-sh-ryo-parser-yaml (real release published via GitHub Actions OIDC)
+2026-12-27T16:10:06.909867Z,idiomatic-sh-ryo-parser-json,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Bootstrap placeholder for idiomatic-sh-ryo-parser-json (real release published via GitHub Actions OIDC)
+2026-12-27T16:10:09.405621Z,idiomatic-sh-ryo-parser-elixir,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Bootstrap placeholder for idiomatic-sh-ryo-parser-elixir (real release published via GitHub Actions OIDC)
+2026-12-27T16:10:11.886278Z,idiomatic-sh-ryo-parser-haskell,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Bootstrap placeholder for idiomatic-sh-ryo-parser-haskell (real release published via GitHub Actions OIDC)
+2026-12-27T16:14:03.741014Z,scafra-devui,2.0.0,0,0,https://github.com/Scafra/Scafra,Shows what a Scafra application does while it is developed
+2026-12-27T16:14:45.375913Z,sincope,0.1.0,0,0,https://github.com/ladysharkyshark/Recension,"Fast audio resampling between fixed sample rates, with filters built at compile time. No allocation."
+2026-12-27T16:15:00.595319Z,si-gradient-flow,0.1.1,0,0,https://github.com/SuperInstance/si-gradient-flow,"Gradient flows on agent state spaces with a conservation constraint: projected gradient descent, momentum, Nesterov, projected Armijo line search"
+2026-12-27T16:16:54.446457Z,iskele-cli,0.1.0,0,0,https://github.com/yenilikci/iskele,Generates an iskele API from the tables of a PostgreSQL database
+2026-12-27T16:17:54.95414Z,svod-plugin-cache-redis,0.3.0,0,0,https://github.com/svod-platform/svod-plugin-cache-redis,Cache and quotas on Redis with Sentinel support.
+2026-12-27T16:19:31.564189Z,uflosc-host,0.0.0,0,0,https://github.com/uflosc/uflosc,"The agent of uflosc on a host: makes, starts and stops the virtual machines of a cloud with omaflake"
+2026-12-27T16:20:02.088273Z,num_anafis,0.1.0,0,0,https://github.com/CokieMiner/NumAnaFis,Rust numeric library with exact multi-tier types and proved-bound elementary and special math kernels
+2026-12-27T16:20:09.096763Z,cortexkit-approval-statement,0.1.0,0,0,https://github.com/cortexkit/commons,"The statements that a person's device signs to approve something on a CortexKit computer, and the checks on them."
