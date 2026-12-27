@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T11:18:38.464275Z,monotelemetry-tower,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,W3C Baggage and Trace Context propagation for Tower services and clients.
+2026-12-27T11:18:41.31675Z,kirimoji,0.1.1,0,0,https://github.com/johnmorrisdotca/kirimoji,"Kirimoji 切り文字 — Japanese words: splits Japanese text into words with readings, furigana and dictionary forms. Small dictionary inside, no dependencies, no unsafe code."
+2026-12-27T11:18:47.126992Z,korasiku,0.1.0,0,0,https://github.com/johnmorrisdotca/korasiku,"Korasiku コラシック — Many terms in a text: finds every place where any of thousands of names or terms appears in a text, also when misspelled. No dependencies. 多くの語をまとめて検索。"
+2026-12-27T11:18:51.510515Z,dokokana,0.1.0,0,0,https://github.com/johnmorrisdotca/dokokana,"Dokokana どこかな — Find Japanese names by kanji, kana or romaji, while typing and with typing mistakes. 日本人の名前を漢字、かな、ローマ字で検索。"
+2026-12-27T11:20:15.937256Z,hyperlane-plugin-cookie-prefix-guard,24.77.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Enterprise RFC 6265bis Cookie Prefix Security (__Host- and __Secure-) and Set-Cookie attribute hardening middleware plugin for Hyperlane with 16-byte NEON/SSE2 (+ 8-byte SWAR) inbound Cookie scanning…
+2026-12-27T11:20:41.994744Z,agent-perception,0.1.0,0,0,https://github.com/SuperInstance/agent-perception,"Snap-timed perception scheduling for agents: perception budgets, deadbands, tells, and staleness bounds so when you check is a decision, not a habit"
+2026-12-27T11:22:32.279525Z,reforge-adduser-local-membership,0.1.0,0,0,,Detect potential nested adduser calls in the Debian adduser.local example hook using saved group and membership observations.
+2026-12-27T11:26:12.610294Z,local-intelligence-tokenizer,0.1.0,0,0,https://github.com/DeBrie/local-intelligence,Shared WordPiece tokenization and UTF-16 offsets for Local Intelligence
+2026-12-27T11:26:15.659643Z,local-intelligence-retrieval,0.1.0,0,0,https://github.com/DeBrie/local-intelligence,SQLite vector storage and retrieval for Local Intelligence
+2026-12-27T11:26:20.872019Z,local-intelligence,0.1.0,0,0,https://github.com/DeBrie/local-intelligence,Local Intelligence on-device inference runtime for ONNX and GGUF models
+2026-12-27T11:26:26.728671Z,local-intelligence-sdk,0.1.0,0,0,https://github.com/DeBrie/local-intelligence,"On-device inference, tokenization and retrieval with Local Intelligence"
+2026-12-27T11:28:15.732742Z,hyperlane-plugin-dns-prefetch-control,24.77.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Enterprise OWASP and Helmet browser hardening header bundle middleware plugin for Hyperlane managing X-DNS-Prefetch-Control, X-Permitted-Cross-Domain-Policies, X-Download-Options, X-Content-Type-Opti…"
+2026-12-27T11:28:38.30852Z,monotelemetry-reqwest,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,W3C Baggage and Trace Context propagation for reqwest clients.
+2026-12-27T11:30:19.848641Z,face-photo-check,0.1.0,0,0,,"Check whether a face photo is good enough to measure: head tilt, face size, brightness and blur. No dependencies."
+2026-12-27T11:30:44.751783Z,anytime-valid,0.1.1,0,0,https://github.com/SuperInstance/anytime-valid,"Anytime-valid inference: e-values, e-processes and confidence sequences with Ville guarantees; peek-proof sequential testing"
+2026-12-27T11:36:06.925136Z,zimgrs-core,0.1.0,0,0,,"Pure-Rust core HDR colorspace, scaling, and dithering engine for zimgrs"
+2026-12-27T11:36:25.447886Z,zimgrs,0.1.0,0,0,,Pure-Rust drop-in libzimg HDR color and scaling facade
+2026-12-27T11:36:31.292332Z,zimgrs-capi,0.1.0,0,0,,Drop-in libzimg.so.2 C ABI layer for zimgrs
+2026-12-27T11:36:41.901871Z,zimgrs-gpu,0.1.0,0,0,,"Optional pure-Rust wgpu compute backend for zimgrs (Lanczos/Spline scaling, HDR PQ/HLG, Bayer dither)"
+2026-12-27T11:37:03.277713Z,zimgrs-web,0.1.0,0,0,,WebAssembly HDR Color Studio bindings for zimgrs-core
+2026-12-27T11:38:40.110526Z,monotelemetry-actix,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,W3C Baggage and Trace Context propagation for Actix Web and awc.
+2026-12-27T11:40:32.213132Z,ecran,0.0.0,0,0,,"Reserved for ecran, a safe Rust library for querying Windows displays, display modes and HDR information."
+2026-12-27T11:40:49.790878Z,greenroom,0.0.0,0,0,,"Reserved for greenroom, a safe Rust library for running and capturing Windows applications on private desktops."
+2026-12-27T11:42:38.652957Z,docx4-proof,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Pure-Rust spec-compliant Hunspell spellcheck, hyphenation, and grammar proofing engine"
+2026-12-27T11:42:43.008564Z,docx4-units,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Fixed-point OOXML coordinate units (Twip, EMU, HalfPt, EighthPt, Line240, DocGrid) for docx4"
+2026-12-27T11:42:48.1848Z,docx4-ttf,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Pure-Rust spec-compliant TrueType/TTC binary table parser (head, hhea, OS/2, maxp, cmap fmt 4/12, hmtx, loca, glyf simple & composite contours)"
+2026-12-27T11:42:53.324611Z,docx4-shaping,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Pure-Rust spec-compliant Unicode UAX #9 BiDi, Arabic cursive joining, ECMA-376 script/slot itemizer, ECMA-376 METRIC_TWINS/Aptos/Symbol/Wingdings font resolver, and OpenType GSUB/GPOS text shaper"
+2026-12-27T11:43:05.061944Z,reforge-adduser-local-mount,0.1.0,0,0,,Replay the Debian adduser.local example hook mount check offline with saved service paths and a proc mounts snapshot.
+2026-12-27T11:45:36.940719Z,e-process,0.1.0,0,0,https://github.com/SuperInstance/e-process,"Anytime-valid inference: e-values, betting e-processes, and confidence sequences for bounded means that stay valid under continuous peeking and optional stopping."
+2026-12-27T11:45:55.635674Z,corelayout,0.0.0,0,0,,"Reserved for corelayout, a safe Rust library for querying Windows CPU topology and selecting CPU sets."
+2026-12-27T11:48:40.036776Z,monotelemetry-poem,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,W3C Baggage and Trace Context propagation for Poem endpoints.
+2026-12-27T11:51:00.510901Z,amba-office-tauri,0.1.0,0,0,https://github.com/ltdangkhoa/amba-office,"Opens, edits and saves spreadsheets, Word documents and slide decks in a Tauri app: the Rust side of the amba-office editors, with undo copies and a watch for changes of other programs."
+2026-12-27T11:53:31.79577Z,reforge-adduser-local-config,0.1.0,0,0,,"Audit saved Debian adduser.local.conf service settings, ignored assignments and boolean fallbacks without running the example hook."
+2026-12-27T11:54:34.823265Z,piccalilli,0.0.0,0,0,https://github.com/radiosilence/piccalilli,An infrastructure engine in Rust: plans and applies Pkl programs with Terraform providers
+2026-12-27T11:54:35.079234Z,halfsour,0.0.0,0,0,https://github.com/radiosilence/halfsour,Pkl as a Pulumi language: the language host behind `runtime: pkl`
+2026-12-27T11:54:35.082744Z,jarred,0.0.0,0,0,https://github.com/radiosilence/jarred,"Kubernetes charts as Pkl packages, for Brinery"
+2026-12-27T11:54:35.083897Z,brinery,0.0.0,0,0,https://github.com/radiosilence/brinery,"Infrastructure in Pkl: typed provider packages, rendered as Terraform JSON for Pulumi to deploy"
+2026-12-27T11:55:10.514984Z,rustcv-doctor,0.4.0,0,0,https://github.com/RustCV/RustCV,One-command hardware diagnostic and capture jitter/drop profiler for RustCV.
+2026-12-27T11:56:41.154224Z,multivalued-logic,0.1.1,0,0,https://github.com/SuperInstance/multivalued-logic,"Kleene, Lukasiewicz, Bochvar and Belnap four-valued logic behind one trait, with exhaustive table verification and SQL-NULL interop"
+2026-12-27T11:57:00.748082Z,ciro,0.1.0,0,0,https://github.com/mlavrinenko/ciro,Ask one question with optional context from files and stdin.
+2026-12-27T11:58:38.356727Z,monotelemetry-postgres,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,Write MonoTelemetry events to PostgreSQL.
+2026-12-27T12:00:02.84872Z,maxyui,0.1.0,0,0,https://github.com/omrcooking/maxyui,"Immediate-mode Rust UI engine with analytical spring animations, toggleable Liquid Glass, SVG/PNG/Video media atlas, and C-ABI DLL support powered by siftx12 (DX12) and siftvulkan (Vulkan)."
+2026-12-27T12:00:47.754595Z,instbench,0.1.0,0,0,https://github.com/barakb/instbench,"Count the instructions and cycles a benchmark spends, and gate changes on them"
+2026-12-27T12:03:54.487881Z,reforge-adduser-local-directory,0.1.0,0,0,,"Preview Debian adduser.local example hook service directories, path conflicts and group selection from a saved filesystem snapshot."
+2026-12-27T12:07:46.119055Z,gaussian-eisenstein,0.1.1,0,0,https://github.com/SuperInstance/gaussian-eisenstein,Exact Gaussian and Eisenstein integer arithmetic with UFD prime factorization and norm certificates
+2026-12-27T12:08:39.403175Z,monotelemetry-clickhouse,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,Write MonoTelemetry events to ClickHouse.
+2026-12-27T12:11:00.505364Z,hoxorion-macros,0.1.0,0,0,https://github.com/Hoxorion/hoxorion-sdk,"The export macros of hoxorion-sdk. Depend on hoxorion-sdk, not on this crate."
+2026-12-27T12:11:03.476855Z,hoxorion-sdk,0.1.0,0,0,https://github.com/Hoxorion/hoxorion-sdk,"Write plugins for the Hoxorion server in Rust: the plugin ABI, safe wrappers and the export macros."
+2026-12-27T12:11:14.66273Z,seqe-guard,0.1.0,0,0,https://github.com/SuperInstance/seqe-guard,"SeqE-Guard: online closed testing with sequential e-values — simultaneous true-discovery lower bounds for arbitrary queried subsets (Fischer & Ramdas, arXiv:2407.15733)"
+2026-12-27T12:12:16.141327Z,hyperlane-plugin-open-redirect-guard,24.77.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path enterprise OWASP Open Redirect Prevention middleware for Hyperlane validating request redirect query parameters, optional headers, and 3xx Location response headers with 16-b…"
+2026-12-27T12:14:05.379311Z,unprotected-std,0.0.0,0,0,,Placeholder for an upcoming standard library for sBPF assembly
+2026-12-27T12:14:22.780367Z,reforge-adduser-local-identity,0.1.0,0,0,,"Audit service user, group and home resolution in the Debian adduser.local example hook using recorded account lookup results."
+2026-12-27T12:16:29.591617Z,ocel-image,0.1.0,0,0,https://github.com/dxsl-org/ocel-core,"Pure Safe-Rust no_std BMP, PNG, JPEG, WebP, and flat-path SVG decoder returning BGRA8888 pixels for ocel-core"
+2026-12-27T12:16:50.046987Z,vigit,0.1.0,0,0,https://github.com/dxsl-org/vigit,"Pure Safe-Rust no_std Git engine (objects, packfiles, DIRC index, Myers diff, 3-way merge, rebase, Smart HTTP/git:// wire protocol) and Deflate/Gzip codec"
+2026-12-27T12:18:40.354707Z,monotelemetry-scopedb,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,Write MonoTelemetry events to ScopeDB.
+2026-12-27T12:18:52.079388Z,av1-fgs,0.1.0,0,0,https://github.com/ChillFish8/av-denoise,"Pure-Rust AV1 IVF demuxer, OBU parser, film grain synthesis rewriter, and closed-GOP slicer"

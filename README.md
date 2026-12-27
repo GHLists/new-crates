@@ -8,88 +8,70 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 11:18 UTC
+## Latest list — 2026-12-27 12:19 UTC
 
-New crates published between 2026-12-27 10:18 UTC and 2026-12-27 11:18 UTC.
+New crates published between 2026-12-27 11:18 UTC and 2026-12-27 12:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-27T11-18-38-207484Z.csv)
+[Full CSV](data/new-crates-2026-12-27T12-19-23-499873Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-27 10:18:46 | [openpad-plus-engines](https://crates.io/crates/openpad-plus-engines) | 2.13.1 | 0 | Syntax highlighting, diff, JSON, encoding, hex, autocomplete, and line-operatio… |
-| 2026-12-27 10:19:29 | [kesha](https://crates.io/crates/kesha) | 0.0.1 | 0 | Hair as streamed models: hair, beards, brows, lashes, fur and manes, on the Mot… |
-| 2026-12-27 10:19:33 | [ambara](https://crates.io/crates/ambara) | 0.0.1 | 0 | Clothing as streamed models: garments, armour, capes and straps that follow a b… |
-| 2026-12-27 10:19:37 | [phastos](https://crates.io/crates/phastos) | 0.0.1 | 0 | Machines as streamed models: vehicles, robots, implants and mechanical limbs, o… |
-| 2026-12-27 10:19:40 | [openpad-plus-ui](https://crates.io/crates/openpad-plus-ui) | 2.13.1 | 0 | Desktop UI shell for OpenPad+ |
-| 2026-12-27 10:19:40 | [twacha](https://crates.io/crates/twacha) | 0.0.1 | 0 | PBR materials for streamed models: colour, roughness, metalness and relief, mad… |
-| 2026-12-27 10:20:41 | [bearing-uncertainty](https://crates.io/crates/bearing-uncertainty) | 0.1.0 | 0 | Honest uncertainty for bearing-only estimation: verdicts on what cannot be know… |
-| 2026-12-27 10:22:58 | [cascette-protocol](https://crates.io/crates/cascette-protocol) | 0.3.1 | 0 | NGDP/CASC protocol implementation with Ribbit/TACT service discovery and CDN co… |
-| 2026-12-27 10:24:03 | [sync-value](https://crates.io/crates/sync-value) | 0.1.0 | 0 | This package implements a SyncValue which hooks a value up to a storage like a… |
-| 2026-12-27 10:24:15 | [hyperlane-plugin-trailing-slash](https://crates.io/crates/hyperlane-plugin-trailing-slash) | 24.69.0 | 0 | Zero-allocation SEO canonical URL trailing-slash normalizer and open-redirect-s… |
-| 2026-12-27 10:24:27 | [reforge-deluser-mode](https://crates.io/crates/reforge-deluser-mode) | 0.1.0 | 0 | Inspect Debian deluser and delgroup mode selection, captured names and early ar… |
-| 2026-12-27 10:26:31 | [zan-build](https://crates.io/crates/zan-build) | 0.0.13 | 0 | Build the modules of a Lake workspace with the same files that Lake writes. |
-| 2026-12-27 10:27:00 | [zan-pack](https://crates.io/crates/zan-pack) | 0.0.13 | 0 | The bundle format of `zan pack`: write a bundle, read an untrusted one, and che… |
-| 2026-12-27 10:27:15 | [hyperlane-plugin-vary-normalize](https://crates.io/crates/hyperlane-plugin-vary-normalize) | 24.69.0 | 0 | Zero-allocation hot-path CDN and reverse-proxy cache-hit-ratio optimizer (Vary… |
-| 2026-12-27 10:28:40 | [hitechcloud-pdp](https://crates.io/crates/hitechcloud-pdp) | 0.1.0 | 0 | Official Rust SDK for HiTechCloud PDP Suite — Consent API |
-| 2026-12-27 10:29:46 | [remotesync-noq-proto](https://crates.io/crates/remotesync-noq-proto) | 1.7.0 | 0 | noq-proto 1.7.0 with RemoteSync's changes: congestion control by stream priorit… |
-| 2026-12-27 10:29:54 | [remotesync-noq](https://crates.io/crates/remotesync-noq) | 1.7.0 | 0 | noq 1.7.0, unchanged, on RemoteSync's noq-proto (remotesync-noq-proto): a QUIC… |
-| 2026-12-27 10:30:16 | [remotesync-iroh-relay](https://crates.io/crates/remotesync-iroh-relay) | 1.7.0 | 0 | iroh-relay 1.7.0, unchanged, on RemoteSync's noq (remotesync-noq): iroh's relay… |
-| 2026-12-27 10:30:41 | [spectral-gap](https://crates.io/crates/spectral-gap) | 0.1.0 | 0 | Spectral gap (lambda2 / algebraic connectivity) estimation with residual certif… |
-| 2026-12-27 10:32:59 | [cascette-installation](https://crates.io/crates/cascette-installation) | 0.3.1 | 0 | CASC installation pipeline: install, extract, verify, and repair operations |
-| 2026-12-27 10:38:19 | [cinis-http-router](https://crates.io/crates/cinis-http-router) | 0.1.0 | 0 | Small HTTP/1.1 router |
-| 2026-12-27 10:38:55 | [ruza](https://crates.io/crates/ruza) | 0.1.0-alpha.1 | 0 | Durable agent runtime for Rust: agents, workflows, tool approvals and crash rec… |
-| 2026-12-27 10:38:59 | [ruza-tools](https://crates.io/crates/ruza-tools) | 0.1.0-alpha.1 | 0 | Built-in local tools for Ruza agents: sandboxed file reads, search, edits and s… |
-| 2026-12-27 10:39:02 | [ruza-client](https://crates.io/crates/ruza-client) | 0.1.0-alpha.1 | 0 | Typed HTTP and WebSocket client for the Ruza /v1 protocol |
-| 2026-12-27 10:39:04 | [ruza-server](https://crates.io/crates/ruza-server) | 0.1.0-alpha.1 | 0 | HTTP and WebSocket server for the Ruza /v1 protocol |
-| 2026-12-27 10:39:07 | [ruza-tui](https://crates.io/crates/ruza-tui) | 0.1.0-alpha.1 | 0 | Terminal interface for Ruza agents: streaming replies, tool approvals and resum… |
-| 2026-12-27 10:39:07 | [hitechcloud-pki](https://crates.io/crates/hitechcloud-pki) | 0.1.0 | 0 | Official Rust SDK for HiTechCloud Private PKI — Public Repository |
-| 2026-12-27 10:40:43 | [fuel-meter](https://crates.io/crates/fuel-meter) | 0.1.0 | 0 | Fuel-metered execution primitives: atomic charge-before-work, hierarchical spli… |
-| 2026-12-27 10:42:43 | [reforge-adduser-local-account](https://crates.io/crates/reforge-adduser-local-account) | 0.1.0 | 0 | Diagnose account parameter checks in the Debian adduser.local example hook offl… |
-| 2026-12-27 10:42:44 | [cascette-maintenance](https://crates.io/crates/cascette-maintenance) | 0.3.1 | 0 | Maintenance operations for local CASC installations |
-| 2026-12-27 10:46:09 | [cuno-engine](https://crates.io/crates/cuno-engine) | 0.8.0 | 0 | The build graph's types and their execution: running steps in parallel, change… |
-| 2026-12-27 10:49:14 | [ruza-cli](https://crates.io/crates/ruza-cli) | 0.1.0-alpha.1 | 0 | The `ruza` command for the Ruza agent runtime: /v1 server, project tools and an… |
-| 2026-12-27 10:49:36 | [hitechcloud-rdap](https://crates.io/crates/hitechcloud-rdap) | 0.1.0 | 0 | Official Rust SDK for HiTechCloud RDAP |
-| 2026-12-27 10:49:48 | [mapsql-sys](https://crates.io/crates/mapsql-sys) | 2.2.0 | 0 | Raw bindings to MapSQL's C API, with MapSQL compiled in from its amalgamation |
-| 2026-12-27 10:49:51 | [mapsql](https://crates.io/crates/mapsql) | 2.2.0 | 0 | MapSQL for Rust: a SQL database whose storage layout you choose |
-| 2026-12-27 10:50:41 | [trit-algebra](https://crates.io/crates/trit-algebra) | 0.1.0 | 0 | Balanced ternary as one algebra: Trit/Z3, exact balanced-ternary integers, 5-tr… |
-| 2026-12-27 10:51:10 | [tencent-cloud-common-derive](https://crates.io/crates/tencent-cloud-common-derive) | 0.2.0 | 0 | Derive macros for Tencent Cloud SDK common types |
-| 2026-12-27 10:51:18 | [tencent-cloud-dnspod](https://crates.io/crates/tencent-cloud-dnspod) | 0.2.0 | 0 | Tencent Cloud DNSPod Rust SDK |
-| 2026-12-27 10:51:24 | [tencent-cloud-ssl](https://crates.io/crates/tencent-cloud-ssl) | 0.2.0 | 0 | Tencent Cloud SSL Certificate Rust SDK |
-| 2026-12-27 10:51:35 | [tencent-cloud](https://crates.io/crates/tencent-cloud) | 0.2.0 | 0 | Tencent Cloud Rust SDK facade with per-product features |
-| 2026-12-27 10:55:22 | [record_filter](https://crates.io/crates/record_filter) | 0.1.0 | 0 | A serializable filter over structured records, with exact pushdown to a store |
-| 2026-12-27 10:55:24 | [winston_streams](https://crates.io/crates/winston_streams) | 0.1.0 | 0 | WHATWG streams adapters for winston transports |
-| 2026-12-27 10:57:49 | [monotelemetry-core](https://crates.io/crates/monotelemetry-core) | 0.0.1 | 0 | Shared event, scope, and sink types for MonoTelemetry. |
-| 2026-12-27 10:57:51 | [monotelemetry-macros](https://crates.io/crates/monotelemetry-macros) | 0.0.1 | 0 | Field parsing for the MonoTelemetry event macro. |
-| 2026-12-27 10:58:18 | [hyperlane-plugin-accept-patch](https://crates.io/crates/hyperlane-plugin-accept-patch) | 24.77.0 | 0 | Zero-allocation RFC 5789 Accept-Patch, Linked Data Accept-Post, and Allow capab… |
-| 2026-12-27 10:58:23 | [qedra-cartridge-python-firestore](https://crates.io/crates/qedra-cartridge-python-firestore) | 0.2.0 | 0 | qed cartridge: Python repositories storing a model's classes in Google Cloud Fi… |
-| 2026-12-27 10:58:25 | [qedra-cartridge-python-mcp](https://crates.io/crates/qedra-cartridge-python-mcp) | 0.2.0 | 0 | qed cartridge: a Python MCP server serving the model's operations as tools |
-| 2026-12-27 10:58:28 | [qedra-cartridge-python-types](https://crates.io/crates/qedra-cartridge-python-types) | 0.2.0 | 0 | qed cartridge: the types of a model's data as a typed Python package |
-| 2026-12-27 10:58:38 | [qedra-cartridge-typescript-types](https://crates.io/crates/qedra-cartridge-typescript-types) | 0.2.0 | 0 | qed cartridge: the types of a model's data as a typed TypeScript package |
-| 2026-12-27 10:58:48 | [qedra-ask](https://crates.io/crates/qedra-ask) | 0.2.0 | 0 | Questions asked of a model in controlled language, answered from the model with… |
-| 2026-12-27 10:59:28 | [pgx2-raster](https://crates.io/crates/pgx2-raster) | 1.1.2 | 0 | Pure-Rust 4x4 POPCNT antialiasing CPU rasterizer and dirty-tile compositor |
-| 2026-12-27 10:59:34 | [pgx2](https://crates.io/crates/pgx2) | 1.1.2 | 0 | Pure-Rust IWA (.pages) archive document engine facade |
-| 2026-12-27 11:00:04 | [hitechcloud-software-licenses](https://crates.io/crates/hitechcloud-software-licenses) | 0.1.0 | 0 | Official Rust SDK for HiTechCloud Software Licenses |
-| 2026-12-27 11:00:55 | [docx4-flate](https://crates.io/crates/docx4-flate) | 0.9.0 | 0 | Pure-Rust spec-compliant RFC 1950/1951 deflate/zlib codec and Slicing-by-4 IEEE… |
-| 2026-12-27 11:00:59 | [docx4-image](https://crates.io/crates/docx4-image) | 0.9.0 | 0 | Pure-Rust spec-compliant PNG, APNG, JPEG, GIF, BMP, TIFF, WebP, ICO, TGA, and P… |
-| 2026-12-27 11:01:03 | [docx4-metafile](https://crates.io/crates/docx4-metafile) | 0.9.0 | 0 | Pure-Rust spec-compliant WMF, EMF, and EMF+ vector metafile decoder |
-| 2026-12-27 11:01:25 | [math-agent-core](https://crates.io/crates/math-agent-core) | 0.1.0 | 0 | One agent runtime, mathematics as plug-in domains: free probability, informatio… |
-| 2026-12-27 11:01:32 | [qedra-evaluate](https://crates.io/crates/qedra-evaluate) | 0.2.0 | 0 | The rules of a checked model evaluated on facts that may be partly unknown |
-| 2026-12-27 11:04:36 | [monotelemetry](https://crates.io/crates/monotelemetry) | 0.0.1 | 0 | Structured events with scoped context for Rust. |
-| 2026-12-27 11:04:45 | [monotelemetry-batch](https://crates.io/crates/monotelemetry-batch) | 0.0.1 | 0 | Batch delivery for MonoTelemetry sinks. |
-| 2026-12-27 11:04:54 | [monotelemetry-log](https://crates.io/crates/monotelemetry-log) | 0.0.1 | 0 | Translate dependency log records into MonoTelemetry events. |
-| 2026-12-27 11:05:02 | [monotelemetry-tracing](https://crates.io/crates/monotelemetry-tracing) | 0.0.1 | 0 | Translate dependency tracing events into MonoTelemetry events. |
-| 2026-12-27 11:07:03 | [lightkeel-core](https://crates.io/crates/lightkeel-core) | 0.6.0 | 0 | Scheduler and task types shared by the Lightkeel server and its Rust SDK |
-| 2026-12-27 11:07:05 | [lightkeel-sdk](https://crates.io/crates/lightkeel-sdk) | 0.6.0 | 0 | Client and worker for Lightkeel: queues, limits, retries and workflows on Postg… |
-| 2026-12-27 11:07:09 | [tlp-pd-rs](https://crates.io/crates/tlp-pd-rs) | 1.11.0 | 0 | Rust implementation of TLP Profiles Daemon (tlp-pd) |
-| 2026-12-27 11:08:38 | [monotelemetry-opentelemetry](https://crates.io/crates/monotelemetry-opentelemetry) | 0.0.1 | 0 | Capture OpenTelemetry spans and export MonoTelemetry events as log records. |
-| 2026-12-27 11:10:32 | [hitechcloud-storage](https://crates.io/crates/hitechcloud-storage) | 0.1.0 | 0 | Official Rust SDK for HiTechCloud Storage |
-| 2026-12-27 11:10:40 | [symbolic-music-core](https://crates.io/crates/symbolic-music-core) | 0.1.0 | 0 | One symbolic-music representation — events on a tempo map — with PLR harmony, t… |
-| 2026-12-27 11:11:32 | [qedra-core](https://crates.io/crates/qedra-core) | 0.2.0 | 0 | qed as a library: read, check, change and generate from models held in memory |
-| 2026-12-27 11:12:05 | [reforge-adduser-local-modes](https://crates.io/crates/reforge-adduser-local-modes) | 0.1.0 | 0 | Audit Debian adduser.local service directory and file modes, fallback values an… |
-| 2026-12-27 11:14:00 | [base-conformance](https://crates.io/crates/base-conformance) | 0.1.0 | 0 | Shared case model, interpreter, wire driver and runner for conformance suites o… |
-| 2026-12-27 11:14:07 | [bake-conformance](https://crates.io/crates/bake-conformance) | 0.1.0 | 0 | Bake tasks for conformance suites built on base-conformance: corpus updates and… |
-| 2026-12-27 11:14:24 | [opensearch-cli](https://crates.io/crates/opensearch-cli) | 0.3.4 | 0 | Command line interface for OpenSearch |
-| 2026-12-27 11:15:16 | [hyperlane-plugin-clickjacking-guard](https://crates.io/crates/hyperlane-plugin-clickjacking-guard) | 24.77.0 | 0 | Zero-allocation hot-path enterprise OWASP Clickjacking and UI Redressing defens… |
+| 2026-12-27 11:18:38 | [monotelemetry-tower](https://crates.io/crates/monotelemetry-tower) | 0.0.1 | 0 | W3C Baggage and Trace Context propagation for Tower services and clients. |
+| 2026-12-27 11:18:41 | [kirimoji](https://crates.io/crates/kirimoji) | 0.1.1 | 0 | Kirimoji 切り文字 — Japanese words: splits Japanese text into words with readings,… |
+| 2026-12-27 11:18:47 | [korasiku](https://crates.io/crates/korasiku) | 0.1.0 | 0 | Korasiku コラシック — Many terms in a text: finds every place where any of thousands… |
+| 2026-12-27 11:18:51 | [dokokana](https://crates.io/crates/dokokana) | 0.1.0 | 0 | Dokokana どこかな — Find Japanese names by kanji, kana or romaji, while typing and… |
+| 2026-12-27 11:20:15 | [hyperlane-plugin-cookie-prefix-guard](https://crates.io/crates/hyperlane-plugin-cookie-prefix-guard) | 24.77.0 | 0 | Enterprise RFC 6265bis Cookie Prefix Security (__Host- and __Secure-) and Set-C… |
+| 2026-12-27 11:20:41 | [agent-perception](https://crates.io/crates/agent-perception) | 0.1.0 | 0 | Snap-timed perception scheduling for agents: perception budgets, deadbands, tel… |
+| 2026-12-27 11:22:32 | [reforge-adduser-local-membership](https://crates.io/crates/reforge-adduser-local-membership) | 0.1.0 | 0 | Detect potential nested adduser calls in the Debian adduser.local example hook… |
+| 2026-12-27 11:26:12 | [local-intelligence-tokenizer](https://crates.io/crates/local-intelligence-tokenizer) | 0.1.0 | 0 | Shared WordPiece tokenization and UTF-16 offsets for Local Intelligence |
+| 2026-12-27 11:26:15 | [local-intelligence-retrieval](https://crates.io/crates/local-intelligence-retrieval) | 0.1.0 | 0 | SQLite vector storage and retrieval for Local Intelligence |
+| 2026-12-27 11:26:20 | [local-intelligence](https://crates.io/crates/local-intelligence) | 0.1.0 | 0 | Local Intelligence on-device inference runtime for ONNX and GGUF models |
+| 2026-12-27 11:26:26 | [local-intelligence-sdk](https://crates.io/crates/local-intelligence-sdk) | 0.1.0 | 0 | On-device inference, tokenization and retrieval with Local Intelligence |
+| 2026-12-27 11:28:15 | [hyperlane-plugin-dns-prefetch-control](https://crates.io/crates/hyperlane-plugin-dns-prefetch-control) | 24.77.0 | 0 | Enterprise OWASP and Helmet browser hardening header bundle middleware plugin f… |
+| 2026-12-27 11:28:38 | [monotelemetry-reqwest](https://crates.io/crates/monotelemetry-reqwest) | 0.0.1 | 0 | W3C Baggage and Trace Context propagation for reqwest clients. |
+| 2026-12-27 11:30:19 | [face-photo-check](https://crates.io/crates/face-photo-check) | 0.1.0 | 0 | Check whether a face photo is good enough to measure: head tilt, face size, bri… |
+| 2026-12-27 11:30:44 | [anytime-valid](https://crates.io/crates/anytime-valid) | 0.1.1 | 0 | Anytime-valid inference: e-values, e-processes and confidence sequences with Vi… |
+| 2026-12-27 11:36:06 | [zimgrs-core](https://crates.io/crates/zimgrs-core) | 0.1.0 | 0 | Pure-Rust core HDR colorspace, scaling, and dithering engine for zimgrs |
+| 2026-12-27 11:36:25 | [zimgrs](https://crates.io/crates/zimgrs) | 0.1.0 | 0 | Pure-Rust drop-in libzimg HDR color and scaling facade |
+| 2026-12-27 11:36:31 | [zimgrs-capi](https://crates.io/crates/zimgrs-capi) | 0.1.0 | 0 | Drop-in libzimg.so.2 C ABI layer for zimgrs |
+| 2026-12-27 11:36:41 | [zimgrs-gpu](https://crates.io/crates/zimgrs-gpu) | 0.1.0 | 0 | Optional pure-Rust wgpu compute backend for zimgrs (Lanczos/Spline scaling, HDR… |
+| 2026-12-27 11:37:03 | [zimgrs-web](https://crates.io/crates/zimgrs-web) | 0.1.0 | 0 | WebAssembly HDR Color Studio bindings for zimgrs-core |
+| 2026-12-27 11:38:40 | [monotelemetry-actix](https://crates.io/crates/monotelemetry-actix) | 0.0.1 | 0 | W3C Baggage and Trace Context propagation for Actix Web and awc. |
+| 2026-12-27 11:40:32 | [ecran](https://crates.io/crates/ecran) | 0.0.0 | 0 | Reserved for ecran, a safe Rust library for querying Windows displays, display… |
+| 2026-12-27 11:40:49 | [greenroom](https://crates.io/crates/greenroom) | 0.0.0 | 0 | Reserved for greenroom, a safe Rust library for running and capturing Windows a… |
+| 2026-12-27 11:42:38 | [docx4-proof](https://crates.io/crates/docx4-proof) | 0.9.0 | 0 | Pure-Rust spec-compliant Hunspell spellcheck, hyphenation, and grammar proofing… |
+| 2026-12-27 11:42:43 | [docx4-units](https://crates.io/crates/docx4-units) | 0.9.0 | 0 | Fixed-point OOXML coordinate units (Twip, EMU, HalfPt, EighthPt, Line240, DocGr… |
+| 2026-12-27 11:42:48 | [docx4-ttf](https://crates.io/crates/docx4-ttf) | 0.9.0 | 0 | Pure-Rust spec-compliant TrueType/TTC binary table parser (head, hhea, OS/2, ma… |
+| 2026-12-27 11:42:53 | [docx4-shaping](https://crates.io/crates/docx4-shaping) | 0.9.0 | 0 | Pure-Rust spec-compliant Unicode UAX #9 BiDi, Arabic cursive joining, ECMA-376… |
+| 2026-12-27 11:43:05 | [reforge-adduser-local-mount](https://crates.io/crates/reforge-adduser-local-mount) | 0.1.0 | 0 | Replay the Debian adduser.local example hook mount check offline with saved ser… |
+| 2026-12-27 11:45:36 | [e-process](https://crates.io/crates/e-process) | 0.1.0 | 0 | Anytime-valid inference: e-values, betting e-processes, and confidence sequence… |
+| 2026-12-27 11:45:55 | [corelayout](https://crates.io/crates/corelayout) | 0.0.0 | 0 | Reserved for corelayout, a safe Rust library for querying Windows CPU topology… |
+| 2026-12-27 11:48:40 | [monotelemetry-poem](https://crates.io/crates/monotelemetry-poem) | 0.0.1 | 0 | W3C Baggage and Trace Context propagation for Poem endpoints. |
+| 2026-12-27 11:51:00 | [amba-office-tauri](https://crates.io/crates/amba-office-tauri) | 0.1.0 | 0 | Opens, edits and saves spreadsheets, Word documents and slide decks in a Tauri… |
+| 2026-12-27 11:53:31 | [reforge-adduser-local-config](https://crates.io/crates/reforge-adduser-local-config) | 0.1.0 | 0 | Audit saved Debian adduser.local.conf service settings, ignored assignments and… |
+| 2026-12-27 11:54:34 | [piccalilli](https://crates.io/crates/piccalilli) | 0.0.0 | 0 | An infrastructure engine in Rust: plans and applies Pkl programs with Terraform… |
+| 2026-12-27 11:54:35 | [halfsour](https://crates.io/crates/halfsour) | 0.0.0 | 0 | Pkl as a Pulumi language: the language host behind `runtime: pkl` |
+| 2026-12-27 11:54:35 | [jarred](https://crates.io/crates/jarred) | 0.0.0 | 0 | Kubernetes charts as Pkl packages, for Brinery |
+| 2026-12-27 11:54:35 | [brinery](https://crates.io/crates/brinery) | 0.0.0 | 0 | Infrastructure in Pkl: typed provider packages, rendered as Terraform JSON for… |
+| 2026-12-27 11:55:10 | [rustcv-doctor](https://crates.io/crates/rustcv-doctor) | 0.4.0 | 0 | One-command hardware diagnostic and capture jitter/drop profiler for RustCV. |
+| 2026-12-27 11:56:41 | [multivalued-logic](https://crates.io/crates/multivalued-logic) | 0.1.1 | 0 | Kleene, Lukasiewicz, Bochvar and Belnap four-valued logic behind one trait, wit… |
+| 2026-12-27 11:57:00 | [ciro](https://crates.io/crates/ciro) | 0.1.0 | 0 | Ask one question with optional context from files and stdin. |
+| 2026-12-27 11:58:38 | [monotelemetry-postgres](https://crates.io/crates/monotelemetry-postgres) | 0.0.1 | 0 | Write MonoTelemetry events to PostgreSQL. |
+| 2026-12-27 12:00:02 | [maxyui](https://crates.io/crates/maxyui) | 0.1.0 | 0 | Immediate-mode Rust UI engine with analytical spring animations, toggleable Liq… |
+| 2026-12-27 12:00:47 | [instbench](https://crates.io/crates/instbench) | 0.1.0 | 0 | Count the instructions and cycles a benchmark spends, and gate changes on them |
+| 2026-12-27 12:03:54 | [reforge-adduser-local-directory](https://crates.io/crates/reforge-adduser-local-directory) | 0.1.0 | 0 | Preview Debian adduser.local example hook service directories, path conflicts a… |
+| 2026-12-27 12:07:46 | [gaussian-eisenstein](https://crates.io/crates/gaussian-eisenstein) | 0.1.1 | 0 | Exact Gaussian and Eisenstein integer arithmetic with UFD prime factorization a… |
+| 2026-12-27 12:08:39 | [monotelemetry-clickhouse](https://crates.io/crates/monotelemetry-clickhouse) | 0.0.1 | 0 | Write MonoTelemetry events to ClickHouse. |
+| 2026-12-27 12:11:00 | [hoxorion-macros](https://crates.io/crates/hoxorion-macros) | 0.1.0 | 0 | The export macros of hoxorion-sdk. Depend on hoxorion-sdk, not on this crate. |
+| 2026-12-27 12:11:03 | [hoxorion-sdk](https://crates.io/crates/hoxorion-sdk) | 0.1.0 | 0 | Write plugins for the Hoxorion server in Rust: the plugin ABI, safe wrappers an… |
+| 2026-12-27 12:11:14 | [seqe-guard](https://crates.io/crates/seqe-guard) | 0.1.0 | 0 | SeqE-Guard: online closed testing with sequential e-values — simultaneous true-… |
+| 2026-12-27 12:12:16 | [hyperlane-plugin-open-redirect-guard](https://crates.io/crates/hyperlane-plugin-open-redirect-guard) | 24.77.0 | 0 | Zero-allocation hot-path enterprise OWASP Open Redirect Prevention middleware f… |
+| 2026-12-27 12:14:05 | [unprotected-std](https://crates.io/crates/unprotected-std) | 0.0.0 | 0 | Placeholder for an upcoming standard library for sBPF assembly |
+| 2026-12-27 12:14:22 | [reforge-adduser-local-identity](https://crates.io/crates/reforge-adduser-local-identity) | 0.1.0 | 0 | Audit service user, group and home resolution in the Debian adduser.local examp… |
+| 2026-12-27 12:16:29 | [ocel-image](https://crates.io/crates/ocel-image) | 0.1.0 | 0 | Pure Safe-Rust no_std BMP, PNG, JPEG, WebP, and flat-path SVG decoder returning… |
+| 2026-12-27 12:16:50 | [vigit](https://crates.io/crates/vigit) | 0.1.0 | 0 | Pure Safe-Rust no_std Git engine (objects, packfiles, DIRC index, Myers diff, 3… |
+| 2026-12-27 12:18:40 | [monotelemetry-scopedb](https://crates.io/crates/monotelemetry-scopedb) | 0.0.1 | 0 | Write MonoTelemetry events to ScopeDB. |
+| 2026-12-27 12:18:52 | [av1-fgs](https://crates.io/crates/av1-fgs) | 0.1.0 | 0 | Pure-Rust AV1 IVF demuxer, OBU parser, film grain synthesis rewriter, and close… |
 
 ## Data source
 
