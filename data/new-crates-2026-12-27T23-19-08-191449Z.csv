@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T22:22:34.577185Z,system-dynamics-core,0.1.0,0,0,https://github.com/SuperInstance/system-dynamics-core,Stock-flow system dynamics with unit-checked flows and a conservation audit on every run
+2026-12-27T22:22:37.22565Z,docker-embed-python-interpreter-service,0.1.0-alpha,0,0,https://github.com/jzombie/rust-docker-embed,"Embedded Python interpreter, instantiated on the host: extract the embedded CPython tree to a temp dir and spawn it natively"
+2026-12-27T22:22:38.055401Z,srtrs-capi,0.1.0,0,0,https://github.com/sharriffajar/srtrs,C ABI layer (libsrt.so.1.5) for srtrs exporting all 72 locked srt_* symbols
+2026-12-27T22:23:01.210357Z,docker-embed-tiny-http-service,0.1.0-alpha,0,0,https://github.com/jzombie/rust-docker-embed,"Tiny HTTP service for assets embedded by docker-embed, powered by axum (generic over the generated accessor type)"
+2026-12-27T22:23:57.162762Z,rsky-moderation-core,0.2.0,0,0,https://github.com/blacksky-algorithms/rsky/tree/main/rsky-moderation-core,Pure domain core for AT Protocol / Ozone and permissioned-space moderation
+2026-12-27T22:24:38.60009Z,docker-embed-chat-example,0.1.0-alpha,0,0,https://github.com/jzombie/rust-docker-embed,"Chat app: Vite + React frontend and Rust/WASM Muxio client built in Docker, talking RPC to the Rust service in the same binary; debug builds proxy to the Vite dev server in Docker, release builds ser…"
+2026-12-27T22:24:47.115766Z,rsky-oauth-client,0.1.0,0,0,https://github.com/blacksky-algorithms/rsky/tree/main/rsky-oauth-client,Confidential AT Protocol OAuth client with DPoP and SSRF-safe HTTP transport
+2026-12-27T22:25:35.394471Z,toshi-ts-strip,0.1.0,0,0,https://github.com/toshicloud/ts-strip,"Zero-dependency, line-preserving TypeScript type stripper"
+2026-12-27T22:26:07.171228Z,nostr-email,0.3.0,0,0,https://github.com/alexcolls/email-cli,"Decentralized email from the command line: encrypted mail between Nostr keys, Gmail when you want it, and an MCP server for AI agents"
+2026-12-27T22:26:55.381534Z,pdfc-jpx,0.1.0,0,0,https://github.com/megabyte0x/pdf-common,"JPEG 2000 Part 1 decoder for gray and RGB images, written from scratch"
+2026-12-27T22:27:57.040882Z,toshi-connect-transport,0.1.0,0,0,https://github.com/toshicloud/transport,"Connect, gRPC, and HTTP/2 serve and dial transport helpers over TCP and Unix domain sockets."
+2026-12-27T22:28:44.954341Z,toshi-ssh-agent-filter,0.1.0,0,0,https://github.com/toshicloud/ssh-agent,Filtering SSH agent proxy and per-request signing authorizer
+2026-12-27T22:29:19.381957Z,un-link-session,0.1.0,0,0,https://github.com/usagi/un-motion-frame,Local IPC and paired QUIC sessions for UNMotionFrame
+2026-12-27T22:29:35.031491Z,termantula-render,0.4.0,0,0,https://github.com/termantula/termantula,"Termantula's offline renderer: HTML at hand to text, for programs that show HTML from elsewhere"
+2026-12-27T22:29:37.818685Z,termantula-extract,0.4.0,0,0,https://github.com/termantula/termantula,Termantula's extractor: the main content of a page as Markdown
+2026-12-27T22:29:42.324885Z,un-motion-frame-link,0.1.0,0,0,https://github.com/usagi/un-motion-frame,Typed UNMotionFrame streaming over UNLink
+2026-12-27T22:29:49.081057Z,un-motion-frame-migrate,2.0.0,0,0,https://github.com/usagi/un-motion-frame,Offline migration of UNMotionFrame configuration and recorded assets
+2026-12-27T22:30:54.702213Z,reforge-anacron-init,0.1.0,0,0,,"Predict Debian anacron SysV init requests, battery deferral and exit status from supplied observations without controlling services."
+2026-12-27T22:31:03.271454Z,pendulum-planner,0.1.1,0,0,https://github.com/martinlykkeolesen/pendulum-planner,Cost-optimal battery planner for the Emaldo Power Core (dynamic programming over 15-min slots)
+2026-12-27T22:32:10.695447Z,tk-mmu-notifier,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Address-space-owned MMU interval subscriptions and invalidation sequencing
+2026-12-27T22:32:27.178783Z,espeak-ng-oxide-data-dict-chr,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for chr_dict
+2026-12-27T22:33:37.558148Z,ristrs-core,0.1.0,0,0,https://github.com/sharriffajar/ristrs,"Pure-Rust RIST Simple & Main Profile core engine (RTP/RTCP, NACK ARQ, O(1) jitter ring)"
+2026-12-27T22:33:39.138228Z,rips-persistence,0.1.0,0,0,https://github.com/SuperInstance/rips-persistence,Vietoris-Rips persistent homology H0/H1 with exact GF(2) reduction and bottleneck distance
+2026-12-27T22:33:52.480165Z,toshi-oauth,0.1.0,0,0,https://github.com/toshicloud/oauth,"OAuth 2.0 sign-ins for native applications: PKCE on a loopback redirect, device codes, OIDC RS256 ID-token checks, and single-flight refresh"
+2026-12-27T22:34:16.275876Z,toshi-stdio-process,0.1.0,0,0,https://github.com/toshicloud/stdio,"Supervised Unix stdio child processes: bounded line I/O and whole-subtree teardown by process group, cgroup v2 and /proc"
+2026-12-27T22:35:30.021616Z,toshi-keychain-vault,0.1.0,0,0,https://github.com/toshicloud/vault,Cross-platform OS keychain access and an XChaCha20-Poly1305 file-backed secret vault with cross-process locking
+2026-12-27T22:36:26.401956Z,oito2_ui_core,0.8.0-alpha.1,0,0,https://github.com/oito2/oito2_ui_platform,"Platform rules shared by the OITO2 user interfaces: desktop environment detection, window button layout, window control style, window decoration, system settings composition and color contrast."
+2026-12-27T22:36:39.779331Z,oito2_ui_platform,0.8.0-alpha.1,0,0,https://github.com/oito2/oito2_ui_platform,"Reads and watches the desktop settings the OITO2 user interfaces follow: window button layout, accent color, high contrast and color scheme on Linux, Windows and macOS."
+2026-12-27T22:37:15.578899Z,mindpalace-physics-2d,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,Opt-in deterministic zero-allocation 2D rigid-body physics (0 KB when disabled)
+2026-12-27T22:38:56.859859Z,sable-cli,2.1.1,0,0,https://github.com/Edipcm-hash/sable,"Sable - post-quantum hybrid file encryption (X25519 + ML-KEM-768) with Ed25519 + ML-DSA-65 sender signatures, ASCII armor and distribution packaging (Beta / Experimental)"
+2026-12-27T22:41:35.487703Z,reforge-anacron-cc,0.1.0,0,0,,Preview the CC value and its origin for native and cross builds under Debian anacron GNU Make rules.
+2026-12-27T22:42:09.500413Z,tk-kernel-elf-parser,0.2.0,0,0,https://github.com/chenty2333/TheKernel,ELF load metadata and bounded initial stack images for no_std loaders
+2026-12-27T22:42:26.605331Z,espeak-ng-oxide-data-dict-cmn,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for cmn_dict
+2026-12-27T22:43:25.971026Z,toshi-node-key,0.1.0,0,0,https://github.com/toshicloud/link,"Ed25519 node identity keys, SHA-256 fingerprints, and constant-time equality."
+2026-12-27T22:44:41.866204Z,ristrs,0.1.0,0,0,https://github.com/sharriffajar/ristrs,Pure-Rust RIST Broadcast Transport & Drop-In librist.so.4
+2026-12-27T22:44:44.631868Z,shapley-explain,0.1.0,0,0,https://github.com/SuperInstance/shapley-explain,Exact and sampled Shapley explanations with efficiency-axiom residual and standard errors
+2026-12-27T22:47:42.017319Z,mindpalace-render,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,"Lazy, lifecycle-safe wgpu surface and frame loop"
+2026-12-27T22:52:08.033985Z,tk-axbpf,0.2.0,0,0,https://github.com/chenty2333/TheKernel,"Policy-neutral, capability-safe eBPF verifier and interpreter"
+2026-12-27T22:52:27.338157Z,espeak-ng-oxide-data-dict-crh,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for crh_dict
+2026-12-27T22:53:29.024653Z,toshi-link,0.1.0,0,0,https://github.com/toshicloud/link,Noise XX encrypted node-to-node link framing with Ed25519 node-key authentication.
+2026-12-27T22:54:50.206608Z,cargo-cachew,0.1.0,0,0,https://github.com/bircni/cargo-cachew,"A task cache for Cargo workspaces: skip tests, lints and builds whose inputs did not change"
+2026-12-27T22:55:10.649926Z,reforge-anacron-log,0.1.0,0,0,,"Preview Debian anacron syslog messages, stderr output, complaint counts and fatal exit status without sending logs."
+2026-12-27T22:55:39.721754Z,mindpalace-ui,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,GPU-free taffy flexbox layout for the 2D UI and runtime HUD
+2026-12-27T22:55:42.11227Z,ristrs-capi,0.1.0,0,0,https://github.com/sharriffajar/ristrs,C ABI layer (librist.so.4) for ristrs exporting all 51 locked rist_* symbols
+2026-12-27T22:56:51.352063Z,statechart-core,0.1.0,0,0,https://github.com/SuperInstance/statechart-core,"Hierarchical statecharts with guards, event bubbling, and unreachable/dead-state analysis"
+2026-12-27T23:00:47.432855Z,optflowrs-core,0.1.0,0,0,https://github.com/sharriffajar/optflowrs,Pure-Rust core engine for optflowrs
+2026-12-27T23:01:02.122209Z,mindpalace-tools,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,"Host-only PNG encoding, asset baking and JSON Schema generation"
+2026-12-27T23:01:39.831794Z,bevy_compute_shader_trait,0.20.0,0,0,https://github.com/Katsutoshii/bevy_compute_shader_trait,Simplify compute shaders with readback in the Bevy game engine.
+2026-12-27T23:02:09.495185Z,tk-axpmu,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Bounded opt-in PMU sessions for no_std operating systems
+2026-12-27T23:02:10.566672Z,dad-venue-sendfun-amm,0.1.0,0,0,https://github.com/solana-dad/router,"send.fun AMM as a protocol module: constant-product pools of a Token-2022 coin against wrapped SOL, priced from the pool's account and its platform's rates."
+2026-12-27T23:02:14.172242Z,dad-venue-sendfun-launchpad,0.1.0,0,0,https://github.com/solana-dad/router,"send.fun Launchpad as a protocol module: one launch curve per coin, a Token-2022 coin against wrapped SOL, priced from the curve's account and its platform's rate."
+2026-12-27T23:02:18.135192Z,dad-venue-solayer,0.1.0,0,0,https://github.com/solana-dad/router,"The Solayer module: vaults whose token is minted for the token they hold and burnt for it, one for one."
+2026-12-27T23:02:22.652901Z,dad-venue-stabble-clmm,0.1.0,0,0,https://github.com/solana-dad/router,"Stabble CLMM as a protocol module: its program, its declaration, and what its build reads differently from the program it is built from."
+2026-12-27T23:02:26.432602Z,dad-venue-stabble-stable,0.1.0,0,0,https://github.com/solana-dad/router,"The Stabble Stable Swap module: stabble's stable-swap pools of two to five tokens, the amplification's ramp, the swap fee on the output and the vault the pools share."
+2026-12-27T23:02:27.155467Z,espeak-ng-oxide-data-dict-cs,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for cs_dict
+2026-12-27T23:03:27.273803Z,toshi-pinned-http,0.1.0,0,0,https://github.com/toshicloud/http,"HTTP and WebSocket client that connects only to the resolved addresses its caller admits, for SSRF-safe requests."
+2026-12-27T23:06:44.007351Z,dad-venue-stabble-weighted,0.1.0,0,0,https://github.com/solana-dad/router,"The Stabble Weighted Swap module: stabble's weighted pools of two to four tokens, the power of their weights in the program's fixed point, the swap fee on the output and the vault the pools share."
+2026-12-27T23:07:55.841442Z,invariant-ledger,0.1.0,0,0,https://github.com/SuperInstance/invariant-ledger,"Double-entry ledger: balance enforced at posting, Merkle-rooted history, replay and inclusion proofs"
+2026-12-27T23:11:45.372057Z,optflowrs,0.1.0,0,0,https://github.com/sharriffajar/optflowrs,Pure-Rust & wgpu Optical Flow & Frame Interpolation (minterpolate)
+2026-12-27T23:12:08.048103Z,tk-axrandom,0.2.0,0,0,https://github.com/chenty2333/TheKernel,no_std ChaCha20 DRBG with caller-supplied entropy
+2026-12-27T23:12:17.117575Z,hyperlane-plugin-replay-guard,24.102.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path cryptographic anti-replay nonce and timestamp window middleware plugin for Hyperlane with SIMD/SWAR ASCII nonce validation, SWAR Unix timestamp parsing, 64-shard cache-line-a…"
+2026-12-27T23:12:27.044139Z,espeak-ng-oxide-data-dict-cv,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for cv_dict
+2026-12-27T23:15:16.560508Z,hyperlane-plugin-response-mask,24.102.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-overhead SIMD PII, PCI-DSS, and secret response body and header redaction middleware plugin for Hyperlane combining 16-byte ARM64 NEON, x86_64 SSE2/SSSE3, and 64-bit SWAR trigger prefiltering, e…"
+2026-12-27T23:17:24.130424Z,dad-venue-stableswap,0.1.0,0,0,https://github.com/solana-dad/router,"The Stableswap module: pairs of stablecoins that trade one for one out of shared vaults, less a fee in basis points that is the pair's each way."
+2026-12-27T23:17:52.724532Z,roemer,0.16.1,0,0,https://github.com/ncnielsen/roemer,"Roemer: open-source numerical relativity in Rust (black holes, neutron stars, gravitational waves on CPU and NVIDIA/AMD GPUs). The `roemer` program (TOML run files, resumable queues, checks, format c…"
+2026-12-27T23:19:01.531752Z,hodge-exact,0.1.0,0,0,https://github.com/SuperInstance/hodge-exact,"Exact rational Hodge decomposition and Betti numbers on simplicial complexes, no tolerances"

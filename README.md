@@ -8,95 +8,80 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 22:22 UTC
+## Latest list — 2026-12-27 23:19 UTC
 
-New crates published between 2026-12-27 21:19 UTC and 2026-12-27 22:22 UTC.
+New crates published between 2026-12-27 22:22 UTC and 2026-12-27 23:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-27T22-22-33-256948Z.csv)
+[Full CSV](data/new-crates-2026-12-27T23-19-08-191449Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-27 21:22:06 | [tk-axio](https://crates.io/crates/tk-axio) | 0.2.0 | 0 | `std::io` for `no_std` environment |
-| 2026-12-27 21:22:25 | [espeak-ng-oxide-data-dict-ba](https://crates.io/crates/espeak-ng-oxide-data-dict-ba) | 0.3.0 | 0 | eSpeak NG dictionary data for ba_dict |
-| 2026-12-27 21:22:29 | [mezzaniners-capi](https://crates.io/crates/mezzaniners-capi) | 0.1.0 | 0 | C ABI layer (libmezzanine.so.0) for mezzaniners |
-| 2026-12-27 21:23:07 | [reforge-adequate-broken-symlink](https://crates.io/crates/reforge-adequate-broken-symlink) | 0.1.0 | 0 | Detect broken symbolic links in Debian filesystem snapshots and report their fi… |
-| 2026-12-27 21:24:04 | [scafra-flags](https://crates.io/crates/scafra-flags) | 2.0.0 | 0 | Feature flags that change while a Scafra application runs |
-| 2026-12-27 21:25:24 | [abacus-dates](https://crates.io/crates/abacus-dates) | 0.1.0 | 0 | Calculates with dates, and says when a day did not exist |
-| 2026-12-27 21:26:07 | [splicefuzz-store](https://crates.io/crates/splicefuzz-store) | 0.5.0 | 0 | The seeds and the output directory of the splicefuzz fuzzer, written so that a… |
-| 2026-12-27 21:26:51 | [gbdt-core](https://crates.io/crates/gbdt-core) | 0.1.0 | 0 | Gradient-boosted regression trees with monotone constraints, histogram splits a… |
-| 2026-12-27 21:26:54 | [dad-venue-sanctum-sols](https://crates.io/crates/dad-venue-sanctum-sols) | 0.1.0 | 0 | The Sanctum SOLS module: pools that mint their token for wrapped SOL and burn i… |
-| 2026-12-27 21:28:13 | [ckan](https://crates.io/crates/ckan) | 1.0.0 | 0 | Typed client for the CKAN Action API: search and publish datasets, transfer fil… |
-| 2026-12-27 21:30:23 | [thin-rust-aes](https://crates.io/crates/thin-rust-aes) | 0.1.0 | 0 | Authenticated encryption with AES-256 in GCM and GCM-SIV: in place, no allocati… |
-| 2026-12-27 21:32:11 | [tk-axcpu](https://crates.io/crates/tk-axcpu) | 0.2.0 | 0 | Privileged instruction and structure abstractions for x86_64 |
-| 2026-12-27 21:32:26 | [espeak-ng-oxide-data-dict-be](https://crates.io/crates/espeak-ng-oxide-data-dict-be) | 0.3.0 | 0 | eSpeak NG dictionary data for be_dict |
-| 2026-12-27 21:33:15 | [hyperlane-plugin-geo-fence](https://crates.io/crates/hyperlane-plugin-geo-fence) | 24.102.0 | 0 | Zero-overhead enterprise geographic perimeter, embargo, and data-residency enfo… |
-| 2026-12-27 21:33:31 | [aribrs-core](https://crates.io/crates/aribrs-core) | 0.1.0 | 0 | Pure-Rust ETS 300 706 Teletext and ARIB STD-B24 caption engine |
-| 2026-12-27 21:33:40 | [reforge-adequate-tags](https://crates.io/crates/reforge-adequate-tags) | 0.1.0 | 0 | Validate Debian adequate --tags selections, list known tags and preview which p… |
-| 2026-12-27 21:34:04 | [scafra-security-ldap](https://crates.io/crates/scafra-security-ldap) | 2.0.0 | 0 | Login with Active Directory and other LDAP directories for Scafra applications |
-| 2026-12-27 21:34:22 | [conversion-file-check](https://crates.io/crates/conversion-file-check) | 0.1.0 | 0 | Checks a Google Ads offline conversion file before you upload it, on your own c… |
-| 2026-12-27 21:34:32 | [docker-embed-extras](https://crates.io/crates/docker-embed-extras) | 0.1.0-alpha | 0 | Non-core docker-embed dependency base: opt-in re-exports of axum, tokio, future… |
-| 2026-12-27 21:34:33 | [docker-embed-shared](https://crates.io/crates/docker-embed-shared) | 0.1.0-alpha | 0 | Shared on-disk location constants for docker-embed: the single definition of th… |
-| 2026-12-27 21:34:34 | [docker-embed-chat-example-service-definition](https://crates.io/crates/docker-embed-chat-example-service-definition) | 0.1.0 | 0 | Shared Muxio RPC contract between the Rust binary (server) and the WASM fronten… |
-| 2026-12-27 21:34:34 | [docker-embed-macros](https://crates.io/crates/docker-embed-macros) | 0.1.0-alpha | 0 | Proc-macro implementation of docker-embed: generates the OxDock script that doc… |
-| 2026-12-27 21:34:35 | [docker-embed-muxio-ws-service](https://crates.io/crates/docker-embed-muxio-ws-service) | 0.1.0-alpha | 0 | Serve a sync Muxio RPC server over an axum WebSocket: channel bridge, per-conne… |
-| 2026-12-27 21:37:38 | [dad-venue-saros-dlmm](https://crates.io/crates/dad-venue-saros-dlmm) | 0.1.0 | 0 | Saros DLMM as a protocol module: its pair, its bin arrays, the walk of a swap b… |
-| 2026-12-27 21:37:42 | [splicefuzz](https://crates.io/crates/splicefuzz) | 0.5.0 | 0 | Use cases of the splicefuzz fuzzer: fuzz a target, repeat what was found, and d… |
-| 2026-12-27 21:37:58 | [plot-grammar](https://crates.io/crates/plot-grammar) | 0.1.0 | 0 | Layered grammar-of-graphics plot specs with named validation, Vega-Lite export… |
-| 2026-12-27 21:39:39 | [hyperghost](https://crates.io/crates/hyperghost) | 0.13.0 | 0 | Execution simulator for Hyperliquid's order-by-order (L4) book: replay your own… |
-| 2026-12-27 21:41:06 | [lce-planner-api](https://crates.io/crates/lce-planner-api) | 0.14.0 | 0 | Contract for pluggable battery planning models in local-control-for-emaldo |
-| 2026-12-27 21:42:11 | [tk-axexec](https://crates.io/crates/tk-axexec) | 0.2.0 | 0 | Backend-neutral no_std W^X executable allocation lifecycle |
-| 2026-12-27 21:42:26 | [espeak-ng-oxide-data-dict-bg](https://crates.io/crates/espeak-ng-oxide-data-dict-bg) | 0.3.0 | 0 | eSpeak NG dictionary data for bg_dict |
-| 2026-12-27 21:42:52 | [rexkit-agents](https://crates.io/crates/rexkit-agents) | 0.2.2 | 0 | Coding agents for Rex blocks: their turns, answers, models, and usage limits |
-| 2026-12-27 21:43:21 | [docker-embed](https://crates.io/crates/docker-embed) | 0.1.0-alpha | 0 | Build a generic Dockerfile at compile time and embed its exported artifact tree… |
-| 2026-12-27 21:44:04 | [scafra-security-saml](https://crates.io/crates/scafra-security-saml) | 2.0.0 | 0 | Login with SAML 2.0 for Scafra applications |
-| 2026-12-27 21:44:32 | [aribrs](https://crates.io/crates/aribrs) | 0.1.0 | 0 | Pure-Rust Teletext and ISDB-T Captions (libzvbi / ARIB STD-B24) |
-| 2026-12-27 21:48:21 | [dad-venue-scale-amm](https://crates.io/crates/dad-venue-scale-amm) | 0.1.0 | 0 | The Scale AMM module: constant-product pools on reserves the pool's own account… |
-| 2026-12-27 21:49:13 | [lawful-optics](https://crates.io/crates/lawful-optics) | 0.1.0 | 0 | Lenses, prisms and traversals with executable law checkers that count violation… |
-| 2026-12-27 21:49:17 | [splicefuzz-cli](https://crates.io/crates/splicefuzz-cli) | 0.5.0 | 0 | Command line of splicefuzz, a fuzzer whose campaigns can be repeated exactly |
-| 2026-12-27 21:52:08 | [tk-axfault](https://crates.io/crates/tk-axfault) | 0.2.0 | 0 | Bounded generation-safe fault-request broker state |
-| 2026-12-27 21:52:26 | [espeak-ng-oxide-data-dict-bn](https://crates.io/crates/espeak-ng-oxide-data-dict-bn) | 0.3.0 | 0 | eSpeak NG dictionary data for bn_dict |
-| 2026-12-27 21:52:53 | [reforge-adequate-manpage](https://crates.io/crates/reforge-adequate-manpage) | 0.1.0 | 0 | Check Debian adequate tag documentation against a build listing and render the… |
-| 2026-12-27 21:55:32 | [pdfc-ccitt](https://crates.io/crates/pdfc-ccitt) | 0.1.0 | 0 | CCITT Group 3 and Group 4 fax decoding for PDF images, written from scratch |
-| 2026-12-27 21:55:35 | [aribrs-capi](https://crates.io/crates/aribrs-capi) | 0.1.0 | 0 | C ABI layer (libzvbi.so.0) for aribrs with 268/268 locked vbi_* symbols |
-| 2026-12-27 21:55:39 | [pdfc-color](https://crates.io/crates/pdfc-color) | 0.1.0 | 0 | PDF color spaces, ICC profiles and PDF functions, written from scratch |
-| 2026-12-27 21:55:44 | [pdfc-crypto](https://crates.io/crates/pdfc-crypto) | 0.1.0 | 0 | MD5, SHA-2, RC4 and AES for PDF security handlers and fingerprints, written fro… |
-| 2026-12-27 21:55:51 | [pdfc-encoding](https://crates.io/crates/pdfc-encoding) | 0.1.0 | 0 | WHATWG Encoding Standard decoders and encoders plus the PDF text encodings, wri… |
-| 2026-12-27 21:55:57 | [pdfc-flate](https://crates.io/crates/pdfc-flate) | 0.1.0 | 0 | DEFLATE, zlib, CRC-32 and Adler-32, written from scratch (replaces flate2, mini… |
-| 2026-12-27 21:56:07 | [kamerton-determinism](https://crates.io/crates/kamerton-determinism) | 0.1.2 | 0 | Reproducible random number generator (Philox) from the Kamerton project (previe… |
-| 2026-12-27 21:56:08 | [docker-embed-vite-dev-service](https://crates.io/crates/docker-embed-vite-dev-service) | 0.1.0-alpha | 0 | Debug-build Vite dev server support for docker-embed apps: build and run the de… |
-| 2026-12-27 21:56:30 | [kamerton](https://crates.io/crates/kamerton) | 0.1.2 | 0 | The Rust crates of the Kamerton project under one name (preview) |
-| 2026-12-27 21:58:16 | [tlala](https://crates.io/crates/tlala) | 0.1.6 | 0 | Checks TLA+ specifications, and checks that a Rust program's runs keep to them. |
-| 2026-12-27 21:59:40 | [tinytop-link](https://crates.io/crates/tinytop-link) | 0.1.0 | 0 | How a TinyTop machine and a hub talk to each other: join line, requests, replie… |
-| 2026-12-27 22:00:20 | [discrete-event-core](https://crates.io/crates/discrete-event-core) | 0.1.0 | 0 | Deterministic discrete-event simulation with FIFO resources, seeded replay chec… |
-| 2026-12-27 22:00:37 | [srtrs-core](https://crates.io/crates/srtrs-core) | 0.1.0 | 0 | Pure-Rust sans-I/O SRT core engine (wire format, TSBPD, ARQ, session state mach… |
-| 2026-12-27 22:01:34 | [reader-ir](https://crates.io/crates/reader-ir) | 0.1.0 | 0 | A progressive, capability-negotiated e-book IR, binary codec, and multi-format… |
-| 2026-12-27 22:02:08 | [tk-axrcu](https://crates.io/crates/tk-axrcu) | 0.2.0 | 0 | Bounded epoch publication and task-context reclamation primitives |
-| 2026-12-27 22:02:26 | [espeak-ng-oxide-data-dict-bpy](https://crates.io/crates/espeak-ng-oxide-data-dict-bpy) | 0.3.0 | 0 | eSpeak NG dictionary data for bpy_dict |
-| 2026-12-27 22:03:33 | [reforge-adequate-coverage](https://crates.io/crates/reforge-adequate-coverage) | 0.1.0 | 0 | Count Debian adequate warning tags across binary test package descriptions and… |
-| 2026-12-27 22:05:23 | [r2e-secrets](https://crates.io/crates/r2e-secrets) | 0.2.0 | 0 | External secret provider engine, generic HTTP/JSON provider, and Infisical back… |
-| 2026-12-27 22:05:27 | [r2e-data](https://crates.io/crates/r2e-data) | 0.2.0 | 0 | Shared datasource configuration, tag markers, and rotating pool primitives for… |
-| 2026-12-27 22:06:12 | [pdfc-http](https://crates.io/crates/pdfc-http) | 0.1.0 | 0 | Embeddable HTTP/1.1 and WebSocket server on std::net with routing and static fi… |
-| 2026-12-27 22:07:50 | [rlinux_seccomp](https://crates.io/crates/rlinux_seccomp) | 0.0.3 | 0 | Library for seccomp |
-| 2026-12-27 22:09:16 | [hyperlane-plugin-ip-reputation](https://crates.io/crates/hyperlane-plugin-ip-reputation) | 24.102.0 | 0 | Enterprise zero-allocation IPv4/IPv6 CIDR threat-intelligence, threat-score, To… |
-| 2026-12-27 22:10:54 | [gmail-cli](https://crates.io/crates/gmail-cli) | 1.0.0 | 0 | Unofficial command line and full-screen inbox for Gmail |
-| 2026-12-27 22:11:29 | [doc-layout-core](https://crates.io/crates/doc-layout-core) | 0.1.0 | 0 | Document layout geometry: XY-cut reading order, columns, table grids and proven… |
-| 2026-12-27 22:11:38 | [srtrs](https://crates.io/crates/srtrs) | 0.1.0 | 0 | Pure-Rust Sans-I/O SRT Transport & Drop-In libsrt.so.1.5 |
-| 2026-12-27 22:12:07 | [tk-axtlb](https://crates.io/crates/tk-axtlb) | 0.2.0 | 0 | Bounded allocation-free SMP TLB and instruction-sync shootdown state |
-| 2026-12-27 22:12:09 | [vpn-cli](https://crates.io/crates/vpn-cli) | 3.1.0 | 0 | One command for every VPN: picks the best, fails over, and routes per app and p… |
-| 2026-12-27 22:12:26 | [espeak-ng-oxide-data-dict-bs](https://crates.io/crates/espeak-ng-oxide-data-dict-bs) | 0.3.0 | 0 | eSpeak NG dictionary data for bs_dict |
-| 2026-12-27 22:14:20 | [reforge-anacron-depfile](https://crates.io/crates/reforge-anacron-depfile) | 0.1.0 | 0 | Add a .d co-target to compiler dependency output using the GNU sed rule from De… |
-| 2026-12-27 22:15:19 | [feotest-build](https://crates.io/crates/feotest-build) | 0.1.0 | 0 | Compile declarative text contracts for feotest in a Cargo build script |
-| 2026-12-27 22:15:36 | [runcollect-core](https://crates.io/crates/runcollect-core) | 0.1.0 | 0 | Core (SDK) of runcollect: Collect and attribute agent work facts for runchart a… |
-| 2026-12-27 22:15:38 | [runcollect](https://crates.io/crates/runcollect) | 0.1.0 | 0 | Collect and attribute agent work facts for runchart and public IC dashboards |
-| 2026-12-27 22:16:31 | [pdfc-jpeg](https://crates.io/crates/pdfc-jpeg) | 0.1.0 | 0 | JPEG encoder and decoder (baseline, extended and progressive), written from scr… |
-| 2026-12-27 22:19:02 | [cargo-buildpass](https://crates.io/crates/cargo-buildpass) | 0.2.2 | 0 | Review Rust dependency graph changes before building |
-| 2026-12-27 22:19:33 | [mindpalace-core](https://crates.io/crates/mindpalace-core) | 0.16.0 | 0 | Deterministic maths, colours, time and RNG for MindPalace |
-| 2026-12-27 22:19:47 | [mindpalace-platform](https://crates.io/crates/mindpalace-platform) | 0.16.0 | 0 | Lifecycle events and platform service seams shared by Android and desktop |
-| 2026-12-27 22:19:59 | [mindpalace-audio](https://crates.io/crates/mindpalace-audio) | 0.16.0 | 0 | Real-time stereo mixer with AAudio, cpal, and headless backends |
-| 2026-12-27 22:20:11 | [mindpalace-schema](https://crates.io/crates/mindpalace-schema) | 0.16.0 | 0 | Strict declarative scene and manifest types |
-| 2026-12-27 22:20:20 | [mindpalace-ecs](https://crates.io/crates/mindpalace-ecs) | 0.16.0 | 0 | Deterministic entity storage on top of hecs |
-| 2026-12-27 22:22:08 | [tk-irq-framework](https://crates.io/crates/tk-irq-framework) | 0.2.0 | 0 | A no_std dynamic IRQ registration and dispatch framework |
-| 2026-12-27 22:22:27 | [espeak-ng-oxide-data-dict-ca](https://crates.io/crates/espeak-ng-oxide-data-dict-ca) | 0.3.0 | 0 | eSpeak NG dictionary data for ca_dict |
+| 2026-12-27 22:22:34 | [system-dynamics-core](https://crates.io/crates/system-dynamics-core) | 0.1.0 | 0 | Stock-flow system dynamics with unit-checked flows and a conservation audit on… |
+| 2026-12-27 22:22:37 | [docker-embed-python-interpreter-service](https://crates.io/crates/docker-embed-python-interpreter-service) | 0.1.0-alpha | 0 | Embedded Python interpreter, instantiated on the host: extract the embedded CPy… |
+| 2026-12-27 22:22:38 | [srtrs-capi](https://crates.io/crates/srtrs-capi) | 0.1.0 | 0 | C ABI layer (libsrt.so.1.5) for srtrs exporting all 72 locked srt_* symbols |
+| 2026-12-27 22:23:01 | [docker-embed-tiny-http-service](https://crates.io/crates/docker-embed-tiny-http-service) | 0.1.0-alpha | 0 | Tiny HTTP service for assets embedded by docker-embed, powered by axum (generic… |
+| 2026-12-27 22:23:57 | [rsky-moderation-core](https://crates.io/crates/rsky-moderation-core) | 0.2.0 | 0 | Pure domain core for AT Protocol / Ozone and permissioned-space moderation |
+| 2026-12-27 22:24:38 | [docker-embed-chat-example](https://crates.io/crates/docker-embed-chat-example) | 0.1.0-alpha | 0 | Chat app: Vite + React frontend and Rust/WASM Muxio client built in Docker, tal… |
+| 2026-12-27 22:24:47 | [rsky-oauth-client](https://crates.io/crates/rsky-oauth-client) | 0.1.0 | 0 | Confidential AT Protocol OAuth client with DPoP and SSRF-safe HTTP transport |
+| 2026-12-27 22:25:35 | [toshi-ts-strip](https://crates.io/crates/toshi-ts-strip) | 0.1.0 | 0 | Zero-dependency, line-preserving TypeScript type stripper |
+| 2026-12-27 22:26:07 | [nostr-email](https://crates.io/crates/nostr-email) | 0.3.0 | 0 | Decentralized email from the command line: encrypted mail between Nostr keys, G… |
+| 2026-12-27 22:26:55 | [pdfc-jpx](https://crates.io/crates/pdfc-jpx) | 0.1.0 | 0 | JPEG 2000 Part 1 decoder for gray and RGB images, written from scratch |
+| 2026-12-27 22:27:57 | [toshi-connect-transport](https://crates.io/crates/toshi-connect-transport) | 0.1.0 | 0 | Connect, gRPC, and HTTP/2 serve and dial transport helpers over TCP and Unix do… |
+| 2026-12-27 22:28:44 | [toshi-ssh-agent-filter](https://crates.io/crates/toshi-ssh-agent-filter) | 0.1.0 | 0 | Filtering SSH agent proxy and per-request signing authorizer |
+| 2026-12-27 22:29:19 | [un-link-session](https://crates.io/crates/un-link-session) | 0.1.0 | 0 | Local IPC and paired QUIC sessions for UNMotionFrame |
+| 2026-12-27 22:29:35 | [termantula-render](https://crates.io/crates/termantula-render) | 0.4.0 | 0 | Termantula's offline renderer: HTML at hand to text, for programs that show HTM… |
+| 2026-12-27 22:29:37 | [termantula-extract](https://crates.io/crates/termantula-extract) | 0.4.0 | 0 | Termantula's extractor: the main content of a page as Markdown |
+| 2026-12-27 22:29:42 | [un-motion-frame-link](https://crates.io/crates/un-motion-frame-link) | 0.1.0 | 0 | Typed UNMotionFrame streaming over UNLink |
+| 2026-12-27 22:29:49 | [un-motion-frame-migrate](https://crates.io/crates/un-motion-frame-migrate) | 2.0.0 | 0 | Offline migration of UNMotionFrame configuration and recorded assets |
+| 2026-12-27 22:30:54 | [reforge-anacron-init](https://crates.io/crates/reforge-anacron-init) | 0.1.0 | 0 | Predict Debian anacron SysV init requests, battery deferral and exit status fro… |
+| 2026-12-27 22:31:03 | [pendulum-planner](https://crates.io/crates/pendulum-planner) | 0.1.1 | 0 | Cost-optimal battery planner for the Emaldo Power Core (dynamic programming ove… |
+| 2026-12-27 22:32:10 | [tk-mmu-notifier](https://crates.io/crates/tk-mmu-notifier) | 0.2.0 | 0 | Address-space-owned MMU interval subscriptions and invalidation sequencing |
+| 2026-12-27 22:32:27 | [espeak-ng-oxide-data-dict-chr](https://crates.io/crates/espeak-ng-oxide-data-dict-chr) | 0.3.0 | 0 | eSpeak NG dictionary data for chr_dict |
+| 2026-12-27 22:33:37 | [ristrs-core](https://crates.io/crates/ristrs-core) | 0.1.0 | 0 | Pure-Rust RIST Simple & Main Profile core engine (RTP/RTCP, NACK ARQ, O(1) jitt… |
+| 2026-12-27 22:33:39 | [rips-persistence](https://crates.io/crates/rips-persistence) | 0.1.0 | 0 | Vietoris-Rips persistent homology H0/H1 with exact GF(2) reduction and bottlene… |
+| 2026-12-27 22:33:52 | [toshi-oauth](https://crates.io/crates/toshi-oauth) | 0.1.0 | 0 | OAuth 2.0 sign-ins for native applications: PKCE on a loopback redirect, device… |
+| 2026-12-27 22:34:16 | [toshi-stdio-process](https://crates.io/crates/toshi-stdio-process) | 0.1.0 | 0 | Supervised Unix stdio child processes: bounded line I/O and whole-subtree teard… |
+| 2026-12-27 22:35:30 | [toshi-keychain-vault](https://crates.io/crates/toshi-keychain-vault) | 0.1.0 | 0 | Cross-platform OS keychain access and an XChaCha20-Poly1305 file-backed secret… |
+| 2026-12-27 22:36:26 | [oito2_ui_core](https://crates.io/crates/oito2_ui_core) | 0.8.0-alpha.1 | 0 | Platform rules shared by the OITO2 user interfaces: desktop environment detecti… |
+| 2026-12-27 22:36:39 | [oito2_ui_platform](https://crates.io/crates/oito2_ui_platform) | 0.8.0-alpha.1 | 0 | Reads and watches the desktop settings the OITO2 user interfaces follow: window… |
+| 2026-12-27 22:37:15 | [mindpalace-physics-2d](https://crates.io/crates/mindpalace-physics-2d) | 0.16.0 | 0 | Opt-in deterministic zero-allocation 2D rigid-body physics (0 KB when disabled) |
+| 2026-12-27 22:38:56 | [sable-cli](https://crates.io/crates/sable-cli) | 2.1.1 | 0 | Sable - post-quantum hybrid file encryption (X25519 + ML-KEM-768) with Ed25519… |
+| 2026-12-27 22:41:35 | [reforge-anacron-cc](https://crates.io/crates/reforge-anacron-cc) | 0.1.0 | 0 | Preview the CC value and its origin for native and cross builds under Debian an… |
+| 2026-12-27 22:42:09 | [tk-kernel-elf-parser](https://crates.io/crates/tk-kernel-elf-parser) | 0.2.0 | 0 | ELF load metadata and bounded initial stack images for no_std loaders |
+| 2026-12-27 22:42:26 | [espeak-ng-oxide-data-dict-cmn](https://crates.io/crates/espeak-ng-oxide-data-dict-cmn) | 0.3.0 | 0 | eSpeak NG dictionary data for cmn_dict |
+| 2026-12-27 22:43:25 | [toshi-node-key](https://crates.io/crates/toshi-node-key) | 0.1.0 | 0 | Ed25519 node identity keys, SHA-256 fingerprints, and constant-time equality. |
+| 2026-12-27 22:44:41 | [ristrs](https://crates.io/crates/ristrs) | 0.1.0 | 0 | Pure-Rust RIST Broadcast Transport & Drop-In librist.so.4 |
+| 2026-12-27 22:44:44 | [shapley-explain](https://crates.io/crates/shapley-explain) | 0.1.0 | 0 | Exact and sampled Shapley explanations with efficiency-axiom residual and stand… |
+| 2026-12-27 22:47:42 | [mindpalace-render](https://crates.io/crates/mindpalace-render) | 0.16.0 | 0 | Lazy, lifecycle-safe wgpu surface and frame loop |
+| 2026-12-27 22:52:08 | [tk-axbpf](https://crates.io/crates/tk-axbpf) | 0.2.0 | 0 | Policy-neutral, capability-safe eBPF verifier and interpreter |
+| 2026-12-27 22:52:27 | [espeak-ng-oxide-data-dict-crh](https://crates.io/crates/espeak-ng-oxide-data-dict-crh) | 0.3.0 | 0 | eSpeak NG dictionary data for crh_dict |
+| 2026-12-27 22:53:29 | [toshi-link](https://crates.io/crates/toshi-link) | 0.1.0 | 0 | Noise XX encrypted node-to-node link framing with Ed25519 node-key authenticati… |
+| 2026-12-27 22:54:50 | [cargo-cachew](https://crates.io/crates/cargo-cachew) | 0.1.0 | 0 | A task cache for Cargo workspaces: skip tests, lints and builds whose inputs di… |
+| 2026-12-27 22:55:10 | [reforge-anacron-log](https://crates.io/crates/reforge-anacron-log) | 0.1.0 | 0 | Preview Debian anacron syslog messages, stderr output, complaint counts and fat… |
+| 2026-12-27 22:55:39 | [mindpalace-ui](https://crates.io/crates/mindpalace-ui) | 0.16.0 | 0 | GPU-free taffy flexbox layout for the 2D UI and runtime HUD |
+| 2026-12-27 22:55:42 | [ristrs-capi](https://crates.io/crates/ristrs-capi) | 0.1.0 | 0 | C ABI layer (librist.so.4) for ristrs exporting all 51 locked rist_* symbols |
+| 2026-12-27 22:56:51 | [statechart-core](https://crates.io/crates/statechart-core) | 0.1.0 | 0 | Hierarchical statecharts with guards, event bubbling, and unreachable/dead-stat… |
+| 2026-12-27 23:00:47 | [optflowrs-core](https://crates.io/crates/optflowrs-core) | 0.1.0 | 0 | Pure-Rust core engine for optflowrs |
+| 2026-12-27 23:01:02 | [mindpalace-tools](https://crates.io/crates/mindpalace-tools) | 0.16.0 | 0 | Host-only PNG encoding, asset baking and JSON Schema generation |
+| 2026-12-27 23:01:39 | [bevy_compute_shader_trait](https://crates.io/crates/bevy_compute_shader_trait) | 0.20.0 | 0 | Simplify compute shaders with readback in the Bevy game engine. |
+| 2026-12-27 23:02:09 | [tk-axpmu](https://crates.io/crates/tk-axpmu) | 0.2.0 | 0 | Bounded opt-in PMU sessions for no_std operating systems |
+| 2026-12-27 23:02:10 | [dad-venue-sendfun-amm](https://crates.io/crates/dad-venue-sendfun-amm) | 0.1.0 | 0 | send.fun AMM as a protocol module: constant-product pools of a Token-2022 coin… |
+| 2026-12-27 23:02:14 | [dad-venue-sendfun-launchpad](https://crates.io/crates/dad-venue-sendfun-launchpad) | 0.1.0 | 0 | send.fun Launchpad as a protocol module: one launch curve per coin, a Token-202… |
+| 2026-12-27 23:02:18 | [dad-venue-solayer](https://crates.io/crates/dad-venue-solayer) | 0.1.0 | 0 | The Solayer module: vaults whose token is minted for the token they hold and bu… |
+| 2026-12-27 23:02:22 | [dad-venue-stabble-clmm](https://crates.io/crates/dad-venue-stabble-clmm) | 0.1.0 | 0 | Stabble CLMM as a protocol module: its program, its declaration, and what its b… |
+| 2026-12-27 23:02:26 | [dad-venue-stabble-stable](https://crates.io/crates/dad-venue-stabble-stable) | 0.1.0 | 0 | The Stabble Stable Swap module: stabble's stable-swap pools of two to five toke… |
+| 2026-12-27 23:02:27 | [espeak-ng-oxide-data-dict-cs](https://crates.io/crates/espeak-ng-oxide-data-dict-cs) | 0.3.0 | 0 | eSpeak NG dictionary data for cs_dict |
+| 2026-12-27 23:03:27 | [toshi-pinned-http](https://crates.io/crates/toshi-pinned-http) | 0.1.0 | 0 | HTTP and WebSocket client that connects only to the resolved addresses its call… |
+| 2026-12-27 23:06:44 | [dad-venue-stabble-weighted](https://crates.io/crates/dad-venue-stabble-weighted) | 0.1.0 | 0 | The Stabble Weighted Swap module: stabble's weighted pools of two to four token… |
+| 2026-12-27 23:07:55 | [invariant-ledger](https://crates.io/crates/invariant-ledger) | 0.1.0 | 0 | Double-entry ledger: balance enforced at posting, Merkle-rooted history, replay… |
+| 2026-12-27 23:11:45 | [optflowrs](https://crates.io/crates/optflowrs) | 0.1.0 | 0 | Pure-Rust & wgpu Optical Flow & Frame Interpolation (minterpolate) |
+| 2026-12-27 23:12:08 | [tk-axrandom](https://crates.io/crates/tk-axrandom) | 0.2.0 | 0 | no_std ChaCha20 DRBG with caller-supplied entropy |
+| 2026-12-27 23:12:17 | [hyperlane-plugin-replay-guard](https://crates.io/crates/hyperlane-plugin-replay-guard) | 24.102.0 | 0 | Zero-allocation hot-path cryptographic anti-replay nonce and timestamp window m… |
+| 2026-12-27 23:12:27 | [espeak-ng-oxide-data-dict-cv](https://crates.io/crates/espeak-ng-oxide-data-dict-cv) | 0.3.0 | 0 | eSpeak NG dictionary data for cv_dict |
+| 2026-12-27 23:15:16 | [hyperlane-plugin-response-mask](https://crates.io/crates/hyperlane-plugin-response-mask) | 24.102.0 | 0 | Zero-overhead SIMD PII, PCI-DSS, and secret response body and header redaction… |
+| 2026-12-27 23:17:24 | [dad-venue-stableswap](https://crates.io/crates/dad-venue-stableswap) | 0.1.0 | 0 | The Stableswap module: pairs of stablecoins that trade one for one out of share… |
+| 2026-12-27 23:17:52 | [roemer](https://crates.io/crates/roemer) | 0.16.1 | 0 | Roemer: open-source numerical relativity in Rust (black holes, neutron stars, g… |
+| 2026-12-27 23:19:01 | [hodge-exact](https://crates.io/crates/hodge-exact) | 0.1.0 | 0 | Exact rational Hodge decomposition and Betti numbers on simplicial complexes, n… |
 
 ## Data source
 
