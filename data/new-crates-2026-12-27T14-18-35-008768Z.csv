@@ -1,0 +1,88 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T13:20:47.518315Z,svod-tracing,0.1.0,0,0,https://github.com/svod-platform/svod-tracing,Shared W3C trace context for SVOD services and plugin processes.
+2026-12-27T13:21:03.083496Z,stormbreaker-macros,0.1.0,0,0,https://github.com/gsoultan/stormbreaker,"Derive macros for stormbreaker: model metadata and typed columns, generated at compile time."
+2026-12-27T13:21:04.879083Z,stormbreaker,0.1.0,0,0,https://github.com/gsoultan/stormbreaker,"A compile-time ORM for Rust: typed queries, cached statement shapes, and guarded migrations. A port of storm."
+2026-12-27T13:21:06.514363Z,stormbreaker-cli,0.1.0,0,0,https://github.com/gsoultan/stormbreaker,The stormbreaker command: import a database's tables as model source
+2026-12-27T13:21:06.870031Z,svod-plugin-sdk-codegen,0.1.0,0,0,https://github.com/svod-platform/svod-plugin-sdk-codegen,Rust transport types and OpenAPI client generator for SVOD plugins.
+2026-12-27T13:21:46.682067Z,simee-emu-x86soft,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder: the code comes with the next simee release. Part of simee, iOS simulators and Android emulators from one Rust core."
+2026-12-27T13:23:02.558028Z,care-pathway-matcher,0.2.0,0,0,https://github.com/electronic-health-records/electronic-health-records,Care-pathway matcher — pairwise clinical care-pathway record matching with weighted fuzzy + deterministic strategies
+2026-12-27T13:23:45.814168Z,svod-plugin-protocol,0.2.0,0,0,https://github.com/svod-platform/svod-plugin-protocol,Versioned gRPC contract for communication between the host and integration process.
+2026-12-27T13:23:53.724667Z,gesta-sqlite,0.7.0,0,0,https://github.com/gesta-rs/gesta,SQLite object storage and projection queries for Gesta's in-memory and native hosts.
+2026-12-27T13:23:57.78264Z,svod-relational,0.1.0,0,0,https://github.com/svod-platform/svod-plugin-graphql,Bounded relational operations on JSON rows for SVOD GraphQL.
+2026-12-27T13:24:10.037798Z,gesta-native,0.7.0,0,0,https://github.com/gesta-rs/gesta,Gesta's persistent single-node object host and HTTP server.
+2026-12-27T13:24:14.68274Z,gesta-deploy-native,0.7.0,0,0,https://github.com/gesta-rs/gesta,Deploy and administer a Gesta model in a private local directory.
+2026-12-27T13:24:42.774741Z,svod-kernel,0.4.0,0,0,https://github.com/svod-platform/svod-kernel,"SVOD platform contracts, service registry and plugin lifecycle."
+2026-12-27T13:26:33.490331Z,uflosc,0.0.0,0,0,https://github.com/uflosc/uflosc,One way to run every machine and every cloud
+2026-12-27T13:27:17.384474Z,discrete-bayes-rs,0.1.1,0,0,https://github.com/SuperInstance/discrete-bayes-rs,"Discrete Bayesian inference: Bayes theorem, prior/posterior updating, conjugate priors, naive Bayes classifier"
+2026-12-27T13:29:31.537897Z,nazo-diskann-vector,0.64.0,0,0,https://github.com/nazozero/DiskANN,NazoState's fork of diskann-vector for native Vector Sets (internal dependency).
+2026-12-27T13:29:31.963133Z,nazo-linux-io,0.2.0,0,0,https://github.com/nazozero/nazo-state,"Linux I/O, memory management and scheduling helpers for NazoState."
+2026-12-27T13:29:32.698618Z,nazo-diskann-utils,0.64.0,0,0,https://github.com/nazozero/DiskANN,NazoState's fork of diskann-utils for native Vector Sets (internal dependency).
+2026-12-27T13:29:34.290809Z,nazo-diskann,0.64.0,0,0,https://github.com/nazozero/DiskANN,NazoState's fork of diskann for native Vector Sets (internal dependency).
+2026-12-27T13:29:36.060299Z,nazo-diskann-inmem,0.64.0,0,0,https://github.com/nazozero/DiskANN,NazoState's fork of diskann-inmem for native Vector Sets (internal dependency).
+2026-12-27T13:30:16.382885Z,crumbkit-clock,0.9.2,0,0,https://github.com/crumbkit/crumbkit,"Read the monotonic clock and the wall clock through one crate, with saturating elapsed times and deadlines"
+2026-12-27T13:30:22.473814Z,crumbkit-value,0.9.1,0,0,https://github.com/crumbkit/crumbkit,"Write the conversions of a text type that only a check builds, keeping the type's own error"
+2026-12-27T13:31:12.00586Z,kcan-desktop,0.1.0,0,0,https://github.com/Tknott95/KcanDesktop,"Native Linux actuator hub for SocketCAN, multi-drive simulation, motion testing and CAN trace replay"
+2026-12-27T13:31:16.389335Z,hyperlane-plugin-ssrf-guard,24.77.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation OWASP SSRF and cloud metadata protection middleware plugin for Hyperlane with 16-byte NEON/SSE2 and 8-byte SWAR URL prefiltering, anti-obfuscation IPv4/IPv6/NAT64/IPv4-mapped address…"
+2026-12-27T13:32:28.815822Z,roj-core,0.1.0,0,0,https://github.com/rojcarranza/roj,"Roj engine: every rule, one typed result per command"
+2026-12-27T13:32:31.150751Z,roj,0.1.0,0,0,https://github.com/rojcarranza/roj,"Roj: find, load and keep track of the skills AI coding agents use"
+2026-12-27T13:32:41.235872Z,nazo-state,0.2.0,0,0,https://github.com/nazozero/nazo-state,"NazoState is an embedded key-value database for Rust with typed views, atomic transactions and optional persistence."
+2026-12-27T13:33:54.034493Z,gpui-d3-graph,0.6.0,0,0,,"A force directed graph view for gpui, modelled on d3-force"
+2026-12-27T13:34:14.3586Z,narthex,0.0.0,0,0,,Placeholder Rust crate
+2026-12-27T13:34:17.316407Z,narthex-core,0.0.0,0,0,,Placeholder Rust crate
+2026-12-27T13:34:19.579532Z,narthex-macros,0.0.0,0,0,,Placeholder Rust crate
+2026-12-27T13:36:43.971438Z,notenwart,0.0.0,0,0,https://github.com/notenwart/notenwart,"Sheet music for choirs, orchestras and bands: a self-hosted library in one program"
+2026-12-27T13:37:09.534552Z,aevtop,0.1.0,0,0,,"Desktop workspace for AI chat, local models, document editing and coding agents"
+2026-12-27T13:37:51.737023Z,svod-plugin-audit,0.1.0,0,0,https://github.com/svod-platform/svod-plugin-audit,Configurable request auditing for SVOD applications.
+2026-12-27T13:37:58.356007Z,pallas-plutus,1.6.0,0,0,https://github.com/txpipe/pallas,Untyped Plutus Core evaluator for Cardano
+2026-12-27T13:38:22.468235Z,harmonic-entropy,0.1.0,0,0,https://github.com/SuperInstance/harmonic-entropy,"Harmonic-number entropy estimator for discrete distributions with infinite support (Mesner 2025), with plug-in, Miller-Madow and Chao-Shen comparators. Zero dependencies."
+2026-12-27T13:38:28.160127Z,aksir,0.1.0,0,0,https://github.com/afiatana/aksir,"AI writes one graph. Aksir builds the whole system, on budget. Rust parser/checker subset for the Aksir graph IR."
+2026-12-27T13:39:29.419704Z,satorom,0.0.0,0,0,,Participatory Accessibility and Inclusive Urban Co-Creation Map Platform.
+2026-12-27T13:39:50.397019Z,reforge-adduser-local-skeleton,0.1.0,0,0,,"Preview skeleton file installation in the Debian adduser.local example hook from saved path checks, mode and ownership settings."
+2026-12-27T13:42:28.771728Z,slicerin-kernel,0.1.0,0,0,https://github.com/printhor-labs/slicerin,"Geometry kernel for computer-aided manufacturing: exact predicates, curves, regions, solids, boolean operations, offsets and speed planning"
+2026-12-27T13:43:13.05562Z,nodix-core,0.1.0,0,0,https://github.com/moderubias/nodix,Allocation-free graph traits and lazy adjacency adapters for Nodix.
+2026-12-27T13:43:15.516637Z,nodix-algo,0.1.0,0,0,https://github.com/moderubias/nodix,Generic breadth-first traversal and graph Betti numbers for Nodix.
+2026-12-27T13:43:16.183952Z,nodix-csr,0.1.0,0,0,https://github.com/moderubias/nodix,Compact directed and undirected CSR graphs with stable edge attributes and dense ID maps.
+2026-12-27T13:43:16.986985Z,nodix-topology,0.1.0,0,0,https://github.com/moderubias/nodix,"Flag persistence through H2, extended cycle persistence, path homology and chordless motifs."
+2026-12-27T13:43:20.0394Z,nodix-kernix,0.1.0,0,0,https://github.com/moderubias/nodix,Sparse graph message passing and combinatorial Hodge operators backed by Kernix.
+2026-12-27T13:43:29.98046Z,slicerin-motion,0.1.0,0,0,https://github.com/printhor-labs/slicerin,"Process-independent representation of machine motion for printing, laser cutting and milling, with verification against the limits of a machine"
+2026-12-27T13:44:18.413649Z,slicerin-gcode,0.1.0,0,0,https://github.com/printhor-labs/slicerin,"Generation, interpretation and serial transmission of verified G-code for Marlin, Klipper, Printhor and GRBL controllers"
+2026-12-27T13:44:25.374433Z,flocksmith,0.1.0,0,0,https://tangled.org/mrcjkb.tngl.sh/tangled-tooling,Update flake.lock with Nix and open or update a Tangled pull request.
+2026-12-27T13:44:30.046258Z,simee-seqlock,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder for a planned part of simee, iOS simulators and Android emulators from one Rust core. No code yet."
+2026-12-27T13:44:31.843638Z,simee-emu-elfmath,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder for a planned part of simee, iOS simulators and Android emulators from one Rust core. No code yet."
+2026-12-27T13:44:57.404505Z,slicerin-formats,0.1.0,0,0,https://github.com/printhor-labs/slicerin,"Robust readers and writers of manufacturing file formats: STL, 3MF, PLY, XYZ, SVG, DXF and photographs"
+2026-12-27T13:45:18.976443Z,slicerin-reconstruct,0.1.0,0,0,https://github.com/printhor-labs/slicerin,"Reconstruction of closed solids from point clouds and photographs, with a report of the measurement quality"
+2026-12-27T13:45:42.95631Z,docx4-collab,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Operational transformation, collaborative presence, and branching undo-tree engine"
+2026-12-27T13:46:09.873212Z,moatvm-web,0.2.0,0,0,https://github.com/moatvm/moat,Moat sessions in a browser on the same machine: the optional program behind `moat web`
+2026-12-27T13:46:53.873181Z,spezado-api,0.0.0,0,0,https://github.com/spezado/spezado,The open API of spezado: HTTP and JSON for the web app and the apps
+2026-12-27T13:46:58.552838Z,ombrac-quic,0.9.0,0,0,https://github.com/ombrac/ombrac,"QUIC for the ombrac tunnel, derived from quinn and quinn-proto"
+2026-12-27T13:47:04.110678Z,rustvim-engine,0.1.0,0,0,https://github.com/axsaucedo/rustvim,"Neovim's editing as a library without dependencies. Keys go in; text, cursor and mode come out."
+2026-12-27T13:47:06.616685Z,rustvim,0.1.0,0,0,https://github.com/axsaucedo/rustvim,"A micro version of Neovim's editing in the terminal. It opens, draws and saves one file."
+2026-12-27T13:47:40.217136Z,ojak_http,1.0.0,0,0,https://github.com/brody-0125/ojak,"Common code used with generated REST clients. Handles timeouts, retries and extension headers."
+2026-12-27T13:48:06.691639Z,ojak_kafka,1.0.0,0,0,https://github.com/brody-0125/ojak,"Common code used with generated code. Handles only Kafka connections, retries and tracing."
+2026-12-27T13:49:28.346228Z,invariant-flow,0.1.1,0,0,https://github.com/SuperInstance/invariant-flow,"Constraint-native continuous-time dynamics: budget-conserving vector fields (tangent projection, skew generators, simplex flow), invariant-preserving integrators (Cayley/midpoint, implicit midpoint,…"
+2026-12-27T13:50:19.512931Z,mailo-sasl,0.1.2,0,0,https://github.com/gsoultan/mailo,"SASL for mail, both ends: PLAIN, LOGIN, XOAUTH2 and OAUTHBEARER messages, the OAuth error reply, and a TLS-only guard. no_std, no allocation beyond the caller's buffer."
+2026-12-27T13:51:45.777166Z,simee-emu-libset,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder for a planned part of simee, iOS simulators and Android emulators from one Rust core. No code yet."
+2026-12-27T13:51:46.478744Z,nodix,0.1.1,0,0,https://github.com/moderubias/nodix,"Modular graph algorithms, sparse storage, persistent homology and topological signal processing."
+2026-12-27T13:54:14.888618Z,native-ui,0.1.0,0,0,https://github.com/deploydash/native-ui,"Native UI primitives for Rust apps targeting WinUI, GTK and SwiftUI"
+2026-12-27T13:54:19.634319Z,native-ui-gtk,0.1.0,0,0,https://github.com/deploydash/native-ui,GTK4 and libadwaita renderer for the native-ui Rust primitives
+2026-12-27T13:54:23.572392Z,native-ui-winui,0.1.0,0,0,https://github.com/deploydash/native-ui,WinUI 3 renderer for the native-ui Rust primitives
+2026-12-27T13:54:26.858327Z,native-ui-macos,0.1.0,0,0,https://github.com/deploydash/native-ui,Rust snapshot bridge for native-ui's SwiftUI renderer
+2026-12-27T13:57:03.759169Z,spezado-core,0.0.0,0,0,https://github.com/spezado/spezado,"The core of spezado: books built from librotenado events, commands and queries – pure, without I/O"
+2026-12-27T14:00:33.110086Z,constraint-diffusion,0.1.1,0,0,https://github.com/SuperInstance/constraint-diffusion,"Constraint-native diffusion sampling: exact projection onto the floored budget simplex, tangent-space noise, armed deadband stopping, and refusal-by-construction for infeasible frames"
+2026-12-27T14:01:53.947283Z,simee-api-record,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder for a planned part of simee, iOS simulators and Android emulators from one Rust core. No code yet."
+2026-12-27T14:03:05.454629Z,clack,0.1.0,0,0,https://tangled.org/cyzmix.tngl.sh/clack,Fast Mechvibes alternative for linux
+2026-12-27T14:04:16.606654Z,hyperlane-plugin-x-robots-tag,24.77.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path enterprise X-Robots-Tag HTTP response header middleware for Hyperlane supporting structured search engine and AI crawler directives, bot-targeted multi-header rules, segment-…"
+2026-12-27T14:06:00.017118Z,svod-plugin-notifications,0.4.0,0,0,https://github.com/svod-platform/svod-plugin-notifications,Personal notifications and optional delivery channels for SVOD.
+2026-12-27T14:06:00.097641Z,padjust,0.1.0,0,0,https://github.com/Yunuuuu/padjust,Multiple-testing p-value adjustment in Rust
+2026-12-27T14:07:14.23151Z,spezado-law,0.0.0,0,0,https://github.com/spezado/spezado,"The law modules of spezado and their interface: facts in, what follows from them out – German law so far"
+2026-12-27T14:08:16.489089Z,corin-exec,1.8.0,0,0,https://github.com/yun1091724578/corin,"Dependency-free managed process launch, OS isolation and bounded reaping for Corin"
+2026-12-27T14:08:24.419303Z,glasspack,0.1.0,0,0,https://github.com/leo2006-206/glasspack,"Packs folders of logs, CSV, JSON and text into small archives that can still be read, searched and queried"
+2026-12-27T14:11:05.676804Z,simee-scene,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder for a planned part of simee, iOS simulators and Android emulators from one Rust core. No code yet."
+2026-12-27T14:11:38.518539Z,sensor-geometry,0.1.1,0,0,https://github.com/SuperInstance/sensor-geometry,"Exact rational orientation, snap sampling, deadband filtering and lattice quantization for sensor drivers"
+2026-12-27T14:12:52.877354Z,croft-software-core,0.2.314,0,0,https://github.com/vitali87/croft,"Core foundational primitives, process runner, git, session host, and collaboration layer for croft-software"
+2026-12-27T14:12:54.106831Z,croft-software-ts-pack,0.2.314,0,0,https://github.com/vitali87/croft,Compressed tree-sitter grammar tables and cold-pager bridge for croft-software
+2026-12-27T14:12:57.893307Z,croft-software-lang,0.2.314,0,0,https://github.com/vitali87/croft,"LSP, DAP, SARIF, tree-sitter highlighting, Markdown, search, themes, preferences, and CodeQL engines for croft-software"
+2026-12-27T14:13:01.998378Z,croft-software-formats,0.2.314,0,0,https://github.com/vitali87/croft,"Document, spreadsheet, archive, media, SVG, inline-image, and utility format engines for croft-software"
+2026-12-27T14:13:06.288727Z,croft-software-widgets,0.2.314,0,0,https://github.com/vitali87/croft,"Interactive ratatui UI widgets, test runner views, notebook controller, and terminal pane host for croft-software"
+2026-12-27T14:16:16.097507Z,trochee,0.1.0-alpha.1,0,0,https://github.com/DimitriiTrater/trochee,A keyboard-driven Matrix client for the terminal with one-to-one audio calls
+2026-12-27T14:17:25.186065Z,spezado-receipts,0.0.0,0,0,https://github.com/spezado/spezado,"The archive of receipts of spezado, on aktujo: photos and PDFs read, searched, and locked while they must be kept"
