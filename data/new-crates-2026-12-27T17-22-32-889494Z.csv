@@ -1,0 +1,64 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T16:24:04.710378Z,scafra-data,2.0.0,0,0,https://github.com/Scafra/Scafra,"Repositories, transactions and migrations for Scafra on PostgreSQL, MySQL and SQLite"
+2026-12-27T16:25:19.310261Z,netlens,0.13.0,0,0,https://github.com/Teycir/netlens,"Agent-friendly Linux network TUI: understandable, read-only-queryable network activity"
+2026-12-27T16:25:24.957287Z,rsswind-media,0.1.0,0,0,https://github.com/AriajSarkar/rsswind,Optional SVG and raster image decoding for rsswind
+2026-12-27T16:26:07.365661Z,deadband-primitive,0.1.2,0,0,https://github.com/SuperInstance/deadband-primitive,Deadband/hysteresis filter as a provable primitive: a no-chatter bound on event count from total variation
+2026-12-27T16:27:29.164949Z,stury-derive,0.6.0,0,0,https://github.com/filip-41/stury,Zero-dependency SturyDecode / SturyEncode derive macros for stury
+2026-12-27T16:28:49.753902Z,stury,0.6.0,0,0,https://github.com/filip-41/stury,"Multi-format data engine, library, and CLI"
+2026-12-27T16:29:42.165048Z,uflosc-protocol,0.0.0,0,0,https://github.com/uflosc/uflosc,"What the management layer of uflosc and its agents say to each other, signed on both sides"
+2026-12-27T16:34:03.811826Z,scafra-jobs,2.0.0,0,0,https://github.com/Scafra/Scafra,Scheduled jobs for Scafra applications
+2026-12-27T16:37:13.47635Z,escrow-budget,0.1.0,0,0,https://github.com/SuperInstance/escrow-budget,"Fault-tolerant budget conservation for distributed multi-agent delegation: exclusive quantized escrow credits, pre-dispatch reservation, quarantine of uncertain effects, and six machine-checked invar…"
+2026-12-27T16:37:58.185161Z,svod-plugin-catalog,0.5.0,0,0,https://github.com/svod-platform/svod-plugin-catalog,"Versioned object catalog, moderation and access controls."
+2026-12-27T16:39:51.974544Z,uflosc-service,0.0.0,0,0,https://github.com/uflosc/uflosc,"The workspace of uflosc: every command and query, the one layer the interfaces use"
+2026-12-27T16:41:11.536767Z,glassbox-sdk,0.2.0,0,0,,"Rust SDK for GlassBox: microVM sandboxes for AI agents, with activity recording and live egress control"
+2026-12-27T16:44:03.677388Z,scafra-session,2.0.0,0,0,https://github.com/Scafra/Scafra,"Logins that a browser keeps, for Scafra applications"
+2026-12-27T16:44:16.311911Z,hyperlane-plugin-graceful-drain,24.89.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Zero-allocation hot-path enterprise graceful drain middleware for Hyperlane featuring a lock-free atomic drain lifecycle state machine (Serving/SoftDraining/HardDraining/Drained) with monotonic epoch…
+2026-12-27T16:44:45.256412Z,tadash,0.2.0,0,0,https://github.com/saromanov/tadash,A feed of short terminal demos: see what a tool does before you see its name
+2026-12-27T16:45:11.044698Z,x-tangent-lab-clic-syntax,0.1.0,0,0,https://github.com/x-tangent-lab/clic,Internal shared kebab-case and remap-pattern syntax helpers for x-tangent-lab-clic.
+2026-12-27T16:45:12.6842Z,x-tangent-lab-clic-derive,0.1.0,0,0,https://github.com/x-tangent-lab/clic,Zero-dependency derive macro for x-tangent-lab-clic.
+2026-12-27T16:45:14.715086Z,x-tangent-lab-clic,0.1.0,0,0,https://github.com/x-tangent-lab/clic,"Unified CLI, environment variable, multi-format config file, and interactive prompt library driven by a single typed Rust structure."
+2026-12-27T16:45:16.741186Z,x-tangent-lab-clic-ffi,0.1.0,0,0,https://github.com/x-tangent-lab/clic,"C-ABI bridge exposing x-tangent-lab-clic's runtime CLI, config, env, and prompt engine to non-Rust bindings."
+2026-12-27T16:46:46.174088Z,device-cli,0.1.0,0,0,https://github.com/lusor-ai/phone-cli,"Unified zero-LLM-key CLI for controlling iPhones, iPads, Android devices, Apple TV, Apple Watch, Android TV, and Wear OS locally or on Lusor Cloud."
+2026-12-27T16:46:49.863952Z,tvos-cli,0.1.0,0,0,https://github.com/lusor-ai/phone-cli,"Zero-LLM-key CLI for controlling Apple TV (tvOS) devices, simulators, and local virtual Apple TV guests via phone-cli."
+2026-12-27T16:46:53.902133Z,watchos-cli,0.1.0,0,0,https://github.com/lusor-ai/phone-cli,"Zero-LLM-key CLI for controlling Apple Watch (watchOS) devices, simulators, and local virtual watchOS guests via phone-cli."
+2026-12-27T16:46:58.826901Z,wear-cli,0.1.0,0,0,https://github.com/lusor-ai/phone-cli,Zero-LLM-key CLI for controlling Wear OS watches and emulators over ADB or Wi-Fi via phone-cli.
+2026-12-27T16:47:08.186643Z,tabulate-exact,0.1.0,0,0,https://github.com/Ru0k3/tabulate-exact,"Table formatting matching Python tabulate's 37 formats (fancy_grid, orgtbl, presto, mediawiki, latex, pipe, ...) with floatfmt/intfmt/numalign semantics; see README for documented deviations"
+2026-12-27T16:48:19.895892Z,splat-lattice,0.2.1,0,0,https://github.com/SuperInstance/splat-lattice,"Eisenstein A2 lattice quantization, conservation-budget pruning, origin-relative codec, snap trigger and error-weighted event scheduling for Gaussian splatting"
+2026-12-27T16:49:22.013756Z,svod-plugin-files-s3,0.4.0,0,0,https://github.com/svod-platform/svod-plugin-files-s3,S3-compatible object storage for SVOD.
+2026-12-27T16:50:02.870239Z,uflosc-store,0.0.0,0,0,https://github.com/uflosc/uflosc,"The journal of uflosc: every change as a signed event of kernoid, in one file"
+2026-12-27T16:54:04.96Z,scafra-security-oidc,2.0.0,0,0,https://github.com/Scafra/Scafra,Login with OpenID Connect for Scafra applications
+2026-12-27T16:54:05.518093Z,openmdp,0.0.1,0,0,,"OpenMDP: the Mutual Datagram Protocol. Sealed datagrams between two endpoints that share a secret, with no servers."
+2026-12-27T16:59:21.61519Z,rawinput,0.0.0,0,0,,"Reserved for rawinput, a safe Rust library for reading Windows raw input on an existing window."
+2026-12-27T17:00:13.609957Z,uflosc-tui,0.0.0,0,0,https://github.com/uflosc/uflosc,The terminal interface of uflosc
+2026-12-27T17:00:26.332683Z,operator-valued-free,0.1.0,0,0,https://github.com/SuperInstance/operator-valued-free,"Operator-valued free probability: matrix-valued Cauchy transforms and subordination for free additive convolution, Monte-Carlo validated"
+2026-12-27T17:00:42.205378Z,svod-plugin-jobs-pg,0.3.0,0,0,https://github.com/svod-platform/svod-plugin-jobs-pg,Postgres job queue: JobQueue port implementation.
+2026-12-27T17:01:46.93561Z,tk-ratelimit,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Per-call-site log rate limiting with Linux's printk_ratelimited semantics
+2026-12-27T17:02:33.660673Z,tk-linux-fd,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Bounded Linux FD/OFD and cancellable readiness state for no_std kernels
+2026-12-27T17:02:36.62251Z,tk-linux-sched,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Pure Linux scheduler attribute validation policy
+2026-12-27T17:02:38.866368Z,tk-linux-futex,0.2.0,0,0,https://github.com/chenty2333/TheKernel,"Linux futex and futex2 ABI, word transitions and waiter ownership"
+2026-12-27T17:02:46.379625Z,tk-axfs-ng-vfs,0.2.0,0,0,https://github.com/chenty2333/TheKernel,"Virtual filesystem nodes, mount trees and I/O contracts for no_std kernels"
+2026-12-27T17:03:41.22171Z,smriti-core,1.0.1,0,0,https://github.com/fahara02/symlab-smriti,"An archive engine as a pure state machine: commands in, numbered events and wishes out."
+2026-12-27T17:03:47.476016Z,smriti-store,1.0.1,0,0,https://github.com/fahara02/symlab-smriti,"Places where copies live: one small create-only interface (put_new, get, head, list, hold, remove, clone, probe), a folder place, and a contract suite every place must pass."
+2026-12-27T17:03:52.808178Z,smriti-layout,1.0.1,0,0,https://github.com/fahara02/symlab-smriti,"Where objects, manifests and declarations lie on a place: the native layout (OCFL storage extension 0004, sha256, 3x3) and an adopted layout that reads an existing tree and its own manifests in place."
+2026-12-27T17:04:01.553441Z,smriti-engine,1.0.1,0,0,https://github.com/fahara02/symlab-smriti,"Runs smriti-core against real places: carries out its wishes with folder places and the native layout, keeps the index, and rebuilds the index from the places' files."
+2026-12-27T17:04:03.643289Z,scafra-views,2.0.0,0,0,https://github.com/Scafra/Scafra,"HTML pages and forms for Scafra applications, with templates that the compiler checks"
+2026-12-27T17:04:11.449928Z,smriti-sync,1.0.1,0,0,https://github.com/fahara02/symlab-smriti,"Compare two engines' (object id, state) pairs by rateless IBLT, streamed until the difference decodes, and move the missing objects resumably, verified piece by piece with BLAKE3 and whole by SHA-256…"
+2026-12-27T17:07:05.352788Z,un-link,1.0.1,0,0,https://github.com/usagi/un-link,Brokerless pub/sub and request/reply for Tokio over local IPC or QUIC with optional mDNS discovery
+2026-12-27T17:10:24.480783Z,notenwart-api,0.0.0,0,0,https://github.com/notenwart/notenwart,The HTTP API of notenwart and its OpenAPI description
+2026-12-27T17:12:11.120101Z,tk-linux-process,0.2.0,0,0,https://github.com/chenty2333/TheKernel,"Explicit-domain, bounded process lifecycle state for no_std Linux ABI kernels"
+2026-12-27T17:12:24.172211Z,reqsign-sleep-tokio,0.0.0,0,0,https://github.com/apache/reqsign,Namespace reservation for a crate planned by Apache Reqsign.
+2026-12-27T17:12:27.300895Z,reqsign-crypto-aws-lc-rs,0.0.0,0,0,https://github.com/apache/reqsign,Namespace reservation for a crate planned by Apache Reqsign.
+2026-12-27T17:12:35.818157Z,sinkhorn-certified,0.1.0,0,0,https://github.com/SuperInstance/sinkhorn-certified,"Sinkhorn optimal transport with certificates: marginal error, duality-gap cost bounds, exact 1-D OT, honest cannot-certify state"
+2026-12-27T17:12:36.347795Z,fennio-core,0.1.0,0,0,https://github.com/prvnbist/fennio,"Shared behaviour behind fennio, file tools for AI agents"
+2026-12-27T17:12:39.891174Z,fennio-mcp,0.1.0,0,0,https://github.com/prvnbist/fennio,"MCP server for fennio, file tools for AI agents"
+2026-12-27T17:12:43.70366Z,fennio,0.1.0,0,0,https://github.com/prvnbist/fennio,"File tools for AI agents: search, safe edits, undo, checkpoints and time-limited commands for macOS"
+2026-12-27T17:13:17.84783Z,triage-term,0.4.0,0,0,https://github.com/hyeons-lab/triage,"Server-side terminal cell packer, mode tracker, and viewport differ for Triage."
+2026-12-27T17:14:04.073795Z,scafra-mail,2.0.0,0,0,https://github.com/Scafra/Scafra,"Mail for Scafra applications, kept and shown while they are developed"
+2026-12-27T17:14:16.243638Z,hyperlane-plugin-link-canonical,24.89.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Enterprise RFC 6596 canonical Link response header middleware plugin for Hyperlane with SIMD/SWAR URL safety sanitization, tracking-parameter stripping, segment-bounded path rules, 256-bit prefix pre…"
+2026-12-27T17:15:17.074427Z,smriti-control,1.0.1,0,0,https://github.com/fahara02/symlab-smriti,"Process control and place telemetry for Smriti: jobs with progress and an ETA, pause, resume and cancel, priority classes with stated wait bounds, a bandwidth cap, time windows, a health gate, a cont…"
+2026-12-27T17:17:46.655006Z,mysofars-core,0.1.0,0,0,,"Pure-Rust core SOFA/HDF5 parser, k-d tree lookup, and HRTF interpolator"
+2026-12-27T17:17:59.54656Z,mysofars,0.1.0,0,0,,Pure-Rust drop-in libmysofa spatial HRTF/SOFA facade
+2026-12-27T17:19:03.382562Z,svod-plugin-eventbus,0.4.0,0,0,https://github.com/svod-platform/svod-plugin-eventbus,Local and distributed event delivery for SVOD applications.
+2026-12-27T17:20:33.868664Z,notenwart-core,0.0.0,0,0,https://github.com/notenwart/notenwart,"The rules of notenwart without I/O: roles, instruments, importing people, pages of PDFs"
+2026-12-27T17:22:10.036193Z,tk-linux-mm,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Bounded generation-safe Linux MM policy contracts for no_std kernels
+2026-12-27T17:22:31.023253Z,rondine-macros,0.0.1,0,0,https://github.com/aaaristo/rondine,Derive and attribute macros for rondine
