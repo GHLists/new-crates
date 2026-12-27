@@ -1,0 +1,114 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T17:23:08.991443Z,rondine,0.0.1,0,0,https://github.com/aaaristo/rondine,"Portable, provider-agnostic API for functions, documents, blobs, queues and cron"
+2026-12-27T17:23:15.43874Z,rondine-fetch,0.0.1,0,0,https://github.com/aaaristo/rondine,Native outbound HTTP for rondine adapters (ctx.fetch outside Workers)
+2026-12-27T17:23:20.546447Z,rondine-conformance,0.0.1,0,0,https://github.com/aaaristo/rondine,Behavior every rondine adapter must show; a feature joins the core only when all adapters pass
+2026-12-27T17:23:24.527263Z,rondine-deploy,0.0.1,0,0,https://github.com/aaaristo/rondine,"Topology in Rust for rondine apps: targets, bindings to existing infrastructure, replication links"
+2026-12-27T17:23:44.824193Z,lll-certified,0.1.0,0,0,https://github.com/SuperInstance/lll-certified,"LLL lattice reduction with checkable certificates: unimodular transform, size-reduction and Lovasz receipts, Hermite factor"
+2026-12-27T17:24:03.409085Z,scafra-cache,2.0.0,0,0,https://github.com/Scafra/Scafra,"Remembers the results of functions, in the process or in Redis"
+2026-12-27T17:24:43.936626Z,flotsync_utils,0.0.1,0,0,https://github.com/Bathtor/flotsync,Shared utilities and test support for FlotSync
+2026-12-27T17:24:48.96009Z,flotsync_core,0.0.1,0,0,https://github.com/Bathtor/flotsync,"Identifiers, version vectors and ordering primitives for FlotSync"
+2026-12-27T17:24:53.768007Z,flotsync_data_types,0.0.1,0,0,https://github.com/Bathtor/flotsync,Replicated data structures and schema-aware mutations for FlotSync
+2026-12-27T17:24:59.066646Z,flotsync_io,0.0.1,0,0,https://github.com/Bathtor/flotsync,Network I/O and Kompact socket integration for FlotSync
+2026-12-27T17:25:07.6598Z,flotsync_messages,0.0.1,0,0,https://github.com/Bathtor/flotsync,Protobuf bindings and wire format conversions for FlotSync
+2026-12-27T17:26:29.766685Z,smriti-api,1.0.1,0,0,https://github.com/fahara02/symlab-smriti,"The control API of the Smriti daemon: HTTP/1.1 and JSON on a unix socket or loopback TCP, with a bearer token, idempotent commands, jobs and a resumable event stream."
+2026-12-27T17:26:39.842281Z,hashavatar-core,2.0.0,0,0,https://github.com/valkyoth/hashavatar,Bounded canonical fixed-point rendering core for Hashavatar
+2026-12-27T17:26:40.873849Z,reforge-adequate-packages,0.1.0,0,0,,Deduplicate Debian package arguments and prefer architecture-qualified names in the order used by adequate.
+2026-12-27T17:30:05.774832Z,egregora,0.1.0,0,0,https://github.com/vonmusl/egregora,"An overlay for groups of members over any network layer: links, views of neighbours, a simulated network"
+2026-12-27T17:30:22.398583Z,offhost,0.1.0,0,0,https://github.com/nixnado/offhost,"Type-check Rust for other platforms from one computer, without a C toolchain for them"
+2026-12-27T17:30:44.679Z,notenwart-service,0.0.0,0,0,https://github.com/notenwart/notenwart,"What notenwart does for whoever asks: setting up a library, its people, works, instruments and ensembles"
+2026-12-27T17:31:56.440311Z,ostat-core,0.3.2,0,0,https://github.com/hcilabsdev/ostatmenus,"Multi-OS (macOS, Linux/GNOME, Windows 11, Apple, Android) free open-source pure-Rust Liquid Glass system monitor"
+2026-12-27T17:32:10.593678Z,tk-linux-signal,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Bounded signal queues and explicit-usercopy frames for no_std Linux ABI kernels
+2026-12-27T17:32:14.056554Z,ostat-history,0.3.2,0,0,https://github.com/hcilabsdev/ostatmenus,"Multi-OS (macOS, Linux/GNOME, Windows 11, Apple, Android) free open-source pure-Rust Liquid Glass system monitor"
+2026-12-27T17:32:19.91288Z,rumi-core,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Unit types, tolerances and the error type of the rumi crates. Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T17:32:24.032102Z,rumi-nurbs,0.1.0,0,0,https://github.com/ELEOptics/rumi,NURBS curves and surfaces: B-spline and rational evaluation. Part of rumi: start with rumi-fea or rumi-cli
+2026-12-27T17:32:26.958906Z,rumi-predicates,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Exact geometric predicates: orientation, in-circle and in-sphere. Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T17:32:29.911042Z,rumi-brep,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Solids as faces, edges and trimming curves, with tolerances and queries (a port of openNURBS' ON_Brep). Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T17:32:31.727294Z,ostat-app,0.3.2,0,0,https://github.com/hcilabsdev/ostatmenus,"Multi-OS (macOS, Linux/GNOME, Windows 11, Apple, Android) free open-source pure-Rust Liquid Glass system monitor"
+2026-12-27T17:32:33.856312Z,rumi-jobs,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Run directories named by a hash of their inputs, with a record of what made them. Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T17:33:47.789498Z,rondine-local,0.0.1,0,0,https://github.com/aaaristo/rondine,"Zero-dependency local runtime for rondine apps: one process, SQLite and the filesystem"
+2026-12-27T17:34:04.520179Z,scafra-channels,2.0.0,0,0,https://github.com/Scafra/Scafra,"Live messages to the right users of Scafra applications, over web sockets and server-sent events"
+2026-12-27T17:34:50.340153Z,rational-rotations,0.1.0,0,0,https://github.com/SuperInstance/rational-rotations,"Exact rational rotations SO(2,Q) and SO(3,Q): drift-free composition, holonomy certificates, zero dependencies"
+2026-12-27T17:35:54.005742Z,flotsync_udpour,0.0.1,0,0,https://github.com/Bathtor/flotsync,Multipart UDP datagrams for FlotSync
+2026-12-27T17:36:39.436583Z,rnx-core,0.1.1,0,0,https://github.com/IsmaCortGtz/react-native-extended,"Streaming ZIP validator, SHA-256/Ed25519 verifier, SemVer checker, and isolated wasmi runtime for react-native-extended."
+2026-12-27T17:37:14.978475Z,rnx-ffi,0.1.1,0,0,https://github.com/IsmaCortGtz/react-native-extended,Safe C FFI layer exposing rnx-core to React Native New Architecture (iOS and Android).
+2026-12-27T17:37:22.898102Z,taku,0.0.1,0,0,,Taku by Primitive Systems. Create a native Rust desktop app with GPUI.
+2026-12-27T17:37:24.954223Z,tagmata,0.0.0,0,0,https://github.com/ThinkersJournal/tagmata,Reserved name: common building blocks for the Ant suite (no code yet).
+2026-12-27T17:37:29.822823Z,rnx-wasm,0.1.1,0,0,https://github.com/IsmaCortGtz/react-native-extended,WebAssembly bindings exposing rnx-core ZIP/manifest validation and resumable wasmi fallback for react-native-web.
+2026-12-27T17:37:37.224777Z,smriti-views,1.0.1,0,0,https://github.com/fahara02/symlab-smriti,"People's views of an archive: folder trees of reflink clones of the current objects, rebuilt atomically, guarded by a lock on the shared folder judged by the share's own clock."
+2026-12-27T17:37:45.576828Z,hashavatar-formats,2.0.0,0,0,https://github.com/valkyoth/hashavatar,Feature-gated established image format encoders for Hashavatar
+2026-12-27T17:38:11.464987Z,tauri-plugin-ezsync,0.1.1,0,0,https://github.com/Ez-Kits/sync,Native SQLite storage for EzSync in Tauri apps
+2026-12-27T17:38:23.19902Z,fete-holidays,0.3.0,0,0,https://github.com/dkushner/fete,Public holiday calendars for the fete crate
+2026-12-27T17:38:33.527436Z,tauri-plugin-xvelte,0.1.0,0,0,https://github.com/XurxoMF/tauri-plugin-xvelte,Native commands for Tauri applications
+2026-12-27T17:38:41.932281Z,iced_phosphor,0.2.0,0,0,https://github.com/alien5516788/iced_phosphor,Phosphor Icons for the Iced GUI library
+2026-12-27T17:39:19.365248Z,empedokles,0.1.0,0,0,https://github.com/thomaspmurphy/empedokles,An MCP server for Ableton Live
+2026-12-27T17:40:15.844176Z,rsusb-core,0.1.0,0,0,https://github.com/vv1raq/rsusb,Cross-platform async user-space USB stack with typestate API
+2026-12-27T17:40:16.112491Z,hyperlane-plugin-mime-sniff-guard,24.89.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation MIME-sniffing and polyglot upload defense middleware plugin for Hyperlane featuring automatic X-Content-Type-Options: nosniff stamping, O(1) magic-byte and 16-byte NEON/SSE2/SWAR poly…"
+2026-12-27T17:40:55.561374Z,notenwart-store,0.0.0,0,0,https://github.com/notenwart/notenwart,The tables of notenwart in PostgreSQL and every query on them
+2026-12-27T17:41:09.314804Z,rsusb-drivers,0.1.0,0,0,https://github.com/vv1raq/rsusb,"Ready-made async USB device drivers (CH34x, FTDI, ST-Link, Saleae Logic) built on rsusb-core"
+2026-12-27T17:41:12.751598Z,rustpackx-openapi-derive,0.1.0,0,0,https://github.com/rustpackx/rustpackx-openapi,The derive macro of rustpackx-openapi
+2026-12-27T17:41:15.58712Z,rustpackx-openapi,0.1.0,0,0,https://github.com/rustpackx/rustpackx-openapi,OpenAPI 3.1 documentation from endpoint definitions that live next to your handlers
+2026-12-27T17:41:23.234565Z,rsusb-cli,0.1.0,0,0,https://github.com/vv1raq/rsusb,"Cross-platform lsusb/usbmon-style CLI, control decoder, and TUI for rsusb"
+2026-12-27T17:41:42.995395Z,efm32-s1-pac,0.2.0,0,0,https://github.com/BogdanOlar/efm32-s1-pac,"Peripheral access API for the Silicon Labs EFM32 Gecko Series 1 microcontrollers (EFM32PG1B, EFM32GG11)"
+2026-12-27T17:42:11.915434Z,tk-linux-ipc,0.2.0,0,0,https://github.com/chenty2333/TheKernel,System V IPC and POSIX message queue state
+2026-12-27T17:42:45.92702Z,rumi-mesh,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Volume and surface mesh types, a Gmsh MSH 4.1 reader, and VTK and JSON writers. Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T17:43:01.521587Z,rustpackx-migration,0.1.0,0,0,https://github.com/rustpackx/rustpackx-migration,"Database migrations written in Rust, for PostgreSQL, MySQL and SQLite with SQLx"
+2026-12-27T17:43:25.245126Z,otttter-components,0.1.0,0,0,https://github.com/iplustsolution/otttter-components,"Beautiful, responsive, working UI components for otttter apps: buttons, forms, dialogs, tables, tabs, toasts, charts and 138 more. One short macro each, every setting optional, your classes always wi…"
+2026-12-27T17:43:56.72652Z,reforge-adequate-alternatives,0.1.0,0,0,,Check Debian package files against registered window manager and terminal alternatives using saved path lists.
+2026-12-27T17:44:03.931465Z,scafra-redis,2.0.0,0,0,https://github.com/Scafra/Scafra,Redis and Valkey for Scafra applications
+2026-12-27T17:44:15.002035Z,rondine-aws,0.0.1,0,0,https://github.com/aaaristo/rondine,"AWS adapter for rondine: Lambda, DynamoDB (with streams), S3, SQS, EventBridge Scheduler"
+2026-12-27T17:45:55.90157Z,root-lattices,0.1.0,0,0,https://github.com/SuperInstance/root-lattices,"Exact root lattices A_n, D_n, E8: nearest-point quantization with CVP certificates and covering-radius bounds"
+2026-12-27T17:46:19.455591Z,best-tempmail,1.0.0,0,0,https://github.com/mbilalawan926-sys/best-tempmail-rust,"Disposable email inboxes for automated tests: wait for the signup email, get the code or the link."
+2026-12-27T17:47:09.664743Z,fiscalbr-xsd,0.1.0,0,0,https://github.com/gladson/fiscal-rs,"Fast, opt-in XSD schema validation for Brazilian fiscal documents (NF-e, MDF-e, …). Compile-once per thread, validate in sub-millisecond."
+2026-12-27T17:47:15.87577Z,fiscalbr-core,0.7.3,0,0,https://github.com/gladson/fiscal-rs,"Core types, tax calculations, and XML builder for Brazilian fiscal documents"
+2026-12-27T17:47:21.593975Z,fiscalbr-crypto,0.5.0,0,0,https://github.com/gladson/fiscal-rs,Certificate handling and XML signing for Brazilian fiscal documents
+2026-12-27T17:47:27.513162Z,fiscalbr-sefaz,0.7.1,0,0,https://github.com/gladson/fiscal-rs,"SEFAZ URLs, request builders, response parsers, and async client for Brazilian fiscal documents"
+2026-12-27T17:47:33.692296Z,fiscalbr-cte,0.1.2,0,0,https://github.com/gladson/fiscal-rs,"Types and XML builder for CT-e (57), CT-e OS (67), GTV-e (64) and BP-e (63) — Brazilian transport fiscal documents"
+2026-12-27T17:48:51.020888Z,hashavatar-heapless,2.0.0,0,0,https://github.com/valkyoth/hashavatar,"Caller-owned, allocator-free storage for canonical Hashavatar rendering"
+2026-12-27T17:48:54.884089Z,smriti-cli,1.0.1,0,0,https://github.com/fahara02/symlab-smriti,"The smriti program: adopt a tree, add files, check copies, show records, approve removals, rebuild the index, and run as the daemon, from one TOML file naming the home and the places."
+2026-12-27T17:49:08.737764Z,fiscalbr-mdfe,0.1.1,0,0,https://github.com/gladson/fiscal-rs,"Types and XML builder for the Brazilian MDF-e (Manifesto Eletrônico de Documentos Fiscais, model 58)"
+2026-12-27T17:51:07.184702Z,notenwart-web,0.0.0,0,0,https://github.com/notenwart/notenwart,"The web app of notenwart, built in: served with a policy that loads nothing from elsewhere"
+2026-12-27T17:51:15.842241Z,svod-plugin-scheduler,0.1.0,0,0,https://github.com/svod-platform/svod-plugin-scheduler,Periodic task scheduling for the SVOD PostgreSQL job queue.
+2026-12-27T17:52:08.230152Z,tk-linux-vfs,0.2.0,0,0,https://github.com/chenty2333/TheKernel,"Explicit-context Linux path, DAC, setattr, and transactional VFS policy for no_std kernels"
+2026-12-27T17:52:54.442942Z,cadmpeg-codec-catiav4,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Read CATIA V4 model files.
+2026-12-27T17:52:54.740424Z,cadmpeg-codec-dwg,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Read AutoCAD DWG drawing files.
+2026-12-27T17:52:55.024948Z,cadmpeg-codec-dxf,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Read AutoCAD DXF drawing files.
+2026-12-27T17:52:55.25588Z,cadmpeg-codec-pln,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Read Graphisoft ArchiCAD PLN and PLA project files.
+2026-12-27T17:52:55.462001Z,cadmpeg-codec-wire,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Read Autodesk Alias .wire model files.
+2026-12-27T17:52:57.714868Z,rumi-validate,0.1.0,0,0,https://github.com/ELEOptics/rumi,Checks solids and meshes for broken topology and bad elements. Part of rumi: start with rumi-fea or rumi-cli
+2026-12-27T17:54:03.905535Z,scafra-client,2.0.0,0,0,https://github.com/Scafra/Scafra,"Clients for other HTTP services, written as a trait"
+2026-12-27T17:54:53.046542Z,rfssh,0.1.0,0,0,https://github.com/HuChengSheng/rfssh,"Async SSH-2 client and server for Rust and Tokio with SFTP, port forwarding and jump hosts"
+2026-12-27T17:55:07.217017Z,reforge-adequate-apt-hook,0.1.0,0,0,,Inspect a captured Debian APT hook stream for adequate enablement and return the unread package section.
+2026-12-27T17:57:01.94816Z,noether-integrators,0.1.0,0,0,https://github.com/SuperInstance/noether-integrators,"Symplectic integrators with a Noether invariant ledger: exact quadratic-invariant preservation, measured energy drift certificates"
+2026-12-27T17:57:48.621412Z,rondine-azure,0.0.1,0,0,https://github.com/aaaristo/rondine,"Azure adapter for rondine: Functions (custom handler), Cosmos DB, Blob Storage, Storage Queues, Key Vault"
+2026-12-27T17:59:08.975481Z,fiscalbr-nfse,0.1.2,0,0,https://github.com/gladson/fiscal-rs,"NFS-e Nacional (DPS 1.01, SEFIN) — tipos e builder para a Declaração de Prestação de Serviço"
+2026-12-27T17:59:56.754692Z,hashavatar-schema,2.0.0,0,0,https://github.com/valkyoth/hashavatar,Bounded versioned rendering requests for Hashavatar
+2026-12-27T18:01:17.533744Z,hyperlane-plugin-response-digest,24.89.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path RFC 9530 HTTP response integrity middleware plugin (Repr-Digest, Content-Digest, Want-Repr-Digest, Want-Content-Digest) for Hyperlane with hardware-accelerated SHA-256, SIMD…"
+2026-12-27T18:01:22.318688Z,aegisq-cli,0.1.0,0,0,https://github.com/AC-Santiago/AegisQ,Encrypt files with post-quantum keys: ML-KEM (FIPS 203) + AES-256-GCM
+2026-12-27T18:01:30.556841Z,thin-rust-regex,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-regex; the first usable version is 0.1.0
+2026-12-27T18:02:08.435664Z,tk-linux-io-uring,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Bounded generation-safe Linux io_uring policy core for no_std kernels
+2026-12-27T18:03:08.111276Z,rumi-mesh-gmsh,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Tetrahedral meshes from STEP files, made by Gmsh running as a separate program. Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T18:04:04.001692Z,scafra-config-aws,2.0.0,0,0,https://github.com/Scafra/Scafra,Settings of Scafra applications from AWS Secrets Manager and Parameter Store
+2026-12-27T18:07:44.946077Z,cortexkit-avatar-folded-paper,0.4.0,0,0,https://github.com/cortexkit/avatar,"Draws the creature.folded-paper avatar type: a stored 16,384-byte genome becomes a render tree."
+2026-12-27T18:08:07.928612Z,acausal-core,0.1.0,0,0,https://github.com/SuperInstance/acausal-core,"Acausal equation-based modeling core: declare components and connections, compile equations to a causal DAE, simulate with conservation audits"
+2026-12-27T18:08:10.755086Z,svod-plugin-auth,0.5.0,0,0,https://github.com/svod-platform/svod-plugin-auth,"Accounts, sessions and authentication for SVOD applications."
+2026-12-27T18:08:20.464191Z,rondine-gcp,0.0.1,0,0,https://github.com/aaaristo/rondine,"GCP adapter for rondine: Cloud Run, Firestore, Cloud Storage, Pub/Sub, Cloud Scheduler, Secret Manager"
+2026-12-27T18:08:56.455343Z,ucosiii-rs,0.5.0,0,0,https://github.com/yangck125/ucosiii-rs,"A preemptive real-time kernel for Cortex-M microcontrollers, modelled on μC/OS-III"
+2026-12-27T18:09:08.726744Z,fiscalbr-nfse-mun,0.1.1,0,0,https://github.com/gladson/fiscal-rs,NFS-e municipal (ABRASF + sistemas próprios) — interface padrão por provedor
+2026-12-27T18:09:42.368719Z,reforge-adequate-binfmt,0.1.0,0,0,,Read saved Debian update-binfmts display output into sorted handler records using adequate parsing rules.
+2026-12-27T18:10:50.902965Z,glyphlight,0.1.0,0,0,https://github.com/domeepc/glyphlight,"Draws an isometric world out of characters, lit by ray traced light"
+2026-12-27T18:11:01.67031Z,hashavatar-gpu,2.0.0,0,0,https://github.com/valkyoth/hashavatar,GPU preflight and optional Metal and Vulkan rendering for validated Hashavatar scenes
+2026-12-27T18:11:05.155681Z,handtrue-core,0.3.0,0,0,https://github.com/aryanghai12/handtrue,"HandTrue core: the event log, the reducer, and the evidence a handoff is built from."
+2026-12-27T18:11:37.990651Z,handtrue,0.3.0,0,0,https://github.com/aryanghai12/handtrue,"Move your work to a fresh Claude Code session, with evidence of what was done, what was checked and what is still open"
+2026-12-27T18:12:13.190854Z,tk-linux-aio,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Pure native Linux AIO admission and lifecycle policy for no_std kernels
+2026-12-27T18:13:03.499618Z,zpq-blake2-core,0.1.0-alpha.1,0,0,https://github.com/valargroup/bonsai,Shared implementation of standard Bonsai and Bonsai Lite
+2026-12-27T18:13:08.237085Z,zpq-blake2-144,0.1.0-alpha.1,0,0,https://github.com/valargroup/bonsai,"Bonsai Lite, a hash-based signature scheme with 144-bit nodes"
+2026-12-27T18:13:19.65286Z,rumi-mesh-surf,0.1.0,0,0,https://github.com/ELEOptics/rumi,Watertight triangle surface meshes of CAD solids. Part of rumi: start with rumi-fea or rumi-cli
+2026-12-27T18:14:03.647914Z,scafra-config-azure,2.0.0,0,0,https://github.com/Scafra/Scafra,Settings of Scafra applications from Azure Key Vault
+2026-12-27T18:18:12.664211Z,flotsync_security,0.0.1,0,0,https://github.com/Bathtor/flotsync,"Identity keys, authentication and encryption for FlotSync replication"
+2026-12-27T18:18:22.668115Z,flotsync_discovery,0.0.1,0,0,https://github.com/Bathtor/flotsync,Peer announcements and discovery services for FlotSync
+2026-12-27T18:18:26.138152Z,qdse,0.1.0-alpha.1,0,0,https://github.com/Parasveer/qdse,"Pre-alpha local quantum circuit simulator, the start of a Quantum Development and Simulation Environment"
+2026-12-27T18:18:31.616887Z,flotsync_routes,0.0.1,0,0,https://github.com/Bathtor/flotsync,Route establishment and transport management for FlotSync
+2026-12-27T18:18:47.876841Z,flotsync_replication,0.0.1,0,0,https://github.com/Bathtor/flotsync,Application API and runtime for FlotSync replication
+2026-12-27T18:18:48.185945Z,rondine-cloudflare,0.0.1,0,0,https://github.com/aaaristo/rondine,"Cloudflare adapter for rondine: Workers, Durable Objects (SQLite), D1, R2, Queues, Cron Triggers"
+2026-12-27T18:19:08.787537Z,fiscalbr,0.8.1,0,0,https://github.com/gladson/fiscal-rs,Brazilian fiscal document library (NF-e/NFC-e) — Rust port of sped-nfe
+2026-12-27T18:19:15.080062Z,dcp-core,0.1.0,0,0,https://github.com/SuperInstance/dcp-core,"Disciplined convex programming core: DCP curvature checking at construction, epigraph canonicalization, barrier solver with duality-gap certificates"
