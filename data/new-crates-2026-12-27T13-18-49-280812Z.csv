@@ -1,0 +1,76 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T12:19:33.801456Z,cabi,0.1.0,0,0,https://github.com/golmman/cabi,Minimalistic backlog item system for human/AI collaboration
+2026-12-27T12:24:10.953904Z,x-post-core,0.1.0,0,0,https://github.com/HuaJiKing402/x-post-core,x-archive 纯业务核心库：帖子模型、索引存储、下载队列、缩略图、xarc 归档与统一展示判定
+2026-12-27T12:25:54.724301Z,docx4-xml,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Bounded iterative XML tree parser, NamespaceRegistry, and schema-safe lossless serializer for docx4"
+2026-12-27T12:25:58.658247Z,docx4-chart,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Pure-Rust spec-compliant ECMA-376 DrawingML ChartML (c:chartSpace) parser, nice-axis layout compiler, OLS trendline solver, and 8x8 bitboard + O(log N) 2D hit-tester"
+2026-12-27T12:26:01.367576Z,docx4-crypto,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Pure-Rust spec-compliant Office Agile/Standard encryption, SHA/AES/RSA/HMAC, and XMLDSig"
+2026-12-27T12:26:04.4499Z,docx4-drawing,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Pure-Rust DrawingML vector shape, arrow/connector, nested 2D affine group (wpg:wgp), custom geometry, rich textbox, and bitboard 2D hit-testing engine"
+2026-12-27T12:26:07.193744Z,docx4-numbering,0.9.0,0,0,https://github.com/AquilaXk/docx4,"ECMA-376 multi-level list numbering, Korean/CJK/Latin formats, and style link resolver"
+2026-12-27T12:26:40.462159Z,vidstabrs-core,0.1.0,0,0,https://github.com/sharriffajar/vidstabrs,"Pure-Rust core motion detection, smoothing, and frame warping for vidstabrs"
+2026-12-27T12:26:52.94161Z,vidstabrs,0.1.0,0,0,https://github.com/sharriffajar/vidstabrs,Pure-Rust drop-in libvidstab 2-pass video stabilization facade
+2026-12-27T12:26:59.200712Z,vidstabrs-capi,0.1.0,0,0,https://github.com/sharriffajar/vidstabrs,Drop-in libvidstab.so.1.1 C ABI layer for vidstabrs
+2026-12-27T12:27:11.272175Z,vidstabrs-gpu,0.1.0,0,0,https://github.com/sharriffajar/vidstabrs,Optional wgpu WGSL compute backend for vidstabrs (Pass 1 SAD grid + Pass 2 bicubic affine warp)
+2026-12-27T12:28:37.910564Z,monotelemetry-duckdb,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,Write MonoTelemetry events to DuckDB.
+2026-12-27T12:30:25.934588Z,secretrun,0.1.0,0,0,https://github.com/SpecterAoD/pqkeep,Runs a function so that its copies of secrets stay in locked memory and are wiped afterwards (Linux)
+2026-12-27T12:31:40.219954Z,chipacabra-app,0.23.5,0,0,https://github.com/Xopoiii/Chipacabra,"Shared application services for chipacabra CLI, TUI and GUI"
+2026-12-27T12:32:38.562283Z,tfb-types,0.1.0,0,0,https://github.com/IslamBaraka90/fintech-algorithms-rs,"Shared price, trade and bar types with validation for The Fintech Builder"
+2026-12-27T12:32:53.148268Z,metazoa,0.0.1,0,0,,"Creatures as streamed models: animals, birds, fish, serpents and monsters, on the MotherBox kernel"
+2026-12-27T12:32:57.169164Z,tfb-market-data,0.1.0,0,0,https://github.com/IslamBaraka90/fintech-algorithms-rs,"Session-aware bars, quote quality, trade reconciliation and point-in-time market data"
+2026-12-27T12:33:01.128186Z,tfb-indicators,0.1.0,0,0,https://github.com/IslamBaraka90/fintech-algorithms-rs,"Streaming and batch SMA, EMA, Wilder RMA, MACD, RSI, true range, ATR and Bollinger Bands"
+2026-12-27T12:33:10.015898Z,unprotected-std-idl,0.0.0,0,0,,Placeholder for an upcoming Anchor / Quasar / Codama IDL to sBPF assembly generator
+2026-12-27T12:33:24.19857Z,commx-core,0.8.1,0,0,https://github.com/fstrx/commx,"What commx and cxn share: identities, invites, the signed chain, wire format, locked memory."
+2026-12-27T12:33:56.08935Z,cxn,0.8.0,0,0,https://github.com/fstrx/commx,"Small private networks between people who trust each other: peer to peer, end-to-end encrypted, gone when they end."
+2026-12-27T12:34:10.757859Z,cxn-cli,0.8.1,0,0,https://github.com/fstrx/commx,"The cxn program: share what runs on your machine with people you trust, over a small private network."
+2026-12-27T12:35:28.406393Z,arwaui,0.0.1,0,0,,A Rust UI framework currently under development (placeholder release).
+2026-12-27T12:35:47.695028Z,pqkeep-container,0.1.0,0,0,https://github.com/SpecterAoD/pqkeep,Passphrase-protected key container with Argon2id and AES-256-GCM in locked memory
+2026-12-27T12:36:12.477436Z,indexed-tar,0.1.0,0,0,https://github.com/dentiny/indexed-tar,Index TAR archives in DuckDB and read entries by range with Apache OpenDAL
+2026-12-27T12:36:19.968146Z,pqkeep-openpgp,0.1.0,0,0,https://github.com/SpecterAoD/pqkeep,OpenPGP files and signatures with hybrid post-quantum keys from the PQKeep key container
+2026-12-27T12:36:48.859351Z,requirements-manager-core,0.1.1,0,0,https://github.com/danieleades/requiem,Core types and logic for plain-text requirements management
+2026-12-27T12:37:19.007605Z,requirements-manager-mcp,0.1.1,0,0,https://github.com/danieleades/requiem,Model Context Protocol server for requirements management
+2026-12-27T12:38:21.784631Z,eth-xmss-vrf,0.2.0,0,0,https://github.com/ethereum/eth-xmss-vrf,Ethereum post-quantum stateful hash-based signatures (leanXMSS) and slotted VRF (leanVRF) over Keccak-256 and SHAKE256
+2026-12-27T12:38:37.734361Z,monotelemetry-bigquery,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,Write MonoTelemetry events to BigQuery.
+2026-12-27T12:39:25.170537Z,entropy-estimators,0.1.1,0,0,https://github.com/SuperInstance/entropy-estimators,"Bias-corrected entropy, Renyi/min-entropy and mutual-information estimators with error bars and honest refusal"
+2026-12-27T12:40:25.291522Z,rainbowui,0.1.0,0,0,https://github.com/omrcooking/rainbowui,"Immediate-mode Rust UI engine with analytical spring animations, toggleable Liquid Glass, SVG/PNG/Video media atlas, and C-ABI DLL support powered by siftx12 (DX12) and siftvulkan (Vulkan)."
+2026-12-27T12:40:37.892239Z,yada-evo,0.8.0,0,0,https://github.com/rime-rs/yada,"Compact double-array tries with context-aware, zero-copy native lookup."
+2026-12-27T12:41:24.29999Z,stats-kit,0.1.0,0,0,https://github.com/WyattAu/stats-kit,"Law-checked statistics core: online Welford estimators with standard errors, sorted quantiles; no_std + libm or std, zero other deps"
+2026-12-27T12:42:09.494232Z,kido-macros,1.0.0,0,0,https://github.com/kirawth/kido,Derive macros for the kido Discord library.
+2026-12-27T12:42:46.225311Z,kido-core,1.0.0,0,0,https://github.com/kirawth/kido,"Models, REST client, gateway, cache and framework behind the kido Discord library."
+2026-12-27T12:42:51.284521Z,obstruction-consensus,0.1.0,0,0,https://github.com/SuperInstance/obstruction-consensus,"Agreement as a measurement: disagreement as cohomology obstruction (Hodge gradient/cycle split, cycle holonomy, spectral convergence certificate). Transport-agnostic, zero dependencies."
+2026-12-27T12:43:20.883825Z,kido-redis,1.0.0,0,0,https://github.com/kirawth/kido,Redis cache for bots made with kido.
+2026-12-27T12:44:02.716553Z,kido,1.0.0,0,0,https://github.com/kirawth/kido,"A Discord bot framework: typed commands, components, modals, middleware and events."
+2026-12-27T12:44:43.331149Z,gyo,1.0.0,0,0,https://github.com/kirawth/kido,"An owner-only developer console for Kido bots: run code, look into results and watch the bot from Discord."
+2026-12-27T12:45:17.915161Z,dasta-excel-inspector,0.1.0,0,0,https://github.com/DASTA-GmbH/excel-inspector-rust,"Inspect XLSX exports in memory for explicitly hidden worksheets, rows and columns before delivery"
+2026-12-27T12:48:49.824463Z,monotelemetry-snowflake,0.0.1,0,0,https://github.com/monotelemetry/monotelemetry-rust,Write MonoTelemetry events to Snowflake.
+2026-12-27T12:48:57.849665Z,k8s-device-plugin-dra-controller,0.11.0,0,0,https://github.com/rkubectl/k8s-device-plugin-rs,Kubernetes DRA inventory and claim controllers for Rust
+2026-12-27T12:49:00.89416Z,k8s-device-plugin-dra-fabric,0.11.0,0,0,https://github.com/rkubectl/k8s-device-plugin-rs,Fenced shared fabric allocation for Kubernetes DRA drivers
+2026-12-27T12:51:10.126363Z,simee-api-core,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder: the code comes with the next simee release. Part of simee, iOS simulators and Android emulators from one Rust core."
+2026-12-27T12:51:12.129066Z,simee-prefs-links,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder: the code comes with the next simee release. Part of simee, iOS simulators and Android emulators from one Rust core."
+2026-12-27T12:51:14.146425Z,simee-api-camera,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder: the code comes with the next simee release. Part of simee, iOS simulators and Android emulators from one Rust core."
+2026-12-27T12:51:16.085275Z,simee-api-stream,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder: the code comes with the next simee release. Part of simee, iOS simulators and Android emulators from one Rust core."
+2026-12-27T12:51:17.882783Z,simee-api-tooling,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder: the code comes with the next simee release. Part of simee, iOS simulators and Android emulators from one Rust core."
+2026-12-27T12:54:03.120745Z,certified-spectral-gap,0.1.1,0,0,https://github.com/SuperInstance/certified-spectral-gap,Certified spectral gaps: residual eigenvalue enclosures and Cheeger bounds emitted as checkable certificates
+2026-12-27T12:57:31.860484Z,si-kit,0.1.0,0,0,https://github.com/WyattAu/si-kit,"Typed SI quantities: Bytes, Seconds, Milliseconds, Pages — unit-mixing is a compile error, construction from units-kit constants"
+2026-12-27T13:00:44.039257Z,magnetar-cli,0.1.1,0,0,https://github.com/efexos/magnetar,"Concurrent, dynamic fuzzy-matching torrent search & streaming engine aggregating popular torrent sites and RSS/Atom/Torznab feeds"
+2026-12-27T13:01:27.889707Z,xfpt01,0.1.0,0,0,https://github.com/lib-x/xfpt01-rs,BLE status queries and raster printing for XFPT01A thermal printers
+2026-12-27T13:01:29.806138Z,simee-emu-hostart,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder: the code comes with the next simee release. Part of simee, iOS simulators and Android emulators from one Rust core."
+2026-12-27T13:04:43.484389Z,sde-core,0.1.3,0,0,https://github.com/matthiaskoenig/sde,Seeded ensemble and incremental solvers for stochastic differential equations
+2026-12-27T13:04:51.367041Z,sde-sbml,0.1.3,0,0,https://github.com/matthiaskoenig/sde,Experimental SBML SDE annotation reader
+2026-12-27T13:04:53.017585Z,docx4-fields,0.9.0,0,0,https://github.com/AquilaXk/docx4,"ECMA-376 field instruction parser, evaluator, date/time formatter, and formula engine"
+2026-12-27T13:04:57.884774Z,sde-spatial,0.1.3,0,0,https://github.com/matthiaskoenig/sde,Packed local reaction steps for spatial SDE hosts
+2026-12-27T13:05:02.216163Z,docx4-omml,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Pure-Rust ECMA-376 Office Math (m:oMath / m:oMathPara) AST, TeX/OpenType-Math recursive box typesetter, vector surd/delimiter synthesizer, and 2D sub-atom hit-tester"
+2026-12-27T13:05:05.77416Z,docx4-opc,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Security-bounded OPC/ZIP Clone-and-Override package layer, Slicing-by-4 CRC-32, RelStore bidirectional graph auditor, and lazy multi-story loader"
+2026-12-27T13:05:06.046658Z,pslq-stern-brocot,0.1.1,0,0,https://github.com/SuperInstance/pslq-stern-brocot,"Exact Stern-Brocot best rational approximation, continued fractions, and PSLQ integer-relation detection"
+2026-12-27T13:05:06.956338Z,sde-sundials,0.1.3,0,0,https://github.com/matthiaskoenig/sde,Native SUNDIALS KINSOL backend for sde-core
+2026-12-27T13:05:09.920097Z,docx4-model,0.9.0,0,0,https://github.com/AquilaXk/docx4,"Typed + Residual Lossless WordprocessingML, DrawingML, and Office Math AST, Tracked Changes invariants, and CT_* sequence serializer"
+2026-12-27T13:06:27.775634Z,rsra,0.1.0,0,0,https://github.com/deminden/rsra,Read NCBI SRA archives in pure Rust: reads and qualities of ordinary and aligned runs
+2026-12-27T13:11:38.749619Z,simee-emu-x86run,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder: the code comes with the next simee release. Part of simee, iOS simulators and Android emulators from one Rust core."
+2026-12-27T13:13:58.426317Z,kernoid-embed,0.0.0,0,0,https://github.com/kernoid/kernoid,"Embeds a folder, such as a built web app, into a program and serves it: media types, ETags, caching, the app's page for its own paths"
+2026-12-27T13:14:02.475957Z,kernoid-dbus,0.0.0,0,0,https://github.com/kernoid/kernoid,"A small D-Bus client in blocking Rust without unsafe code: calls, signals, and objects of one's own on the session bus"
+2026-12-27T13:14:05.933239Z,kernoid-desktop,0.0.0,0,0,https://github.com/kernoid/kernoid,"The desktop for programs of any kind: notifications, and an icon with a menu in the menu bar or system tray, on Linux, macOS and Windows"
+2026-12-27T13:14:23.371324Z,spezado,0.0.0,0,0,https://github.com/spezado/spezado,Free accounting for everyone – the command line
+2026-12-27T13:14:27.456168Z,plektaro,0.0.0,0,0,https://github.com/plektaro/plektaro,"Where every work comes together: branches, merges and signed approvals for any kind of work"
+2026-12-27T13:16:13.487621Z,spectral-cayley,0.1.1,0,0,https://github.com/SuperInstance/spectral-cayley,"Spectral analysis of Cayley graphs from permutation generators: Laplacian eigenvalues, algebraic connectivity, conservation ratio, exact edge expansion"
+2026-12-27T13:16:59.440602Z,pos_core,1.0.0,0,0,https://github.com/damarkuncoro/pos-engine,"Core engine for LabelPOS (reusable, POS-agnostic)"
+2026-12-27T13:17:50.427233Z,pos_engine,1.0.0,0,0,https://github.com/damarkuncoro/pos-engine,POS-specific layer and binaries for LabelPOS
+2026-12-27T13:18:23.902462Z,pos_daemon,1.0.0,0,0,https://github.com/damarkuncoro/pos-engine,HTTP JSON-RPC and Unix Domain Socket Service Daemon for POS Engine
+2026-12-27T13:18:42.010175Z,pos_engine_wasm,1.0.2,0,0,https://github.com/damarkuncoro/pos-engine,"WebAssembly (WASM) helper functions from pos_core for Web, PWA, React/Vue/Vite, and Node.js applications"
