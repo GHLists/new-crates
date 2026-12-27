@@ -1,0 +1,100 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T20:19:33.219149Z,reforge-adequate-collisions,0.1.0,0,0,,Preview Debian adequate program-name-collision warnings for Bash builtins and installed paths using a saved file inventory.
+2026-12-27T20:22:03.973736Z,wavegraph-aac,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,Allocation-free AAC-LC frame decoder for WaveGraph
+2026-12-27T20:22:06.87598Z,wavegraph-alac,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,Allocation-free Apple Lossless frame decoder for WaveGraph
+2026-12-27T20:22:07.676763Z,tk-linux-syslog,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Linux syslog ABI types and policy contracts
+2026-12-27T20:22:09.816068Z,wavegraph-flac,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,Allocation-free FLAC frame decoding into caller-owned PCM buffers
+2026-12-27T20:22:13.147141Z,wavegraph-mp3,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,Allocation-free MPEG Layer III frame decoding for WaveGraph
+2026-12-27T20:22:15.501406Z,wavegraph-pcm,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,Allocation-free PCM frame decoding for WaveGraph
+2026-12-27T20:22:24.331544Z,deintrs-capi,0.1.0,0,0,https://github.com/sharriffajar/deintrs,Quarantined C ABI layer (libdeintrs.so.0) for deintrs
+2026-12-27T20:24:04.091303Z,scafra-graphql,2.0.0,0,0,https://github.com/Scafra/Scafra,"GraphQL for Scafra applications, with components in the resolvers"
+2026-12-27T20:26:17.105673Z,wgmesh-cli,0.1.0,0,0,https://github.com/FerrisMind/wgmesh,WgMesh command line interface
+2026-12-27T20:26:19.391195Z,nalgo-charts-shapes,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"Shapes an app places by time and price, a plugin of nalgo-charts"
+2026-12-27T20:26:30.55919Z,fitq-rs,0.1.0,0,0,https://github.com/niko-vr/fitq-rs,"Zero-dependency Rust decoder for the FITQ 2.0 trellis-quantization format (0.5-6.0 bpw): bit-exact FP32/INT8 decode, runtime AVX2/AVX-512/NEON SIMD with a scalar fallback, C ABI and Python bindings.…"
+2026-12-27T20:26:52.570251Z,dad-venue-metadao,0.1.0,0,0,https://github.com/solana-dad/router,"MetaDAO as a protocol module: the pool each futarchy DAO trades its token in, a proposal's arbitrage included."
+2026-12-27T20:27:34.628209Z,rih-cli,0.1.0-alpha.2,0,0,https://github.com/geethudinoyt/rih,Developer command-line tools for RIH
+2026-12-27T20:30:01.354291Z,reforge-adequate-package-files,0.1.0,0,0,,Group captured Debian dpkg -L output by package and count file paths including diversion targets as adequate does.
+2026-12-27T20:31:29.859617Z,lau-scheduling-theory,0.1.0,0,0,https://github.com/SuperInstance/lau-scheduling-theory,"Classical scheduling theory: SPT/EDD/WSPT, Johnson, Moore-Hodgson, SRPT/preemptive EDD, precedence, RCPSP serial SGS, shop and agent-fleet heuristics — optimality claims pinned vs brute force"
+2026-12-27T20:32:06.69473Z,tk-linux-keyring,0.2.0,0,0,https://github.com/chenty2333/TheKernel,"Linux keyring traversal, quota, reclamation, and lifecycle policy for no_std kernels"
+2026-12-27T20:32:16.333566Z,hyperlane-plugin-canary-header,24.102.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path enterprise canary traffic tagging, multi-cohort consistent-hash bucketing, header and cookie override routing, and upstream hint middleware for Hyperlane featuring determinis…"
+2026-12-27T20:33:23.687016Z,denoisers-core,0.1.0,0,0,https://github.com/sharriffajar/denoisers,"Pure-Rust core engine for denoisers (hqdn3d, nlmeans, bm3d)"
+2026-12-27T20:34:04.338007Z,scafra-languages,2.0.0,0,0,https://github.com/Scafra/Scafra,"Pages, mail and errors of Scafra applications in the language of the reader"
+2026-12-27T20:35:04.424223Z,intuitor,0.1.0,0,0,https://github.com/emcd/intuitor,A camera obscura for terminals: MCP server for PTY control and deterministic headless terminal screenshots.
+2026-12-27T20:36:26.417983Z,nalgo-charts-trading,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,Order lines and trade marks for nalgo-charts
+2026-12-27T20:37:32.813808Z,dad-venue-omnipair,0.1.0,0,0,https://github.com/solana-dad/router,"The Omnipair module: constant-product pairs that lend their reserves, priced with the interest their borrowers owe at the clock's slot."
+2026-12-27T20:37:44.156065Z,editor-si,0.1.0,0,0,https://github.com/aiman2039/editor,"UI-neutral editing core: vim-modal engine, text buffer, indentation, snippets and display cells."
+2026-12-27T20:37:46.323137Z,highlight-si,0.1.0,0,0,https://github.com/aiman2039/highlight,"UI-neutral syntax highlighting: syntect + optional tree-sitter spans (char columns, RGB, italic/bold)."
+2026-12-27T20:38:04.154167Z,ubiquitous-umbrella,0.1.0,0,0,https://github.com/AymericFerreira/ubiquitous-umbrella,Uniform random points in and on geometric shapes
+2026-12-27T20:39:48.074963Z,splicefuzz-core,0.5.0,0,0,https://github.com/santyxswc/splicefuzz,"Domain types of the splicefuzz fuzzer, without operating system or I/O"
+2026-12-27T20:39:49.786854Z,splicefuzz-os,0.5.0,0,0,https://github.com/santyxswc/splicefuzz,"Linux processes, sealed memory files and host facts for the splicefuzz fuzzer"
+2026-12-27T20:39:49.95523Z,splicefuzz-proto,0.5.0,0,0,https://github.com/santyxswc/splicefuzz,"What the splicefuzz fuzzer and the runtime inside its target share: layouts, decoders and the C source of the runtime"
+2026-12-27T20:39:50.127919Z,splicefuzz-triage,0.5.0,0,0,https://github.com/santyxswc/splicefuzz,What can be said about a crash without executing anything: parsers of AddressSanitizer reports and of the answers of llvm-symbolizer
+2026-12-27T20:39:51.185398Z,splicefuzz-engine,0.5.0,0,0,https://github.com/santyxswc/splicefuzz,"Ports and use cases of the splicefuzz fuzzer, without operating system or I/O"
+2026-12-27T20:40:41.963717Z,reforge-adequate-package-provides,0.1.0,0,0,,Build Debian adequate provider sets and skipped-package notices from saved dpkg-query output.
+2026-12-27T20:41:00.909739Z,wavegraph-vorbis,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,Allocation-free Vorbis I frame decoding for WaveGraph
+2026-12-27T20:42:10.952997Z,tk-linux-landlock,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Bounded immutable filesystem access-policy planning for TheKernel
+2026-12-27T20:42:33.927379Z,ternary-pareto,0.1.0,0,0,https://github.com/SuperInstance/ternary-pareto,"Pareto multi-objective optimization: dominance, front maintenance, exact hypervolume, NSGA-II-style search, tradeoff analysis"
+2026-12-27T20:44:03.811172Z,scafra-mcp,2.0.0,0,0,https://github.com/Scafra/Scafra,"Lets AI agents call chosen functions of a Scafra application, with the Model Context Protocol"
+2026-12-27T20:44:26.660922Z,denoisers,0.1.0,0,0,https://github.com/sharriffajar/denoisers,Pure-Rust & wgpu Temporal Video Denoising (hqdn3d / nlmeans / bm3d)
+2026-12-27T20:45:19.908543Z,golden-scene,0.0.1,0,0,https://github.com/matthew-carroll/golden_scene,"Cross-platform golden test scene renderer for Rust, built on the OpenGolden protocol."
+2026-12-27T20:46:35.799096Z,nalgo-charts-volume-profile,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"Volume profile of the bars on screen, a plugin of nalgo-charts"
+2026-12-27T20:48:15.529437Z,dad-venue-openbook-v2,0.1.0,0,0,https://github.com/solana-dad/router,"OpenBook V2 as a protocol module: a central limit order book quoted by walking its resting orders in the program's lots, expired orders and full event heap included, and taken in whole lots through t…"
+2026-12-27T20:48:24.36768Z,dnschk-core,0.1.1,0,0,https://github.com/cienvita/dnschk,"Check a DNS record on every authoritative server, walking the delegation chain from a root server and bypassing resolver caches."
+2026-12-27T20:49:43.934035Z,xflock,0.1.0,0,0,https://github.com/jlevy/xflock,"Better cross-platform, flock-free file locking for Rust (local disks, FAT/exFAT, Linux SMB, and default-option NFSv3/v4; interoperable with Python and Node)"
+2026-12-27T20:49:56.398932Z,wireroost,0.3.3,0,0,https://github.com/wiresock/wireroost,WireRoost: a self-hosted chat for agents
+2026-12-27T20:50:15.875972Z,ferrotwin-auth,0.6.1,0,0,https://github.com/JacobBanghart/ferrotwin,"Sign in with an OpenID Connect or OAuth 2 server from Rust, in the system's own sign-in browser"
+2026-12-27T20:50:18.498549Z,ferrotwin-auth-apple,0.6.1,0,0,https://github.com/JacobBanghart/ferrotwin,"Sign in with Apple from Rust: iOS's own sheet, Apple's button, and whether the person has since taken it back"
+2026-12-27T20:50:20.934803Z,ferrotwin-auth-google,0.6.1,0,0,https://github.com/JacobBanghart/ferrotwin,"Sign in with Google from Rust: Android's account sheet (Credential Manager), and Google's page in iOS's sign-in browser"
+2026-12-27T20:50:25.336163Z,ferrotwin-biometrics,0.6.1,0,0,https://github.com/JacobBanghart/ferrotwin,"Ask that the phone's owner is there, with Face ID, Touch ID or Android's biometric prompt"
+2026-12-27T20:50:43.212352Z,espeak-ng-oxide-data-phonemes,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,"Core eSpeak NG phoneme tables, language definitions, and voice definitions — embedded data for espeak-ng-rs"
+2026-12-27T20:50:56.11604Z,ferrotwin-push,0.6.1,0,0,https://github.com/JacobBanghart/ferrotwin,"Push notifications from the app's server: Apple's push service on iOS, Firebase Cloud Messaging on Android"
+2026-12-27T20:51:21.567332Z,reforge-adequate-pkgconf,0.1.0,0,0,,Identify missing Debian pkg-config dependencies from installed paths and saved pkgconf diagnostics using adequate rules.
+2026-12-27T20:51:25.778867Z,splicefuzz-exec,0.5.0,0,0,https://github.com/santyxswc/splicefuzz,Executors that run the target of the splicefuzz fuzzer
+2026-12-27T20:51:47.708061Z,espeak-ng-oxide-data-dict-ab,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ab_dict
+2026-12-27T20:51:51.392412Z,espeak-ng-oxide-data-dict-af,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for af_dict
+2026-12-27T20:51:55.054639Z,espeak-ng-oxide-data-dict-am,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for am_dict
+2026-12-27T20:51:58.875879Z,espeak-ng-oxide-data-dict-an,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for an_dict
+2026-12-27T20:52:07.114269Z,tk-linux-random,0.2.0,0,0,https://github.com/chenty2333/TheKernel,"Linux getrandom ABI flag, length and readiness policy contracts"
+2026-12-27T20:52:24.614387Z,chematic-regulatory,1.3.16,0,0,https://github.com/kent-tokyo/chematic,"Offline, source-attributed chemical regulatory list screening for chematic"
+2026-12-27T20:52:26.980453Z,espeak-ng-oxide-data-dict-ar,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ar_dict
+2026-12-27T20:52:28.912432Z,chematic-ghs,1.3.16,0,0,https://github.com/kent-tokyo/chematic,"Source-attributed published GHS classifications and label evidence, offline by default"
+2026-12-27T20:53:19.482299Z,chematic-sds,1.3.16,0,0,https://github.com/kent-tokyo/chematic,Structured sixteen-section SDS JSON and offline consistency validation
+2026-12-27T20:53:36.116635Z,tropical-semiring,0.1.0,0,0,https://github.com/SuperInstance/tropical-algebra,"Max-plus (tropical) semiring: matrices, eigenvalue as maximum cycle mean, tropical polynomials and roots, scalar ReLU chains as tropical rational maps"
+2026-12-27T20:53:53.322004Z,nothrottle,0.0.0,0,0,,"Reserved for NoThrottle, a Windows utility for limiting CPU clocks, controlling turbo boost and choosing which cores run threads."
+2026-12-27T20:54:05.563135Z,scafra-admin,2.0.0,0,0,https://github.com/Scafra/Scafra,Administration pages for the data and the jobs of Scafra applications
+2026-12-27T20:54:13.683366Z,tethercam-linux-video-core,0.1.1,0,0,https://github.com/nredd/linux-video-rs,"Linux V4L2 device interfacing (tethercam fork with mapped-length clamp, V4L2 controls, and UVC XU ioctl)"
+2026-12-27T20:54:21.73466Z,pgtk-sql-grammar,0.5.0,0,0,https://github.com/freshtonic/pgtk,"The generated PostgreSQL grammar of pgtk-sql; use pgtk-sql, which re-exports it"
+2026-12-27T20:55:28.012722Z,denoisers-capi,0.1.0,0,0,https://github.com/sharriffajar/denoisers,C ABI layer (libdenoisers.so.0) for denoisers
+2026-12-27T20:55:44.197752Z,tethercam-kodecs-h264,0.5.3,0,0,https://github.com/nredd/kodecs,H.264 bitstream parsing and writing (tethercam fork of kodecs-h264)
+2026-12-27T20:56:02.536683Z,tethercam-kodecs-vaapi,0.6.1,0,0,https://github.com/nredd/kodecs,VA-API H.264 hardware encoder with runtime libva loading (tethercam fork of kodecs-vaapi)
+2026-12-27T20:56:02.994271Z,clavem-core,0.5.0,0,0,https://github.com/cienvita/clavem,"The proxy behind clavem, an AI API gateway: provider routing, credential swapping and token usage metering, as a library."
+2026-12-27T20:56:44.885452Z,nalgo-charts-replay,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,Bar replay for nalgo-charts
+2026-12-27T20:56:49.406788Z,dad-venue-perena,0.1.0,0,0,https://github.com/solana-dad/router,"The Perena module: Numeraire's pools of two stablecoins, each on a curve of its own against the pool's unit of account."
+2026-12-27T20:59:05.946891Z,dnschk,0.7.0,0,0,https://github.com/cienvita/dnschk,"Walks the DNS delegation chain to the authoritative servers and queries each, bypassing resolver caches."
+2026-12-27T20:59:10.38935Z,workers-rust,0.3.0,0,0,https://github.com/jagreehal/workers-rust,"Run a Cloudflare Workers app written in Rust on Deno, Neon Functions, AWS Lambda and in the browser too"
+2026-12-27T20:59:15.842337Z,pgtk-proto-fsm,0.13.0,0,0,https://github.com/freshtonic/pgtk,Protocol grammar generator for pgtk-proto
+2026-12-27T20:59:59.540101Z,pgtk-proto,0.13.0,0,0,https://github.com/freshtonic/pgtk,Session-typed PostgreSQL wire protocol
+2026-12-27T21:00:32.892656Z,lacodda-mcp,0.1.0,0,0,https://github.com/lacodda/rigger,"An MCP server over stdio for a command-line program: give it a name and a list of tools, and it speaks the protocol, holds arguments to their schemas and survives a tool that fails"
+2026-12-27T21:00:35.530402Z,mezzaniners-core,0.1.0,0,0,https://github.com/sharriffajar/mezzaniners,"Pure-Rust core engine for mezzaniners (UtVideo, FFV1 v3, ProRes 422)"
+2026-12-27T21:01:56.041952Z,reforge-adequate-py3versions,0.1.0,0,0,,"Extract supported Python version entries from Debian debian_defaults files using adequate rules, preserving order and empty entries."
+2026-12-27T21:02:07.431323Z,tk-linux-seccomp,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Bounded classic-BPF and seccomp policy state for no_std Linux ABI kernels
+2026-12-27T21:02:16.404801Z,hyperlane-plugin-cost-attribution,24.102.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-overhead per-tenant and per-route FinOps compute, byte, and API-unit cost metering and chargeback middleware plugin for Hyperlane combining a lock-free 64-shard cache-line-aligned atomic tenant…"
+2026-12-27T21:02:26.439712Z,espeak-ng-oxide-data-dict-as,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for as_dict
+2026-12-27T21:02:59.463708Z,splicefuzz-mutators,0.5.0,0,0,https://github.com/santyxswc/splicefuzz,Mutators of the splicefuzz fuzzer: how a new input is made out of an existing one
+2026-12-27T21:03:48.397053Z,freenet-tributary,20261227.0.0,0,0,https://github.com/ducks/tributary,A keyboard-driven terminal chat client for River on Freenet
+2026-12-27T21:04:04.964742Z,scafra-ai,2.0.0,0,0,https://github.com/Scafra/Scafra,Language models and search by meaning for Scafra applications
+2026-12-27T21:04:40.948129Z,entropy-code,0.1.0,0,0,https://github.com/SuperInstance/entropy-code,"Entropy coding fundamentals: Shannon entropy, KL/cross-entropy, Kraft inequality, Shannon/Huffman/package-merge code lengths, arithmetic coding with an explicit model"
+2026-12-27T21:06:55.242163Z,nalgo-charts,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"Candle chart engine for trading apps on the web, in Flutter and in native programs"
+2026-12-27T21:07:35.257594Z,dad-venue-rise,0.1.0,0,0,https://github.com/solana-dad/router,"Rise as a protocol module: one floor-price market per coin, a Token-2022 coin against its collateral, priced from the market's account alone."
+2026-12-27T21:10:01.082607Z,etch-cli,0.0.1,0,0,https://github.com/brujack/etch-cli,"Placeholder. etch-cli is distributed through its GitHub releases, not crates.io."
+2026-12-27T21:11:30.217058Z,mezzaniners,0.1.0,0,0,https://github.com/sharriffajar/mezzaniners,Pure-Rust Mezzanine Video Encoders (FFV1 / ProRes / UtVideo)
+2026-12-27T21:12:11.391726Z,tk-axalloc,0.2.0,0,0,https://github.com/chenty2333/TheKernel,ArceOS global memory allocator
+2026-12-27T21:12:26.613843Z,espeak-ng-oxide-data-dict-az,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for az_dict
+2026-12-27T21:12:36.979524Z,reforge-adequate-pyfile,0.1.0,0,0,,"Detect missing Python bytecode in Debian package snapshots from file metadata, cache evidence and adequate rules."
+2026-12-27T21:13:02.026345Z,fs-fep,0.1.0,0,0,https://github.com/danifunker/rusty-backup,"Read, edit, create, check and resize the Symbolics FEP file system (XL1200 / Ivory Lisp Machine disks)"
+2026-12-27T21:14:03.973015Z,scafra-batch,2.0.0,0,0,https://github.com/Scafra/Scafra,"Large runs that go on where they stopped, for Scafra applications"
+2026-12-27T21:14:34.00056Z,splicefuzz-monitor,0.5.0,0,0,https://github.com/santyxswc/splicefuzz,"What a campaign of the splicefuzz fuzzer reports while it runs, as JSON Lines"
+2026-12-27T21:15:46.212406Z,factor-graph-core,0.1.0,0,0,https://github.com/SuperInstance/factor-graph-core,"Pose-graph factor graph optimization (Gauss-Newton) with a checkable chi-squared/gradient certificate, zero dependencies"
+2026-12-27T21:17:05.411004Z,nalgo-charts-ffi,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,C ABI and WebAssembly exports of nalgo-charts
+2026-12-27T21:18:18.128337Z,dad-venue-saber,0.1.0,0,0,https://github.com/solana-dad/router,"The Saber module: stable-swap pools of two vaults on Saber's StableSwap program, the amplification ramp, the trade fee on the output and the admin's share of it."
+2026-12-27T21:18:38.465789Z,shexpr,1.0.0,0,0,https://gitlab.com/celestifyx/shexpr,"A small, safe POSIX-shell-style parameter expansion and interpolation library"
