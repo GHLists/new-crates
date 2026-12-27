@@ -1,0 +1,82 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T21:22:06.553278Z,tk-axio,0.2.0,0,0,https://github.com/chenty2333/TheKernel,`std::io` for `no_std` environment
+2026-12-27T21:22:25.802247Z,espeak-ng-oxide-data-dict-ba,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ba_dict
+2026-12-27T21:22:29.49936Z,mezzaniners-capi,0.1.0,0,0,https://github.com/sharriffajar/mezzaniners,C ABI layer (libmezzanine.so.0) for mezzaniners
+2026-12-27T21:23:07.696571Z,reforge-adequate-broken-symlink,0.1.0,0,0,,Detect broken symbolic links in Debian filesystem snapshots and report their first targets using adequate rules.
+2026-12-27T21:24:04.374524Z,scafra-flags,2.0.0,0,0,https://github.com/Scafra/Scafra,Feature flags that change while a Scafra application runs
+2026-12-27T21:25:24.307463Z,abacus-dates,0.1.0,0,0,https://github.com/2bndy5/abacus-project,"Calculates with dates, and says when a day did not exist"
+2026-12-27T21:26:07.336625Z,splicefuzz-store,0.5.0,0,0,https://github.com/santyxswc/splicefuzz,"The seeds and the output directory of the splicefuzz fuzzer, written so that a kill cannot corrupt them"
+2026-12-27T21:26:51.383883Z,gbdt-core,0.1.0,0,0,https://github.com/SuperInstance/gbdt-core,"Gradient-boosted regression trees with monotone constraints, histogram splits and a training audit trail, zero dependencies"
+2026-12-27T21:26:54.539342Z,dad-venue-sanctum-sols,0.1.0,0,0,https://github.com/solana-dad/router,"The Sanctum SOLS module: pools that mint their token for wrapped SOL and burn it for wrapped SOL, one atom for one, out of the lamports the pool holds."
+2026-12-27T21:28:13.615607Z,ckan,1.0.0,0,0,https://github.com/mskvarc/ckan,"Typed client for the CKAN Action API: search and publish datasets, transfer files, query the DataStore, and manage organizations and users on open data portals running CKAN 2.10, 2.11 or 2.12, over r…"
+2026-12-27T21:30:23.69363Z,thin-rust-aes,0.1.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,"Authenticated encryption with AES-256 in GCM and GCM-SIV: in place, no allocation, a constant-time portable form beside processor instructions, keys overwritten on drop"
+2026-12-27T21:32:11.627493Z,tk-axcpu,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Privileged instruction and structure abstractions for x86_64
+2026-12-27T21:32:26.405883Z,espeak-ng-oxide-data-dict-be,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for be_dict
+2026-12-27T21:33:15.977972Z,hyperlane-plugin-geo-fence,24.102.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-overhead enterprise geographic perimeter, embargo, and data-residency enforcement middleware for Hyperlane featuring edge/CDN header chain extraction (CF-IPCountry, CloudFront-Viewer-Country, X-…"
+2026-12-27T21:33:31.325328Z,aribrs-core,0.1.0,0,0,https://github.com/sharriffajar/aribrs,Pure-Rust ETS 300 706 Teletext and ARIB STD-B24 caption engine
+2026-12-27T21:33:40.782425Z,reforge-adequate-tags,0.1.0,0,0,,"Validate Debian adequate --tags selections, list known tags and preview which package warnings a filter allows."
+2026-12-27T21:34:04.855137Z,scafra-security-ldap,2.0.0,0,0,https://github.com/Scafra/Scafra,Login with Active Directory and other LDAP directories for Scafra applications
+2026-12-27T21:34:22.210737Z,conversion-file-check,0.1.0,0,0,https://github.com/MeetAdmiral/conversion-file-check,"Checks a Google Ads offline conversion file before you upload it, on your own computer, and names the line to fix."
+2026-12-27T21:34:32.636363Z,docker-embed-extras,0.1.0-alpha,0,0,https://github.com/jzombie/rust-docker-embed,"Non-core docker-embed dependency base: opt-in re-exports of axum, tokio, futures, reqwest, the Muxio crates, oxdock, mime_guess, percent-encoding, clap, chrono, open, tar, flate2, and tempfile, for t…"
+2026-12-27T21:34:33.367299Z,docker-embed-shared,0.1.0-alpha,0,0,https://github.com/jzombie/rust-docker-embed,"Shared on-disk location constants for docker-embed: the single definition of the scratch, staging, marker, and image-tag names"
+2026-12-27T21:34:34.339361Z,docker-embed-chat-example-service-definition,0.1.0,0,0,https://github.com/jzombie/rust-docker-embed,Shared Muxio RPC contract between the Rust binary (server) and the WASM frontend client
+2026-12-27T21:34:34.802337Z,docker-embed-macros,0.1.0-alpha,0,0,https://github.com/jzombie/rust-docker-embed,Proc-macro implementation of docker-embed: generates the OxDock script that docker-builds and embeds an artifact tree
+2026-12-27T21:34:35.317353Z,docker-embed-muxio-ws-service,0.1.0-alpha,0,0,https://github.com/jzombie/rust-docker-embed,"Serve a sync Muxio RPC server over an axum WebSocket: channel bridge, per-connection handler registration, and a notification registry"
+2026-12-27T21:37:38.647466Z,dad-venue-saros-dlmm,0.1.0,0,0,https://github.com/solana-dad/router,"Saros DLMM as a protocol module: its pair, its bin arrays, the walk of a swap bin by bin under a fee that grows with the bins crossed, its hooks, and its swap instruction."
+2026-12-27T21:37:42.234507Z,splicefuzz,0.5.0,0,0,https://github.com/santyxswc/splicefuzz,"Use cases of the splicefuzz fuzzer: fuzz a target, repeat what was found, and describe the host"
+2026-12-27T21:37:58.486568Z,plot-grammar,0.1.0,0,0,https://github.com/SuperInstance/plot-grammar,"Layered grammar-of-graphics plot specs with named validation, Vega-Lite export and deterministic SVG, zero dependencies"
+2026-12-27T21:39:39.020653Z,hyperghost,0.13.0,0,0,https://github.com/justinalick/hyperghost,"Execution simulator for Hyperliquid's order-by-order (L4) book: replay your own node's files or the Oxford L4 dataset, verified against L4 checkpoints, with exact queue position and simulated fills"
+2026-12-27T21:41:06.826198Z,lce-planner-api,0.14.0,0,0,https://github.com/local-control-for-emaldo/local-control-for-emaldo,Contract for pluggable battery planning models in local-control-for-emaldo
+2026-12-27T21:42:11.942159Z,tk-axexec,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Backend-neutral no_std W^X executable allocation lifecycle
+2026-12-27T21:42:26.475444Z,espeak-ng-oxide-data-dict-bg,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for bg_dict
+2026-12-27T21:42:52.800521Z,rexkit-agents,0.2.2,0,0,https://github.com/ZBGC/rexkit,"Coding agents for Rex blocks: their turns, answers, models, and usage limits"
+2026-12-27T21:43:21.835212Z,docker-embed,0.1.0-alpha,0,0,https://github.com/jzombie/rust-docker-embed,"Build a generic Dockerfile at compile time and embed its exported artifact tree into a Rust binary, via OxDock"
+2026-12-27T21:44:04.961808Z,scafra-security-saml,2.0.0,0,0,https://github.com/Scafra/Scafra,Login with SAML 2.0 for Scafra applications
+2026-12-27T21:44:32.248378Z,aribrs,0.1.0,0,0,https://github.com/sharriffajar/aribrs,Pure-Rust Teletext and ISDB-T Captions (libzvbi / ARIB STD-B24)
+2026-12-27T21:48:21.331404Z,dad-venue-scale-amm,0.1.0,0,0,https://github.com/solana-dad/router,"The Scale AMM module: constant-product pools on reserves the pool's own account keeps, over a shift."
+2026-12-27T21:49:13.900625Z,lawful-optics,0.1.0,0,0,https://github.com/SuperInstance/lawful-optics,"Lenses, prisms and traversals with executable law checkers that count violations, zero dependencies"
+2026-12-27T21:49:17.855765Z,splicefuzz-cli,0.5.0,0,0,https://github.com/santyxswc/splicefuzz,"Command line of splicefuzz, a fuzzer whose campaigns can be repeated exactly"
+2026-12-27T21:52:08.172532Z,tk-axfault,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Bounded generation-safe fault-request broker state
+2026-12-27T21:52:26.442738Z,espeak-ng-oxide-data-dict-bn,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for bn_dict
+2026-12-27T21:52:53.017214Z,reforge-adequate-manpage,0.1.0,0,0,,Check Debian adequate tag documentation against a build listing and render the Markdown manual from decoded entries.
+2026-12-27T21:55:32.925981Z,pdfc-ccitt,0.1.0,0,0,https://github.com/megabyte0x/pdf-common,"CCITT Group 3 and Group 4 fax decoding for PDF images, written from scratch"
+2026-12-27T21:55:35.91452Z,aribrs-capi,0.1.0,0,0,https://github.com/sharriffajar/aribrs,C ABI layer (libzvbi.so.0) for aribrs with 268/268 locked vbi_* symbols
+2026-12-27T21:55:39.370502Z,pdfc-color,0.1.0,0,0,https://github.com/megabyte0x/pdf-common,"PDF color spaces, ICC profiles and PDF functions, written from scratch"
+2026-12-27T21:55:44.591085Z,pdfc-crypto,0.1.0,0,0,https://github.com/megabyte0x/pdf-common,"MD5, SHA-2, RC4 and AES for PDF security handlers and fingerprints, written from scratch (replaces md-5, sha2, aes, cbc, ecb, spark-md5)"
+2026-12-27T21:55:51.93682Z,pdfc-encoding,0.1.0,0,0,https://github.com/megabyte0x/pdf-common,"WHATWG Encoding Standard decoders and encoders plus the PDF text encodings, written from scratch (replaces encoding_rs)"
+2026-12-27T21:55:57.35757Z,pdfc-flate,0.1.0,0,0,https://github.com/megabyte0x/pdf-common,"DEFLATE, zlib, CRC-32 and Adler-32, written from scratch (replaces flate2, miniz_oxide, zlib-rs, crc32fast, adler2, pako)"
+2026-12-27T21:56:07.502078Z,kamerton-determinism,0.1.2,0,0,https://github.com/kernadium/kamerton,Reproducible random number generator (Philox) from the Kamerton project (preview)
+2026-12-27T21:56:08.690608Z,docker-embed-vite-dev-service,0.1.0-alpha,0,0,https://github.com/jzombie/rust-docker-embed,Debug-build Vite dev server support for docker-embed apps: build and run the dev server in Docker directly (callers proxy to it via docker-embed-tiny-http-service)
+2026-12-27T21:56:30.75466Z,kamerton,0.1.2,0,0,https://github.com/kernadium/kamerton,The Rust crates of the Kamerton project under one name (preview)
+2026-12-27T21:58:16.091689Z,tlala,0.1.6,0,0,https://github.com/tinkworks/tlala,"Checks TLA+ specifications, and checks that a Rust program's runs keep to them."
+2026-12-27T21:59:40.843052Z,tinytop-link,0.1.0,0,0,https://github.com/michelabboud/tinytop,"How a TinyTop machine and a hub talk to each other: join line, requests, replies, and the sending loop"
+2026-12-27T22:00:20.801861Z,discrete-event-core,0.1.0,0,0,https://github.com/SuperInstance/discrete-event-core,"Deterministic discrete-event simulation with FIFO resources, seeded replay checksums and M/M/1 analytics, zero dependencies"
+2026-12-27T22:00:37.832689Z,srtrs-core,0.1.0,0,0,https://github.com/sharriffajar/srtrs,"Pure-Rust sans-I/O SRT core engine (wire format, TSBPD, ARQ, session state machine)"
+2026-12-27T22:01:34.386358Z,reader-ir,0.1.0,0,0,https://github.com/linwe2012/reader,"A progressive, capability-negotiated e-book IR, binary codec, and multi-format parser framework (EPUB, AZW3/MOBI, Markdown, TXT)"
+2026-12-27T22:02:08.259647Z,tk-axrcu,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Bounded epoch publication and task-context reclamation primitives
+2026-12-27T22:02:26.510238Z,espeak-ng-oxide-data-dict-bpy,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for bpy_dict
+2026-12-27T22:03:33.99945Z,reforge-adequate-coverage,0.1.0,0,0,,Count Debian adequate warning tags across binary test package descriptions and render the fixture coverage checklist.
+2026-12-27T22:05:23.445104Z,r2e-secrets,0.2.0,0,0,https://github.com/plawn/r2e,"External secret provider engine, generic HTTP/JSON provider, and Infisical backend for R2E"
+2026-12-27T22:05:27.50699Z,r2e-data,0.2.0,0,0,https://github.com/plawn/r2e,"Shared datasource configuration, tag markers, and rotating pool primitives for R2E data backends"
+2026-12-27T22:06:12.977704Z,pdfc-http,0.1.0,0,0,https://github.com/megabyte0x/pdf-common,"Embeddable HTTP/1.1 and WebSocket server on std::net with routing and static files, written from scratch (replaces FlyingFox)"
+2026-12-27T22:07:50.053089Z,rlinux_seccomp,0.0.3,0,0,https://github.com/Voldemat/rlinux_seccomp,Library for seccomp
+2026-12-27T22:09:16.130316Z,hyperlane-plugin-ip-reputation,24.102.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Enterprise zero-allocation IPv4/IPv6 CIDR threat-intelligence, threat-score, Tor/VPN/proxy/datacenter classification, and IP reputation enforcement middleware for Hyperlane featuring a compiled O(1)…"
+2026-12-27T22:10:54.125468Z,gmail-cli,1.0.0,0,0,https://github.com/alexcolls/gmail-cli,Unofficial command line and full-screen inbox for Gmail
+2026-12-27T22:11:29.207724Z,doc-layout-core,0.1.0,0,0,https://github.com/SuperInstance/doc-layout-core,"Document layout geometry: XY-cut reading order, columns, table grids and provenance spans from text boxes, zero dependencies"
+2026-12-27T22:11:38.982042Z,srtrs,0.1.0,0,0,https://github.com/sharriffajar/srtrs,Pure-Rust Sans-I/O SRT Transport & Drop-In libsrt.so.1.5
+2026-12-27T22:12:07.644971Z,tk-axtlb,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Bounded allocation-free SMP TLB and instruction-sync shootdown state
+2026-12-27T22:12:09.196816Z,vpn-cli,3.1.0,0,0,https://github.com/alexcolls/vpn-cli,"One command for every VPN: picks the best, fails over, and routes per app and per site"
+2026-12-27T22:12:26.333606Z,espeak-ng-oxide-data-dict-bs,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for bs_dict
+2026-12-27T22:14:20.234117Z,reforge-anacron-depfile,0.1.0,0,0,,"Add a .d co-target to compiler dependency output using the GNU sed rule from Debian anacron, preserving raw bytes."
+2026-12-27T22:15:19.589925Z,feotest-build,0.1.0,0,0,https://github.com/mavai-org/feotest,Compile declarative text contracts for feotest in a Cargo build script
+2026-12-27T22:15:36.897703Z,runcollect-core,0.1.0,0,0,https://github.com/ynishi/runcollect,Core (SDK) of runcollect: Collect and attribute agent work facts for runchart and public IC dashboards
+2026-12-27T22:15:38.956452Z,runcollect,0.1.0,0,0,https://github.com/ynishi/runcollect,Collect and attribute agent work facts for runchart and public IC dashboards
+2026-12-27T22:16:31.22077Z,pdfc-jpeg,0.1.0,0,0,https://github.com/megabyte0x/pdf-common,"JPEG encoder and decoder (baseline, extended and progressive), written from scratch (replaces MozJPEG and libjpeg-turbo via @jsquash/jpeg)"
+2026-12-27T22:19:02.980438Z,cargo-buildpass,0.2.2,0,0,https://github.com/eddyflores100-lang/cargo-buildpass,Review Rust dependency graph changes before building
+2026-12-27T22:19:33.200843Z,mindpalace-core,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,"Deterministic maths, colours, time and RNG for MindPalace"
+2026-12-27T22:19:47.221075Z,mindpalace-platform,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,Lifecycle events and platform service seams shared by Android and desktop
+2026-12-27T22:19:59.15658Z,mindpalace-audio,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,"Real-time stereo mixer with AAudio, cpal, and headless backends"
+2026-12-27T22:20:11.17464Z,mindpalace-schema,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,Strict declarative scene and manifest types
+2026-12-27T22:20:20.963216Z,mindpalace-ecs,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,Deterministic entity storage on top of hecs
+2026-12-27T22:22:08.20865Z,tk-irq-framework,0.2.0,0,0,https://github.com/chenty2333/TheKernel,A no_std dynamic IRQ registration and dispatch framework
+2026-12-27T22:22:27.387423Z,espeak-ng-oxide-data-dict-ca,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ca_dict
