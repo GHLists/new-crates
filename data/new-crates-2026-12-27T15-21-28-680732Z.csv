@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T14:21:07.03669Z,adit-db,0.1.0,0,0,https://github.com/10wpressure/adit,"SQL client for scripts and AI agents with JSON output, read-only defaults and a Vim-style terminal UI"
+2026-12-27T14:22:43.313162Z,exact-int-linalg,0.1.1,0,0,https://github.com/SuperInstance/exact-int-linalg,"Exact integer linear algebra: Smith and Hermite normal forms, integer kernel, Bareiss determinant and Diophantine solving over i128"
+2026-12-27T14:27:36.183385Z,spezado-service,0.0.0,0,0,https://github.com/spezado/spezado,"The service layer of spezado: a workspace of books, executing commands, workflows"
+2026-12-27T14:27:59.851355Z,svod-plugin-observability,0.1.0,0,0,https://github.com/svod-platform/svod-plugin-observability,Diagnostics for SVOD services and their dependencies.
+2026-12-27T14:28:55.043416Z,flarepayments,0.1.0,0,0,https://github.com/flarepayments/flarepayments-rust,SDK Flare Payments para Rust
+2026-12-27T14:33:46.064807Z,spectral-gap-cert,0.1.2,0,0,https://github.com/SuperInstance/spectral-gap-cert,"Certified spectral gap and Cheeger bounds for graphs: exact conductance, residual eigenvalue enclosures, independently checkable certificates"
+2026-12-27T14:34:00.797684Z,docx4-docbin,0.9.1,0,0,https://github.com/AquilaXk/docx4,Pure-Rust spec-compliant legacy [MS-DOC] CFBF binary parser and .docx lowering bridge
+2026-12-27T14:34:06.565771Z,docx4-formats,0.9.1,0,0,https://github.com/AquilaXk/docx4,"Multi-format document converters (HTML5/MHT, GFM Markdown, ODT/FODT, RTF, FlatOPC, JSON AST, LaTeX, TXT)"
+2026-12-27T14:34:10.371635Z,docx4-query,0.9.1,0,0,https://github.com/AquilaXk/docx4,"Cost-based OOXML Query Optimizer with 64-bit Zone-Map & Bloom predicate pushdown, BitChunk64 math/shape/chart/SmartArt inverted postings, and EXPLAIN ANALYZE telemetry"
+2026-12-27T14:34:12.898775Z,docx4-style,0.9.1,0,0,https://github.com/AquilaXk/docx4,"ECMA-376 §17.7 Style Cascade, XOR Toggle Property Rule, Table Look Precedence, and Unicode Font Slot Router"
+2026-12-27T14:34:19.399942Z,docx4-layout,0.9.1,0,0,https://github.com/AquilaXk/docx4,"ECMA-376 fixed-point multi-story, multi-column, DrawingML/SmartArt, ChartML, Office Math (m:oMath), page-checkpointed sub-ms incremental relayout, and 64-band 2D hit-testing layout engine"
+2026-12-27T14:34:43.057171Z,docx4-pdf,0.9.1,0,0,https://github.com/AquilaXk/docx4,"Pure-Rust spec-compliant PDF 1.7 vector, image, and selectable Unicode ToUnicode CMap exporter for docx4"
+2026-12-27T14:36:37.279599Z,srsendd-proto,0.1.1,0,0,https://github.com/Sentrix-Group/srsendd,"Wire messages and verification rules for srsendd, without I/O"
+2026-12-27T14:36:40.372043Z,srsendd-core,0.1.1,0,0,https://github.com/Sentrix-Group/srsendd,Transfer engine for srsendd
+2026-12-27T14:36:43.759329Z,srsendd,0.1.1,0,0,https://github.com/Sentrix-Group/srsendd,"Command line P2P file transfer: LAN, offline, and long distance"
+2026-12-27T14:37:46.650514Z,spezado-store,0.0.0,0,0,https://github.com/spezado/spezado,Storage and synchronisation of spezado: each set of books an end-to-end encrypted space of kernoid's
+2026-12-27T14:39:12.957534Z,ratatui-rsx-codegen,0.1.0,0,0,https://github.com/dmk/ratatui-rsx,Parser and Rust code generator for ratatui-rsx views
+2026-12-27T14:39:16.145923Z,ratatui-rsx-macros,0.1.0,0,0,https://github.com/dmk/ratatui-rsx,Procedural macros for ratatui-rsx views
+2026-12-27T14:39:19.010384Z,ratatui-rsx,0.1.0,0,0,https://github.com/dmk/ratatui-rsx,Write Ratatui layouts and widgets with a JSX-style Rust macro
+2026-12-27T14:39:57.250846Z,catchr-sdk,0.1.0,0,0,https://github.com/catchr/catchr-rust,Typed asynchronous Catchr public API client
+2026-12-27T14:40:36.71835Z,svod-plugin-platform-api,0.4.0,0,0,https://github.com/svod-platform/svod-plugin-platform-api,Configuration and schema endpoints for SVOD applications.
+2026-12-27T14:44:43.445868Z,docx4-render,0.9.1,0,0,https://github.com/AquilaXk/docx4,"1:1 pixel-accurate page rasterizer with analytical 4x-subscanline TrueType/CFF AA, embedded PNG/JPEG blitting, and native PNG encoder"
+2026-12-27T14:44:50.361013Z,mixing-certificates,0.1.1,0,0,https://github.com/SuperInstance/mixing-certificates,"Mixing certificates for Markov chains: Doeblin minorization, Dobrushin contraction and hitting-time bounds that certify or honestly refuse"
+2026-12-27T14:47:34.835267Z,rubberbandrs-core,0.1.0,0,0,https://github.com/sharriffajar/rubberbandrs,"Pure-Rust STFT phase vocoder, transient detector, and formant preservation core"
+2026-12-27T14:47:48.77141Z,rubberbandrs,0.1.0,0,0,https://github.com/sharriffajar/rubberbandrs,Pure-Rust drop-in librubberband time-stretch and pitch-shift facade
+2026-12-27T14:47:54.447122Z,rubberbandrs-capi,0.1.0,0,0,https://github.com/sharriffajar/rubberbandrs,Drop-in librubberband.so.2 C ABI layer for rubberbandrs
+2026-12-27T14:47:56.006527Z,spezado-tui,0.0.0,0,0,https://github.com/spezado/spezado,The terminal interface of spezado
+2026-12-27T14:48:07.566818Z,cur-cli,0.1.1,0,0,https://github.com/10wpressure/cur,Convert fiat currencies and cryptocurrencies from the command line
+2026-12-27T14:51:13.263199Z,sift-media-core,0.2.0,0,0,https://github.com/plgbrlism/sift,"Core library for sift date sorting, deduplication, and optional ONNX vision grouping"
+2026-12-27T14:54:00.495424Z,simee-emu-elfload,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,"Placeholder for a planned part of simee, iOS simulators and Android emulators from one Rust core. No code yet."
+2026-12-27T14:54:42.129046Z,docx4-session,0.9.1,0,0,https://github.com/AquilaXk/docx4,"Interactive editor session, bit-packed Korean 2-Beolsik Hangul IME automaton, non-destructive Undo-Tree, pixel hit-test cursor control, and real-time OT collaboration"
+2026-12-27T14:55:56.194946Z,manski-bounds,0.1.1,0,0,https://github.com/SuperInstance/manski-bounds,"Partial identification: Manski worst-case, monotone-response and monotone-selection bounds, sensitivity sweeps and breakdown points"
+2026-12-27T14:57:56.34064Z,foglib,0.0.0,0,0,,A new Rust crate.
+2026-12-27T14:58:07.673522Z,plektaro-api,0.0.0,0,0,https://github.com/plektaro/plektaro,"The open API of plektaro: HTTP and JSON, described in OpenAPI, and the embedded web app"
+2026-12-27T15:01:24.745043Z,rangefind,2.0.0,0,0,https://github.com/xjodoin/rangefind,Rangefind query engine: range-packed static search for native and WebAssembly hosts.
+2026-12-27T15:02:07.127465Z,rangefind-build,2.0.0,0,0,https://github.com/xjodoin/rangefind,Standalone JSONL and HTML builder for Rangefind 2.0 static search indexes
+2026-12-27T15:02:17.610645Z,stashcc,1.0.0,0,0,https://github.com/elkhaff/stash-sdk,"Rust client for stash.cc.cd — free anonymous file sharing, no signup, expiring links. Klien Rust untuk stash.cc.cd."
+2026-12-27T15:03:01.258524Z,svod-plugin-settings,0.4.0,0,0,https://github.com/svod-platform/svod-plugin-settings,Persistent configuration and runtime settings for SVOD.
+2026-12-27T15:04:44.47031Z,docx4-engine,0.9.1,0,0,https://github.com/AquilaXk/docx4,"High-level ECMA-376 document command pipeline, workspace tabs, compare/combine, macros, and accessibility audit"
+2026-12-27T15:07:01.11056Z,linear-budget,0.1.1,0,0,https://github.com/SuperInstance/linear-budget,"Budget-typed APIs: move-only linear budget tokens for tokens, money, time and privacy epsilon with exact conservation"
+2026-12-27T15:08:17.504709Z,plektaro-core,0.0.0,0,0,https://github.com/plektaro/plektaro,"The domain of plektaro, without I/O: the events of a work and its rules, signed and verified (RFC 0001), and repositories"
+2026-12-27T15:08:33.652438Z,xl-store,1.34.0,0,0,https://github.com/erikwang2013/oss,"Object storage kernel: xl.meta, erasure coding 8+4, quorum commit, encryption and object locks"
+2026-12-27T15:09:06.568939Z,streamscribe-derive,3.3.1,0,0,https://github.com/mar3ksoftware/StreamScribe.Rust,Derive macro for StreamScribe: #[derive(ScribeModel)] language-level model API
+2026-12-27T15:11:00.884546Z,uxpdf-macros,0.1.0,0,0,https://github.com/k18k/uxide,"The `uxpdf!`, `#[pdf]` and `#[component]` macros of uxpdf."
+2026-12-27T15:11:02.894085Z,uxpdf,0.1.0,0,0,https://github.com/k18k/uxide,"PDF documents as components: invoices, reports and tickets from JSON, in a Rust program, as a command or as WebAssembly."
+2026-12-27T15:14:46.423237Z,docx4-validate,0.9.1,0,0,https://github.com/AquilaXk/docx4,"Empirical ECMA-376 conformance tier validator, XSD/enum domain audit, and surgical package repair"
+2026-12-27T15:18:27.86216Z,plektaro-git,0.0.0,0,0,https://github.com/plektaro/plektaro,"The Git repositories of plektaro on disk, served by the git program"
+2026-12-27T15:18:34.825972Z,tonemill-core,0.0.1,0,0,https://github.com/tonemill-dev/tonemill,"The core of Tonemill, an audio engine: exact time, samples, tempo and meter"
+2026-12-27T15:18:36.387796Z,tonemill,0.0.1,0,0,https://github.com/tonemill-dev/tonemill,An audio engine for applications that make or process sound
+2026-12-27T15:19:09.065487Z,mild,0.0.0,0,0,https://github.com/ZhongRuoyu/mild.git,A minimal linker
+2026-12-27T15:19:19.252755Z,proof-carrying-generation,0.1.1,0,0,https://github.com/SuperInstance/proof-carrying-generation,Proof-carrying generation: untrusted generators emit hash-chained traces with invariant witnesses; a tiny checker certifies or rejects
+2026-12-27T15:20:37.107314Z,paperhako,0.1.0,0,0,https://github.com/tsubaki39/paperhako,Lightweight pure-Rust CPU and WebAssembly inference for small neural networks
