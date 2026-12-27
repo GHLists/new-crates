@@ -1,0 +1,109 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T19:22:09.274599Z,tk-linux-packet,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Validated Linux AF_PACKET policy values and state for no_std kernels
+2026-12-27T19:24:06.640988Z,scafra-messaging-amqp,2.0.0,0,0,https://github.com/Scafra/Scafra,RabbitMQ for the messages of Scafra applications
+2026-12-27T19:25:02.828625Z,rumi-thermal,0.1.0,0,0,https://github.com/ELEOptics/rumi,Steady and transient heat conduction in meshed parts. Part of rumi: start with rumi-fea or rumi-cli
+2026-12-27T19:25:32.123908Z,nalgo-charts-import,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,Translates Pine Script v5 and v6 indicators into the nalgo-charts indicator language
+2026-12-27T19:25:49.877415Z,rih-desktop,0.1.0-alpha.1,0,0,https://github.com/geethudinoyt/rih,Native desktop window and software presentation backend for RIH
+2026-12-27T19:26:04.670633Z,dst-core,0.1.0,0,0,https://github.com/SuperInstance/dst-core,Deterministic simulation testing: seeded virtual-time event simulation with fault injection and seed-replayable traces
+2026-12-27T19:26:44.241968Z,reforge-adequate-lines,0.1.0,0,0,,Read saved Debian adequate pending lists with Go scanner line endings and whole-input length checks.
+2026-12-27T19:27:46.895032Z,concordia,0.1.0,0,0,https://github.com/omanshchoudhary/concordia,"Deterministic Raft consensus for Rust: no I/O in the core, tested by simulation."
+2026-12-27T19:28:03.594781Z,astod_flows,0.1.0-alpha.38,0,0,https://gitlab.com/astod/maypole_astod,"The flows of the Astod kit as plain state, for any toolkit to draw. Experimental"
+2026-12-27T19:28:06.591747Z,astod_dioxus,0.1.0-alpha.38,0,0,https://gitlab.com/astod/maypole_astod,Hooks and components for Dioxus over the Astod kit. Experimental
+2026-12-27T19:28:06.976429Z,cadmpeg-codec-scdoc,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,"Read Ansys SpaceClaim and Discovery OPC packages (.scdoc, .scdocx, .dsco)."
+2026-12-27T19:28:07.364417Z,cadmpeg-codec-skp,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Read SketchUp (.skp) model files.
+2026-12-27T19:28:09.462325Z,cadmpeg-jt,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,"Shared Siemens JT (ISO 14306) framing, compression, scene-graph, and topological mesh parsers."
+2026-12-27T19:28:25.08795Z,rokivisual-core,0.1.0,0,0,https://github.com/moderubias/rokivisual,"Typed drawing scenes, scales, styles and data adapters for Rokivisual"
+2026-12-27T19:28:30.788514Z,rokivisual-plot,0.1.0,0,0,https://github.com/moderubias/rokivisual,"Cartesian axes, layers, marks and custom artists for Rokivisual"
+2026-12-27T19:28:34.272667Z,rokivisual-render,0.1.0,0,0,https://github.com/moderubias/rokivisual,"SVG, standalone HTML, PNG and PDF rendering for Rokivisual"
+2026-12-27T19:28:46.442651Z,macumba-core,0.1.0,0,0,https://github.com/Avaray/macumba,Black magic for silhouettes: mono-pictogram and flat raster to clean SVG.
+2026-12-27T19:28:48.4642Z,rokivisual-stats,0.1.0,0,0,https://github.com/moderubias/rokivisual,Statistical estimators and distribution layers for Rokivisual
+2026-12-27T19:28:51.37379Z,rokivisual-finance,0.1.0,0,0,https://github.com/moderubias/rokivisual,Financial indicators and OHLC chart layers for Rokivisual
+2026-12-27T19:28:51.477479Z,dad-venue-helium,0.1.0,0,0,https://github.com/solana-dad/router,The Helium module: MOBILE and IOT redeemed for the HNT of their treasuries.
+2026-12-27T19:29:01.86501Z,macumba,0.1.0,0,0,https://github.com/Avaray/macumba,"Macumba CLI: black magic for silhouettes, raster pictograms to clean SVG."
+2026-12-27T19:29:05.850414Z,certcrypt-capacity-artifacts,1.0.0,0,0,https://github.com/CERTCRYPT/certcrypt-protocol-core,"CERTCRYPT protocol wire format: closed-schema capacity artifacts, canonicalization, digests and Merkle rules"
+2026-12-27T19:29:47.794942Z,certcrypt-capacity-verify,1.0.0,0,0,https://github.com/CERTCRYPT/certcrypt-protocol-core,"CERTCRYPT protocol verification: capacity evidence, system foundation and manifest resolution, ML-DSA-65 and composite signatures"
+2026-12-27T19:29:53.466548Z,tfb-actions,0.1.0,0,0,https://github.com/IslamBaraka90/fintech-algorithms-rs,"Point-in-time stock splits, cash dividend adjustments, historical index membership and action reconciliation"
+2026-12-27T19:31:18.615239Z,wavegraph-fft,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,Fast Fourier transforms with runtime SIMD selection for WaveGraph
+2026-12-27T19:31:47.688366Z,persian-calendar,0.1.0,0,0,https://github.com/mpzadmin/persian-calendar,"Validated Solar Hijri (Persian) dates with Gregorian conversion, parsing and formatting"
+2026-12-27T19:32:07.928444Z,tk-linux-arch-x86-64,0.2.0,0,0,https://github.com/chenty2333/TheKernel,"x86-64 Linux ABI checks for protection keys, shadow stacks, I/O permissions and xstate"
+2026-12-27T19:33:20.03434Z,wavegraph-delay,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,"Allocation-free delay lines, filters, and digital waveguides for audio synthesis"
+2026-12-27T19:33:47.082407Z,tfb-performance,0.1.0,0,0,https://github.com/IslamBaraka90/fintech-algorithms-rs,"Simple and compounded returns, sample volatility and drawdowns for financial time series"
+2026-12-27T19:33:51.737178Z,rexkit-chat,0.2.0,0,0,https://github.com/ZBGC/rexkit,Rex block with a chat window for Claude Code and Antigravity
+2026-12-27T19:33:52.255964Z,rexkit-review,0.2.0,0,0,https://github.com/ZBGC/rexkit,"Rex block that shows what a coding agent changed each turn, with undo and line comments"
+2026-12-27T19:34:04.27153Z,scafra-messaging-kafka,2.0.0,0,0,https://github.com/Scafra/Scafra,Apache Kafka for the messages of Scafra applications
+2026-12-27T19:34:22.623493Z,rokivisual-science,0.1.0,0,0,https://github.com/moderubias/rokivisual,Scientific fields and spatial projections for Rokivisual
+2026-12-27T19:35:28.341588Z,rnnoisers-capi,0.1.0,0,0,https://github.com/sharriffajar/rnnoisers,Drop-in libbs2b.so.0 C ABI layer for rnnoisers (41 locked bs2b_* symbols)
+2026-12-27T19:35:35.895022Z,rumi-cli,0.1.0,0,0,https://github.com/ELEOptics/rumi,"The rumi command: thermal and structural finite element analysis from JSON files, and servers for AI agents (MCP)"
+2026-12-27T19:35:40.817007Z,nalgo-charts-indicators,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"Indicators for nalgo-charts: the plugin, the engine interface and the built-in ones"
+2026-12-27T19:35:52.48011Z,rih,0.1.0-alpha.1,0,0,https://github.com/geethudinoyt/rih,RIH (Rust Interface Harness) — Batteries-included cross-platform Rust GUI framework
+2026-12-27T19:37:09.138585Z,partial-identification-lp,0.1.0,0,0,https://github.com/SuperInstance/partial-identification-lp,"Sharp partial-identification bounds via conditional linear programs, with primal/dual certificates a checker can verify"
+2026-12-27T19:37:23.571022Z,reforge-adequate-systemd-ids,0.1.0,0,0,,Extract the raw User and Group candidates Debian adequate checks in systemd service files.
+2026-12-27T19:37:25.404856Z,dad-venue-hylo-exchange,0.1.0,0,0,https://github.com/solana-dad/router,"The Hylo Exchange module: hyUSD and a leveraged token against each token that backs them, at Pyth's price less the venue's fee."
+2026-12-27T19:37:32.815135Z,zotz-spec,1.0.1,0,0,https://github.com/The-Hades-Organization/Zotz,The protocol specification model of Zotz and its JSON serialization.
+2026-12-27T19:37:39.052381Z,zotz-capture,1.0.1,0,0,https://github.com/The-Hades-Organization/Zotz,"Capture input for Zotz: pcap and pcapng reading, TCP and UDP stream reassembly, TLS decryption with a key log, and a recording relay."
+2026-12-27T19:37:43.302892Z,zotz-infer,1.0.1,0,0,https://github.com/The-Hades-Organization/Zotz,"Infer message formats, fields and the state machine of an unknown network protocol from captured traffic. Part of Zotz."
+2026-12-27T19:37:49.986588Z,zotz-sim,1.0.1,0,0,https://github.com/The-Hades-Organization/Zotz,"Device simulator engine for protocols inferred from traffic by Zotz: replay, dynamic fields, conversation state and timing."
+2026-12-27T19:37:54.040159Z,zotz-emit,1.0.1,0,0,https://github.com/The-Hades-Organization/Zotz,"Outputs of Zotz from an inferred protocol specification: report, diagram, Wireshark dissector, Kaitai Struct, nom parser, fuzzing grammar and simulator crate."
+2026-12-27T19:40:11.436151Z,laveno,0.0.1,0,0,,The art and architecture of asynchronous execution.
+2026-12-27T19:40:29.878661Z,tfb-backtest,0.1.0,0,0,https://github.com/IslamBaraka90/fintech-algorithms-rs,"Deterministic, long-only bar replay with next-open fills, integer costs, position accounting and audit logs"
+2026-12-27T19:42:10.376133Z,tk-linux-bpf,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Pure Linux eBPF admission and lifecycle policy for no_std kernels
+2026-12-27T19:43:40.65767Z,clustard,0.5.0,0,0,https://github.com/itadinanta/clustard,Membership + rendezvous (HRW) placement + store-backed leases with a generic ask/tell binary message fabric
+2026-12-27T19:44:04.900555Z,scafra-messaging-nats,2.0.0,0,0,https://github.com/Scafra/Scafra,NATS JetStream for the messages of Scafra applications
+2026-12-27T19:44:12.113188Z,lamers,0.1.0,0,0,https://github.com/sharriffajar/lamers,Pure-Rust MP3 Encoder & Drop-In libmp3lame.so.0
+2026-12-27T19:44:25.316745Z,rokivisual,0.1.0,0,0,https://github.com/moderubias/rokivisual,"Composable scientific, statistical and financial charts in Rust"
+2026-12-27T19:45:45.545077Z,rumi-kinematic,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Rigid parts on their seats: how they move under temperature and gravity, and closed-form mount margins. Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T19:45:47.541178Z,nalgo-charts-patterns,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"Chart patterns for nalgo-charts: found on closed bars, drawn with their levels, selected by a press"
+2026-12-27T19:46:09.913733Z,cadmpeg-codec-jt,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,"Inspect and decode standalone Siemens JT (.jt, ISO 14306) files."
+2026-12-27T19:46:12.591123Z,cadmpeg-codec-plasticity,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Read Plasticity (.plasticity) CAD documents and embedded Parasolid transmit streams.
+2026-12-27T19:47:04.805437Z,tfb-validation,0.1.0,0,0,https://github.com/IslamBaraka90/fintech-algorithms-rs,"Expanding, rolling and walk-forward evaluations, purged folds, embargo audits and look-ahead checks"
+2026-12-27T19:47:51.257774Z,reforge-adequate-sysvinit-ids,0.1.0,0,0,,Extract Debian adequate user and group candidates from saved SysV init scripts without executing shell code.
+2026-12-27T19:47:52.166296Z,poduum,0.1.0,0,0,https://gitlab.com/nodeto/poduum,Daemon that keeps rootless Podman image size within a threshold
+2026-12-27T19:48:09.124732Z,dad-venue-jup-earn,0.1.0,0,0,https://github.com/solana-dad/router,The Jupiter Lend Earn module: a token lent for its jlToken and back.
+2026-12-27T19:48:13.504379Z,info-geometry-cert,0.1.0,0,0,https://github.com/SuperInstance/info-geometry-cert,"Information geometry on the simplex with numeric certificates: dual e/m geodesics, Bregman projections, natural gradient"
+2026-12-27T19:48:24.95036Z,zotz-review,1.0.1,0,0,https://github.com/The-Hades-Organization/Zotz,Hex view and terminal review of an inferred protocol specification over a capture. Part of Zotz.
+2026-12-27T19:48:50.588Z,wavegraph-codec,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,Shared allocation-free packet decoding primitives for WaveGraph
+2026-12-27T19:49:12.832081Z,wavegraph-vm,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,Bounded verifier and block interpreter for WaveGraph signal bytecode
+2026-12-27T19:50:49.17559Z,lynxpoint-core,0.1.0,0,0,https://github.com/rustgenomics/lynxpoint,"Core pure-Rust engine for base-pair chromatin loop anchor refinement, protocol-adaptive CTCF footprinting, extrusion polarity, and four-strand QC"
+2026-12-27T19:50:52.459243Z,lynxpoint,0.1.0,0,0,https://github.com/rustgenomics/lynxpoint,"Single-pass base-pair decoding of chromatin loop anchors, CTCF footprints, and extrusion polarity from raw 3D genome reads"
+2026-12-27T19:52:08.110001Z,tk-linux-perf,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Pure Linux perf event ABI validation policy
+2026-12-27T19:54:04.547632Z,scafra-notifications,2.0.0,0,0,https://github.com/Scafra/Scafra,"Notifications of Scafra applications by mail, database, webhook and live channel"
+2026-12-27T19:55:15.26603Z,lamers-capi,0.1.0,0,0,https://github.com/sharriffajar/lamers,C ABI layer (libmp3lame.so.0) for lamers
+2026-12-27T19:55:32.619235Z,majestix-shader-build,0.1.0,0,0,https://github.com/zinedinp/majestix,"For build scripts: GLSL to SPIR-V with glslc, and from that SPIR-V the GLSL, DXIL and DXBC the majestix backends take"
+2026-12-27T19:55:37.727333Z,majestix-aa,0.1.0,0,0,https://github.com/zinedinp/majestix,"Anti-aliasing over majestix-core's backend traits: one layer for every technique (FXAA, SSAA, MSAA, TAA), each behind its feature"
+2026-12-27T19:55:53.514128Z,nalgo-charts-renko,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,Renko bricks for nalgo-charts
+2026-12-27T19:55:55.535535Z,rumi-materials,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Mechanical and thermal material properties, each with its source and the temperatures it holds for. Part of rumi: start with rumi-fea or rumi-cli"
+2026-12-27T19:56:43.937698Z,dad-venue-huma,0.1.0,0,0,https://github.com/solana-dad/router,The Huma module: USDC deposited for a mode's token (PST) and withdrawn at once.
+2026-12-27T19:58:20.397573Z,cadmpeg-codec-vwx,0.7.18,0,0,https://github.com/cadmpeg/cadmpeg,Read Vectorworks binary document files.
+2026-12-27T19:58:27.972303Z,reforge-adequate-dbus-ids,0.1.0,0,0,,List account references Debian adequate would inspect in a decoded D-Bus policy file inventory.
+2026-12-27T19:58:41.531202Z,telar-markdown,0.2.4,0,0,https://github.com/AdrielGBM/telar,"Markdown for Telar: a text read into blocks an application can walk, search and draw."
+2026-12-27T19:58:53.018015Z,zotz-sims,1.0.1,0,0,https://github.com/The-Hades-Organization/Zotz,"Manager of simulators generated by Zotz: catalogue, builds, fleets in the background and an MCP server."
+2026-12-27T19:59:18.655886Z,cost-algebra,0.1.0,0,0,https://github.com/SuperInstance/cost-algebra,"Portable deterministic cost algebra: versioned pricing schedules, hash-chained fuel receipts, cross-runtime cost equivalence"
+2026-12-27T19:59:36.271462Z,wgmesh-core,0.1.0,0,0,https://github.com/FerrisMind/wgmesh,"Core types, errors and contracts for WgMesh"
+2026-12-27T19:59:38.506673Z,wgmesh-cpu,0.1.0,0,0,https://github.com/FerrisMind/wgmesh,CPU reference backend for WgMesh
+2026-12-27T19:59:39.667737Z,wgmesh-gpu-testkit,0.1.0,0,0,https://github.com/FerrisMind/wgmesh,Headless wgpu test harness for WgMesh
+2026-12-27T19:59:40.569192Z,wgmesh-io,0.1.0,0,0,https://github.com/FerrisMind/wgmesh,"WgMesh mesh file I/O for OBJ, PLY and STL"
+2026-12-27T19:59:44.094434Z,wgmesh-gpu,0.1.0,0,0,https://github.com/FerrisMind/wgmesh,"wgpu context, buffer pool, pipeline cache and WGSL primitives for WgMesh"
+2026-12-27T20:00:24.477156Z,bitmapsbrs-capi,0.1.0,0,0,https://github.com/sharriffajar/bitmapsbrs,C ABI layer (libbitmapsub.so.0) for bitmapsbrs
+2026-12-27T20:02:06.716894Z,tk-linux-profile,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Static Linux personality composition contracts for independent OS adapters
+2026-12-27T20:02:15.904611Z,hyperlane-plugin-adaptive-timeout,24.102.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Enterprise zero-overhead EWMA and rolling log2-bucket p99 latency-driven adaptive request timeout and deadline budget controller middleware plugin for Hyperlane with lock-free 128-byte aligned latenc…
+2026-12-27T20:02:56.423071Z,cellhus-node-macro,0.1.0,0,0,https://github.com/cellhus/cellhus,"Procedural macros for cellhus-node, the cellhus node SDK for Rust"
+2026-12-27T20:02:58.015919Z,cellhus-node,0.1.0,0,0,https://github.com/cellhus/cellhus,SDK for writing cellhus nodes in Rust
+2026-12-27T20:04:03.588342Z,scafra-proxy,2.0.0,0,0,https://github.com/Scafra/Scafra,"Puts a Scafra application in front of an old system, and takes over one route at a time"
+2026-12-27T20:04:14.502533Z,telar-grammars,0.2.4,0,0,https://github.com/AdrielGBM/telar,"Languages for Telar's code_view and markdown to color: the common ones, or some two hundred."
+2026-12-27T20:05:33.273806Z,note-merge,0.1.0,0,0,https://github.com/osdlc/osdlc,"Three-way merge for two edits to one Markdown note: front matter by key, text by lines and then words. A clash comes back with both versions and the base, never a guess. Also a Git merge driver."
+2026-12-27T20:06:03.442132Z,nalgo-charts-scene,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"nalgo-charts paint calls as triangles, clips and glyph quads over one coverage atlas"
+2026-12-27T20:06:17.941718Z,wgmesh-uv,0.1.0,0,0,https://github.com/FerrisMind/wgmesh,Charts and UV unwrap for WgMesh
+2026-12-27T20:06:25.412627Z,rumi-fea,0.1.0,0,0,https://github.com/ELEOptics/rumi,"Thermal and structural finite element analysis: from dimensions or a STEP file to temperature, displacement and stress"
+2026-12-27T20:07:29.11736Z,dad-venue-m-swap,0.1.0,0,0,https://github.com/solana-dad/router,"The M Swap module: the dollars backed by M0's M, swapped one for another at what each is worth."
+2026-12-27T20:08:05.542639Z,deckly-draw,0.0.1,0,0,https://github.com/deckly-app/Deckly,How Deckly draws what a plugin shows on a key
+2026-12-27T20:09:02.945057Z,reforge-adequate-account-check,0.1.0,0,0,,"Replay Debian adequate missing user and group diagnostics for one package across systemd, D-Bus and SysV snapshots."
+2026-12-27T20:09:28.383898Z,zotz,1.0.1,0,0,https://github.com/The-Hades-Organization/Zotz,Infer a network protocol from pcap traffic and run a simulator of the device. The `zotz` command.
+2026-12-27T20:10:22.129332Z,sheaf-persistence,0.1.0,0,0,https://github.com/SuperInstance/sheaf-persistence,"Persistent cellular sheaf cohomology over exact rationals: Betti curves, restriction-map ranks, barcode intervals"
+2026-12-27T20:11:25.794966Z,deintrs,0.1.0,0,0,https://github.com/sharriffajar/deintrs,"Pure-Rust video deinterlacing facade (yadif, bwdif, estdif)"
+2026-12-27T20:12:07.625713Z,tk-linux-rseq,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Pure Linux restartable-sequence ABI and lifecycle policy for no_std kernels
+2026-12-27T20:14:03.355788Z,scafra-storage,2.0.0,0,0,https://github.com/Scafra/Scafra,"Files on disk, in S3, Azure and Google Cloud with one API, for Scafra applications"
+2026-12-27T20:15:16.496957Z,hyperlane-plugin-bandwidth-limit,24.102.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-overhead lock-free token-bucket bandwidth shaping and byte-pacing middleware plugin for Hyperlane combining 32-stripe cache-line-aligned atomic GCRA per-client, per-route, and global byte limite…"
+2026-12-27T20:15:48.791034Z,tsenta,0.3.0,0,0,https://github.com/tsenta/tsenta-rust,A typed Rust client for the Tsenta partner API.
+2026-12-27T20:16:11.489826Z,nalgo-charts-sessions,0.1.0,0,0,https://github.com/vakharwalad23/nalgo-charts,"Shaded time ranges of a trading day, a plugin of nalgo-charts"
+2026-12-27T20:16:16.274301Z,wgmesh,0.1.0,0,0,https://github.com/FerrisMind/wgmesh,"Mesh processing, cleanup, simplification, BVH queries, remeshing and UV unwrapping with CPU and wgpu backends"
+2026-12-27T20:18:16.900403Z,dad-venue-memefun,0.1.0,0,0,https://github.com/solana-dad/router,"MemeFun as a protocol module: one launch curve per coin that never graduates, paid in wrapped SOL, priced from the curve's account alone."
