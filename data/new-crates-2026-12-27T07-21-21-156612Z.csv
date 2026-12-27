@@ -1,0 +1,83 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T06:23:56.642288Z,guiraffe-dnd,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Typed drag and drop, sortable collections, and window docking"
+2026-12-27T06:25:46.118975Z,lance-idempotent-commit,0.1.1,0,0,https://github.com/dentiny/lance-idempotent-commit,Idempotent append commits for Lance datasets
+2026-12-27T06:27:15.926065Z,hyperlane-plugin-priority-hints,24.57.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path RFC 9218 HTTP Priority Hints middleware for Hyperlane supporting typed HttpPriority (u=0..=7, i), zero-alloc Structured Fields Dictionary parsing with 16-byte NEON/SSE2 and 8…"
+2026-12-27T06:28:05.272395Z,bc-db,0.1.28,0,0,https://github.com/kotan-tech/boardcraft-engines,"BoardCraft game databases from the command line: import, list, search and explore records of 18 board games (PGN, PDN, SGF, KIF)"
+2026-12-27T06:29:48.512706Z,tc_asn1_pkcs,0.1.0,0,0,https://github.com/TomiCheng/tc_asn1,"PKCS #1, #3, #5, #7, #8, #9, #10 and #12 structures on top of tc_asn1."
+2026-12-27T06:30:18.550249Z,rpt-render,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"End-to-end render orchestrator: a decoded rpt Report + its data → paginated Page IR, ready for any output backend"
+2026-12-27T06:31:51.872977Z,guiraffe-timeline,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Time-based editors for GPUI: a shared time axis, Gantt charts, DAW/animation tracks, dope sheets and curve editors."
+2026-12-27T06:31:54.889404Z,simee-emu-pciaddr,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"Which PCI config byte, MSI-X entry or doorbell a guest's access names, proved in Lean with Aeneas."
+2026-12-27T06:35:04.254475Z,rahakott,0.0.4,0,0,https://github.com/v1rtl/rahakott,An Ethereum CLI wallet with local key storage and human-readable transaction previews
+2026-12-27T06:37:01.234338Z,egui-flow-editor,0.1.1,0,0,https://github.com/faizanali2k05/egui-flow,A data-first node editor widget for egui applications
+2026-12-27T06:38:16.310045Z,hyperlane-plugin-referrer-policy,24.57.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path W3C Referrer Policy response middleware and optional inbound Referer origin/hotlink guard plugin for Hyperlane with precompiled Arc<str> multi-token fallback chains, segment-…"
+2026-12-27T06:39:05.045358Z,elysia-fs-fat32,0.2.2,0,0,https://github.com/tyler274/Elysia,FAT32 filesystem driver built on vfs
+2026-12-27T06:39:09.193644Z,elysia-fs-overlay,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std union/overlay filesystem (overlayfs) built on vfs and sync
+2026-12-27T06:39:13.129169Z,elysia-fs-squashfs,0.2.2,0,0,https://github.com/tyler274/Elysia,SquashFS filesystem driver built on vfs
+2026-12-27T06:39:17.48472Z,elysia-fs-sys,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std static sysfs virtual filesystem built on vfs
+2026-12-27T06:39:22.173669Z,elysia-fs-tmpfs,0.2.2,0,0,https://github.com/tyler274/Elysia,In-memory temporary filesystem (tmpfs) built on vfs and memory
+2026-12-27T06:40:57.578848Z,rpt-mcp,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"Pure-Rust Model Context Protocol (MCP) server for inspecting, searching, validating, exporting, and rendering Crystal Reports (.rpt) files"
+2026-12-27T06:42:01.330433Z,simee-emu-peermem,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"vhost-user and vfio-user peers' memory tables, ring translation and region accesses, proved in Lean with Aeneas."
+2026-12-27T06:42:21.442997Z,guiraffe-charts,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Composable, canvas-rendered charts for GUIraffe"
+2026-12-27T06:42:55.099596Z,giong-mcp-server,1.6.39,0,0,https://github.com/giong-run/Giong,"Write MCP servers on the giong runtime: a tool is an async fn, its JSON Schema comes from serde"
+2026-12-27T06:45:20.840534Z,kira-matrix-core,0.1.0,0,0,https://github.com/ARyaskov/kira-matrix,"Validated sparse storage, views and numerical operations for KIRA"
+2026-12-27T06:45:32.758172Z,kira-matrix-cli,0.1.0,0,0,https://github.com/ARyaskov/kira-matrix,Command-line interface for the KIRA matrix toolkit
+2026-12-27T06:45:35.379975Z,trusty-markdown,0.6.0,0,0,https://github.com/bobmatnyc/trusty-tools,"Converts local documents (PDF, DOCX, PPTX, HTML, CSV) to Markdown: a library, a CLI and an MCP stdio server."
+2026-12-27T06:45:48.549994Z,kira-matrix-io,0.1.0,0,0,https://github.com/ARyaskov/kira-matrix,"Matrix Market, SciPy NPZ and AnnData exchange for KIRA"
+2026-12-27T06:46:41.016333Z,inl-stt,0.1.0,0,0,https://github.com/NomaDamas/im-not-llm,"On-device multilingual speech-to-text (Whisper) engine for CPU, Metal, CUDA, DirectML, CoreML/ANE, ROCm, and OpenVINO"
+2026-12-27T06:47:42.716424Z,kira-matrix,0.1.0,0,0,https://github.com/ARyaskov/kira-matrix,Typed sparse numerical matrix operations for the KIRA ecosystem
+2026-12-27T06:51:00.267517Z,qtcloud-infra-cli,0.2.0-alpha.1,0,0,https://github.com/quanttide/qtcloud-infra,量潮基础设施云 CLI：读写 provider 的期望状态、观测快照、漂移与变更
+2026-12-27T06:51:48.460067Z,rpt-render-cli,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"The `rpt-render` command-line renderer: a decoded .rpt/.rpt.kdl + its data (saved data, live DB, XML/XSD, JSON, or CSV) → PDF / PDF/A / PDF/UA / SVG / HTML / CSV / TSV / JSON rows / XLSX"
+2026-12-27T06:52:07.012574Z,simee-emu-pipeframe,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"The goldfish pipe's guest-controlled command page and transfer bounds and the pipe services' message framing, proved in Lean with Aeneas."
+2026-12-27T06:52:46.754477Z,guiraffe-overlays,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Overlay stack: modals manager, drawers, popovers, context menus, toasts, spotlight, desktop notifications."
+2026-12-27T06:53:56.573232Z,hitechcloud-core,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-rust-core,"Shared foundation for the HiTechCloud Rust framework integrations (axum, actix-web)"
+2026-12-27T06:54:23.852239Z,hitechcloud-ai,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-ai-sdk,Official Rust SDK for HiTechCloud AI Hub — AI Gateway
+2026-12-27T06:54:28.584962Z,hitechcloud-ai-shield,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-ai-shield-sdk,Official Rust SDK for HiTechCloud AI Shield
+2026-12-27T06:54:31.057765Z,reforge-adduser-flags,0.1.0,0,0,,"Preview how Debian adduser combines repeated flags for name checks, password prompts, home creation and verbosity."
+2026-12-27T06:54:33.644978Z,hitechcloud-compute,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-compute-sdk,Official Rust SDK for HiTechCloud Compute
+2026-12-27T06:54:38.498765Z,hitechcloud-datacenter,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-datacenter-sdk,Official Rust SDK for HiTechCloud Data Center
+2026-12-27T06:54:40.3422Z,toshi-markdown,0.1.0,0,0,https://github.com/toshicloud/markdown,"Streaming CommonMark/GFM Markdown renderer producing styled, wrapped terminal lines"
+2026-12-27T06:55:32.030245Z,seqpack,0.1.0,0,0,https://github.com/dentiny/seqpack,Deterministic sequence packing and token balancing for LLM training
+2026-12-27T06:56:15.720352Z,fourier-optics,0.1.0,0,0,https://github.com/SuperInstance/fourier-optics,Fourier Optics — Rust implementation with the SuperInstance polyformalism canary wired in.
+2026-12-27T06:56:46.938001Z,attos-sdk,0.1.0,0,0,https://github.com/attos-sh/attos-rust,Rust client SDK for Attos with OpenAPI-generated types and WebSocket stream cache
+2026-12-27T06:57:40.546018Z,xlsx6-edit,0.3.1,0,0,https://github.com/AquilaXk/xlsx6,"Pure-Rust document editor engine with invertible undo/redo mutations, pivot/filter/validation, collaboration diff, JSON action bridge, and incremental XLSX recalculation"
+2026-12-27T06:57:48.53386Z,dotignore,0.1.0,0,0,https://github.com/d-daemon/dotignore,Build .*ignore files from github/gitignore templates
+2026-12-27T06:57:50.643822Z,xlsx6-formats,0.3.1,0,0,https://github.com/AquilaXk/xlsx6,"Pure-Rust BIFF8 XLS, ODS/OpenFormula, RFC4180/CP949 CSV, Markdown/HTML/LaTeX/SQL codecs, PowerQuery M-expressions, OLAP cubes, LP/MILP solver, ETS/Monte Carlo forecasting, and dense matrix analytics…"
+2026-12-27T06:57:54.475307Z,xlsx6-render,0.3.1,0,0,https://github.com/AquilaXk/xlsx6,"Pure-Rust TrueType SFNT rasterizer, vector canvas, OOXML chart renderer, horizontal/vertical print paginator, and PDF 1.7 /FontFile2 writer"
+2026-12-27T06:57:59.319979Z,xlsx6,0.3.1,0,0,https://github.com/AquilaXk/xlsx6,"Zero-dependency pure-Rust spreadsheet engine facade re-exporting grid, formula, OOXML, editor, formats/analytics, and TrueType/PDF renderer APIs"
+2026-12-27T06:58:24.207193Z,s2-spec,0.4.1,0,0,https://github.com/sylin-org/s2,"Canonical resource catalog, bounded contexts, LinqR policies, and typed records for S²."
+2026-12-27T06:58:26.000441Z,s2-media,0.4.1,0,0,https://github.com/sylin-org/s2,"Demand-driven audio, display, encoding, and composable LinqR media pipelines for S²."
+2026-12-27T06:58:28.015828Z,s2-engine,0.4.1,0,0,https://github.com/sylin-org/s2,"Ingest-agnostic execution engine, query parser, cold discovery, watches, and shared MCP dispatcher for S²."
+2026-12-27T06:58:30.009836Z,s2-adapter-windows,0.4.1,0,0,https://github.com/sylin-org/s2,"Native Win32, DXGI GPU VRAM, SetupAPI/CfgMgr32, IP Helper, WASAPI, and Service Control Manager adapter for S²."
+2026-12-27T06:58:31.98195Z,s2-adapter-linux,0.4.1,0,0,https://github.com/sylin-org/s2,"Native Linux procfs, sysfs (PCIe/USB/DRM/net), systemd, OpenRC, and runit adapter for S²."
+2026-12-27T07:00:05.668454Z,tracestore,0.1.0,0,0,https://github.com/phil65/tracestore,"Fast readers for the conversations coding agents keep on disk (Claude Code, Zed)"
+2026-12-27T07:00:59.692877Z,pgx2-contracts,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"Shared fixed-point geometry, security budgets, and hashing primitives for pgx2"
+2026-12-27T07:01:10.118209Z,cho,0.1.0,0,0,https://github.com/NozdormuCDN/cho,"Standalone pure-Rust etcd v3-compatible distributed consensus store powered by windlord QUIC WAN replication, three-tier storage (RegionWal + S3-FIFO + redb MVCC), and AES-256-GCM."
+2026-12-27T07:01:15.86263Z,by-bearing,0.1.0,0,0,https://github.com/SuperInstance/by-bearing,"How far away something is, from its direction alone, and an honest answer when that cannot be known"
+2026-12-27T07:01:21.721961Z,which-way,0.1.0,0,0,https://github.com/SuperInstance/which-way,"How strongly does a push act? Toss a coin before each one, and the answer holds through any drift, any noise, and an opponent"
+2026-12-27T07:01:57.497308Z,guiraffe-chat,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Retained, virtualized agent chat with bounded streaming and native Markdown."
+2026-12-27T07:02:13.431271Z,simee-emu-rammap,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"Which guest addresses are RAM and where a bootloader puts a kernel, proved in Lean with Aeneas."
+2026-12-27T07:02:30.39433Z,rpt-viewer,1.3.0,0,0,https://github.com/BlueBlock/rpt-forge,"Interactive Windows desktop Crystal Reports (.rpt) viewer with Win32 GDI rendering, thumbnails, group-tree outline, object inspector, zoom, live search, print preview, native printing, and PDF/SVG/HT…"
+2026-12-27T07:07:50.797199Z,mldsa-avx512,0.1.0,0,0,https://github.com/hzpwe/mldsa-avx512,8-way AVX-512 batch ML-DSA-44 (FIPS 204) signature verifier for Solana Edgenet
+2026-12-27T07:08:29.969391Z,falcon512-avx512,0.1.0,0,0,https://github.com/hzpwe/falcon512-avx512,8-way AVX-512 batch Falcon-512 / FN-DSA-512 signature verifier for post-quantum Solana
+2026-12-27T07:08:44.759631Z,s2-adapter-freebsd,0.4.1,0,0,https://github.com/sylin-org/s2,"Native FreeBSD sysctl, ZFS, GEOM, pciconf, rc.d, sockstat, and OSS mixer adapter for S²."
+2026-12-27T07:08:51.327816Z,statistical-learning,0.1.0,0,0,https://github.com/SuperInstance/statistical-learning,"Statistical learning in Rust — regression, classification, clustering, cross-validation, feature selection"
+2026-12-27T07:09:01.632327Z,solana-pq-wire,0.1.0,0,0,https://github.com/hzpwe/solana-pq-wire,"Pure-Rust lossless wire codec, epoch pubkey interning, and witness pruning for Solana post-quantum (ML-DSA-44 & Falcon-512) transactions"
+2026-12-27T07:09:17.999033Z,hitechcloud-domain,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-domain-sdk,Official Rust SDK for HiTechCloud Domains & DNS
+2026-12-27T07:09:41.211875Z,brush-ocap-winnow-args-adapter,0.1.0-rc.1,0,0,https://github.com/hartsock/brush,winnow-args adapter for brush builtins
+2026-12-27T07:12:00.321887Z,pgx2-calc,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"IEEE-754 decimal formula parser, evaluator, and dependency graph for pgx2 tables"
+2026-12-27T07:12:19.157896Z,simee-emu-ticks,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"The x86 timers' tick arithmetic: HPET, PIT and PM timer counts and deadlines, proved in Lean with Aeneas."
+2026-12-27T07:12:34.299065Z,guiraffe-mermaid,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Standalone Mermaid diagram viewer control (pan/zoom, theming)."
+2026-12-27T07:13:47.393364Z,reforge-addgroup-plan,0.1.0,0,0,,"Replay Debian addgroup creation decisions offline, distinguishing an existing system group from a new groupadd attempt."
+2026-12-27T07:15:41.171131Z,tensa-hub,0.15.0,0,0,https://github.com/tyrchen/tensa,"Unified zero-Python Hugging Face Hub client, validated cache layout, and resumable downloader for tensa"
+2026-12-27T07:15:57.362685Z,tensa-guidance,0.15.0,0,0,https://github.com/tyrchen/tensa,Model-independent token constraints and JSON validation for Tensa
+2026-12-27T07:16:55.667075Z,vmafrs-core,0.1.0,0,0,https://github.com/sharriffajar/vmafrs,"Core pure-Rust VMAF feature extractors, model evaluator, and pooling"
+2026-12-27T07:17:01.29351Z,tensa-inkling2,0.15.0,0,0,https://github.com/tyrchen/tensa,"Backend-generic Metal / CUDA looped MoE inference engine for Inkling-2 (inkling2_loop) with NVFP4/MXFP8 weights, AttnRes, SConv, and RelBias attention"
+2026-12-27T07:17:16.631588Z,vmafrs,0.1.0,0,0,https://github.com/sharriffajar/vmafrs,Pure-Rust VMAF video quality engine
+2026-12-27T07:17:24.448413Z,vmafrs-capi,0.1.0,0,0,https://github.com/sharriffajar/vmafrs,Drop-in libvmaf.so.3 C ABI compatibility layer for vmafrs
+2026-12-27T07:17:48.784949Z,tensa-cosyvoice3,0.15.0,0,0,https://github.com/tyrchen/tensa,Backend-generic Fun-CosyVoice 3.0 native GPU TTS and bi-streaming synthesis engine on tensa-core and tensa-ops
+2026-12-27T07:17:53.915557Z,fete,0.1.0,0,0,https://github.com/dkushner/fete,"Calendars of open days and hours, defined in Rust or YAML"
+2026-12-27T07:17:55.457827Z,fete-markets,0.1.0,0,0,https://github.com/dkushner/fete,Exchange calendars for the fete crate
+2026-12-27T07:18:57.753773Z,s2-fleet,0.4.1,0,0,https://github.com/sylin-org/s2,"Fleet discovery, Koi verified member IPC, trust gating, and federated query fan-out for S²."
+2026-12-27T07:19:54.78863Z,spectral-graph-core,0.1.0,0,0,https://github.com/SuperInstance/spectral-graph-core,"Mathematically elegant spectral graph theory in pure Rust — Laplacian, eigenvalues, conservation ratio, Fiedler analysis"
+2026-12-27T07:20:43.580045Z,hitechcloud-payconnect,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-payconnect-sdk,Official Rust SDK for HiTechCloud Pay Connect
+2026-12-27T07:21:14.66787Z,coboundary-core,0.1.0,0,0,https://github.com/SuperInstance/coboundary-core,"One operator L = delta^T delta: graph, sheaf, and connection Laplacians as stalk choices of a single coboundary construction, with spectrum, cohomology (ker L), coherence (||delta x||^2), and diffusi…"
