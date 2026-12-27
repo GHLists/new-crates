@@ -1,0 +1,76 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T07:22:24.790435Z,simee-emu-virtq,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"The split virtqueue's index arithmetic and descriptor-chain walk, proved in Lean with Aeneas."
+2026-12-27T07:22:31.705266Z,trev-quinn-udp,0.1.0,0,0,https://trev.zip/forks/quinn,UDP sockets with ECN information for the QUIC transport protocol. Fork of quinn-udp for trev-quinn.
+2026-12-27T07:22:42.871407Z,pgx2-crypto,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"Pure-Rust AES-CBC, PBKDF2-HMAC, and IWPV2 encryption/decryption engine"
+2026-12-27T07:22:48.427997Z,flux-vm-core,0.1.1,0,0,https://github.com/SuperInstance/flux-vm-core,"One FLUX constraint VM: mini/std/edge/thor are resource profiles of a single step function, not separate machines"
+2026-12-27T07:23:05.69339Z,guiraffe-markdown,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,Fast Markdown viewer control with optional Mermaid support.
+2026-12-27T07:23:15.563909Z,trev-quinn-proto,0.1.0,0,0,https://trev.zip/forks/quinn,State machine for the QUIC transport protocol. Fork of quinn-proto for trev-quinn.
+2026-12-27T07:23:21.679433Z,plato-tile-core,0.1.0,0,0,https://github.com/SuperInstance/plato-tile-core,"One Tile type + stage traits: the plato-tile pipeline reinvented as a conserved lifecycle (validate/score/dedup/store/search/version/codec as stages, not formats)"
+2026-12-27T07:23:57.216689Z,trev-quinn,0.1.0,0,0,https://trev.zip/forks/quinn,"Versatile QUIC transport protocol implementation. Fork of quinn with BBRv3, reliable stream resets and multipath failover."
+2026-12-27T07:24:15.872336Z,reforge-adduser-prompts,0.1.0,0,0,,Replay Debian adduser confirmation prompts offline to find where a scripted account setup would wait for input.
+2026-12-27T07:25:51.60074Z,vmafrs-gpu,0.1.0,0,0,https://github.com/sharriffajar/vmafrs,Optional cross-vendor wgpu compute backend and heatmap exporter for vmafrs
+2026-12-27T07:29:10.586763Z,s2-web,0.4.1,0,0,https://github.com/sylin-org/s2,"HTTP REST API, Server-Sent Events streams, HTTP MCP transport, and embedded Web Console for S²."
+2026-12-27T07:31:00.984887Z,lau-mirror-symmetry,0.1.0,0,0,https://github.com/SuperInstance/lau-mirror-symmetry,"Mirror symmetry — the duality between symplectic and complex geometry: Calabi-Yau manifolds, Hodge diamonds, Gromov-Witten invariants, quantum cohomology, mirror maps, and homological mirror symmetry"
+2026-12-27T07:31:11.257796Z,hitechcloud-registrar,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-registrar-sdk,Official Rust SDK for HiTechCloud Registrar
+2026-12-27T07:32:32.60071Z,simee-emu-vsockcredit,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"virtio-vsock's credit accounting (wrapping counters, in-flight bytes, packet sizes), proved in Lean with Aeneas."
+2026-12-27T07:32:45.402238Z,elysia-proc-vm,0.2.2,0,0,https://github.com/tyler274/Elysia,"Process virtual-memory management (VMAs, memory maps, CoW, ELF loading)"
+2026-12-27T07:32:50.712642Z,elysia-lib,0.2.3,0,0,https://github.com/tyler274/Elysia,Architecture-independent kernel building blocks for operating systems
+2026-12-27T07:33:39.225104Z,guiraffe-code,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,Virtualized read-only code surfaces with independent analysis overlays.
+2026-12-27T07:34:41.828269Z,reforge-adduser-mode,0.1.0,0,0,,Predict the Debian adduser or addgroup operation and explain conflicting group options and positional argument errors.
+2026-12-27T07:35:13.968995Z,pgx2-equation,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"LaTeX and MathML parser, symbol catalog, and math box typesetter for pgx2"
+2026-12-27T07:35:17.474274Z,pgx2-font,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"Pure-Rust TrueType/OpenType/TTC parser, outline extractor, and font registry"
+2026-12-27T07:36:25.863608Z,abspack,2.3.0,0,0,https://github.com/spedygiorgio/abs-numerical-methods-core,"ABS (Abaffy-Broyden-Spedicato) methods for linear systems, least squares, optimisation, nonlinear and integer equations"
+2026-12-27T07:38:14.40144Z,dandori,0.0.0,0,0,https://github.com/dandori-rs/dandori,A cost-aware distributed runtime for Rust. This version holds no code yet.
+2026-12-27T07:39:24.025775Z,sylin-s2,0.4.1,0,0,https://github.com/sylin-org/s2,"Single-binary Semantic Substrate CLI, Web Console, and MCP server for inspecting and operating Windows, Linux, and FreeBSD hosts."
+2026-12-27T07:40:24.053828Z,l16-more-about-cargo,0.1.0,0,0,,Learning about cargo
+2026-12-27T07:41:19.020767Z,bald-pe-incr-drop,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-27T07:41:38.555881Z,hitechcloud-sender,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-sender-sdk,Official Rust SDK for HiTechCloud Sender
+2026-12-27T07:42:49.039868Z,simee-emu-x86dec,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"x86 instruction decoding in the form an interpreter and a code generator need, against the CPU model the guest is offered."
+2026-12-27T07:44:06.757336Z,guiraffe-mcp,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Let MCP clients and scripts drive a GUIraffe app: its controls and stores, and tools of its own."
+2026-12-27T07:46:04.308331Z,pgx2-image,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"Pure-Rust PNG, JPEG, GIF, WebP, BMP, and TIFF image decoder/encoder"
+2026-12-27T07:47:18.161274Z,tickline,0.1.0,0,0,https://github.com/alejandroad/Tickline,"Small, accessible charts with no dependencies: data in, a drawn scene out, as SVG or JSON."
+2026-12-27T07:48:35.135349Z,coshamo,0.3.52,0,0,https://github.com/rudof-project/rudof,"Common Shapes Model: a data model that represents ShEx schemas, SHACL shapes graphs, DCTAP profiles and rdf-config models"
+2026-12-27T07:51:20.110979Z,sc-error-macros,0.2.0,0,0,https://github.com/randlee/sc-compose,"The generator behind `sc_error::error_codes!`. Depend on `sc-error`, not on this crate."
+2026-12-27T07:52:00.64578Z,guiraffe-commands,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Context-aware command registry, keybindings, menu and Spotlight adapter."
+2026-12-27T07:52:06.021554Z,hitechcloud-status-page,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-status-page-sdk,Official Rust SDK for HiTechCloud Status Page
+2026-12-27T07:52:57.437239Z,simee-emu-x86math,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"The arithmetic under simee's x86-64 translator: TLB checks, code line masks, jump displacements, point tables and cache regions, proved in Lean with Aeneas."
+2026-12-27T07:54:49.76719Z,duckytalk,1.0.1,0,0,https://github.com/rohrsben/duckytalk,Talk to DuckyPads
+2026-12-27T07:55:04.86461Z,reforge-adduser-primary,0.1.0,0,0,,"Preview the primary GID, private group creation and initial supplementary group for a regular Debian adduser account."
+2026-12-27T07:56:26.243196Z,hitechcloud-payconnect-web,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-payconnect-rust-web,"axum and actix-web integration for HiTechCloud Pay Connect (webhook verification, shared client)"
+2026-12-27T07:59:20.742337Z,pgx2-shaping,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"OpenType GSUB/GPOS, UAX #9 BiDi, Hangul/CJK line breaking, and vertical layout"
+2026-12-27T08:00:03.486208Z,slowql,2.0.1,0,0,https://github.com/slowql/slowql,"Next-generation SQL static analyzer: Security, Performance, Reliability, Compliance, Cost, Quality"
+2026-12-27T08:00:06.700104Z,jazz-voicing-engine,0.1.0,0,0,https://github.com/SuperInstance/jazz-voicing-engine-rs,"Jazz piano voicing generator with voice leading, comping patterns, and walking bass lines — Rust port of SuperInstance/jazz-voicing-engine"
+2026-12-27T08:00:29.432736Z,entropy-codec,0.1.1,0,0,https://github.com/SuperInstance/entropy-codec,"Entropy as budget, codecs as transforms ranked by measured redundancy R = L - H(X): one Huffman, RLE, LZ77, BWT+MTF+Huffman, zero dependencies"
+2026-12-27T08:00:32.802735Z,koiast,0.3.0,0,0,https://github.com/Visecy/koicore,"Core AST, span, and diagnostic types for KoiLang"
+2026-12-27T08:00:34.421834Z,ldasta,0.2.0,0,0,https://github.com/shrydar/ldasta,An opinionated high-performance NMOS 6502 assembly toolkit
+2026-12-27T08:00:38.470308Z,laravel-rust-pdf-merge-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-pdf-merge,"Rust port of setasign/fpdi: framework-free PDF parser, page template importer, minimal FPDF writer, and PDFMerger. Community package, not affiliated with Laravel."
+2026-12-27T08:00:41.436978Z,laravel-rust-pdf-merge,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-pdf-merge,"Rust port of setasign/fpdi: parse existing PDFs, import pages as templates, and merge PDFs with the webklex/laravel-pdfmerger API. Community package, not affiliated with Laravel."
+2026-12-27T08:01:12.821049Z,simee-emu-x86walk,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"The x86-64 page walk and the TLB invalidation rules, proved in Lean with Aeneas."
+2026-12-27T08:02:30.415545Z,guiraffe-datagrid,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Virtualized, zero-copy data grid: millions of rows, pinned/resizable/reorderable columns, sort, filter, selection, inline edit."
+2026-12-27T08:03:16.955049Z,lau-gradient-ricci,0.1.0,0,0,https://github.com/SuperInstance/lau-gradient-ricci,"Ricci curvature of information geometry: Fisher metric, Riemann/Ricci curvature, Bakry-Émery theory, and spectral gap on statistical manifolds"
+2026-12-27T08:06:15.688257Z,hyperlane-plugin-alt-svc,24.69.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path RFC 7838 HTTP Alternative Services (Alt-Svc / Alt-Used) middleware plugin for Hyperlane with precompiled Arc<str> multi-entry headers, HTTP/3 discovery presets, segment-bound…"
+2026-12-27T08:06:56.136276Z,hitechcloud-registrar-web,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-registrar-rust-web,"axum and actix-web integration for HiTechCloud Registrar (webhook verification, shared client)"
+2026-12-27T08:07:39.510328Z,plughost-thread,0.0.0,0,0,https://github.com/emulette/plughost,Realtime scheduling for an application's audio threads
+2026-12-27T08:07:42.41765Z,plughost-for-asio,0.0.0,0,0,https://github.com/emulette/plughost,Opens ASIO drivers on Windows as audio devices of plughost-device
+2026-12-27T08:09:03.216647Z,pgx2-snappy,1.1.2,0,0,https://github.com/AquilaXk/pgx2,SWAR-accelerated IWA Snappy framing compressor and decompressor
+2026-12-27T08:11:22.365896Z,simee-png,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"Screenshots as PNGs, compressed and read back in strips on several threads. Any PNG reader opens them."
+2026-12-27T08:11:27.706772Z,rlib-link,0.2.0,0,0,https://github.com/NTT1906/rlib-link,"A zero-configuration, cross-platform Rust build deduplicator using RUSTC_WRAPPER and filesystem hardlinks"
+2026-12-27T08:12:59.426773Z,guiraffe-devtools,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Opt-in GUIraffe render inspector, frame profiler and state time travel"
+2026-12-27T08:13:16.564582Z,reforge-adduser-membership,0.1.0,0,0,,"Audit Debian adduser supplementary groups offline to find missing groups, repeated requests and dropped member names."
+2026-12-27T08:13:41.260826Z,bloq_sim,0.3.0,0,0,https://github.com/inmzhang/bloq,Interactive Clifford and near-Clifford quantum simulation with factored active qubits.
+2026-12-27T08:13:57.856021Z,uwui-app,0.0.0,0,0,https://github.com/Slime-Corp/uwui,"The crate that an application on uwui names: its start in one call, on each platform. In development, not usable yet: this version only keeps the name."
+2026-12-27T08:14:03.394238Z,uwui-types,0.0.0,0,0,https://github.com/Slime-Corp/uwui,"The types that uwui's core shares with what stands beside it: input, times and colors. In development, not usable yet: this version only keeps the name."
+2026-12-27T08:14:05.641596Z,uwui-render,0.0.0,0,0,https://github.com/Slime-Corp/uwui,"uwui's renderer: its display lists drawn by the GPU. In development, not usable yet: this version only keeps the name."
+2026-12-27T08:14:06.948174Z,uwui-agent,0.0.0,0,0,https://github.com/Slime-Corp/uwui,"uwui's core for AI agents: the session through which a tool reads and drives a program. In development, not usable yet: this version only keeps the name."
+2026-12-27T08:14:09.431258Z,uwui-desktop,0.0.0,0,0,https://github.com/Slime-Corp/uwui,"uwui's desktop host: an application's windows and their frames. In development, not usable yet: this version only keeps the name."
+2026-12-27T08:14:21.760586Z,algtop-rs,0.1.0,0,0,https://github.com/SuperInstance/algtop-rs,"Algebraic topology in Rust — simplicial homology, cohomology, Mayer-Vietoris, homotopy groups, CW complexes"
+2026-12-27T08:14:28.340309Z,bloq_viz,0.3.0,0,0,https://github.com/inmzhang/bloq,"glTF scenes, HTML viewers and action DAG diagrams for Bloq block graphs."
+2026-12-27T08:15:17.174493Z,india-toolkit,0.1.0,0,0,https://github.com/webmonks-technologies/india-toolkit-rust,"GSTIN validation, CGST/SGST/IGST split, rupee format, amounts in words and financial years for India"
+2026-12-27T08:17:16.747363Z,bloq_editor_worker,0.3.0,0,0,https://github.com/inmzhang/bloq,"Headless compilation, BLOG analysis, ZX layout and session recovery for the Bloq editor."
+2026-12-27T08:17:24.785831Z,hitechcloud-sender-web,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-sender-rust-web,"axum and actix-web integration for HiTechCloud Sender (webhook verification, shared client)"
+2026-12-27T08:19:00.281004Z,thin-rust-fixed-hash,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-fixed-hash; the first usable version is 0.1.0
+2026-12-27T08:19:18.050387Z,pgx2-wire,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"Zero-dependency IWA protobuf wire codec, column masks, and dirty bitsets"
+2026-12-27T08:19:35.410019Z,popnow,0.1.0,0,0,https://github.com/popnow-ai/popnow-rust,"Official Rust SDK for the PopNow multimodal AI API (video, image, audio, and music generation)"
+2026-12-27T08:21:11.561478Z,parley-vous-core,0.4.0,0,0,https://github.com/flyingrobots/parley-vous,"The Parley-vous core: every protocol rule, written once; it reaches the outside world only through its ports."
+2026-12-27T08:21:36.762874Z,parley-vous,0.4.0,0,0,https://github.com/flyingrobots/parley-vous,Run Parley-vous tools and read their receipts with the native Rust host.
+2026-12-27T08:21:41.497803Z,simee-aap,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"The Android Auto projection protocol's head unit side: framing, the version and TLS handshake, service discovery and the control channel, over any byte stream."
