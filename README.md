@@ -8,89 +8,89 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 08:21 UTC
+## Latest list — 2026-12-27 09:18 UTC
 
-New crates published between 2026-12-27 07:21 UTC and 2026-12-27 08:21 UTC.
+New crates published between 2026-12-27 08:21 UTC and 2026-12-27 09:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-27T08-21-56-221349Z.csv)
+[Full CSV](data/new-crates-2026-12-27T09-18-39-76212Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-27 07:22:24 | [simee-emu-virtq](https://crates.io/crates/simee-emu-virtq) | 0.5.1 | 0 | The split virtqueue's index arithmetic and descriptor-chain walk, proved in Lea… |
-| 2026-12-27 07:22:31 | [trev-quinn-udp](https://crates.io/crates/trev-quinn-udp) | 0.1.0 | 0 | UDP sockets with ECN information for the QUIC transport protocol. Fork of quinn… |
-| 2026-12-27 07:22:42 | [pgx2-crypto](https://crates.io/crates/pgx2-crypto) | 1.1.2 | 0 | Pure-Rust AES-CBC, PBKDF2-HMAC, and IWPV2 encryption/decryption engine |
-| 2026-12-27 07:22:48 | [flux-vm-core](https://crates.io/crates/flux-vm-core) | 0.1.1 | 0 | One FLUX constraint VM: mini/std/edge/thor are resource profiles of a single st… |
-| 2026-12-27 07:23:05 | [guiraffe-markdown](https://crates.io/crates/guiraffe-markdown) | 0.3.0 | 0 | Fast Markdown viewer control with optional Mermaid support. |
-| 2026-12-27 07:23:15 | [trev-quinn-proto](https://crates.io/crates/trev-quinn-proto) | 0.1.0 | 0 | State machine for the QUIC transport protocol. Fork of quinn-proto for trev-qui… |
-| 2026-12-27 07:23:21 | [plato-tile-core](https://crates.io/crates/plato-tile-core) | 0.1.0 | 0 | One Tile type + stage traits: the plato-tile pipeline reinvented as a conserved… |
-| 2026-12-27 07:23:57 | [trev-quinn](https://crates.io/crates/trev-quinn) | 0.1.0 | 0 | Versatile QUIC transport protocol implementation. Fork of quinn with BBRv3, rel… |
-| 2026-12-27 07:24:15 | [reforge-adduser-prompts](https://crates.io/crates/reforge-adduser-prompts) | 0.1.0 | 0 | Replay Debian adduser confirmation prompts offline to find where a scripted acc… |
-| 2026-12-27 07:25:51 | [vmafrs-gpu](https://crates.io/crates/vmafrs-gpu) | 0.1.0 | 0 | Optional cross-vendor wgpu compute backend and heatmap exporter for vmafrs |
-| 2026-12-27 07:29:10 | [s2-web](https://crates.io/crates/s2-web) | 0.4.1 | 0 | HTTP REST API, Server-Sent Events streams, HTTP MCP transport, and embedded Web… |
-| 2026-12-27 07:31:00 | [lau-mirror-symmetry](https://crates.io/crates/lau-mirror-symmetry) | 0.1.0 | 0 | Mirror symmetry — the duality between symplectic and complex geometry: Calabi-Y… |
-| 2026-12-27 07:31:11 | [hitechcloud-registrar](https://crates.io/crates/hitechcloud-registrar) | 0.1.0 | 0 | Official Rust SDK for HiTechCloud Registrar |
-| 2026-12-27 07:32:32 | [simee-emu-vsockcredit](https://crates.io/crates/simee-emu-vsockcredit) | 0.5.1 | 0 | virtio-vsock's credit accounting (wrapping counters, in-flight bytes, packet si… |
-| 2026-12-27 07:32:45 | [elysia-proc-vm](https://crates.io/crates/elysia-proc-vm) | 0.2.2 | 0 | Process virtual-memory management (VMAs, memory maps, CoW, ELF loading) |
-| 2026-12-27 07:32:50 | [elysia-lib](https://crates.io/crates/elysia-lib) | 0.2.3 | 0 | Architecture-independent kernel building blocks for operating systems |
-| 2026-12-27 07:33:39 | [guiraffe-code](https://crates.io/crates/guiraffe-code) | 0.3.0 | 0 | Virtualized read-only code surfaces with independent analysis overlays. |
-| 2026-12-27 07:34:41 | [reforge-adduser-mode](https://crates.io/crates/reforge-adduser-mode) | 0.1.0 | 0 | Predict the Debian adduser or addgroup operation and explain conflicting group… |
-| 2026-12-27 07:35:13 | [pgx2-equation](https://crates.io/crates/pgx2-equation) | 1.1.2 | 0 | LaTeX and MathML parser, symbol catalog, and math box typesetter for pgx2 |
-| 2026-12-27 07:35:17 | [pgx2-font](https://crates.io/crates/pgx2-font) | 1.1.2 | 0 | Pure-Rust TrueType/OpenType/TTC parser, outline extractor, and font registry |
-| 2026-12-27 07:36:25 | [abspack](https://crates.io/crates/abspack) | 2.3.0 | 0 | ABS (Abaffy-Broyden-Spedicato) methods for linear systems, least squares, optim… |
-| 2026-12-27 07:38:14 | [dandori](https://crates.io/crates/dandori) | 0.0.0 | 0 | A cost-aware distributed runtime for Rust. This version holds no code yet. |
-| 2026-12-27 07:39:24 | [sylin-s2](https://crates.io/crates/sylin-s2) | 0.4.1 | 0 | Single-binary Semantic Substrate CLI, Web Console, and MCP server for inspectin… |
-| 2026-12-27 07:40:24 | [l16-more-about-cargo](https://crates.io/crates/l16-more-about-cargo) | 0.1.0 | 0 | Learning about cargo |
-| 2026-12-27 07:41:19 | [bald-pe-incr-drop](https://crates.io/crates/bald-pe-incr-drop) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-27 07:41:38 | [hitechcloud-sender](https://crates.io/crates/hitechcloud-sender) | 0.1.0 | 0 | Official Rust SDK for HiTechCloud Sender |
-| 2026-12-27 07:42:49 | [simee-emu-x86dec](https://crates.io/crates/simee-emu-x86dec) | 0.5.1 | 0 | x86 instruction decoding in the form an interpreter and a code generator need,… |
-| 2026-12-27 07:44:06 | [guiraffe-mcp](https://crates.io/crates/guiraffe-mcp) | 0.3.0 | 0 | Let MCP clients and scripts drive a GUIraffe app: its controls and stores, and… |
-| 2026-12-27 07:46:04 | [pgx2-image](https://crates.io/crates/pgx2-image) | 1.1.2 | 0 | Pure-Rust PNG, JPEG, GIF, WebP, BMP, and TIFF image decoder/encoder |
-| 2026-12-27 07:47:18 | [tickline](https://crates.io/crates/tickline) | 0.1.0 | 0 | Small, accessible charts with no dependencies: data in, a drawn scene out, as S… |
-| 2026-12-27 07:48:35 | [coshamo](https://crates.io/crates/coshamo) | 0.3.52 | 0 | Common Shapes Model: a data model that represents ShEx schemas, SHACL shapes gr… |
-| 2026-12-27 07:51:20 | [sc-error-macros](https://crates.io/crates/sc-error-macros) | 0.2.0 | 0 | The generator behind `sc_error::error_codes!`. Depend on `sc-error`, not on thi… |
-| 2026-12-27 07:52:00 | [guiraffe-commands](https://crates.io/crates/guiraffe-commands) | 0.3.0 | 0 | Context-aware command registry, keybindings, menu and Spotlight adapter. |
-| 2026-12-27 07:52:06 | [hitechcloud-status-page](https://crates.io/crates/hitechcloud-status-page) | 0.1.0 | 0 | Official Rust SDK for HiTechCloud Status Page |
-| 2026-12-27 07:52:57 | [simee-emu-x86math](https://crates.io/crates/simee-emu-x86math) | 0.5.1 | 0 | The arithmetic under simee's x86-64 translator: TLB checks, code line masks, ju… |
-| 2026-12-27 07:54:49 | [duckytalk](https://crates.io/crates/duckytalk) | 1.0.1 | 0 | Talk to DuckyPads |
-| 2026-12-27 07:55:04 | [reforge-adduser-primary](https://crates.io/crates/reforge-adduser-primary) | 0.1.0 | 0 | Preview the primary GID, private group creation and initial supplementary group… |
-| 2026-12-27 07:56:26 | [hitechcloud-payconnect-web](https://crates.io/crates/hitechcloud-payconnect-web) | 0.1.0 | 0 | axum and actix-web integration for HiTechCloud Pay Connect (webhook verificatio… |
-| 2026-12-27 07:59:20 | [pgx2-shaping](https://crates.io/crates/pgx2-shaping) | 1.1.2 | 0 | OpenType GSUB/GPOS, UAX #9 BiDi, Hangul/CJK line breaking, and vertical layout |
-| 2026-12-27 08:00:03 | [slowql](https://crates.io/crates/slowql) | 2.0.1 | 0 | Next-generation SQL static analyzer: Security, Performance, Reliability, Compli… |
-| 2026-12-27 08:00:06 | [jazz-voicing-engine](https://crates.io/crates/jazz-voicing-engine) | 0.1.0 | 0 | Jazz piano voicing generator with voice leading, comping patterns, and walking… |
-| 2026-12-27 08:00:29 | [entropy-codec](https://crates.io/crates/entropy-codec) | 0.1.1 | 0 | Entropy as budget, codecs as transforms ranked by measured redundancy R = L - H… |
-| 2026-12-27 08:00:32 | [koiast](https://crates.io/crates/koiast) | 0.3.0 | 0 | Core AST, span, and diagnostic types for KoiLang |
-| 2026-12-27 08:00:34 | [ldasta](https://crates.io/crates/ldasta) | 0.2.0 | 0 | An opinionated high-performance NMOS 6502 assembly toolkit |
-| 2026-12-27 08:00:38 | [laravel-rust-pdf-merge-core](https://crates.io/crates/laravel-rust-pdf-merge-core) | 0.1.0 | 0 | Rust port of setasign/fpdi: framework-free PDF parser, page template importer,… |
-| 2026-12-27 08:00:41 | [laravel-rust-pdf-merge](https://crates.io/crates/laravel-rust-pdf-merge) | 0.1.0 | 0 | Rust port of setasign/fpdi: parse existing PDFs, import pages as templates, and… |
-| 2026-12-27 08:01:12 | [simee-emu-x86walk](https://crates.io/crates/simee-emu-x86walk) | 0.5.1 | 0 | The x86-64 page walk and the TLB invalidation rules, proved in Lean with Aeneas. |
-| 2026-12-27 08:02:30 | [guiraffe-datagrid](https://crates.io/crates/guiraffe-datagrid) | 0.3.0 | 0 | Virtualized, zero-copy data grid: millions of rows, pinned/resizable/reorderabl… |
-| 2026-12-27 08:03:16 | [lau-gradient-ricci](https://crates.io/crates/lau-gradient-ricci) | 0.1.0 | 0 | Ricci curvature of information geometry: Fisher metric, Riemann/Ricci curvature… |
-| 2026-12-27 08:06:15 | [hyperlane-plugin-alt-svc](https://crates.io/crates/hyperlane-plugin-alt-svc) | 24.69.0 | 0 | Zero-allocation hot-path RFC 7838 HTTP Alternative Services (Alt-Svc / Alt-Used… |
-| 2026-12-27 08:06:56 | [hitechcloud-registrar-web](https://crates.io/crates/hitechcloud-registrar-web) | 0.1.0 | 0 | axum and actix-web integration for HiTechCloud Registrar (webhook verification,… |
-| 2026-12-27 08:07:39 | [plughost-thread](https://crates.io/crates/plughost-thread) | 0.0.0 | 0 | Realtime scheduling for an application's audio threads |
-| 2026-12-27 08:07:42 | [plughost-for-asio](https://crates.io/crates/plughost-for-asio) | 0.0.0 | 0 | Opens ASIO drivers on Windows as audio devices of plughost-device |
-| 2026-12-27 08:09:03 | [pgx2-snappy](https://crates.io/crates/pgx2-snappy) | 1.1.2 | 0 | SWAR-accelerated IWA Snappy framing compressor and decompressor |
-| 2026-12-27 08:11:22 | [simee-png](https://crates.io/crates/simee-png) | 0.5.1 | 0 | Screenshots as PNGs, compressed and read back in strips on several threads. Any… |
-| 2026-12-27 08:11:27 | [rlib-link](https://crates.io/crates/rlib-link) | 0.2.0 | 0 | A zero-configuration, cross-platform Rust build deduplicator using RUSTC_WRAPPE… |
-| 2026-12-27 08:12:59 | [guiraffe-devtools](https://crates.io/crates/guiraffe-devtools) | 0.3.0 | 0 | Opt-in GUIraffe render inspector, frame profiler and state time travel |
-| 2026-12-27 08:13:16 | [reforge-adduser-membership](https://crates.io/crates/reforge-adduser-membership) | 0.1.0 | 0 | Audit Debian adduser supplementary groups offline to find missing groups, repea… |
-| 2026-12-27 08:13:41 | [bloq_sim](https://crates.io/crates/bloq_sim) | 0.3.0 | 0 | Interactive Clifford and near-Clifford quantum simulation with factored active… |
-| 2026-12-27 08:13:57 | [uwui-app](https://crates.io/crates/uwui-app) | 0.0.0 | 0 | The crate that an application on uwui names: its start in one call, on each pla… |
-| 2026-12-27 08:14:03 | [uwui-types](https://crates.io/crates/uwui-types) | 0.0.0 | 0 | The types that uwui's core shares with what stands beside it: input, times and… |
-| 2026-12-27 08:14:05 | [uwui-render](https://crates.io/crates/uwui-render) | 0.0.0 | 0 | uwui's renderer: its display lists drawn by the GPU. In development, not usable… |
-| 2026-12-27 08:14:06 | [uwui-agent](https://crates.io/crates/uwui-agent) | 0.0.0 | 0 | uwui's core for AI agents: the session through which a tool reads and drives a… |
-| 2026-12-27 08:14:09 | [uwui-desktop](https://crates.io/crates/uwui-desktop) | 0.0.0 | 0 | uwui's desktop host: an application's windows and their frames. In development,… |
-| 2026-12-27 08:14:21 | [algtop-rs](https://crates.io/crates/algtop-rs) | 0.1.0 | 0 | Algebraic topology in Rust — simplicial homology, cohomology, Mayer-Vietoris, h… |
-| 2026-12-27 08:14:28 | [bloq_viz](https://crates.io/crates/bloq_viz) | 0.3.0 | 0 | glTF scenes, HTML viewers and action DAG diagrams for Bloq block graphs. |
-| 2026-12-27 08:15:17 | [india-toolkit](https://crates.io/crates/india-toolkit) | 0.1.0 | 0 | GSTIN validation, CGST/SGST/IGST split, rupee format, amounts in words and fina… |
-| 2026-12-27 08:17:16 | [bloq_editor_worker](https://crates.io/crates/bloq_editor_worker) | 0.3.0 | 0 | Headless compilation, BLOG analysis, ZX layout and session recovery for the Blo… |
-| 2026-12-27 08:17:24 | [hitechcloud-sender-web](https://crates.io/crates/hitechcloud-sender-web) | 0.1.0 | 0 | axum and actix-web integration for HiTechCloud Sender (webhook verification, sh… |
-| 2026-12-27 08:19:00 | [thin-rust-fixed-hash](https://crates.io/crates/thin-rust-fixed-hash) | 0.0.0 | 0 | Name holder for thin-rust-fixed-hash; the first usable version is 0.1.0 |
-| 2026-12-27 08:19:18 | [pgx2-wire](https://crates.io/crates/pgx2-wire) | 1.1.2 | 0 | Zero-dependency IWA protobuf wire codec, column masks, and dirty bitsets |
-| 2026-12-27 08:19:35 | [popnow](https://crates.io/crates/popnow) | 0.1.0 | 0 | Official Rust SDK for the PopNow multimodal AI API (video, image, audio, and mu… |
-| 2026-12-27 08:21:11 | [parley-vous-core](https://crates.io/crates/parley-vous-core) | 0.4.0 | 0 | The Parley-vous core: every protocol rule, written once; it reaches the outside… |
-| 2026-12-27 08:21:36 | [parley-vous](https://crates.io/crates/parley-vous) | 0.4.0 | 0 | Run Parley-vous tools and read their receipts with the native Rust host. |
-| 2026-12-27 08:21:41 | [simee-aap](https://crates.io/crates/simee-aap) | 0.5.1 | 0 | The Android Auto projection protocol's head unit side: framing, the version and… |
+| 2026-12-27 08:23:27 | [guiraffe-flamegraph](https://crates.io/crates/guiraffe-flamegraph) | 0.3.0 | 0 | Canvas-rendered flame graphs for GUIraffe |
+| 2026-12-27 08:23:42 | [reforge-adduser-system-fields](https://crates.io/crates/reforge-adduser-system-fields) | 0.1.0 | 0 | Preview which home, shell and comment Debian adduser selects for a new system a… |
+| 2026-12-27 08:24:28 | [uwui-macros](https://crates.io/crates/uwui-macros) | 0.0.0 | 0 | uwui's macros. In development, not usable yet: this version only keeps the name. |
+| 2026-12-27 08:24:34 | [playford-core](https://crates.io/crates/playford-core) | 0.1.0 | 0 | Playford's core: score model, stable IDs, commands, validation, transactions, u… |
+| 2026-12-27 08:24:36 | [playford-theory](https://crates.io/crates/playford-theory) | 0.1.0 | 0 | Music theory engine for Playford: slicing, chord identification, key estimation… |
+| 2026-12-27 08:24:38 | [playford-io](https://crates.io/crates/playford-io) | 0.1.0 | 0 | Text format, MusicXML, MIDI and native file I/O for Playford. |
+| 2026-12-27 08:24:40 | [playford-ai](https://crates.io/crates/playford-ai) | 0.1.0 | 0 | AI provider adapters and feature pipelines for Playford. |
+| 2026-12-27 08:24:40 | [playford-session](https://crates.io/crates/playford-session) | 0.1.0 | 0 | A score being worked on, and what Playford says about it: errors, changes, desc… |
+| 2026-12-27 08:25:30 | [cohomology-ring](https://crates.io/crates/cohomology-ring) | 0.1.0 | 0 | Cup product, cohomology groups, Bockstein homomorphism, and Steenrod squares in… |
+| 2026-12-27 08:27:54 | [hitechcloud-status-page-web](https://crates.io/crates/hitechcloud-status-page-web) | 0.1.0 | 0 | axum and actix-web integration for HiTechCloud Status Page (webhook verificatio… |
+| 2026-12-27 08:31:23 | [duck-fs](https://crates.io/crates/duck-fs) | 1.0.30 | 0 | A fast, self-contained file server with a web UI, WebDAV, access control, and b… |
+| 2026-12-27 08:31:54 | [simee-emu-x86cpu](https://crates.io/crates/simee-emu-x86cpu) | 0.5.1 | 0 | An x86-64 vCPU as data: registers, modes, control register rules, exceptions an… |
+| 2026-12-27 08:33:40 | [guiraffe-flow-core](https://crates.io/crates/guiraffe-flow-core) | 0.3.0 | 0 | GPUI-free graph model for guiraffe-flow: nodes, edges, viewport, hit-testing, s… |
+| 2026-12-27 08:34:30 | [laravel-exception-email](https://crates.io/crates/laravel-exception-email) | 0.1.0 | 0 | Email alerts for server errors in Laravel for Rust, without filling your inbox |
+| 2026-12-27 08:34:46 | [uwui-windowing](https://crates.io/crates/uwui-windowing) | 0.0.0 | 0 | The windowing layer of uwui's desktop host: windows, input and the platform's s… |
+| 2026-12-27 08:35:19 | [playford](https://crates.io/crates/playford) | 0.1.0 | 0 | Command-line tool and MCP server for Playford. |
+| 2026-12-27 08:35:36 | [laravel-document-numbers](https://crates.io/crates/laravel-document-numbers) | 0.1.0 | 0 | Unique, sequential invoice and document numbers for Laravel for Rust |
+| 2026-12-27 08:35:53 | [portmole](https://crates.io/crates/portmole) | 0.2.0 | 0 | A tiny (and pretty) program for viewing + killing ports. |
+| 2026-12-27 08:36:46 | [h1-emergence](https://crates.io/crates/h1-emergence) | 0.1.0 | 0 | H1 cohomology emergence detection — replacing 12,000-line ML anomaly detection… |
+| 2026-12-27 08:38:47 | [afterpose-baryx](https://crates.io/crates/afterpose-baryx) | 0.4.0 | 0 | Thin Baryx 3D SpatialQuery and optional ragdoll adapter for afterpose Foot-Plan… |
+| 2026-12-27 08:40:53 | [hitechcloud-sdk](https://crates.io/crates/hitechcloud-sdk) | 2.1.0 | 0 | Official Rust SDK for the HiTechCloud User API: presets, PAT/JWT auth with refr… |
+| 2026-12-27 08:41:36 | [guiraffe-flow](https://crates.io/crates/guiraffe-flow) | 0.3.0 | 0 | Fast react-flow (xyflow) style node graph editor for GPUI. |
+| 2026-12-27 08:42:01 | [simee-emu-x86gen](https://crates.io/crates/simee-emu-x86gen) | 0.5.1 | 0 | Host machine code for a block of x86-64 guest code, as bytes: nothing here runs… |
+| 2026-12-27 08:44:03 | [hitechcloud-einvoice](https://crates.io/crates/hitechcloud-einvoice) | 0.1.0 | 0 | Official Rust SDK for HiTechCloud eInvoice Connect |
+| 2026-12-27 08:44:09 | [uwui-agent-channel](https://crates.io/crates/uwui-agent-channel) | 0.0.0 | 0 | uwui's channel for AI agents: their session carried between a program and its t… |
+| 2026-12-27 08:44:55 | [reelback-wire](https://crates.io/crates/reelback-wire) | 0.1.0 | 0 | Allocation-free deterministic bit-packing, runtime SchemaTable, and wire valida… |
+| 2026-12-27 08:45:11 | [reelback-derive](https://crates.io/crates/reelback-derive) | 0.1.0 | 0 | Procedural #[derive(Replicate)] macro generating Reelback ComponentSchema and f… |
+| 2026-12-27 08:45:27 | [reelback-core](https://crates.io/crates/reelback-core) | 0.1.0 | 0 | Sans-IO multiplayer timeline, semantic three-lane transport, transactional roll… |
+| 2026-12-27 08:45:35 | [fluent-tray](https://crates.io/crates/fluent-tray) | 0.1.0 | 0 | Windows system tray management and standalone Fluent-style context menus for Ru… |
+| 2026-12-27 08:45:42 | [reelback-simnet](https://crates.io/crates/reelback-simnet) | 0.1.0 | 0 | Deterministic virtual-time network conditioner for Reelback chaos and rollback… |
+| 2026-12-27 08:45:57 | [reelback-baryx](https://crates.io/crates/reelback-baryx) | 0.1.0 | 0 | First-party Tier-3 deterministic physics rollback, reconciliation, portable che… |
+| 2026-12-27 08:46:28 | [moatvm-log](https://crates.io/crates/moatvm-log) | 0.1.0 | 0 | The log of a Moat session as JSON lines |
+| 2026-12-27 08:46:31 | [moatvm-policy](https://crates.io/crates/moatvm-policy) | 0.1.0 | 0 | What the agent in a Moat session may reach: policy file, rules and presets |
+| 2026-12-27 08:46:34 | [moatvm-proto](https://crates.io/crates/moatvm-proto) | 0.1.0 | 0 | The protocol between Moat on the host and moat-init in the microVM, and its hos… |
+| 2026-12-27 08:46:44 | [moatvm-rootfs](https://crates.io/crates/moatvm-rootfs) | 0.1.0 | 0 | Turns OCI images into ext4 root file systems for Moat's microVMs |
+| 2026-12-27 08:46:48 | [moatvm-net](https://crates.io/crates/moatvm-net) | 0.1.0 | 0 | How Moat's proxy and resolver get what the guest sends |
+| 2026-12-27 08:47:53 | [lau-differential-topology](https://crates.io/crates/lau-differential-topology) | 0.1.0 | 0 | Differential topology: smooth manifolds, tangent bundles, differential forms, S… |
+| 2026-12-27 08:48:23 | [akwaba-id-authz](https://crates.io/crates/akwaba-id-authz) | 1.0.1 | 0 | Authorization model of a multi-tenant OpenID Connect provider, a line by line p… |
+| 2026-12-27 08:48:24 | [akwaba-id-oidc](https://crates.io/crates/akwaba-id-oidc) | 1.0.1 | 0 | Protocol core: PKCE, single-use authorization codes, exact redirect URI matching |
+| 2026-12-27 08:48:25 | [akwaba-id-tokens](https://crates.io/crates/akwaba-id-tokens) | 1.0.1 | 0 | Signed tokens (EdDSA, ES256, ML-DSA), key rotation, JWKS and OpenID discovery d… |
+| 2026-12-27 08:48:28 | [akwaba-id-server](https://crates.io/crates/akwaba-id-server) | 1.0.1 | 0 | HTTP server of the OpenID Connect provider: authorization code flow with PKCE,… |
+| 2026-12-27 08:49:44 | [pgx2-container](https://crates.io/crates/pgx2-container) | 1.1.2 | 0 | ZIP/directory bundle reader, deflate codec, and topology detector for .pages |
+| 2026-12-27 08:49:47 | [pgx2-drawable](https://crates.io/crates/pgx2-drawable) | 1.1.2 | 0 | Vector Bezier geometry, contour wrap bit-grids, and drawable scene primitives |
+| 2026-12-27 08:49:51 | [pgx2-table](https://crates.io/crates/pgx2-table) | 1.1.2 | 0 | Bit-packed TST v5 table tiles, cell formats, merge occupancy, and borders |
+| 2026-12-27 08:52:03 | [guiraffe-inputs](https://crates.io/crates/guiraffe-inputs) | 0.3.0 | 0 | Mantine-style inputs missing from GPUI Controls: Chip/ChipGroup, TagsInput, Ran… |
+| 2026-12-27 08:52:10 | [simee-emu-x86interp](https://crates.io/crates/simee-emu-x86interp) | 0.5.1 | 0 | An x86-64 interpreter: one decoded instruction on a vCPU's registers, over a tr… |
+| 2026-12-27 08:54:27 | [uwui-kdl](https://crates.io/crates/uwui-kdl) | 0.0.0 | 0 | uwui's reader of KDL, the notation of its documents. In development, not usable… |
+| 2026-12-27 08:54:27 | [reforge-adduser-upgrade](https://crates.io/crates/reforge-adduser-upgrade) | 0.1.0 | 0 | Preview whether a Debian adduser upgrade would move an old adduser.conf aside o… |
+| 2026-12-27 08:54:32 | [hitechcloud-ekyc](https://crates.io/crates/hitechcloud-ekyc) | 0.1.0 | 0 | Official Rust SDK for HiTechCloud eKYC API |
+| 2026-12-27 08:54:32 | [reelback-relay](https://crates.io/crates/reelback-relay) | 0.1.0 | 0 | Zero-physics Mode C SharedRelayAuthority room server driving any Reelback Trans… |
+| 2026-12-27 08:57:06 | [moatvm-dns](https://crates.io/crates/moatvm-dns) | 0.1.0 | 0 | DNS resolver of a Moat session: answers only names from the policy and never fo… |
+| 2026-12-27 08:57:15 | [hyperlane-plugin-content-type-guard](https://crates.io/crates/hyperlane-plugin-content-type-guard) | 24.69.0 | 0 | Zero-allocation hot-path RFC 9110 Content-Type media-type and charset enforceme… |
+| 2026-12-27 08:58:11 | [overturemaps](https://crates.io/crates/overturemaps) | 0.1.0 | 0 | Async Rust client for Overture Maps data, returning Apache Arrow record batches |
+| 2026-12-27 08:58:57 | [harmonic-analysis](https://crates.io/crates/harmonic-analysis) | 0.1.0 | 0 | Harmonic analysis in Rust — Fourier series, DFT/FFT, wavelets, spectral estimat… |
+| 2026-12-27 09:01:59 | [guiraffe-router](https://crates.io/crates/guiraffe-router) | 0.3.0 | 0 | Typed, TanStack-style routing for GPUI apps: typed routes, per-window history,… |
+| 2026-12-27 09:02:20 | [simee-emu-x86cache](https://crates.io/crates/simee-emu-x86cache) | 0.5.1 | 0 | Which translated blocks exist, where, and what links to what; and when no vCPU… |
+| 2026-12-27 09:04:28 | [id_vatlas](https://crates.io/crates/id_vatlas) | 0.1.0 | 0 | Atlas: a native desktop graph browser for everything your coding agents do; Dio… |
+| 2026-12-27 09:04:35 | [reelback](https://crates.io/crates/reelback) | 0.1.0 | 0 | Engine-agnostic, Sans-IO multiplayer synchronization, rollback, and state-repli… |
+| 2026-12-27 09:04:45 | [uwui-mcp](https://crates.io/crates/uwui-mcp) | 0.0.0 | 0 | uwui's MCP library: an AI agent reads and drives a program on uwui. In developm… |
+| 2026-12-27 09:04:59 | [hitechcloud-gpu](https://crates.io/crates/hitechcloud-gpu) | 0.1.0 | 0 | Official Rust SDK for HiTechCloud Cloud GPU |
+| 2026-12-27 09:05:27 | [laravel-encrypted-api-logs](https://crates.io/crates/laravel-encrypted-api-logs) | 0.1.0 | 0 | Encrypted logs of incoming and outgoing API calls for Laravel for Rust, with se… |
+| 2026-12-27 09:07:23 | [moatvm-proxy](https://crates.io/crates/moatvm-proxy) | 0.1.0 | 0 | Policy proxy of a Moat session: terminates TLS and applies the policy to every… |
+| 2026-12-27 09:10:12 | [lau-dirichlet-space](https://crates.io/crates/lau-dirichlet-space) | 0.1.0 | 0 | Dequantizable Dirichlet Space — the unified mathematical object underlying spec… |
+| 2026-12-27 09:10:33 | [entailkit-chase](https://crates.io/crates/entailkit-chase) | 0.0.0 | 0 | Restricted chase of existential rules under a termination certificate for the E… |
+| 2026-12-27 09:10:36 | [entailkit-contract](https://crates.io/crates/entailkit-contract) | 0.0.0 | 0 | Semantic selections, envelopes and capability records for the EntailKit logic e… |
+| 2026-12-27 09:10:39 | [entailkit-core](https://crates.io/crates/entailkit-core) | 0.0.0 | 0 | Typed handles, diagnostics, structural keys and digests for the EntailKit logic… |
+| 2026-12-27 09:10:42 | [entailkit-datalog](https://crates.io/crates/entailkit-datalog) | 0.0.0 | 0 | Recursive Datalog evaluation with resumption and maintenance for the EntailKit… |
+| 2026-12-27 09:10:45 | [entailkit-entailment](https://crates.io/crates/entailkit-entailment) | 0.0.0 | 0 | Simple, RDF and RDFS materialization with checked closures for the EntailKit lo… |
+| 2026-12-27 09:12:26 | [guiraffe-sheet](https://crates.io/crates/guiraffe-sheet) | 0.3.0 | 0 | Spreadsheet grid for GUIraffe |
+| 2026-12-27 09:14:25 | [reelback-steam](https://crates.io/crates/reelback-steam) | 0.1.0 | 0 | Isolated #![no_std] Valve GameNetworkingSockets / Steamworks semantic 3-lane Tr… |
+| 2026-12-27 09:15:03 | [uwui-accesskit](https://crates.io/crates/uwui-accesskit) | 0.0.0 | 0 | What a uwui interface means, given to screen readers through AccessKit. In deve… |
+| 2026-12-27 09:15:26 | [hitechcloud-hosting-email](https://crates.io/crates/hitechcloud-hosting-email) | 0.1.0 | 0 | Official Rust SDK for HiTechCloud Hosting & Email |
+| 2026-12-27 09:16:13 | [entailkit-evidence](https://crates.io/crates/entailkit-evidence) | 0.0.0 | 0 | Derivations, finite interpretations, failed obligations and result vocabulary f… |
+| 2026-12-27 09:17:18 | [hyperlane-plugin-header-size-guard](https://crates.io/crates/hyperlane-plugin-header-size-guard) | 24.69.0 | 0 | Zero-allocation hot-path enterprise RFC 9110 / OWASP HTTP Request Header & URI… |
+| 2026-12-27 09:17:40 | [moatvm-stack](https://crates.io/crates/moatvm-stack) | 0.1.0 | 0 | The network of a Moat VM on macOS: a packet filter and a TCP/IP stack in a proc… |
 
 ## Data source
 

@@ -1,0 +1,76 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T08:23:27.384644Z,guiraffe-flamegraph,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,Canvas-rendered flame graphs for GUIraffe
+2026-12-27T08:23:42.191398Z,reforge-adduser-system-fields,0.1.0,0,0,,"Preview which home, shell and comment Debian adduser selects for a new system account from options and UID pool fields."
+2026-12-27T08:24:28.019881Z,uwui-macros,0.0.0,0,0,https://github.com/Slime-Corp/uwui,"uwui's macros. In development, not usable yet: this version only keeps the name."
+2026-12-27T08:24:34.966382Z,playford-core,0.1.0,0,0,https://github.com/TekGadgt/playford,"Playford's core: score model, stable IDs, commands, validation, transactions, undo and previews."
+2026-12-27T08:24:36.913208Z,playford-theory,0.1.0,0,0,https://github.com/TekGadgt/playford,"Music theory engine for Playford: slicing, chord identification, key estimation, voice-leading and range checks."
+2026-12-27T08:24:38.630482Z,playford-io,0.1.0,0,0,https://github.com/TekGadgt/playford,"Text format, MusicXML, MIDI and native file I/O for Playford."
+2026-12-27T08:24:40.421451Z,playford-ai,0.1.0,0,0,https://github.com/TekGadgt/playford,AI provider adapters and feature pipelines for Playford.
+2026-12-27T08:24:40.98051Z,playford-session,0.1.0,0,0,https://github.com/TekGadgt/playford,"A score being worked on, and what Playford says about it: errors, changes, descriptions, moving, voicing and undo. Shared by the CLI and the browser."
+2026-12-27T08:25:30.080383Z,cohomology-ring,0.1.0,0,0,https://github.com/SuperInstance/cohomology-ring,"Cup product, cohomology groups, Bockstein homomorphism, and Steenrod squares in algebraic topology"
+2026-12-27T08:27:54.031578Z,hitechcloud-status-page-web,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-status-page-rust-web,"axum and actix-web integration for HiTechCloud Status Page (webhook verification, shared client)"
+2026-12-27T08:31:23.300226Z,duck-fs,1.0.30,0,0,https://github.com/vanduc1102/duck-fs,"A fast, self-contained file server with a web UI, WebDAV, access control, and background tasks"
+2026-12-27T08:31:54.145623Z,simee-emu-x86cpu,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"An x86-64 vCPU as data: registers, modes, control register rules, exceptions and the CPUID answers a guest reads."
+2026-12-27T08:33:40.548391Z,guiraffe-flow-core,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"GPUI-free graph model for guiraffe-flow: nodes, edges, viewport, hit-testing, spatial index, history."
+2026-12-27T08:34:30.635897Z,laravel-exception-email,0.1.0,0,0,https://github.com/webmonks-technologies/laravel-exception-email-rust,"Email alerts for server errors in Laravel for Rust, without filling your inbox"
+2026-12-27T08:34:46.671663Z,uwui-windowing,0.0.0,0,0,https://github.com/Slime-Corp/uwui,"The windowing layer of uwui's desktop host: windows, input and the platform's signal of frames. In development, not usable yet: this version only keeps the name."
+2026-12-27T08:35:19.250541Z,playford,0.1.0,0,0,https://github.com/TekGadgt/playford,Command-line tool and MCP server for Playford.
+2026-12-27T08:35:36.791379Z,laravel-document-numbers,0.1.0,0,0,https://github.com/webmonks-technologies/laravel-document-numbers-rust,"Unique, sequential invoice and document numbers for Laravel for Rust"
+2026-12-27T08:35:53.301148Z,portmole,0.2.0,0,0,https://github.com/Mr-Sunglasses/portmole,A tiny (and pretty) program for viewing + killing ports.
+2026-12-27T08:36:46.200281Z,h1-emergence,0.1.0,0,0,https://github.com/SuperInstance/h1-emergence,"H1 cohomology emergence detection — replacing 12,000-line ML anomaly detection with 127 lines of algebraic topology"
+2026-12-27T08:38:47.472896Z,afterpose-baryx,0.4.0,0,0,https://github.com/Latias94/afterpose,"Thin Baryx 3D SpatialQuery and optional ragdoll adapter for afterpose Foot-Planting, environment probing, and deterministic rollback."
+2026-12-27T08:40:53.93669Z,hitechcloud-sdk,2.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-sdk,"Official Rust SDK for the HiTechCloud User API: presets, PAT/JWT auth with refresh and 2FA, bounded retries, typed errors"
+2026-12-27T08:41:36.124986Z,guiraffe-flow,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,Fast react-flow (xyflow) style node graph editor for GPUI.
+2026-12-27T08:42:01.826324Z,simee-emu-x86gen,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"Host machine code for a block of x86-64 guest code, as bytes: nothing here runs it."
+2026-12-27T08:44:03.900206Z,hitechcloud-einvoice,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-einvoice-sdk,Official Rust SDK for HiTechCloud eInvoice Connect
+2026-12-27T08:44:09.014721Z,uwui-agent-channel,0.0.0,0,0,https://github.com/Slime-Corp/uwui,"uwui's channel for AI agents: their session carried between a program and its tools, on the same machine. In development, not usable yet: this version only keeps the name."
+2026-12-27T08:44:55.302823Z,reelback-wire,0.1.0,0,0,https://github.com/Latias94/reelback,"Allocation-free deterministic bit-packing, runtime SchemaTable, and wire validation gates for Reelback."
+2026-12-27T08:45:11.178471Z,reelback-derive,0.1.0,0,0,https://github.com/Latias94/reelback,Procedural #[derive(Replicate)] macro generating Reelback ComponentSchema and flat [u32] shadow codecs (ADR-0002).
+2026-12-27T08:45:27.029014Z,reelback-core,0.1.0,0,0,https://github.com/Latias94/reelback,"Sans-IO multiplayer timeline, semantic three-lane transport, transactional rollback, and Iris-style shadow replication kernel."
+2026-12-27T08:45:35.634347Z,fluent-tray,0.1.0,0,0,https://github.com/alexticker/fluent-tray,Windows system tray management and standalone Fluent-style context menus for Rust
+2026-12-27T08:45:42.655131Z,reelback-simnet,0.1.0,0,0,https://github.com/Latias94/reelback,Deterministic virtual-time network conditioner for Reelback chaos and rollback testing.
+2026-12-27T08:45:57.272991Z,reelback-baryx,0.1.0,0,0,https://github.com/Latias94/reelback,"First-party Tier-3 deterministic physics rollback, reconciliation, portable checkpoint, and lag-compensation adapter for Baryx."
+2026-12-27T08:46:28.333701Z,moatvm-log,0.1.0,0,0,https://github.com/moatvm/moat,The log of a Moat session as JSON lines
+2026-12-27T08:46:31.09678Z,moatvm-policy,0.1.0,0,0,https://github.com/moatvm/moat,"What the agent in a Moat session may reach: policy file, rules and presets"
+2026-12-27T08:46:34.47551Z,moatvm-proto,0.1.0,0,0,https://github.com/moatvm/moat,"The protocol between Moat on the host and moat-init in the microVM, and its host side"
+2026-12-27T08:46:44.466865Z,moatvm-rootfs,0.1.0,0,0,https://github.com/moatvm/moat,Turns OCI images into ext4 root file systems for Moat's microVMs
+2026-12-27T08:46:48.526171Z,moatvm-net,0.1.0,0,0,https://github.com/moatvm/moat,How Moat's proxy and resolver get what the guest sends
+2026-12-27T08:47:53.273568Z,lau-differential-topology,0.1.0,0,0,https://github.com/SuperInstance/lau-differential-topology,"Differential topology: smooth manifolds, tangent bundles, differential forms, Stokes' theorem, transversality, degree theory, and Euler characteristic"
+2026-12-27T08:48:23.235208Z,akwaba-id-authz,1.0.1,0,0,https://github.com/nionsisre/akwaba-id,"Authorization model of a multi-tenant OpenID Connect provider, a line by line port of the Lean model in proofs/"
+2026-12-27T08:48:24.249142Z,akwaba-id-oidc,1.0.1,0,0,https://github.com/nionsisre/akwaba-id,"Protocol core: PKCE, single-use authorization codes, exact redirect URI matching"
+2026-12-27T08:48:25.170676Z,akwaba-id-tokens,1.0.1,0,0,https://github.com/nionsisre/akwaba-id,"Signed tokens (EdDSA, ES256, ML-DSA), key rotation, JWKS and OpenID discovery document"
+2026-12-27T08:48:28.854307Z,akwaba-id-server,1.0.1,0,0,https://github.com/nionsisre/akwaba-id,"HTTP server of the OpenID Connect provider: authorization code flow with PKCE, token endpoint with refresh token rotation, userinfo, revocation, JWKS and discovery"
+2026-12-27T08:49:44.20861Z,pgx2-container,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"ZIP/directory bundle reader, deflate codec, and topology detector for .pages"
+2026-12-27T08:49:47.597102Z,pgx2-drawable,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"Vector Bezier geometry, contour wrap bit-grids, and drawable scene primitives"
+2026-12-27T08:49:51.41348Z,pgx2-table,1.1.2,0,0,https://github.com/AquilaXk/pgx2,"Bit-packed TST v5 table tiles, cell formats, merge occupancy, and borders"
+2026-12-27T08:52:03.819078Z,guiraffe-inputs,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Mantine-style inputs missing from GPUI Controls: Chip/ChipGroup, TagsInput, RangeSlider, PasswordStrength, Dropzone."
+2026-12-27T08:52:10.512669Z,simee-emu-x86interp,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"An x86-64 interpreter: one decoded instruction on a vCPU's registers, over a trait for what it reaches outside them."
+2026-12-27T08:54:27.504422Z,uwui-kdl,0.0.0,0,0,https://github.com/Slime-Corp/uwui,"uwui's reader of KDL, the notation of its documents. In development, not usable yet: this version only keeps the name."
+2026-12-27T08:54:27.939801Z,reforge-adduser-upgrade,0.1.0,0,0,,Preview whether a Debian adduser upgrade would move an old adduser.conf aside or leave it for review.
+2026-12-27T08:54:32.718276Z,hitechcloud-ekyc,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-ekyc-sdk,Official Rust SDK for HiTechCloud eKYC API
+2026-12-27T08:54:32.789408Z,reelback-relay,0.1.0,0,0,https://github.com/Latias94/reelback,Zero-physics Mode C SharedRelayAuthority room server driving any Reelback TransportDriver (ADR-0004).
+2026-12-27T08:57:06.362546Z,moatvm-dns,0.1.0,0,0,https://github.com/moatvm/moat,DNS resolver of a Moat session: answers only names from the policy and never forwards
+2026-12-27T08:57:15.913121Z,hyperlane-plugin-content-type-guard,24.69.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Zero-allocation hot-path RFC 9110 Content-Type media-type and charset enforcement plus X-Content-Type-Options: nosniff protection middleware plugin for Hyperlane with 16-byte NEON/SSE2 and 8-byte SWA…
+2026-12-27T08:58:11.693285Z,overturemaps,0.1.0,0,0,https://github.com/jjcfrancisco/overturemaps-rs,"Async Rust client for Overture Maps data, returning Apache Arrow record batches"
+2026-12-27T08:58:57.937864Z,harmonic-analysis,0.1.0,0,0,https://github.com/SuperInstance/harmonic-analysis,"Harmonic analysis in Rust — Fourier series, DFT/FFT, wavelets, spectral estimation"
+2026-12-27T09:01:59.126645Z,guiraffe-router,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Typed, TanStack-style routing for GPUI apps: typed routes, per-window history, guards, deep links."
+2026-12-27T09:02:20.279667Z,simee-emu-x86cache,0.5.1,0,0,https://github.com/auto-mobile-oss/simee,"Which translated blocks exist, where, and what links to what; and when no vCPU still runs one."
+2026-12-27T09:04:28.35023Z,id_vatlas,0.1.0,0,0,https://github.com/Industrial/id_vatlas,"Atlas: a native desktop graph browser for everything your coding agents do; Dioxus Native shell, Vello canvas, written in Voltaic on id_effect"
+2026-12-27T09:04:35.098742Z,reelback,0.1.0,0,0,https://github.com/Latias94/reelback,"Engine-agnostic, Sans-IO multiplayer synchronization, rollback, and state-replication microkernel."
+2026-12-27T09:04:45.803442Z,uwui-mcp,0.0.0,0,0,https://github.com/Slime-Corp/uwui,"uwui's MCP library: an AI agent reads and drives a program on uwui. In development, not usable yet: this version only keeps the name."
+2026-12-27T09:04:59.493554Z,hitechcloud-gpu,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-gpu-sdk,Official Rust SDK for HiTechCloud Cloud GPU
+2026-12-27T09:05:27.968804Z,laravel-encrypted-api-logs,0.1.0,0,0,https://github.com/webmonks-technologies/laravel-encrypted-api-logs-rust,"Encrypted logs of incoming and outgoing API calls for Laravel for Rust, with secrets masked"
+2026-12-27T09:07:23.906355Z,moatvm-proxy,0.1.0,0,0,https://github.com/moatvm/moat,Policy proxy of a Moat session: terminates TLS and applies the policy to every request
+2026-12-27T09:10:12.264208Z,lau-dirichlet-space,0.1.0,0,0,https://github.com/SuperInstance/lau-dirichlet-space,"Dequantizable Dirichlet Space — the unified mathematical object underlying spectral theory, ergodic dynamics, information geometry, and tropical limits"
+2026-12-27T09:10:33.061487Z,entailkit-chase,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,Restricted chase of existential rules under a termination certificate for the EntailKit logic engine
+2026-12-27T09:10:36.097099Z,entailkit-contract,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,"Semantic selections, envelopes and capability records for the EntailKit logic engine"
+2026-12-27T09:10:39.188266Z,entailkit-core,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,"Typed handles, diagnostics, structural keys and digests for the EntailKit logic engine"
+2026-12-27T09:10:42.162021Z,entailkit-datalog,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,Recursive Datalog evaluation with resumption and maintenance for the EntailKit logic engine
+2026-12-27T09:10:45.455923Z,entailkit-entailment,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,"Simple, RDF and RDFS materialization with checked closures for the EntailKit logic engine"
+2026-12-27T09:12:26.480428Z,guiraffe-sheet,0.3.0,0,0,https://github.com/hivemind-ai-core/guiraffe,Spreadsheet grid for GUIraffe
+2026-12-27T09:14:25.538658Z,reelback-steam,0.1.0,0,0,https://github.com/Latias94/reelback,Isolated #![no_std] Valve GameNetworkingSockets / Steamworks semantic 3-lane TransportDriver adapter for Reelback (ADR-0003).
+2026-12-27T09:15:03.147871Z,uwui-accesskit,0.0.0,0,0,https://github.com/Slime-Corp/uwui,"What a uwui interface means, given to screen readers through AccessKit. In development, not usable yet: this version only keeps the name."
+2026-12-27T09:15:26.669284Z,hitechcloud-hosting-email,0.1.0,0,0,https://github.com/hitechcloudvn/hitechcloud-hosting-email-sdk,Official Rust SDK for HiTechCloud Hosting & Email
+2026-12-27T09:16:13.902607Z,entailkit-evidence,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,"Derivations, finite interpretations, failed obligations and result vocabulary for the EntailKit logic engine"
+2026-12-27T09:17:18.65783Z,hyperlane-plugin-header-size-guard,24.69.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path enterprise RFC 9110 / OWASP HTTP Request Header & URI DoS Guard middleware for Hyperlane enforcing configurable header count, header name/value/total byte budgets, Cookie byt…"
+2026-12-27T09:17:40.164389Z,moatvm-stack,0.1.0,0,0,https://github.com/moatvm/moat,The network of a Moat VM on macOS: a packet filter and a TCP/IP stack in a process without rights
