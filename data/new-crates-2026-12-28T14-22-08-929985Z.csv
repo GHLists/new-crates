@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T13:21:26.555061Z,varvo-core,0.1.0,0,0,https://github.com/arwenizEr/varvo,Varvo format and store
+2026-12-28T13:22:26.368715Z,espeak-ng-oxide-data-dict-smj,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for smj_dict
+2026-12-28T13:22:29.539716Z,fleet-homology,0.1.0,0,0,https://github.com/SuperInstance/fleet-homology,"H1 cohomology cycle space computation for fleet emergence detection. Computes Betti numbers β0, β1, β2 for fleet topology."
+2026-12-28T13:23:50.981581Z,norlog,0.2.0,0,0,https://github.com/Ellops/norlog,"Power-fail-safe circular record log for raw NOR flash, no_std and without allocation"
+2026-12-28T13:23:53.684132Z,norlog-cli,0.2.0,0,0,https://github.com/Ellops/norlog,"Torture test, wear audit and benchmark for the norlog flash log"
+2026-12-28T13:29:44.513811Z,puy-yaml,0.4.0,0,0,https://github.com/puy-lang/puy,"A YAML 1.2 parser with positions and limits (no dependencies, no I/O)"
+2026-12-28T13:30:16.18904Z,puy-unpack,0.4.0,0,0,https://github.com/puy-lang/puy,Unpacks the runtime and the extensions of a Puy executable into memory or the cache
+2026-12-28T13:30:21.161189Z,code2prompt-mcp,4.4.0,0,0,https://github.com/mufeedvh/code2prompt,"MCP (Model Context Protocol) server for code2prompt, built on the official Rust SDK (rmcp)"
+2026-12-28T13:32:26.512413Z,espeak-ng-oxide-data-dict-sq,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for sq_dict
+2026-12-28T13:33:31.042098Z,si-conservation-diffusion,0.1.0,0,0,https://github.com/SuperInstance/si-conservation-diffusion,Conservation-law-constrained diffusion on agent interaction graphs
+2026-12-28T13:34:05.237082Z,phootprint,0.1.0,0,0,https://github.com/axsaucedo/phootprint,"Shows what fills a disk, in the terminal, on macOS: the sizes of du, and beside each what a delete frees at least. It only reads and never deletes."
+2026-12-28T13:36:14.346094Z,morpheme_segmentation,1.0.0,0,0,https://github.com/luxiant/morpheme_segmenter,"Deterministic pure-Rust word and morpheme segmentation across 39 language families, with pluggable spacy-resf pipeline adapters."
+2026-12-28T13:37:12.300878Z,git-tagger,2.0.0,0,0,https://github.com/cesarferreira/git-tagger,Interactive tool that helps with your git tagging
+2026-12-28T13:37:48.581334Z,oaky-rust-links,0.3.0,0,0,https://github.com/mikbry/oaky,"Links calls, imports and types in Rust source to their definitions, and says which links are guesses."
+2026-12-28T13:42:26.267816Z,espeak-ng-oxide-data-dict-sr,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for sr_dict
+2026-12-28T13:43:43.664237Z,sweep-disk,0.1.0,0,0,https://github.com/ziflex/sweep,Storage analysis for developer machines on macOS and Linux
+2026-12-28T13:44:32.436962Z,hodge_theory,0.1.0,0,0,https://github.com/casey-digennaro/hodge_theory,A Rust library for Hodge_theory
+2026-12-28T13:45:21.410732Z,crawlora-mercari,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-mercari,"Async Rust client for Crawlora's hosted Mercari API. Access public marketplace search, item details, categories and search suggestions. Requires a Crawlora API key."
+2026-12-28T13:45:49.203695Z,lexq,0.1.0,0,0,https://github.com/lexq-io/lexq-sdk-rust,The Rust client for the LexQ execution API.
+2026-12-28T13:45:52.856076Z,crawlora-shop-app,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-shop-app,"Async Rust client for Crawlora's hosted Shop.app API. Access cross-merchant product discovery, variants, reviews, shops and collections. Requires a Crawlora API key."
+2026-12-28T13:45:55.9932Z,crawlora-kroger,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-kroger,"Async Rust client for Crawlora's hosted Kroger API. Access product search, categories, product details, reviews, coupons and store details. Requires a Crawlora API key."
+2026-12-28T13:45:59.659426Z,crawlora-firstdibs,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-firstdibs,"Async Rust client for Crawlora's hosted 1stDibs API. Access luxury marketplace search, categories, designers and product details. Requires a Crawlora API key."
+2026-12-28T13:46:03.055847Z,crawlora-ikea,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-ikea,"Async Rust client for Crawlora's hosted IKEA API. Access product search, product details, categories, availability and store discovery. Requires a Crawlora API key."
+2026-12-28T13:47:19.551041Z,goichi-macros,0.0.1,0,0,https://github.com/goichi-dev/goichi-rs,The derive macros Validate and Input of the web framework goichi
+2026-12-28T13:49:17.321144Z,evamant,0.1.0,0,0,https://github.com/Echopraxium/evamant,"In-memory state shared between threads, changed all or nothing, with rules that can't be bypassed"
+2026-12-28T13:49:47.682134Z,emfsdk-render,0.5.0,0,0,https://github.com/KaiserY/emfsdk,"Pure Rust raster playback and vector, bitmap and text extraction for EMF, EMF+ and WMF"
+2026-12-28T13:50:50.494069Z,flac-tracer,1.0.0,0,0,https://github.com/Xzpy909/flac-tracer,FLAC decoder and encoder with no dependencies and no unsafe code
+2026-12-28T13:52:08.283098Z,ttyr-cli,0.1.0,0,0,https://github.com/ryanjayleyva/ttyr,A minimalist terminal typing speed test with lowercase words tuned for Colemak-DH
+2026-12-28T13:52:25.57869Z,espeak-ng-oxide-data-dict-sv,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for sv_dict
+2026-12-28T13:52:32.751345Z,atomic_nonmax,0.1.0,0,0,https://github.com/GeminiLab/atomic_nonmax,Atomic storage for NonMax integers and Option<NonMax> values
+2026-12-28T13:53:15.624088Z,finnotech,0.1.0,0,0,https://github.com/kfv/finnotech-rs,"Unofficial client for Finnotech: identity, card and IBAN enquiries, accounts and transfers, cheques, credit, bills, SMS, digital signatures and promissory notes"
+2026-12-28T13:55:35.434187Z,pythagorean-quantize,0.1.0,0,0,https://github.com/SuperInstance/pythagorean-quantize,"Pythagorean triples, Eisenstein integers, eigenvalue quantization. Integer Laplacians snap to algebraic numbers. Hexagonal > square. Pure Rust, zero deps."
+2026-12-28T13:56:12.925427Z,moof,0.1.0,0,0,https://github.com/keeleysam/moof,"NSPredicate, NSRegularExpression and other parts of Apple's Foundation, with the same answers that Apple's give"
+2026-12-28T13:57:52.232247Z,crawlora-vinted,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-vinted,"Async Rust client for Crawlora's hosted Vinted API. Access marketplace catalog search, item details, brands and member listings. Requires a Crawlora API key."
+2026-12-28T14:00:48.149679Z,pocketalert,0.1.0,0,0,https://github.com/PocketAlert/pocketalert-rust,"Official Pocket Alert SDK: send push notifications to iOS and Android, ask for an approval on the phone and wait for the answer."
+2026-12-28T14:02:26.225615Z,espeak-ng-oxide-data-dict-sw,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for sw_dict
+2026-12-28T14:06:38.759423Z,lau-ergodic-theory,0.1.0,0,0,https://github.com/SuperInstance/lau-ergodic-theory,"Ergodic theory library: measure-preserving transformations, Birkhoff's theorem, mixing, Kolmogorov-Sinai entropy, Lyapunov exponents, and agent behavior prediction"
+2026-12-28T14:07:56.623879Z,crawlora-epicgames,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-epicgames,"Async Rust client for Crawlora's hosted Epic Games Store API. Access store catalog search, offers, editions, add-ons and achievements. Requires a Crawlora API key."
+2026-12-28T14:08:33.692836Z,bevy_procedural_track,0.1.3,0,0,https://github.com/xenon615/bevy_procedural_track,"Creating roads, barriers and walls using anchor points"
+2026-12-28T14:10:50.716551Z,fil,0.1.0,0,0,https://github.com/therealm-tech/fil,"Groups coding-agent sessions by topic, driven by the agents over MCP"
+2026-12-28T14:12:26.302853Z,espeak-ng-oxide-data-dict-ta,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ta_dict
+2026-12-28T14:13:42.549668Z,tabnas-openapi,0.1.2,0,0,https://github.com/tabnas/openapi,"OpenAPI and Swagger documents, in JSON or YAML, for the tabnas parsing engine: the document as written, or with its references resolved"
+2026-12-28T14:17:40.631163Z,ternary-topology,0.1.0,0,0,https://github.com/SuperInstance/ternary-topology,"Experiment: self-organizing network topology via ternary adjacency. Nodes form edges based on ternary affinity {-1=repel, 0=neutral, +1=attract} with convergence to stable topologies."
+2026-12-28T14:19:18.922598Z,nsh-tone,0.1.3,0,0,,NSH Tone: Tone UI v1.3 design system for Native Shell apps (TSX nshm)
+2026-12-28T14:20:40.506043Z,sisa-resilience-core,0.2.0,0,0,https://github.com/sisaio/sisa-resilience-rs,"Pipelines, settings, result classification and the strategies of Sisa Resilience"
+2026-12-28T14:20:42.911238Z,sisa-resilience-tower,0.2.0,0,0,https://github.com/sisaio/sisa-resilience-rs,Tower layers that run each request of a service through a Sisa Resilience pipeline
+2026-12-28T14:20:44.773822Z,sisa-resilience,0.2.0,0,0,https://github.com/sisaio/sisa-resilience-rs,"Resilience for Rust services: timeouts, retries, a circuit breaker and a bulkhead, built once per dependency and shared"
