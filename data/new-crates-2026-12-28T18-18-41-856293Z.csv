@@ -1,0 +1,75 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T17:19:39.480455Z,enzona,0.1.0,0,0,,"Cliente Rust asíncrono para las siete APIs de EnZona (Payment, QR, TransferMóvil, Fincimex, ApiClaim y XMET)"
+2026-12-28T17:20:21.845967Z,cxctrl,0.1.0,0,0,https://github.com/geraldzm/cxctrl,The CLI tool to control your Codex sessions running in tmux
+2026-12-28T17:20:27.284181Z,enzona-sim,0.1.0,0,0,,"Simulador local HTTP de las siete APIs de EnZona (Payment, QR, TransferMóvil, Fincimex, ApiClaim y XMET)"
+2026-12-28T17:21:35.517839Z,hdlc-rs485,0.1.0,0,0,https://github.com/TetsuOtter/hdlc-rs485-rs,"Bit-stuffing (bit-synchronous) HDLC framing for RS-485 and other raw-bit links: CRC-16 / CRC-32 FCS, NRZ / NRZI, no_std"
+2026-12-28T17:21:37.690004Z,monas-same,0.8.6,0,0,https://github.com/musithang/sdrtop,sdrtop's decoder of the SAME alert headers on NOAA Weather Radio. Internal; no stability promise.
+2026-12-28T17:27:21.485521Z,pyn-git,0.4.8,0,0,https://github.com/avalon-initiative/pyn,"Reader and writer for a .git directory, used by PYN"
+2026-12-28T17:27:44.132499Z,vita-hid-keyboard-core,0.1.0,0,0,,"Portable key identity, transitions, modifiers, repeat and reset. No Vita, QuickJS or application dependencies."
+2026-12-28T17:27:46.191605Z,vita-hid-keyboard-layout,0.1.0,0,0,,"Explicit layout maps keys to text or composition results, with visible dead-key state."
+2026-12-28T17:27:48.156079Z,vita-hid-keyboard-pocketjs,0.1.0,0,0,,Versioned JSON conversion and frame-thread delivery of keyboard events to PocketJS.
+2026-12-28T17:27:48.795246Z,vita-hid-keyboard-testkit,0.1.0,0,0,,"Deterministic clocks, report fixtures and replay for the keyboard subsystem. No VitaSDK required."
+2026-12-28T17:27:50.846697Z,vita-hid-keyboard-vita,0.1.0,0,0,,Target-gated VitaSDK FFI and report normalisation for the keyboard subsystem.
+2026-12-28T17:28:20.231332Z,assay-lang,0.0.1,0,0,https://github.com/afors-labs/assay-lang,"The `assay` command: check specs, draw graphs, emit tests, and explain the language"
+2026-12-28T17:28:33.646147Z,assay-ide,0.0.1,0,0,https://github.com/afors-labs/assay-lang,"Editor features for Assay: hover, completion, go-to-definition, and document symbols"
+2026-12-28T17:28:59.117613Z,perseo,0.2.1,0,0,https://github.com/arthurafarias/perseo,"Write a page as one Rust file, serve it, and open it in a browser made for it."
+2026-12-28T17:31:36.046986Z,evocaslab-dossier,0.9.0,0,0,https://github.com/evocaslab/dossier,"dossier: checks that a repo carries its dossier (front door, links and the parts declared in dossier.yaml)"
+2026-12-28T17:31:49.611837Z,mindcore-embed,0.0.0,0,0,https://github.com/42ch-dev/mindcore,Placeholder crate for Mindcore Trusted Publishing setup.
+2026-12-28T17:31:51.125847Z,mindcore-embed-nshm,0.0.0,0,0,https://github.com/42ch-dev/mindcore,Placeholder crate for Mindcore Trusted Publishing setup.
+2026-12-28T17:32:37.778835Z,sbmlsim-document,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,The owned lossless SBML document and mathematical syntax tree
+2026-12-28T17:32:39.792458Z,sbmlsim-mathlib,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,"The math functions of a model of sbmlsim-core, the same bits natively and in WebAssembly: exp, log and pow of ARM optimized-routines and the functions of libm"
+2026-12-28T17:32:42.606233Z,sbmlsim-sparse-lu,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,"A sparse direct LU solver for the Newton iterations of CVODES and IDA: block triangular form, left-looking factorization with threshold partial pivoting and refactorization on a kept pivot sequence"
+2026-12-28T17:32:44.904169Z,sbmlsim-structural,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,"Structural matching of equations to variables, shared by the compiler and the equation analysis of sbmlsim-core"
+2026-12-28T17:32:47.222455Z,sbmlsim-units,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,"The units of sbmlsim-core: unit expressions parsed, their factors to the root units and their dimensions, and conversions, as pint computes them"
+2026-12-28T17:32:58.194589Z,argentum_oidc_business,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,Business layer of OIDC component.
+2026-12-28T17:32:58.375261Z,must-cli,0.3.0,0,0,https://github.com/must-sh/must,The Must programming language toolchain.
+2026-12-28T17:33:09.956327Z,argentum_contact_us_ui,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,Argentum Contact Us component. UI
+2026-12-28T17:33:12.090631Z,argentum_oidc_infrastructure,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,Infrastructure layer of OIDC component
+2026-12-28T17:33:14.238732Z,argentum_oidc_ui,0.4.0,0,0,,Argentum OIDC extension. UI
+2026-12-28T17:33:15.562138Z,argentum_skeleton_ui,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,The ui layer of skeleton
+2026-12-28T17:34:11.835629Z,crowprims-sessions,0.6.1,0,0,https://github.com/lanytehq/crowprims,"Pluggable, read-only coding-harness session discovery"
+2026-12-28T17:34:45.654333Z,capsid-screen,0.1.0-alpha.5,0,0,https://github.com/tinrab/capsid,"The screens of Capsid sandboxes: a VNC client for pictures and input, and the page that shows one in a browser."
+2026-12-28T17:37:20.965797Z,pyn-pack,0.4.8,0,0,https://github.com/avalon-initiative/pyn,PYN's packed transfer format: many objects in one zstd stream
+2026-12-28T17:38:15.076339Z,atlassian-text,0.1.0,0,0,https://github.com/MrRefactoring/jira-cli,Convert Markdown to Atlassian Document Format and Jira wiki markup
+2026-12-28T17:38:15.278455Z,jira-rs-cli-api,0.1.0,0,0,https://github.com/MrRefactoring/jira-cli,Jira CLI api for Jira Cloud and Data Center
+2026-12-28T17:38:15.6548Z,jira-rs-cli-core,0.1.0,0,0,https://github.com/MrRefactoring/jira-cli,Jira CLI core for Jira Cloud and Data Center
+2026-12-28T17:38:16.746284Z,jira-rs-cli-tui,0.1.0,0,0,https://github.com/MrRefactoring/jira-cli,"Interactive issue browser, boards and visual JQL editor for Jira CLI"
+2026-12-28T17:38:18.530658Z,jira-rs-cli,0.1.0,0,0,https://github.com/MrRefactoring/jira-cli,Jira CLI for Jira Cloud and Data Center
+2026-12-28T17:41:29.929154Z,rsnagg,0.1.0,0,0,https://git.jesterpm.net/pub/jesterpm/rsnagg.git,Really Simple News Aggregator
+2026-12-28T17:41:32.504536Z,lams,0.0.0,0,0,https://github.com/alfatm/lams,"LAMS: Local-first Agent Memory Server (name reserved, work in progress)"
+2026-12-28T17:41:36.44235Z,baffao-core,0.1.0,0,0,https://github.com/cerberauth/baffao,"Platform-agnostic core of Baffao: OAuth 2.0 / OIDC client, sessions, CSRF and proxy primitives for RFC 10017 BFF and Token-Mediating Backend"
+2026-12-28T17:41:39.377263Z,assay-lsp,0.0.1,0,0,https://github.com/afors-labs/assay-lang,Language server for Assay
+2026-12-28T17:41:49.431563Z,baffao-backend,0.1.0,0,0,https://github.com/cerberauth/baffao,Axum implementation of the RFC 10017 Backend For Frontend and Token-Mediating Backend patterns
+2026-12-28T17:42:16.096817Z,baffao-server,0.1.0,0,0,https://github.com/cerberauth/baffao,Ready-to-deploy Baffao server: RFC 10017 Backend For Frontend and Token-Mediating Backend
+2026-12-28T17:43:34.508592Z,sbmlsim-csolvers,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,"SUNDIALS CVODES/IDA built for native targets and wasm32-wasip1, with their FFI declarations and the sparse direct linear solver of SUNDIALS over sbmlsim-sparse-lu"
+2026-12-28T17:46:53.871358Z,carnelian,0.0.1,0,0,https://github.com/Kohaku-Lab/Carnelian,A statically typed language that reads like Python and compiles to Rust
+2026-12-28T17:47:21.042305Z,pyn-gitwork,0.4.8,0,0,https://github.com/avalon-initiative/pyn,"Ignore rules, revisions, history, tree diff and status on a git work tree, for PYN"
+2026-12-28T17:51:22.223908Z,argentum_skeleton_infrastructure,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,The infrastructure layer of skeleton component
+2026-12-28T17:54:19.333504Z,sbmlsim-reader,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,A lossless namespace-aware SBML reader in pure Rust
+2026-12-28T17:57:21.442564Z,pyn-gittransport,0.4.8,0,0,https://github.com/avalon-initiative/pyn,"Git over ssh and smart HTTP for PYN, without spawning git"
+2026-12-28T17:58:04.000306Z,laravel-testing-rs,0.9.2,0,0,https://github.com/jfatr/laravel-testing-rs,"Laravel test sessions, Pest migration and a Cargo test runner for PHP and Rust"
+2026-12-28T17:58:56.094645Z,pipinfo,1.0.9,0,0,https://github.com/cumulus13/pipinfo-rs,"Fetch, inspect, download and check PyPI packages from the terminal"
+2026-12-28T18:00:59.66342Z,porpoise-build,0.1.0,0,0,https://github.com/PorpoiseGC/framework,"Turns the pictures, sounds and models of a Porpoise game into data for the GameCube."
+2026-12-28T18:01:00.143675Z,porpoise-macros,0.1.0,0,0,https://github.com/PorpoiseGC/framework,"The macros of Porpoise, which makes GameCube games."
+2026-12-28T18:01:01.508279Z,porpoise,0.1.0,0,0,https://github.com/PorpoiseGC/framework,Make your own GameCube game.
+2026-12-28T18:02:38.813336Z,diffbandit-diff,0.3.0,0,0,https://github.com/CoreyKaylor/diffbandit,Zero-dependency Rust port of JetBrains IntelliJ IDEA's line/word diff and 3-way simple conflict resolution engine
+2026-12-28T18:03:03.266317Z,diffbandit-gfx,0.3.0,0,0,https://github.com/CoreyKaylor/diffbandit,"Anti-aliased cubic bezier diff ribbons, pixel-resolution overview minimaps, Display P3 color conversion, and Kitty Graphics Protocol encoding"
+2026-12-28T18:03:27.063529Z,diffbandit-vcs,0.3.0,0,0,https://github.com/CoreyKaylor/diffbandit,"Unified Git, Jujutsu (jj), and Mercurial (hg) backend for DiffBandit"
+2026-12-28T18:03:56.123953Z,diffbandit,0.3.0,0,0,https://github.com/CoreyKaylor/diffbandit,"Interactive terminal diff, 3-way merge, and Git/Jujutsu/Mercurial workbench powered by IntelliJ alignment and Kitty Graphics"
+2026-12-28T18:05:04.455202Z,sbmlsim-sensitivity,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,"The global sensitivity analysis of sbmlsim-core: the designs of Saltelli, the extended FAST and Morris, and the estimators of their indices with bootstrap intervals"
+2026-12-28T18:07:21.885927Z,pyn-vcs,0.4.8,0,0,https://github.com/avalon-initiative/pyn,The pyn command: version control that merges shared files and locks exclusive ones
+2026-12-28T18:07:27.421298Z,ilorin_db,0.1.0,0,0,,"A lightweight database. It provides a simple interface for storing, retrieving, removing, loading, and preparing key-value data for file storage."
+2026-12-28T18:07:38.119685Z,elmee-core,0.3.6,0,0,https://github.com/elmyx-labs/elmee,"The elmee agent loop: a turn, and what it takes for one to be done"
+2026-12-28T18:07:38.747043Z,elmee-plugin-atomic,0.3.6,0,0,https://github.com/elmyx-labs/elmee,Crash-safe whole-file replacement mechanism for Elmee
+2026-12-28T18:07:39.338113Z,elmee-plugin-ledger,0.3.6,0,0,https://github.com/elmyx-labs/elmee,Append-only shared token budget ledger plugin for Elmee
+2026-12-28T18:07:39.69788Z,elmee-plugin-paths,0.3.6,0,0,https://github.com/elmyx-labs/elmee,Where Elmee keeps a project's state outside its checkout
+2026-12-28T18:07:40.115382Z,elmee-plugin-process,0.3.6,0,0,https://github.com/elmyx-labs/elmee,"Process execution, environment overlay, capture, and OS confinement plugin for Elmee"
+2026-12-28T18:09:47.069727Z,configurant-winacl,0.0.0,0,0,https://github.com/ThinkersJournal/configurant,Reserved name for part of the configurant project. No code yet.
+2026-12-28T18:11:44.983193Z,nest-rs-paradedb,0.1.0,0,0,https://github.com/Just-Replicant/nest-rs-paradedb,NestRS 7.0 ParadeDB search on the ambient SeaORM unit of work
+2026-12-28T18:12:08.006925Z,psproto-record,0.1.0,0,0,https://tangled.org/did:plc:4h3yxjfdezxuflnpcinb6u5x,"AT Protocol identifier syntax, TID clock, HTTPS origins, URL encoding, and UTF-8/UTF-16 facet offsets."
+2026-12-28T18:12:08.823651Z,vita-image,0.1.0,0,0,https://tangled.org/did:plc:4h3yxjfdezxuflnpcinb6u5x,"Streaming, EXIF-aware, tiled image decoder and scaler (PNG, JPEG, WebP, GIF) for memory-constrained targets."
+2026-12-28T18:12:09.534082Z,vita-store,0.1.0,0,0,https://tangled.org/did:plc:4h3yxjfdezxuflnpcinb6u5x,Atomic exFAT-safe key-value directory store and rotating diagnostic log appender.
+2026-12-28T18:12:12.207296Z,vita-net,0.1.0,0,0,https://tangled.org/did:plc:4h3yxjfdezxuflnpcinb6u5x,"Worker-thread HTTPS, WebSocket, and optional streaming image runtime for PS Vita and desktop."
+2026-12-28T18:14:00.738709Z,otis,0.0.0,0,0,,An audio processing and analysis library
+2026-12-28T18:14:33.486235Z,elmee-plugin-session,0.3.6,0,0,https://github.com/elmyx-labs/elmee,Append-only JSONL session persistence plugin for Elmee
+2026-12-28T18:15:48.630536Z,sbmlsim-abi,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,"The contracts of sbmlsim-core: the description of a compiled model (model/2), the request and the result of a simulation (simulation/1) and the batched kernel (kernel/2)"
