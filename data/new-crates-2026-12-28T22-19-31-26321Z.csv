@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T21:20:11.162244Z,lau-functional-analysis,0.1.0,0,0,https://github.com/SuperInstance/lau-functional-analysis,"Functional analysis library: Banach spaces, Hilbert spaces, bounded linear operators, spectral theory, Fredholm theory, Sobolev spaces, and agent function spaces"
+2026-12-28T21:22:07.970546Z,ohmic-hicum,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,"The HICUM Level 2 bipolar transistor model, derived from the Verilog-A code of its authors"
+2026-12-28T21:22:30.830624Z,logs2llm-core,0.1.0,0,0,https://github.com/kawaisumi/logs2llm,"Core engine of logs2llm: multiline grouping, variable masking, Drain clustering, ranking and token-budgeted rendering of logs for LLMs."
+2026-12-28T21:22:32.654816Z,logs2llm,0.1.0,0,0,https://github.com/kawaisumi/logs2llm,"Compress huge logs into an LLM-ready error report that fits a token budget. Drain template clustering, stack trace folding, log diff."
+2026-12-28T21:22:40.296541Z,rasp-java,0.1.7,0,0,https://github.com/pulkitxm/rasp,"Java formatter and linter for rasp that match google-java-format, Checkstyle and PMD"
+2026-12-28T21:23:09.308556Z,flieder-design,0.1.0,0,0,https://github.com/greluc/flieder,"Renderer-independent Flieder UI design roles, contrast and language keys"
+2026-12-28T21:23:11.570277Z,flieder-i18n,0.1.0,0,0,https://github.com/greluc/flieder,Flieder UI Fluent catalogues and typed desktop labels without a renderer
+2026-12-28T21:23:13.926529Z,flieder-egui,0.1.0,0,0,https://github.com/greluc/flieder,"Flieder UI widgets, themes and accessibility for egui desktop applications"
+2026-12-28T21:24:15.247906Z,zberg-render,0.2.0,0,0,https://github.com/atorline/zberg,CPU dev renderer and golden-image support for Zberg.
+2026-12-28T21:24:29.277675Z,zberg-shell,0.2.0,0,0,https://github.com/atorline/zberg,Minimal window shell for Zberg: winit + softbuffer presenting zberg-render.
+2026-12-28T21:24:47.59657Z,zberg-cli,0.2.0,0,0,https://github.com/atorline/zberg,"Command-line tool for Zberg: new projects, dev restarts, and environment checks."
+2026-12-28T21:26:25.973846Z,tramavelo-ease,0.1.0,0,0,https://github.com/kathennn/tramavelo-ease,Easing curves and per-property keyframe tracks shared by the Tramavelo engine and its authoring tools
+2026-12-28T21:26:28.562095Z,notenwart-tui,0.0.0,0,0,https://github.com/notenwart/notenwart,"The terminal interface of notenwart, a client of its HTTP API"
+2026-12-28T21:27:24.84442Z,rightkit-cloudflare-setup,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Shared Cloudflare Workers setup client: OAuth PKCE sign-in, SHA-256 verified bundle upload, D1/R2/Durable Objects provisioning, TURN key management, var updates, and ownership tagging without wrangle…"
+2026-12-28T21:31:14.08701Z,ternary-chaos,0.1.0,0,0,https://github.com/SuperInstance/ternary-chaos,Chaos and nonlinear dynamics for ternary systems
+2026-12-28T21:32:25.183139Z,ohmic-verilog,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,Compiles and simulates digital Verilog
+2026-12-28T21:32:27.632013Z,rasp-kotlin,0.1.7,0,0,https://github.com/pulkitxm/rasp,A pure Rust Kotlin formatter and linter that matches ktlint
+2026-12-28T21:32:35.402145Z,thin-rust-byte-search,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name reservation for the thin-rust byte search library
+2026-12-28T21:35:40.256565Z,aster_forge_captcha,0.1.0-alpha.1,0,0,https://github.com/AsterCommunity/AsterForge,Feature-gated captcha provider drivers for Aster services
+2026-12-28T21:36:25.218571Z,wsi-dicom-core,0.1.0,0,0,https://github.com/frames-sg/wsi-rs,DICOM binary I/O for whole-slide imaging
+2026-12-28T21:39:25.266944Z,thin-rust-json,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Reserved package for the thin-rust JSON event reader and writer
+2026-12-28T21:41:08.579479Z,lumink-language-dart,0.0.0,0,0,https://github.com/magic-akari/lumink,Temporary placeholder for the Lumink package lumink-language-dart
+2026-12-28T21:41:21.225354Z,lumink-language-json,0.0.0,0,0,https://github.com/magic-akari/lumink,Temporary placeholder for the Lumink package lumink-language-json
+2026-12-28T21:41:27.407992Z,lumink-language-yaml,0.0.0,0,0,https://github.com/magic-akari/lumink,Temporary placeholder for the Lumink package lumink-language-yaml
+2026-12-28T21:41:35.539207Z,lumink-parser-dart,0.0.0,0,0,https://github.com/magic-akari/lumink,Temporary placeholder for the Lumink package lumink-parser-dart
+2026-12-28T21:41:42.141873Z,lumink-parser-go,0.0.0,0,0,https://github.com/magic-akari/lumink,Temporary placeholder for the Lumink package lumink-parser-go
+2026-12-28T21:42:16.633283Z,si-fibration-timing,0.1.0,0,0,https://github.com/SuperInstance/si-fibration-timing,Fiber bundles model timing channels in concurrent agent systems
+2026-12-28T21:42:19.182518Z,guichet,0.0.0,0,0,https://github.com/jdx/guichet,One work list for everything that needs you. Experimental: this version only reserves the name.
+2026-12-28T21:42:24.898543Z,rasp-ruby-parser,0.1.7,0,0,https://github.com/pulkitxm/rasp,"The lib-ruby-parser Ruby parser, vendored for rasp with the syntax of Ruby 3.2 to 4.0 and a target version"
+2026-12-28T21:42:39.499662Z,ohmic-event,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,Event-driven simulation of digital parts beside the analog engine
+2026-12-28T21:43:34.769136Z,entrepot-core,0.0.0,0,0,https://github.com/jdx/entrepot,"Shared types for entrepot, which runs heavy commands on the right machine. Experimental: this version only reserves the name."
+2026-12-28T21:43:36.535701Z,guichet-core,0.0.0,0,0,https://github.com/jdx/guichet,"Shared types for guichet, one work list for everything that needs you. Experimental: this version only reserves the name."
+2026-12-28T21:43:38.231113Z,entrepot-client,0.0.0,0,0,https://github.com/jdx/entrepot,Client library for running a command through entrepot. Experimental: this version only reserves the name.
+2026-12-28T21:43:39.944863Z,guichet-github,0.0.0,0,0,https://github.com/jdx/guichet,Reads GitHub activity for guichet. Experimental: this version only reserves the name.
+2026-12-28T21:44:09.295931Z,wifi-manwizard,0.2.1,0,0,https://github.com/wowy/wifi-manwizard,Encodes requests to a WiFiman Wizard and decodes its replies. Does no Bluetooth itself.
+2026-12-28T21:44:27.543665Z,libquassel-derive,1.0.0,0,0,https://github.com/maxaudron/libquassel,utility proc-macros for the libquassel crate
+2026-12-28T21:52:06.993521Z,lumink-parser-lua,0.0.0,0,0,https://github.com/magic-akari/lumink,Temporary placeholder for the Lumink package lumink-parser-lua
+2026-12-28T21:52:44.478178Z,rasp-ruby,0.1.7,0,0,https://github.com/pulkitxm/rasp,"RuboCop's cops and their autocorrection in Rust, driven by the project's own .rubocop.yml"
+2026-12-28T21:52:52.899226Z,ohmic-circuit,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,Elaborates a parsed netlist into a compiled circuit
+2026-12-28T21:53:19.801973Z,spectral-graph-agent,0.1.0,0,0,https://github.com/SuperInstance/spectral-graph-agent-rs,"Spectral graph analysis for agent reasoning, in Rust"
+2026-12-28T21:54:01.961634Z,entrepot-worker,0.0.0,0,0,https://github.com/jdx/entrepot,Runs jobs on a worker machine for entrepot. Experimental: this version only reserves the name.
+2026-12-28T21:56:16.077453Z,vivid_audio,0.1.0,0,0,https://github.com/vivido-dev/vivid_sdk,Bounded native audio decoding and resampling for Vivid application hosts
+2026-12-28T21:57:13.136427Z,encore-cli,0.5.0,0,0,https://github.com/zigai/encore,"Opinionated Clap CLI companion for help and error boundaries, signals, job-control paging, doctor reports, and thin-rule tables."
+2026-12-28T21:57:15.855066Z,encore-build,0.5.0,0,0,https://github.com/zigai/encore,"Build script support that records a CLI's version, commit, date, and dirty state."
+2026-12-28T22:02:28.504533Z,lumink-scope-macros,0.0.0,0,0,https://github.com/magic-akari/lumink,Temporary placeholder for the Lumink package lumink-scope-macros
+2026-12-28T22:02:29.124383Z,rasp-rustfmt,0.1.7,0,0,https://github.com/pulkitxm/rasp,"rustfmt and the Rust parser it uses, ported to stable Rust so that rasp can format Rust without a toolchain"
+2026-12-28T22:03:07.468494Z,ohmic-rf,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,Periodic steady states by shooting and by harmonic balance
+2026-12-28T22:04:23.931857Z,guichet-store,0.0.0,0,0,https://github.com/jdx/guichet,Storage for guichet. Experimental: this version only reserves the name.
+2026-12-28T22:04:24.096956Z,si-spectral-gap,0.1.0,0,0,https://github.com/SuperInstance/si-spectral-gap,Spectral gap of fleet Laplacian predicts convergence speed and mixing time
+2026-12-28T22:05:58.218587Z,warpspec-tlc-value,0.5.0-alpha.0,0,0,https://github.com/praveenperera/warpspec,"TLC's runtime object model for TLA+ values: lazy sets, receiver-dependent comparison, the standard modules, file and format I/O, and the boundary into canonical values"
+2026-12-28T22:10:09.317367Z,rustdoc-typst-html,0.1.1,0,0,https://github.com/yagcioe/rustdoc-typst-html,Write Typst in Rust doc comments and get static HTML in rustdoc
+2026-12-28T22:12:10.364846Z,crowprims,0.6.1,0,0,https://github.com/lanytehq/crowprims,Facade for host-side coding-harness primitives
+2026-12-28T22:12:23.69666Z,rasp-shell,0.1.7,0,0,https://github.com/pulkitxm/rasp,"A shell formatter for sh, bash, mksh, zsh and bats with the exact output of shfmt"
+2026-12-28T22:13:22.051191Z,ohmic-session,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,"Load a netlist, run its analyses and sweep it: the public library API"
+2026-12-28T22:14:46.04473Z,entrepot-snapshot,0.0.0,0,0,https://github.com/jdx/entrepot,Working tree snapshots for entrepot. Experimental: this version only reserves the name.
+2026-12-28T22:15:26.197149Z,entropy-conservation-rs,0.1.0,0,0,https://github.com/SuperInstance/entropy-conservation-rs,"Entropy conservation tracking with transfer protocol, budget allocation, and double-entry accounting"
+2026-12-28T22:16:50.885025Z,id_vstore,0.1.0,0,0,https://github.com/Industrial/id_vstore,"Nix store primitives in Voltaic: store paths, nix32, hashes, NAR, narinfo, signing, .drv and the store database"
+2026-12-28T22:19:08.265002Z,id_vtailnet,0.1.0,0,0,https://github.com/Industrial/id_vtailnet,"The tailnet policy: fetch, diff, validate, a lockout check of the fleet, and a guarded apply with automatic rollback"
+2026-12-28T22:19:13.484318Z,indigo-framing,0.1.0-alpha.3,0,0,https://github.com/Sami-Gor/indigo,Bounded length-prefixed request/response framing for IPC and HTTP-style payloads.
