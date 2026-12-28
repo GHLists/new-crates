@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T05:19:16.932465Z,jump-rs,0.1.0,0,0,https://github.com/WowYouCanReallyDance/jump-rs,Jump to a directory using your mnemonic — automatic `cd`.
+2026-12-28T05:19:20.625401Z,waywi-pam,0.4.3,0,0,https://github.com/sinavarasina/waywi,Neutral Linux-PAM interactive and one-shot user authentication for waywi
+2026-12-28T05:22:25.893992Z,espeak-ng-oxide-data-dict-kl,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for kl_dict
+2026-12-28T05:23:34.300921Z,probers-core,0.1.0,0,0,https://github.com/sharriffajar/probers,Pure-Rust core engine for probers
+2026-12-28T05:25:58.968319Z,tropical-geometry,0.1.0,0,0,https://github.com/SuperInstance/tropical-geometry,"Tropical geometry for neural network analysis: max-plus algebra, tropical polynomials, and ReLU network correspondence"
+2026-12-28T05:30:00.51918Z,reforge-aa-apport-logs,0.1.0,0,0,,Extract the AppArmor Apport hook KernLog and Syslog fields from supplied Debian log bytes for offline review.
+2026-12-28T05:32:25.860013Z,espeak-ng-oxide-data-dict-kn,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for kn_dict
+2026-12-28T05:34:39.998605Z,probers,0.1.0,0,0,https://github.com/sharriffajar/probers,Pure-Rust media container & bitstream inspector with ffprobe-style JSON/compact/flat output.
+2026-12-28T05:35:51.748625Z,latih-core,0.1.1,0,0,https://github.com/straventa/latih,"SNAP BI signatures: build, sign, verify and explain. No file or network access."
+2026-12-28T05:36:18.186804Z,kilim,0.1.0,0,0,https://github.com/yenilikci/kilim,Weaves a kilim pattern from a git repository's name and commit
+2026-12-28T05:36:21.063909Z,latih-sandbox,0.1.1,0,0,https://github.com/straventa/latih,"A simulated SNAP provider as a plain state machine. No network, clock or random numbers."
+2026-12-28T05:37:08.841682Z,lau-contact-geometry,0.1.0,0,0,https://github.com/SuperInstance/lau-contact-geometry,"Contact geometry: contact forms, Reeb dynamics, contactomorphisms, Legendrian submanifolds, and thermodynamic contact structures"
+2026-12-28T05:37:26.97743Z,latih,0.1.1,0,0,https://github.com/straventa/latih,Practise Indonesian payments: test callback handlers and run a local SNAP provider.
+2026-12-28T05:39:09.258016Z,kira-atac,0.1.0,0,0,https://github.com/ARyaskov/kira-atac,Fragment processing and chromatin accessibility analysis
+2026-12-28T05:39:39.488327Z,uske-gate,0.1.0,0,0,https://github.com/uske-dev/uskedev-oss,"Client for gate: license activation, device limits and offline Ed25519 license verification."
+2026-12-28T05:40:29.304241Z,effect-handler-core,0.1.0,0,0,https://github.com/SuperInstance/effect-handler-core,Algebraic effect handlers with budget refusal and replayable trace certificates
+2026-12-28T05:40:48.650868Z,reforge-aa-autoscript,0.1.0,0,0,,Preview command arguments inserted by Debian dh_apparmor for profile configuration and purge without running any commands.
+2026-12-28T05:42:25.642242Z,espeak-ng-oxide-data-dict-ko,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ko_dict
+2026-12-28T05:45:36.985038Z,probers-capi,0.1.0,0,0,https://github.com/sharriffajar/probers,C ABI layer (libprobers.so.0) for probers
+2026-12-28T05:48:41.542289Z,haetae-sig,0.1.0,0,0,https://github.com/p14jeffwest/kpqc-rs,Pure Rust implementation of the HAETAE post-quantum signature scheme (KpqC)
+2026-12-28T05:49:34.247672Z,pm-core,0.1.0,0,0,https://github.com/victor-software-house/pm,"Manifest, lockfile, projection, and dependency graph types for pm"
+2026-12-28T05:49:41.358797Z,pm-store,0.1.0,0,0,https://github.com/victor-software-house/pm,"Content-addressed BLAKE3 store, safe archive extraction, symlink roots, and GC for pm"
+2026-12-28T05:49:50.954433Z,pm-fetch,0.1.0,0,0,https://github.com/victor-software-house/pm,"Verified packslip, OCI digest, and pinned Git fetchers for pm"
+2026-12-28T05:49:57.379896Z,pm-sdk,0.1.0,0,0,https://github.com/victor-software-house/pm,Workspace SDK and facade for pm
+2026-12-28T05:50:04.954186Z,pm-cli,0.1.0,0,0,https://github.com/victor-software-house/pm,"Signed, locked package manager CLI for non-binary assets"
+2026-12-28T05:50:30.992811Z,toshi-compactor,0.1.0,0,0,https://github.com/toshicloud/compactor,"Pure-Rust conversation compaction IR, range validation, mechanical invariant extraction, and anchored summary checking"
+2026-12-28T05:51:35.345485Z,ivm-core,0.1.0,0,0,https://github.com/SuperInstance/ivm-core,Incremental view maintenance with delta-equals-recompute certificates
+2026-12-28T05:51:43.955354Z,reforge-aa-apache-hooks,0.1.0,0,0,,"Replay the Debian libapache2-mod-apparmor package hooks offline from a version range, profile state and recorded results."
+2026-12-28T05:52:25.897675Z,espeak-ng-oxide-data-dict-kok,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for kok_dict
+2026-12-28T05:53:41.662333Z,safecodecs,0.0.1,0,0,,Reserved name. An upcoming project will publish memory-safe compression codecs for chunked array data here. This version contains no code.
+2026-12-28T05:53:53.202289Z,openexr-rs-deflate,0.1.0+libdeflate.1.26,0,0,https://github.com/Pixel-Minions/OpenEXR-rs,"An exact Rust port of libdeflate 1.26, as OpenEXR 3.5.5 bundles it"
+2026-12-28T05:53:53.734622Z,openexr-rs-openjph,0.1.0+openjph.0.33.0,0,0,https://github.com/Pixel-Minions/OpenEXR-rs,"An exact Rust port of OpenJPH 0.33.0, as OpenEXR 3.5.5 bundles it"
+2026-12-28T05:53:54.330709Z,openexr-rs-zstd,0.1.0+zstd.1.5.7,0,0,https://github.com/Pixel-Minions/OpenEXR-rs,"An exact Rust port of zstd 1.5.7, as OpenEXR 3.5.5 bundles it"
+2026-12-28T05:53:55.849284Z,openexr-rs-core,0.1.0+openexr.3.5.5,0,0,https://github.com/Pixel-Minions/OpenEXR-rs,An exact Rust port of OpenEXRCore 3.5.5
+2026-12-28T05:53:57.776505Z,openexr-rs,0.1.0+openexr.3.5.5,0,0,https://github.com/Pixel-Minions/OpenEXR-rs,"Read and write OpenEXR files safely, over an exact Rust port of OpenEXRCore 3.5.5"
+2026-12-28T05:56:36.156427Z,mpegtsrs-core,0.1.0,0,0,https://github.com/sharriffajar/mpegtsrs,Pure-Rust core engine for mpegtsrs
+2026-12-28T06:01:50.865202Z,mpegtsrs,0.1.0,0,0,https://github.com/sharriffajar/mpegtsrs,Pure-Rust ISO 13818-1 MPEG-TS muxer and demuxer (PAT/PMT/PES/PCR/adaptation field).
+2026-12-28T06:02:13.812778Z,hoga-test,0.2.0,0,0,https://github.com/HyeonTee/hoga,"A fake broker that runs in memory, for testing code written against hoga's common traits without an account."
+2026-12-28T06:02:14.987619Z,hoga-transport,0.2.0,0,0,https://github.com/HyeonTee/hoga,What hoga's broker crates share below their public API: token refresh and the HTTP transport. Not meant for use by programs; it may break compatibility in any release.
+2026-12-28T06:02:18.703273Z,hoga-kiwoom,0.2.0,0,0,https://github.com/HyeonTee/hoga,Async client for the Kiwoom Securities (키움증권) REST and realtime APIs. Part of hoga.
+2026-12-28T06:02:25.743028Z,espeak-ng-oxide-data-dict-ku,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ku_dict
+2026-12-28T06:02:37.903936Z,reforge-aa-profile-audit,0.1.0,0,0,,Audit Debian AppArmor build-time profile selection from staged filenames and text without editing files or reading live policy.
+2026-12-28T06:02:39.113052Z,abm-core,0.1.0,0,0,https://github.com/SuperInstance/abm-core,Deterministic agent-based modeling with conservation audit and replay checksum
+2026-12-28T06:04:17.844119Z,regn,0.0.0,0,0,,A prikk is a dot. Many prikker fall as regn (rain).
+2026-12-28T06:10:17.484417Z,leptoskit_plugin_accessibility,0.0.0,0,0,https://github.com/leptoskit/leptoskit,Screen reader announcements and accessibility settings for LeptosKit applications.
+2026-12-28T06:10:20.588797Z,leptoskit_relay,0.0.0,0,0,https://github.com/leptoskit/leptoskit,Public addresses for servers on a computer nobody can reach: the relay behind `leptoskit review --share`.
+2026-12-28T06:10:23.21119Z,leptoskit_review,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Guided reviews for leptoskit apps: the tour, the shared room, and what changed on screen between two versions."
+2026-12-28T06:10:35.05237Z,ariel,0.1.0,0,0,,temp
+2026-12-28T06:11:26.534499Z,skypath-core,0.1.0,0,0,https://github.com/Sheyiyuan/skypath-core,"Linux desktop primitives: Wayland/Portal screen capture, lossless raw frames, live frame streaming, EIS/Portal input injection, window management, and AT-SPI"
+2026-12-28T06:12:26.221779Z,espeak-ng-oxide-data-dict-ky,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ky_dict
+2026-12-28T06:12:35.268151Z,mpegtsrs-capi,0.1.0,0,0,https://github.com/sharriffajar/mpegtsrs,C ABI layer (libmpegtsrs.so.0) for mpegtsrs
+2026-12-28T06:13:37.346293Z,reforge-aa-build-plan,0.1.0,0,0,,Predict Debian AppArmor build and test branches and the Python sysconfig name from resolved GNU Make inputs.
+2026-12-28T06:13:41.258958Z,synthetic-tabular,0.1.0,0,0,https://github.com/SuperInstance/synthetic-tabular,Gaussian-copula synthetic tabular data with a differential-privacy epsilon ledger
+2026-12-28T06:20:10.812699Z,schedar-core,0.3.1,0,0,https://github.com/Ryan-yee/schedar,"Core domain models, DAG validation, cron scheduling, and security primitives for Schedar"
