@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T02:26:09.625368Z,omerta-authority,0.1.0,0,0,,"An authoritative DNS server for Linux with DNSSEC signing, dynamic updates, zone transfers and answers by the client's location."
+2026-12-28T02:26:40.453098Z,reforge-anna-cache,0.1.0,0,0,,"Trace Debian Installer retriever selection and predict Packages cache reads, refreshes and cleanup offline."
+2026-12-28T02:26:58.252939Z,hnf-lattice,0.1.0,0,0,https://github.com/SuperInstance/hnf-lattice,"Exact Hermite Normal Form of integer matrices with unimodular transform and independent certificate verification: lattice index, membership, canonical lattice fingerprint. i128 exact, zero dependenci…"
+2026-12-28T02:28:29.167647Z,veda-core,0.0.1,0,0,,Permission decisions and token cost accounting for the Veda coding agent
+2026-12-28T02:28:31.106475Z,veda-sdlc,0.0.1,0,0,,The fixed stage order and approval rules of the Veda software development life cycle
+2026-12-28T02:28:33.033995Z,veda-tools,0.0.1,0,0,,The project directory boundary that confines the file tools of the Veda coding agent
+2026-12-28T02:28:34.625163Z,veda,0.0.1,0,0,,A coding agent with a staged software development life cycle and a machine-run gate at each stage
+2026-12-28T02:28:37.073686Z,veda-cli,0.0.1,0,0,,The veda command: life cycle stages and a token cost report for the Veda coding agent
+2026-12-28T02:30:30.776436Z,filecompact,0.2.0,0,0,https://github.com/cedrickcuencaalegsao/filecompact.git,"Lossless PNG compression, with more image and document formats planned"
+2026-12-28T02:31:51.711007Z,bokfell-model,0.1.0,0,0,https://github.com/asciidoc-rs/bokfell,"Content model for the Bokfell documentation site generator: playbook and antora.yml parsing, components/versions/modules/families, resource IDs, the content catalog, and the navigation model"
+2026-12-28T02:31:53.656927Z,bokfell-diff,0.1.0,0,0,https://github.com/asciidoc-rs/bokfell,"AsciiDoc-aware structural diff: block alignment and classification, inline word-diff, and annotated HTML emission"
+2026-12-28T02:31:55.237224Z,bokfell-serve,0.1.0,0,0,https://github.com/asciidoc-rs/bokfell,"Development server for the Bokfell documentation site generator: file watching, incremental rebuilds, livereload, and the edit API"
+2026-12-28T02:31:56.886456Z,bokfell-search,0.1.0,0,0,https://github.com/asciidoc-rs/bokfell,Static search-index generation for the Bokfell documentation site generator
+2026-12-28T02:31:59.03974Z,bokfell-aggregate,0.1.0,0,0,https://github.com/asciidoc-rs/bokfell,"Content aggregation for the Bokfell documentation site generator: local directories, worktree overlays, and cached bare git clones mapped to virtual files"
+2026-12-28T02:32:25.638511Z,espeak-ng-oxide-data-dict-haw,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for haw_dict
+2026-12-28T02:33:11.691758Z,vetall,0.1.0,0,0,https://github.com/xiaoyuzhou21/vetall,"一检通 vetall：*vet 体检工具族的统一入口——单二进制多子命令 + 单 MCP 服务器 + 单 Skill，中文默认。Unified entry for the *vet preflight family: one binary, one MCP server, one skill."
+2026-12-28T02:33:33.376241Z,isonomy,0.1.0,0,0,https://github.com/atelier-sam/isonomy,"What can be done, who is asking, and whether they may: one table of grants for people, agents and services."
+2026-12-28T02:34:11.727029Z,pixfmtrs-core,0.1.0,0,0,https://github.com/sharriffajar/pixfmtrs,Pure-Rust core engine for pixfmtrs
+2026-12-28T02:36:09.871397Z,omerta,0.1.0,0,0,,"A DNS resolver and an authoritative DNS server for one Linux host, with a cross-platform CLI and library."
+2026-12-28T02:38:02.600518Z,sparsest-cut-cert,0.1.0,0,0,https://github.com/SuperInstance/sparsest-cut-cert,"Sparsest-cut/conductance certificates: Cheeger bracket [lambda2/2, sweep-cut upper] with witness set, exact brute-force audit for n<=22, distributed gossip eigenvalue estimation with message receipts…"
+2026-12-28T02:38:32.126834Z,reforge-anna-choices,0.1.0,0,0,,Preview Debian Installer component labels and Choices-C values with anna comma escaping and byte limits.
+2026-12-28T02:42:12.039743Z,bokfell-coverage,0.1.0,0,0,https://github.com/asciidoc-rs/bokfell,"Spec-coverage engine for the Bokfell documentation site generator: verifies! claim scanning, coverage-map sidecars, block-state resolution, rollups, and Codecov export"
+2026-12-28T02:42:16.379435Z,gpui_benchkit,0.1.0,0,0,https://github.com/mhfen/gpui-benchkit,"Validated headless benchmarks for GPUI apps: virtual clock, scenario checks, cadence proof."
+2026-12-28T02:42:22.277872Z,gpui_benchkit_cli,0.1.0,0,0,https://github.com/mhfen/gpui-benchkit,"CLI for gpui-benchkit: merge bench results, compare for regressions, diagnose setup traps."
+2026-12-28T02:42:25.568043Z,espeak-ng-oxide-data-dict-he,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for he_dict
+2026-12-28T02:42:43.826557Z,mcpd-core,0.1.0,0,0,https://github.com/loruorg/mcpd,"Core data model, identifiers, cost accounting, redaction and sampling for mcpd."
+2026-12-28T02:45:23.716785Z,pixfmtrs,0.1.0,0,0,https://github.com/sharriffajar/pixfmtrs,"Pure-Rust exotic pixel format conversion matrix (planar, packed, semi-planar, bayer, 10/12/16-bit, float, alpha)."
+2026-12-28T02:45:31.954516Z,mcpd-sdk,0.1.0,0,0,https://github.com/loruorg/mcpd,"The Rust SDK for mcpd. Instrument an agent, ship its spans, logs, metrics, scores and feedback, and serve the steps of its durable runs."
+2026-12-28T02:47:35.01833Z,onlyifasked,0.1.0,0,0,https://github.com/NikitaMGrimm/onlyifasked,A Discord support agent that knows when not to answer.
+2026-12-28T02:49:19.423093Z,refiners-core,0.1.0,0,0,https://github.com/mgbilby/REFINErs,"Target-agnostic core data model for REFINErs, an independent Rust data-cleaning engine compatible with OpenRefine workflows"
+2026-12-28T02:49:20.475495Z,reforge-anna-overrides,0.1.0,0,0,,"Check Debian Installer anna include and exclude files for matching component names, conflicts and the effective override."
+2026-12-28T02:50:35.994185Z,vetkit,0.2.0,0,0,https://github.com/xiaoyuzhou21/vetkit,vet 系工具统一入口：一个二进制聚合 unpackvet/sendvet/svgvet/mojivet/allowvet/ingestvet/receiptvet/probevet/ctxscrub/coursevet/dioramafit/routeposter，单 MCP 服务器 + 路由 Skill，中文默认 | One entry point for the vet tool fami…
+2026-12-28T02:51:31.895287Z,refiners-export,0.1.0,0,0,https://github.com/mgbilby/REFINErs,"Exporters (CSV/TSV, custom tabular, HTML, Markdown, Quarto, SQL, JSON, minijinja templates, XLSX, ODS, MARC, facets, project archive) for REFINErs grids"
+2026-12-28T02:51:52.353093Z,chimera-sql,0.3.0,0,0,https://github.com/theworker02/chimera,Minimal SQL subset over Raft-backed KvStore key prefixes
+2026-12-28T02:52:24.483462Z,bokfell-theme,0.1.0,0,0,https://github.com/asciidoc-rs/bokfell,"Theming for the Bokfell documentation site generator: templating, the built-in default theme, and per-file theme-directory overrides"
+2026-12-28T02:52:25.599423Z,espeak-ng-oxide-data-dict-hi,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for hi_dict
+2026-12-28T02:54:39.207799Z,fy-bytecode,0.2.0,0,0,https://github.com/terror/fy,Bytecode for the fy language
+2026-12-28T02:54:41.684226Z,fy-jit,0.2.0,0,0,https://github.com/terror/fy,Native code compiler for the fy language
+2026-12-28T02:54:43.901884Z,fy-lint,0.2.0,0,0,https://github.com/terror/fy,Lints for the fy language
+2026-12-28T02:54:46.401037Z,fy-live,0.2.0,0,0,https://github.com/terror/fy,Attach to a running fy program and repair it
+2026-12-28T02:56:00.931765Z,refiners-web,0.1.2,0,0,https://github.com/mgbilby/REFINErs,Wasm harness for refiners-core in the browser (wasm-bindgen exports + OPFS persistence)
+2026-12-28T02:56:15.744087Z,pixfmtrs-capi,0.1.0,0,0,https://github.com/sharriffajar/pixfmtrs,C ABI layer (libpixfmtrs.so.0) for pixfmtrs
+2026-12-28T03:00:15.093611Z,reforge-anna-installed,0.1.0,0,0,,Check whether Debian Installer anna considers a udeb already installed and see why a version comparison was skipped.
+2026-12-28T03:01:29.840583Z,speechrs-core,0.1.0,0,0,https://github.com/sharriffajar/speechrs,Pure-Rust core engine for speechrs
+2026-12-28T03:02:26.433757Z,espeak-ng-oxide-data-dict-hr,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for hr_dict
+2026-12-28T03:02:37.251961Z,bokfell-render,0.1.0,0,0,https://github.com/asciidoc-rs/bokfell,Catalog-aware AsciiDoc conversion for the Bokfell documentation site generator: site-wide reference resolution and embedded HTML rendering via asciidoc-html5
+2026-12-28T03:04:33.030309Z,vitreon-derive,0.1.0-alpha.1,0,0,https://github.com/Lfu001/vitreon,"Derive macros for Vitreon's typed schemas, tables and parameters"
+2026-12-28T03:04:33.4795Z,vitreon-storage,0.1.0-alpha.1,0,0,https://github.com/Lfu001/vitreon,Persistent snapshot storage for Vitreon
+2026-12-28T03:04:35.967393Z,vitreon,0.1.0-alpha.1,0,0,https://github.com/Lfu001/vitreon,An embedded relational database with typed Rust queries and serializable transactions
+2026-12-28T03:04:46.11375Z,brasil_interface,1.0.0,0,0,https://github.com/brasil-interface/brasil-interface,"Brazilian documents, municipalities, holidays, amounts in words, Pix codes and boletos from one cited spec"
+2026-12-28T03:04:51.473248Z,brasil_interface_apis,1.0.0,0,0,https://github.com/brasil-interface/brasil-interface,"Clients for official Brazilian public APIs (Banco Central SGS, IBGE)"
+2026-12-28T03:05:54.790402Z,refiners-app,0.1.0,0,0,https://github.com/mgbilby/REFINErs,REFINErs browser UI shell — dioxus 0.7 web app over refiners-core
+2026-12-28T03:07:03.4266Z,refiners-srv,0.1.0,0,0,https://github.com/mgbilby/REFINErs,Authenticated loopback-only native HTTP/MCP server with persistent DuckDB projects for REFINErs
+2026-12-28T03:08:47.212681Z,brasili,0.0.0,0,0,https://github.com/brasil-interface/brasil-interface,Placeholder; install 1.0.0 or later.
+2026-12-28T03:11:03.529646Z,reforge-anna-queue,0.1.0,0,0,,Check a Debian Installer anna-install queue for a package and locate the first match or unsafe fragment in raw bytes.
+2026-12-28T03:11:33.230464Z,underneath-transports,0.2.6,0,0,https://github.com/veiledproject/underneath,"Internal: the pluggable transports built into Underneath, a networking library for Rust in which every connection is anonymous by default. Depend on underneath instead."
+2026-12-28T03:12:23.368825Z,speechrs,0.1.0,0,0,https://github.com/sharriffajar/speechrs,"Pure-Rust speech codec stack (G.722 ADPCM, Speex/AMR-NB/Codec2 frame parsers & core codecs)."
+2026-12-28T03:12:26.164561Z,espeak-ng-oxide-data-dict-ht,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ht_dict
+2026-12-28T03:12:50.762312Z,bokfell,0.1.0,0,0,https://github.com/asciidoc-rs/bokfell,"Documentation site generator for AsciiDoc: multi-repo, versioned doc sites with live preview, version/PR diffs, and spec-coverage overlays"
+2026-12-28T03:14:11.884447Z,fiscalbr-ibscbs,0.1.0,0,0,https://github.com/gladson/fiscal-rs,"EXPERIMENTAL: cálculo do IBS e da CBS para documentos fiscais eletrônicos — alíquotas por data, redução, redutor, diferimento e totais — e tabelas de CST, cClassTrib e cCredPres"
+2026-12-28T03:17:45.528373Z,thin-rust-delimited,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-delimited; the first usable version is 0.1.0
+2026-12-28T03:19:01.584957Z,wavegraph-voices,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,"Reusable synthesis voices, percussion, PCM playback, and voice allocation for WaveGraph"

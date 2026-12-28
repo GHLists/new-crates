@@ -8,75 +8,76 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 02:23 UTC
+## Latest list — 2026-12-28 03:22 UTC
 
-New crates published between 2026-12-28 01:21 UTC and 2026-12-28 02:23 UTC.
+New crates published between 2026-12-28 02:23 UTC and 2026-12-28 03:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-28T02-23-12-392189Z.csv)
+[Full CSV](data/new-crates-2026-12-28T03-22-06-504669Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-28 01:22:26 | [espeak-ng-oxide-data-dict-fr](https://crates.io/crates/espeak-ng-oxide-data-dict-fr) | 0.3.0 | 0 | eSpeak NG dictionary data for fr_dict |
-| 2026-12-28 01:23:03 | [mxfrs-capi](https://crates.io/crates/mxfrs-capi) | 0.1.0 | 0 | C ABI layer (libmxfrs.so.0) for mxfrs |
-| 2026-12-28 01:24:42 | [guillemet](https://crates.io/crates/guillemet) | 0.0.0 | 0 | Writes a value as Markdown a person can read, and reads the same value back. Th… |
-| 2026-12-28 01:24:45 | [manicule](https://crates.io/crates/manicule) | 0.0.0 | 0 | Makes coding agents follow a workflow, one order at a time, and keeps what they… |
-| 2026-12-28 01:25:02 | [omerta-dns-wire](https://crates.io/crates/omerta-dns-wire) | 0.1.0 | 0 | DNS messages, names, EDNS and DNSSEC records on the wire, and the registrable d… |
-| 2026-12-28 01:25:16 | [omerta-crypto](https://crates.io/crates/omerta-crypto) | 0.1.0 | 0 | The cryptography of a DNS node: DNSSEC, ML-DSA and ECDSA signatures, X-Wing HPK… |
-| 2026-12-28 01:25:23 | [omerta-runtime](https://crates.io/crates/omerta-runtime) | 0.1.0 | 0 | What a DNS node uses of its Linux host: clocks and timers, checked file access,… |
-| 2026-12-28 01:25:28 | [omerta-telemetry](https://crates.io/crates/omerta-telemetry) | 0.1.0 | 0 | The metrics, health and log state of a DNS node on Linux, with an OTLP exporter. |
-| 2026-12-28 01:25:37 | [omerta-config](https://crates.io/crates/omerta-config) | 0.1.0 | 0 | The configuration of a DNS node on Linux and the signed state it keeps on disk. |
-| 2026-12-28 01:26:55 | [dad-venue-virtuals](https://crates.io/crates/dad-venue-virtuals) | 0.1.0 | 0 | Virtuals as a protocol module: one launch curve per coin, paid in VIRTUAL, pric… |
-| 2026-12-28 01:31:40 | [sheaf-laplacian-learn](https://crates.io/crates/sheaf-laplacian-learn) | 0.1.0 | 0 | Learnable cellular-sheaf Laplacians with identity-sheaf ablation built in |
-| 2026-12-28 01:32:25 | [espeak-ng-oxide-data-dict-ga](https://crates.io/crates/espeak-ng-oxide-data-dict-ga) | 0.3.0 | 0 | eSpeak NG dictionary data for ga_dict |
-| 2026-12-28 01:34:08 | [surroundrs-core](https://crates.io/crates/surroundrs-core) | 0.1.0 | 0 | Pure-Rust core engine for surroundrs |
-| 2026-12-28 01:36:07 | [omerta-geo](https://crates.io/crates/omerta-geo) | 0.1.0 | 0 | Chooses a site for a DNS client by its location and round-trip time, on Linux. |
-| 2026-12-28 01:37:34 | [dad-venue-voltr](https://crates.io/crates/dad-venue-voltr) | 0.1.0 | 0 | The Voltr module: an asset deposited for a vault's shares and withdrawn at once. |
-| 2026-12-28 01:38:26 | [mossflux-core](https://crates.io/crates/mossflux-core) | 0.1.0 | 0 | Fingerprint primitives: popcount, Tanimoto and BitBound |
-| 2026-12-28 01:38:43 | [mossflux-index](https://crates.io/crates/mossflux-index) | 0.1.0 | 0 | In-memory fingerprint index with exact BitBound similarity search |
-| 2026-12-28 01:39:00 | [mossflux-substruct](https://crates.io/crates/mossflux-substruct) | 0.1.0 | 0 | Exact SMARTS substructure search |
-| 2026-12-28 01:39:58 | [mossflux-server](https://crates.io/crates/mossflux-server) | 0.1.0 | 0 | REST, gRPC and MCP server for mossflux exact molecular search |
-| 2026-12-28 01:40:27 | [mossflux-cli](https://crates.io/crates/mossflux-cli) | 0.1.0 | 0 | Command-line tool for mossflux similarity and substructure search |
-| 2026-12-28 01:41:29 | [cargo-underive](https://crates.io/crates/cargo-underive) | 0.1.0 | 0 | Find derives that nothing uses, and remove them. |
-| 2026-12-28 01:41:58 | [apns-new](https://crates.io/crates/apns-new) | 0.1.0 | 0 | Asynchronous Apple Push Notification service client with HTTP/2, rustls, typed… |
-| 2026-12-28 01:42:24 | [reforge-anna-modules](https://crates.io/crates/reforge-anna-modules) | 0.1.0 | 0 | Preview Debian Installer anna module selection, low-memory prompts and debconf… |
-| 2026-12-28 01:42:25 | [espeak-ng-oxide-data-dict-gd](https://crates.io/crates/espeak-ng-oxide-data-dict-gd) | 0.3.0 | 0 | eSpeak NG dictionary data for gd_dict |
-| 2026-12-28 01:42:44 | [free-inner-rank](https://crates.io/crates/free-inner-rank) | 0.1.0 | 0 | Certified inner-rank intervals for matrices over a free algebra, by exact evalu… |
-| 2026-12-28 01:43:24 | [receiptvet](https://crates.io/crates/receiptvet) | 0.2.0 | 0 | Deterministic receipt/1 ledger + taint/1 provenance authorization for tools and… |
-| 2026-12-28 01:43:37 | [ctxscrub](https://crates.io/crates/ctxscrub) | 0.1.0 | 0 | Cross-framework context governance for agents: provenance schema, write gate (s… |
-| 2026-12-28 01:45:08 | [surroundrs](https://crates.io/crates/surroundrs) | 0.1.0 | 0 | Pure-Rust surround audio bitstream parser and decoder core (AC-3 / E-AC-3 / DTS… |
-| 2026-12-28 01:46:21 | [omerta-cache](https://crates.io/crates/omerta-cache) | 0.1.0 | 0 | A DNS answer cache in memory for Linux, with S3-FIFO eviction and aggressive ne… |
-| 2026-12-28 01:48:14 | [dad-venue-xorca](https://crates.io/crates/dad-venue-xorca) | 0.1.0 | 0 | The xORCA module: ORCA staked for xORCA at the rate of the vault that backs it. |
-| 2026-12-28 01:49:27 | [probevet](https://crates.io/crates/probevet) | 0.1.0 | 0 | Bounded probe execution engine: run external commands in parallel with timeout,… |
-| 2026-12-28 01:49:44 | [aegis_ui](https://crates.io/crates/aegis_ui) | 0.1.0 | 0 | A modern, zero-legacy, native GUI framework for Windows |
-| 2026-12-28 01:51:25 | [pulsehud](https://crates.io/crates/pulsehud) | 0.1.0 | 0 | Lightweight pure-Rust Wayland layer-shell system monitor HUD with native KDE fr… |
-| 2026-12-28 01:52:26 | [espeak-ng-oxide-data-dict-gn](https://crates.io/crates/espeak-ng-oxide-data-dict-gn) | 0.3.0 | 0 | eSpeak NG dictionary data for gn_dict |
-| 2026-12-28 01:53:47 | [proof-carrying-negotiation](https://crates.io/crates/proof-carrying-negotiation) | 0.1.0 | 0 | Proof-carrying negotiation: Nash bargaining where every offer carries a verifie… |
-| 2026-12-28 01:54:31 | [reforge-anna-index](https://crates.io/crates/reforge-anna-index) | 0.1.0 | 0 | Replay Debian Installer anna package index retries, duplicate handling and the… |
-| 2026-12-28 01:54:51 | [tonemill-nodes](https://crates.io/crates/tonemill-nodes) | 0.0.1 | 0 | Effects and instruments for Tonemill, an audio engine, and the tools they are m… |
-| 2026-12-28 01:54:53 | [tonemill-files](https://crates.io/crates/tonemill-files) | 0.0.1 | 0 | Audio and MIDI files for Tonemill, an audio engine |
-| 2026-12-28 01:54:55 | [tonemill-conformance](https://crates.io/crates/tonemill-conformance) | 0.0.1 | 0 | Tests that every node for Tonemill, an audio engine, has to pass |
-| 2026-12-28 01:56:13 | [surroundrs-capi](https://crates.io/crates/surroundrs-capi) | 0.1.0 | 0 | C ABI layer (libsurroundrs.so.0) for surroundrs |
-| 2026-12-28 01:56:32 | [omerta-e2ee](https://crates.io/crates/omerta-e2ee) | 0.1.0 | 0 | Query logs and statistics of a DNS node on Linux, encrypted so that only the ho… |
-| 2026-12-28 02:01:18 | [aoclp](https://crates.io/crates/aoclp) | 0.1.0 | 0 | Helper library for Advent of Code |
-| 2026-12-28 02:01:18 | [aacrs-core](https://crates.io/crates/aacrs-core) | 0.1.0 | 0 | Pure-Rust core engine for aacrs |
-| 2026-12-28 02:02:26 | [espeak-ng-oxide-data-dict-grc](https://crates.io/crates/espeak-ng-oxide-data-dict-grc) | 0.3.0 | 0 | eSpeak NG dictionary data for grc_dict |
-| 2026-12-28 02:04:50 | [sensitivity-uq](https://crates.io/crates/sensitivity-uq) | 0.1.0 | 0 | Sobol + Morris global sensitivity analysis with bootstrap CIs (SALib/Dakota cap… |
-| 2026-12-28 02:05:16 | [reforge-anna-install](https://crates.io/crates/reforge-anna-install) | 0.1.0 | 0 | Replay Debian Installer udeb installation outcomes offline to trace retries, pr… |
-| 2026-12-28 02:07:29 | [gotsimplified](https://crates.io/crates/gotsimplified) | 0.1.0 | 0 | Rust client for Got Simplified: data lake, analytics, machine learning, graph,… |
-| 2026-12-28 02:07:56 | [omerta-protection](https://crates.io/crates/omerta-protection) | 0.1.0 | 0 | Checks of DNS queries and answers on Linux for floods, listed threats, generate… |
-| 2026-12-28 02:12:09 | [aacrs](https://crates.io/crates/aacrs) | 0.1.0 | 0 | Pure-Rust AAC-LC ADTS audio encoder with MDCT, psychoacoustic model, and FFmpeg… |
-| 2026-12-28 02:12:25 | [espeak-ng-oxide-data-dict-gu](https://crates.io/crates/espeak-ng-oxide-data-dict-gu) | 0.3.0 | 0 | eSpeak NG dictionary data for gu_dict |
-| 2026-12-28 02:14:02 | [axi-rs](https://crates.io/crates/axi-rs) | 0.3.1 | 0 | Helpers for command-line tools called by AI agents: TOON or JSON output, struct… |
-| 2026-12-28 02:14:55 | [panes-widgets](https://crates.io/crates/panes-widgets) | 0.1.0 | 0 | Shared control behavior and FemtoVG drawing for panes layouts |
-| 2026-12-28 02:14:59 | [streambound](https://crates.io/crates/streambound) | 0.1.0 | 0 | Bounded-memory streaming NDJSON transform: filter/project/group-by under a hard… |
-| 2026-12-28 02:15:54 | [finite-free-convolution](https://crates.io/crates/finite-free-convolution) | 0.1.0 | 0 | Finite free additive convolution of real-rooted polynomials (Marcus-Spielman-Sr… |
-| 2026-12-28 02:16:04 | [reforge-anna-request](https://crates.io/crates/reforge-anna-request) | 0.1.0 | 0 | Check Debian Installer udeb requests offline to find selected packages and the… |
-| 2026-12-28 02:16:28 | [hyperlane-plugin-origin-shield](https://crates.io/crates/hyperlane-plugin-origin-shield) | 24.117.0 | 0 | Zero-overhead CDN origin shielding and direct-to-origin bypass protection middl… |
-| 2026-12-28 02:17:31 | [rustproctitle](https://crates.io/crates/rustproctitle) | 0.1.0 | 0 | Set the process title shown by ps on Linux, Android, macOS, and the BSDs |
-| 2026-12-28 02:18:10 | [omerta-resolver](https://crates.io/crates/omerta-resolver) | 0.1.0 | 0 | A recursive DNS resolver for Linux with DNSSEC validation, a policy per endpoin… |
-| 2026-12-28 02:19:08 | [ginger-em](https://crates.io/crates/ginger-em) | 0.2.1 | 0 | Pure-Rust 2.5D/3D PEEC and H(curl) Nedelec FEM electromagnetic solver with in-p… |
-| 2026-12-28 02:22:25 | [espeak-ng-oxide-data-dict-hak](https://crates.io/crates/espeak-ng-oxide-data-dict-hak) | 0.3.0 | 0 | eSpeak NG dictionary data for hak_dict |
-| 2026-12-28 02:23:12 | [aacrs-capi](https://crates.io/crates/aacrs-capi) | 0.1.0 | 0 | C ABI layer (libaacrs.so.0) for aacrs |
+| 2026-12-28 02:26:09 | [omerta-authority](https://crates.io/crates/omerta-authority) | 0.1.0 | 0 | An authoritative DNS server for Linux with DNSSEC signing, dynamic updates, zon… |
+| 2026-12-28 02:26:40 | [reforge-anna-cache](https://crates.io/crates/reforge-anna-cache) | 0.1.0 | 0 | Trace Debian Installer retriever selection and predict Packages cache reads, re… |
+| 2026-12-28 02:26:58 | [hnf-lattice](https://crates.io/crates/hnf-lattice) | 0.1.0 | 0 | Exact Hermite Normal Form of integer matrices with unimodular transform and ind… |
+| 2026-12-28 02:28:29 | [veda-core](https://crates.io/crates/veda-core) | 0.0.1 | 0 | Permission decisions and token cost accounting for the Veda coding agent |
+| 2026-12-28 02:28:31 | [veda-sdlc](https://crates.io/crates/veda-sdlc) | 0.0.1 | 0 | The fixed stage order and approval rules of the Veda software development life… |
+| 2026-12-28 02:28:33 | [veda-tools](https://crates.io/crates/veda-tools) | 0.0.1 | 0 | The project directory boundary that confines the file tools of the Veda coding… |
+| 2026-12-28 02:28:34 | [veda](https://crates.io/crates/veda) | 0.0.1 | 0 | A coding agent with a staged software development life cycle and a machine-run… |
+| 2026-12-28 02:28:37 | [veda-cli](https://crates.io/crates/veda-cli) | 0.0.1 | 0 | The veda command: life cycle stages and a token cost report for the Veda coding… |
+| 2026-12-28 02:30:30 | [filecompact](https://crates.io/crates/filecompact) | 0.2.0 | 0 | Lossless PNG compression, with more image and document formats planned |
+| 2026-12-28 02:31:51 | [bokfell-model](https://crates.io/crates/bokfell-model) | 0.1.0 | 0 | Content model for the Bokfell documentation site generator: playbook and antora… |
+| 2026-12-28 02:31:53 | [bokfell-diff](https://crates.io/crates/bokfell-diff) | 0.1.0 | 0 | AsciiDoc-aware structural diff: block alignment and classification, inline word… |
+| 2026-12-28 02:31:55 | [bokfell-serve](https://crates.io/crates/bokfell-serve) | 0.1.0 | 0 | Development server for the Bokfell documentation site generator: file watching,… |
+| 2026-12-28 02:31:56 | [bokfell-search](https://crates.io/crates/bokfell-search) | 0.1.0 | 0 | Static search-index generation for the Bokfell documentation site generator |
+| 2026-12-28 02:31:59 | [bokfell-aggregate](https://crates.io/crates/bokfell-aggregate) | 0.1.0 | 0 | Content aggregation for the Bokfell documentation site generator: local directo… |
+| 2026-12-28 02:32:25 | [espeak-ng-oxide-data-dict-haw](https://crates.io/crates/espeak-ng-oxide-data-dict-haw) | 0.3.0 | 0 | eSpeak NG dictionary data for haw_dict |
+| 2026-12-28 02:33:11 | [vetall](https://crates.io/crates/vetall) | 0.1.0 | 0 | 一检通 vetall：*vet 体检工具族的统一入口——单二进制多子命令 + 单 MCP 服务器 + 单 Skill，中文默认。Unified entry f… |
+| 2026-12-28 02:33:33 | [isonomy](https://crates.io/crates/isonomy) | 0.1.0 | 0 | What can be done, who is asking, and whether they may: one table of grants for… |
+| 2026-12-28 02:34:11 | [pixfmtrs-core](https://crates.io/crates/pixfmtrs-core) | 0.1.0 | 0 | Pure-Rust core engine for pixfmtrs |
+| 2026-12-28 02:36:09 | [omerta](https://crates.io/crates/omerta) | 0.1.0 | 0 | A DNS resolver and an authoritative DNS server for one Linux host, with a cross… |
+| 2026-12-28 02:38:02 | [sparsest-cut-cert](https://crates.io/crates/sparsest-cut-cert) | 0.1.0 | 0 | Sparsest-cut/conductance certificates: Cheeger bracket [lambda2/2, sweep-cut up… |
+| 2026-12-28 02:38:32 | [reforge-anna-choices](https://crates.io/crates/reforge-anna-choices) | 0.1.0 | 0 | Preview Debian Installer component labels and Choices-C values with anna comma… |
+| 2026-12-28 02:42:12 | [bokfell-coverage](https://crates.io/crates/bokfell-coverage) | 0.1.0 | 0 | Spec-coverage engine for the Bokfell documentation site generator: verifies! cl… |
+| 2026-12-28 02:42:16 | [gpui_benchkit](https://crates.io/crates/gpui_benchkit) | 0.1.0 | 0 | Validated headless benchmarks for GPUI apps: virtual clock, scenario checks, ca… |
+| 2026-12-28 02:42:22 | [gpui_benchkit_cli](https://crates.io/crates/gpui_benchkit_cli) | 0.1.0 | 0 | CLI for gpui-benchkit: merge bench results, compare for regressions, diagnose s… |
+| 2026-12-28 02:42:25 | [espeak-ng-oxide-data-dict-he](https://crates.io/crates/espeak-ng-oxide-data-dict-he) | 0.3.0 | 0 | eSpeak NG dictionary data for he_dict |
+| 2026-12-28 02:42:43 | [mcpd-core](https://crates.io/crates/mcpd-core) | 0.1.0 | 0 | Core data model, identifiers, cost accounting, redaction and sampling for mcpd. |
+| 2026-12-28 02:45:23 | [pixfmtrs](https://crates.io/crates/pixfmtrs) | 0.1.0 | 0 | Pure-Rust exotic pixel format conversion matrix (planar, packed, semi-planar, b… |
+| 2026-12-28 02:45:31 | [mcpd-sdk](https://crates.io/crates/mcpd-sdk) | 0.1.0 | 0 | The Rust SDK for mcpd. Instrument an agent, ship its spans, logs, metrics, scor… |
+| 2026-12-28 02:47:35 | [onlyifasked](https://crates.io/crates/onlyifasked) | 0.1.0 | 0 | A Discord support agent that knows when not to answer. |
+| 2026-12-28 02:49:19 | [refiners-core](https://crates.io/crates/refiners-core) | 0.1.0 | 0 | Target-agnostic core data model for REFINErs, an independent Rust data-cleaning… |
+| 2026-12-28 02:49:20 | [reforge-anna-overrides](https://crates.io/crates/reforge-anna-overrides) | 0.1.0 | 0 | Check Debian Installer anna include and exclude files for matching component na… |
+| 2026-12-28 02:50:35 | [vetkit](https://crates.io/crates/vetkit) | 0.2.0 | 0 | vet 系工具统一入口：一个二进制聚合 unpackvet/sendvet/svgvet/mojivet/allowvet/ingestvet/receipt… |
+| 2026-12-28 02:51:31 | [refiners-export](https://crates.io/crates/refiners-export) | 0.1.0 | 0 | Exporters (CSV/TSV, custom tabular, HTML, Markdown, Quarto, SQL, JSON, minijinj… |
+| 2026-12-28 02:51:52 | [chimera-sql](https://crates.io/crates/chimera-sql) | 0.3.0 | 0 | Minimal SQL subset over Raft-backed KvStore key prefixes |
+| 2026-12-28 02:52:24 | [bokfell-theme](https://crates.io/crates/bokfell-theme) | 0.1.0 | 0 | Theming for the Bokfell documentation site generator: templating, the built-in… |
+| 2026-12-28 02:52:25 | [espeak-ng-oxide-data-dict-hi](https://crates.io/crates/espeak-ng-oxide-data-dict-hi) | 0.3.0 | 0 | eSpeak NG dictionary data for hi_dict |
+| 2026-12-28 02:54:39 | [fy-bytecode](https://crates.io/crates/fy-bytecode) | 0.2.0 | 0 | Bytecode for the fy language |
+| 2026-12-28 02:54:41 | [fy-jit](https://crates.io/crates/fy-jit) | 0.2.0 | 0 | Native code compiler for the fy language |
+| 2026-12-28 02:54:43 | [fy-lint](https://crates.io/crates/fy-lint) | 0.2.0 | 0 | Lints for the fy language |
+| 2026-12-28 02:54:46 | [fy-live](https://crates.io/crates/fy-live) | 0.2.0 | 0 | Attach to a running fy program and repair it |
+| 2026-12-28 02:56:00 | [refiners-web](https://crates.io/crates/refiners-web) | 0.1.2 | 0 | Wasm harness for refiners-core in the browser (wasm-bindgen exports + OPFS pers… |
+| 2026-12-28 02:56:15 | [pixfmtrs-capi](https://crates.io/crates/pixfmtrs-capi) | 0.1.0 | 0 | C ABI layer (libpixfmtrs.so.0) for pixfmtrs |
+| 2026-12-28 03:00:15 | [reforge-anna-installed](https://crates.io/crates/reforge-anna-installed) | 0.1.0 | 0 | Check whether Debian Installer anna considers a udeb already installed and see… |
+| 2026-12-28 03:01:29 | [speechrs-core](https://crates.io/crates/speechrs-core) | 0.1.0 | 0 | Pure-Rust core engine for speechrs |
+| 2026-12-28 03:02:26 | [espeak-ng-oxide-data-dict-hr](https://crates.io/crates/espeak-ng-oxide-data-dict-hr) | 0.3.0 | 0 | eSpeak NG dictionary data for hr_dict |
+| 2026-12-28 03:02:37 | [bokfell-render](https://crates.io/crates/bokfell-render) | 0.1.0 | 0 | Catalog-aware AsciiDoc conversion for the Bokfell documentation site generator:… |
+| 2026-12-28 03:04:33 | [vitreon-derive](https://crates.io/crates/vitreon-derive) | 0.1.0-alpha.1 | 0 | Derive macros for Vitreon's typed schemas, tables and parameters |
+| 2026-12-28 03:04:33 | [vitreon-storage](https://crates.io/crates/vitreon-storage) | 0.1.0-alpha.1 | 0 | Persistent snapshot storage for Vitreon |
+| 2026-12-28 03:04:35 | [vitreon](https://crates.io/crates/vitreon) | 0.1.0-alpha.1 | 0 | An embedded relational database with typed Rust queries and serializable transa… |
+| 2026-12-28 03:04:46 | [brasil_interface](https://crates.io/crates/brasil_interface) | 1.0.0 | 0 | Brazilian documents, municipalities, holidays, amounts in words, Pix codes and… |
+| 2026-12-28 03:04:51 | [brasil_interface_apis](https://crates.io/crates/brasil_interface_apis) | 1.0.0 | 0 | Clients for official Brazilian public APIs (Banco Central SGS, IBGE) |
+| 2026-12-28 03:05:54 | [refiners-app](https://crates.io/crates/refiners-app) | 0.1.0 | 0 | REFINErs browser UI shell — dioxus 0.7 web app over refiners-core |
+| 2026-12-28 03:07:03 | [refiners-srv](https://crates.io/crates/refiners-srv) | 0.1.0 | 0 | Authenticated loopback-only native HTTP/MCP server with persistent DuckDB proje… |
+| 2026-12-28 03:08:47 | [brasili](https://crates.io/crates/brasili) | 0.0.0 | 0 | Placeholder; install 1.0.0 or later. |
+| 2026-12-28 03:11:03 | [reforge-anna-queue](https://crates.io/crates/reforge-anna-queue) | 0.1.0 | 0 | Check a Debian Installer anna-install queue for a package and locate the first… |
+| 2026-12-28 03:11:33 | [underneath-transports](https://crates.io/crates/underneath-transports) | 0.2.6 | 0 | Internal: the pluggable transports built into Underneath, a networking library… |
+| 2026-12-28 03:12:23 | [speechrs](https://crates.io/crates/speechrs) | 0.1.0 | 0 | Pure-Rust speech codec stack (G.722 ADPCM, Speex/AMR-NB/Codec2 frame parsers &… |
+| 2026-12-28 03:12:26 | [espeak-ng-oxide-data-dict-ht](https://crates.io/crates/espeak-ng-oxide-data-dict-ht) | 0.3.0 | 0 | eSpeak NG dictionary data for ht_dict |
+| 2026-12-28 03:12:50 | [bokfell](https://crates.io/crates/bokfell) | 0.1.0 | 0 | Documentation site generator for AsciiDoc: multi-repo, versioned doc sites with… |
+| 2026-12-28 03:14:11 | [fiscalbr-ibscbs](https://crates.io/crates/fiscalbr-ibscbs) | 0.1.0 | 0 | EXPERIMENTAL: cálculo do IBS e da CBS para documentos fiscais eletrônicos — alí… |
+| 2026-12-28 03:17:45 | [thin-rust-delimited](https://crates.io/crates/thin-rust-delimited) | 0.0.0 | 0 | Name holder for thin-rust-delimited; the first usable version is 0.1.0 |
+| 2026-12-28 03:19:01 | [wavegraph-voices](https://crates.io/crates/wavegraph-voices) | 0.3.0 | 0 | Reusable synthesis voices, percussion, PCM playback, and voice allocation for W… |
 
 ## Data source
 
