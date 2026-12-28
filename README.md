@@ -8,108 +8,91 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 11:19 UTC
+## Latest list — 2026-12-28 12:19 UTC
 
-New crates published between 2026-12-28 10:20 UTC and 2026-12-28 11:19 UTC.
+New crates published between 2026-12-28 11:19 UTC and 2026-12-28 12:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-28T11-19-53-303126Z.csv)
+[Full CSV](data/new-crates-2026-12-28T12-19-05-33532Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-28 10:20:29 | [mateu-macros](https://crates.io/crates/mateu-macros) | 3.8.0 | 0 | The attribute macros of the `mateu` crate: #[ui], #[model], #[actions] and #[de… |
-| 2026-12-28 10:20:32 | [mateu](https://crates.io/crates/mateu) | 3.8.0 | 0 | Declare Rust structs, get the UI: forms, actions, menus and app shells served t… |
-| 2026-12-28 10:20:43 | [lbf-ipc](https://crates.io/crates/lbf-ipc) | 0.1.0 | 0 | Versioned cross-tool protocols for LBF Tools (local, per-user named pipes) |
-| 2026-12-28 10:22:26 | [espeak-ng-oxide-data-dict-piqd](https://crates.io/crates/espeak-ng-oxide-data-dict-piqd) | 0.3.0 | 0 | eSpeak NG dictionary data for piqd_dict |
-| 2026-12-28 10:25:18 | [lau-numerical-linear-algebra](https://crates.io/crates/lau-numerical-linear-algebra) | 0.1.0 | 0 | Numerical linear algebra — iterative methods, Krylov subspace methods, eigenval… |
-| 2026-12-28 10:26:12 | [x-tangent-lab-wire](https://crates.io/crates/x-tangent-lab-wire) | 0.1.0 | 0 | Serve a listening socket, and join each connection it accepts to another one. |
-| 2026-12-28 10:26:28 | [hyperlane-plugin-trace-context-bridge](https://crates.io/crates/hyperlane-plugin-trace-context-bridge) | 24.134.0 | 0 | Zero-allocation multi-vendor distributed tracing context translator middleware… |
-| 2026-12-28 10:27:29 | [repo-prune](https://crates.io/crates/repo-prune) | 0.1.0 | 0 | Interactive TUI to find and delete build artifacts, node_modules, and caches ac… |
-| 2026-12-28 10:28:35 | [willitprint](https://crates.io/crates/willitprint) | 1.0.0 | 0 | Check sliced 3D prints for failures before printing |
-| 2026-12-28 10:28:54 | [flintnsteel_derive](https://crates.io/crates/flintnsteel_derive) | 0.1.0 | 0 | Proc macros for flintnsteel |
-| 2026-12-28 10:29:40 | [outlooked](https://crates.io/crates/outlooked) | 1.0.0 | 0 | Preview and check email HTML for classic Outlook |
-| 2026-12-28 10:30:08 | [macrorun](https://crates.io/crates/macrorun) | 1.0.0 | 0 | Run supported Excel VBA macros locally without Excel |
-| 2026-12-28 10:30:39 | [anymanual](https://crates.io/crates/anymanual) | 1.0.0 | 0 | Generate illustrated assembly instructions from 3D models |
-| 2026-12-28 10:30:40 | [lbf-ocr](https://crates.io/crates/lbf-ocr) | 0.1.0 | 0 | LBF Tools: text recognition with the built-in Windows OCR engine, and clipboard… |
-| 2026-12-28 10:31:01 | [rust-can-core](https://crates.io/crates/rust-can-core) | 0.2.0 | 0 | Frames, identifiers, bit timing and the Bus trait of the rust-can crate |
-| 2026-12-28 10:32:18 | [mooncx_api_client](https://crates.io/crates/mooncx_api_client) | 0.1.0 | 0 | Typed Moon.cx API v1 client for pools, CLMM ranges and Mempad launches |
-| 2026-12-28 10:32:26 | [espeak-ng-oxide-data-dict-pl](https://crates.io/crates/espeak-ng-oxide-data-dict-pl) | 0.3.0 | 0 | eSpeak NG dictionary data for pl_dict |
-| 2026-12-28 10:34:37 | [tridi-render](https://crates.io/crates/tridi-render) | 3.3.0 | 0 | The OpenGL renderer behind tridi: point clouds with eye-dome lighting, meshes,… |
-| 2026-12-28 10:36:25 | [sheaf-dynamics](https://crates.io/crates/sheaf-dynamics) | 0.1.0 | 0 | Cellular sheaves on graphs: sheaf Laplacian, restriction maps, diffusion, globa… |
-| 2026-12-28 10:36:29 | [hyperlane-plugin-ws-ratelimit](https://crates.io/crates/hyperlane-plugin-ws-ratelimit) | 24.134.0 | 0 | Lock-free 64-shard cache-line-aligned WebSocket handshake, concurrent-connectio… |
-| 2026-12-28 10:41:02 | [portable-tree](https://crates.io/crates/portable-tree) | 0.1.0 | 0 | Validate file trees, manifests, and archive paths for cross-platform portability |
-| 2026-12-28 10:41:06 | [lbf-shell](https://crates.io/crates/lbf-shell) | 0.1.0 | 0 | LBF Tools: Explorer integration — in-proc COM server helpers, data objects, per… |
-| 2026-12-28 10:42:26 | [espeak-ng-oxide-data-dict-ps](https://crates.io/crates/espeak-ng-oxide-data-dict-ps) | 0.3.0 | 0 | eSpeak NG dictionary data for ps_dict |
-| 2026-12-28 10:46:53 | [netoracle-core](https://crates.io/crates/netoracle-core) | 1.0.0 | 0 | Canonical network model for netoracle |
-| 2026-12-28 10:46:58 | [netoracle-parse](https://crates.io/crates/netoracle-parse) | 1.0.0 | 0 | Configuration parsers for netoracle |
-| 2026-12-28 10:47:03 | [netoracle-verify](https://crates.io/crates/netoracle-verify) | 1.0.0 | 0 | Symbolic packet-flow verification for netoracle |
-| 2026-12-28 10:47:10 | [linekit-dev](https://crates.io/crates/linekit-dev) | 0.1.0 | 0 | Official async Rust SDK for the Linekit communications infrastructure API |
-| 2026-12-28 10:47:20 | [tensor-engine-cuda](https://crates.io/crates/tensor-engine-cuda) | 0.3.0 | 0 | CUDA GPU backend for matrix multiplication and graphs (Linux) |
-| 2026-12-28 10:47:20 | [tensor-engine-metal](https://crates.io/crates/tensor-engine-metal) | 0.3.0 | 0 | Metal GPU backend for matrix multiplication and graphs (macOS) |
-| 2026-12-28 10:47:41 | [ratatui-spectral-dashboard](https://crates.io/crates/ratatui-spectral-dashboard) | 0.1.0 | 0 | Spectral graph analysis rendered as a terminal dashboard with Ratatui |
-| 2026-12-28 10:50:38 | [floem_style](https://crates.io/crates/floem_style) | 0.3.0 | 0 | The style engine of the Floem UI library |
-| 2026-12-28 10:50:42 | [thunderjaw-core](https://crates.io/crates/thunderjaw-core) | 0.1.0 | 0 | The shared types every Thunderjaw crate builds on: transforms, frames, time, se… |
-| 2026-12-28 10:50:45 | [thunderjaw](https://crates.io/crates/thunderjaw) | 0.1.0 | 0 | A robotics stack written from scratch in Rust. So far it has the shared types:… |
-| 2026-12-28 10:50:51 | [cargo-release-doctor](https://crates.io/crates/cargo-release-doctor) | 0.1.0 | 0 | Read-only Cargo publishing diagnostics for metadata, MSRV, registries and locke… |
-| 2026-12-28 10:51:15 | [lbf-ui](https://crates.io/crates/lbf-ui) | 0.1.0 | 0 | LBF Tools: tiny native Win32 UI layer — windows, common controls, dark mode, DP… |
-| 2026-12-28 10:51:31 | [floem_rope](https://crates.io/crates/floem_rope) | 0.3.0 | 0 | The rope that Floem's text editor keeps its text in |
-| 2026-12-28 10:51:44 | [floem_event_state](https://crates.io/crates/floem_event_state) | 0.3.0 | 0 | Common event state managers for UI. |
-| 2026-12-28 10:51:46 | [floem_index](https://crates.io/crates/floem_index) | 0.3.0 | 0 | Generic 2D AABB index with point/rect queries, batched damage, and pluggable ba… |
-| 2026-12-28 10:51:53 | [floem_ui_events_winit](https://crates.io/crates/floem_ui_events_winit) | 0.3.0 | 0 | A library for bridging ui-events and winit |
-| 2026-12-28 10:52:25 | [espeak-ng-oxide-data-dict-pt](https://crates.io/crates/espeak-ng-oxide-data-dict-pt) | 0.3.0 | 0 | eSpeak NG dictionary data for pt_dict |
-| 2026-12-28 10:57:21 | [chemilva-core](https://crates.io/crates/chemilva-core) | 0.1.0 | 0 | Shared date, source, identifier and error types for Chemilva |
-| 2026-12-28 10:57:26 | [chemilva-regulatory](https://crates.io/crates/chemilva-regulatory) | 0.1.0 | 0 | Offline, source-attributed chemical regulatory list screening and mixture evalu… |
-| 2026-12-28 10:57:29 | [chemilva-ghs](https://crates.io/crates/chemilva-ghs) | 0.1.0 | 0 | Source-attributed published GHS classifications and label evidence, offline by… |
-| 2026-12-28 10:57:33 | [chemilva-sds](https://crates.io/crates/chemilva-sds) | 0.1.0 | 0 | Structured sixteen-section SDS JSON and offline consistency validation |
-| 2026-12-28 10:57:34 | [netoracle-render](https://crates.io/crates/netoracle-render) | 1.0.0 | 0 | Draws packet flows as SVG and PNG without a GPU |
-| 2026-12-28 10:57:40 | [chemilva-mhlw](https://crates.io/crates/chemilva-mhlw) | 0.1.0 | 0 | Generate, convert, validate and render SDS documents in the Japanese MHLW JSON… |
-| 2026-12-28 10:57:43 | [verificable](https://crates.io/crates/verificable) | 0.1.0 | 0 | Zero-config Rust contract verification for AI agents, powered by Lean 4. |
-| 2026-12-28 10:57:59 | [fixture-mask](https://crates.io/crates/fixture-mask) | 0.1.0 | 0 | Offline, policy-driven pseudonymization for JSON, NDJSON, and CSV test fixtures |
-| 2026-12-28 10:58:44 | [dual-connection](https://crates.io/crates/dual-connection) | 0.1.0 | 0 | Dual affine connections (e-connection, m-connection) on statistical manifolds |
-| 2026-12-28 11:00:48 | [lbf-richdoc](https://crates.io/crates/lbf-richdoc) | 0.1.0 | 0 | LBF Tools: safe rich documents for RichEdit — HTML and Markdown read into parag… |
-| 2026-12-28 11:02:18 | [floem_box_tree](https://crates.io/crates/floem_box_tree) | 0.3.0 | 0 | Kurbo-native spatially indexed box tree with transforms, clips, z-order, and da… |
-| 2026-12-28 11:02:25 | [espeak-ng-oxide-data-dict-py](https://crates.io/crates/espeak-ng-oxide-data-dict-py) | 0.3.0 | 0 | eSpeak NG dictionary data for py_dict |
-| 2026-12-28 11:02:42 | [suada-core](https://crates.io/crates/suada-core) | 0.1.0 | 0 | Core types for suada: messages, events, and the LLM provider contract. |
-| 2026-12-28 11:02:54 | [suada-history](https://crates.io/crates/suada-history) | 0.1.0 | 0 | Session storage for suada agents. |
-| 2026-12-28 11:03:07 | [suada-llm](https://crates.io/crates/suada-llm) | 0.1.0 | 0 | Provider-neutral LLM plumbing for suada: routing, a scripted fake, SSE decoding… |
-| 2026-12-28 11:03:17 | [suada-memory](https://crates.io/crates/suada-memory) | 0.1.0 | 0 | Cross-session memory stores for suada agents. |
-| 2026-12-28 11:03:28 | [suada-tools](https://crates.io/crates/suada-tools) | 0.1.0 | 0 | Tools for suada agents: the Tool trait, registry snapshots, schemas, middleware… |
-| 2026-12-28 11:05:43 | [chemilva](https://crates.io/crates/chemilva) | 0.1.0 | 0 | Offline SDS, GHS, chemical regulation and mixture screening (not a compliance d… |
-| 2026-12-28 11:06:04 | [isotrip-format](https://crates.io/crates/isotrip-format) | 0.0.0 | 0 | Initial placeholder for isotrip-format. |
-| 2026-12-28 11:06:08 | [isotrip-matrix](https://crates.io/crates/isotrip-matrix) | 0.0.0 | 0 | Initial placeholder for isotrip-matrix. |
-| 2026-12-28 11:06:13 | [isotrip-octets](https://crates.io/crates/isotrip-octets) | 0.0.0 | 0 | Initial placeholder for isotrip-octets. |
-| 2026-12-28 11:06:16 | [isotrip-outline](https://crates.io/crates/isotrip-outline) | 0.0.0 | 0 | Initial placeholder for isotrip-outline. |
-| 2026-12-28 11:06:20 | [isotrip-parts](https://crates.io/crates/isotrip-parts) | 0.0.0 | 0 | Initial placeholder for isotrip-parts. |
-| 2026-12-28 11:07:07 | [dynamol-sampling](https://crates.io/crates/dynamol-sampling) | 1.21.0 | 0 | Clean-room WHAM, MBAR, BAR, and TI free-energy estimators for DynaMol |
-| 2026-12-28 11:08:05 | [disposer](https://crates.io/crates/disposer) | 0.0.1 | 0 | disposer |
-| 2026-12-28 11:08:15 | [netoracle](https://crates.io/crates/netoracle) | 1.0.0 | 0 | Checks routing, firewall and cloud network configurations without running them |
-| 2026-12-28 11:09:15 | [dynamol-transport](https://crates.io/crates/dynamol-transport) | 1.21.0 | 0 | Multiscale OPV morphology, Thole polarization, FMO Slater-Koster couplings, 2D… |
-| 2026-12-28 11:09:24 | [sea-query-paradedb](https://crates.io/crates/sea-query-paradedb) | 0.2.0 | 0 | ParadeDB pg_search SQL AST, tokenizers, and index DDL builders for SeaQuery 1.0 |
-| 2026-12-28 11:09:33 | [sea-orm-paradedb-macros](https://crates.io/crates/sea-orm-paradedb-macros) | 0.2.0 | 0 | Derive macros for sea-orm-paradedb search results |
-| 2026-12-28 11:09:33 | [fastspice-ibis](https://crates.io/crates/fastspice-ibis) | 1.1.0 | 0 | IBIS buffer models: reader for .ibs / .pkg files (bytes in), consistency checks… |
-| 2026-12-28 11:09:49 | [info-geo](https://crates.io/crates/info-geo) | 0.1.0 | 0 | Information geometry — Fisher information matrices, Riemannian manifolds, natur… |
-| 2026-12-28 11:09:59 | [fastspice-sparam](https://crates.io/crates/fastspice-sparam) | 1.1.0 | 0 | N-port network parameters: S-parameter data type, S/Z/Y/H/G conversions, change… |
-| 2026-12-28 11:11:54 | [workflow-sdk-rs-macros](https://crates.io/crates/workflow-sdk-rs-macros) | 0.0.0 | 0 | The macros of workflow-sdk-rs: #[workflow], #[step], #[derive(StepError)], join… |
-| 2026-12-28 11:11:55 | [workflow-sdk-rs-protocol-macros](https://crates.io/crates/workflow-sdk-rs-protocol-macros) | 0.0.0 | 0 | The derive of the Workflow SDK native core's CBOR decoders. |
-| 2026-12-28 11:11:59 | [workflow-sdk-rs-protocol](https://crates.io/crates/workflow-sdk-rs-protocol) | 0.0.0 | 0 | Wire types shared by the Workflow SDK native core, its hosts and its language S… |
-| 2026-12-28 11:12:02 | [workflow-sdk-rs-core](https://crates.io/crates/workflow-sdk-rs-core) | 0.0.0 | 0 | The Workflow SDK's sans-IO replay core. |
-| 2026-12-28 11:12:05 | [workflow-sdk-rs](https://crates.io/crates/workflow-sdk-rs) | 0.0.0 | 0 | The Workflow SDK for Rust: durable workflows and steps on the Workflow SDK's na… |
-| 2026-12-28 11:12:26 | [espeak-ng-oxide-data-dict-qdb](https://crates.io/crates/espeak-ng-oxide-data-dict-qdb) | 0.3.0 | 0 | eSpeak NG dictionary data for qdb_dict |
-| 2026-12-28 11:12:29 | [g1-rules-drill](https://crates.io/crates/g1-rules-drill) | 1.0.0 | 0 | Ontario G1 rules of the road drill: 60 original questions across 11 topics, top… |
-| 2026-12-28 11:12:33 | [redimnet](https://crates.io/crates/redimnet) | 0.1.0 | 0 | ReDimNet2 speaker embeddings (speaker verification) in pure Rust with Burn; loa… |
-| 2026-12-28 11:12:42 | [floem_focus](https://crates.io/crates/floem_focus) | 0.3.0 | 0 | Focus navigation primitives for Understory: ordering, directional policies, and… |
-| 2026-12-28 11:12:45 | [redimnet-jni](https://crates.io/crates/redimnet-jni) | 0.1.0 | 0 | JNI bindings (Android, JVM) for the redimnet speaker embedding models |
-| 2026-12-28 11:13:25 | [dlna-ctl-upnp](https://crates.io/crates/dlna-ctl-upnp) | 0.1.0 | 0 | UPnP/DLNA protocol clients for dlna-ctl |
-| 2026-12-28 11:13:26 | [dlna-ctl-core](https://crates.io/crates/dlna-ctl-core) | 0.1.0 | 0 | Queue and playback logic for dlna-ctl, with no user interface |
-| 2026-12-28 11:13:29 | [dlna-ctl](https://crates.io/crates/dlna-ctl) | 0.1.0 | 0 | A terminal UPnP/DLNA controller with gapless playback |
-| 2026-12-28 11:14:02 | [suada-agent](https://crates.io/crates/suada-agent) | 0.1.0 | 0 | The suada agent loop: ReAct turns over an LLM provider, tools and session stora… |
-| 2026-12-28 11:14:11 | [openiap-win](https://crates.io/crates/openiap-win) | 0.0.0-bootstrap.0 | 0 | Namespace registration for the OpenIAP Microsoft Store (Windows.Services.Store)… |
-| 2026-12-28 11:15:24 | [chemilva-cli](https://crates.io/crates/chemilva-cli) | 0.1.0 | 0 | Command line for Chemilva: offline SDS, GHS, regulation and mixture checks |
-| 2026-12-28 11:15:25 | [sea-orm-paradedb](https://crates.io/crates/sea-orm-paradedb) | 0.2.0 | 0 | ParadeDB search, tokenizers, and index migrations for SeaORM 2.0 |
-| 2026-12-28 11:16:09 | [isotrip-tree](https://crates.io/crates/isotrip-tree) | 0.0.0 | 0 | Initial placeholder for isotrip-tree. |
-| 2026-12-28 11:16:34 | [pixforge-core](https://crates.io/crates/pixforge-core) | 1.0.0 | 0 | The sprite and tilemap model of pixforge |
-| 2026-12-28 11:18:07 | [emergency-mold-planner](https://crates.io/crates/emergency-mold-planner) | 1.0.0 | 0 | Emergency mold response planner: urgency triage, EPA 24-48h drying window, DIY-… |
-| 2026-12-28 11:19:31 | [structural_drying_calc](https://crates.io/crates/structural_drying_calc) | 1.0.0 | 0 | IICRC S500-style air mover, dehumidifier (AHAM PPD), and circuit load calculato… |
-| 2026-12-28 11:19:36 | [recyclebox](https://crates.io/crates/recyclebox) | 0.0.1 | 0 | recyclebox |
+| 2026-12-28 11:20:01 | [flood_extraction_calc](https://crates.io/crates/flood_extraction_calc) | 1.0.0 | 0 | Calculate standing floodwater volume (US gallons, liters, weight) and realistic… |
+| 2026-12-28 11:20:16 | [mantissa](https://crates.io/crates/mantissa) | 0.1.0 | 0 | Float math from core alone: the same results with and without std, on every tar… |
+| 2026-12-28 11:20:52 | [lau-thermodynamics](https://crates.io/crates/lau-thermodynamics) | 0.1.0 | 0 | Classical and statistical thermodynamics — energy, entropy, and equilibrium |
+| 2026-12-28 11:21:48 | [restoration-cost-estimator](https://crates.io/crates/restoration-cost-estimator) | 1.0.0 | 0 | Estimate water damage extraction, drying, and rebuild cost ranges by square foo… |
+| 2026-12-28 11:22:17 | [basement-flood-recovery](https://crates.io/crates/basement-flood-recovery) | 1.0.0 | 0 | Estimate basement flood pump-out hours, tear-out effort, and drying days from d… |
+| 2026-12-28 11:22:25 | [espeak-ng-oxide-data-dict-qu](https://crates.io/crates/espeak-ng-oxide-data-dict-qu) | 0.3.0 | 0 | eSpeak NG dictionary data for qu_dict |
+| 2026-12-28 11:23:42 | [floem_skia_renderer](https://crates.io/crates/floem_skia_renderer) | 0.3.0 | 0 | Floem's Skia renderer |
+| 2026-12-28 11:24:35 | [warpin-code-tools](https://crates.io/crates/warpin-code-tools) | 0.1.0 | 0 | Workspace-jailed file search, ripgrep text search, code outlines, optimistic-lo… |
+| 2026-12-28 11:24:40 | [suada-anthropic](https://crates.io/crates/suada-anthropic) | 0.1.0 | 0 | Anthropic Claude provider for suada, over the Messages API. |
+| 2026-12-28 11:25:00 | [oaky](https://crates.io/crates/oaky) | 0.1.0 | 0 | What changed between two sets of file facts, who may depend on it, and where th… |
+| 2026-12-28 11:25:02 | [oaky-rust](https://crates.io/crates/oaky-rust) | 0.1.0 | 0 | A Rust syntax tree with exact source ranges that says what it could not read. |
+| 2026-12-28 11:27:02 | [pixforge-dsl](https://crates.io/crates/pixforge-dsl) | 1.0.0 | 0 | pix-pipe, the language of pixforge |
+| 2026-12-28 11:29:03 | [ruxyd-http1](https://crates.io/crates/ruxyd-http1) | 0.1.0 | 0 | HTTP/1.1 protocol engine without I/O, for any server, proxy or runtime |
+| 2026-12-28 11:32:01 | [sheaf-persistence-bundle](https://crates.io/crates/sheaf-persistence-bundle) | 0.1.0 | 0 | Sheaf persistence bundles — cross-modal topological data fusion, multi-paramete… |
+| 2026-12-28 11:32:25 | [espeak-ng-oxide-data-dict-quc](https://crates.io/crates/espeak-ng-oxide-data-dict-quc) | 0.3.0 | 0 | eSpeak NG dictionary data for quc_dict |
+| 2026-12-28 11:33:12 | [suada-builtin-tools](https://crates.io/crates/suada-builtin-tools) | 0.1.0 | 0 | Ready-made tools for suada agents: HTTP requests, web pages, files and web sear… |
+| 2026-12-28 11:33:12 | [argentum_generator_infrastructure](https://crates.io/crates/argentum_generator_infrastructure) | 0.4.0 | 0 | Argentum toolkit. Generator. Infrastructure layer. |
+| 2026-12-28 11:33:24 | [argentum_contact_us_rest](https://crates.io/crates/argentum_contact_us_rest) | 0.4.0 | 0 | Argentum Contact Us component API |
+| 2026-12-28 11:33:25 | [argentum_generator_app](https://crates.io/crates/argentum_generator_app) | 0.4.0 | 0 | Argentum toolkit. Generator |
+| 2026-12-28 11:33:29 | [argentum_oidc_rest](https://crates.io/crates/argentum_oidc_rest) | 0.4.0 | 0 | Argentum OIDC API |
+| 2026-12-28 11:33:31 | [qexed_doc_macros](https://crates.io/crates/qexed_doc_macros) | 1.0.0 | 0 | Procedural macros for qexed_doc: Doc / DocValue derives and force_link! auto-li… |
+| 2026-12-28 11:33:39 | [argentum_contact_us_infrastructure](https://crates.io/crates/argentum_contact_us_infrastructure) | 0.4.0 | 0 | Infrastructure layer of contact_us component |
+| 2026-12-28 11:34:08 | [floem_store_derive](https://crates.io/crates/floem_store_derive) | 0.3.0 | 0 | The Store derive for floem_store |
+| 2026-12-28 11:36:01 | [flooring-damage-checker](https://crates.io/crates/flooring-damage-checker) | 1.0.0 | 0 | Save-or-replace water damage assessment for hardwood, laminate, vinyl, carpet,… |
+| 2026-12-28 11:37:28 | [pixforge-lint](https://crates.io/crates/pixforge-lint) | 1.0.0 | 0 | Finds craft mistakes in pixel art |
+| 2026-12-28 11:39:49 | [reyra-memmap2](https://crates.io/crates/reyra-memmap2) | 0.9.12 | 0 | A fork of memmap2 0.9.12 that links no libc on Linux: there it calls the kernel… |
+| 2026-12-28 11:41:19 | [qexed_doc](https://crates.io/crates/qexed_doc) | 1.0.0 | 0 | Configuration schema types, autodoc derives, inventory-based registration, and… |
+| 2026-12-28 11:42:24 | [ruxyd-http2](https://crates.io/crates/ruxyd-http2) | 0.1.0 | 0 | HTTP/2 server protocol engine with HPACK, without I/O, for any server or runtime |
+| 2026-12-28 11:42:25 | [espeak-ng-oxide-data-dict-qya](https://crates.io/crates/espeak-ng-oxide-data-dict-qya) | 0.3.0 | 0 | eSpeak NG dictionary data for qya_dict |
+| 2026-12-28 11:42:33 | [sety-macros](https://crates.io/crates/sety-macros) | 0.1.0 | 0 | Procedural macros for declaring semantic types and composing units with sety |
+| 2026-12-28 11:42:36 | [sety](https://crates.io/crates/sety) | 0.1.0 | 0 | Semantic types, units, quantities, positions, spans and rates for no_std Rust |
+| 2026-12-28 11:42:38 | [ruxyd-http3](https://crates.io/crates/ruxyd-http3) | 0.1.0 | 0 | HTTP/3 server framing and static-table QPACK without I/O, for any QUIC implemen… |
+| 2026-12-28 11:43:05 | [ga-core](https://crates.io/crates/ga-core) | 0.1.0 | 0 | Conformal geometric algebra — Cl(3,1) spacetime multivectors, rotors, and confo… |
+| 2026-12-28 11:43:38 | [x-tangent-lab-gate](https://crates.io/crates/x-tangent-lab-gate) | 0.1.0 | 0 | Connect each connection accepted on a socket to its destination, or refuse it. |
+| 2026-12-28 11:43:50 | [suada-gemini](https://crates.io/crates/suada-gemini) | 0.1.0 | 0 | Google Gemini provider for suada, over the Gemini API and Vertex AI. |
+| 2026-12-28 11:44:38 | [floem_store](https://crates.io/crates/floem_store) | 0.3.0 | 0 | A store for structured app state, read and written through handles to its paths |
+| 2026-12-28 11:47:48 | [pixforge-play](https://crates.io/crates/pixforge-play) | 1.0.0 | 0 | Proves that a platformer level can be finished |
+| 2026-12-28 11:51:21 | [opsecmap](https://crates.io/crates/opsecmap) | 0.1.0 | 0 | In-memory Rust model and scenario evaluator for account access dependencies |
+| 2026-12-28 11:52:25 | [espeak-ng-oxide-data-dict-ro](https://crates.io/crates/espeak-ng-oxide-data-dict-ro) | 0.3.0 | 0 | eSpeak NG dictionary data for ro_dict |
+| 2026-12-28 11:53:49 | [kernspeicher-lib](https://crates.io/crates/kernspeicher-lib) | 0.1.3 | 0 | Kernspeicher: a cross-platform (Linux + Windows) process-memory inspection, typ… |
+| 2026-12-28 11:53:57 | [kernspeicher](https://crates.io/crates/kernspeicher) | 0.1.3 | 0 | Kernspeicher: a command-line tool for reading and writing another process's mem… |
+| 2026-12-28 11:54:07 | [graph-thermodynamics](https://crates.io/crates/graph-thermodynamics) | 0.1.0 | 0 | Thermodynamic properties of graphs: temperature, entropy, free energy, Ising mo… |
+| 2026-12-28 11:54:26 | [suada-mcp](https://crates.io/crates/suada-mcp) | 0.1.0 | 0 | Model Context Protocol client for suada agents: a server's tools as suada tools… |
+| 2026-12-28 11:55:37 | [qlue-runtime-sqlite](https://crates.io/crates/qlue-runtime-sqlite) | 0.1.0 | 0 | Runtime support for code generated by Qlue for SQLite |
+| 2026-12-28 11:55:38 | [qlue-syntax](https://crates.io/crates/qlue-syntax) | 0.1.0 | 0 | Parser and placeholder lexer for Qlue's Cornucopia-style annotated SQL files |
+| 2026-12-28 11:55:41 | [qlue-ir](https://crates.io/crates/qlue-ir) | 0.1.0 | 0 | Backend-neutral intermediate representation, diagnostics and backend traits for… |
+| 2026-12-28 11:55:42 | [ermya-iri](https://crates.io/crates/ermya-iri) | 0.1.0 | 0 | Internationalized Resource Identifier reference resolution |
+| 2026-12-28 11:55:42 | [qlue-emit](https://crates.io/crates/qlue-emit) | 0.1.0 | 0 | Shared Rust code generation for Qlue's SQLite emitters |
+| 2026-12-28 11:55:43 | [qlue-pg](https://crates.io/crates/qlue-pg) | 0.1.0 | 0 | PostgreSQL support for Qlue: Cornucopia delegation and a native analyzer |
+| 2026-12-28 11:56:22 | [floem_mcp](https://crates.io/crates/floem_mcp) | 0.3.0 | 0 | An MCP server that reads and drives a running Floem app |
+| 2026-12-28 11:58:21 | [pixforge-io](https://crates.io/crates/pixforge-io) | 1.0.0 | 0 | Aseprite, Tiled, LDtk, PNG and GIF files for pixforge |
+| 2026-12-28 11:58:22 | [vixum](https://crates.io/crates/vixum) | 0.1.0 | 0 | A server-rendered document shell for a Vite SPA on axum |
+| 2026-12-28 11:58:37 | [protium-datafusion](https://crates.io/crates/protium-datafusion) | 0.2.0 | 0 | A DataFusion table provider for .protium files. |
+| 2026-12-28 11:59:58 | [zan-pool](https://crates.io/crates/zan-pool) | 0.5.0 | 0 | Run a pool of Lean workers that have their imports loaded, and share requests b… |
+| 2026-12-28 12:01:03 | [protium-cli](https://crates.io/crates/protium-cli) | 0.2.0 | 0 | The program protium: converts, queries and checks .protium files. |
+| 2026-12-28 12:01:49 | [owl-obo-codec](https://crates.io/crates/owl-obo-codec) | 0.0.2 | 0 | Streaming reader of OBO 1.4 ontologies as OWL 2 axioms |
+| 2026-12-28 12:01:54 | [owrep-core](https://crates.io/crates/owrep-core) | 0.0.1 | 0 | Catalog, search, download and text export for the Open World Repo |
+| 2026-12-28 12:01:59 | [owrep](https://crates.io/crates/owrep) | 0.0.1 | 0 | Search, download, convert and cite the world's written heritage |
+| 2026-12-28 12:02:26 | [espeak-ng-oxide-data-dict-ru](https://crates.io/crates/espeak-ng-oxide-data-dict-ru) | 0.3.0 | 0 | Russian language dictionary for eSpeak NG — embedded data for espeak-ng-rs |
+| 2026-12-28 12:02:55 | [suada-openai](https://crates.io/crates/suada-openai) | 0.1.0 | 0 | OpenAI provider for suada: the Responses API, and Chat Completions for compatib… |
+| 2026-12-28 12:04:21 | [lns-registry-host](https://crates.io/crates/lns-registry-host) | 0.147.0 | 0 | The host of an OCI registry: which hosts name one registry, which text is a bar… |
+| 2026-12-28 12:05:12 | [lau-database-theory](https://crates.io/crates/lau-database-theory) | 0.1.0 | 0 | Database theory implementations — relational algebra, B-trees, hash indexes, qu… |
+| 2026-12-28 12:06:48 | [pixforge-api](https://crates.io/crates/pixforge-api) | 1.0.0 | 0 | What the command line, the MCP server and the web page of pixforge have in comm… |
+| 2026-12-28 12:07:20 | [floem_test](https://crates.io/crates/floem_test) | 0.3.0 | 0 | Testing utilities for Floem UI applications |
+| 2026-12-28 12:08:59 | [qlue-emit-rusqlite](https://crates.io/crates/qlue-emit-rusqlite) | 0.1.0 | 0 | Blocking rusqlite code emitter for Qlue |
+| 2026-12-28 12:10:16 | [guardvet](https://crates.io/crates/guardvet) | 0.4.0 | 0 | vet 系工具统一入口：一个二进制聚合 unpackvet/sendvet/svgvet/mojivet/allowvet/ingestvet/receipt… |
+| 2026-12-28 12:12:25 | [espeak-ng-oxide-data-dict-rup](https://crates.io/crates/espeak-ng-oxide-data-dict-rup) | 0.3.0 | 0 | eSpeak NG dictionary data for rup_dict |
+| 2026-12-28 12:13:25 | [suada-skills](https://crates.io/crates/suada-skills) | 0.1.0 | 0 | Agent Skills for suada agents: instructions the model loads only when a task ne… |
+| 2026-12-28 12:13:33 | [qlue-sqlite](https://crates.io/crates/qlue-sqlite) | 0.1.0 | 0 | SQLite schema loading and query type inference for Qlue |
+| 2026-12-28 12:13:59 | [wpty](https://crates.io/crates/wpty) | 0.1.0 | 0 | ConPTY-style pseudo-console library and single-binary agent for Windows 7+, bui… |
+| 2026-12-28 12:14:27 | [qexed_packet](https://crates.io/crates/qexed_packet) | 0.2.0 | 0 | Minecraft Java Edition packet codec traits, reader/writer primitives, and versi… |
+| 2026-12-28 12:14:30 | [yip-dns](https://crates.io/crates/yip-dns) | 0.3.0 | 0 | Pure zero-I/O DNS wire codec and split-DNS query router for the yip mesh VPN |
+| 2026-12-28 12:14:32 | [yip-ctrl](https://crates.io/crates/yip-ctrl) | 0.3.0 | 0 | Self-hosted coordination service with resumable per-node sync and overlay IPAM… |
+| 2026-12-28 12:16:17 | [lau-tropical-geometry-agents](https://crates.io/crates/lau-tropical-geometry-agents) | 0.1.0 | 0 | Tropical geometry for agents — where + becomes max and × becomes + |
+| 2026-12-28 12:17:27 | [cave](https://crates.io/crates/cave) | 0.1.0 | 0 | Independent pure-Rust game engine (std and OS frameworks only): Rust-native sce… |
+| 2026-12-28 12:17:31 | [pixforge-cli](https://crates.io/crates/pixforge-cli) | 1.0.0 | 0 | Pixel art and tilemaps from text: checks the craft, proves that levels can be f… |
+| 2026-12-28 12:17:36 | [cloudthinker-sdk](https://crates.io/crates/cloudthinker-sdk) | 0.1.0 | 0 | Typed Rust client for the CloudThinker public API |
 
 ## Data source
 

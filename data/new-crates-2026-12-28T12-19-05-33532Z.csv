@@ -1,0 +1,78 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T11:20:01.172691Z,flood_extraction_calc,1.0.0,0,0,https://github.com/nbkdevs/flood-extraction-calculator,"Calculate standing floodwater volume (US gallons, liters, weight) and realistic pump-out times by equipment type."
+2026-12-28T11:20:16.246628Z,mantissa,0.1.0,0,0,https://github.com/SkuldNorniern/mantissa,"Float math from core alone: the same results with and without std, on every target"
+2026-12-28T11:20:52.918566Z,lau-thermodynamics,0.1.0,0,0,https://github.com/SuperInstance/lau-thermodynamics,"Classical and statistical thermodynamics — energy, entropy, and equilibrium"
+2026-12-28T11:21:48.309691Z,restoration-cost-estimator,1.0.0,0,0,https://github.com/nbkdevs/restoration-cost-estimator,"Estimate water damage extraction, drying, and rebuild cost ranges by square footage and water category."
+2026-12-28T11:22:17.324192Z,basement-flood-recovery,1.0.0,0,0,https://github.com/nbkdevs/basement-flood-recovery,"Estimate basement flood pump-out hours, tear-out effort, and drying days from depth, area, and finish level."
+2026-12-28T11:22:25.807565Z,espeak-ng-oxide-data-dict-qu,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for qu_dict
+2026-12-28T11:23:42.394214Z,floem_skia_renderer,0.3.0,0,0,https://github.com/lapce/floem,Floem's Skia renderer
+2026-12-28T11:24:35.327764Z,warpin-code-tools,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"Workspace-jailed file search, ripgrep text search, code outlines, optimistic-lock atomic edits, Git worktrees, and anonymous-tree checkpoints for the Warpin Harness SDK"
+2026-12-28T11:24:40.659535Z,suada-anthropic,0.1.0,0,0,https://github.com/hung12ct/suada,"Anthropic Claude provider for suada, over the Messages API."
+2026-12-28T11:25:00.307176Z,oaky,0.1.0,0,0,https://github.com/mikbry/oaky,"What changed between two sets of file facts, who may depend on it, and where the evidence runs out."
+2026-12-28T11:25:02.954493Z,oaky-rust,0.1.0,0,0,https://github.com/mikbry/oaky,A Rust syntax tree with exact source ranges that says what it could not read.
+2026-12-28T11:27:02.361769Z,pixforge-dsl,1.0.0,0,0,https://github.com/GamerDubz/pixforge,"pix-pipe, the language of pixforge"
+2026-12-28T11:29:03.848735Z,ruxyd-http1,0.1.0,0,0,https://github.com/ruxyd/ruxyd-http1,"HTTP/1.1 protocol engine without I/O, for any server, proxy or runtime"
+2026-12-28T11:32:01.133883Z,sheaf-persistence-bundle,0.1.0,0,0,https://github.com/SuperInstance/sheaf-persistence-bundle,"Sheaf persistence bundles — cross-modal topological data fusion, multi-parameter persistence, and spectral sequences"
+2026-12-28T11:32:25.769353Z,espeak-ng-oxide-data-dict-quc,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for quc_dict
+2026-12-28T11:33:12.148225Z,suada-builtin-tools,0.1.0,0,0,https://github.com/hung12ct/suada,"Ready-made tools for suada agents: HTTP requests, web pages, files and web search, behind an SSRF guard and a file sandbox."
+2026-12-28T11:33:12.277871Z,argentum_generator_infrastructure,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,Argentum toolkit. Generator. Infrastructure layer.
+2026-12-28T11:33:24.300706Z,argentum_contact_us_rest,0.4.0,0,0,,Argentum Contact Us component API
+2026-12-28T11:33:25.938384Z,argentum_generator_app,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,Argentum toolkit. Generator
+2026-12-28T11:33:29.327802Z,argentum_oidc_rest,0.4.0,0,0,,Argentum OIDC API
+2026-12-28T11:33:31.571303Z,qexed_doc_macros,1.0.0,0,0,https://github.com/qexed/qexed,Procedural macros for qexed_doc: Doc / DocValue derives and force_link! auto-link anchor generator.
+2026-12-28T11:33:39.792598Z,argentum_contact_us_infrastructure,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,Infrastructure layer of contact_us component
+2026-12-28T11:34:08.96351Z,floem_store_derive,0.3.0,0,0,https://github.com/lapce/floem,The Store derive for floem_store
+2026-12-28T11:36:01.940435Z,flooring-damage-checker,1.0.0,0,0,https://github.com/nbkdevs/flooring-damage-checker,"Save-or-replace water damage assessment for hardwood, laminate, vinyl, carpet, and tile flooring."
+2026-12-28T11:37:28.142495Z,pixforge-lint,1.0.0,0,0,https://github.com/GamerDubz/pixforge,Finds craft mistakes in pixel art
+2026-12-28T11:39:49.467876Z,reyra-memmap2,0.9.12,0,0,https://git.gunnar.rs/nordisk/memmap2,A fork of memmap2 0.9.12 that links no libc on Linux: there it calls the kernel through reyra-rustix. The library is still named memmap2. Everybody else should use memmap2.
+2026-12-28T11:41:19.15809Z,qexed_doc,1.0.0,0,0,https://github.com/qexed/qexed,"Configuration schema types, autodoc derives, inventory-based registration, and one-macro auto-linking for export_items()."
+2026-12-28T11:42:24.901578Z,ruxyd-http2,0.1.0,0,0,https://github.com/ruxyd/ruxyd-http2,"HTTP/2 server protocol engine with HPACK, without I/O, for any server or runtime"
+2026-12-28T11:42:25.782195Z,espeak-ng-oxide-data-dict-qya,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for qya_dict
+2026-12-28T11:42:33.412832Z,sety-macros,0.1.0,0,0,https://github.com/pveierland/sety,Procedural macros for declaring semantic types and composing units with sety
+2026-12-28T11:42:36.555154Z,sety,0.1.0,0,0,https://github.com/pveierland/sety,"Semantic types, units, quantities, positions, spans and rates for no_std Rust"
+2026-12-28T11:42:38.353706Z,ruxyd-http3,0.1.0,0,0,https://github.com/ruxyd/ruxyd-http3,"HTTP/3 server framing and static-table QPACK without I/O, for any QUIC implementation"
+2026-12-28T11:43:05.183494Z,ga-core,0.1.0,0,0,https://github.com/SuperInstance/ga-core,"Conformal geometric algebra — Cl(3,1) spacetime multivectors, rotors, and conformal embeddings"
+2026-12-28T11:43:38.053333Z,x-tangent-lab-gate,0.1.0,0,0,https://github.com/x-tangent-lab/gate,"Connect each connection accepted on a socket to its destination, or refuse it."
+2026-12-28T11:43:50.086363Z,suada-gemini,0.1.0,0,0,https://github.com/hung12ct/suada,"Google Gemini provider for suada, over the Gemini API and Vertex AI."
+2026-12-28T11:44:38.220701Z,floem_store,0.3.0,0,0,https://github.com/lapce/floem,"A store for structured app state, read and written through handles to its paths"
+2026-12-28T11:47:48.37616Z,pixforge-play,1.0.0,0,0,https://github.com/GamerDubz/pixforge,Proves that a platformer level can be finished
+2026-12-28T11:51:21.228321Z,opsecmap,0.1.0,0,0,https://github.com/onyks-os/OpSecMap,In-memory Rust model and scenario evaluator for account access dependencies
+2026-12-28T11:52:25.665039Z,espeak-ng-oxide-data-dict-ro,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ro_dict
+2026-12-28T11:53:49.3119Z,kernspeicher-lib,0.1.3,0,0,https://github.com/3Rr0RHACK3R/kernspeicher,"Kernspeicher: a cross-platform (Linux + Windows) process-memory inspection, typed memory access, and value-scanning library."
+2026-12-28T11:53:57.165086Z,kernspeicher,0.1.3,0,0,https://github.com/3Rr0RHACK3R/kernspeicher,Kernspeicher: a command-line tool for reading and writing another process's memory through a JSON map. Built on the `kernspeicher-lib` library.
+2026-12-28T11:54:07.260997Z,graph-thermodynamics,0.1.0,0,0,https://github.com/SuperInstance/graph-thermodynamics,"Thermodynamic properties of graphs: temperature, entropy, free energy, Ising model, phase transitions"
+2026-12-28T11:54:26.606352Z,suada-mcp,0.1.0,0,0,https://github.com/hung12ct/suada,"Model Context Protocol client for suada agents: a server's tools as suada tools, bounded and approval-gated."
+2026-12-28T11:55:37.488569Z,qlue-runtime-sqlite,0.1.0,0,0,https://github.com/NotAShelf/qlue,Runtime support for code generated by Qlue for SQLite
+2026-12-28T11:55:38.725922Z,qlue-syntax,0.1.0,0,0,https://github.com/NotAShelf/qlue,Parser and placeholder lexer for Qlue's Cornucopia-style annotated SQL files
+2026-12-28T11:55:41.006182Z,qlue-ir,0.1.0,0,0,https://github.com/NotAShelf/qlue,"Backend-neutral intermediate representation, diagnostics and backend traits for Qlue"
+2026-12-28T11:55:42.712707Z,ermya-iri,0.1.0,0,0,https://github.com/mojobytes/ermya-rdf,Internationalized Resource Identifier reference resolution
+2026-12-28T11:55:42.861082Z,qlue-emit,0.1.0,0,0,https://github.com/NotAShelf/qlue,Shared Rust code generation for Qlue's SQLite emitters
+2026-12-28T11:55:43.864142Z,qlue-pg,0.1.0,0,0,https://github.com/NotAShelf/qlue,PostgreSQL support for Qlue: Cornucopia delegation and a native analyzer
+2026-12-28T11:56:22.369628Z,floem_mcp,0.3.0,0,0,https://github.com/lapce/floem,An MCP server that reads and drives a running Floem app
+2026-12-28T11:58:21.836192Z,pixforge-io,1.0.0,0,0,https://github.com/GamerDubz/pixforge,"Aseprite, Tiled, LDtk, PNG and GIF files for pixforge"
+2026-12-28T11:58:22.567533Z,vixum,0.1.0,0,0,https://github.com/riipandi/vixum,A server-rendered document shell for a Vite SPA on axum
+2026-12-28T11:58:37.26655Z,protium-datafusion,0.2.0,0,0,https://github.com/protium-data/protium-datafusion,A DataFusion table provider for .protium files.
+2026-12-28T11:59:58.291184Z,zan-pool,0.5.0,0,0,https://github.com/tamnd/zan,"Run a pool of Lean workers that have their imports loaded, and share requests between them."
+2026-12-28T12:01:03.681684Z,protium-cli,0.2.0,0,0,https://github.com/protium-data/protium-cli,"The program protium: converts, queries and checks .protium files."
+2026-12-28T12:01:49.550701Z,owl-obo-codec,0.0.2,0,0,https://github.com/legra-ai/owl-obo-codec,Streaming reader of OBO 1.4 ontologies as OWL 2 axioms
+2026-12-28T12:01:54.16777Z,owrep-core,0.0.1,0,0,https://github.com/openworldrepo/owrep,"Catalog, search, download and text export for the Open World Repo"
+2026-12-28T12:01:59.566865Z,owrep,0.0.1,0,0,https://github.com/openworldrepo/owrep,"Search, download, convert and cite the world's written heritage"
+2026-12-28T12:02:26.97244Z,espeak-ng-oxide-data-dict-ru,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,Russian language dictionary for eSpeak NG — embedded data for espeak-ng-rs
+2026-12-28T12:02:55.58495Z,suada-openai,0.1.0,0,0,https://github.com/hung12ct/suada,"OpenAI provider for suada: the Responses API, and Chat Completions for compatible endpoints."
+2026-12-28T12:04:21.727264Z,lns-registry-host,0.147.0,0,0,https://github.com/lensapp/lens-sandbox,"The host of an OCI registry: which hosts name one registry, which text is a bare host, and which host is this computer, so that a client reaches it over plain HTTP."
+2026-12-28T12:05:12.664297Z,lau-database-theory,0.1.0,0,0,https://github.com/SuperInstance/lau-database-theory,"Database theory implementations — relational algebra, B-trees, hash indexes, query optimization, ACID transactions, concurrency control, recovery, and normal forms"
+2026-12-28T12:06:48.772827Z,pixforge-api,1.0.0,0,0,https://github.com/GamerDubz/pixforge,"What the command line, the MCP server and the web page of pixforge have in common"
+2026-12-28T12:07:20.744074Z,floem_test,0.3.0,0,0,https://github.com/lapce/floem,Testing utilities for Floem UI applications
+2026-12-28T12:08:59.339429Z,qlue-emit-rusqlite,0.1.0,0,0,https://github.com/NotAShelf/qlue,Blocking rusqlite code emitter for Qlue
+2026-12-28T12:10:16.017565Z,guardvet,0.4.0,0,0,https://github.com/xiaoyuzhou21/guardvet,vet 系工具统一入口：一个二进制聚合 unpackvet/sendvet/svgvet/mojivet/allowvet/ingestvet/receiptvet/probevet/ctxscrub/coursevet/dioramafit/routeposter，单 MCP 服务器 + 路由 Skill，中文默认 | One entry point for the vet tool fami…
+2026-12-28T12:12:25.945724Z,espeak-ng-oxide-data-dict-rup,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for rup_dict
+2026-12-28T12:13:25.072678Z,suada-skills,0.1.0,0,0,https://github.com/hung12ct/suada,Agent Skills for suada agents: instructions the model loads only when a task needs them.
+2026-12-28T12:13:33.867667Z,qlue-sqlite,0.1.0,0,0,https://github.com/NotAShelf/qlue,SQLite schema loading and query type inference for Qlue
+2026-12-28T12:13:59.600013Z,wpty,0.1.0,0,0,https://github.com/wii1980/wpty-rs,"ConPTY-style pseudo-console library and single-binary agent for Windows 7+, built on the winpty hidden-console model"
+2026-12-28T12:14:27.300611Z,qexed_packet,0.2.0,0,0,https://github.com/qexed/qexed,"Minecraft Java Edition packet codec traits, reader/writer primitives, and versioned packet layout macros."
+2026-12-28T12:14:30.952863Z,yip-dns,0.3.0,0,0,https://github.com/femboyisp/yip,Pure zero-I/O DNS wire codec and split-DNS query router for the yip mesh VPN
+2026-12-28T12:14:32.868783Z,yip-ctrl,0.3.0,0,0,https://github.com/femboyisp/yip,Self-hosted coordination service with resumable per-node sync and overlay IPAM for yip
+2026-12-28T12:16:17.598082Z,lau-tropical-geometry-agents,0.1.0,0,0,https://github.com/SuperInstance/lau-tropical-geometry-agents,Tropical geometry for agents — where + becomes max and × becomes +
+2026-12-28T12:17:27.740295Z,cave,0.1.0,0,0,https://github.com/yingkitw/cave,"Independent pure-Rust game engine (std and OS frameworks only): Rust-native scene tree, Metal RHI, and Godot scene import"
+2026-12-28T12:17:31.442313Z,pixforge-cli,1.0.0,0,0,https://github.com/GamerDubz/pixforge,"Pixel art and tilemaps from text: checks the craft, proves that levels can be finished, writes Aseprite, Tiled and LDtk files"
+2026-12-28T12:17:36.880863Z,cloudthinker-sdk,0.1.0,0,0,https://github.com/cloudthinker-ai/cloudthinker-rust,Typed Rust client for the CloudThinker public API
