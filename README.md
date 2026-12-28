@@ -8,74 +8,88 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 16:20 UTC
+## Latest list — 2026-12-28 17:18 UTC
 
-New crates published between 2026-12-28 15:22 UTC and 2026-12-28 16:20 UTC.
+New crates published between 2026-12-28 16:20 UTC and 2026-12-28 17:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-28T16-20-50-377296Z.csv)
+[Full CSV](data/new-crates-2026-12-28T17-18-50-131222Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-28 15:22:26 | [espeak-ng-oxide-data-dict-tt](https://crates.io/crates/espeak-ng-oxide-data-dict-tt) | 0.3.0 | 0 | eSpeak NG dictionary data for tt_dict |
-| 2026-12-28 15:22:27 | [coldlog](https://crates.io/crates/coldlog) | 0.1.0 | 0 | Off-host archive of an orlog write-ahead log: a directory or S3 store, retentio… |
-| 2026-12-28 15:25:27 | [sigwire](https://crates.io/crates/sigwire) | 0.1.0 | 0 | The wire contract of a spot order book gateway and the EIP-712 messages its cli… |
-| 2026-12-28 15:27:15 | [pcg-rs](https://crates.io/crates/pcg-rs) | 0.0.1 | 0 | Procedural content generation for Rust, starting with deterministic 2D point gr… |
-| 2026-12-28 15:28:01 | [abnfc-macros](https://crates.io/crates/abnfc-macros) | 0.1.0 | 0 | Procedural macros for abnfc |
-| 2026-12-28 15:28:07 | [abnfc](https://crates.io/crates/abnfc) | 0.1.0 | 0 | An ABNF compiler with recursive grammar support |
-| 2026-12-28 15:28:48 | [aster-client](https://crates.io/crates/aster-client) | 1.4.0 | 0 | Rust client for the Aster vector database: no dependencies, blocking or async |
-| 2026-12-28 15:32:26 | [espeak-ng-oxide-data-dict-ug](https://crates.io/crates/espeak-ng-oxide-data-dict-ug) | 0.3.0 | 0 | eSpeak NG dictionary data for ug_dict |
-| 2026-12-28 15:34:05 | [kgn-ui](https://crates.io/crates/kgn-ui) | 0.1.0 | 0 | Opt-in native desktop controls for Rust on Windows, macOS and Linux |
-| 2026-12-28 15:34:11 | [kgn-forge-html](https://crates.io/crates/kgn-forge-html) | 0.1.0 | 0 | Compile a subset of HTML and CSS into native Rust desktop interfaces for KGN UI |
-| 2026-12-28 15:37:13 | [rigscope-cli](https://crates.io/crates/rigscope-cli) | 0.1.3 | 0 | Rigscope on the command line: reports, benchmarks, stress tests, fleet audit an… |
-| 2026-12-28 15:40:03 | [rcad-geometry](https://crates.io/crates/rcad-geometry) | 0.9.0 | 0 | Geometry layer of the rcad CAD kernel: curves and surfaces, independent of how… |
-| 2026-12-28 15:40:07 | [tokio-proptest-macros](https://crates.io/crates/tokio-proptest-macros) | 0.1.0 | 0 | Attribute macro for tokio-proptest |
-| 2026-12-28 15:40:09 | [tokio-proptest](https://crates.io/crates/tokio-proptest) | 0.1.0 | 0 | Async property tests whose cases run at the same time |
-| 2026-12-28 15:40:25 | [cargo-vacuum](https://crates.io/crates/cargo-vacuum) | 0.9.1 | 0 | A tool for cleaning unused build files created by Cargo |
-| 2026-12-28 15:41:20 | [rcad-nurbs](https://crates.io/crates/rcad-nurbs) | 0.9.0 | 0 | B-spline and NURBS curves and surfaces for the rcad CAD kernel: knot vectors, d… |
-| 2026-12-28 15:42:07 | [xpile-ruchy5-codegen](https://crates.io/crates/xpile-ruchy5-codegen) | 0.1.620 | 0 | A syntax tree for Ruchy 5, its printer and the lowering of straight-line number… |
-| 2026-12-28 15:42:26 | [espeak-ng-oxide-data-dict-uk](https://crates.io/crates/espeak-ng-oxide-data-dict-uk) | 0.3.0 | 0 | eSpeak NG dictionary data for uk_dict |
-| 2026-12-28 15:43:52 | [laravel-agi-rust](https://crates.io/crates/laravel-agi-rust) | 0.1.0 | 0 | Build Asterisk AGI, FastAGI and AMI applications with Laravel for Rust |
-| 2026-12-28 15:45:04 | [rcad-records](https://crates.io/crates/rcad-records) | 0.9.0 | 0 | Plain data records that name a shape, for saving and loading rcad geometry |
-| 2026-12-28 15:45:15 | [qlue-emit-sqlite-async](https://crates.io/crates/qlue-emit-sqlite-async) | 0.1.0 | 0 | Async SQLite code emitter for Qlue |
-| 2026-12-28 15:45:16 | [qlue](https://crates.io/crates/qlue) | 0.1.0 | 0 | Generate type-checked Rust from annotated SQL, for SQLite and Postgres |
-| 2026-12-28 15:45:23 | [patina-seatbelt](https://crates.io/crates/patina-seatbelt) | 0.2.0 | 0 | Is this Mac's own protection on, and what is open? FileVault, the firewall, Gat… |
-| 2026-12-28 15:46:03 | [defuse-rs](https://crates.io/crates/defuse-rs) | 0.1.1 | 0 | Read and write the password-based ciphertext format of defuse/php-encryption v2 |
-| 2026-12-28 15:46:11 | [phpblade-rs](https://crates.io/crates/phpblade-rs) | 0.2.2 | 0 | Render existing Laravel Blade templates in Rust, PHP expressions included |
-| 2026-12-28 15:46:21 | [magiclink-rs](https://crates.io/crates/magiclink-rs) | 0.2.1 | 0 | Signed, expiring magic links that a Rust program and a Laravel app can share |
-| 2026-12-28 15:46:28 | [purifier-rs](https://crates.io/crates/purifier-rs) | 0.2.1 | 0 | Clean user HTML like two common HTMLPurifier profiles: no HTML, or a few plain… |
-| 2026-12-28 15:46:39 | [tfpdf-rs](https://crates.io/crates/tfpdf-rs) | 0.2.2 | 0 | Create PDF reports: text, cells, images, Unicode fonts and pages of existing PD… |
-| 2026-12-28 15:47:53 | [rustchem-qmrf](https://crates.io/crates/rustchem-qmrf) | 0.5.0 | 0 | The OECD five-principles dossier of a fitted model, as a document and as a QMRF… |
-| 2026-12-28 15:48:16 | [rustchem-cgr](https://crates.io/crates/rustchem-cgr) | 0.5.0 | 0 | Condensed graphs of reaction and counted fragment descriptors over molecules an… |
-| 2026-12-28 15:49:31 | [wire-mesh-kernel](https://crates.io/crates/wire-mesh-kernel) | 0.1.0 | 0 | The logic of wire-mesh with no I/O of its own: frames, signed envelopes and cap… |
-| 2026-12-28 15:51:14 | [rustchem-sequence](https://crates.io/crates/rustchem-sequence) | 0.5.0 | 0 | Amino acids, peptides and nucleic acids: sequences, FASTA and HELM to molecules… |
-| 2026-12-28 15:52:25 | [espeak-ng-oxide-data-dict-ur](https://crates.io/crates/espeak-ng-oxide-data-dict-ur) | 0.3.0 | 0 | eSpeak NG dictionary data for ur_dict |
-| 2026-12-28 15:53:05 | [format198x-commodore-amiga-blitz](https://crates.io/crates/format198x-commodore-amiga-blitz) | 0.1.0 | 0 | Saved Blitz Basic 2 programs from the Amiga — dependency-free reading, and list… |
-| 2026-12-28 15:53:16 | [rustchem-pharm](https://crates.io/crates/rustchem-pharm) | 0.5.0 | 0 | Pharmacophores in three dimensions: .fdef feature definitions, fingerprints and… |
-| 2026-12-28 15:53:55 | [rcad-fit](https://crates.io/crates/rcad-fit) | 0.9.0 | 0 | Fitting splines to points for the rcad CAD kernel: interpolation and least-squa… |
-| 2026-12-28 15:54:11 | [rusttier-sys](https://crates.io/crates/rusttier-sys) | 0.1.0 | 0 | Raw C bindings for the ZeroTier One core used by RustTier |
-| 2026-12-28 15:54:26 | [rusttier-linux](https://crates.io/crates/rusttier-linux) | 0.1.0 | 0 | Linux host interface configuration for RustTier |
-| 2026-12-28 15:54:41 | [itsybitsy](https://crates.io/crates/itsybitsy) | 0.1.0 | 0 | Bit computation and bit addressing: fused set operations, lazy expressions, ran… |
-| 2026-12-28 15:54:52 | [rusttier](https://crates.io/crates/rusttier) | 0.1.0 | 0 | Rust host interfaces for the ZeroTier One protocol core |
-| 2026-12-28 15:54:59 | [rusttier-macos](https://crates.io/crates/rusttier-macos) | 0.1.0 | 0 | utun host for an embedded RustTier node |
-| 2026-12-28 15:56:34 | [rcad-construct](https://crates.io/crates/rcad-construct) | 0.9.0 | 0 | Surfaces built from curves for the rcad CAD kernel: extrusions of lines, circle… |
-| 2026-12-28 15:57:19 | [defuse](https://crates.io/crates/defuse) | 0.1.2 | 0 | Unofficial Rust port: read and write the password-based ciphertext format of de… |
-| 2026-12-28 15:58:19 | [nless](https://crates.io/crates/nless) | 2.2.0 | 0 | A TUI pager for exploring and analyzing tabular data with vi-like keybindings |
-| 2026-12-28 15:58:33 | [rcad-topology](https://crates.io/crates/rcad-topology) | 0.9.0 | 0 | Topology layer of the rcad CAD kernel: how vertices, edges and faces connect, i… |
-| 2026-12-28 15:59:13 | [feagi-macros](https://crates.io/crates/feagi-macros) | 0.1.2 | 0 | Internal part of FEAGI that can change at any time. Use the feagi package inste… |
-| 2026-12-28 16:00:43 | [rcad-intersect](https://crates.io/crates/rcad-intersect) | 0.9.0 | 0 | Curve and surface intersections and the booleans built on them, for the rcad CA… |
-| 2026-12-28 16:02:25 | [espeak-ng-oxide-data-dict-uz](https://crates.io/crates/espeak-ng-oxide-data-dict-uz) | 0.3.0 | 0 | eSpeak NG dictionary data for uz_dict |
-| 2026-12-28 16:04:41 | [rustchem-design](https://crates.io/crates/rustchem-design) | 0.5.0 | 0 | The inverse problem: from a fitted QSAR model back to molecules |
-| 2026-12-28 16:04:49 | [rustchem-dockprep](https://crates.io/crates/rustchem-dockprep) | 0.5.0 | 0 | Preparing a receptor, a binding site and a ligand for docking |
-| 2026-12-28 16:06:22 | [phpblade](https://crates.io/crates/phpblade) | 0.2.3 | 0 | Render existing Laravel Blade templates in Rust, PHP expressions included |
-| 2026-12-28 16:07:59 | [rustchem-explain](https://crates.io/crates/rustchem-explain) | 0.5.0 | 0 | An attribution over columns carried back to the atoms of a molecule, and drawn… |
-| 2026-12-28 16:09:19 | [gameku](https://crates.io/crates/gameku) | 0.1.0 | 0 | Full-screen Rust egui/eframe game and application launcher for macOS and Linux |
-| 2026-12-28 16:12:25 | [espeak-ng-oxide-data-dict-vi](https://crates.io/crates/espeak-ng-oxide-data-dict-vi) | 0.3.0 | 0 | eSpeak NG dictionary data for vi_dict |
-| 2026-12-28 16:14:11 | [ctxbuf](https://crates.io/crates/ctxbuf) | 0.1.2 | 0 | Local indexed context buffer for AI coding agents: SQLite FTS5/zstd recall, tre… |
-| 2026-12-28 16:15:50 | [maqam-proof-core](https://crates.io/crates/maqam-proof-core) | 0.1.0 | 0 | Zero-knowledge cryptographic digest, RFC 6962 Merkle tree, crypto-agile signer… |
-| 2026-12-28 16:16:20 | [magiclink](https://crates.io/crates/magiclink) | 0.2.2 | 0 | Signed, expiring magic links that a Rust program and a Laravel app can share |
-| 2026-12-28 16:16:37 | [rcad-kernel](https://crates.io/crates/rcad-kernel) | 0.9.0 | 0 | Operations that build and change whole bodies in the rcad CAD kernel: extrude,… |
-| 2026-12-28 16:16:49 | [reforge-aa-audit-hex](https://crates.io/crates/reforge-aa-audit-hex) | 0.1.0 | 0 | Decode individual AppArmor audit hex fields using Debian libapparmor 4.1.0 rule… |
-| 2026-12-28 16:19:06 | [html_to_pdf_cli](https://crates.io/crates/html_to_pdf_cli) | 0.1.0 | 0 | A command-line tool for converting markdown or HTML documents to PDF using Chro… |
+| 2026-12-28 16:21:43 | [assay-runtime](https://crates.io/crates/assay-runtime) | 0.0.1 | 0 | What emitted tests run on: seeded generators, edge cases, shrinking, tolerances… |
+| 2026-12-28 16:21:43 | [assay-syntax](https://crates.io/crates/assay-syntax) | 0.0.1 | 0 | Lexer and error-recovering parser for the Assay spec language |
+| 2026-12-28 16:21:44 | [assay-check](https://crates.io/crates/assay-check) | 0.0.1 | 0 | Semantic model, type and unit checking, diagnostics, vocabulary, and project lo… |
+| 2026-12-28 16:21:46 | [assay-facts](https://crates.io/crates/assay-facts) | 0.0.1 | 0 | Facts read from code by a binding, and the `rules` and `effects` checked agains… |
+| 2026-12-28 16:21:47 | [assay-graph](https://crates.io/crates/assay-graph) | 0.0.1 | 0 | Contract maps, system maps, screen flows, and text/DOT/Mermaid/SVG/HTML graph r… |
+| 2026-12-28 16:22:10 | [assay-ir](https://crates.io/crates/assay-ir) | 0.0.1 | 0 | The core IR: every checked clause in one shape, for the runtime and emitters |
+| 2026-12-28 16:22:25 | [espeak-ng-oxide-data-dict-xex](https://crates.io/crates/espeak-ng-oxide-data-dict-xex) | 0.3.0 | 0 | eSpeak NG dictionary data for xex_dict |
+| 2026-12-28 16:26:19 | [purifier](https://crates.io/crates/purifier) | 0.2.2 | 0 | Clean user HTML like two common HTMLPurifier profiles: no HTML, or a few plain… |
+| 2026-12-28 16:30:59 | [omni-iuse](https://crates.io/crates/omni-iuse) | 0.1.0 | 0 | I USE <DISTRO> BTW — ASCII-art banners for 432 distros and 72 DEs/WMs |
+| 2026-12-28 16:31:00 | [omni-pipes](https://crates.io/crates/omni-pipes) | 0.1.0 | 0 | Pipes crawl across your terminal, in Rust |
+| 2026-12-28 16:31:01 | [omni-bonsai](https://crates.io/crates/omni-bonsai) | 0.1.0 | 0 | A bonsai tree that grows in your terminal, in Rust |
+| 2026-12-28 16:31:02 | [omni-cava](https://crates.io/crates/omni-cava) | 0.1.0 | 0 | Audio visualizer bars in your terminal, in Rust |
+| 2026-12-28 16:31:10 | [procgpu](https://crates.io/crates/procgpu) | 0.1.1 | 0 | Per-process GPU engine and memory usage on Windows, with CPU time, memory and I… |
+| 2026-12-28 16:31:22 | [etw-typed](https://crates.io/crates/etw-typed) | 0.1.1 | 0 | Typed network, process and DNS events from a single real-time ETW session |
+| 2026-12-28 16:32:22 | [stegopay](https://crates.io/crates/stegopay) | 0.1.0 | 0 | StegoPay API client: non-custodial crypto checkout, deposits and withdrawals. V… |
+| 2026-12-28 16:32:26 | [espeak-ng-oxide-data-dict-yue](https://crates.io/crates/espeak-ng-oxide-data-dict-yue) | 0.3.0 | 0 | eSpeak NG dictionary data for yue_dict |
+| 2026-12-28 16:32:38 | [mcpup](https://crates.io/crates/mcpup) | 0.1.0 | 0 | Shared installer SDK for local stdio MCP servers across coding agent hosts |
+| 2026-12-28 16:33:12 | [assay-bind-rust](https://crates.io/crates/assay-bind-rust) | 0.0.1 | 0 | The Rust binding: type mapping, stubs and the test emitter |
+| 2026-12-28 16:34:52 | [omni-fetch-rs](https://crates.io/crates/omni-fetch-rs) | 0.1.1 | 0 | System information in the terminal, fast, for Linux, macOS and Windows |
+| 2026-12-28 16:36:25 | [tfpdf](https://crates.io/crates/tfpdf) | 0.2.6 | 0 | Unofficial Rust port of tFPDF. Create PDF reports: text, cells, images, Unicode… |
+| 2026-12-28 16:37:15 | [pyn-chunk](https://crates.io/crates/pyn-chunk) | 0.4.8 | 0 | Content-defined chunking for PYN transfer and storage |
+| 2026-12-28 16:37:18 | [pyn-diff](https://crates.io/crates/pyn-diff) | 0.4.8 | 0 | Myers line diff used by PYN |
+| 2026-12-28 16:37:21 | [pyn-gitattr](https://crates.io/crates/pyn-gitattr) | 0.4.8 | 0 | .gitattributes matching and the lockable-path lint used by PYN |
+| 2026-12-28 16:37:25 | [pyn-hash](https://crates.io/crates/pyn-hash) | 0.4.8 | 0 | Revision and audit hash encodings used by PYN |
+| 2026-12-28 16:37:31 | [pyn-object](https://crates.io/crates/pyn-object) | 0.4.8 | 0 | Git object ids and encodings used by PYN |
+| 2026-12-28 16:37:36 | [soulkit](https://crates.io/crates/soulkit) | 0.9.1 | 0 | Building blocks for Soulshale plugins: commands, settings, messages, languages… |
+| 2026-12-28 16:37:39 | [soulkit-api](https://crates.io/crates/soulkit-api) | 0.9.1 | 0 | Functions, events and panel pages Soulshale plugins offer each other, as types… |
+| 2026-12-28 16:37:41 | [soulkit-server](https://crates.io/crates/soulkit-server) | 0.9.1 | 0 | Connects plugins built with SoulKit to a Soulshale server, natively and as WASM. |
+| 2026-12-28 16:38:28 | [rcubes-test](https://crates.io/crates/rcubes-test) | 0.1.0 | 0 | Tests the windows of programs with iced without a screen: real keys and clicks,… |
+| 2026-12-28 16:38:35 | [rcubes](https://crates.io/crates/rcubes) | 0.1.0 | 0 | Building blocks for desktop programs with iced: buttons, fields, menus, dialogs… |
+| 2026-12-28 16:41:16 | [omni-hollywood](https://crates.io/crates/omni-hollywood) | 0.10.1 | 0 | hollywood in one Rust binary: no tmux, no external widgets |
+| 2026-12-28 16:42:27 | [espeak-ng-oxide-data-dicts](https://crates.io/crates/espeak-ng-oxide-data-dicts) | 0.3.0 | 0 | Language dictionaries for eSpeak NG (120 languages) — embedded data for espeak-… |
+| 2026-12-28 16:44:19 | [tailjump-core](https://crates.io/crates/tailjump-core) | 0.7.0 | 0 | Domain of an x86-64 user-mode emulator for malware analysis: memory with shared… |
+| 2026-12-28 16:44:19 | [tailjump-elf](https://crates.io/crates/tailjump-elf) | 0.7.0 | 0 | Strict ELF64 parser that accepts exactly what the Linux kernel's loader accepts |
+| 2026-12-28 16:44:20 | [tailjump-sandbox](https://crates.io/crates/tailjump-sandbox) | 0.7.0 | 0 | Confines the process of tailjump with Landlock and seccomp before it looks at a… |
+| 2026-12-28 16:44:21 | [tailjump-decode-iced](https://crates.io/crates/tailjump-decode-iced) | 0.7.0 | 0 | Decoder of the tailjump x86-64 emulator: translates iced-x86 instructions into… |
+| 2026-12-28 16:44:21 | [tailjump-linux](https://crates.io/crates/tailjump-linux) | 0.7.0 | 0 | What the Linux kernel does for a process, in an x86-64 user-mode emulator for m… |
+| 2026-12-28 16:47:20 | [pyn-proto](https://crates.io/crates/pyn-proto) | 0.4.8 | 0 | Wire types of the PYN HTTP API |
+| 2026-12-28 16:50:12 | [bankai-core](https://crates.io/crates/bankai-core) | 0.1.0 | 0 | Manage versions and crates.io releases for Cargo projects. |
+| 2026-12-28 16:50:19 | [bankai-infrastructure](https://crates.io/crates/bankai-infrastructure) | 0.1.0 | 0 | Manage versions and crates.io releases for Cargo projects. |
+| 2026-12-28 16:50:25 | [bankai-cli](https://crates.io/crates/bankai-cli) | 0.1.0 | 0 | Manage versions and crates.io releases for Cargo projects. |
+| 2026-12-28 16:50:30 | [bankai](https://crates.io/crates/bankai) | 0.1.0 | 0 | Manage versions and crates.io releases for Cargo projects. |
+| 2026-12-28 16:51:12 | [crowprims-store](https://crates.io/crates/crowprims-store) | 0.6.1 | 0 | Internal content-free, read-only filesystem and SQLite admission primitives for… |
+| 2026-12-28 16:52:28 | [espeak-ng-oxide](https://crates.io/crates/espeak-ng-oxide) | 0.3.0 | 0 | Pure Rust port of eSpeak NG text-to-speech |
+| 2026-12-28 16:53:17 | [zsentinel-common](https://crates.io/crates/zsentinel-common) | 0.2.1 | 0 | The event type shared by the zsentinel eBPF probe and the zsentinel CLI |
+| 2026-12-28 16:53:19 | [zsentinel-core](https://crates.io/crates/zsentinel-core) | 0.2.1 | 0 | Policy format, Landlock sandbox and seccomp filter behind zsentinel |
+| 2026-12-28 16:53:22 | [zsentinel](https://crates.io/crates/zsentinel) | 0.2.1 | 0 | Run AI coding agents and other untrusted programs with only the folders and por… |
+| 2026-12-28 16:53:52 | [dolang-ext-ini](https://crates.io/crates/dolang-ext-ini) | 0.1.0 | 0 | INI extension for the Do language. |
+| 2026-12-28 16:57:19 | [jef-flint](https://crates.io/crates/jef-flint) | 0.1.0 | 0 | Rounded floating-point intervals with SIMD, for nightly Rust |
+| 2026-12-28 16:57:21 | [pyn-tls](https://crates.io/crates/pyn-tls) | 0.4.8 | 0 | Outbound TLS rules shared by PYN's clients |
+| 2026-12-28 16:58:35 | [crowprims-controllers](https://crates.io/crates/crowprims-controllers) | 0.6.1 | 0 | Contract and feature-gated native protocol adapters for owned coding-harness at… |
+| 2026-12-28 16:59:03 | [typedcaps](https://crates.io/crates/typedcaps) | 0.1.0 | 0 | Typed capabilities for Rust: declare what a function needs, prove what it does.… |
+| 2026-12-28 16:59:06 | [cherry-tuity](https://crates.io/crates/cherry-tuity) | 0.0.5 | 0 | Cherry Editor on the tuity terminal UI library: tuity's keys resolved by Cherry… |
+| 2026-12-28 17:00:58 | [nmos-rs](https://crates.io/crates/nmos-rs) | 0.1.2 | 0 | Rust types for the AMWA NMOS specifications |
+| 2026-12-28 17:01:03 | [kodecs-flv](https://crates.io/crates/kodecs-flv) | 0.1.0 | 0 | Sans-IO FLV and enhanced RTMP tag parsing and writing |
+| 2026-12-28 17:01:35 | [kodecs-aac](https://crates.io/crates/kodecs-aac) | 0.1.0 | 0 | AAC-LC and HE-AAC audio decoder and AAC-LC encoder with a verified Rattle core |
+| 2026-12-28 17:01:37 | [kodecs-aec](https://crates.io/crates/kodecs-aec) | 0.1.0 | 0 | Acoustic echo cancellation, noise suppression and gain control without allocati… |
+| 2026-12-28 17:01:38 | [kodecs-mp4](https://crates.io/crates/kodecs-mp4) | 0.1.0 | 0 | Sans-I/O MP4 recording, repair, indexing and fragmented MP4 streaming |
+| 2026-12-28 17:01:39 | [kodecs-rtsp](https://crates.io/crates/kodecs-rtsp) | 0.1.0 | 0 | A bounded sans-I/O RTSP client with RTP and RTCP for H.264, H.265, AAC and Opus |
+| 2026-12-28 17:02:50 | [miden-ml-kem](https://crates.io/crates/miden-ml-kem) | 0.0.0 | 0 | Placeholder crate for a Miden KEMs project |
+| 2026-12-28 17:02:58 | [kodecs-yuv](https://crates.io/crates/kodecs-yuv) | 0.1.0 | 0 | 8-bit YUV conversion and scaling with fixed-point Rattle SIMD kernels |
+| 2026-12-28 17:03:59 | [miden-module-lattice](https://crates.io/crates/miden-module-lattice) | 0.0.0 | 0 | Placeholder crate for a Miden KEMs project |
+| 2026-12-28 17:05:10 | [quiet-metrics-laravel](https://crates.io/crates/quiet-metrics-laravel) | 0.1.0 | 0 | Quiet Metrics for Laravel Rust: signed server-side pageviews and events, withou… |
+| 2026-12-28 17:06:40 | [sendforth-core](https://crates.io/crates/sendforth-core) | 0.4.0-alpha.0 | 0 | The release planner behind sendforth: commits, tags and configuration in, a rel… |
+| 2026-12-28 17:06:43 | [sendforth](https://crates.io/crates/sendforth) | 0.4.0-alpha.0 | 0 | Release your repository: versions from commits, tags, GitHub releases, registri… |
+| 2026-12-28 17:07:21 | [pyn-merge](https://crates.io/crates/pyn-merge) | 0.4.8 | 0 | Three-way merge used by PYN |
+| 2026-12-28 17:08:08 | [ldirs](https://crates.io/crates/ldirs) | 0.1.1 | 0 | Desktop icons for Wayland layer-shell compositors |
+| 2026-12-28 17:13:05 | [rustbabel](https://crates.io/crates/rustbabel) | 0.5.0 | 0 | Converts molecule files from one format to another on the command line, with th… |
+| 2026-12-28 17:13:33 | [rustchem-dock](https://crates.io/crates/rustchem-dock) | 0.5.0 | 0 | Docking with ChemPLP model M3: pair potentials, hydrogen bonds, metal sites, Mo… |
+| 2026-12-28 17:16:00 | [latam-pii](https://crates.io/crates/latam-pii) | 0.1.0 | 0 | Detect and redact Latin American ID numbers (DNI, RUC, CUIT, RUT, CPF, CNPJ, CU… |
+| 2026-12-28 17:16:09 | [latam-pii-cli](https://crates.io/crates/latam-pii-cli) | 0.1.0 | 0 | Command line tool for latam-pii: detect, redact and restore Latin American ID n… |
+| 2026-12-28 17:17:20 | [pyn-gitwire](https://crates.io/crates/pyn-gitwire) | 0.4.8 | 0 | Git wire protocol client used by PYN |
+| 2026-12-28 17:17:34 | [taiz-config](https://crates.io/crates/taiz-config) | 0.1.5 | 0 | Versioned TOML configuration loading, normalization, validation, semantic diffi… |
+| 2026-12-28 17:17:41 | [taiz-network](https://crates.io/crates/taiz-network) | 0.1.5 | 0 | Engine-neutral DNS, TCP/UDP/Unix socket, connection pool policy, TLS/mTLS, HTTP… |
 
 ## Data source
 

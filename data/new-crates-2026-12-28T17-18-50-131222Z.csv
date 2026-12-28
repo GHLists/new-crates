@@ -1,0 +1,75 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T16:21:43.15518Z,assay-runtime,0.0.1,0,0,https://github.com/afors-labs/assay-lang,"What emitted tests run on: seeded generators, edge cases, shrinking, tolerances, verdicts"
+2026-12-28T16:21:43.723406Z,assay-syntax,0.0.1,0,0,https://github.com/afors-labs/assay-lang,Lexer and error-recovering parser for the Assay spec language
+2026-12-28T16:21:44.963076Z,assay-check,0.0.1,0,0,https://github.com/afors-labs/assay-lang,"Semantic model, type and unit checking, diagnostics, vocabulary, and project loading for Assay"
+2026-12-28T16:21:46.786061Z,assay-facts,0.0.1,0,0,https://github.com/afors-labs/assay-lang,"Facts read from code by a binding, and the `rules` and `effects` checked against them"
+2026-12-28T16:21:47.138938Z,assay-graph,0.0.1,0,0,https://github.com/afors-labs/assay-lang,"Contract maps, system maps, screen flows, and text/DOT/Mermaid/SVG/HTML graph renderers for Assay"
+2026-12-28T16:22:10.630961Z,assay-ir,0.0.1,0,0,https://github.com/afors-labs/assay-lang,"The core IR: every checked clause in one shape, for the runtime and emitters"
+2026-12-28T16:22:25.985328Z,espeak-ng-oxide-data-dict-xex,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for xex_dict
+2026-12-28T16:26:19.711363Z,purifier,0.2.2,0,0,https://github.com/lavluda/purifier-rs,"Clean user HTML like two common HTMLPurifier profiles: no HTML, or a few plain tags"
+2026-12-28T16:30:59.284682Z,omni-iuse,0.1.0,0,0,,I USE <DISTRO> BTW — ASCII-art banners for 432 distros and 72 DEs/WMs
+2026-12-28T16:31:00.407045Z,omni-pipes,0.1.0,0,0,https://github.com/Zukioralian/omni-pipes,"Pipes crawl across your terminal, in Rust"
+2026-12-28T16:31:01.466501Z,omni-bonsai,0.1.0,0,0,https://github.com/Zukioralian/omni-bonsai,"A bonsai tree that grows in your terminal, in Rust"
+2026-12-28T16:31:02.570328Z,omni-cava,0.1.0,0,0,https://github.com/Zukioralian/omni-cava,"Audio visualizer bars in your terminal, in Rust"
+2026-12-28T16:31:10.714395Z,procgpu,0.1.1,0,0,https://github.com/CloudEVA/procgpu,"Per-process GPU engine and memory usage on Windows, with CPU time, memory and I/O"
+2026-12-28T16:31:22.179162Z,etw-typed,0.1.1,0,0,https://github.com/CloudEVA/etw-typed,"Typed network, process and DNS events from a single real-time ETW session"
+2026-12-28T16:32:22.925879Z,stegopay,0.1.0,0,0,https://github.com/StegoPay/stegopay-rust,"StegoPay API client: non-custodial crypto checkout, deposits and withdrawals. Verify webhooks and sign withdrawals."
+2026-12-28T16:32:26.516983Z,espeak-ng-oxide-data-dict-yue,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for yue_dict
+2026-12-28T16:32:38.60735Z,mcpup,0.1.0,0,0,https://github.com/lathe-cli/mcpup,Shared installer SDK for local stdio MCP servers across coding agent hosts
+2026-12-28T16:33:12.826902Z,assay-bind-rust,0.0.1,0,0,https://github.com/afors-labs/assay-lang,"The Rust binding: type mapping, stubs and the test emitter"
+2026-12-28T16:34:52.118892Z,omni-fetch-rs,0.1.1,0,0,https://github.com/Zukioralian/omni-fetch,"System information in the terminal, fast, for Linux, macOS and Windows"
+2026-12-28T16:36:25.017053Z,tfpdf,0.2.6,0,0,https://github.com/lavluda/tfpdf-rs,"Unofficial Rust port of tFPDF. Create PDF reports: text, cells, images, Unicode fonts and pages of existing PDF files"
+2026-12-28T16:37:15.994598Z,pyn-chunk,0.4.8,0,0,https://github.com/avalon-initiative/pyn,Content-defined chunking for PYN transfer and storage
+2026-12-28T16:37:18.480569Z,pyn-diff,0.4.8,0,0,https://github.com/avalon-initiative/pyn,Myers line diff used by PYN
+2026-12-28T16:37:21.039375Z,pyn-gitattr,0.4.8,0,0,https://github.com/avalon-initiative/pyn,.gitattributes matching and the lockable-path lint used by PYN
+2026-12-28T16:37:25.576836Z,pyn-hash,0.4.8,0,0,https://github.com/avalon-initiative/pyn,Revision and audit hash encodings used by PYN
+2026-12-28T16:37:31.590222Z,pyn-object,0.4.8,0,0,https://github.com/avalon-initiative/pyn,Git object ids and encodings used by PYN
+2026-12-28T16:37:36.756368Z,soulkit,0.9.1,0,0,https://github.com/hthoene/SoulKit,"Building blocks for Soulshale plugins: commands, settings, messages, languages and safe files, testable without a server."
+2026-12-28T16:37:39.36493Z,soulkit-api,0.9.1,0,0,https://github.com/hthoene/SoulKit,"Functions, events and panel pages Soulshale plugins offer each other, as types both sides share."
+2026-12-28T16:37:41.868528Z,soulkit-server,0.9.1,0,0,https://github.com/hthoene/SoulKit,"Connects plugins built with SoulKit to a Soulshale server, natively and as WASM."
+2026-12-28T16:38:28.436719Z,rcubes-test,0.1.0,0,0,https://github.com/degoya/rcubes,"Tests the windows of programs with iced without a screen: real keys and clicks, unreadable text, changed pictures"
+2026-12-28T16:38:35.257969Z,rcubes,0.1.0,0,0,https://github.com/degoya/rcubes,"Building blocks for desktop programs with iced: buttons, fields, menus, dialogs, messages, colour themes, all usable with the keyboard"
+2026-12-28T16:41:16.406578Z,omni-hollywood,0.10.1,0,0,https://github.com/Zukioralian/omni-hollywood,"hollywood in one Rust binary: no tmux, no external widgets"
+2026-12-28T16:42:27.313726Z,espeak-ng-oxide-data-dicts,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,Language dictionaries for eSpeak NG (120 languages) — embedded data for espeak-ng-rs
+2026-12-28T16:44:19.074133Z,tailjump-core,0.7.0,0,0,https://github.com/santyxswc/tailjump,"Domain of an x86-64 user-mode emulator for malware analysis: memory with shared objects and snapshots, and the instructions it executes"
+2026-12-28T16:44:19.865408Z,tailjump-elf,0.7.0,0,0,https://github.com/santyxswc/tailjump,Strict ELF64 parser that accepts exactly what the Linux kernel's loader accepts
+2026-12-28T16:44:20.181229Z,tailjump-sandbox,0.7.0,0,0,https://github.com/santyxswc/tailjump,Confines the process of tailjump with Landlock and seccomp before it looks at a hostile file
+2026-12-28T16:44:21.249867Z,tailjump-decode-iced,0.7.0,0,0,https://github.com/santyxswc/tailjump,Decoder of the tailjump x86-64 emulator: translates iced-x86 instructions into its own representation
+2026-12-28T16:44:21.620483Z,tailjump-linux,0.7.0,0,0,https://github.com/santyxswc/tailjump,"What the Linux kernel does for a process, in an x86-64 user-mode emulator for malware analysis: loading an ELF file and answering system calls"
+2026-12-28T16:47:20.636799Z,pyn-proto,0.4.8,0,0,https://github.com/avalon-initiative/pyn,Wire types of the PYN HTTP API
+2026-12-28T16:50:12.341769Z,bankai-core,0.1.0,0,0,https://codeberg.org/gbrennon/bankai,Manage versions and crates.io releases for Cargo projects.
+2026-12-28T16:50:19.332059Z,bankai-infrastructure,0.1.0,0,0,https://codeberg.org/gbrennon/bankai,Manage versions and crates.io releases for Cargo projects.
+2026-12-28T16:50:25.49026Z,bankai-cli,0.1.0,0,0,https://codeberg.org/gbrennon/bankai,Manage versions and crates.io releases for Cargo projects.
+2026-12-28T16:50:30.947659Z,bankai,0.1.0,0,0,https://codeberg.org/gbrennon/bankai,Manage versions and crates.io releases for Cargo projects.
+2026-12-28T16:51:12.122139Z,crowprims-store,0.6.1,0,0,https://github.com/lanytehq/crowprims,"Internal content-free, read-only filesystem and SQLite admission primitives for crowprims crates (not a standalone stability surface)"
+2026-12-28T16:52:28.178823Z,espeak-ng-oxide,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,Pure Rust port of eSpeak NG text-to-speech
+2026-12-28T16:53:17.445467Z,zsentinel-common,0.2.1,0,0,https://github.com/Zainium-Dynamics/zainium-sentinel,The event type shared by the zsentinel eBPF probe and the zsentinel CLI
+2026-12-28T16:53:19.523101Z,zsentinel-core,0.2.1,0,0,https://github.com/Zainium-Dynamics/zainium-sentinel,"Policy format, Landlock sandbox and seccomp filter behind zsentinel"
+2026-12-28T16:53:22.854734Z,zsentinel,0.2.1,0,0,https://github.com/Zainium-Dynamics/zainium-sentinel,"Run AI coding agents and other untrusted programs with only the folders and ports you allow (Landlock, seccomp, eBPF)"
+2026-12-28T16:53:52.299552Z,dolang-ext-ini,0.1.0,0,0,https://github.com/dolang-org/dolang,INI extension for the Do language.
+2026-12-28T16:57:19.784728Z,jef-flint,0.1.0,0,0,https://github.com/jefwagner/jef-flint,"Rounded floating-point intervals with SIMD, for nightly Rust"
+2026-12-28T16:57:21.048729Z,pyn-tls,0.4.8,0,0,https://github.com/avalon-initiative/pyn,Outbound TLS rules shared by PYN's clients
+2026-12-28T16:58:35.550595Z,crowprims-controllers,0.6.1,0,0,https://github.com/lanytehq/crowprims,Contract and feature-gated native protocol adapters for owned coding-harness attachments
+2026-12-28T16:59:03.097636Z,typedcaps,0.1.0,0,0,https://github.com/crabbyfiles/typedcaps,"Typed capabilities for Rust: declare what a function needs, prove what it does. Effects, refinement types, property tests and model checking with zero dependencies."
+2026-12-28T16:59:06.416904Z,cherry-tuity,0.0.5,0,0,https://github.com/taquangtrung/cherry,"Cherry Editor on the tuity terminal UI library: tuity's keys resolved by Cherry, and Cherry's text editor as a tuity widget."
+2026-12-28T17:00:58.935757Z,nmos-rs,0.1.2,0,0,https://github.com/babymotte/nmos-rs,Rust types for the AMWA NMOS specifications
+2026-12-28T17:01:03.94356Z,kodecs-flv,0.1.0,0,0,https://github.com/moq-dev/kodecs,Sans-IO FLV and enhanced RTMP tag parsing and writing
+2026-12-28T17:01:35.962501Z,kodecs-aac,0.1.0,0,0,https://github.com/moq-dev/kodecs,AAC-LC and HE-AAC audio decoder and AAC-LC encoder with a verified Rattle core
+2026-12-28T17:01:37.256453Z,kodecs-aec,0.1.0,0,0,https://github.com/moq-dev/kodecs,"Acoustic echo cancellation, noise suppression and gain control without allocations, in kernels proven not to panic"
+2026-12-28T17:01:38.108343Z,kodecs-mp4,0.1.0,0,0,https://github.com/moq-dev/kodecs,"Sans-I/O MP4 recording, repair, indexing and fragmented MP4 streaming"
+2026-12-28T17:01:39.421825Z,kodecs-rtsp,0.1.0,0,0,https://github.com/moq-dev/kodecs,"A bounded sans-I/O RTSP client with RTP and RTCP for H.264, H.265, AAC and Opus"
+2026-12-28T17:02:50.677177Z,miden-ml-kem,0.0.0,0,0,https://github.com/0xMiden/KEMs,Placeholder crate for a Miden KEMs project
+2026-12-28T17:02:58.295177Z,kodecs-yuv,0.1.0,0,0,https://github.com/moq-dev/kodecs,8-bit YUV conversion and scaling with fixed-point Rattle SIMD kernels
+2026-12-28T17:03:59.518649Z,miden-module-lattice,0.0.0,0,0,https://github.com/0xMiden/KEMs,Placeholder crate for a Miden KEMs project
+2026-12-28T17:05:10.669836Z,quiet-metrics-laravel,0.1.0,0,0,https://github.com/Quiet-Metrics/laravel-rust-metrics,"Quiet Metrics for Laravel Rust: signed server-side pageviews and events, without identification or tracking cookies."
+2026-12-28T17:06:40.255838Z,sendforth-core,0.4.0-alpha.0,0,0,https://github.com/ExaDev/sendforth,"The release planner behind sendforth: commits, tags and configuration in, a release plan out"
+2026-12-28T17:06:43.184619Z,sendforth,0.4.0-alpha.0,0,0,https://github.com/ExaDev/sendforth,"Release your repository: versions from commits, tags, GitHub releases, registries, Homebrew and Scoop"
+2026-12-28T17:07:21.215221Z,pyn-merge,0.4.8,0,0,https://github.com/avalon-initiative/pyn,Three-way merge used by PYN
+2026-12-28T17:08:08.373078Z,ldirs,0.1.1,0,0,https://github.com/what386/ldirs,Desktop icons for Wayland layer-shell compositors
+2026-12-28T17:13:05.614328Z,rustbabel,0.5.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Converts molecule files from one format to another on the command line, with the rustchem libraries"
+2026-12-28T17:13:33.858564Z,rustchem-dock,0.5.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Docking with ChemPLP model M3: pair potentials, hydrogen bonds, metal sites, Monte Carlo and ant colony search"
+2026-12-28T17:16:00.86701Z,latam-pii,0.1.0,0,0,https://github.com/roimerbautista/latam-pii,"Detect and redact Latin American ID numbers (DNI, RUC, CUIT, RUT, CPF, CNPJ, CURP, RFC, NIT) before sending text to an AI model."
+2026-12-28T17:16:09.79922Z,latam-pii-cli,0.1.0,0,0,https://github.com/roimerbautista/latam-pii,"Command line tool for latam-pii: detect, redact and restore Latin American ID numbers in text files."
+2026-12-28T17:17:20.95965Z,pyn-gitwire,0.4.8,0,0,https://github.com/avalon-initiative/pyn,Git wire protocol client used by PYN
+2026-12-28T17:17:34.726337Z,taiz-config,0.1.5,0,0,https://github.com/tarek780/taiz,"Versioned TOML configuration loading, normalization, validation, semantic diffing, atomic runtime generation publication, hot reload, rollback, and secrets abstraction"
+2026-12-28T17:17:41.954228Z,taiz-network,0.1.5,0,0,https://github.com/tarek780/taiz,"Engine-neutral DNS, TCP/UDP/Unix socket, connection pool policy, TLS/mTLS, HTTP/3 adapter contracts, active probe transport, and graceful connection lifecycle management"
