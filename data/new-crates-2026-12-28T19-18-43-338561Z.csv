@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T18:19:42.108422Z,caissa-2048,2.1.0,0,0,https://github.com/ahmed69boukhrouf-crypto/caissa-sdk,CAISSA-2048 Pure v2.1 — zero-dependency 2048-bit toroidal ARX-Chi permutation & sponge hash (DOI: 10.5281/zenodo.25724626)
+2026-12-28T18:20:32.404612Z,beaten-path,0.1.1,0,0,https://github.com/ashishjsharda/beaten-path,"Open-source procedural memory for coding agents. Remembers the steps that worked, only when a passing check proves it. Local, no account."
+2026-12-28T18:26:10.857159Z,voidhash,0.6.0,0,0,https://github.com/voidhashcom/voidhash,Official Rust SDK for the Voidhash API
+2026-12-28T18:26:35.326485Z,sbmlsim-ode,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,Portable SBML equation analysis and source code generation
+2026-12-28T18:29:55.520481Z,elmee-plugin-snapshot,0.3.6,0,0,https://github.com/elmyx-labs/elmee,External git working-tree snapshot plugin for Elmee
+2026-12-28T18:30:11.155845Z,multi-async-test-proc-macro,0.1.0,0,0,,"Internal crate for multi-async-test, you want that instead"
+2026-12-28T18:30:12.792956Z,multi-async-test,0.1.0,0,0,https://github.com/Roboticist01/mutli-async-test-rs,Automatically test your async functions across several runtimes
+2026-12-28T18:30:34.122762Z,wavelink,0.1.1,0,0,https://github.com/ChxGuillaume/wavelink-rs,"Unofficial async client for the local API of Elgato Wave Link 3: channels, mixes, mute, volume, devices and live events"
+2026-12-28T18:34:08.779074Z,pythagorean-hodograph,0.1.0,0,0,https://github.com/SuperInstance/pythagorean-hodograph,"Pythagorean-hodograph curves with certified exactness: planar and spatial PH curves from public pre-images, all Hermite branches returned, exact arc length over the rationals."
+2026-12-28T18:37:23.967426Z,sbmlsim-engine,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,The engine of sbmlsim-core: integrates a compiled model with SUNDIALS CVODE and IDA
+2026-12-28T18:39:22.160219Z,plyresults,0.1.0,0,0,https://github.com/forceply/plyresults,"Typed, bounded parsing of chess tournament standings, starting lists, pairings, and schedules."
+2026-12-28T18:39:34.939602Z,wings-project,0.0.7,0,0,https://github.com/wings-lang/wings,"Offline package discovery, manifest parsing, and bounded archive loading for Wings"
+2026-12-28T18:41:05.444851Z,drip-hydrology,0.1.0,0,0,https://github.com/Overbank-Labs/drip-hydrology,"Fast, modular, physically-based hydrology simulation engine in Rust"
+2026-12-28T18:41:57.862254Z,elmee-plugin-project,0.3.6,0,0,https://github.com/elmyx-labs/elmee,"Repository context, skills, roles, hooks, and durable memory plugin for Elmee"
+2026-12-28T18:43:20.201135Z,tailjump-trace,0.7.0,0,0,https://github.com/santyxswc/tailjump,"Execution traces and coverage for the tailjump x86-64 emulator: an event model, a bounded JSON Lines writer and reader, and a drcov exporter"
+2026-12-28T18:43:20.615252Z,tailjump-unpack,0.7.0,0,0,https://github.com/santyxswc/tailjump,"Finds where a packed program really starts inside the tailjump x86-64 emulator: layers of generated code, candidates, evidence and memory dumps"
+2026-12-28T18:43:21.625032Z,tailjump-unpack-elf,0.7.0,0,0,https://github.com/santyxswc/tailjump,"ELF profile of the tailjump unpacker: evidence that an x86-64 Linux program starts, and rebuilders that turn its memory into a file"
+2026-12-28T18:43:23.147113Z,tailjump,0.7.0,0,0,https://github.com/santyxswc/tailjump,"Inspects x86-64 ELF files the way the Linux kernel sees them, and looks for signs of packing"
+2026-12-28T18:43:24.78963Z,tailjump-cli,0.7.0,0,0,https://github.com/santyxswc/tailjump,"Command line of tailjump: inspects packed and hostile ELF files, and runs them inside an emulator"
+2026-12-28T18:43:33.364718Z,telecine,0.0.0,0,0,https://github.com/xacnio/telecine,"Screen and audio capture, encoding and muxing for Windows"
+2026-12-28T18:45:17.637959Z,graph-neural,0.1.0,0,0,https://github.com/SuperInstance/graph-neural,Graph neural network primitives using spectral methods
+2026-12-28T18:46:16.806468Z,lumina-ios-platform,0.1.0,0,0,https://github.com/lumina-rs/lumina,"Safe iOS UIKit platform bridge for Lumina (safeAreaInsets, UIScene lifecycle, UITraitCollection preferences, haptics, UIPasteboard, share sheet, and native pickers)"
+2026-12-28T18:46:19.939472Z,lumina-android-platform,0.1.0,0,0,https://github.com/lumina-rs/lumina,"Safe Android JNI Activity platform bridge for Lumina (WindowInsets, moveTaskToBack, Configuration/Material You preferences, haptics, clipboard, share sheet)"
+2026-12-28T18:48:09.203126Z,sbmlsim-ir,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,"The model representation of sbmlsim-core: built from an SBML document, with its optimizer, its symbolic derivatives and its native evaluation"
+2026-12-28T18:49:40.842314Z,parqscope,0.1.0,0,0,https://github.com/dfbustosus/parqscope,"Visualize, compare, and CI-gate what SQL and dataframe engines actually download from Parquet files over HTTP."
+2026-12-28T18:51:59.373799Z,rust-ussd,0.1.0,0,0,https://github.com/spesohq/rust-ussd,"Build USSD apps in Rust, on their own, with axum or with the Laravel Rust Web Framework. Each screen is a small struct."
+2026-12-28T18:53:56.935987Z,elmee-plugin-provider,0.3.6,0,0,https://github.com/elmyx-labs/elmee,"Model provider adapters, registry, and authentication plugin for Elmee"
+2026-12-28T18:54:01.344405Z,elmee-plugin-mesh,0.3.6,0,0,https://github.com/elmyx-labs/elmee,Local peer discovery and message mesh plugin for Elmee
+2026-12-28T18:56:19.521528Z,spectral-control,0.1.0,0,0,https://github.com/SuperInstance/spectral-control,Spectral controllability analysis for graphs
+2026-12-28T18:58:10.748552Z,bootvine-console,0.1.0,0,0,https://codeberg.org/wvhulle/bootvine,"The console session of bootvine: taking over the virtual terminal, the runtime that performs the screen's commands, and the effects of each boot phase"
+2026-12-28T18:58:32.142574Z,lzma-safe,0.1.1,0,0,https://github.com/dsemak/xz-rs,"Safe, idiomatic Rust wrapper for liblzma (XZ/LZMA compression)"
+2026-12-28T18:58:35.114947Z,xz-pipeline,0.1.1,0,0,https://github.com/dsemak/xz-rs,"Compress and decompress .xz between any reader and writer, blocking or with Tokio"
+2026-12-28T18:58:38.896865Z,xz-cli,0.1.1,0,0,https://github.com/dsemak/xz-rs,"The XZ Utils command line tools in Rust: xz, xzdec, xzgrep, xzdiff and others"
+2026-12-28T18:58:54.026765Z,guardchange-core,1.10.1,0,0,https://github.com/bloopdex/guardchange,"Internal library of GuardChange (domain model, cryptography, policy, rotation, store). No stable API: use guardchange-client"
+2026-12-28T18:58:56.599139Z,sbmlsim-codegen,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,Emits model.wasm and its description from the model representation
+2026-12-28T18:59:09.901045Z,guardchange-client,1.10.1,0,0,https://github.com/bloopdex/guardchange,Rust client for the GuardChange HTTP API
+2026-12-28T18:59:15.820827Z,astod_ratatui,0.1.0-alpha.39,0,0,https://gitlab.com/astod/maypole_astod,"The Astod kit's pages in a terminal, drawn with Ratatui. Experimental"
+2026-12-28T18:59:47.193787Z,guardchange,1.10.1,0,0,https://github.com/bloopdex/guardchange,GuardChange: self-hosted secrets lifecycle management — server and CLI in one binary
+2026-12-28T19:03:23.831856Z,lekton-scan,0.1.0,0,0,https://github.com/mskvarc/lekton,"The scanning kernels inside lekton, the RDF 1.1 library: find the end of an IRI, a string, a line or a blank node label with NEON, SSE2, AVX2 or plain 64-bit words, in no_std code that never allocate…"
+2026-12-28T19:03:25.742611Z,lekton-rdf,0.1.0,0,0,https://github.com/mskvarc/lekton,"RDF 1.1 terms, triples, quads and datasets: build, query, merge, compare and write them, with statements that are valid by construction, IRIs checked at compile time, graph isomorphism, the RDF, RDFS…"
+2026-12-28T19:03:28.316594Z,lekton-nquads,0.1.0,0,0,https://github.com/mskvarc/lekton,"RDF 1.1 N-Quads and N-Triples: parse a whole text or one statement at a time and write it back in canonical spelling, with errors that give the line, the column and the byte range, several threads fo…"
+2026-12-28T19:03:30.266308Z,lekton-canon,0.1.0,0,0,https://github.com/mskvarc/lekton,"RDF Dataset Canonicalization (RDFC-1.0): label blank nodes, write canonical N-Quads and hash them with SHA-256, SHA-384 or SHA-512, to sign, compare and deduplicate linked data, with a budget that st…"
+2026-12-28T19:03:32.283579Z,lekton,0.1.0,0,0,https://github.com/mskvarc/lekton,"RDF 1.1 and linked data: parse and write N-Quads and N-Triples, query, merge and compare datasets, and canonicalize and hash them with RDFC-1.0 for signatures and deduplication, with errors that give…"
+2026-12-28T19:05:06.943873Z,asyncflow-state,0.1.0,0,0,https://github.com/n3eo/asyncflow,Typed per-key state for asyncflow streams
+2026-12-28T19:05:55.282942Z,elmee-plugin-mcp,0.3.6,0,0,https://github.com/elmyx-labs/elmee,MCP tool plugin for elmee
+2026-12-28T19:07:22.370664Z,spectral-mechanics,0.1.0,0,0,https://github.com/SuperInstance/spectral-mechanics,"Graph spectral theory meets Hamiltonian mechanics: nodes are masses, edges are springs, Laplacian is the kinetic operator"
+2026-12-28T19:07:31.326036Z,orrery-view,0.6.1,0,0,https://github.com/kouji-dev/orrery-releases,"Write an Orrery ADE view in Rust: the calls of @getorrery/app, a tree of components, and one macro to export it (decision 0157)."
+2026-12-28T19:07:32.031747Z,keybed,0.0.1,0,0,,"Desktop automation for AI agents on macOS, Linux and Windows. Placeholder: first release in preparation."
+2026-12-28T19:09:45.053721Z,sbmlsim-c,0.110.0,0,0,https://github.com/matthiaskoenig/sbmlsim-core,"The native targets of sbmlsim-core: model code for the engine compiled in the process (a Cranelift JIT) or as C, a model with a Rosenbrock integrator as a libCEED QFunction, and a model with Rodas3 a…"
+2026-12-28T19:11:37.83523Z,steprewind,0.1.1,0,0,https://github.com/scriptednob/steprewind,A command-line debugger for shell scripts that lets you rewind when a step fails.
+2026-12-28T19:12:05.673526Z,crocoboy,1.0.0,0,0,https://github.com/wirenux/crocoboy,A Game Boy emulator written in Rust
+2026-12-28T19:15:24.44334Z,clyops,0.15.0,0,0,https://github.com/wankdanker/clyops,"Declarative one-line-per-option CLI parsing: validation, help text, JSON schema, config files and completion."
+2026-12-28T19:15:49.040134Z,asyncflow,0.1.0,0,0,https://github.com/n3eo/asyncflow,Runtime-independent async stream routing and parallel mapping
+2026-12-28T19:16:54.135682Z,keymason-sys,0.12.0,0,0,https://github.com/Tariq-Hattab/keymason-rs,"Builds OpenSSL 3.5.9, its FIPS provider and SoftHSM2 from pinned sources"
+2026-12-28T19:16:56.101043Z,keymason,0.12.0,0,0,https://github.com/Tariq-Hattab/keymason-rs,"Rust cryptography with OpenSSL, including key wrapping, signatures and authenticated encryption"
+2026-12-28T19:16:58.040761Z,keymason-tls,0.12.0,0,0,https://github.com/Tariq-Hattab/keymason-rs,Tokio TLS client with optional hybrid-only key exchange
+2026-12-28T19:16:59.581636Z,keymason-cloud,0.12.0,0,0,https://github.com/Tariq-Hattab/keymason-rs,"Wrap, unwrap, MAC and sign with Google Cloud KMS, AWS KMS and Azure Key Vault through each cloud's own command-line tool, and Google Cloud KMS ML-DSA signing over its REST API"
+2026-12-28T19:17:01.234416Z,keymason-keystore,0.12.0,0,0,https://github.com/Tariq-Hattab/keymason-rs,"Local keystore with SoftHSM2, multiple unlock methods and an encrypted audit trail"
+2026-12-28T19:17:12.013808Z,oryne,0.1.0-beta.1,0,0,https://github.com/m2moryne/Oryne,"Give an AI agent a wallet it can spend from, with limits it cannot break: x402 payments in USDC on Stellar."
+2026-12-28T19:17:53.713235Z,elmee-plugin-tools,0.3.6,0,0,https://github.com/elmyx-labs/elmee,Built-in local coding tools and core-port adapter plugin for Elmee
+2026-12-28T19:18:24.2471Z,spline-spectral,0.1.0,0,0,https://github.com/SuperInstance/spline-spectral,B-splines meet spectral graph theory. Cox-de Boor = Fibonacci for function spaces. Spline smoothing = spectral filtering.
