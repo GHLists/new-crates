@@ -1,0 +1,65 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T03:22:26.205324Z,espeak-ng-oxide-data-dict-hu,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for hu_dict
+2026-12-28T03:22:58.704888Z,cant-build,0.0.0,0,0,https://github.com/cantainer/cantainer,"Cantainer's builder: Canfiles, locks, and reproducible cans from npm, PyPI and upstream releases. (Placeholder: the first real release is published by cantainer's release workflow.)"
+2026-12-28T03:23:00.720773Z,cant-import,0.0.0,0,0,https://github.com/cantainer/cantainer,"Cantainer's package import: references, descriptors and a pure planner that drafts Canfiles. (Placeholder: the first real release is published by cantainer's release workflow.)"
+2026-12-28T03:23:27.987323Z,speechrs-capi,0.1.0,0,0,https://github.com/sharriffajar/speechrs,C ABI layer (libspeechrs.so.0) for speechrs
+2026-12-28T03:26:58.504852Z,evmlift,0.1.0,0,0,https://github.com/HeTianyi-gh/evmlift,"Solidity (via-IR bytecode + solc metadata) -> verified SSA lift -> Cranelift JIT, with exact EVM gas"
+2026-12-28T03:29:09.007932Z,reforge-aa-enabled,0.1.0,0,0,,Replay AppArmor aa-enabled exit codes and output presence from recorded probe results and command arguments.
+2026-12-28T03:30:14.638906Z,tailsvm,0.2.0,0,0,https://github.com/SaadQacif/Risk-Aware-SVM-Recommendation-System,"Numerical core of tailsvm: lower-tail CVaR, Wasserstein-1, tail-risk ranking and exact conformal risk control"
+2026-12-28T03:31:32.028758Z,inline-blob-macros,0.2.0,0,0,https://github.com/metastable-void/inline-blob,"Procedural macro and streaming ELF, Mach-O, and COFF archive writer for inline-blob"
+2026-12-28T03:32:12.849934Z,sealedit-cache,0.1.1,0,0,https://github.com/power-system/sealedit,Key cache implementation (epoch-aware)
+2026-12-28T03:32:14.678694Z,sealedit-core,0.1.1,0,0,https://github.com/power-system/sealedit,"Core domain types, frozen v1 format, crypto, keystore and key tree"
+2026-12-28T03:32:17.726347Z,sealedit-carrier,0.1.1,0,0,https://github.com/power-system/sealedit,memfd-backed plaintext carriers and editor handoff
+2026-12-28T03:32:18.811243Z,sealedit-editor,0.1.1,0,0,https://github.com/power-system/sealedit,"External editor specification, spawn rules and tmpdir isolation"
+2026-12-28T03:32:20.203796Z,sealedit-platform,0.1.1,0,0,https://github.com/power-system/sealedit,"Platform backends (mlock, file locking) and startup capability injection"
+2026-12-28T03:32:26.406094Z,espeak-ng-oxide-data-dict-hy,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for hy_dict
+2026-12-28T03:34:16.776913Z,vorbisac3rs-core,0.1.0,0,0,https://github.com/sharriffajar/vorbisac3rs,Pure-Rust core engine for vorbisac3rs
+2026-12-28T03:39:49.377484Z,reforge-aa-exec-target,0.1.0,0,0,,Preview the AppArmor aa-exec target name and transition timing from namespace and profile bytes without running a command.
+2026-12-28T03:42:25.985389Z,espeak-ng-oxide-data-dict-ia,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ia_dict
+2026-12-28T03:43:33.692357Z,warpin-tauri-harness,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"Open Tauri v2 desktop harness plugin for universal OS drag-and-drop, zero-Base64 binary IPC, streaming presigned uploads, workspace search, and isolated runtime profiles"
+2026-12-28T03:43:46.309672Z,warpin-media-local,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"Open local heavy-media probe and windowed read engine (video, audio, PDF vision) with zero-dependency macOS AVFoundation/PDFKit backend, cross-platform ffmpeg fallback, and SSRF-safe bounded remote f…"
+2026-12-28T03:45:10.078Z,hexga_locale,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-28T03:45:12.855188Z,hexga_internationalization,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-28T03:45:15.569418Z,hexga_i18n,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-28T03:45:18.287646Z,hexga_trajectory,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-28T03:45:23.223972Z,vorbisac3rs,0.1.0,0,0,https://github.com/sharriffajar/vorbisac3rs,Pure-Rust Dolby AC-3 (ATSC A/52) & Ogg Vorbis encoder engines with FFmpeg-verified decode parity.
+2026-12-28T03:46:13.10462Z,swc_next_css_parser,0.0.0,0,0,https://github.com/swc-project/swc-next,Reserved crate name for SWC Next
+2026-12-28T03:46:22.475241Z,swc_next_formatter_css,0.0.0,0,0,https://github.com/swc-project/swc-next,Reserved crate name for SWC Next
+2026-12-28T03:46:30.953687Z,swc_next_formatter_markup,0.0.0,0,0,https://github.com/swc-project/swc-next,Reserved crate name for SWC Next
+2026-12-28T03:46:38.752549Z,swc_next_markup_parser,0.0.0,0,0,https://github.com/swc-project/swc-next,Reserved crate name for SWC Next
+2026-12-28T03:46:47.748191Z,swc_next_plugin_backend_js,0.0.0,0,0,https://github.com/swc-project/swc-next,Reserved crate name for SWC Next
+2026-12-28T03:48:21.70178Z,kubai-icons,0.35.2,0,0,https://github.com/kubai087/kubai-icons,"Kubai Icons in every style, with their hover motion, as SVG for any Rust renderer"
+2026-12-28T03:49:06.716033Z,submodular-coordination,0.1.0,0,0,https://github.com/SuperInstance/submodular-coordination,"Multi-agent submodular coordination with per-instance optimality certificates: greedy/lazy/distributed greedy, upper-bound bracket vs brute-force optimum, submodularity audit with counterexamples. Ze…"
+2026-12-28T03:50:31.521441Z,reforge-aa-cache-entry,0.1.0,0,0,,Preview which AppArmor cache entries aa-load selects in a direct directory scan and reconstruct their raw paths offline.
+2026-12-28T03:52:26.093609Z,espeak-ng-oxide-data-dict-id,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for id_dict
+2026-12-28T03:53:24.920723Z,swc_next_plugin_backend_wasmtime,0.0.0,0,0,https://github.com/swc-project/swc-next,Reserved crate name for SWC Next
+2026-12-28T03:56:28.673055Z,hyperlane-plugin-sse-backpressure,24.117.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-overhead Server-Sent Events (SSE) stream admission, slow-consumer backpressure, and queue-watermark governor middleware plugin for Hyperlane combining a 64-shard cache-line-aligned stream table…"
+2026-12-28T03:56:32.68977Z,vorbisac3rs-capi,0.1.0,0,0,https://github.com/sharriffajar/vorbisac3rs,C ABI layer (libvorbisac3rs.so.0) for vorbisac3rs
+2026-12-28T03:58:09.080276Z,pwjs_regress,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwjs,A copy of the crate regress with changes for the JavaScript engine pwjs. Use regress instead
+2026-12-28T03:58:18.958984Z,pwjs_syntax,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwjs,The parser of the JavaScript engine pwjs. Use the crate pwjs instead
+2026-12-28T03:58:26.811623Z,pwjs_bytecode,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwjs,The bytecode compiler of the JavaScript engine pwjs. Use the crate pwjs instead
+2026-12-28T03:58:31.362095Z,pwjs_gc,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwjs,The garbage collector of the JavaScript engine pwjs. Use the crate pwjs instead
+2026-12-28T03:58:56.733438Z,pwjs_runtime,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwjs,The interpreter and the standard library of the JavaScript engine pwjs. Use the crate pwjs instead
+2026-12-28T04:00:02.649464Z,myiam,0.1.1,0,0,https://github.com/My-IAM/sdk,MyIAM server SDK for Rust: access token verification and REST API client
+2026-12-28T04:00:10.561765Z,relam-audit,0.1.0,0,0,,"Relaminarization hysteresis audit: sweep a governed system up, down, and after a wipe, and report the gap and the reset verdict."
+2026-12-28T04:00:36.73609Z,flow-module-sdk-sys,0.1.0,0,0,https://github.com/xlanstar/flow,"Raw bindings of flow_module.h, the C ABI of Flow's third-party modules"
+2026-12-28T04:00:47.349197Z,flow-module-sdk,0.1.0,0,0,https://github.com/xlanstar/flow,Rust SDK of Flow's third-party modules
+2026-12-28T04:01:22.78869Z,reforge-aa-profiles,0.1.0,0,0,,Rebuild the aa-status profile report and mode counts from saved AppArmor name and mode pairs without querying the host.
+2026-12-28T04:01:44.257132Z,opticalrs-core,0.1.0,0,0,https://github.com/sharriffajar/opticalrs,Pure-Rust core engine for opticalrs
+2026-12-28T04:02:25.974866Z,espeak-ng-oxide-data-dict-io,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for io_dict
+2026-12-28T04:03:28.277147Z,swc_next_plugin_runtime,0.0.0,0,0,https://github.com/swc-project/swc-next,Reserved crate name for SWC Next
+2026-12-28T04:05:08.27318Z,docmark-core,0.1.0,0,0,https://github.com/shunya-bit/DocMark,"Parser, validator and safe HTML renderer for DocMark (.dmk) documents, with exact source positions and stable error codes."
+2026-12-28T04:05:36.933429Z,docmark-cli,0.1.0,0,0,https://github.com/shunya-bit/DocMark,"The docmark command: check, render to HTML and inspect DocMark (.dmk) documents."
+2026-12-28T04:05:44.930519Z,docmark-lsp,0.1.0,0,0,https://github.com/shunya-bit/DocMark,Language Server Protocol (LSP) server for DocMark (.dmk) documents.
+2026-12-28T04:07:34.391713Z,klpod221-core,0.3.0,0,0,https://github.com/klpod221/klpod221-kit,"Pure-Rust ecosystem utilities (app paths, structured logging, GitHub release updater) with zero UI dependencies"
+2026-12-28T04:07:42.816288Z,klpod221-ui,0.3.0,0,0,https://github.com/klpod221/klpod221-kit,"Reusable pure-Rust GPUI component library, bundled Lucide icons, and dynamic theme system"
+2026-12-28T04:07:59.204014Z,klpod221-gpui,0.3.0,0,0,https://github.com/klpod221/klpod221-kit,"Shared GPUI app shell foundation (TokioRuntime bridge, theme controller) for klpod221 desktop apps"
+2026-12-28T04:09:24.248367Z,pwjs_jit,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwjs,The JIT compiler of the JavaScript engine pwjs. Use the crate pwjs instead
+2026-12-28T04:12:08.833221Z,reforge-aa-apache-hats,0.1.0,0,0,,Preview the ordered AppArmor hat names for a resolved Apache request without running Apache or changing policy.
+2026-12-28T04:12:25.920712Z,espeak-ng-oxide-data-dict-is,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for is_dict
+2026-12-28T04:12:29.778828Z,opticalrs,0.1.0,0,0,https://github.com/sharriffajar/opticalrs,"Pure-Rust Blu-ray MPLS/CLPI, DVD IFO/VOB, and ISO9660/UDF optical disc I/O engine targeting libbluray.so.2."
+2026-12-28T04:12:30.330774Z,oxymobi,0.1.0,0,0,https://github.com/ngcsontrh/oxymobi,Pure-Rust port of libmobi for handling Mobipocket/Kindle (MOBI) ebook documents
+2026-12-28T04:13:40.238906Z,swc_next_ecma_react_compiler,0.0.0,0,0,https://github.com/swc-project/swc-next,Reserved crate name for SWC Next
+2026-12-28T04:16:05.838091Z,authistic,0.1.0,0,0,https://tangled.org/rune.tngl.sh/authistic,"Operating-system credential verification for Linux, macOS, and Windows"
+2026-12-28T04:16:14.844036Z,bailey-broker,0.0.0,0,0,https://github.com/QaidVoid/bailey,The built-in HTTP egress broker bailey spawns beside the sandbox
+2026-12-28T04:19:16.8946Z,deadband-sync,0.1.0,0,0,,"Deadband-gated state synchronisation for replicas: sync only when estimated divergence crosses a threshold, with amortised full-digest cadence"
