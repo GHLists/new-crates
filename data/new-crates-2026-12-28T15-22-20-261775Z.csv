@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T14:22:25.432586Z,espeak-ng-oxide-data-dict-te,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for te_dict
+2026-12-28T14:22:36.212542Z,storefront-core,0.1.0,0,0,https://github.com/resplix/storefront,Core path and schema primitives for Storefront
+2026-12-28T14:24:35.22421Z,graphfu-engine,0.3.0,0,0,https://github.com/arminhammer/graphfu,Pure-Rust multi-strategy orthogonal and compound graph layout engine
+2026-12-28T14:25:01.304687Z,segal-cpui-macros,0.4.0,0,0,https://github.com/kein5/segal,Compile-time declarative view and utility macros for segal-cpui
+2026-12-28T14:27:55.627177Z,storefront-rs,1.0.0,0,0,https://github.com/resplix/storefront,"Polyglot storage abstraction for Azure Blob, GCS, S3-compatible backends, and local storage with unified path logic"
+2026-12-28T14:28:44.675013Z,lau-convex-optimization,0.1.0,0,0,https://github.com/SuperInstance/lau-convex-optimization,"Convex optimization: gradient descent, Newton's method, interior point, LP, QP, duality, proximal operators, and resource allocation"
+2026-12-28T14:28:54.898963Z,plybyte-core,0.3.0,0,0,https://github.com/forceply/plybyte,Storage-independent chess database contracts
+2026-12-28T14:28:57.379698Z,plybyte-lmdb-sys,0.3.0,0,0,https://github.com/forceply/plybyte,Official LMDB 1.0.3 native bindings for PlyByte
+2026-12-28T14:29:00.205257Z,plybyte-heed3,0.3.0,0,0,https://github.com/forceply/plybyte,Heed3 typed wrapper for PlyByte’s official LMDB 1.0.3 integration
+2026-12-28T14:29:02.839279Z,plybyte-index,0.3.0,0,0,https://github.com/forceply/plybyte,Native chess position indexing and matching primitives for PlyByte
+2026-12-28T14:29:05.523408Z,plybyte-native,0.3.0,0,0,https://github.com/forceply/plybyte,Transactional native storage and search implementation for PlyByte
+2026-12-28T14:32:25.700146Z,espeak-ng-oxide-data-dict-th,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for th_dict
+2026-12-28T14:33:19.855983Z,euv-reactive,0.78.0,0,0,https://github.com/euv-dev/euv.git,"Standalone arena-based fine-grained reactive runtime for euv featuring SBO signals, lazy push-pull memos, topological effects, ownership scopes, selectors, async resources, and typed event bus."
+2026-12-28T14:33:22.140565Z,euv-binding,0.78.0,0,0,https://github.com/euv-dev/euv.git,Strict one-directional reactive binding bridge connecting euv-reactive and pure imperative euv-core.
+2026-12-28T14:36:48.879912Z,plybyte,0.3.0,0,0,https://github.com/forceply/plybyte,Native transactional chess database engine for Rust with typed queries and opening exploration
+2026-12-28T14:37:07.941011Z,roj-wiki,0.1.0,0,0,https://github.com/rojcarranza/roj,"Offline search over folders of Markdown files, by section, for AI agents that pay for every token"
+2026-12-28T14:37:10.936437Z,roj-core,0.1.0,0,0,https://github.com/rojcarranza/roj,"Roj engine: every rule, one typed result per command"
+2026-12-28T14:37:14.10487Z,roj,0.1.0,0,0,https://github.com/rojcarranza/roj,"Roj: find, load and keep track of the skills AI coding agents use"
+2026-12-28T14:39:47.457988Z,tropical-graph,0.1.0,0,0,https://github.com/SuperInstance/tropical-graph,"Tropical semiring (max-plus) algebra on graph operations: shortest paths, eigenvalues, and tropical polyhedra"
+2026-12-28T14:41:07.290605Z,touchpad-gesture-macros-daemon,1.0.0,0,0,https://github.com/gnpaone/touchpad-gesture-macros,Linux evdev/uinput Session D-Bus daemon for the Touchpad Gesture Macros GNOME Shell extension
+2026-12-28T14:41:11.621578Z,jobsched,0.1.0,0,0,https://codeberg.org/Nogesma/jobsched,"Simple scheduler to run functions hourly/daily/monthly, with DST support"
+2026-12-28T14:42:26.181618Z,espeak-ng-oxide-data-dict-ti,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ti_dict
+2026-12-28T14:47:47.103387Z,rustcv-simulation,0.5.0,0,0,https://github.com/RustCV/RustCV,Synthetic camera frame generator for hardware-free RustCV testing and CI
+2026-12-28T14:50:26.029245Z,catbox-rs,0.9.3,0,0,https://github.com/lazykern/catbox-rs,Implementation of Catbox.moe's API
+2026-12-28T14:50:51.851205Z,topology-bench,0.1.0,0,0,https://github.com/SuperInstance/topology-bench,CLI/library for benchmarking graph topologies in the Grand Pattern ecosystem
+2026-12-28T14:52:25.624963Z,espeak-ng-oxide-data-dict-tk,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for tk_dict
+2026-12-28T14:53:50.642088Z,clampd-proxy,0.3.7,0,0,https://github.com/clampd/clampd,Clampd network proxy: decides each connection an agent's processes open with the same engine as the hook (design doc 16)
+2026-12-28T14:55:13.510551Z,memgate,0.3.0,0,0,https://github.com/Himasnhu-AT/memgate,"Run builds and other heavy commands without exhausting memory: a daemonless, machine-wide gate for many terminals or agents at once"
+2026-12-28T14:55:34.715983Z,servo-agent-plugin-goals,0.0.1,0,0,https://github.com/brandonburrus/servo,Servo agent harness goals built-in plugin
+2026-12-28T14:55:44.106551Z,symbiome,0.1.0-alpha.1,0,0,,Write Symbiome plugins in Rust.
+2026-12-28T14:59:41.880849Z,rinpush-mail,0.1.0,0,0,https://github.com/rinpush/rinpush-mail-rust,Official Rust SDK for the Rinpush transactional email API.
+2026-12-28T15:00:58.617902Z,sisa-lock-core,0.1.0,0,0,https://github.com/sisaio/sisa-lock-rs,"Lock names, options, guards and the provider contract of Sisa Lock"
+2026-12-28T15:01:19.791625Z,sisa-lock-redis,0.1.0,0,0,https://github.com/sisaio/sisa-lock-rs,"Distributed locks of Sisa Lock on a Redis-family server, with leases and fencing tokens, tested on Redis, Valkey, Dragonfly and Garnet"
+2026-12-28T15:01:40.796302Z,sisa-lock-postgres,0.1.0,0,0,https://github.com/sisaio/sisa-lock-rs,PostgreSQL leases and advisory locks for Sisa Lock
+2026-12-28T15:01:43.754347Z,sisa-lock,0.1.0,0,0,https://github.com/sisaio/sisa-lock-rs,"Distributed locks for Rust services on Redis or PostgreSQL, with leases, renewal and fencing tokens"
+2026-12-28T15:01:53.951158Z,markov-blanket,0.1.0,0,0,https://github.com/SuperInstance/markov-blanket,Markov blanket computation for agent boundary detection in probabilistic graphical models
+2026-12-28T15:02:25.873325Z,espeak-ng-oxide-data-dict-tn,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for tn_dict
+2026-12-28T15:12:26.857769Z,espeak-ng-oxide-data-dict-tr,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for tr_dict
+2026-12-28T15:12:57.124899Z,desmic,0.1.0,0,0,,Editable parametric plates with Arris solid geometry and Estema regeneration
+2026-12-28T15:12:58.668339Z,graph-algo-rs,0.1.0,0,0,https://github.com/SuperInstance/graph-algorithms,"Graph algorithms in Rust — connectivity, flows, shortest paths, spanning trees, spectral methods"
+2026-12-28T15:17:32.974777Z,dayzero-macros,0.0.5,0,0,https://github.com/0xvasanth/dayzero,The attribute `#[api(…)]` of dayzero. Use it through dayzero.
+2026-12-28T15:21:13.639147Z,chainport,0.1.0,0,0,https://github.com/DuanTranHuy/chainport,"The boundary between a central limit order book engine and the chain it settles on: adapter traits, events, views, and outcomes."
+2026-12-28T15:21:44.706042Z,rcad-numeric,0.9.0,0,0,https://github.com/oakprow-labs/rcad-kernel,Numeric primitives for the rcad CAD kernel: robust orientation predicates and tolerance-aware vertex coincidence
+2026-12-28T15:22:08.214251Z,coldvector,0.0.0,0,0,,"A game engine in Rust, in early development. This version only holds the name."
