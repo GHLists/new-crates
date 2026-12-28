@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T22:22:00.459642Z,pasio,0.2.1,0,0,https://github.com/dkushner/pasio,Zero-copy ISO 8583 parsing for high-throughput message routers.
+2026-12-28T22:22:32.815977Z,rasp-swift,0.1.7,0,0,https://github.com/pulkitxm/rasp,"The Swift formatter and linter behind rasp, matching swift-format and SwiftLint"
+2026-12-28T22:23:29.85247Z,hashtools,0.0.2,0,0,https://git.betalupi.com/Mark/hashtools,Convenience methods for hashing
+2026-12-28T22:23:37.626293Z,ohmic-control,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,Runs ngspice control scripts on a simulator
+2026-12-28T22:25:08.230477Z,entrepot-hub,0.0.0,0,0,https://github.com/jdx/entrepot,Tracks machines and jobs for entrepot. Experimental: this version only reserves the name.
+2026-12-28T22:25:12.800072Z,crowprims-transcripts,0.6.1,0,0,https://github.com/lanytehq/crowprims,"Opt-in, stateless, read-only session transcript pagination and text search"
+2026-12-28T22:26:30.337391Z,entropy-production,0.1.0,0,0,https://github.com/SuperInstance/entropy-production,"Non-equilibrium thermodynamics: entropy production, irreversible processes, Onsager relations, and thermodynamic networks"
+2026-12-28T22:30:23.751627Z,torero,1.1.0,0,0,https://github.com/Hydr46605/Torero,"Unofficial Rust SDK for Matador bots with async HTTP, gateway events, command routing and optional WebRTC audio"
+2026-12-28T22:31:11.852787Z,testificate-api,0.0.0,0,0,,Reserved for Testificate
+2026-12-28T22:32:24.077133Z,rasp-svelte-fmt,0.1.7,0,0,https://github.com/pulkitxm/rasp,"The Svelte formatter of rasp, a port of prettier-plugin-svelte"
+2026-12-28T22:33:04.959637Z,coding-kit,0.5.0,0,0,https://github.com/WolfieLeader/coding-kit,Finds mistakes in Rust that rustc and Clippy accept.
+2026-12-28T22:33:51.581352Z,ohmic-server,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,"A simulation server: check netlists, run jobs and fetch results over HTTP"
+2026-12-28T22:35:33.341112Z,pitchfork-client,0.0.0,0,0,https://github.com/jdx/pitchfork,Client library for the pitchfork supervisor. This version only reserves the name.
+2026-12-28T22:35:55.587673Z,tree-sitter-raku,0.1.0,0,0,https://github.com/ab5tract/tree-sitter-raku,"Raku grammar for tree-sitter, made for highlighting"
+2026-12-28T22:36:05.751409Z,funga-armillaria,0.1.0,0,0,https://github.com/intendednull/funga,WebSocket server and client plugins for funga-stroma.
+2026-12-28T22:36:07.578184Z,funga-trametes,0.1.0,0,0,https://github.com/intendednull/funga,"Trametes: storage for the Stroma runtime. Values by key, states that come back, and logs."
+2026-12-28T22:36:08.317594Z,funga-xylaria,0.1.0,0,0,https://github.com/intendednull/funga,Supervised child processes and pseudo-terminals as funga-stroma plugins (Unix).
+2026-12-28T22:36:30.604415Z,gdbm-sasldb2,0.1.0-rc.1,0,0,https://github.com/schamane/gdbm-sasldb2,Pure-Rust reader and writer for Cyrus SASL sasldb2 password databases in the GDBM classic 64-bit format
+2026-12-28T22:37:38.166695Z,id_vwatch,0.1.0,0,0,https://github.com/Industrial/id_vwatch,"Watches upstream security baselines (the Anduril NixOS STIG, OpenSSH, tracked upstream releases) and reports each change once (#348)"
+2026-12-28T22:38:35.447881Z,id_vaudit,0.1.0,0,0,https://github.com/Industrial/id_vaudit,"Audit log summaries for STIG evidence: auditd's log read incrementally, summarised per rule key and per day, exported as node_exporter textfile metrics and a bounded evidence store"
+2026-12-28T22:38:48.640325Z,id_vhealth,0.1.0,0,0,https://github.com/Industrial/id_vhealth,"Service health probes (TCP, HTTP, unix socket, command, file freshness) run concurrently with timeouts, as a CLI, a library and a node_exporter textfile daemon"
+2026-12-28T22:39:32.765176Z,id_vposture,0.1.0,0,0,https://github.com/Industrial/id_vposture,"Per-host security scorecard: declared posture from the evaluated config, observed posture on the host, a never-regress gate and an exposure allowlist (GH-347, GH-351)"
+2026-12-28T22:39:59.123245Z,scx-cadir-model,0.1.0,0,0,https://github.com/tangency-labs/scx,"scx's neutral CAD model: plain data types for bodies, faces, edges, curves and surfaces, and their JSON form. No kernel, no dependencies."
+2026-12-28T22:42:45.978487Z,actix-fcgi,0.1.0,0,0,https://gitlab.com/edneville/actix-fcgi,FastCGI server support for Actix Web
+2026-12-28T22:43:00.714715Z,id_vnotify,0.1.0,0,0,https://github.com/Industrial/id_vnotify,"Notify when NixOS flake updates are available, listing exact package changes"
+2026-12-28T22:44:06.111606Z,ohmic-tui,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,Graphical terminal interface built on Termite
+2026-12-28T22:46:07.424461Z,github-action-monitor,0.1.0,0,0,https://github.com/sylvestre/github-action-monitor,Terminal dashboard for the GitHub Actions queue of a repository or an organisation
+2026-12-28T22:48:40.137769Z,linux-anything,0.19.1,0,0,https://github.com/kbtale/linux-anything,Analyze OS dependencies and verify native Linux migrations against recorded Windows and macOS behavior
+2026-12-28T22:49:30.5669Z,id_vdiff,0.1.0,0,0,https://github.com/Industrial/id_vdiff,Package-level closure diff between two Nix store paths or system generations (replaces nvd)
+2026-12-28T22:50:47.85473Z,sorane-trust,0.1.0,0,0,https://github.com/sorane-dev/trust,"Clean-room, Sans-IO pure-Rust X.509, PKI path validation, CMS SignedData, RFC 3161 timestamp, LTV bundle, and Japanese public CA trust-anchor foundation"
+2026-12-28T22:54:26.115762Z,ohmic,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,"A circuit simulator for SPICE netlists, Verilog-A and digital Verilog, in pure Rust: command line, terminal interface and server"
+2026-12-28T22:54:42.983326Z,rmlx-plugin-api,0.3.1,0,0,https://github.com/SilentDemonSD/RMLX,Write plugins for the RMLX bot: the WIT interface and a Rust SDK over it
+2026-12-28T22:56:59.506647Z,shipgate,0.1.0,0,0,https://github.com/lovelygenerator/shipgate,"Export a private development repository to its public repository, and check what would be published"
+2026-12-28T22:57:48.447846Z,rmlx-plugin-mock,0.3.1,0,0,https://github.com/SilentDemonSD/RMLX,"Test RMLX plugins without a bot: a mock host with recorded HTTP, AI and tool answers"
+2026-12-28T23:02:41.938953Z,tebure,0.1.0,0,0,https://github.com/yusukeshib/tebure,"Video stabilization without a camera profile, as a command line tool for AI agents"
+2026-12-28T23:05:54.580161Z,vivid_gpu_share,0.1.0,0,0,https://github.com/vivido-dev/vivid_sdk,Bounded immutable native GPU frames for Vivid application hosts
+2026-12-28T23:06:44.371945Z,id_vctx,0.1.0,0,0,https://github.com/Industrial/id_vctx,"Policy-enforcing read, search, tree and glob for agents, and a code index that refuses to answer when stale, as an MCP server over stdio (GH-355, GH-661): the fleet replacement for lean-ctx read tool…"
+2026-12-28T23:15:36.914954Z,id_vlocate,0.1.0,0,0,https://github.com/Industrial/id_vlocate,"Where a command comes from: the fleet's own systems (from the store database), nixpkgs (nix-locate's prebuilt database), and a command-not-found hint for nushell, fish and zsh (GH-245)"
