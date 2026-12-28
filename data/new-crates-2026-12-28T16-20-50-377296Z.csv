@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T15:22:26.388498Z,espeak-ng-oxide-data-dict-tt,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for tt_dict
+2026-12-28T15:22:27.37489Z,coldlog,0.1.0,0,0,https://github.com/DuanTranHuy/coldlog,"Off-host archive of an orlog write-ahead log: a directory or S3 store, retention, and a checked restore."
+2026-12-28T15:25:27.451894Z,sigwire,0.1.0,0,0,https://github.com/DuanTranHuy/sigwire,The wire contract of a spot order book gateway and the EIP-712 messages its clients sign.
+2026-12-28T15:27:15.573503Z,pcg-rs,0.0.1,0,0,https://github.com/c4rl05/pcg-rs,"Procedural content generation for Rust, starting with deterministic 2D point grids"
+2026-12-28T15:28:01.597957Z,abnfc-macros,0.1.0,0,0,,Procedural macros for abnfc
+2026-12-28T15:28:07.949997Z,abnfc,0.1.0,0,0,,An ABNF compiler with recursive grammar support
+2026-12-28T15:28:48.273915Z,aster-client,1.4.0,0,0,https://github.com/cenkcorapci/Aster,"Rust client for the Aster vector database: no dependencies, blocking or async"
+2026-12-28T15:32:26.193711Z,espeak-ng-oxide-data-dict-ug,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ug_dict
+2026-12-28T15:34:05.102531Z,kgn-ui,0.1.0,0,0,https://github.com/shahbaaz12/kgn-ui-rs,"Opt-in native desktop controls for Rust on Windows, macOS and Linux"
+2026-12-28T15:34:11.654825Z,kgn-forge-html,0.1.0,0,0,https://github.com/shahbaaz12/kgn-forge-html-rs,Compile a subset of HTML and CSS into native Rust desktop interfaces for KGN UI
+2026-12-28T15:37:13.968793Z,rigscope-cli,0.1.3,0,0,https://github.com/cdmx-in/rigscope,"Rigscope on the command line: reports, benchmarks, stress tests, fleet audit and monitoring."
+2026-12-28T15:40:03.712904Z,rcad-geometry,0.9.0,0,0,https://github.com/oakprow-labs/rcad-kernel,"Geometry layer of the rcad CAD kernel: curves and surfaces, independent of how topology connects them"
+2026-12-28T15:40:07.256332Z,tokio-proptest-macros,0.1.0,0,0,https://github.com/baileylu121/tokio-proptest,Attribute macro for tokio-proptest
+2026-12-28T15:40:09.654689Z,tokio-proptest,0.1.0,0,0,https://github.com/baileylu121/tokio-proptest,Async property tests whose cases run at the same time
+2026-12-28T15:40:25.424467Z,cargo-vacuum,0.9.1,0,0,https://github.com/voron-software/cargo-vacuum,A tool for cleaning unused build files created by Cargo
+2026-12-28T15:41:20.282962Z,rcad-nurbs,0.9.0,0,0,https://github.com/oakprow-labs/rcad-kernel,"B-spline and NURBS curves and surfaces for the rcad CAD kernel: knot vectors, de Boor evaluation, rational derivatives"
+2026-12-28T15:42:07.323579Z,xpile-ruchy5-codegen,0.1.620,0,0,https://github.com/paiml/xpile,"A syntax tree for Ruchy 5, its printer and the lowering of straight-line number functions."
+2026-12-28T15:42:26.480667Z,espeak-ng-oxide-data-dict-uk,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for uk_dict
+2026-12-28T15:43:52.799171Z,laravel-agi-rust,0.1.0,0,0,https://github.com/masterfermin02/laravel-agi-rust,"Build Asterisk AGI, FastAGI and AMI applications with Laravel for Rust"
+2026-12-28T15:45:04.078061Z,rcad-records,0.9.0,0,0,https://github.com/oakprow-labs/rcad-kernel,"Plain data records that name a shape, for saving and loading rcad geometry"
+2026-12-28T15:45:15.834676Z,qlue-emit-sqlite-async,0.1.0,0,0,https://github.com/NotAShelf/qlue,Async SQLite code emitter for Qlue
+2026-12-28T15:45:16.897797Z,qlue,0.1.0,0,0,https://github.com/NotAShelf/qlue,"Generate type-checked Rust from annotated SQL, for SQLite and Postgres"
+2026-12-28T15:45:23.411247Z,patina-seatbelt,0.2.0,0,0,https://github.com/7ucardie/Seatbelt,"Is this Mac's own protection on, and what is open? FileVault, the firewall, Gatekeeper, sharing and remote login as plain facts"
+2026-12-28T15:46:03.611512Z,defuse-rs,0.1.1,0,0,https://github.com/lavluda/defuse-rs,Read and write the password-based ciphertext format of defuse/php-encryption v2
+2026-12-28T15:46:11.971764Z,phpblade-rs,0.2.2,0,0,https://github.com/lavluda/phpblade-rs,"Render existing Laravel Blade templates in Rust, PHP expressions included"
+2026-12-28T15:46:21.068488Z,magiclink-rs,0.2.1,0,0,https://github.com/lavluda/magiclink-rs,"Signed, expiring magic links that a Rust program and a Laravel app can share"
+2026-12-28T15:46:28.69428Z,purifier-rs,0.2.1,0,0,https://github.com/lavluda/purifier-rs,"Clean user HTML like two common HTMLPurifier profiles: no HTML, or a few plain tags"
+2026-12-28T15:46:39.721724Z,tfpdf-rs,0.2.2,0,0,https://github.com/lavluda/tfpdf-rs,"Create PDF reports: text, cells, images, Unicode fonts and pages of existing PDF files"
+2026-12-28T15:47:53.864286Z,rustchem-qmrf,0.5.0,0,0,https://gitlab.com/CrtomirP/rustchem,"The OECD five-principles dossier of a fitted model, as a document and as a QMRF file"
+2026-12-28T15:48:16.152093Z,rustchem-cgr,0.5.0,0,0,https://gitlab.com/CrtomirP/rustchem,Condensed graphs of reaction and counted fragment descriptors over molecules and reactions
+2026-12-28T15:49:31.422319Z,wire-mesh-kernel,0.1.0,0,0,https://github.com/ExaDev/wire-mesh,"The logic of wire-mesh with no I/O of its own: frames, signed envelopes and capability tokens, the state of peers, relays and streams, and erasure coding"
+2026-12-28T15:51:14.331326Z,rustchem-sequence,0.5.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Amino acids, peptides and nucleic acids: sequences, FASTA and HELM to molecules and back, three-letter notation and peptide names"
+2026-12-28T15:52:25.700313Z,espeak-ng-oxide-data-dict-ur,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ur_dict
+2026-12-28T15:53:05.630089Z,format198x-commodore-amiga-blitz,0.1.0,0,0,https://github.com/format198x/format198x,"Saved Blitz Basic 2 programs from the Amiga — dependency-free reading, and listing as text."
+2026-12-28T15:53:16.812491Z,rustchem-pharm,0.5.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Pharmacophores in three dimensions: .fdef feature definitions, fingerprints and query matching"
+2026-12-28T15:53:55.475494Z,rcad-fit,0.9.0,0,0,https://github.com/oakprow-labs/rcad-kernel,Fitting splines to points for the rcad CAD kernel: interpolation and least-squares approximation
+2026-12-28T15:54:11.761644Z,rusttier-sys,0.1.0,0,0,https://github.com/BryanHeBY/RustTierOne,Raw C bindings for the ZeroTier One core used by RustTier
+2026-12-28T15:54:26.502339Z,rusttier-linux,0.1.0,0,0,https://github.com/BryanHeBY/RustTierOne,Linux host interface configuration for RustTier
+2026-12-28T15:54:41.340677Z,itsybitsy,0.1.0,0,0,https://github.com/sunsided/itsybitsy,"Bit computation and bit addressing: fused set operations, lazy expressions, rank/select, views, grids and sparse sets"
+2026-12-28T15:54:52.640112Z,rusttier,0.1.0,0,0,https://github.com/BryanHeBY/RustTierOne,Rust host interfaces for the ZeroTier One protocol core
+2026-12-28T15:54:59.53762Z,rusttier-macos,0.1.0,0,0,https://github.com/BryanHeBY/RustTierOne,utun host for an embedded RustTier node
+2026-12-28T15:56:34.084037Z,rcad-construct,0.9.0,0,0,https://github.com/oakprow-labs/rcad-kernel,"Surfaces built from curves for the rcad CAD kernel: extrusions of lines, circles and splines"
+2026-12-28T15:57:19.890801Z,defuse,0.1.2,0,0,https://github.com/lavluda/defuse-rs,Unofficial Rust port: read and write the password-based ciphertext format of defuse/php-encryption v2
+2026-12-28T15:58:19.01799Z,nless,2.2.0,0,0,https://github.com/mpryor/nothing-less,A TUI pager for exploring and analyzing tabular data with vi-like keybindings
+2026-12-28T15:58:33.28777Z,rcad-topology,0.9.0,0,0,https://github.com/oakprow-labs/rcad-kernel,"Topology layer of the rcad CAD kernel: how vertices, edges and faces connect, independent of the geometry they lie on"
+2026-12-28T15:59:13.170818Z,feagi-macros,0.1.2,0,0,https://github.com/feagi/feagi-core,Internal part of FEAGI that can change at any time. Use the feagi package instead.
+2026-12-28T16:00:43.240942Z,rcad-intersect,0.9.0,0,0,https://github.com/oakprow-labs/rcad-kernel,"Curve and surface intersections and the booleans built on them, for the rcad CAD kernel"
+2026-12-28T16:02:25.662331Z,espeak-ng-oxide-data-dict-uz,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for uz_dict
+2026-12-28T16:04:41.306447Z,rustchem-design,0.5.0,0,0,https://gitlab.com/CrtomirP/rustchem,The inverse problem: from a fitted QSAR model back to molecules
+2026-12-28T16:04:49.76319Z,rustchem-dockprep,0.5.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Preparing a receptor, a binding site and a ligand for docking"
+2026-12-28T16:06:22.599914Z,phpblade,0.2.3,0,0,https://github.com/lavluda/phpblade-rs,"Render existing Laravel Blade templates in Rust, PHP expressions included"
+2026-12-28T16:07:59.700788Z,rustchem-explain,0.5.0,0,0,https://gitlab.com/CrtomirP/rustchem,"An attribution over columns carried back to the atoms of a molecule, and drawn on it"
+2026-12-28T16:09:19.967957Z,gameku,0.1.0,0,0,https://github.com/Kynonim/gameku,Full-screen Rust egui/eframe game and application launcher for macOS and Linux
+2026-12-28T16:12:25.58118Z,espeak-ng-oxide-data-dict-vi,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for vi_dict
+2026-12-28T16:14:11.653262Z,ctxbuf,0.1.2,0,0,https://github.com/chronostrophe/ctxbuf,"Local indexed context buffer for AI coding agents: SQLite FTS5/zstd recall, tree-sitter chunking, secret/SSRF/IPI guards, diagnostic diffs, and bounded MCP output."
+2026-12-28T16:15:50.609226Z,maqam-proof-core,0.1.0,0,0,https://github.com/csa7mdm/maqam-proof,"Zero-knowledge cryptographic digest, RFC 6962 Merkle tree, crypto-agile signer traits, and LTV ProofReceipt v1 engine for Maqam Proof"
+2026-12-28T16:16:20.674616Z,magiclink,0.2.2,0,0,https://github.com/lavluda/magiclink-rs,"Signed, expiring magic links that a Rust program and a Laravel app can share"
+2026-12-28T16:16:37.481204Z,rcad-kernel,0.9.0,0,0,https://github.com/oakprow-labs/rcad-kernel,"Operations that build and change whole bodies in the rcad CAD kernel: extrude, revolve, loft, sweep, booleans"
+2026-12-28T16:16:49.366062Z,reforge-aa-audit-hex,0.1.0,0,0,,Decode individual AppArmor audit hex fields using Debian libapparmor 4.1.0 rules and inspect bytes beyond the first decoded NUL.
+2026-12-28T16:19:06.191438Z,html_to_pdf_cli,0.1.0,0,0,https://github.com/FrankenApps/html_to_pdf_cli,A command-line tool for converting markdown or HTML documents to PDF using Chromium.
