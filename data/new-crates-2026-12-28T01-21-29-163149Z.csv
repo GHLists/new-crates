@@ -1,0 +1,104 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T00:20:15.255587Z,gatel-fastcgi,0.3.1,0,0,,Optional FastCGI responder transport for Gatel
+2026-12-28T00:21:30.108118Z,model-predictive-control,0.1.0,0,0,https://github.com/SuperInstance/model-predictive-control,"Linear model predictive control with box constraints and a stationarity certificate on every solve, zero dependencies"
+2026-12-28T00:22:08.70351Z,tk-rdif-audio,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Allocation-free PCM playback and completion contracts for no_std drivers
+2026-12-28T00:22:25.981719Z,espeak-ng-oxide-data-dict-es,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for es_dict
+2026-12-28T00:22:52.507019Z,placebors-capi,0.1.0,0,0,https://github.com/sharriffajar/placebors,C ABI layer (libplacebo.so.338) for placebors
+2026-12-28T00:23:50.098624Z,erythro,0.6.1,0,0,https://github.com/stalkerg/erythro,"Local Rust verification and code-intelligence daemon, CLI, and MCP server for coding agents"
+2026-12-28T00:24:31.465566Z,act-cloud,0.4.0,0,0,https://github.com/RustNetInfra/act,"Cloud runner target resolution, credential adapters, and provider provisioning."
+2026-12-28T00:26:29.566505Z,mindpalace-player-host,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,"Reusable player host (settings, scene loading, Android presentation) for data-only projects"
+2026-12-28T00:27:06.08386Z,dad-venue-orca-v2,0.1.0,0,0,https://github.com/solana-dad/router,Orca's second SPL Token Swap deploy: constant-product pools of two vaults.
+2026-12-28T00:27:43.360563Z,telescope-rs-core,0.1.0,0,0,https://github.com/lisboaigor/telescope-rs,Understands the structure of a software project. Knows no UI.
+2026-12-28T00:27:45.179805Z,telescope-rs-editor,0.1.0,0,0,https://github.com/lisboaigor/telescope-rs,Opens files in the editor in use and asks where the cursor is.
+2026-12-28T00:27:47.388549Z,reforge-anacron-options,0.1.0,0,0,,"Parse Debian anacron arguments into flags, paths and ordered job patterns without starting jobs."
+2026-12-28T00:27:47.74571Z,telescope-rs-tui,0.1.0,0,0,https://github.com/lisboaigor/telescope-rs,Terminal UI of telescope-rs.
+2026-12-28T00:28:12.097997Z,shiprust,0.0.0,0,0,https://github.com/KarpelesLab/shiprust,"ship: a drop-in replacement for cargo, with improvements."
+2026-12-28T00:29:16.496708Z,ingestvet,0.1.2,0,0,https://github.com/xiaoyuzhou21/ingestvet,Before you feed that file to an agent: deterministic pack + receipt. xlsx/csv/tsv/sqlite/json/jsonl/txt to JSONL with RECEIPT.json reconciliation; pdf triage only.
+2026-12-28T00:29:54.069296Z,mindpalace-runner,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,Static host runner for games with a compiled GamePlugin
+2026-12-28T00:30:17.894926Z,gatel-maintenance,0.3.1,0,0,,Optional maintenance middleware for Gatel
+2026-12-28T00:32:15.265651Z,tk-starry-fatfs,0.2.0,0,0,https://github.com/chenty2333/TheKernel,FAT filesystem library (Starry-OS fork with no_std and embedded improvements)
+2026-12-28T00:32:26.728471Z,espeak-ng-oxide-data-dict-et,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for et_dict
+2026-12-28T00:32:35.596524Z,cas-core,0.1.0,0,0,https://github.com/SuperInstance/cas-core,"Exact rational computer algebra: polynomials over Q with divmod, gcd, derivatives and rational-root factorization, zero dependencies"
+2026-12-28T00:33:53.582997Z,filterdagrs-core,0.1.0,0,0,https://github.com/sharriffajar/filterdagrs,Pure-Rust core engine for filterdagrs
+2026-12-28T00:34:32.402966Z,act-artifacts,0.4.0,0,0,https://github.com/RustNetInfra/act,"Artifact and cache service protocol, axum server, and persistence."
+2026-12-28T00:34:41.715984Z,goodlog-terminal,0.1.1,0,0,,"Lets logs, progress bars and prompts share one terminal"
+2026-12-28T00:36:09.047923Z,groovelint-core,0.20.0,0,0,https://github.com/gbomacfly/groovelint,"The inner parts of groovelint: reading and writing tags, scanning, rules. Changes without notice"
+2026-12-28T00:36:11.101975Z,groovelint,0.20.0,0,0,https://github.com/gbomacfly/groovelint,"Checks, tags, sorts and looks after your music library, with preview and undo"
+2026-12-28T00:37:18.263833Z,funga-stroma-core,0.1.0-alpha.1,0,0,https://github.com/intendednull/funga,"The engine behind funga-stroma: slots, scheduler, commits and the stepped test runtime. Use funga-stroma instead."
+2026-12-28T00:37:18.950039Z,funga-stroma-macros,0.1.0-alpha.1,0,0,https://github.com/intendednull/funga,The derives and the #[module] attribute of funga-stroma.
+2026-12-28T00:37:19.524405Z,funga-stroma-wire,0.1.0-alpha.1,0,0,https://github.com/intendednull/funga,"The format in which a funga-stroma module says what it is, needs and offers, and its reader."
+2026-12-28T00:37:22.9621Z,funga-stroma-host,0.1.0-alpha.1,0,0,https://github.com/intendednull/funga,"Loads WebAssembly modules into a funga-stroma runtime: permissions, limits, swap and supervision."
+2026-12-28T00:37:44.799589Z,dad-venue-penguin,0.1.0,0,0,https://github.com/solana-dad/router,"Penguin: a deploy of SPL Token Swap, constant-product pools of two vaults."
+2026-12-28T00:37:58.781219Z,opentelemetry-exporter-env,0.1.0,0,0,,OTEL auto-configuration
+2026-12-28T00:38:07.520431Z,goodlog-progress,0.1.1,0,0,,"Progress bars from tracing spans, sharing the terminal with logs and prompts"
+2026-12-28T00:38:14.54068Z,goodlog-prompt,0.1.1,0,0,,"Questions, choices and hidden input below the logs and progress bars of a program"
+2026-12-28T00:38:58.06932Z,rusma-schema,0.1.0-rc.1,0,0,https://github.com/skeadyapp/rusma,"Prisma schema parser, formatter and validator for Rusma"
+2026-12-28T00:39:02.823746Z,rusma-sql,0.1.0-rc.1,0,0,https://github.com/skeadyapp/rusma,Dialect handling and SQL building for Rusma
+2026-12-28T00:39:07.420998Z,rusma-macros,0.1.0-rc.1,0,0,https://github.com/skeadyapp/rusma,Prisma-like query macro for Rusma
+2026-12-28T00:39:10.012686Z,rusma-codegen,0.1.0-rc.1,0,0,https://github.com/skeadyapp/rusma,Rust code generation for Rusma
+2026-12-28T00:39:14.944716Z,rusma,0.1.0-rc.1,0,0,https://github.com/skeadyapp/rusma,A Prisma-like ORM for Rust driven by schema.prisma
+2026-12-28T00:39:20.656185Z,allowvet,0.1.4,0,0,https://github.com/xiaoyuzhou21/allowvet,"Cross-agent allowlist audit: simulate a dangerous-command corpus against Claude Code, Codex and Cursor permission rules, diff the agents, and suggest narrowing patches. Read-only, zero dependencies."
+2026-12-28T00:40:14.766634Z,gatel-plan,0.3.1,0,0,https://github.com/salvo-rs/gatel,Gatel configuration transactions and publication
+2026-12-28T00:41:16.270055Z,hyperlane-plugin-graphql-depth,24.117.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation single-pass streaming GraphQL query depth, complexity, alias, directive, batch, and introspection DoS guard middleware for Hyperlane featuring 16-byte NEON/SSE2 and 64-bit SWAR lexer…"
+2026-12-28T00:41:34.677797Z,goodlog-subscriber,0.1.1,0,0,,"Tree logs, progress bars and OpenTelemetry behind one call"
+2026-12-28T00:41:43.495156Z,mindpalace-web,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,Browser host foundation for MindPalace web builds
+2026-12-28T00:42:14.155897Z,tk-starry-smoltcp,0.2.0,0,0,https://github.com/chenty2333/TheKernel,"A TCP/IP stack designed for bare-metal, real-time systems without a heap."
+2026-12-28T00:42:26.196093Z,espeak-ng-oxide-data-dict-eu,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for eu_dict
+2026-12-28T00:43:08.513524Z,awsume-rs,0.1.1,0,0,https://github.com/cm-iwata/awsume-rs,AWS profile session helper (Rust reimplementation of awsume)
+2026-12-28T00:43:44.057886Z,spectral-deadband,0.2.0,0,0,https://github.com/SuperInstance/spectral-deadband,"A deadband built from the largest gap between consecutive eigenvalues, plus coupled-oscillator spins, a cross-scale ratio measure, and settling dials. Pure Rust, zero dependencies."
+2026-12-28T00:43:57.411112Z,reforge-anacron-order,0.1.0,0,0,,"Predict Debian anacron job order and eligibility checks from pattern matches, delays and observed decisions."
+2026-12-28T00:44:32.806984Z,act-runner,0.4.0,0,0,https://github.com/RustNetInfra/act,"Execution engine: expression contexts, jobs, steps, workflow commands, and post steps."
+2026-12-28T00:45:08.951269Z,filterdagrs,0.1.0,0,0,https://github.com/sharriffajar/filterdagrs,"Pure-Rust AVFilterGraph DAG, Negotiation & Framesync Engine"
+2026-12-28T00:45:28.667817Z,hyperlane-plugin-hedged-request,24.117.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Enterprise zero-overhead tail-latency cutting Hedged Request Coordinator and token-budgeted retry policy middleware plugin for Hyperlane implementing Google's 'The Tail at Scale' hedged requests with…
+2026-12-28T00:48:29.822597Z,dad-venue-saros,0.1.0,0,0,https://github.com/solana-dad/router,"Saros AMM: a deploy of SPL Token Swap, constant-product pools of two vaults."
+2026-12-28T00:49:21.628676Z,dioramafit,0.1.4,0,0,https://github.com/xiaoyuzhou21/dioramafit,"一颗种子长出一座微缩岛屿：零依赖 Rust 生成 GLB+等距预览图+JSON 清单 · Seeded miniature island diorama generator: GLB, isometric PNG preview and JSON manifest from one zero-dependency command"
+2026-12-28T00:49:25.994357Z,rusma-cli,0.1.0-rc.1,0,0,https://github.com/skeadyapp/rusma,Command line interface for Rusma
+2026-12-28T00:50:17.00592Z,gatel-bundle-std,0.3.1,0,0,https://github.com/salvo-rs/gatel,"Gatel's standard directives: routing terminals, guards, and the observability endpoints"
+2026-12-28T00:52:13.066134Z,tk-lwext4-rust,0.2.0,0,0,https://github.com/chenty2333/TheKernel,"Inode-based ext4 filesystem and block device interface for x86_64, backed by lwext4"
+2026-12-28T00:52:16.717429Z,hyperlane-plugin-jwks-verifier,24.117.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-overhead enterprise JWT and JWKS verification middleware for Hyperlane featuring a 64-shard cache-line-aligned JWKS keyset and verified-token cache with XxHash3_64 lookup, zero-allocation NEON/S…"
+2026-12-28T00:52:24.031978Z,suspect,0.4.0,0,0,https://github.com/KhomDev/suspect,"Account-constraint map for Solana, Foundry (Solidity), Titanoboa/Moccasin (Vyper), Move (Sui & Aptos), and CosmWasm smart contracts. Never a verdict. Offline and deterministic."
+2026-12-28T00:52:26.600394Z,espeak-ng-oxide-data-dict-fa,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for fa_dict
+2026-12-28T00:52:48.000143Z,pleasant-derive,0.1.0,0,0,https://github.com/friendlymatthew/pleasant,Derive GPU structs for Pleasant
+2026-12-28T00:53:13.118988Z,mindpalace-cli,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,"The `mp` command line tool: scaffold, validate, simulate, snapshot, preview"
+2026-12-28T00:54:33.02276Z,act-worker,0.4.0,0,0,https://github.com/RustNetInfra/act,Execution-node agent that leases and runs CI jobs from a scheduler.
+2026-12-28T00:54:40.901083Z,reforge-anacron-match,0.1.0,0,0,,Find the first Debian anacron job pattern matching a byte identifier in the C locale.
+2026-12-28T00:54:53.2205Z,csi-snap,0.1.0,0,0,https://github.com/SuperInstance/csi-snap,"Snap (level-crossing) sampling adaptation layer for WiFi CSI sensing: deadband send-on-delta, lattice crossing detection with hysteresis, and a byte-budget ledger. no_std, zero dependencies."
+2026-12-28T00:56:05.718701Z,filterdagrs-capi,0.1.0,0,0,https://github.com/sharriffajar/filterdagrs,C ABI layer (libfilterdag.so.0) for filterdagrs
+2026-12-28T00:57:06.052724Z,dad-venue-stepn,0.1.0,0,0,https://github.com/solana-dad/router,The StepN module: constant-product pools on its deploy of SPL Token Swap.
+2026-12-28T00:57:43.531306Z,base-http-hpack-conformance,0.8.0,0,0,https://github.com/base-rs/base-http,"An HPACK conformance suite: RFC 7541's cases and the whole of hpack-test-case, run against a codec in process, with the suite's own reference decoder"
+2026-12-28T00:57:54.407183Z,uipilot_core,0.5.0,0,0,https://github.com/methodify/uipilot,"Toolkit-neutral core of uipilot: the wire protocol, command queue, transports, and client."
+2026-12-28T00:57:58.593358Z,uipilot_macros,0.5.0,0,0,https://github.com/methodify/uipilot,Derive macros for uipilot_egui: #[derive(Snapshot)] for app state structs.
+2026-12-28T00:58:21.721842Z,uipilot_egui,0.5.0,0,0,https://github.com/methodify/uipilot,"Lets an agent, script, or test drive and inspect an egui/eframe app through semantic commands and structured snapshots."
+2026-12-28T00:58:27.894641Z,uipilot,0.5.0,0,0,https://github.com/methodify/uipilot,Command-line client and MCP server that drive a running uipilot_egui or uipilot_gpui app through semantic commands.
+2026-12-28T00:59:12.953598Z,toshi-tui-composer,0.1.0,0,0,https://github.com/toshicloud/tui,"Multi-line terminal text editor, vim motions, prompt history, completion and fuzzy matching for ratatui-core"
+2026-12-28T00:59:23.583221Z,routeposter,0.1.3,0,0,https://github.com/xiaoyuzhou21/routeposter,Offline GPX track to vertical animated SVG route poster (zero dependencies)
+2026-12-28T01:00:12.803812Z,gatel-process-windows,0.3.1,0,0,,Small owned Windows Job Object boundary for Gatel process plugins
+2026-12-28T01:00:37.896926Z,htoo-mime,0.1.0,0,0,https://gitlab.com/htoojs/htoo-mime,Media Type (MIME)
+2026-12-28T01:00:43.230246Z,uipilot_gpui,0.5.0,0,0,https://github.com/methodify/uipilot,"Lets an agent, script, or test drive and inspect a GPUI app through semantic commands and structured snapshots."
+2026-12-28T01:01:04.496545Z,toshi-tui-diff,0.1.0,0,0,https://github.com/toshicloud/tui,"Split and unified Ratatui diff overlay, inline intra-line diffing, and hunk counters"
+2026-12-28T01:01:11.265587Z,mxfrs-core,0.1.0,0,0,https://github.com/sharriffajar/mxfrs,Pure-Rust core engine for mxfrs
+2026-12-28T01:02:25.659442Z,espeak-ng-oxide-data-dict-fi,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for fi_dict
+2026-12-28T01:02:35.509894Z,toshi-ratatui-export,0.1.0,0,0,https://github.com/toshicloud/tui,"Export ratatui-core buffers as SVG, HTML, JSON, ANSI or plain text, and audit their contrast and layout"
+2026-12-28T01:04:22.133684Z,sabueso,1.0.0,0,0,https://github.com/Jcaro10/sabueso,"Buscador de texto en memoria pensado para el español: BM25, erratas, plurales y frases. Sin dependencias."
+2026-12-28T01:04:34.367515Z,act-scheduler,0.4.0,0,0,https://github.com/RustNetInfra/act,Control-plane scheduler that plans runs and dispatches jobs to worker nodes.
+2026-12-28T01:05:17.152282Z,makami,0.1.0,0,0,https://github.com/momoi-labs/makami,Authentication and HTTP security primitives for Rust web services
+2026-12-28T01:05:17.977019Z,reforge-anacrontab,0.1.0,0,0,,"Parse Debian anacrontab bytes into jobs, environment assignments and line diagnostics without executing commands."
+2026-12-28T01:07:46.590294Z,dad-venue-trends,0.1.0,0,0,https://github.com/solana-dad/router,"Trends as a protocol module: one launch curve per coin, paid in wrapped SOL, priced from the curve's account alone."
+2026-12-28T01:07:59.320955Z,manatan-audio-sdk,0.1.0,0,0,https://github.com/KolbyML/Manatan,"Read, write, validate and upgrade Manatan pronunciation audio packs."
+2026-12-28T01:09:28.695272Z,deadband-link,0.1.0,0,0,https://github.com/SuperInstance/deadband-link,"Deadband coalescing, a byte/packet budget ledger, and priority store-and-forward for telemetry over extreme links (80-byte MTU, ~60 s windows, ~20 packets per window). no_std, no alloc, zero dependen…"
+2026-12-28T01:11:06.324711Z,peninsular-macros,0.1.0-alpha.1,0,0,https://github.com/signaes/peninsular,Proc macros for the peninsular web framework
+2026-12-28T01:11:46.489006Z,peninsular,0.1.0-alpha.1,0,0,https://github.com/signaes/peninsular,Personal Rails/Django-inspired web framework for Rust
+2026-12-28T01:11:49.127556Z,toshi-tui-mux,0.1.0,0,0,https://github.com/toshicloud/tui,"N-ary split-tree pane layout, tab bar, pane chrome and chorded multiplexer keymaps for ratatui-core"
+2026-12-28T01:12:03.712482Z,mxfrs,0.1.0,0,0,https://github.com/sharriffajar/mxfrs,Pure-Rust SMPTE MXF / KLV OP1a muxer and demuxer for broadcast interchange.
+2026-12-28T01:12:27.063439Z,espeak-ng-oxide-data-dict-fo,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for fo_dict
+2026-12-28T01:14:14.518253Z,peninsular-cli,0.1.0-alpha.1,0,0,https://github.com/signaes/peninsular,CLI for the peninsular web framework
+2026-12-28T01:15:54.283388Z,live-handoff,0.6.6,0,0,https://github.com/eden-dev-inc/live-handoff,A/B deployments and in-place upgrades for Linux TCP services with optional TLS and retained caches
+2026-12-28T01:16:20.372231Z,act-cmd,0.4.0,0,0,https://github.com/RustNetInfra/act,"Composition root for the act binary: CLI parsing, configuration, and log presentation."
+2026-12-28T01:16:45.185021Z,orca-gateway,0.0.1,0,0,,Placeholder for an upcoming Orca Gateway package.
+2026-12-28T01:16:47.095606Z,orca-gateway-sys,0.0.1,0,0,,Placeholder for an upcoming Orca Gateway package.
+2026-12-28T01:16:50.055791Z,orca-gateway-server,0.0.1,0,0,,Placeholder. The Orca Gateway package you want is orca-gateway.
+2026-12-28T01:16:52.864251Z,orca-gateway-cli,0.0.1,0,0,,Placeholder. The Orca Gateway package you want is orca-gateway.
+2026-12-28T01:16:55.898358Z,orcagateway,0.0.1,0,0,,Placeholder. The Orca Gateway package you want is orca-gateway.
+2026-12-28T01:18:23.069327Z,dad-venue-vault-liquid,0.1.0,0,0,https://github.com/solana-dad/router,"The Vault liquid unstaker module: stake pools' tokens for SOL out of one pool, and back out of what it holds."
+2026-12-28T01:20:34.377529Z,hardcore-mixing,0.1.0,0,0,https://github.com/SuperInstance/hardcore-mixing,Exact Glauber mixing measurement + regime certificate for the hardcore model beyond uniqueness (arXiv:2504.03406)
+2026-12-28T01:21:25.01723Z,reforge-anacron-mail,0.1.0,0,0,,"Preview Debian anacron job mail headers, delivery decisions and completion diagnostics without running jobs or sending mail."
