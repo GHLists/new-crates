@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T19:27:15.865272Z,clavem,0.5.0,0,0,https://github.com/cienvita/clavem,AI API gateway that forwards to upstream providers and records token usage.
+2026-12-28T19:28:07.317236Z,keymason-cli,0.12.0,0,0,https://github.com/Tariq-Hattab/keymason-rs,"The keymason command-line program: digests, encryption, signatures, provider requests and keystores, with JSON output"
+2026-12-28T19:28:11.48026Z,clyops-each,0.15.0,0,0,https://github.com/wankdanker/clyops,"Run a clyops tool once per record of a CSV, TSV, JSON or JSONL file, mapping fields to its arguments."
+2026-12-28T19:28:24.513701Z,clyops-config,0.15.0,0,0,https://github.com/wankdanker/clyops,"Read, check and edit clyops config files without the programs that read them."
+2026-12-28T19:28:26.623681Z,arig,0.10.0,0,0,https://github.com/cienvita/arig,Polyglot service orchestrator
+2026-12-28T19:28:43.403823Z,clyops-dispatch,0.15.0,0,0,https://github.com/wankdanker/clyops,"Turn a directory of clyops tools into one command with nested subcommands, help and shell completion."
+2026-12-28T19:28:43.836144Z,telar-platform-termination,0.2.5,0,0,https://github.com/AdrielGBM/telar,"Whether the system asks the process to end, for Telar's desktop and terminal platforms."
+2026-12-28T19:28:51.001039Z,telar-lifecycle-core,0.2.5,0,0,https://github.com/AdrielGBM/telar,"What the system says about a running Telar application, as reactive state: whether anybody is looking at it, whether there is a network, and the last moment it is sure to run."
+2026-12-28T19:28:51.322899Z,telar-platform-network,0.2.5,0,0,https://github.com/AdrielGBM/telar,"Whether the system has a network, for Telar's desktop and terminal platforms."
+2026-12-28T19:28:59.959564Z,seamwright-core,0.1.0,0,0,https://github.com/eindiran/seamwright,"Part of seamwright: the design as data, its geometry, checks, solver, and cut patterns"
+2026-12-28T19:29:01.895578Z,seamwright-lang,0.1.0,0,0,https://github.com/eindiran/seamwright,Part of seamwright: the Starlark front end that turns a design file into a model
+2026-12-28T19:29:03.494849Z,seamwright,0.1.0,0,0,https://github.com/eindiran/seamwright,"Parametric CAD for sewing, designed for agents"
+2026-12-28T19:29:37.941331Z,lau-quantum-groups-agents,0.1.0,0,0,https://github.com/SuperInstance/lau-quantum-groups-agents,Quantum groups (Hopf algebras) for agents — algebraic structure of symmetry including classical groups as a special case
+2026-12-28T19:29:58.768098Z,elmee-plugin-command,0.3.6,0,0,https://github.com/elmyx-labs/elmee,"Skills as slash commands, and prompt template expansion, for Elmee"
+2026-12-28T19:34:31.373527Z,asyncflow-core,0.1.0,0,0,https://github.com/n3eo/asyncflow,Runtime-independent async stream routing and mapping
+2026-12-28T19:35:03.415207Z,coxia,0.1.1,0,0,https://github.com/ItzTas/coxia,"Brings up development environments that span several repositories, configured in Lua"
+2026-12-28T19:35:27.875473Z,nutriterm,1.0.0,0,0,https://github.com/Nutriterm/nutriterm,A terminal-based TUI calorie and nutrition tracker
+2026-12-28T19:38:59.116091Z,gargot-learn,0.1.0,0,0,https://github.com/jordiboehme/gargot,Learns a person's handwriting for Gargot from their pen strokes and keeps it in a private folder
+2026-12-28T19:40:12.470037Z,reddi-sh,0.2.0,0,0,https://github.com/RodrigoAroeira/reddish,A hibrid Rust shell
+2026-12-28T19:40:41.4014Z,lau-quantum-topology-agents,0.1.0,0,0,https://github.com/SuperInstance/lau-quantum-topology-agents,"Quantum topology (TQFT) applied to agent systems — Frobenius algebras, cobordisms, anyons, knot invariants, and topologically protected communication"
+2026-12-28T19:41:55.669627Z,elmee-host,0.3.6,0,0,https://github.com/elmyx-labs/elmee,Process host and turn driver shared by Elmee frontends
+2026-12-28T19:43:12.25268Z,elmee-frontend-acp,0.3.6,0,0,https://github.com/elmyx-labs/elmee,Agent Client Protocol frontend: one warm process serving many editor sessions
+2026-12-28T19:43:58.204265Z,miragewall-core,0.1.0,0,0,https://github.com/noahsh/miragewall,"Core models, hybrid post-quantum crypto (FIPS 203 ML-KEM-768 & FIPS 204 ML-DSA-65), signed SQLite ledger, and anti-self-hijack brain for MirageWall."
+2026-12-28T19:44:31.186887Z,miragewall-sensor,0.1.0,0,0,https://github.com/noahsh/miragewall,"User-mode endpoint sensors for MirageWall: process/socket sentinel, Canary Vault, ClickFix RAM clipboard shield, and AI rules-file backdoor scanner."
+2026-12-28T19:44:48.30195Z,enterprise-service-management-domain,0.1.0,0,0,https://github.com/enterprise-service-management/enterprise-service-management,"Pure rules for enterprise service management: forms, routing, workflows, SLA calendars, extraction, deflection, audit chain"
+2026-12-28T19:44:50.769938Z,enterprise-service-management,0.1.0,0,0,https://github.com/enterprise-service-management/enterprise-service-management,"Enterprise service management: service catalogue, cases, workflow orchestration, SLAs, knowledge, audit and analytics"
+2026-12-28T19:44:53.306521Z,miragewall-mcp,0.1.0,0,0,https://github.com/noahsh/miragewall,"Inline stdio JSON-RPC 2.0 MCP security firewall with SHA-256 tool schema pinning (anti-rug-pull), credential path guard, and honey-secret leak detection."
+2026-12-28T19:45:12.304979Z,miragewall-sandbox,0.1.0,0,0,https://github.com/noahsh/miragewall,"Speculative Shadow-Run workspace sandbox for MirageWall with stripped host secrets, Honey-Env traps, OS Job Object containment, and diff/entropy review."
+2026-12-28T19:46:46.203037Z,miragewall,0.1.0,0,0,https://github.com/noahsh/miragewall,"100% user-mode AI-Adversary & Post-Quantum Companion Shield (CLI, native WebView2 tray app, MCP firewall, AI rules scanner, ClickFix shield & safe sandbox)."
+2026-12-28T19:51:46.921639Z,lau-modular-agents,0.1.0,0,0,https://github.com/SuperInstance/lau-modular-agents,Modular lattice theory for agents — algebraic structure of capability hierarchies
+2026-12-28T19:53:58.45194Z,elmee-frontend-headless,0.3.6,0,0,https://github.com/elmyx-labs/elmee,"Headless JSONL frontend plugin for Elmee, and the child half of subagent processes"
+2026-12-28T20:00:02.973218Z,ohmic-base,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,"Identifiers, diagnostics, numbers and errors shared by every Ohmic crate"
+2026-12-28T20:00:07.394027Z,ohmic-linalg,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,Sparse LU factorisation for circuit matrices
+2026-12-28T20:00:11.147924Z,ohmic-device,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,"The contract between devices, the circuit compiler and the engine"
+2026-12-28T20:00:16.976085Z,ohmic-gpu,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,Batched circuit evaluation through WebGPU
+2026-12-28T20:00:21.388567Z,ohmic-results,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,"Result tables, streaming sinks, raw files and decimation"
+2026-12-28T20:02:49.791721Z,si-topological-protect,0.1.0,0,0,https://github.com/SuperInstance/si-topological-protect,Topological protection of agent consensus — homology classes determine which agreements are structurally stable
+2026-12-28T20:04:16.929241Z,roundtwo,0.1.0,0,0,https://github.com/w0x7y/roundtwo,"Review images, videos, sounds and text from any project on one local dashboard"
+2026-12-28T20:05:13.400208Z,lipan-bridge,0.62.0,0,0,https://github.com/tui-lipan/tui-lipan,"Live Python and Node.js extensions for tui-lipan apps, plus a runner for standalone components"
+2026-12-28T20:05:51.6666Z,elmee-frontend-tui,0.3.6,0,0,https://github.com/elmyx-labs/elmee,Interactive terminal frontend plugin for Elmee
+2026-12-28T20:06:48.482975Z,id_vbdd,0.1.0,0,0,https://github.com/Industrial/id_vbdd,"Behaviour-driven tests as typed Voltaic values: interaction models, Feature/Rule/Scenario trees, change files with expected-fail, a parallel runner over a Driver capability, coverage and JUnit; writt…"
+2026-12-28T20:07:09.8592Z,tapid-provenance,0.0.0,0,0,https://github.com/LimeTip/tapid,Offline Sigstore verification of npm package provenance for Tapid
+2026-12-28T20:09:00.404273Z,mega-rs,0.1.0,0,0,,"Async Rust for MEGA cloud storage: sign in, browse, download, upload and share through MEGA's official C++ SDK"
+2026-12-28T20:09:11.988544Z,figaro-lang,0.4.35,0,0,https://github.com/sinups/figaro,"Figaro's languages: which one it speaks to the person (English, Russian, Spanish, French or Romanian), its translations and the words it listens for."
+2026-12-28T20:09:15.828341Z,figaro-macperm,0.4.35,0,0,https://github.com/sinups/figaro,"Figaro's macOS permissions: whether they are granted, and the system prompts."
+2026-12-28T20:09:44.674199Z,figaro-dictation,0.4.35,0,0,https://github.com/sinups/figaro,"Figaro's dictation on macOS: a key, recording, recognition on this Mac and text insertion. There is no window here."
+2026-12-28T20:10:35.259608Z,ohmic-syntax,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,"SPICE lexer, spanned syntax tree and expressions"
+2026-12-28T20:10:49.205538Z,umber-backend,0.1.0,0,0,https://github.com/thisismydesign/umber,"A Supabase-compatible backend as a Rust library, backed by PostgreSQL"
+2026-12-28T20:11:45.170785Z,id_vcov,0.1.0,0,0,https://github.com/Industrial/id_vcov,"Line coverage of Voltaic source from llvm-cov, with a gate: lcov remapped onto .vlt lines through Voltaic's source maps. Written in Voltaic on id_effect"
+2026-12-28T20:13:53.310229Z,forge-conservation,0.1.0,0,0,https://github.com/SuperInstance/forge-conservation,Conservation ratio tracking for tile transforms — SuperInstance spectral conservation theorems applied to tile pipelines
+2026-12-28T20:14:48.521995Z,gpgpack,0.1.0,0,0,https://github.com/collindutrow/gpgpack,"GPG-encrypted Git remotes with incremental pushes, pack splitting, and resumable transfers"
+2026-12-28T20:15:21.331977Z,stratadb-keys,0.1.0,0,0,https://github.com/bradwestness/stratadb,Order-preserving hierarchical binary key tuple codec and skip-scan planner for StrataDB
+2026-12-28T20:15:23.279407Z,stratadb-substrate,0.1.0,0,0,https://github.com/bradwestness/stratadb,"Storage, log, transport, and clock substrate traits and conformance testkit for StrataDB"
+2026-12-28T20:15:26.261944Z,stratadb-proto,0.1.0,0,0,https://github.com/bradwestness/stratadb,Pure-Rust protobuf and gRPC wire contracts for StrataDB
+2026-12-28T20:15:32.245009Z,stratadb-node,0.1.0,0,0,https://github.com/bradwestness/stratadb,"Cloud-agnostic deterministic storage, replication, indexing, and change-feed engine for StrataDB"
+2026-12-28T20:15:41.679288Z,stratadb-host,0.1.0,0,0,https://github.com/bradwestness/stratadb,"Host-local filesystem object store, formatted CRC32C journal, and gRPC transport adapters for StrataDB"
+2026-12-28T20:16:02.81609Z,laracrust-dte,0.1.0,0,0,https://github.com/Laracrust/DTE,Comply with SII within your Laravel Rust application.
+2026-12-28T20:16:18.793405Z,study-core,0.1.0,0,0,https://github.com/plotwick/study-core,"Shared types for chart study engines: bars, inputs, diagnostics, and study output"
+2026-12-28T20:17:48.624227Z,pn-script,0.1.0,0,0,https://github.com/plotwick/pn-script,"Independent lexer, parser, and evaluator for TradingView Pine Script v5 and v6 indicators"
+2026-12-28T20:17:54.0043Z,elmee,0.3.6,0,0,https://github.com/elmyx-labs/elmee,A small coding agent assembled from Elmee plugins
