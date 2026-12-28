@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T20:20:47.974674Z,ohmic-measure,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,Measurements and Fourier analysis over results
+2026-12-28T20:20:58.623149Z,stratadb-cloud,0.1.0,0,0,https://github.com/bradwestness/stratadb,"Multi-cloud object storage adapters (S3, Azure Blob, GCS, S3-compatible) for StrataDB"
+2026-12-28T20:23:26.57848Z,aws-sdk-kiroadmin,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for Kiro Admin
+2026-12-28T20:24:56.345263Z,lau-measure-theory,0.1.0,0,0,https://github.com/SuperInstance/lau-measure-theory,"Measure theory foundations: sigma-algebras, measures, Lebesgue integration, convergence theorems, product measures, Radon-Nikodym, and L^p spaces"
+2026-12-28T20:25:44.820763Z,ts-script,0.1.1,0,0,https://github.com/plotwick/ts-script,"Independent lexer, parser, and evaluator for thinkorswim thinkScript studies"
+2026-12-28T20:26:57.23273Z,ske-bridge,0.1.0,0,0,https://github.com/ske-io/bridge-rust,"SKE integrations for Rust applications, including Laravel for Rust."
+2026-12-28T20:27:22.933577Z,mzdd-core,0.4.4,0,0,https://github.com/aeharding/mzd-kit,Board-agnostic deterministic Layer-1 engine and binary IPC server shared by mzdd and mzd-vm
+2026-12-28T20:28:07.382756Z,thin-rust-zstd,0.1.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,"Bounded Zstandard decoding, deterministic compression and dictionary training for native Rust and WebAssembly"
+2026-12-28T20:29:11.507365Z,midi-codegen-core,0.2.0,0,0,https://github.com/noclue/midiserde,Shared JSON implementation emitter for midiserde derives and midiserde_codegen.
+2026-12-28T20:29:30.009621Z,midiserde_codegen,0.2.0,0,0,https://github.com/noclue/midiserde,Generate JSON implementations for Rust types from a build script or an offline code generator.
+2026-12-28T20:31:05.102724Z,ohmic-models,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,Built-in SPICE device models
+2026-12-28T20:31:33.977533Z,stratadb-server,0.1.0,0,0,https://github.com/bradwestness/stratadb,StrataDB server node binary and gRPC / Connect HTTP-JSON gateway
+2026-12-28T20:35:57.987685Z,step-back-topology,0.1.0,0,0,https://github.com/SuperInstance/step-back-topology,"Topological data analysis for the Step-Back Operator — fishing holes, Vietoris-Rips, Betti numbers"
+2026-12-28T20:36:20.939396Z,livery-cbor,0.1.0,0,0,https://github.com/liveryhq/livery,Deterministic RFC 8949 CBOR codec for the Livery ecosystem.
+2026-12-28T20:41:16.814255Z,ohmic-bsim,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,"BSIM transistor models, derived from the code of UC Berkeley"
+2026-12-28T20:41:49.80542Z,stratadb-client,0.1.0,0,0,https://github.com/bradwestness/stratadb,First-class Rust client SDK and embedded object-profile engine for StrataDB
+2026-12-28T20:45:13.032571Z,daedalus-optim,0.1.0,0,0,https://github.com/ryancinsight/daedalus,"Atlas nonlinear optimization, line searches, and convergence contracts"
+2026-12-28T20:46:59.713979Z,spectral-emotions,0.1.0,0,0,https://github.com/SuperInstance/spectral-emotions,Maps emotional states to spectral properties — the intersection of psychology and graph theory
+2026-12-28T20:51:29.886408Z,ohmic-engine,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,"Newton iteration, integration and circuit analyses"
+2026-12-28T20:52:06.585647Z,stratadb-cli,0.1.0,0,0,https://github.com/bradwestness/stratadb,"Operator and developer CLI for StrataDB substrate certification, local clusters, and document inspection"
+2026-12-28T20:52:54.481408Z,hasard-rtos,0.0.1,0,0,https://github.com/jorgeandrecastro/Hasard,"Native no_std RTOS for BL61x (WIP, hardware validation pending)."
+2026-12-28T20:57:16.227828Z,honkdb,0.1.0,0,0,https://github.com/Alexander-Tyagunov/honkdb-rust,The client for a HonkDB server
+2026-12-28T20:58:03.363809Z,tiny-neural,0.1.0,0,0,https://github.com/SuperInstance/tiny-neural,"Tiny neural network library in Rust — from-scratch tensors, layers, backprop, optimizers. No GPU, no frameworks, just math."
+2026-12-28T20:58:51.763646Z,rasp-crash,0.1.7,0,0,https://github.com/pulkitxm/rasp,"Knows which engine works on which file, so a crash names both and the next run leaves them out"
+2026-12-28T20:59:03.553061Z,rasp-cfamily,0.1.7,0,0,https://github.com/pulkitxm/rasp,"A clang-format compatible formatter for C, C++ and Objective-C in pure Rust, written for rasp"
+2026-12-28T20:59:11.42606Z,rasp-ci,0.1.7,0,0,https://github.com/pulkitxm/rasp,The GitHub Actions workflow linter and Dockerfile linter behind rasp lint
+2026-12-28T20:59:49.615593Z,rasp-oxc-css-parser,0.1.7,0,0,https://github.com/pulkitxm/rasp,"The oxc CSS, SCSS and Less parser behind rasp fmt, vendored from oxc-css-parser 0.0.29 for rasp"
+2026-12-28T21:01:41.89374Z,ohmic-tcad,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,"Physical simulation of semiconductor devices, described by cards in the format of CIDER"
+2026-12-28T21:03:05.71971Z,nanonities,0.1.0,0,0,https://github.com/nanonities/nanonities,"A tree of short LLM agent sessions: one subject per session, a return to continue from"
+2026-12-28T21:03:24.057242Z,n8s,0.1.0,0,0,https://github.com/nanonities/nanonities,A tree of short LLM agent sessions: installs the n8s command of nanonities
+2026-12-28T21:03:54.197196Z,rasp-dart,0.1.7,0,0,https://github.com/pulkitxm/rasp,"Dart formatter and syntax lints for rasp, identical to dart format"
+2026-12-28T21:03:56.818442Z,rasp-diff,0.1.7,0,0,https://github.com/pulkitxm/rasp,"Counts the added and removed lines between two texts, ported from similar 3.3 with a tighter search"
+2026-12-28T21:04:28.342347Z,greek-conversion,0.1.0,0,0,,"Convert Ancient, Byzantine, and Modern Greek between Greek script, Beta Code, and Latin script, with information-loss diagnostics."
+2026-12-28T21:04:55.426905Z,pivrust,0.1.0,0,0,https://github.com/Ixiandesign/pivrust,"Particle image velocimetry: multi-pass correlation, ensemble correlation, wavelet optical flow, validation and uncertainty"
+2026-12-28T21:06:14.574247Z,pivrust-cli,0.1.0,0,0,https://github.com/Ixiandesign/pivrust,"Particle image velocimetry on the command line: from images to vector fields, statistics and plots"
+2026-12-28T21:06:54.730146Z,vivid_audio_output,0.1.0,0,0,https://github.com/vivido-dev/vivid_sdk,Bounded audio output and device clocks for Vivid application hosts
+2026-12-28T21:06:55.290029Z,vivid_local_control,0.1.0,0,0,https://github.com/vivido-dev/vivid_sdk,Owner-authenticated local application control transports for vivid_sdk
+2026-12-28T21:06:55.895469Z,vivid_parley,0.12.0,0,0,https://github.com/vivido-dev/vivid_sdk,Parley 0.12 with Vivid's font fallback correction
+2026-12-28T21:06:56.445372Z,vivid_vello_backend,0.12.0-vivid.1,0,0,https://github.com/vivido-dev/vivid_sdk,Private pinned Vello GPU backend for checked Vivid rendering
+2026-12-28T21:06:56.886531Z,vivid_video,0.1.0,0,0,https://github.com/vivido-dev/vivid_sdk,Native elementary-video decoding for Vivid application hosts
+2026-12-28T21:07:59.608595Z,pivrust-app,0.1.0,0,0,https://github.com/Ixiandesign/pivrust,"Particle image velocimetry with a graphical interface: images in, vector fields out"
+2026-12-28T21:09:05.384769Z,rattop,0.1.0,0,0,https://github.com/ro011110ot/rattop,"Fast, clearly structured system monitor for the Linux terminal"
+2026-12-28T21:09:07.140743Z,lau-conservation-spectral,0.1.0,0,0,https://github.com/SuperInstance/lau-conservation-spectral,"Conservation spectral theory in Rust — Laplacian eigenvalue analysis, spectral fingerprints, and agent communication via eigenvalues"
+2026-12-28T21:10:19.683276Z,moqx,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - X
+2026-12-28T21:11:13.733345Z,email-validation-actix,1.1.4,0,0,https://github.com/email-validation-dev/email-validation-actix-web,Checks an email field of an Actix Web request with the email-validation.org API.
+2026-12-28T21:11:16.079125Z,email-validation-axum,1.0.1,0,0,https://github.com/email-validation-dev/email-validation-axum,Checks an email field of an axum request with the email-validation.org API.
+2026-12-28T21:11:18.336594Z,email-validation-validator,1.0.1,0,0,https://github.com/email-validation-dev/email-validation-rust-validator,A rule for the validator crate that checks an email address with the email-validation.org API.
+2026-12-28T21:11:56.077251Z,ohmic-veriloga,0.1.0,0,0,https://github.com/CyberdyneCorp/ohmic,Compiles Verilog-A compact models from source text
+2026-12-28T21:12:33.784778Z,rasp-infra,0.1.7,0,0,https://github.com/pulkitxm/rasp,"Terraform and Protocol Buffers formatting and linting for rasp, in pure Rust"

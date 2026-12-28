@@ -8,74 +8,63 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 20:19 UTC
+## Latest list — 2026-12-28 21:18 UTC
 
-New crates published between 2026-12-28 19:18 UTC and 2026-12-28 20:19 UTC.
+New crates published between 2026-12-28 20:19 UTC and 2026-12-28 21:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-28T20-19-04-427109Z.csv)
+[Full CSV](data/new-crates-2026-12-28T21-18-42-689644Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-28 19:27:15 | [clavem](https://crates.io/crates/clavem) | 0.5.0 | 0 | AI API gateway that forwards to upstream providers and records token usage. |
-| 2026-12-28 19:28:07 | [keymason-cli](https://crates.io/crates/keymason-cli) | 0.12.0 | 0 | The keymason command-line program: digests, encryption, signatures, provider re… |
-| 2026-12-28 19:28:11 | [clyops-each](https://crates.io/crates/clyops-each) | 0.15.0 | 0 | Run a clyops tool once per record of a CSV, TSV, JSON or JSONL file, mapping fi… |
-| 2026-12-28 19:28:24 | [clyops-config](https://crates.io/crates/clyops-config) | 0.15.0 | 0 | Read, check and edit clyops config files without the programs that read them. |
-| 2026-12-28 19:28:26 | [arig](https://crates.io/crates/arig) | 0.10.0 | 0 | Polyglot service orchestrator |
-| 2026-12-28 19:28:43 | [clyops-dispatch](https://crates.io/crates/clyops-dispatch) | 0.15.0 | 0 | Turn a directory of clyops tools into one command with nested subcommands, help… |
-| 2026-12-28 19:28:43 | [telar-platform-termination](https://crates.io/crates/telar-platform-termination) | 0.2.5 | 0 | Whether the system asks the process to end, for Telar's desktop and terminal pl… |
-| 2026-12-28 19:28:51 | [telar-lifecycle-core](https://crates.io/crates/telar-lifecycle-core) | 0.2.5 | 0 | What the system says about a running Telar application, as reactive state: whet… |
-| 2026-12-28 19:28:51 | [telar-platform-network](https://crates.io/crates/telar-platform-network) | 0.2.5 | 0 | Whether the system has a network, for Telar's desktop and terminal platforms. |
-| 2026-12-28 19:28:59 | [seamwright-core](https://crates.io/crates/seamwright-core) | 0.1.0 | 0 | Part of seamwright: the design as data, its geometry, checks, solver, and cut p… |
-| 2026-12-28 19:29:01 | [seamwright-lang](https://crates.io/crates/seamwright-lang) | 0.1.0 | 0 | Part of seamwright: the Starlark front end that turns a design file into a model |
-| 2026-12-28 19:29:03 | [seamwright](https://crates.io/crates/seamwright) | 0.1.0 | 0 | Parametric CAD for sewing, designed for agents |
-| 2026-12-28 19:29:37 | [lau-quantum-groups-agents](https://crates.io/crates/lau-quantum-groups-agents) | 0.1.0 | 0 | Quantum groups (Hopf algebras) for agents — algebraic structure of symmetry inc… |
-| 2026-12-28 19:29:58 | [elmee-plugin-command](https://crates.io/crates/elmee-plugin-command) | 0.3.6 | 0 | Skills as slash commands, and prompt template expansion, for Elmee |
-| 2026-12-28 19:34:31 | [asyncflow-core](https://crates.io/crates/asyncflow-core) | 0.1.0 | 0 | Runtime-independent async stream routing and mapping |
-| 2026-12-28 19:35:03 | [coxia](https://crates.io/crates/coxia) | 0.1.1 | 0 | Brings up development environments that span several repositories, configured i… |
-| 2026-12-28 19:35:27 | [nutriterm](https://crates.io/crates/nutriterm) | 1.0.0 | 0 | A terminal-based TUI calorie and nutrition tracker |
-| 2026-12-28 19:38:59 | [gargot-learn](https://crates.io/crates/gargot-learn) | 0.1.0 | 0 | Learns a person's handwriting for Gargot from their pen strokes and keeps it in… |
-| 2026-12-28 19:40:12 | [reddi-sh](https://crates.io/crates/reddi-sh) | 0.2.0 | 0 | A hibrid Rust shell |
-| 2026-12-28 19:40:41 | [lau-quantum-topology-agents](https://crates.io/crates/lau-quantum-topology-agents) | 0.1.0 | 0 | Quantum topology (TQFT) applied to agent systems — Frobenius algebras, cobordis… |
-| 2026-12-28 19:41:55 | [elmee-host](https://crates.io/crates/elmee-host) | 0.3.6 | 0 | Process host and turn driver shared by Elmee frontends |
-| 2026-12-28 19:43:12 | [elmee-frontend-acp](https://crates.io/crates/elmee-frontend-acp) | 0.3.6 | 0 | Agent Client Protocol frontend: one warm process serving many editor sessions |
-| 2026-12-28 19:43:58 | [miragewall-core](https://crates.io/crates/miragewall-core) | 0.1.0 | 0 | Core models, hybrid post-quantum crypto (FIPS 203 ML-KEM-768 & FIPS 204 ML-DSA-… |
-| 2026-12-28 19:44:31 | [miragewall-sensor](https://crates.io/crates/miragewall-sensor) | 0.1.0 | 0 | User-mode endpoint sensors for MirageWall: process/socket sentinel, Canary Vaul… |
-| 2026-12-28 19:44:48 | [enterprise-service-management-domain](https://crates.io/crates/enterprise-service-management-domain) | 0.1.0 | 0 | Pure rules for enterprise service management: forms, routing, workflows, SLA ca… |
-| 2026-12-28 19:44:50 | [enterprise-service-management](https://crates.io/crates/enterprise-service-management) | 0.1.0 | 0 | Enterprise service management: service catalogue, cases, workflow orchestration… |
-| 2026-12-28 19:44:53 | [miragewall-mcp](https://crates.io/crates/miragewall-mcp) | 0.1.0 | 0 | Inline stdio JSON-RPC 2.0 MCP security firewall with SHA-256 tool schema pinnin… |
-| 2026-12-28 19:45:12 | [miragewall-sandbox](https://crates.io/crates/miragewall-sandbox) | 0.1.0 | 0 | Speculative Shadow-Run workspace sandbox for MirageWall with stripped host secr… |
-| 2026-12-28 19:46:46 | [miragewall](https://crates.io/crates/miragewall) | 0.1.0 | 0 | 100% user-mode AI-Adversary & Post-Quantum Companion Shield (CLI, native WebVie… |
-| 2026-12-28 19:51:46 | [lau-modular-agents](https://crates.io/crates/lau-modular-agents) | 0.1.0 | 0 | Modular lattice theory for agents — algebraic structure of capability hierarchi… |
-| 2026-12-28 19:53:58 | [elmee-frontend-headless](https://crates.io/crates/elmee-frontend-headless) | 0.3.6 | 0 | Headless JSONL frontend plugin for Elmee, and the child half of subagent proces… |
-| 2026-12-28 20:00:02 | [ohmic-base](https://crates.io/crates/ohmic-base) | 0.1.0 | 0 | Identifiers, diagnostics, numbers and errors shared by every Ohmic crate |
-| 2026-12-28 20:00:07 | [ohmic-linalg](https://crates.io/crates/ohmic-linalg) | 0.1.0 | 0 | Sparse LU factorisation for circuit matrices |
-| 2026-12-28 20:00:11 | [ohmic-device](https://crates.io/crates/ohmic-device) | 0.1.0 | 0 | The contract between devices, the circuit compiler and the engine |
-| 2026-12-28 20:00:16 | [ohmic-gpu](https://crates.io/crates/ohmic-gpu) | 0.1.0 | 0 | Batched circuit evaluation through WebGPU |
-| 2026-12-28 20:00:21 | [ohmic-results](https://crates.io/crates/ohmic-results) | 0.1.0 | 0 | Result tables, streaming sinks, raw files and decimation |
-| 2026-12-28 20:02:49 | [si-topological-protect](https://crates.io/crates/si-topological-protect) | 0.1.0 | 0 | Topological protection of agent consensus — homology classes determine which ag… |
-| 2026-12-28 20:04:16 | [roundtwo](https://crates.io/crates/roundtwo) | 0.1.0 | 0 | Review images, videos, sounds and text from any project on one local dashboard |
-| 2026-12-28 20:05:13 | [lipan-bridge](https://crates.io/crates/lipan-bridge) | 0.62.0 | 0 | Live Python and Node.js extensions for tui-lipan apps, plus a runner for standa… |
-| 2026-12-28 20:05:51 | [elmee-frontend-tui](https://crates.io/crates/elmee-frontend-tui) | 0.3.6 | 0 | Interactive terminal frontend plugin for Elmee |
-| 2026-12-28 20:06:48 | [id_vbdd](https://crates.io/crates/id_vbdd) | 0.1.0 | 0 | Behaviour-driven tests as typed Voltaic values: interaction models, Feature/Rul… |
-| 2026-12-28 20:07:09 | [tapid-provenance](https://crates.io/crates/tapid-provenance) | 0.0.0 | 0 | Offline Sigstore verification of npm package provenance for Tapid |
-| 2026-12-28 20:09:00 | [mega-rs](https://crates.io/crates/mega-rs) | 0.1.0 | 0 | Async Rust for MEGA cloud storage: sign in, browse, download, upload and share… |
-| 2026-12-28 20:09:11 | [figaro-lang](https://crates.io/crates/figaro-lang) | 0.4.35 | 0 | Figaro's languages: which one it speaks to the person (English, Russian, Spanis… |
-| 2026-12-28 20:09:15 | [figaro-macperm](https://crates.io/crates/figaro-macperm) | 0.4.35 | 0 | Figaro's macOS permissions: whether they are granted, and the system prompts. |
-| 2026-12-28 20:09:44 | [figaro-dictation](https://crates.io/crates/figaro-dictation) | 0.4.35 | 0 | Figaro's dictation on macOS: a key, recording, recognition on this Mac and text… |
-| 2026-12-28 20:10:35 | [ohmic-syntax](https://crates.io/crates/ohmic-syntax) | 0.1.0 | 0 | SPICE lexer, spanned syntax tree and expressions |
-| 2026-12-28 20:10:49 | [umber-backend](https://crates.io/crates/umber-backend) | 0.1.0 | 0 | A Supabase-compatible backend as a Rust library, backed by PostgreSQL |
-| 2026-12-28 20:11:45 | [id_vcov](https://crates.io/crates/id_vcov) | 0.1.0 | 0 | Line coverage of Voltaic source from llvm-cov, with a gate: lcov remapped onto… |
-| 2026-12-28 20:13:53 | [forge-conservation](https://crates.io/crates/forge-conservation) | 0.1.0 | 0 | Conservation ratio tracking for tile transforms — SuperInstance spectral conser… |
-| 2026-12-28 20:14:48 | [gpgpack](https://crates.io/crates/gpgpack) | 0.1.0 | 0 | GPG-encrypted Git remotes with incremental pushes, pack splitting, and resumabl… |
-| 2026-12-28 20:15:21 | [stratadb-keys](https://crates.io/crates/stratadb-keys) | 0.1.0 | 0 | Order-preserving hierarchical binary key tuple codec and skip-scan planner for… |
-| 2026-12-28 20:15:23 | [stratadb-substrate](https://crates.io/crates/stratadb-substrate) | 0.1.0 | 0 | Storage, log, transport, and clock substrate traits and conformance testkit for… |
-| 2026-12-28 20:15:26 | [stratadb-proto](https://crates.io/crates/stratadb-proto) | 0.1.0 | 0 | Pure-Rust protobuf and gRPC wire contracts for StrataDB |
-| 2026-12-28 20:15:32 | [stratadb-node](https://crates.io/crates/stratadb-node) | 0.1.0 | 0 | Cloud-agnostic deterministic storage, replication, indexing, and change-feed en… |
-| 2026-12-28 20:15:41 | [stratadb-host](https://crates.io/crates/stratadb-host) | 0.1.0 | 0 | Host-local filesystem object store, formatted CRC32C journal, and gRPC transpor… |
-| 2026-12-28 20:16:02 | [laracrust-dte](https://crates.io/crates/laracrust-dte) | 0.1.0 | 0 | Comply with SII within your Laravel Rust application. |
-| 2026-12-28 20:16:18 | [study-core](https://crates.io/crates/study-core) | 0.1.0 | 0 | Shared types for chart study engines: bars, inputs, diagnostics, and study outp… |
-| 2026-12-28 20:17:48 | [pn-script](https://crates.io/crates/pn-script) | 0.1.0 | 0 | Independent lexer, parser, and evaluator for TradingView Pine Script v5 and v6… |
-| 2026-12-28 20:17:54 | [elmee](https://crates.io/crates/elmee) | 0.3.6 | 0 | A small coding agent assembled from Elmee plugins |
+| 2026-12-28 20:20:47 | [ohmic-measure](https://crates.io/crates/ohmic-measure) | 0.1.0 | 0 | Measurements and Fourier analysis over results |
+| 2026-12-28 20:20:58 | [stratadb-cloud](https://crates.io/crates/stratadb-cloud) | 0.1.0 | 0 | Multi-cloud object storage adapters (S3, Azure Blob, GCS, S3-compatible) for St… |
+| 2026-12-28 20:23:26 | [aws-sdk-kiroadmin](https://crates.io/crates/aws-sdk-kiroadmin) | 1.0.0 | 0 | AWS SDK for Kiro Admin |
+| 2026-12-28 20:24:56 | [lau-measure-theory](https://crates.io/crates/lau-measure-theory) | 0.1.0 | 0 | Measure theory foundations: sigma-algebras, measures, Lebesgue integration, con… |
+| 2026-12-28 20:25:44 | [ts-script](https://crates.io/crates/ts-script) | 0.1.1 | 0 | Independent lexer, parser, and evaluator for thinkorswim thinkScript studies |
+| 2026-12-28 20:26:57 | [ske-bridge](https://crates.io/crates/ske-bridge) | 0.1.0 | 0 | SKE integrations for Rust applications, including Laravel for Rust. |
+| 2026-12-28 20:27:22 | [mzdd-core](https://crates.io/crates/mzdd-core) | 0.4.4 | 0 | Board-agnostic deterministic Layer-1 engine and binary IPC server shared by mzd… |
+| 2026-12-28 20:28:07 | [thin-rust-zstd](https://crates.io/crates/thin-rust-zstd) | 0.1.0 | 0 | Bounded Zstandard decoding, deterministic compression and dictionary training f… |
+| 2026-12-28 20:29:11 | [midi-codegen-core](https://crates.io/crates/midi-codegen-core) | 0.2.0 | 0 | Shared JSON implementation emitter for midiserde derives and midiserde_codegen. |
+| 2026-12-28 20:29:30 | [midiserde_codegen](https://crates.io/crates/midiserde_codegen) | 0.2.0 | 0 | Generate JSON implementations for Rust types from a build script or an offline… |
+| 2026-12-28 20:31:05 | [ohmic-models](https://crates.io/crates/ohmic-models) | 0.1.0 | 0 | Built-in SPICE device models |
+| 2026-12-28 20:31:33 | [stratadb-server](https://crates.io/crates/stratadb-server) | 0.1.0 | 0 | StrataDB server node binary and gRPC / Connect HTTP-JSON gateway |
+| 2026-12-28 20:35:57 | [step-back-topology](https://crates.io/crates/step-back-topology) | 0.1.0 | 0 | Topological data analysis for the Step-Back Operator — fishing holes, Vietoris-… |
+| 2026-12-28 20:36:20 | [livery-cbor](https://crates.io/crates/livery-cbor) | 0.1.0 | 0 | Deterministic RFC 8949 CBOR codec for the Livery ecosystem. |
+| 2026-12-28 20:41:16 | [ohmic-bsim](https://crates.io/crates/ohmic-bsim) | 0.1.0 | 0 | BSIM transistor models, derived from the code of UC Berkeley |
+| 2026-12-28 20:41:49 | [stratadb-client](https://crates.io/crates/stratadb-client) | 0.1.0 | 0 | First-class Rust client SDK and embedded object-profile engine for StrataDB |
+| 2026-12-28 20:45:13 | [daedalus-optim](https://crates.io/crates/daedalus-optim) | 0.1.0 | 0 | Atlas nonlinear optimization, line searches, and convergence contracts |
+| 2026-12-28 20:46:59 | [spectral-emotions](https://crates.io/crates/spectral-emotions) | 0.1.0 | 0 | Maps emotional states to spectral properties — the intersection of psychology a… |
+| 2026-12-28 20:51:29 | [ohmic-engine](https://crates.io/crates/ohmic-engine) | 0.1.0 | 0 | Newton iteration, integration and circuit analyses |
+| 2026-12-28 20:52:06 | [stratadb-cli](https://crates.io/crates/stratadb-cli) | 0.1.0 | 0 | Operator and developer CLI for StrataDB substrate certification, local clusters… |
+| 2026-12-28 20:52:54 | [hasard-rtos](https://crates.io/crates/hasard-rtos) | 0.0.1 | 0 | Native no_std RTOS for BL61x (WIP, hardware validation pending). |
+| 2026-12-28 20:57:16 | [honkdb](https://crates.io/crates/honkdb) | 0.1.0 | 0 | The client for a HonkDB server |
+| 2026-12-28 20:58:03 | [tiny-neural](https://crates.io/crates/tiny-neural) | 0.1.0 | 0 | Tiny neural network library in Rust — from-scratch tensors, layers, backprop, o… |
+| 2026-12-28 20:58:51 | [rasp-crash](https://crates.io/crates/rasp-crash) | 0.1.7 | 0 | Knows which engine works on which file, so a crash names both and the next run… |
+| 2026-12-28 20:59:03 | [rasp-cfamily](https://crates.io/crates/rasp-cfamily) | 0.1.7 | 0 | A clang-format compatible formatter for C, C++ and Objective-C in pure Rust, wr… |
+| 2026-12-28 20:59:11 | [rasp-ci](https://crates.io/crates/rasp-ci) | 0.1.7 | 0 | The GitHub Actions workflow linter and Dockerfile linter behind rasp lint |
+| 2026-12-28 20:59:49 | [rasp-oxc-css-parser](https://crates.io/crates/rasp-oxc-css-parser) | 0.1.7 | 0 | The oxc CSS, SCSS and Less parser behind rasp fmt, vendored from oxc-css-parser… |
+| 2026-12-28 21:01:41 | [ohmic-tcad](https://crates.io/crates/ohmic-tcad) | 0.1.0 | 0 | Physical simulation of semiconductor devices, described by cards in the format… |
+| 2026-12-28 21:03:05 | [nanonities](https://crates.io/crates/nanonities) | 0.1.0 | 0 | A tree of short LLM agent sessions: one subject per session, a return to contin… |
+| 2026-12-28 21:03:24 | [n8s](https://crates.io/crates/n8s) | 0.1.0 | 0 | A tree of short LLM agent sessions: installs the n8s command of nanonities |
+| 2026-12-28 21:03:54 | [rasp-dart](https://crates.io/crates/rasp-dart) | 0.1.7 | 0 | Dart formatter and syntax lints for rasp, identical to dart format |
+| 2026-12-28 21:03:56 | [rasp-diff](https://crates.io/crates/rasp-diff) | 0.1.7 | 0 | Counts the added and removed lines between two texts, ported from similar 3.3 w… |
+| 2026-12-28 21:04:28 | [greek-conversion](https://crates.io/crates/greek-conversion) | 0.1.0 | 0 | Convert Ancient, Byzantine, and Modern Greek between Greek script, Beta Code, a… |
+| 2026-12-28 21:04:55 | [pivrust](https://crates.io/crates/pivrust) | 0.1.0 | 0 | Particle image velocimetry: multi-pass correlation, ensemble correlation, wavel… |
+| 2026-12-28 21:06:14 | [pivrust-cli](https://crates.io/crates/pivrust-cli) | 0.1.0 | 0 | Particle image velocimetry on the command line: from images to vector fields, s… |
+| 2026-12-28 21:06:54 | [vivid_audio_output](https://crates.io/crates/vivid_audio_output) | 0.1.0 | 0 | Bounded audio output and device clocks for Vivid application hosts |
+| 2026-12-28 21:06:55 | [vivid_local_control](https://crates.io/crates/vivid_local_control) | 0.1.0 | 0 | Owner-authenticated local application control transports for vivid_sdk |
+| 2026-12-28 21:06:55 | [vivid_parley](https://crates.io/crates/vivid_parley) | 0.12.0 | 0 | Parley 0.12 with Vivid's font fallback correction |
+| 2026-12-28 21:06:56 | [vivid_vello_backend](https://crates.io/crates/vivid_vello_backend) | 0.12.0-vivid.1 | 0 | Private pinned Vello GPU backend for checked Vivid rendering |
+| 2026-12-28 21:06:56 | [vivid_video](https://crates.io/crates/vivid_video) | 0.1.0 | 0 | Native elementary-video decoding for Vivid application hosts |
+| 2026-12-28 21:07:59 | [pivrust-app](https://crates.io/crates/pivrust-app) | 0.1.0 | 0 | Particle image velocimetry with a graphical interface: images in, vector fields… |
+| 2026-12-28 21:09:05 | [rattop](https://crates.io/crates/rattop) | 0.1.0 | 0 | Fast, clearly structured system monitor for the Linux terminal |
+| 2026-12-28 21:09:07 | [lau-conservation-spectral](https://crates.io/crates/lau-conservation-spectral) | 0.1.0 | 0 | Conservation spectral theory in Rust — Laplacian eigenvalue analysis, spectral… |
+| 2026-12-28 21:10:19 | [moqx](https://crates.io/crates/moqx) | 0.0.0 | 0 | Media over QUIC - X |
+| 2026-12-28 21:11:13 | [email-validation-actix](https://crates.io/crates/email-validation-actix) | 1.1.4 | 0 | Checks an email field of an Actix Web request with the email-validation.org API. |
+| 2026-12-28 21:11:16 | [email-validation-axum](https://crates.io/crates/email-validation-axum) | 1.0.1 | 0 | Checks an email field of an axum request with the email-validation.org API. |
+| 2026-12-28 21:11:18 | [email-validation-validator](https://crates.io/crates/email-validation-validator) | 1.0.1 | 0 | A rule for the validator crate that checks an email address with the email-vali… |
+| 2026-12-28 21:11:56 | [ohmic-veriloga](https://crates.io/crates/ohmic-veriloga) | 0.1.0 | 0 | Compiles Verilog-A compact models from source text |
+| 2026-12-28 21:12:33 | [rasp-infra](https://crates.io/crates/rasp-infra) | 0.1.7 | 0 | Terraform and Protocol Buffers formatting and linting for rasp, in pure Rust |
 
 ## Data source
 
