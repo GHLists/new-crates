@@ -1,0 +1,86 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-27T23:20:11.174735Z,mindpalace-render-2d,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,"Four-mode instanced 2D quads, atlases, MSDF text and taffy UI"
+2026-12-27T23:20:25.452056Z,mindpalace-render-3d,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,GLES3-safe depth-buffered 3D pipeline (vertex/index/uniform buffers only)
+2026-12-27T23:21:11.932115Z,alien-light,0.0.1,0,0,https://github.com/alien-light/alien-light,Alien is beautiful
+2026-12-27T23:22:09.062038Z,tk-axdriver-block,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Common traits and types for block storage drivers
+2026-12-27T23:22:26.733537Z,espeak-ng-oxide-data-dict-cy,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for cy_dict
+2026-12-27T23:22:45.50031Z,optflowrs-capi,0.1.0,0,0,https://github.com/sharriffajar/optflowrs,C ABI layer (liboptflowrs.so.0) for optflowrs
+2026-12-27T23:23:19.845347Z,safetodelete,0.1.0-alpha.1,0,0,https://github.com/bemux/safetodelete,"Read-only, fail-closed 3-valued Git pre-deletion safety check (CLI: std / safetodelete)"
+2026-12-27T23:23:34.393Z,arig-core,0.1.0,0,0,https://github.com/cienvita/arig,"The supervisor, config and client behind arig"
+2026-12-27T23:23:57.467558Z,arig-test,0.1.0,0,0,https://github.com/cienvita/arig,Run an arig stack for the length of a test
+2026-12-27T23:26:16.801667Z,hyperlane-plugin-slowloris-guard,24.102.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path enterprise Slowloris, Slow-POST, and connection-exhaustion defense middleware for Hyperlane featuring a 64-shard lock-free per-IP concurrent-request and strike tracker with m…"
+2026-12-27T23:27:10.399308Z,dad-venue-stake-pool,0.1.0,0,0,https://github.com/solana-dad/router,"The SPL stake pool module: SOL for a stake pool's token, and back out of the pool's reserve, at the pool's own rate, on the program's deploy and on Sanctum's two."
+2026-12-27T23:27:18.16947Z,nbmini,0.1.0,0,0,https://github.com/AnswerDotAI/nbmini,"Minimal Jupyter notebook (nbformat) I/O, output rendering, and directive utilities in pure Rust"
+2026-12-27T23:30:06.313767Z,mpc-certified,0.1.0,0,0,https://github.com/SuperInstance/mpc-certified,Model predictive control for linear systems with KKT certificate on every solve
+2026-12-27T23:30:07.105123Z,beacon-firewall,0.19.2,0,0,https://github.com/thefrostdev/beacon,"Offline, deterministic prompt-injection and tool-call firewall for AI agents and MCP servers"
+2026-12-27T23:30:16.994912Z,hyperlane-plugin-sticky-session,24.102.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation HMAC-SHA256-signed consistent-hash sticky upstream affinity cookie middleware plugin for Hyperlane with precomputed HMAC inner/outer midstates, O(1) dual-key rotation, constant-time S…"
+2026-12-27T23:32:13.31244Z,tk-axdriver-net,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Common traits and types for network device drivers
+2026-12-27T23:32:27.028116Z,espeak-ng-oxide-data-dict-da,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for da_dict
+2026-12-27T23:33:18.852581Z,wavegraph-dj-core,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,Deck transport and cue gestures for WaveGraph DJ and DJFM
+2026-12-27T23:33:44.354127Z,mezzdecrs-core,0.1.0,0,0,https://github.com/sharriffajar/mezzdecrs,Pure-Rust core engine for mezzdecrs
+2026-12-27T23:35:48.429217Z,mindpalace-runtime,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,"Deterministic game app, component registry and canonical snapshots"
+2026-12-27T23:37:08.406919Z,pdfc-raster,0.1.0,0,0,https://github.com/megabyte0x/pdf-common,"2D anti-aliased rasterizer for the PDF imaging model (paths, strokes, clips, shadings, images, blend modes, groups), written from scratch (replaces tiny-skia)"
+2026-12-27T23:37:14.187523Z,pdfc-sanitize,0.1.0,0,0,https://github.com/megabyte0x/pdf-common,"HTML/SVG/MathML sanitizer with a WHATWG tokenizer and tree builder, written from scratch (replaces DOMPurify)"
+2026-12-27T23:37:51.097579Z,dad-venue-sanctum-infinity,0.1.0,0,0,https://github.com/solana-dad/router,"The Sanctum Infinity module: INF and each staked SOL the pool holds, against wrapped SOL, at what each is worth less the pool's fee."
+2026-12-27T23:41:10.64307Z,bayesopt-core,0.1.1,0,0,https://github.com/SuperInstance/bayesopt-core,"Bayesian optimization core: GP surrogate, acquisition functions, hard-constraint candidate filtering, deterministic experiment ledger"
+2026-12-27T23:41:33.74981Z,blue-lang-dl,0.0.310,0,0,https://github.com/pleme-io/blue,"The one way blue loads a native library: libc's dlopen and dlsym, the lowest ABI, with no binding crate, no build-time C and a typed error when a library or a symbol is absent."
+2026-12-27T23:41:42.398212Z,mindpalace-android,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,"GameActivity host: lifecycle pump, surface recreation, UI-thread dispatch"
+2026-12-27T23:42:12.517954Z,tk-axdriver-pci,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Structures and functions for PCI bus operations
+2026-12-27T23:42:26.73847Z,espeak-ng-oxide-data-dict-de,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for de_dict
+2026-12-27T23:43:55.681407Z,peptide-mass,1.0.0,0,0,https://github.com/peptideassistant/peptide-mass,"Formula, average mass, monoisotopic mass and m/z of a peptide from its one-letter sequence"
+2026-12-27T23:44:48.686808Z,mezzdecrs,0.1.0,0,0,https://github.com/sharriffajar/mezzdecrs,Pure-Rust Mezzanine Video Decoders (ProRes / DNxHD / FFV1)
+2026-12-27T23:45:25.859742Z,pcre2-oxide-jit,0.1.6,0,0,https://github.com/BrineStorm/pcre2-oxide,"A Cranelift JIT compiler for pcre2-oxide, the pure Rust port of PCRE2"
+2026-12-27T23:45:35.51959Z,ndekoui,0.2.0,0,0,https://github.com/NdekoCode/ndekoui-rs,Copies ndekoui items into a Leptos or Dioxus project.
+2026-12-27T23:48:31.173696Z,dad-venue-sanctum-multi,0.1.0,0,0,https://github.com/solana-dad/router,"Sanctum's deploy of the SPL stake pool program for the stake pools of several validators, over the stake pool module."
+2026-12-27T23:52:10.858766Z,tk-axdriver-display,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Display driver interfaces for TheKernel
+2026-12-27T23:52:27.482275Z,espeak-ng-oxide-data-dict-el,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for el_dict
+2026-12-27T23:52:43.660012Z,fiscalbr-nfse-via,0.1.0,0,0,https://github.com/gladson/fiscal-rs,"EXPERIMENTAL: NFS-e Via (pedágio, leiaute 1.01) — XML, eventos, cálculo e cliente REST. Não validado no Ambiente Nacional"
+2026-12-27T23:53:16.875448Z,kernspeicher-core,0.1.1,0,0,https://github.com/3Rr0RHACK3R/kernspeicher,"Core engine for Kernspeicher, a cross-platform process-memory inspection library."
+2026-12-27T23:53:48.781008Z,kernsp,0.1.2,0,0,https://github.com/3Rr0RHACK3R/kernspeicher,"Kernspeicher: cross-platform process-memory inspection, typed memory access, and scanning."
+2026-12-27T23:55:51.417828Z,mezzdecrs-capi,0.1.0,0,0,https://github.com/sharriffajar/mezzdecrs,C ABI layer (libmezzdec.so.0) for mezzdecrs
+2026-12-27T23:56:48.672753Z,rssocket,0.1.0,0,0,https://github.com/loadingalias/rsasync,"Kernel calls on a socket that the caller owns, for any runtime: datagram I/O with segmentation offload, ECN, packet information, and truncation, socket options, AF_XDP, and kernel TLS."
+2026-12-27T23:57:04.395869Z,dad-venue-sanctum-single,0.1.0,0,0,https://github.com/solana-dad/router,"Sanctum's deploy of the SPL stake pool program for the stake pools of one validator each, over the stake pool module."
+2026-12-27T23:58:44.550346Z,mindpalace-desktop,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,Desktop preview window for MindPalace scenes
+2026-12-27T23:59:19.837041Z,e-currency,0.1.0,0,0,,"E-values as decision currency: anytime-valid bidding for scarce slots, peek-proof by construction"
+2026-12-27T23:59:56.340977Z,mindpalace-mobile-kit,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,Opt-in zero-allocation mobile game helpers (0 KB when unused)
+2026-12-28T00:00:15.97422Z,charon-io,0.1.0,0,0,https://github.com/h3xc4t/charon,"A completion-based (proactor) syscall router: operations as a flat enum, buffer ownership in the type system, io_uring, epoll, kqueue, IOCP and a blocking pool behind one contract"
+2026-12-28T00:01:29.139796Z,placebors-core,0.1.0,0,0,https://github.com/sharriffajar/placebors,Pure-Rust core engine for placebors
+2026-12-28T00:02:09.26699Z,tk-axdriver-input,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Common traits and types for input device drivers
+2026-12-28T00:02:26.512334Z,espeak-ng-oxide-data-dict-en,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for en_dict
+2026-12-28T00:03:16.593282Z,toshi-model-wires,0.1.0,0,0,https://github.com/toshicloud/providers,"Pure-Rust, #![forbid(unsafe_code)], sans-I/O encoders, stream decoders and failure classifiers for the OpenAI Chat, OpenAI Responses, Anthropic Messages, Google Gemini and Ollama wire protocols"
+2026-12-28T00:06:04.227537Z,gatel-password,0.3.1,0,0,https://github.com/salvo-rs/gatel,Bounded password hash policies shared by Gatel authentication and CLI
+2026-12-28T00:06:18.984355Z,gatel-plugin-api,0.3.1,0,0,,Pure metadata contracts for source-linked Gatel plugins
+2026-12-28T00:06:36.117114Z,gatel-compile,0.3.1,0,0,https://github.com/salvo-rs/gatel,Gatel configuration compiler from snapshots to immutable plans
+2026-12-28T00:06:56.680823Z,gatel-plugin-runtime,0.3.1,0,0,,"Gatel plugin handler and resource contracts, independent of the compiler"
+2026-12-28T00:07:16.04249Z,gatel-cgi-http,0.3.1,0,0,,Shared HTTP lifecycle adapter for optional CGI transports
+2026-12-28T00:07:26.368227Z,pipefit,0.2.15,0,0,https://github.com/xiaoyuzhou21/pipefit,Is your CLI agent-friendly? Find out in 10 seconds. Probe any CLI for agent-friendliness and validate/pack agent skills deterministically.
+2026-12-28T00:07:49.488752Z,dad-venue-token-swap,0.1.0,0,0,https://github.com/solana-dad/router,"SPL Token Swap: constant-product pools of two vaults, and the base of the deploys built from its source."
+2026-12-28T00:08:02.617678Z,svgvet,0.1.2,0,0,https://github.com/xiaoyuzhou21/svgvet,"AI 生成的 SVG 入库前体检：安全+质量双轴只报不改，JSON+退出码+MCP 供 agent/CI 门禁，界面中英双语 | Vet AI-generated SVG before it enters your repo: security + quality, report-only, bilingual zh/en CLI."
+2026-12-28T00:08:05.469567Z,mojivet,0.1.2,0,0,https://github.com/xiaoyuzhou21/mojivet,"中文 CSV 先过一遍再交给 Excel：GBK 乱码修复、长数字防损坏、公式注入审计，Rust CLI+MCP，JSON+退出码，界面中英双语 | Vet Chinese CSV before Excel: mojibake fix, long-number protection, formula-injection audit. Rust CLI + MCP, bilingual zh/en…"
+2026-12-28T00:08:08.301546Z,sendvet,0.1.16,0,0,https://github.com/xiaoyuzhou21/sendvet,Before you send that Office file: check what is still hiding inside. Read-only leak check for docx/xlsx/pptx with JSON + exit codes for AI agents.
+2026-12-28T00:08:10.514346Z,enclofit,0.1.9,0,0,https://github.com/xiaoyuzhou21/enclofit,"Parametric electronics enclosure generator (base + lid, single-manifold STL, JSON acceptance report). Zero dependencies."
+2026-12-28T00:08:12.146303Z,toshi-mcp-client,0.1.0,0,0,https://github.com/toshicloud/mcp,"Hardened synchronous Model Context Protocol client: Streamable HTTP, OAuth 2.1, catalog pinning and elicitation, with no async runtime"
+2026-12-28T00:10:15.669817Z,gatel-decode,0.3.1,0,0,,Optional bounded request decompression for Gatel
+2026-12-28T00:10:15.907975Z,hyperlane-plugin-cbor-codec,24.117.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-dependency RFC 8949 CBOR HTTP content-negotiation, streaming structural validator, depth/item/duplicate-key DoS guard, and lossless CBOR-to-JSON / JSON-to-CBOR transcoding middleware plugin for…"
+2026-12-28T00:10:25.584647Z,constraint-governor,0.1.0,0,0,,"Constraint-aware always-on governor: budget/law/floor allocation, snap-timed reallocation, counted refusals, certificates"
+2026-12-28T00:10:34.568098Z,dmgr,0.1.1,0,0,https://github.com/worriedarrow/dmgr,"Create, inspect and extract Apple disk images (DMG/UDIF with HFS+) on any platform"
+2026-12-28T00:10:36.381906Z,dmgr-cli,0.1.1,0,0,https://github.com/worriedarrow/dmgr,"Command-line tool to create, inspect and extract macOS disk images (.dmg) on any platform"
+2026-12-28T00:11:55.66744Z,placebors,0.1.0,0,0,https://github.com/sharriffajar/placebors,Pure-Rust HDR Tone-Mapping & Shader Pipeline (libplacebo)
+2026-12-28T00:12:09.941913Z,tk-axdriver-vsock,0.2.0,0,0,https://github.com/chenty2333/TheKernel,Common traits and types for vsock drivers
+2026-12-28T00:12:26.128334Z,espeak-ng-oxide-data-dict-eo,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for eo_dict
+2026-12-28T00:12:57.335404Z,act-expr,0.4.0,0,0,https://github.com/RustNetInfra/act,Pure expression engine for GitHub Actions ${{ }} expressions.
+2026-12-28T00:13:09.339714Z,erythro-protocol,0.5.2,0,0,https://github.com/stalkerg/erythro,Shared JSON-RPC protocol types and backend traits for erythro
+2026-12-28T00:13:11.369659Z,erythro-cargo,0.5.2,0,0,https://github.com/stalkerg/erythro,"Cargo L2/L3/L4 execution, artifact lane isolation, and affected-crate pruning for erythro"
+2026-12-28T00:13:12.100318Z,erythro-daemon,0.5.2,0,0,https://github.com/stalkerg/erythro,"Persistent per-user workspace coordinator, file watcher, and speculative check scheduler for erythro"
+2026-12-28T00:13:12.607158Z,erythro-docs,0.5.2,0,0,https://github.com/stalkerg/erythro,"Incremental workspace, Cargo.lock dependency, stdlib, and self-capability documentation engine for erythro"
+2026-12-28T00:13:13.03884Z,erythro-lsp,0.5.2,0,0,https://github.com/stalkerg/erythro,"Private rust-analyzer worker management, navigation, enrichment, and effect footprint for erythro"
+2026-12-28T00:13:14.134932Z,act-core,0.4.0,0,0,https://github.com/RustNetInfra/act,"Shared vocabulary: errors, configuration model, structured log events, masking, and tool discovery."
+2026-12-28T00:13:28.879953Z,act-protocol,0.4.0,0,0,https://github.com/RustNetInfra/act,Versioned control-plane protocol types for scheduler and worker nodes.
+2026-12-28T00:13:59.258239Z,mindpalace-script,0.16.0,0,0,https://github.com/AhmedAlDiab/MindPalace-The-Open-Game-Engine,Opt-in sandboxed Luau --!strict scripting layer (0 KB when disabled)
+2026-12-28T00:14:41.34014Z,reforge-anacron-plan,0.1.0,0,0,,Preview Debian anacron job announcements and remaining sleep requests from an ordered list and supplied clock readings.
+2026-12-28T00:15:04.026424Z,rs-filepath2mime,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-filepath2mime,Converts the file path strings to mime types.
+2026-12-28T00:17:17.923128Z,act-container,0.4.0,0,0,https://github.com/RustNetInfra/act,"ContainerRuntime port, bollard Docker adapter, and host execution environment."
+2026-12-28T00:17:28.951038Z,unpackvet,0.1.2,0,0,https://github.com/xiaoyuzhou21/unpackvet,"Archive preflight checker: inspect ZIP/TAR before extraction, read-only"
+2026-12-28T00:18:18.029399Z,act-actions,0.4.0,0,0,https://github.com/RustNetInfra/act,"Local and remote action resolution, gix fetching, and the action cache."
+2026-12-28T00:18:31.179341Z,dad-venue-orca-v1,0.1.0,0,0,https://github.com/solana-dad/router,The original Orca SPL Token Swap pools.
+2026-12-28T00:18:35.312688Z,act-workflow,0.4.0,0,0,https://github.com/RustNetInfra/act,"Workflow and action models, schema validation, planner, and workflowpattern."
