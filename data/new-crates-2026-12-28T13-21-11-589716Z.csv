@@ -1,0 +1,38 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T12:22:15.461483Z,morse-lab-codec,0.1.0,0,0,https://github.com/Bilalquryshi20/morse-lab-codec,"Encode and decode International Morse code, with WPM timing."
+2026-12-28T12:22:26.387151Z,espeak-ng-oxide-data-dict-sd,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for sd_dict
+2026-12-28T12:22:49.460794Z,fancy-unicode-text,0.1.0,0,0,https://github.com/Bilalquryshi20/fancy-unicode-text,"Turn plain text into bold, italic, script, fraktur, double-struck and monospace Unicode letters."
+2026-12-28T12:23:06.025048Z,koakuma,0.1.0,0,0,https://github.com/pachyuri/koakuma,"Lightweight flat-arena file indexing, selector matching, and fair BFS search engine"
+2026-12-28T12:23:11.575995Z,geburtstagswuensche-frau,0.1.0,0,0,https://github.com/Bilalquryshi20/geburtstagswuensche-frau,"German birthday wishes for women (Freundin, Mama, Kollegin, runder Geburtstag)."
+2026-12-28T12:23:23.742328Z,word-group-helper,0.1.0,0,0,https://github.com/Bilalquryshi20/word-group-helper,"Helpers for four-group word puzzles: shuffle, check a guess, find shared prefixes and suffixes."
+2026-12-28T12:23:39.100448Z,strands-grid-finder,0.1.0,0,0,https://github.com/Bilalquryshi20/strands-grid-finder,"Find a word in a letter grid by adjacent paths (8 directions), as in Strands-style puzzles."
+2026-12-28T12:24:02.139141Z,suada-auditlog,0.1.0,0,0,https://github.com/hung12ct/suada,"Audit trail for suada agents: typed events, numbered and signed, written to an OTLP collector or a file."
+2026-12-28T12:24:52.170953Z,kyugraph-ext-json,0.5.0,0,0,https://github.com/offbit-ai/kyugraph,JSON path and document extension for KyuGraph
+2026-12-28T12:27:19.083722Z,si-markov-fleet,0.1.0,0,0,https://github.com/SuperInstance/si-markov-fleet,Markov chain analysis for fleet state transitions — stationary distributions and mixing times
+2026-12-28T12:32:27.093526Z,espeak-ng-oxide-data-dict-shn,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for shn_dict
+2026-12-28T12:33:28.649282Z,suada-eval,0.1.0,0,0,https://github.com/hung12ct/suada,"Evaluation of suada agents: suites of tasks, graders, an LLM judge, and reports for CI."
+2026-12-28T12:37:43.933737Z,embedded-webgl,0.1.0,0,0,https://github.com/signal-slot/embedded-webgl,"Web pages with WebGL 2 (three.js, MapLibre GL JS) inside a Rust and Slint application, without a browser"
+2026-12-28T12:38:21.051218Z,graph-homology,0.1.0,0,0,https://github.com/SuperInstance/graph-homology,"Homology of graph networks: clique complexes, graph Laplacians, and Euler characteristics"
+2026-12-28T12:40:35.014984Z,auth_service_five,0.1.0,0,0,,learning auth services
+2026-12-28T12:42:26.31519Z,espeak-ng-oxide-data-dict-si,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for si_dict
+2026-12-28T12:44:02.942613Z,suada-telemetry,0.1.0,0,0,https://github.com/hung12ct/suada,"OpenTelemetry for suada agents: OTLP export of their spans, and GenAI metrics read from them."
+2026-12-28T12:47:01.455059Z,furious_logger,0.1.0,0,0,https://github.com/Nightmare240219871987/furious_logger,"A lightweight, thread-safe logging library for Rust applications."
+2026-12-28T12:48:37.222266Z,cadical-rs,3.0.1,0,0,https://github.com/eugenehp/cadical-rs,"CaDiCaL 3.0.1 SAT solver in pure Rust: same search, statistics and proofs as the C++ original, with a drop-in replacement for the `cadical` crate's API"
+2026-12-28T12:49:23.769712Z,particle-swarm,0.1.0,0,0,https://github.com/SuperInstance/particle-swarm,"Particle swarm optimization with multiple topologies, inertia strategies, and multi-objective support"
+2026-12-28T12:49:57.457449Z,nanocodec-mux,0.17.0,0,0,https://github.com/cribbinsb/nanocodec,"MP4 (whole and fragmented), Matroska and WebM writing for H.264, HEVC, VVC, AV1 and VP9 packets, with an AAC or Opus track copied as it is"
+2026-12-28T12:51:10.823738Z,sqlinlay,0.2.0,0,0,https://github.com/ParriCode/SQLinlay,A lightweight procedural macro that embeds and minifies SQL at compile time
+2026-12-28T12:52:25.790445Z,espeak-ng-oxide-data-dict-sjn,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for sjn_dict
+2026-12-28T12:57:15.678908Z,jwtrs,0.5.2,0,0,https://github.com/suransea/jwtrs,A rust implementation of JSON Web Tokens.
+2026-12-28T12:58:21.217584Z,dmns,0.1.0,0,0,https://github.com/genmeta/ddns,Dual-stack multicast DNS for DHTTP endpoint discovery
+2026-12-28T13:00:25.747399Z,fleet-manifold,0.1.0,0,0,https://github.com/SuperInstance/fleet-manifold,"Constraint manifold geometry for fleet state analysis — curved manifold, 33× compression, 99.4% identity decoding"
+2026-12-28T13:01:50.984463Z,suada,0.1.0,0,0,https://github.com/hung12ct/suada,"LLM agents that call tools, ask before they act, and show their work: Claude, OpenAI, Gemini and compatible endpoints."
+2026-12-28T13:02:09.657958Z,rustiq-chem-input,0.1.0-beta.3,0,0,https://github.com/mveril/RustiQ,Input configuration types for RustiQ
+2026-12-28T13:02:26.260838Z,espeak-ng-oxide-data-dict-sk,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for sk_dict
+2026-12-28T13:02:28.92503Z,nanocodec-decoder,0.17.0,0,0,https://github.com/cribbinsb/nanocodec,"One decoder interface over nanocodec's H.264, HEVC, VVC, AV1, VP9 and AV2 decoders: packets with their times in, pictures in display order out"
+2026-12-28T13:04:59.859544Z,bevy_random_loop,0.3.1,0,0,https://github.com/xenon615/bevy_random_loop,"Generates ordered 3D closed-loop points for splines, race tracks, roads, or perimeter meshes."
+2026-12-28T13:08:30.894537Z,ratspace-protocol,0.5.0,0,0,https://github.com/orhun/ratspace,Transport-independent framing for Ratspace sessions
+2026-12-28T13:08:33.846735Z,ratspace-client,0.5.0,0,0,https://github.com/orhun/ratspace,Session transport and incremental clients for Ratspace
+2026-12-28T13:08:35.820382Z,ratspace-tui,0.5.0,0,0,https://github.com/orhun/ratspace,Terminal frontend for Ratspace sessions
+2026-12-28T13:11:27.220194Z,si-renyi-entropy,0.1.0,0,0,https://github.com/SuperInstance/si-renyi-entropy,Rényi entropy spectrum for fleet diversity and monoculture detection
+2026-12-28T13:12:25.71586Z,espeak-ng-oxide-data-dict-sl,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for sl_dict
+2026-12-28T13:18:07.696975Z,micro-mermaid,0.1.0,0,0,https://github.com/axsaucedo/micro-mermaid,"A small Mermaid renderer in pure Rust: flowcharts, sequence and state diagrams as plain shapes. No browser, no Node, no dependencies."
