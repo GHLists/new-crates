@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T06:21:02.730902Z,schedar-proto,0.3.1,0,0,https://github.com/Ryan-yee/schedar,Generated gRPC and Protobuf definitions for the Schedar worker protocol
+2026-12-28T06:21:52.8247Z,schedar-worker,0.3.1,0,0,https://github.com/Ryan-yee/schedar,"Worker runtime, executors, log redaction, and gRPC session agent for Schedar"
+2026-12-28T06:22:26.125814Z,espeak-ng-oxide-data-dict-la,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for la_dict
+2026-12-28T06:22:27.060756Z,schedar-sdk,0.3.1,0,0,https://github.com/Ryan-yee/schedar,Lightweight Rust worker SDK for executing Schedar SDK tasks
+2026-12-28T06:23:41.516847Z,cears-core,0.1.0,0,0,https://github.com/sharriffajar/cears,Pure-Rust core engine for cears
+2026-12-28T06:24:43.124852Z,durable-workflow-core,0.1.0,0,0,https://github.com/SuperInstance/durable-workflow-core,Event-sourced durable workflows with crash-recovery replay certificates
+2026-12-28T06:24:55.097808Z,reforge-aa-bootstrap,0.1.0,0,0,,Replay Debian libapparmor autogen.sh checks and tool calls to identify build failures hidden by a successful final exit.
+2026-12-28T06:28:52.599728Z,ai-engram-cli,0.1.0,0,0,https://github.com/aidea-labs/engram,Browse and manage Engram memories
+2026-12-28T06:28:56.631058Z,tastequay,0.1.1,0,0,https://github.com/kirie123/TasteQuay,"Local, human-reviewed creative comparisons and reusable preferences for agents"
+2026-12-28T06:29:47.792215Z,countersign,0.0.0,0,0,https://github.com/getkono/countersign,"Signed human audits of source files: agents keep merging, releases wait for a person."
+2026-12-28T06:32:26.26663Z,espeak-ng-oxide-data-dict-lb,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for lb_dict
+2026-12-28T06:33:51.226518Z,memoquay,0.1.0,0,0,https://github.com/kirie123/MemoQuay,"Local-first personal memory for people and AI agents, with Markdown, SQLite FTS5 and stdio MCP"
+2026-12-28T06:34:42.786463Z,cears,0.1.0,0,0,https://github.com/sharriffajar/cears,"Pure-Rust CEA-608 / CEA-708 broadcast closed captions decoder, H.264/HEVC SEI extractor, and renderer."
+2026-12-28T06:35:45.201711Z,transfer-entropy-est,0.1.0,0,0,https://github.com/SuperInstance/transfer-entropy-est,Transfer entropy estimation with surrogate significance and sparsity refusal
+2026-12-28T06:35:53.680643Z,reforge-aa-configure,0.1.0,0,0,,Check optional tool requirements and binding decisions in Debian libapparmor configure from recorded availability.
+2026-12-28T06:36:28.115153Z,hyperlane-plugin-payload-encrypt,24.133.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Enterprise zero-dependency application-layer HTTP payload AEAD encryption and decryption middleware plugin for Hyperlane implementing pure-Rust RFC 8439 ChaCha20-Poly1305 with zero-allocation AAD bin…
+2026-12-28T06:37:45.242284Z,aioptim-core,1.0.0,0,0,https://github.com/tinesoft/aioptim,"Core library for AI Optimizer: session model, harness adapters, detection rules and savings"
+2026-12-28T06:38:20.665342Z,aioptim,1.0.0,0,0,https://github.com/tinesoft/aioptim,"🚀 Make your AI coding agents faster ⚡ and cheaper 💰. aioptim finds wasted tokens 🔥, slow work ⏳ and detours 🧭 in your past sessions, then helps you fix them 🛠️. Supports multiple harnesses 🧩"
+2026-12-28T06:38:35.27333Z,mindthedragons,0.1.0,0,0,https://github.com/mind-the-dragons/mindthedragons-rust,The Mind the Dragons Hatchling for Rust: shows the owner of an MCP server how AI apps use its tools.
+2026-12-28T06:41:00.191401Z,nimuo,0.2.0,0,0,,A Rust UI library for layout and rendering with Taffy and Skia
+2026-12-28T06:42:26.353481Z,espeak-ng-oxide-data-dict-lfn,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for lfn_dict
+2026-12-28T06:45:44.328137Z,cears-capi,0.1.0,0,0,https://github.com/sharriffajar/cears,C ABI layer (libcears.so.0) for cears
+2026-12-28T06:46:47.197695Z,math-anim-core,0.1.0,0,0,https://github.com/SuperInstance/math-anim-core,Deterministic mathematical animation: exact-endpoint morphs rendered to SVG frames
+2026-12-28T06:49:47.00059Z,reforge-aa-python-flags,0.1.0,0,0,,Replay Debian libapparmor Python build flags from recorded python-config and interpreter responses.
+2026-12-28T06:52:26.290651Z,espeak-ng-oxide-data-dict-lij,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for lij_dict
+2026-12-28T06:52:49.046011Z,vorbe,0.0.0,0,0,,Placeholder for a Vorbis encoder
+2026-12-28T06:53:23.481694Z,ppoppo-engine-grpc-call,0.14.0,0,0,https://github.com/hakchin/ppoppo,"gRPC-client mechanism for the Ppoppo SDK family: the GKE path-prefix channel (dialed or gRPC-Web), the credentialed call (pace, authenticate, re-mint, classify), the per-credential Pacer, the DPoP-pr…"
+2026-12-28T06:54:33.192364Z,sc-error-http,0.2.2,0,0,https://github.com/randlee/sc-error,HTTP status mapping and sc-error/1 response bodies for sc-error.
+2026-12-28T06:55:05.592345Z,sc-error-cli,0.2.2,0,0,https://github.com/randlee/sc-error,CLI exit codes and stderr rendering for sc-error.
+2026-12-28T06:55:16.356241Z,sc-error-py,0.2.2,0,0,https://github.com/randlee/sc-error,Python value class for sc-error/1 documents
+2026-12-28T06:55:24.967277Z,bladeworks,0.1.0,0,0,https://github.com/ldicocco/vectors-that-multiply,"Geometric algebra, built step by step in the book Vectors That Multiply"
+2026-12-28T06:56:23.520057Z,thin-rust-allocation,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-allocation; the first usable version is 0.1.0
+2026-12-28T06:56:46.982232Z,bsfrs-core,0.1.0,0,0,,Core zero-dependency pure-Rust bitstream filter engine
+2026-12-28T06:57:21.283755Z,flowimpact,0.1.0,0,0,https://github.com/faizanali2k05/flowimpact,"Offline workflow graph change-impact analysis, validation, and CI policy checks"
+2026-12-28T06:57:50.972214Z,sindy-core,0.1.1,0,0,https://github.com/SuperInstance/sindy-core,"SINDy sparse identification of nonlinear dynamics via STLSQ, equations you can read"
+2026-12-28T07:00:47.234708Z,reforge-aa-proto-table,0.1.0,0,0,,Generate libapparmor audit protocol table entries from a saved C preprocessor dump using Debian AppArmor rules.
+2026-12-28T07:02:26.170386Z,espeak-ng-oxide-data-dict-lt,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for lt_dict
+2026-12-28T07:03:23.065286Z,konomanoasa-tree-sitter-ghexpr,0.1.0,0,0,https://github.com/konomanoasa/tree-sitter-ghexpr,Tree-sitter grammars for GitHub Actions expressions.
+2026-12-28T07:05:28.706594Z,clr-profiler-sys,0.1.0,0,0,https://github.com/russcam/clr-profiler-sdk,"Raw .NET CLR profiling and metadata COM interfaces, native types and owning COM references"
+2026-12-28T07:05:32.102292Z,clr-profiler-il,0.1.0,0,0,https://github.com/russcam/clr-profiler-sdk,"CIL method body decoding, label-based editing, encoding and ECMA-335 signature parsing"
+2026-12-28T07:05:35.370543Z,clr-profiler,0.1.0,0,0,https://github.com/russcam/clr-profiler-sdk,"Write .NET CLR profilers in Rust: safe callback dispatch, scoped runtime and metadata access, and IL rewriting"
+2026-12-28T07:06:28.671749Z,raben-core,0.1.0,0,0,https://github.com/Douraben/rabenfolio-core,"Headless local-first office engine for RabenFolio (Doc .md, Sheet .csv, Deck .html)"
+2026-12-28T07:07:02.244491Z,raben-ipc,0.1.0,0,0,https://github.com/Douraben/rabenfolio-core,Local event bridge between raben CLI/MCP and desktop workbench
+2026-12-28T07:07:40.212093Z,raben-mcp,0.1.0,0,0,https://github.com/Douraben/rabenfolio-core,MCP server implementation for RabenFolio
+2026-12-28T07:08:15.136136Z,x-tangent-lab-cimple,0.1.0,0,0,https://github.com/x-tangent-lab/cimple,"Run the steps that a change needs: a list of steps, each with a command, the files it reads and the steps it needs."
+2026-12-28T07:08:17.569508Z,raben-cli,0.1.0,0,0,https://github.com/Douraben/rabenfolio-core,Single-binary headless CLI for RabenFolio
+2026-12-28T07:09:04.551267Z,room-topology,0.1.0,0,0,https://github.com/SuperInstance/room-topology,"MUD room topology: rooms as topological spaces, doors as continuous maps, warps creating non-trivial fundamental groups"
+2026-12-28T07:09:07.344193Z,gmx-core,0.5.0,0,0,https://github.com/yangdw2024/DynaMol-Studio,"Pure Rust scientific domain core for DynaMol-Studio: command builders, MDP/PLUMED/MMPBSA generators, physical validators, SA evaporation safety, and ExecutionTarget abstraction."
+2026-12-28T07:09:34.440032Z,gmx-mcp,0.5.0,0,0,https://github.com/yangdw2024/DynaMol-Studio,Official Model Context Protocol (MCP) server for DynaMol-Studio
+2026-12-28T07:11:38.290158Z,reforge-aa-feature-id,0.1.0,0,0,,Compute the eight-digit Debian libapparmor 4.1.0 feature ID for offline policy cache inspection.
+2026-12-28T07:12:25.629586Z,espeak-ng-oxide-data-dict-lv,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for lv_dict
