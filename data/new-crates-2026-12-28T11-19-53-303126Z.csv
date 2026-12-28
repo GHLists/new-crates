@@ -1,0 +1,95 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T10:20:29.626304Z,mateu-macros,3.8.0,0,0,https://github.com/miguelperezcolom/mateu,"The attribute macros of the `mateu` crate: #[ui], #[model], #[actions] and #[derive(Choices)]."
+2026-12-28T10:20:32.584943Z,mateu,3.8.0,0,0,https://github.com/miguelperezcolom/mateu,"Declare Rust structs, get the UI: forms, actions, menus and app shells served to Mateu's renderers, with no frontend code."
+2026-12-28T10:20:43.389256Z,lbf-ipc,0.1.0,0,0,https://github.com/LBF-Tools/lbf-sdk,"Versioned cross-tool protocols for LBF Tools (local, per-user named pipes)"
+2026-12-28T10:22:26.162448Z,espeak-ng-oxide-data-dict-piqd,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for piqd_dict
+2026-12-28T10:25:18.002887Z,lau-numerical-linear-algebra,0.1.0,0,0,https://github.com/SuperInstance/lau-numerical-linear-algebra,"Numerical linear algebra — iterative methods, Krylov subspace methods, eigenvalue algorithms, sparse solvers, preconditioners, SVD, and least squares for large-scale agent simulations"
+2026-12-28T10:26:12.586753Z,x-tangent-lab-wire,0.1.0,0,0,https://github.com/x-tangent-lab/wire,"Serve a listening socket, and join each connection it accepts to another one."
+2026-12-28T10:26:28.310916Z,hyperlane-plugin-trace-context-bridge,24.134.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation multi-vendor distributed tracing context translator middleware plugin for Hyperlane bridging W3C traceparent/tracestate, Zipkin B3 (single and multi-header), AWS X-Ray (X-Amzn-Trace-I…"
+2026-12-28T10:27:29.414592Z,repo-prune,0.1.0,0,0,https://github.com/kitckso/repo-prune,"Interactive TUI to find and delete build artifacts, node_modules, and caches across your repos"
+2026-12-28T10:28:35.879049Z,willitprint,1.0.0,0,0,https://github.com/GamerDubz/willitprint,Check sliced 3D prints for failures before printing
+2026-12-28T10:28:54.313098Z,flintnsteel_derive,0.1.0,0,0,https://github.com/rockstorm-io/flintnsteel,Proc macros for flintnsteel
+2026-12-28T10:29:40.685289Z,outlooked,1.0.0,0,0,https://github.com/GamerDubz/outlooked,Preview and check email HTML for classic Outlook
+2026-12-28T10:30:08.085106Z,macrorun,1.0.0,0,0,https://github.com/GamerDubz/macrorun,Run supported Excel VBA macros locally without Excel
+2026-12-28T10:30:39.733683Z,anymanual,1.0.0,0,0,https://github.com/GamerDubz/anymanual,Generate illustrated assembly instructions from 3D models
+2026-12-28T10:30:40.831686Z,lbf-ocr,0.1.0,0,0,https://github.com/LBF-Tools/lbf-sdk,"LBF Tools: text recognition with the built-in Windows OCR engine, and clipboard DIB pixels"
+2026-12-28T10:31:01.518151Z,rust-can-core,0.2.0,0,0,https://github.com/AKJ7/rust-can,"Frames, identifiers, bit timing and the Bus trait of the rust-can crate"
+2026-12-28T10:32:18.382933Z,mooncx_api_client,0.1.0,0,0,https://github.com/Sild/api_clients_rs,"Typed Moon.cx API v1 client for pools, CLMM ranges and Mempad launches"
+2026-12-28T10:32:26.186022Z,espeak-ng-oxide-data-dict-pl,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for pl_dict
+2026-12-28T10:34:37.407783Z,tridi-render,3.3.0,0,0,https://github.com/rccnroll/tridi,"The OpenGL renderer behind tridi: point clouds with eye-dome lighting, meshes, axis triad and grid, an egui overlay, headless thumbnails"
+2026-12-28T10:36:25.643792Z,sheaf-dynamics,0.1.0,0,0,https://github.com/SuperInstance/sheaf-dynamics,"Cellular sheaves on graphs: sheaf Laplacian, restriction maps, diffusion, global sections"
+2026-12-28T10:36:29.149077Z,hyperlane-plugin-ws-ratelimit,24.134.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Lock-free 64-shard cache-line-aligned WebSocket handshake, concurrent-connection, message-rate, and byte-bandwidth rate-limiting middleware plugin for Hyperlane with XxHash3_64 client IP (DIR-16 trus…"
+2026-12-28T10:41:02.383008Z,portable-tree,0.1.0,0,0,https://github.com/faizanali2k05/portable-tree,"Validate file trees, manifests, and archive paths for cross-platform portability"
+2026-12-28T10:41:06.592285Z,lbf-shell,0.1.0,0,0,https://github.com/LBF-Tools/lbf-sdk,"LBF Tools: Explorer integration — in-proc COM server helpers, data objects, per-user registration"
+2026-12-28T10:42:26.556255Z,espeak-ng-oxide-data-dict-ps,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ps_dict
+2026-12-28T10:46:53.010422Z,netoracle-core,1.0.0,0,0,https://github.com/GamerDubz/netoracle,Canonical network model for netoracle
+2026-12-28T10:46:58.417452Z,netoracle-parse,1.0.0,0,0,https://github.com/GamerDubz/netoracle,Configuration parsers for netoracle
+2026-12-28T10:47:03.748588Z,netoracle-verify,1.0.0,0,0,https://github.com/GamerDubz/netoracle,Symbolic packet-flow verification for netoracle
+2026-12-28T10:47:10.929525Z,linekit-dev,0.1.0,0,0,https://github.com/linekit-dev/linekit,Official async Rust SDK for the Linekit communications infrastructure API
+2026-12-28T10:47:20.450896Z,tensor-engine-cuda,0.3.0,0,0,https://github.com/knoguchi/tensor-engine,CUDA GPU backend for matrix multiplication and graphs (Linux)
+2026-12-28T10:47:20.659993Z,tensor-engine-metal,0.3.0,0,0,https://github.com/knoguchi/tensor-engine,Metal GPU backend for matrix multiplication and graphs (macOS)
+2026-12-28T10:47:41.470313Z,ratatui-spectral-dashboard,0.1.0,0,0,https://github.com/SuperInstance/ratatui-spectral-dashboard,Spectral graph analysis rendered as a terminal dashboard with Ratatui
+2026-12-28T10:50:38.741045Z,floem_style,0.3.0,0,0,https://github.com/lapce/floem,The style engine of the Floem UI library
+2026-12-28T10:50:42.913751Z,thunderjaw-core,0.1.0,0,0,https://github.com/OllieKampo/thunderjaw,"The shared types every Thunderjaw crate builds on: transforms, frames, time, seeded noise and sensor data."
+2026-12-28T10:50:45.031509Z,thunderjaw,0.1.0,0,0,https://github.com/OllieKampo/thunderjaw,"A robotics stack written from scratch in Rust. So far it has the shared types: transforms, frames, time, seeded noise and sensor data."
+2026-12-28T10:50:51.046869Z,cargo-release-doctor,0.1.0,0,0,https://github.com/faizanali2k05/cargo-release-doctor,"Read-only Cargo publishing diagnostics for metadata, MSRV, registries and locked dependencies"
+2026-12-28T10:51:15.374633Z,lbf-ui,0.1.0,0,0,https://github.com/LBF-Tools/lbf-sdk,"LBF Tools: tiny native Win32 UI layer — windows, common controls, dark mode, DPI, RTL, dialogs, tray"
+2026-12-28T10:51:31.131054Z,floem_rope,0.3.0,0,0,https://github.com/lapce/floem,The rope that Floem's text editor keeps its text in
+2026-12-28T10:51:44.270277Z,floem_event_state,0.3.0,0,0,https://github.com/lapce/floem,Common event state managers for UI.
+2026-12-28T10:51:46.540752Z,floem_index,0.3.0,0,0,https://github.com/lapce/floem,"Generic 2D AABB index with point/rect queries, batched damage, and pluggable backends."
+2026-12-28T10:51:53.887637Z,floem_ui_events_winit,0.3.0,0,0,https://github.com/lapce/floem,A library for bridging ui-events and winit
+2026-12-28T10:52:25.803726Z,espeak-ng-oxide-data-dict-pt,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for pt_dict
+2026-12-28T10:57:21.199474Z,chemilva-core,0.1.0,0,0,https://github.com/kent-tokyo/chematic,"Shared date, source, identifier and error types for Chemilva"
+2026-12-28T10:57:26.780764Z,chemilva-regulatory,0.1.0,0,0,https://github.com/kent-tokyo/chematic,"Offline, source-attributed chemical regulatory list screening and mixture evaluation"
+2026-12-28T10:57:29.437518Z,chemilva-ghs,0.1.0,0,0,https://github.com/kent-tokyo/chematic,"Source-attributed published GHS classifications and label evidence, offline by default"
+2026-12-28T10:57:33.988111Z,chemilva-sds,0.1.0,0,0,https://github.com/kent-tokyo/chematic,Structured sixteen-section SDS JSON and offline consistency validation
+2026-12-28T10:57:34.080989Z,netoracle-render,1.0.0,0,0,https://github.com/GamerDubz/netoracle,Draws packet flows as SVG and PNG without a GPU
+2026-12-28T10:57:40.602659Z,chemilva-mhlw,0.1.0,0,0,https://github.com/kent-tokyo/chematic,"Generate, convert, validate and render SDS documents in the Japanese MHLW JSON format (ported from sdsforge)"
+2026-12-28T10:57:43.136933Z,verificable,0.1.0,0,0,https://github.com/gosuda/verificable,"Zero-config Rust contract verification for AI agents, powered by Lean 4."
+2026-12-28T10:57:59.591832Z,fixture-mask,0.1.0,0,0,https://github.com/faizanali2k05/fixture-mask,"Offline, policy-driven pseudonymization for JSON, NDJSON, and CSV test fixtures"
+2026-12-28T10:58:44.458191Z,dual-connection,0.1.0,0,0,https://github.com/SuperInstance/dual-connection,"Dual affine connections (e-connection, m-connection) on statistical manifolds"
+2026-12-28T11:00:48.277185Z,lbf-richdoc,0.1.0,0,0,https://github.com/LBF-Tools/lbf-sdk,"LBF Tools: safe rich documents for RichEdit — HTML and Markdown read into paragraphs, written as RTF, with pictures"
+2026-12-28T11:02:18.102586Z,floem_box_tree,0.3.0,0,0,https://github.com/lapce/floem,"Kurbo-native spatially indexed box tree with transforms, clips, z-order, and damage accounting."
+2026-12-28T11:02:25.522877Z,espeak-ng-oxide-data-dict-py,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for py_dict
+2026-12-28T11:02:42.466011Z,suada-core,0.1.0,0,0,https://github.com/hung12ct/suada,"Core types for suada: messages, events, and the LLM provider contract."
+2026-12-28T11:02:54.675723Z,suada-history,0.1.0,0,0,https://github.com/hung12ct/suada,Session storage for suada agents.
+2026-12-28T11:03:07.367718Z,suada-llm,0.1.0,0,0,https://github.com/hung12ct/suada,"Provider-neutral LLM plumbing for suada: routing, a scripted fake, SSE decoding, and HTTP retry."
+2026-12-28T11:03:17.248928Z,suada-memory,0.1.0,0,0,https://github.com/hung12ct/suada,Cross-session memory stores for suada agents.
+2026-12-28T11:03:28.40607Z,suada-tools,0.1.0,0,0,https://github.com/hung12ct/suada,"Tools for suada agents: the Tool trait, registry snapshots, schemas, middleware, and embedding-based selection."
+2026-12-28T11:05:43.620799Z,chemilva,0.1.0,0,0,https://github.com/kent-tokyo/chematic,"Offline SDS, GHS, chemical regulation and mixture screening (not a compliance decision)"
+2026-12-28T11:06:04.759369Z,isotrip-format,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Initial placeholder for isotrip-format.
+2026-12-28T11:06:08.930238Z,isotrip-matrix,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Initial placeholder for isotrip-matrix.
+2026-12-28T11:06:13.016769Z,isotrip-octets,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Initial placeholder for isotrip-octets.
+2026-12-28T11:06:16.761824Z,isotrip-outline,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Initial placeholder for isotrip-outline.
+2026-12-28T11:06:20.350535Z,isotrip-parts,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Initial placeholder for isotrip-parts.
+2026-12-28T11:07:07.434316Z,dynamol-sampling,1.21.0,0,0,https://github.com/yangdw2024/DynaMol,"Clean-room WHAM, MBAR, BAR, and TI free-energy estimators for DynaMol"
+2026-12-28T11:08:05.187695Z,disposer,0.0.1,0,0,https://github.com/nomissbowling/disposer,disposer
+2026-12-28T11:08:15.472087Z,netoracle,1.0.0,0,0,https://github.com/GamerDubz/netoracle,"Checks routing, firewall and cloud network configurations without running them"
+2026-12-28T11:09:15.460275Z,dynamol-transport,1.21.0,0,0,https://github.com/yangdw2024/DynaMol,"Multiscale OPV morphology, Thole polarization, FMO Slater-Koster couplings, 2D electrode-image kMC, and mode-specific KPM-TLT transport engine"
+2026-12-28T11:09:24.559774Z,sea-query-paradedb,0.2.0,0,0,https://github.com/Just-Replicant/sea-orm-paradedb,"ParadeDB pg_search SQL AST, tokenizers, and index DDL builders for SeaQuery 1.0"
+2026-12-28T11:09:33.273217Z,sea-orm-paradedb-macros,0.2.0,0,0,https://github.com/Just-Replicant/sea-orm-paradedb,Derive macros for sea-orm-paradedb search results
+2026-12-28T11:09:33.775869Z,fastspice-ibis,1.1.0,0,0,https://github.com/xuio/fastspice,"IBIS buffer models: reader for .ibs / .pkg files (bytes in), consistency checks, extraction of the switching tables ku(t), kd(t), and the summing rule for overlapping edges"
+2026-12-28T11:09:49.044249Z,info-geo,0.1.0,0,0,https://github.com/SuperInstance/info-geo,"Information geometry — Fisher information matrices, Riemannian manifolds, natural gradient, KL divergence, and exponential families"
+2026-12-28T11:09:59.90562Z,fastspice-sparam,1.1.0,0,0,https://github.com/xuio/fastspice,"N-port network parameters: S-parameter data type, S/Z/Y/H/G conversions, change of reference resistance, stability and gain, noise parameters, mixed mode, de-embedding, quality checks, and the Touchs…"
+2026-12-28T11:11:54.17059Z,workflow-sdk-rs-macros,0.0.0,0,0,https://github.com/eriicafes/workflow-sdk-native,"The macros of workflow-sdk-rs: #[workflow], #[step], #[derive(StepError)], join!, try_join! and select!."
+2026-12-28T11:11:55.343543Z,workflow-sdk-rs-protocol-macros,0.0.0,0,0,https://github.com/eriicafes/workflow-sdk-native,The derive of the Workflow SDK native core's CBOR decoders.
+2026-12-28T11:11:59.108441Z,workflow-sdk-rs-protocol,0.0.0,0,0,https://github.com/eriicafes/workflow-sdk-native,"Wire types shared by the Workflow SDK native core, its hosts and its language SDKs."
+2026-12-28T11:12:02.222658Z,workflow-sdk-rs-core,0.0.0,0,0,https://github.com/eriicafes/workflow-sdk-native,The Workflow SDK's sans-IO replay core.
+2026-12-28T11:12:05.945691Z,workflow-sdk-rs,0.0.0,0,0,https://github.com/eriicafes/workflow-sdk-native,The Workflow SDK for Rust: durable workflows and steps on the Workflow SDK's native core.
+2026-12-28T11:12:26.339459Z,espeak-ng-oxide-data-dict-qdb,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for qdb_dict
+2026-12-28T11:12:29.813205Z,g1-rules-drill,1.0.0,0,0,https://github.com/nbkdevs/g1-rules-drill,"Ontario G1 rules of the road drill: 60 original questions across 11 topics, topic drills, shuffled choices, scoring against the 80% mark and per-topic mastery. Library + CLI, no dependencies."
+2026-12-28T11:12:33.502718Z,redimnet,0.1.0,0,0,https://github.com/RustedBytes/redimnet,ReDimNet2 speaker embeddings (speaker verification) in pure Rust with Burn; loads the released PyTorch checkpoints directly
+2026-12-28T11:12:42.129593Z,floem_focus,0.3.0,0,0,https://github.com/lapce/floem,"Focus navigation primitives for Understory: ordering, directional policies, and scopes."
+2026-12-28T11:12:45.05449Z,redimnet-jni,0.1.0,0,0,https://github.com/RustedBytes/redimnet,"JNI bindings (Android, JVM) for the redimnet speaker embedding models"
+2026-12-28T11:13:25.165375Z,dlna-ctl-upnp,0.1.0,0,0,https://github.com/stuartnelson3/dlna-ctl,UPnP/DLNA protocol clients for dlna-ctl
+2026-12-28T11:13:26.466982Z,dlna-ctl-core,0.1.0,0,0,https://github.com/stuartnelson3/dlna-ctl,"Queue and playback logic for dlna-ctl, with no user interface"
+2026-12-28T11:13:29.065253Z,dlna-ctl,0.1.0,0,0,https://github.com/stuartnelson3/dlna-ctl,A terminal UPnP/DLNA controller with gapless playback
+2026-12-28T11:14:02.159777Z,suada-agent,0.1.0,0,0,https://github.com/hung12ct/suada,"The suada agent loop: ReAct turns over an LLM provider, tools and session storage."
+2026-12-28T11:14:11.12782Z,openiap-win,0.0.0-bootstrap.0,0,0,https://github.com/hyodotdev/openiap,Namespace registration for the OpenIAP Microsoft Store (Windows.Services.Store) adapter
+2026-12-28T11:15:24.781698Z,chemilva-cli,0.1.0,0,0,https://github.com/kent-tokyo/chematic,"Command line for Chemilva: offline SDS, GHS, regulation and mixture checks"
+2026-12-28T11:15:25.099924Z,sea-orm-paradedb,0.2.0,0,0,https://github.com/Just-Replicant/sea-orm-paradedb,"ParadeDB search, tokenizers, and index migrations for SeaORM 2.0"
+2026-12-28T11:16:09.482994Z,isotrip-tree,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Initial placeholder for isotrip-tree.
+2026-12-28T11:16:34.440327Z,pixforge-core,1.0.0,0,0,https://github.com/GamerDubz/pixforge,The sprite and tilemap model of pixforge
+2026-12-28T11:18:07.144603Z,emergency-mold-planner,1.0.0,0,0,https://github.com/nbkdevs/emergency-mold-planner,"Emergency mold response planner: urgency triage, EPA 24-48h drying window, DIY-vs-pro guidance, and containment steps."
+2026-12-28T11:19:31.676106Z,structural_drying_calc,1.0.0,0,0,https://github.com/nbkdevs/structural-drying-calculator,"IICRC S500-style air mover, dehumidifier (AHAM PPD), and circuit load calculator for structural drying."
+2026-12-28T11:19:36.641921Z,recyclebox,0.0.1,0,0,https://github.com/nomissbowling/recyclebox,recyclebox
