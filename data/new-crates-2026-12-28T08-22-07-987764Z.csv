@@ -1,0 +1,85 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T07:20:05.101381Z,klpod221-vault,0.3.0,0,0,https://github.com/klpod221/klpod221-kit,Encrypted secret vault (AES-256-GCM + Argon2id + optional OS keychain) for klpod221 apps
+2026-12-28T07:20:47.22203Z,ontoform,0.1.0,0,0,https://github.com/DKDVE/ontoform,"Ontology as code: generate, check, export and serve a business ontology"
+2026-12-28T07:20:47.807487Z,threads-tui,0.1.0,0,0,https://github.com/Super1Windcloud/threads-tui,"Browse your Threads posts in a terminal UI and manage drafts, publishing, and insights from the command line."
+2026-12-28T07:20:52.867725Z,clifmath,0.8.0,0,0,https://github.com/rmstr1/clifmath,A generic Clifford Algebra library for Rust
+2026-12-28T07:21:26.093768Z,egui-cleartype,0.38.0,0,0,https://github.com/dragonofmercy/egui-cleartype,ClearType text for egui on Windows: a plugin that draws egui's glyphs with DirectWrite
+2026-12-28T07:21:48.117134Z,threads-cli,0.1.1,0,0,https://github.com/Super1Windcloud/threads-tui,"Browse your Threads posts in a terminal UI and manage drafts, publishing, and insights from the command line."
+2026-12-28T07:22:25.59485Z,reforge-aa-feature-snapshot,0.1.0,0,0,,Reconstruct Debian libapparmor .features bytes from a saved file or an ordered directory snapshot.
+2026-12-28T07:22:25.665376Z,espeak-ng-oxide-data-dict-mi,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for mi_dict
+2026-12-28T07:23:38.791789Z,blefast-core,0.1.0,0,0,https://github.com/Caqil/blefast,"Scene graph, procedural meshes, materials, lights and environment baking for blefast. No GPU."
+2026-12-28T07:23:43.374155Z,blefast-format,0.1.0,0,0,https://github.com/Caqil/blefast,"Scene files, ready-made components, and model files of other programs for blefast. No GPU."
+2026-12-28T07:23:44.733096Z,blefast-render-pt,0.1.0,0,0,https://github.com/Caqil/blefast,"CPU path tracer for blefast: pictures with light that bounces, without a GPU."
+2026-12-28T07:23:48.278959Z,blefast-render-wgpu,0.1.0,0,0,https://github.com/Caqil/blefast,"Realtime PBR renderer for blefast on wgpu, with headless output."
+2026-12-28T07:23:51.142069Z,blefast,0.1.0,0,0,https://github.com/Caqil/blefast,"A light 3D engine in Rust: build scenes, meshes and lights in code and render them with PBR."
+2026-12-28T07:24:14.630669Z,hodox,0.1.0,0,0,https://github.com/Latias94/hodox,Deterministic navigation on 2D and 3D walkable surfaces
+2026-12-28T07:24:25.254234Z,hodox-avoid,0.1.0,0,0,https://github.com/Latias94/hodox,Stateless deterministic local velocity coordination
+2026-12-28T07:24:36.490388Z,hodox-cook,0.1.0,0,0,https://github.com/Latias94/hodox,Canonical surface compilation and HODX wire formats
+2026-12-28T07:24:50.017999Z,hodox-bake,0.1.0,0,0,https://github.com/Latias94/hodox,Offline surface baking for hodox
+2026-12-28T07:27:09.642657Z,thin-rust-hmac,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-hmac; the first usable version is 0.1.0
+2026-12-28T07:31:46.560781Z,slate-filter,0.2.0,0,0,https://github.com/THMS-S/slate-filter,"Order-preserving static point, batch, and range-emptiness filter over sorted u64 and byte-slice keys using 64-byte polymorphic tiles."
+2026-12-28T07:31:49.807679Z,tscf,0.2.0,0,0,https://github.com/THMS-S/tscf,"Static approximate equivalence, deduplication, and finite Abelian group coboundary filters approaching (n - c) log2(1 / eps) bits."
+2026-12-28T07:32:25.747304Z,espeak-ng-oxide-data-dict-mk,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for mk_dict
+2026-12-28T07:33:06.599588Z,reforge-aa-feature-lookup,0.1.0,0,0,,Query recorded AppArmor feature support and value bytes with Debian libapparmor 4.1.0 lookup semantics.
+2026-12-28T07:33:22.858247Z,subatomic-rs,0.0.5,0,0,https://github.com/bayramkotan/SubAtomic,SubAtomic for Rust: an educational particle-physics toolkit with a zero-dependency CLI and conservation-law checker.
+2026-12-28T07:35:18.175932Z,blefast-cli,0.1.0,0,0,https://github.com/Caqil/blefast,"The blefast command line: check, describe and export scene files, for people and AI agents."
+2026-12-28T07:35:18.841691Z,confwiz-derive,0.1.0,0,0,https://github.com/sivajik34/confwiz,Derive macro for the confwiz crate
+2026-12-28T07:35:22.17695Z,confwiz,0.1.0,0,0,https://github.com/sivajik34/confwiz,Derive an interactive `init` wizard and a commented TOML/YAML config file from your serde config struct
+2026-12-28T07:41:03.472501Z,amax-table,0.1.0,0,0,https://github.com/likun666661/amax-table,"Pure-Rust schemaless columnar JSON table engine (ASTRSC07) with adaptive tiered string codecs, CAS spill, 3-tier Code+CJK inverted recall, and leaf filters"
+2026-12-28T07:42:25.687378Z,espeak-ng-oxide-data-dict-ml,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ml_dict
+2026-12-28T07:43:59.894271Z,reforge-aa-audit-event,0.1.0,0,0,,Map numeric Linux audit message types to Debian libapparmor 4.1.0 event codes without parsing log text.
+2026-12-28T07:44:08.556181Z,qedra-cartridge-web-app,0.3.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"qed cartridge: a web application over a service, in TypeScript"
+2026-12-28T07:44:19.957154Z,qedra-records,0.3.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"Text formats of numbered records, read by the grammar that prints them and edited with every other byte left as it is"
+2026-12-28T07:44:28.998192Z,ui-schema-rust-material-colorful,0.1.1,0,0,https://github.com/allheartsfarm/ui-schema-rust-color,"Unofficial: UI Schema's @ui-schema/material-colorful (bemit), translated to Rust by a pipeline and drawn with egui"
+2026-12-28T07:44:38.776716Z,qedra-ifc,0.3.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"Edits of a building in its own IFC file, every other byte left as it was"
+2026-12-28T07:47:24.201692Z,maomi-ui,0.1.0-preview.4,0,0,https://github.com/whuanle/nsh_maomiui,"TSX components, themes, routing and application services for Native Shell (NSH)"
+2026-12-28T07:47:29.761098Z,mldsa-native-sys,0.1.0,0,0,https://github.com/pq-code-package/mldsa-native,Raw FFI bindings and native build integration for mldsa-native
+2026-12-28T07:47:33.563003Z,maomi-ui-editor,0.1.0-preview.1,0,0,https://github.com/whuanle/nsh_maomiui,Code editor and diff views for Maomi UI and Native Shell (NSH)
+2026-12-28T07:47:34.003731Z,mldsa-native,0.1.0,0,0,https://github.com/pq-code-package/mldsa-native,"no_std, alloc-free, deterministic Rust binding for mldsa-native, a secure, fast and portable implementation of the ML-DSA / FIPS 204 post-quantum cryptography standard under the Post-Quantum Cryptogr…"
+2026-12-28T07:47:41.26619Z,maomi-ui-emoji,0.1.0-preview.1,0,0,https://github.com/whuanle/nsh_maomiui,Emoji picker for Maomi UI and Native Shell (NSH)
+2026-12-28T07:47:49.137462Z,maomi-ui-plot,0.1.0-preview.1,0,0,https://github.com/whuanle/nsh_maomiui,Charts and plotting components for Maomi UI and Native Shell (NSH)
+2026-12-28T07:47:59.073808Z,maomi-ui-rich-editor,0.1.0-preview.1,0,0,https://github.com/whuanle/nsh_maomiui,Rich text editor and document extensions for Maomi UI and Native Shell (NSH)
+2026-12-28T07:48:04.84027Z,whispry-core,0.5.1,0,0,https://github.com/seyallius/whispry,Transcription logic for Whispry. Never prints; reports progress through events.
+2026-12-28T07:48:17.560002Z,whispry,0.5.1,0,0,https://github.com/seyallius/whispry,Local speech-to-text with a friendly terminal UI.
+2026-12-28T07:52:23.61353Z,agoraeus-h3-axum,0.1.2,0,0,,"HTTP/3 and WebTransport transport for agoraeus, compatible with the official Colyseus h3 client."
+2026-12-28T07:52:25.785922Z,espeak-ng-oxide-data-dict-mn,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for mn_dict
+2026-12-28T07:55:14.342733Z,grana-base,0.3.1,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-28T07:55:27.991622Z,grana-core,0.3.1,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-28T07:55:37.839541Z,polyhangul,0.1.0,0,0,https://github.com/clroot/polyhangul,"한글 처리 라이브러리: 자모 분해와 조합, 초성 검색, 조사, 로마자, 표준 발음, 숫자 읽기, 한영 자판 변환"
+2026-12-28T07:55:57.187391Z,grana-flow,0.3.1,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-28T07:56:12.19397Z,vanitor,0.2.2,0,0,https://github.com/h4nz4/vanitor,"Fast vanity address generator for Tor v3 onion services, on CPU (AVX2, NEON) or GPU (OpenCL)"
+2026-12-28T07:56:57.149167Z,grana-graphics,0.3.1,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-28T07:57:19.261808Z,reforge-aa-mountpoint,0.1.0,0,0,,"Find the first usable AppArmor interface path from decoded mount records and supplied probe results, following Debian libapparmor 4.1.0."
+2026-12-28T07:59:11.680489Z,svet-world,0.102.0,0,0,https://github.com/IgorKonovalov/Svet,"Headless, deterministic voxel storage: a brick map, material table, edit ops that report what they changed, spatial queries and chunk streaming"
+2026-12-28T07:59:38.899119Z,straumr-base,0.0.2,0,0,https://github.com/folknor/straumr,"What every crate of the straumr networking stack does with errors, panics, locks, wiping memory, Base64 and the calendar"
+2026-12-28T07:59:43.327416Z,svet-app,0.102.0,0,0,https://github.com/IgorKonovalov/Svet,"Optional winit shell for the voxel engine: window, input, surface and frame loop"
+2026-12-28T07:59:45.515844Z,straumr-crypto,0.0.2,0,0,https://github.com/folknor/straumr,"Pure-Rust cryptography for TLS and X.509: AEADs, digests, ECDH, ML-KEM, ECDSA, RSA, ML-DSA, randomness and key formats."
+2026-12-28T07:59:58.062977Z,svet-sim,0.102.0,0,0,https://github.com/IgorKonovalov/Svet,"Headless, deterministic character collision against a svet-world brick map"
+2026-12-28T08:00:02.83419Z,svet-entity,0.102.0,0,0,https://github.com/IgorKonovalov/Svet,"Headless, deterministic voxel-model entities: rigid parts, fixed-point poses and a ray query"
+2026-12-28T08:00:14.110691Z,svet-audio,0.102.0,0,0,https://github.com/IgorKonovalov/Svet,Spatial audio for the voxel engine: a headless HRTF mixer on the device callback
+2026-12-28T08:01:24.036394Z,lekh,0.1.3,0,0,https://github.com/khajumsanjog/Lekh,"Lekh (lk): a fast, small and safe terminal text editor"
+2026-12-28T08:02:25.583194Z,espeak-ng-oxide-data-dict-mr,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for mr_dict
+2026-12-28T08:03:29.091371Z,overtick-types,0.2.1,0,0,https://github.com/Xerxes-2/overtick,"Screeps game types, constants and rule arithmetic for overtick"
+2026-12-28T08:03:31.552562Z,overtick-pathfinder,0.2.1,0,0,https://github.com/Xerxes-2/overtick,"Screeps' PathFinder in pure Rust, with the official results"
+2026-12-28T08:03:32.836174Z,overtick-rules,0.2.1,0,0,https://github.com/Xerxes-2/overtick,Screeps intent validation shared by the overtick engine and SDK
+2026-12-28T08:03:34.1627Z,overtick-wire,0.2.1,0,0,https://github.com/Xerxes-2/overtick,Binary format between an overtick host and a WASM bot
+2026-12-28T08:03:38.276341Z,overtick-engine,0.2.1,0,0,https://github.com/Xerxes-2/overtick,Deterministic Screeps simulation engine
+2026-12-28T08:06:09.906672Z,caldav-mcp,0.1.0,0,0,https://github.com/xVanTuring/caldav-mcp,CalDAV Calendar MCP server supporting stdio and Streamable HTTP transports
+2026-12-28T08:08:11.993273Z,reforge-aa-procattr,0.1.0,0,0,,"Decode saved AppArmor process attributes into label, mode and byte count using Debian libapparmor 4.1.0 buffer rules."
+2026-12-28T08:08:30.71681Z,grana-evaluate,0.3.1,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-28T08:08:55.917563Z,overtick-sdk,0.2.1,0,0,https://github.com/Xerxes-2/overtick,"Write a Screeps bot in Rust, test it in milliseconds, ship the same .wasm"
+2026-12-28T08:09:35.85673Z,ra6m3-hal,0.1.0,0,0,https://github.com/huiyang233/renesa-hal,Pure Rust Hardware Abstraction Layer (HAL) for Renesas RA6M3 microcontrollers
+2026-12-28T08:10:04.617458Z,hmi-board-bsp,0.1.0,0,0,https://github.com/huiyang233/renesa-hal,Board Support Package for RT-Thread Renesas RA6M3 HMI-Board
+2026-12-28T08:11:41.320515Z,easy_ui_i18n,0.4.0,0,0,https://github.com/huiyang233/easy_ui,"Compile-time TOML internationalization (i18n) proc-macro for Easy UI — zero-RAM, no_std, arbitrary locales"
+2026-12-28T08:12:26.322369Z,espeak-ng-oxide-data-dict-ms,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ms_dict
+2026-12-28T08:12:41.986249Z,grana-offscreen,0.3.1,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-28T08:13:26.40765Z,easy_ui_ra_dave2d,0.4.0,0,0,https://github.com/huiyang233/easy_ui,"Renesas RA (RA6M3/RA6M4/RA8) TES D/AVE 2D GPU hardware acceleration backend for easy_ui (no_std, 0 unsafe)"
+2026-12-28T08:13:37.31915Z,hifi-audio-core,0.1.0,0,0,https://github.com/djbird2046/hifi-audio,Frame-accurate streaming decode for lossless local audio
+2026-12-28T08:15:05.282754Z,karat-audio,0.1.0,0,0,https://github.com/nazhifhaidarputra/digidaw,"Audio streaming that survives device changes: device fallback, resampling, playback timing, a file player, and live waveform and mel data"
+2026-12-28T08:17:12.445435Z,maomi-ui-shader,0.1.0-preview.1,0,0,https://github.com/whuanle/nsh_maomiui,Shader effects and transitions for Maomi UI and Native Shell (NSH)
+2026-12-28T08:17:17.448611Z,maomi-ui-terminal,0.1.0-preview.1,0,0,https://github.com/whuanle/nsh_maomiui,Terminal view for Maomi UI and Native Shell (NSH)
+2026-12-28T08:17:33.170704Z,maomi-ui-text-view,0.1.0-preview.1,0,0,https://github.com/whuanle/nsh_maomiui,"Text, Markdown and HTML document views for Maomi UI and Native Shell (NSH)"
+2026-12-28T08:18:20.593061Z,reins-verus-kernel,0.3.1,0,0,https://github.com/tangent999/rust-rattle-reins,"Verus-verified Rust kernels for LZ compression, batch lower bounds, indexed operations and signed decimal conversion."
+2026-12-28T08:19:11.010992Z,reforge-aa-availability,0.1.0,0,0,,"Replay Debian libapparmor 4.1.0 availability checks from recorded parameter reads and mount results, including retries and Linux error codes."
+2026-12-28T08:19:20.978452Z,hifi-audio-player,0.1.0,0,0,https://github.com/djbird2046/hifi-audio,Native PCM output and transport for HiFi Audio
+2026-12-28T08:19:37.153713Z,overtick-runtime-wasm,0.2.1,0,0,https://github.com/Xerxes-2/overtick,Wasmtime sandbox for overtick bots
