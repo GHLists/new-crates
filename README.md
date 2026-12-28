@@ -8,78 +8,85 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 04:19 UTC
+## Latest list — 2026-12-28 05:19 UTC
 
-New crates published between 2026-12-28 03:22 UTC and 2026-12-28 04:19 UTC.
+New crates published between 2026-12-28 04:19 UTC and 2026-12-28 05:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-28T04-19-22-221951Z.csv)
+[Full CSV](data/new-crates-2026-12-28T05-19-13-266107Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-28 03:22:26 | [espeak-ng-oxide-data-dict-hu](https://crates.io/crates/espeak-ng-oxide-data-dict-hu) | 0.3.0 | 0 | eSpeak NG dictionary data for hu_dict |
-| 2026-12-28 03:22:58 | [cant-build](https://crates.io/crates/cant-build) | 0.0.0 | 0 | Cantainer's builder: Canfiles, locks, and reproducible cans from npm, PyPI and… |
-| 2026-12-28 03:23:00 | [cant-import](https://crates.io/crates/cant-import) | 0.0.0 | 0 | Cantainer's package import: references, descriptors and a pure planner that dra… |
-| 2026-12-28 03:23:27 | [speechrs-capi](https://crates.io/crates/speechrs-capi) | 0.1.0 | 0 | C ABI layer (libspeechrs.so.0) for speechrs |
-| 2026-12-28 03:26:58 | [evmlift](https://crates.io/crates/evmlift) | 0.1.0 | 0 | Solidity (via-IR bytecode + solc metadata) -> verified SSA lift -> Cranelift JI… |
-| 2026-12-28 03:29:09 | [reforge-aa-enabled](https://crates.io/crates/reforge-aa-enabled) | 0.1.0 | 0 | Replay AppArmor aa-enabled exit codes and output presence from recorded probe r… |
-| 2026-12-28 03:30:14 | [tailsvm](https://crates.io/crates/tailsvm) | 0.2.0 | 0 | Numerical core of tailsvm: lower-tail CVaR, Wasserstein-1, tail-risk ranking an… |
-| 2026-12-28 03:31:32 | [inline-blob-macros](https://crates.io/crates/inline-blob-macros) | 0.2.0 | 0 | Procedural macro and streaming ELF, Mach-O, and COFF archive writer for inline-… |
-| 2026-12-28 03:32:12 | [sealedit-cache](https://crates.io/crates/sealedit-cache) | 0.1.1 | 0 | Key cache implementation (epoch-aware) |
-| 2026-12-28 03:32:14 | [sealedit-core](https://crates.io/crates/sealedit-core) | 0.1.1 | 0 | Core domain types, frozen v1 format, crypto, keystore and key tree |
-| 2026-12-28 03:32:17 | [sealedit-carrier](https://crates.io/crates/sealedit-carrier) | 0.1.1 | 0 | memfd-backed plaintext carriers and editor handoff |
-| 2026-12-28 03:32:18 | [sealedit-editor](https://crates.io/crates/sealedit-editor) | 0.1.1 | 0 | External editor specification, spawn rules and tmpdir isolation |
-| 2026-12-28 03:32:20 | [sealedit-platform](https://crates.io/crates/sealedit-platform) | 0.1.1 | 0 | Platform backends (mlock, file locking) and startup capability injection |
-| 2026-12-28 03:32:26 | [espeak-ng-oxide-data-dict-hy](https://crates.io/crates/espeak-ng-oxide-data-dict-hy) | 0.3.0 | 0 | eSpeak NG dictionary data for hy_dict |
-| 2026-12-28 03:34:16 | [vorbisac3rs-core](https://crates.io/crates/vorbisac3rs-core) | 0.1.0 | 0 | Pure-Rust core engine for vorbisac3rs |
-| 2026-12-28 03:39:49 | [reforge-aa-exec-target](https://crates.io/crates/reforge-aa-exec-target) | 0.1.0 | 0 | Preview the AppArmor aa-exec target name and transition timing from namespace a… |
-| 2026-12-28 03:42:25 | [espeak-ng-oxide-data-dict-ia](https://crates.io/crates/espeak-ng-oxide-data-dict-ia) | 0.3.0 | 0 | eSpeak NG dictionary data for ia_dict |
-| 2026-12-28 03:43:33 | [warpin-tauri-harness](https://crates.io/crates/warpin-tauri-harness) | 0.1.0 | 0 | Open Tauri v2 desktop harness plugin for universal OS drag-and-drop, zero-Base6… |
-| 2026-12-28 03:43:46 | [warpin-media-local](https://crates.io/crates/warpin-media-local) | 0.1.0 | 0 | Open local heavy-media probe and windowed read engine (video, audio, PDF vision… |
-| 2026-12-28 03:45:10 | [hexga_locale](https://crates.io/crates/hexga_locale) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-12-28 03:45:12 | [hexga_internationalization](https://crates.io/crates/hexga_internationalization) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-12-28 03:45:15 | [hexga_i18n](https://crates.io/crates/hexga_i18n) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-12-28 03:45:18 | [hexga_trajectory](https://crates.io/crates/hexga_trajectory) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-12-28 03:45:23 | [vorbisac3rs](https://crates.io/crates/vorbisac3rs) | 0.1.0 | 0 | Pure-Rust Dolby AC-3 (ATSC A/52) & Ogg Vorbis encoder engines with FFmpeg-verif… |
-| 2026-12-28 03:46:13 | [swc_next_css_parser](https://crates.io/crates/swc_next_css_parser) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-28 03:46:22 | [swc_next_formatter_css](https://crates.io/crates/swc_next_formatter_css) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-28 03:46:30 | [swc_next_formatter_markup](https://crates.io/crates/swc_next_formatter_markup) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-28 03:46:38 | [swc_next_markup_parser](https://crates.io/crates/swc_next_markup_parser) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-28 03:46:47 | [swc_next_plugin_backend_js](https://crates.io/crates/swc_next_plugin_backend_js) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-28 03:48:21 | [kubai-icons](https://crates.io/crates/kubai-icons) | 0.35.2 | 0 | Kubai Icons in every style, with their hover motion, as SVG for any Rust render… |
-| 2026-12-28 03:49:06 | [submodular-coordination](https://crates.io/crates/submodular-coordination) | 0.1.0 | 0 | Multi-agent submodular coordination with per-instance optimality certificates:… |
-| 2026-12-28 03:50:31 | [reforge-aa-cache-entry](https://crates.io/crates/reforge-aa-cache-entry) | 0.1.0 | 0 | Preview which AppArmor cache entries aa-load selects in a direct directory scan… |
-| 2026-12-28 03:52:26 | [espeak-ng-oxide-data-dict-id](https://crates.io/crates/espeak-ng-oxide-data-dict-id) | 0.3.0 | 0 | eSpeak NG dictionary data for id_dict |
-| 2026-12-28 03:53:24 | [swc_next_plugin_backend_wasmtime](https://crates.io/crates/swc_next_plugin_backend_wasmtime) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-28 03:56:28 | [hyperlane-plugin-sse-backpressure](https://crates.io/crates/hyperlane-plugin-sse-backpressure) | 24.117.0 | 0 | Zero-overhead Server-Sent Events (SSE) stream admission, slow-consumer backpres… |
-| 2026-12-28 03:56:32 | [vorbisac3rs-capi](https://crates.io/crates/vorbisac3rs-capi) | 0.1.0 | 0 | C ABI layer (libvorbisac3rs.so.0) for vorbisac3rs |
-| 2026-12-28 03:58:09 | [pwjs_regress](https://crates.io/crates/pwjs_regress) | 0.1.0-alpha.1 | 0 | A copy of the crate regress with changes for the JavaScript engine pwjs. Use re… |
-| 2026-12-28 03:58:18 | [pwjs_syntax](https://crates.io/crates/pwjs_syntax) | 0.1.0-alpha.1 | 0 | The parser of the JavaScript engine pwjs. Use the crate pwjs instead |
-| 2026-12-28 03:58:26 | [pwjs_bytecode](https://crates.io/crates/pwjs_bytecode) | 0.1.0-alpha.1 | 0 | The bytecode compiler of the JavaScript engine pwjs. Use the crate pwjs instead |
-| 2026-12-28 03:58:31 | [pwjs_gc](https://crates.io/crates/pwjs_gc) | 0.1.0-alpha.1 | 0 | The garbage collector of the JavaScript engine pwjs. Use the crate pwjs instead |
-| 2026-12-28 03:58:56 | [pwjs_runtime](https://crates.io/crates/pwjs_runtime) | 0.1.0-alpha.1 | 0 | The interpreter and the standard library of the JavaScript engine pwjs. Use the… |
-| 2026-12-28 04:00:02 | [myiam](https://crates.io/crates/myiam) | 0.1.1 | 0 | MyIAM server SDK for Rust: access token verification and REST API client |
-| 2026-12-28 04:00:10 | [relam-audit](https://crates.io/crates/relam-audit) | 0.1.0 | 0 | Relaminarization hysteresis audit: sweep a governed system up, down, and after… |
-| 2026-12-28 04:00:36 | [flow-module-sdk-sys](https://crates.io/crates/flow-module-sdk-sys) | 0.1.0 | 0 | Raw bindings of flow_module.h, the C ABI of Flow's third-party modules |
-| 2026-12-28 04:00:47 | [flow-module-sdk](https://crates.io/crates/flow-module-sdk) | 0.1.0 | 0 | Rust SDK of Flow's third-party modules |
-| 2026-12-28 04:01:22 | [reforge-aa-profiles](https://crates.io/crates/reforge-aa-profiles) | 0.1.0 | 0 | Rebuild the aa-status profile report and mode counts from saved AppArmor name a… |
-| 2026-12-28 04:01:44 | [opticalrs-core](https://crates.io/crates/opticalrs-core) | 0.1.0 | 0 | Pure-Rust core engine for opticalrs |
-| 2026-12-28 04:02:25 | [espeak-ng-oxide-data-dict-io](https://crates.io/crates/espeak-ng-oxide-data-dict-io) | 0.3.0 | 0 | eSpeak NG dictionary data for io_dict |
-| 2026-12-28 04:03:28 | [swc_next_plugin_runtime](https://crates.io/crates/swc_next_plugin_runtime) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-28 04:05:08 | [docmark-core](https://crates.io/crates/docmark-core) | 0.1.0 | 0 | Parser, validator and safe HTML renderer for DocMark (.dmk) documents, with exa… |
-| 2026-12-28 04:05:36 | [docmark-cli](https://crates.io/crates/docmark-cli) | 0.1.0 | 0 | The docmark command: check, render to HTML and inspect DocMark (.dmk) documents. |
-| 2026-12-28 04:05:44 | [docmark-lsp](https://crates.io/crates/docmark-lsp) | 0.1.0 | 0 | Language Server Protocol (LSP) server for DocMark (.dmk) documents. |
-| 2026-12-28 04:07:34 | [klpod221-core](https://crates.io/crates/klpod221-core) | 0.3.0 | 0 | Pure-Rust ecosystem utilities (app paths, structured logging, GitHub release up… |
-| 2026-12-28 04:07:42 | [klpod221-ui](https://crates.io/crates/klpod221-ui) | 0.3.0 | 0 | Reusable pure-Rust GPUI component library, bundled Lucide icons, and dynamic th… |
-| 2026-12-28 04:07:59 | [klpod221-gpui](https://crates.io/crates/klpod221-gpui) | 0.3.0 | 0 | Shared GPUI app shell foundation (TokioRuntime bridge, theme controller) for kl… |
-| 2026-12-28 04:09:24 | [pwjs_jit](https://crates.io/crates/pwjs_jit) | 0.1.0-alpha.1 | 0 | The JIT compiler of the JavaScript engine pwjs. Use the crate pwjs instead |
-| 2026-12-28 04:12:08 | [reforge-aa-apache-hats](https://crates.io/crates/reforge-aa-apache-hats) | 0.1.0 | 0 | Preview the ordered AppArmor hat names for a resolved Apache request without ru… |
-| 2026-12-28 04:12:25 | [espeak-ng-oxide-data-dict-is](https://crates.io/crates/espeak-ng-oxide-data-dict-is) | 0.3.0 | 0 | eSpeak NG dictionary data for is_dict |
-| 2026-12-28 04:12:29 | [opticalrs](https://crates.io/crates/opticalrs) | 0.1.0 | 0 | Pure-Rust Blu-ray MPLS/CLPI, DVD IFO/VOB, and ISO9660/UDF optical disc I/O engi… |
-| 2026-12-28 04:12:30 | [oxymobi](https://crates.io/crates/oxymobi) | 0.1.0 | 0 | Pure-Rust port of libmobi for handling Mobipocket/Kindle (MOBI) ebook documents |
-| 2026-12-28 04:13:40 | [swc_next_ecma_react_compiler](https://crates.io/crates/swc_next_ecma_react_compiler) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-28 04:16:05 | [authistic](https://crates.io/crates/authistic) | 0.1.0 | 0 | Operating-system credential verification for Linux, macOS, and Windows |
-| 2026-12-28 04:16:14 | [bailey-broker](https://crates.io/crates/bailey-broker) | 0.0.0 | 0 | The built-in HTTP egress broker bailey spawns beside the sandbox |
-| 2026-12-28 04:19:16 | [deadband-sync](https://crates.io/crates/deadband-sync) | 0.1.0 | 0 | Deadband-gated state synchronisation for replicas: sync only when estimated div… |
+| 2026-12-28 04:19:53 | [pwjs](https://crates.io/crates/pwjs) | 0.1.0-alpha.1 | 0 | A JavaScript engine to embed in Rust programs |
+| 2026-12-28 04:22:15 | [hyperlane-plugin-accept-language-redirect](https://crates.io/crates/hyperlane-plugin-accept-language-redirect) | 24.133.0 | 0 | Zero-allocation RFC 9110 §12.5.4 and BCP 47 Accept-Language weighted quality lo… |
+| 2026-12-28 04:22:26 | [espeak-ng-oxide-data-dict-it](https://crates.io/crates/espeak-ng-oxide-data-dict-it) | 0.3.0 | 0 | eSpeak NG dictionary data for it_dict |
+| 2026-12-28 04:22:42 | [hyperlane-plugin-blue-green](https://crates.io/crates/hyperlane-plugin-blue-green) | 24.133.0 | 0 | Lock-free zero-downtime Blue/Green deployment router and traffic cutover govern… |
+| 2026-12-28 04:22:49 | [activeadmin-core](https://crates.io/crates/activeadmin-core) | 0.3.0 | 0 | The framework-free core of ActiveAdmin: resources, fields, permissions, history… |
+| 2026-12-28 04:22:51 | [activeadmin-ui](https://crates.io/crates/activeadmin-ui) | 0.3.0 | 0 | The built interface of ActiveAdmin, embedded as files for an adapter to serve |
+| 2026-12-28 04:22:55 | [activeadmin-http](https://crates.io/crates/activeadmin-http) | 0.3.0 | 0 | The axum adapter of ActiveAdmin: serves the panel and its built-in interface ov… |
+| 2026-12-28 04:22:56 | [activeadmin-loco](https://crates.io/crates/activeadmin-loco) | 0.3.0 | 0 | The Loco adapter of ActiveAdmin: signs users in with the app's JWT and stores f… |
+| 2026-12-28 04:22:59 | [reforge-pam-apparmor](https://crates.io/crates/reforge-pam-apparmor) | 0.1.0 | 0 | Check Debian pam_apparmor module arguments and resolve their hat order and debu… |
+| 2026-12-28 04:23:16 | [panes-charts](https://crates.io/crates/panes-charts) | 0.1.1 | 0 | Interactive, renderer-independent charts for Panes layouts |
+| 2026-12-28 04:23:31 | [opticalrs-capi](https://crates.io/crates/opticalrs-capi) | 0.1.0 | 0 | C ABI layer (libbluray.so.2) for opticalrs |
+| 2026-12-28 04:24:05 | [panes-leptos](https://crates.io/crates/panes-leptos) | 0.1.1 | 0 | Reactive Panes layouts, controls and charts for Leptos CSR |
+| 2026-12-28 04:25:39 | [trusted-database-migrations](https://crates.io/crates/trusted-database-migrations) | 1.0.0-rc.1 | 0 | Runs the trusted-database-migrations tools for PostgreSQL and MongoDB from a Ru… |
+| 2026-12-28 04:26:16 | [hyperlane-plugin-content-security-nonce](https://crates.io/crates/hyperlane-plugin-content-security-nonce) | 24.133.0 | 0 | Zero-overhead per-request cryptographic Content-Security-Policy (CSP) nonce gen… |
+| 2026-12-28 04:27:26 | [gekkzero-core](https://crates.io/crates/gekkzero-core) | 0.3.0 | 0 | Math, 24-state error-state Kalman filter and integrity statistics of the GekkZe… |
+| 2026-12-28 04:27:32 | [gekkzero-graph](https://crates.io/crates/gekkzero-graph) | 0.3.0 | 0 | Reader for .ggtile road tiles, S2 cell indexing and a multi-hypothesis road mat… |
+| 2026-12-28 04:27:40 | [gekkzero-anti-spoof](https://crates.io/crates/gekkzero-anti-spoof) | 0.3.0 | 0 | GNSS jamming, spoofing and multipath detectors and the trust state machine of t… |
+| 2026-12-28 04:27:49 | [gekkzero-fusion](https://crates.io/crates/gekkzero-fusion) | 0.3.0 | 0 | The GekkZero positioning engine: fuses IMU, GNSS, barometer and vehicle speed a… |
+| 2026-12-28 04:27:56 | [gekkzero-runtime](https://crates.io/crates/gekkzero-runtime) | 0.3.0 | 0 | Lock-free ring buffers that feed sensor callbacks from other threads into the G… |
+| 2026-12-28 04:30:19 | [deadband-link-unoq](https://crates.io/crates/deadband-link-unoq) | 0.1.0 | 0 | The deadband-link queue remade for the Arduino Uno Q: deadband + heartbeat admi… |
+| 2026-12-28 04:32:26 | [espeak-ng-oxide-data-dict-ja](https://crates.io/crates/espeak-ng-oxide-data-dict-ja) | 0.3.0 | 0 | eSpeak NG dictionary data for ja_dict |
+| 2026-12-28 04:34:21 | [reforge-aa-header-lists](https://crates.io/crates/reforge-aa-header-lists) | 0.1.0 | 0 | Generate AppArmor address family and capability lists from saved C preprocessor… |
+| 2026-12-28 04:34:28 | [hwaccelrs-core](https://crates.io/crates/hwaccelrs-core) | 0.1.0 | 0 | Pure-Rust core engine for hwaccelrs |
+| 2026-12-28 04:35:48 | [thin-rust-stack](https://crates.io/crates/thin-rust-stack) | 0.1.0 | 0 | How much stack the running thread has left, a typed refusal before a deep recur… |
+| 2026-12-28 04:36:27 | [hyperlane-plugin-cross-origin-resource-policy](https://crates.io/crates/hyperlane-plugin-cross-origin-resource-policy) | 24.133.0 | 0 | Zero-allocation hot-path Fetch/WHATWG Cross-Origin-Resource-Policy (CORP) middl… |
+| 2026-12-28 04:37:35 | [gekkzero](https://crates.io/crates/gekkzero) | 0.3.0 | 0 | Positioning engine that fuses IMU, GNSS, barometer and vehicle speed, bridges G… |
+| 2026-12-28 04:41:27 | [gauss-markov](https://crates.io/crates/gauss-markov) | 0.1.0 | 0 | Gauss Markov — Rust implementation with the SuperInstance polyformalism canary… |
+| 2026-12-28 04:42:26 | [espeak-ng-oxide-data-dict-jbo](https://crates.io/crates/espeak-ng-oxide-data-dict-jbo) | 0.3.0 | 0 | eSpeak NG dictionary data for jbo_dict |
+| 2026-12-28 04:43:17 | [yacordis-ipc](https://crates.io/crates/yacordis-ipc) | 0.1.0 | 0 | Language-agnostic out-of-process component host and wire protocol for yacordis |
+| 2026-12-28 04:43:28 | [yacordis-node](https://crates.io/crates/yacordis-node) | 0.1.0 | 0 | Out-of-process Node.js and TypeScript component loader for yacordis |
+| 2026-12-28 04:43:31 | [wavegraph-guitar](https://crates.io/crates/wavegraph-guitar) | 0.3.0 | 0 | Pitch-bendable Karplus-Strong guitar for WaveGraph |
+| 2026-12-28 04:45:33 | [hwaccelrs](https://crates.io/crates/hwaccelrs) | 0.1.0 | 0 | Pure-Rust unified HWAccel device/frames context, buffer pool, format negotiatio… |
+| 2026-12-28 04:45:49 | [reforge-aa-browser-include](https://crates.io/crates/reforge-aa-browser-include) | 0.1.0 | 0 | Preview the browser include name selected by Debian AppArmor aa-update-browser… |
+| 2026-12-28 04:47:40 | [gekkzero-replay](https://crates.io/crates/gekkzero-replay) | 0.3.0 | 0 | Record and replay GekkZero sensor traces (MCAP, JSON Lines), and score the engi… |
+| 2026-12-28 04:48:18 | [strided-multilinear](https://crates.io/crates/strided-multilinear) | 0.1.0 | 0 | Executor for cuEquivariance-style segmented polynomials (sparse multilinear for… |
+| 2026-12-28 04:52:26 | [espeak-ng-oxide-data-dict-ka](https://crates.io/crates/espeak-ng-oxide-data-dict-ka) | 0.3.0 | 0 | eSpeak NG dictionary data for ka_dict |
+| 2026-12-28 04:52:35 | [graph-spectral](https://crates.io/crates/graph-spectral) | 0.1.0 | 0 | Spectral graph theory: eigenvalues, Laplacian, spectral clustering, Cheeger con… |
+| 2026-12-28 04:53:38 | [spicyapi](https://crates.io/crates/spicyapi) | 0.1.0 | 0 | Rust client for the SpicyAPI generative media and chat completion API. |
+| 2026-12-28 04:54:20 | [hc-crc32](https://crates.io/crates/hc-crc32) | 3.0.0 | 0 | CRC-32 of IEEE 802.3, computed eight bytes at a time in four interleaved lanes,… |
+| 2026-12-28 04:56:30 | [hwaccelrs-capi](https://crates.io/crates/hwaccelrs-capi) | 0.1.0 | 0 | C ABI layer (libhwaccelrs.so.0) for hwaccelrs |
+| 2026-12-28 04:56:45 | [nooken](https://crates.io/crates/nooken) | 0.3.0 | 0 | Typed Rust API for Nooken WebAssembly plugins |
+| 2026-12-28 04:56:48 | [reforge-aa-init-dispatch](https://crates.io/crates/reforge-aa-init-dispatch) | 0.1.0 | 0 | Predict Debian AppArmor SysV init actions, diagnostics and exit codes from reco… |
+| 2026-12-28 04:57:41 | [gekkzero-cli](https://crates.io/crates/gekkzero-cli) | 0.3.0 | 0 | Command line tool "gekkzero": run the simulated benchmark, and record, inspect… |
+| 2026-12-28 04:57:52 | [sisa-healthz-core](https://crates.io/crates/sisa-healthz-core) | 0.1.0 | 0 | Health check contract, registry, probes and reports of Sisa Healthz |
+| 2026-12-28 04:57:55 | [sisa-healthz-http](https://crates.io/crates/sisa-healthz-http) | 0.1.0 | 0 | The /livez, /readyz and /health answers of Sisa Healthz as plain data, for any… |
+| 2026-12-28 04:58:10 | [sisa-healthz-grpc](https://crates.io/crates/sisa-healthz-grpc) | 0.1.0 | 0 | The grpc.health.v1.Health service of Sisa Healthz, for gRPC and Connect clients… |
+| 2026-12-28 04:58:24 | [sisa-healthz-postgres](https://crates.io/crates/sisa-healthz-postgres) | 0.1.0 | 0 | A PostgreSQL health check for Sisa Healthz, on an sqlx pool |
+| 2026-12-28 04:58:33 | [sisa-healthz-redis](https://crates.io/crates/sisa-healthz-redis) | 0.1.0 | 0 | A Redis health check for Sisa Healthz, on any redis-rs async connection |
+| 2026-12-28 05:01:46 | [ffths-core](https://crates.io/crates/ffths-core) | 0.1.0 | 0 | Core Ship of Theseus plank registry, LD_PRELOAD composer, and hull auditor for… |
+| 2026-12-28 05:02:16 | [hyperlane-plugin-json-depth-guard](https://crates.io/crates/hyperlane-plugin-json-depth-guard) | 24.133.0 | 0 | Zero-DOM streaming SIMD RFC 8259 JSON structural depth, key/array/string/payloa… |
+| 2026-12-28 05:02:25 | [espeak-ng-oxide-data-dict-kaa](https://crates.io/crates/espeak-ng-oxide-data-dict-kaa) | 0.3.0 | 0 | eSpeak NG dictionary data for kaa_dict |
+| 2026-12-28 05:03:38 | [agent-manifold](https://crates.io/crates/agent-manifold) | 0.1.0 | 0 | Agent parameter spaces as differentiable manifolds: policy, belief, and transit… |
+| 2026-12-28 05:04:10 | [alpha2-host-worker](https://crates.io/crates/alpha2-host-worker) | 0.0.0 | 0 | Worker processes of native alpha2 hosts: framed pipes, deadlines and cancels, r… |
+| 2026-12-28 05:04:12 | [alpha2-host-readers](https://crates.io/crates/alpha2-host-readers) | 0.0.0 | 0 | Reads documents and fonts for native alpha2 hosts in processes of their own, wi… |
+| 2026-12-28 05:04:33 | [linearspan-vml](https://crates.io/crates/linearspan-vml) | 0.1.6 | 0 | Zero-dependency pure-Rust SIMD vector math library (exp, expm1, ln, log1p, sqrt… |
+| 2026-12-28 05:04:42 | [sisa-healthz-nats](https://crates.io/crates/sisa-healthz-nats) | 0.1.0 | 0 | A NATS health check for Sisa Healthz, on an async-nats client |
+| 2026-12-28 05:04:51 | [linearspan-fft](https://crates.io/crates/linearspan-fft) | 0.1.6 | 0 | Pure-Rust PocketFFT-style FFT, RFFT, and DCT-II/III engine with zero external d… |
+| 2026-12-28 05:07:39 | [gekkzero-graphc](https://crates.io/crates/gekkzero-graphc) | 0.3.0 | 0 | Compiler and checker for .ggtile road tiles used by the GekkZero road matcher. |
+| 2026-12-28 05:07:42 | [fi-auth](https://crates.io/crates/fi-auth) | 0.4.1 | 0 | Fields Intelligence OIDC login and short-lived access-token printing for Goose… |
+| 2026-12-28 05:07:50 | [reforge-aa-homedirs](https://crates.io/crates/reforge-aa-homedirs) | 0.1.0 | 0 | Render the Debian AppArmor home.d/ubuntu file from the final apparmor/homedirs… |
+| 2026-12-28 05:11:48 | [markmot](https://crates.io/crates/markmot) | 0.1.0 | 0 | A Markdown formatter made for AI agents, for pages read on GitHub, GitLab and M… |
+| 2026-12-28 05:12:26 | [espeak-ng-oxide-data-dict-kk](https://crates.io/crates/espeak-ng-oxide-data-dict-kk) | 0.3.0 | 0 | eSpeak NG dictionary data for kk_dict |
+| 2026-12-28 05:12:35 | [ffths](https://crates.io/crates/ffths) | 0.1.0 | 0 | FF-Theseus CLI: incremental LD_PRELOAD orchestrator and Ship of Theseus auditor… |
+| 2026-12-28 05:13:07 | [axlo](https://crates.io/crates/axlo) | 0.0.1 | 0 | Reserved crate name — Primitive Systems. |
+| 2026-12-28 05:13:13 | [obsid](https://crates.io/crates/obsid) | 0.0.1 | 0 | Reserved crate name — Primitive Systems. |
+| 2026-12-28 05:13:16 | [hyperlane-plugin-msgpack-codec](https://crates.io/crates/hyperlane-plugin-msgpack-codec) | 24.133.0 | 0 | Zero-dependency MessagePack binary HTTP content-negotiation, streaming structur… |
+| 2026-12-28 05:14:43 | [sisa-healthz](https://crates.io/crates/sisa-healthz) | 0.1.0 | 0 | Kubernetes-style health checks for Rust services: /livez and /readyz probes, a… |
+| 2026-12-28 05:14:50 | [algebraic-geometry](https://crates.io/crates/algebraic-geometry) | 0.1.0 | 0 | Algebraic geometry in Rust — varieties, ideals, Groebner bases, affine and proj… |
+| 2026-12-28 05:15:00 | [archmonitor-queries](https://crates.io/crates/archmonitor-queries) | 0.8.0 | 0 | Runs the rules of archMonitor that are written in SQL, with limits on time and… |
+| 2026-12-28 05:19:02 | [reforge-aa-maintscript](https://crates.io/crates/reforge-aa-maintscript) | 0.1.0 | 0 | Preview Debian AppArmor package maintainer script actions for install, upgrade,… |
+| 2026-12-28 05:19:11 | [bile-math](https://crates.io/crates/bile-math) | 0.1.0 | 0 | Math helpers for bile |
 
 ## Data source
 

@@ -1,0 +1,72 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T04:19:53.23514Z,pwjs,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwjs,A JavaScript engine to embed in Rust programs
+2026-12-28T04:22:15.730546Z,hyperlane-plugin-accept-language-redirect,24.133.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Zero-allocation RFC 9110 §12.5.4 and BCP 47 Accept-Language weighted quality locale negotiation and automatic localized URL prefix/subdomain redirect middleware plugin for Hyperlane featuring 16B NEO…
+2026-12-28T04:22:26.248238Z,espeak-ng-oxide-data-dict-it,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for it_dict
+2026-12-28T04:22:42.892668Z,hyperlane-plugin-blue-green,24.133.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Lock-free zero-downtime Blue/Green deployment router and traffic cutover governor middleware plugin for Hyperlane featuring atomic slot switching and cooldown-guarded instant cutover/rollback, gradua…"
+2026-12-28T04:22:49.03141Z,activeadmin-core,0.3.0,0,0,https://github.com/TOMOSIA-VIETNAM/activeadmin,"The framework-free core of ActiveAdmin: resources, fields, permissions, history and the rules around them"
+2026-12-28T04:22:51.655046Z,activeadmin-ui,0.3.0,0,0,https://github.com/TOMOSIA-VIETNAM/activeadmin,"The built interface of ActiveAdmin, embedded as files for an adapter to serve"
+2026-12-28T04:22:55.142798Z,activeadmin-http,0.3.0,0,0,https://github.com/TOMOSIA-VIETNAM/activeadmin,The axum adapter of ActiveAdmin: serves the panel and its built-in interface over HTTP
+2026-12-28T04:22:56.852252Z,activeadmin-loco,0.3.0,0,0,https://github.com/TOMOSIA-VIETNAM/activeadmin,The Loco adapter of ActiveAdmin: signs users in with the app's JWT and stores files in its storage
+2026-12-28T04:22:59.118223Z,reforge-pam-apparmor,0.1.0,0,0,,Check Debian pam_apparmor module arguments and resolve their hat order and debug flag offline.
+2026-12-28T04:23:16.531638Z,panes-charts,0.1.1,0,0,https://github.com/jostled-org/panes,"Interactive, renderer-independent charts for Panes layouts"
+2026-12-28T04:23:31.327284Z,opticalrs-capi,0.1.0,0,0,https://github.com/sharriffajar/opticalrs,C ABI layer (libbluray.so.2) for opticalrs
+2026-12-28T04:24:05.896926Z,panes-leptos,0.1.1,0,0,https://github.com/jostled-org/panes,"Reactive Panes layouts, controls and charts for Leptos CSR"
+2026-12-28T04:25:39.262017Z,trusted-database-migrations,1.0.0-rc.1,0,0,https://github.com/ofri-peretz/trusted-database-migrations,Runs the trusted-database-migrations tools for PostgreSQL and MongoDB from a Rust project.
+2026-12-28T04:26:16.876098Z,hyperlane-plugin-content-security-nonce,24.133.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-overhead per-request cryptographic Content-Security-Policy (CSP) nonce generator, header injector, and streaming HTML script/style auto-nonce stamper plugin for Hyperlane combining CSPRNG-seeded…"
+2026-12-28T04:27:26.374447Z,gekkzero-core,0.3.0,0,0,https://github.com/GekkGo/gekkzero,"Math, 24-state error-state Kalman filter and integrity statistics of the GekkZero positioning engine. no_std, no heap."
+2026-12-28T04:27:32.900305Z,gekkzero-graph,0.3.0,0,0,https://github.com/GekkGo/gekkzero,"Reader for .ggtile road tiles, S2 cell indexing and a multi-hypothesis road matcher for GekkZero. no_std, no heap."
+2026-12-28T04:27:40.886044Z,gekkzero-anti-spoof,0.3.0,0,0,https://github.com/GekkGo/gekkzero,"GNSS jamming, spoofing and multipath detectors and the trust state machine of the GekkZero positioning engine. no_std, no heap."
+2026-12-28T04:27:49.142983Z,gekkzero-fusion,0.3.0,0,0,https://github.com/GekkGo/gekkzero,"The GekkZero positioning engine: fuses IMU, GNSS, barometer and vehicle speed and checks GNSS integrity. no_std, no heap."
+2026-12-28T04:27:56.922746Z,gekkzero-runtime,0.3.0,0,0,https://github.com/GekkGo/gekkzero,Lock-free ring buffers that feed sensor callbacks from other threads into the GekkZero positioning engine.
+2026-12-28T04:30:19.881409Z,deadband-link-unoq,0.1.0,0,0,https://github.com/SuperInstance/deadband-link-unoq,"The deadband-link queue remade for the Arduino Uno Q: deadband + heartbeat admission, priority store-and-forward, windowed packer with a gamma+H=C ledger — C++ header for the MCU, Rust mirror for hos…"
+2026-12-28T04:32:26.366231Z,espeak-ng-oxide-data-dict-ja,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ja_dict
+2026-12-28T04:34:21.905936Z,reforge-aa-header-lists,0.1.0,0,0,,Generate AppArmor address family and capability lists from saved C preprocessor macro dumps.
+2026-12-28T04:34:28.927557Z,hwaccelrs-core,0.1.0,0,0,https://github.com/sharriffajar/hwaccelrs,Pure-Rust core engine for hwaccelrs
+2026-12-28T04:35:48.489645Z,thin-rust-stack,0.1.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,"How much stack the running thread has left, a typed refusal before a deep recursion overflows it, a computation on a stack of a stated size, and a budget counted in levels"
+2026-12-28T04:36:27.836077Z,hyperlane-plugin-cross-origin-resource-policy,24.133.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path Fetch/WHATWG Cross-Origin-Resource-Policy (CORP) middleware plugin for Hyperlane validating Sec-Fetch-Site, Origin, Referer, Host, Sec-Fetch-Mode, and Sec-Fetch-Dest headers…"
+2026-12-28T04:37:35.049524Z,gekkzero,0.3.0,0,0,https://github.com/GekkGo/gekkzero,"Positioning engine that fuses IMU, GNSS, barometer and vehicle speed, bridges GNSS outages by dead reckoning and reports how far GNSS can be trusted. no_std, no heap."
+2026-12-28T04:41:27.587787Z,gauss-markov,0.1.0,0,0,https://github.com/SuperInstance/gauss-markov,Gauss Markov — Rust implementation with the SuperInstance polyformalism canary wired in.
+2026-12-28T04:42:26.195089Z,espeak-ng-oxide-data-dict-jbo,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for jbo_dict
+2026-12-28T04:43:17.289053Z,yacordis-ipc,0.1.0,0,0,https://github.com/Leawind/yacordis,Language-agnostic out-of-process component host and wire protocol for yacordis
+2026-12-28T04:43:28.85545Z,yacordis-node,0.1.0,0,0,https://github.com/Leawind/yacordis,Out-of-process Node.js and TypeScript component loader for yacordis
+2026-12-28T04:43:31.050159Z,wavegraph-guitar,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,Pitch-bendable Karplus-Strong guitar for WaveGraph
+2026-12-28T04:45:33.633801Z,hwaccelrs,0.1.0,0,0,https://github.com/sharriffajar/hwaccelrs,"Pure-Rust unified HWAccel device/frames context, buffer pool, format negotiation, and zero-copy transfer scheduler."
+2026-12-28T04:45:49.066992Z,reforge-aa-browser-include,0.1.0,0,0,,Preview the browser include name selected by Debian AppArmor aa-update-browser from offline profile bytes.
+2026-12-28T04:47:40.322019Z,gekkzero-replay,0.3.0,0,0,https://github.com/GekkGo/gekkzero,"Record and replay GekkZero sensor traces (MCAP, JSON Lines), and score the engine on simulated drives."
+2026-12-28T04:48:18.427932Z,strided-multilinear,0.1.0,0,0,https://github.com/tensor4all/strided-rs,Executor for cuEquivariance-style segmented polynomials (sparse multilinear forms): fused sparse gather/segment/accumulate over strided CPU buffers.
+2026-12-28T04:52:26.188271Z,espeak-ng-oxide-data-dict-ka,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ka_dict
+2026-12-28T04:52:35.654934Z,graph-spectral,0.1.0,0,0,https://github.com/SuperInstance/graph-spectral,"Spectral graph theory: eigenvalues, Laplacian, spectral clustering, Cheeger constant, Fiedler vector, graph partitioning"
+2026-12-28T04:53:38.670064Z,spicyapi,0.1.0,0,0,https://github.com/spicyapi-ai/spicyapi-rust,Rust client for the SpicyAPI generative media and chat completion API.
+2026-12-28T04:54:20.139589Z,hc-crc32,3.0.0,0,0,https://github.com/riya-amemiya/happy-cracking,"CRC-32 of IEEE 802.3, computed eight bytes at a time in four interleaved lanes, without dependencies, written for happy-cracking"
+2026-12-28T04:56:30.302368Z,hwaccelrs-capi,0.1.0,0,0,https://github.com/sharriffajar/hwaccelrs,C ABI layer (libhwaccelrs.so.0) for hwaccelrs
+2026-12-28T04:56:45.546551Z,nooken,0.3.0,0,0,https://github.com/nooken-dev/nooken,Typed Rust API for Nooken WebAssembly plugins
+2026-12-28T04:56:48.974633Z,reforge-aa-init-dispatch,0.1.0,0,0,,"Predict Debian AppArmor SysV init actions, diagnostics and exit codes from recorded host and container conditions."
+2026-12-28T04:57:41.646785Z,gekkzero-cli,0.3.0,0,0,https://github.com/GekkGo/gekkzero,"Command line tool ""gekkzero"": run the simulated benchmark, and record, inspect and replay sensor traces."
+2026-12-28T04:57:52.855775Z,sisa-healthz-core,0.1.0,0,0,https://github.com/sisaio/sisa-healthz-rs,"Health check contract, registry, probes and reports of Sisa Healthz"
+2026-12-28T04:57:55.575725Z,sisa-healthz-http,0.1.0,0,0,https://github.com/sisaio/sisa-healthz-rs,"The /livez, /readyz and /health answers of Sisa Healthz as plain data, for any web framework"
+2026-12-28T04:58:10.460854Z,sisa-healthz-grpc,0.1.0,0,0,https://github.com/sisaio/sisa-healthz-rs,"The grpc.health.v1.Health service of Sisa Healthz, for gRPC and Connect clients, on connectrpc"
+2026-12-28T04:58:24.530428Z,sisa-healthz-postgres,0.1.0,0,0,https://github.com/sisaio/sisa-healthz-rs,"A PostgreSQL health check for Sisa Healthz, on an sqlx pool"
+2026-12-28T04:58:33.675399Z,sisa-healthz-redis,0.1.0,0,0,https://github.com/sisaio/sisa-healthz-rs,"A Redis health check for Sisa Healthz, on any redis-rs async connection"
+2026-12-28T05:01:46.043228Z,ffths-core,0.1.0,0,0,https://github.com/sharriffajar/ffths,"Core Ship of Theseus plank registry, LD_PRELOAD composer, and hull auditor for FF-Theseus (ffths)"
+2026-12-28T05:02:16.677317Z,hyperlane-plugin-json-depth-guard,24.133.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-DOM streaming SIMD RFC 8259 JSON structural depth, key/array/string/payload DoS, and duplicate-key guard middleware plugin for Hyperlane featuring a 32-byte fixed bitset nesting stack (up to 256…"
+2026-12-28T05:02:25.953471Z,espeak-ng-oxide-data-dict-kaa,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for kaa_dict
+2026-12-28T05:03:38.71681Z,agent-manifold,0.1.0,0,0,https://github.com/SuperInstance/agent-manifold,"Agent parameter spaces as differentiable manifolds: policy, belief, and transition geometry for AI agents"
+2026-12-28T05:04:10.115506Z,alpha2-host-worker,0.0.0,0,0,https://github.com/alpha2-sh/alpha2,"Worker processes of native alpha2 hosts: framed pipes, deadlines and cancels, reaping, and a pool of idle workers."
+2026-12-28T05:04:12.907741Z,alpha2-host-readers,0.0.0,0,0,https://github.com/alpha2-sh/alpha2,"Reads documents and fonts for native alpha2 hosts in processes of their own, with memory and time limits."
+2026-12-28T05:04:33.243308Z,linearspan-vml,0.1.6,0,0,https://github.com/EthanNOV56/LinearSpan,"Zero-dependency pure-Rust SIMD vector math library (exp, expm1, ln, log1p, sqrt, pow) with < 1.0 ULP accuracy and 0-ULP cross-ISA parity"
+2026-12-28T05:04:42.285996Z,sisa-healthz-nats,0.1.0,0,0,https://github.com/sisaio/sisa-healthz-rs,"A NATS health check for Sisa Healthz, on an async-nats client"
+2026-12-28T05:04:51.976768Z,linearspan-fft,0.1.6,0,0,https://github.com/EthanNOV56/LinearSpan,"Pure-Rust PocketFFT-style FFT, RFFT, and DCT-II/III engine with zero external dependencies and quarantined SIMD backends"
+2026-12-28T05:07:39.235168Z,gekkzero-graphc,0.3.0,0,0,https://github.com/GekkGo/gekkzero,Compiler and checker for .ggtile road tiles used by the GekkZero road matcher.
+2026-12-28T05:07:42.466147Z,fi-auth,0.4.1,0,0,https://github.com/fieldsintelligence/fi-auth,Fields Intelligence OIDC login and short-lived access-token printing for Goose and the grok CLI.
+2026-12-28T05:07:50.340617Z,reforge-aa-homedirs,0.1.0,0,0,,Render the Debian AppArmor home.d/ubuntu file from the final apparmor/homedirs debconf answer for offline comparison.
+2026-12-28T05:11:48.047092Z,markmot,0.1.0,0,0,https://github.com/davidfischer-ch/markmot,"A Markdown formatter made for AI agents, for pages read on GitHub, GitLab and MkDocs"
+2026-12-28T05:12:26.000966Z,espeak-ng-oxide-data-dict-kk,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for kk_dict
+2026-12-28T05:12:35.827659Z,ffths,0.1.0,0,0,https://github.com/sharriffajar/ffths,FF-Theseus CLI: incremental LD_PRELOAD orchestrator and Ship of Theseus auditor for FFmpeg
+2026-12-28T05:13:07.46995Z,axlo,0.0.1,0,0,https://github.com/primitivesystems/axlo,Reserved crate name — Primitive Systems.
+2026-12-28T05:13:13.027997Z,obsid,0.0.1,0,0,https://github.com/primitivesystems/obsid,Reserved crate name — Primitive Systems.
+2026-12-28T05:13:16.640348Z,hyperlane-plugin-msgpack-codec,24.133.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-dependency MessagePack binary HTTP content-negotiation, streaming structural validator, depth/element/ext-type/size DoS guard, and bidirectional MessagePack <-> JSON transcoding middleware plugi…"
+2026-12-28T05:14:43.01695Z,sisa-healthz,0.1.0,0,0,https://github.com/sisaio/sisa-healthz-rs,"Kubernetes-style health checks for Rust services: /livez and /readyz probes, a health+json report, a gRPC health service, and checks for PostgreSQL, Redis and NATS"
+2026-12-28T05:14:50.755287Z,algebraic-geometry,0.1.0,0,0,https://github.com/SuperInstance/algebraic-geometry,"Algebraic geometry in Rust — varieties, ideals, Groebner bases, affine and projective spaces, polynomial rings"
+2026-12-28T05:15:00.309079Z,archmonitor-queries,0.8.0,0,0,https://github.com/MiestroOnGit/archMonitor,"Runs the rules of archMonitor that are written in SQL, with limits on time and memory"
+2026-12-28T05:19:02.69987Z,reforge-aa-maintscript,0.1.0,0,0,,"Preview Debian AppArmor package maintainer script actions for install, upgrade, rollback and purge from recorded conditions."
+2026-12-28T05:19:11.100905Z,bile-math,0.1.0,0,0,https://github.com/ItchyTrack/Bile,Math helpers for bile
