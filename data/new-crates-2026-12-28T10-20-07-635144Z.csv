@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T09:21:24.799344Z,huiyu-gui-build,0.1.11,0,0,https://github.com/nihility23/huiyu-gui.git,"Cross-platform Native Self-drawn Gui By Rust. Inspired By Qml, Vue, Android"
+2026-12-28T09:21:48.261252Z,sonavexis-timescale,0.1.0,0,0,https://github.com/sivajik34/sonavexis,Streaming WSOLA time stretching and pitch shifting for Sonavexis
+2026-12-28T09:22:25.729641Z,espeak-ng-oxide-data-dict-no,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for no_dict
+2026-12-28T09:26:55.9772Z,svet-runtime,0.102.0,0,0,https://github.com/IgorKonovalov/Svet,"The engine's run-time policy as parts a game calls from its own loop: the streaming radius, the light queue's step, the start-up stages, the entity pool's recovery, a fixed-step tick"
+2026-12-28T09:27:22.437969Z,svet,0.102.0,0,0,https://github.com/IgorKonovalov/Svet,"Native Rust voxel engine: deterministic brick-map worlds, WGSL compute ray marching, physics and spatial audio"
+2026-12-28T09:28:54.928294Z,lang198x-blitz,0.1.1,0,0,https://github.com/lang198x/blitz,"Reads Blitz Basic source for Lang198x, starting with AmiBlitz 3: words, expressions and declarations."
+2026-12-28T09:29:18.835124Z,pliers-cli,0.9.0,0,0,https://github.com/rendaoer/pliers-ime,pliers 命令行界面与终端交互管理面板（基于 clap + ratatui + crossterm）
+2026-12-28T09:30:00.496329Z,si-geometric-demo,0.1.0,0,0,https://github.com/SuperInstance/si-geometric-demo,Proof of concept: geometric algebra multivectors in WASM — proving Cyberloop's Grassmannian tracking IS ga-core
+2026-12-28T09:30:34.895399Z,rigscope-core,0.1.1,0,0,https://github.com/cdmx-in/rigscope,"Types shared by the Rigscope crates: hardware snapshots, sensors and results."
+2026-12-28T09:30:53.758045Z,urban-json-csv,0.9.0,0,0,https://github.com/tasty-dandy/Jslt,Plugin urban-json : lecture de fichiers et de textes CSV
+2026-12-28T09:31:28.887647Z,rigscope-bench,0.1.1,0,0,https://github.com/cdmx-in/rigscope,"Benchmarks, stress tests and read-only drive surface scan for Rigscope."
+2026-12-28T09:31:30.519622Z,rigscope-info,0.1.1,0,0,https://github.com/cdmx-in/rigscope,Hardware and software inventory and live sensors for Rigscope.
+2026-12-28T09:31:32.074955Z,rigscope-report,0.1.1,0,0,https://github.com/cdmx-in/rigscope,"Report export, comparison, fleet audit, ranking and alerts for Rigscope."
+2026-12-28T09:31:37.307972Z,rigscope,0.1.1,0,0,https://github.com/cdmx-in/rigscope,"Hardware information, sensors, benchmarks, stress tests and drive health for Windows and Linux."
+2026-12-28T09:31:42.549361Z,sonavexis,0.1.0,0,0,https://github.com/sivajik34/sonavexis,"Real-time, streaming-first audio processing with one consistent API: resampling, filters, dynamics, VAD, loudness, time stretching and pipelines"
+2026-12-28T09:32:14.807918Z,warpin-os-permissions,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"Cross-OS privacy permission probing, localized guidance, and sanctioned System Settings deep-linking SDK for macOS, Windows, HarmonyOS, and Linux"
+2026-12-28T09:32:25.675065Z,espeak-ng-oxide-data-dict-nog,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for nog_dict
+2026-12-28T09:32:46.577258Z,nsh-dirs,0.1.0,0,0,https://github.com/honsunrise/nsh-dirs,Reusable Native Shell module (nshm) wrapping the dirs crate for platform-specific standard user directories
+2026-12-28T09:32:47.813178Z,warpin-tauri-os-permissions,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"Thin independent Tauri v2 plugin exposing warpin-os-permissions cross-OS probing, localized guidance, and sanctioned System Settings deep-linking"
+2026-12-28T09:35:52.525353Z,unifi-unofficial-sdk,0.1.0,0,0,https://github.com/guidoiaquinti/unifi-unofficial-sdk,Community SDK for the official UniFi APIs. Not affiliated with Ubiquiti.
+2026-12-28T09:36:18.033615Z,boxherd,0.0.1,0,0,,Run containers on your own machines. Early release: checks application definitions and converts Docker Compose files.
+2026-12-28T09:39:16.86297Z,zerez,0.0.1,0,0,https://github.com/hupe1980/zerez,"ZEREZ for Rust: the German register of unit and component certificates, and the proofs a generating plant needs under NELEV"
+2026-12-28T09:41:04.655613Z,spectral-clustering,0.1.0,0,0,https://github.com/SuperInstance/spectral-clustering,Spectral clustering using graph Laplacian eigenvalues
+2026-12-28T09:41:07.169701Z,urban-json-html,0.9.0,0,0,https://github.com/tasty-dandy/Jslt,Plugin urban-json : conversion HTML vers JSON
+2026-12-28T09:41:46.772381Z,sonavexis-wasm,0.1.0,0,0,https://github.com/sivajik34/sonavexis,"WebAssembly bindings for Sonavexis, designed for AudioWorklet use"
+2026-12-28T09:42:25.55244Z,espeak-ng-oxide-data-dict-om,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for om_dict
+2026-12-28T09:43:24.106109Z,dbasis,1.0.0,0,0,https://github.com/genmeta/dquic,"Endpoint identities, network addresses and QUIC stream interfaces"
+2026-12-28T09:45:11.079224Z,bevy_mmo_i18n,0.1.0,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"Runtime localization for Bevy games with validated templates, batched lookups and browser support."
+2026-12-28T09:45:26.308664Z,mallops-edge,0.0.1,0,0,https://github.com/bighands2304/mallops,Inference-only edge build of mallops: serve a packaged model (first usable release: 0.3.0)
+2026-12-28T09:45:34.017115Z,inferum,0.3.0,0,0,https://github.com/GLMT-Solutions/Inferum,"A lightweight, modular, and provider-agnostic LLM inference library for Rust."
+2026-12-28T09:45:39.139313Z,smppkit,0.1.0,0,0,https://github.com/smppkit/smppkit,"Simple, testable SMPP 3.4 client for Rust, with a built-in mock SMSC"
+2026-12-28T09:50:47.651061Z,domins,1.3.1,0,0,https://github.com/iyjaa/Domins,Terminal sandbox for exploring gaple (domino) game strategies and Monte Carlo simulations
+2026-12-28T09:51:23.400532Z,urban-json-elastic,0.9.0,0,0,https://github.com/tasty-dandy/Jslt,Plugin urban-json : recherche Elasticsearch
+2026-12-28T09:52:07.007484Z,spectral-transport,0.1.0,0,0,https://github.com/SuperInstance/spectral-transport,Spectral methods for analyzing transport properties on graphs
+2026-12-28T09:52:25.694827Z,espeak-ng-oxide-data-dict-or,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for or_dict
+2026-12-28T09:52:49.694647Z,stromkennzeichnung,0.0.1,0,0,https://github.com/hupe1980/stromkennzeichnung,"German electricity labelling (Stromkennzeichnung, § 42 EnWG) for Rust: company, product and residual energy mix, CO₂ and radioactive waste per kWh"
+2026-12-28T09:53:34.470615Z,delin,0.1.0,0,0,https://github.com/delin-lang/delin,Line- and block-delimited static data and configuration language (syntactic JSON superset)
+2026-12-28T09:53:40.130169Z,delin-cli,0.1.0,0,0,https://github.com/delin-lang/delin,"Command-line tool for validating, formatting, and converting Delin (.dln) files"
+2026-12-28T09:53:57.998759Z,lbf-calc-core,0.1.0,0,0,https://github.com/LBF-Tools/lbf-sdk,"LBF Tools: expression calculator with exact decimals, units, bases and calendar date maths"
+2026-12-28T09:53:59.261595Z,lbf-win,0.1.0,0,0,https://github.com/LBF-Tools/lbf-sdk,"LBF Tools: thin, safe helpers over the Windows API"
+2026-12-28T09:54:02.091197Z,lbf-bench,0.1.0,0,0,https://github.com/LBF-Tools/lbf-sdk,"LBF Tools: performance-budget harness (cold start, idle memory, size), window screenshots and icon generation"
+2026-12-28T09:54:02.928302Z,lbf-i18n,0.1.0,0,0,https://github.com/LBF-Tools/lbf-sdk,"LBF Tools: Fluent-based localization, RTL and native-digit support"
+2026-12-28T09:55:10.147846Z,omnira_source_sdk,0.1.1,0,0,https://github.com/IReaderorg/Omnira,Rust SDK and optional source factories for the Omnira WebAssembly reader
+2026-12-28T09:59:15.804683Z,nanoflash-stm32-serial,0.3.5,0,0,https://github.com/AlixANNERAUD/nanoflash,"The STM32 serial bootloader backend for nanoflash: the USART protocol of the boot ROM (AN3155), over the serial port trait."
+2026-12-28T10:01:09.89358Z,lbf-core,0.1.0,0,0,https://github.com/LBF-Tools/lbf-sdk,"LBF Tools: paths, settings, single instance, IPC framing and crash handling"
+2026-12-28T10:01:41.968751Z,prusik,0.0.0,0,0,https://tangled.org/so1ve.dev/prusik,A serverless Tangled knot implementation
+2026-12-28T10:01:53.989697Z,urban-json-plugins,0.9.0,0,0,https://github.com/tasty-dandy/Jslt,"Plugins urban-json réunis, un drapeau Cargo par plugin"
+2026-12-28T10:02:25.532858Z,espeak-ng-oxide-data-dict-pa,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for pa_dict
+2026-12-28T10:02:35.963917Z,conmamba-jni,0.3.0,0,0,https://github.com/RustedBytes/conmamba,"JNI bindings (Android, JVM) for the conmamba speech recogniser"
+2026-12-28T10:03:11.108005Z,lau-conservation-matrix,0.1.0,0,0,https://github.com/SuperInstance/lau-conservation-matrix,"Conservation matrix — doubly stochastic transition matrices, Birkhoff decomposition, Sinkhorn balancing, exchange graphs, conservation flows, and stochastic processes"
+2026-12-28T10:06:17.094109Z,urban-workflow,0.3.0,0,0,https://github.com/tasty-dandy/workflow,Moteur de workflow (machine à états) piloté par un DSL métier
+2026-12-28T10:08:19.582823Z,argentum_template_infrastructure,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,Argentum toolkit. Template component. Infrastructure layer.
+2026-12-28T10:08:25.346944Z,argentum_captcha_business,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,Business layer of captcha component
+2026-12-28T10:08:29.633163Z,argentum_rest_generator_infrastructure,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,Argentum toolkit. REST generator. Infrastructure layer.
+2026-12-28T10:08:38.59947Z,argentum_captcha_infrastructure,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,Infrastructure layer of captcha component
+2026-12-28T10:08:39.905458Z,argentum_contact_us_business,0.4.0,0,0,https://gitlab.com/argentum-toolkit/argentum,Business layer of contact_us component
+2026-12-28T10:08:53.228815Z,turnfwd,0.1.0,0,0,https://github.com/hilookas/turnfwd,Expose local TCP ports through standard RFC 6062 TURN / TURNS servers (like ssh -R over TURN).
+2026-12-28T10:09:30.475779Z,himo,0.4.1,0,0,https://github.com/inasaku86/himo,CLI to keep specs and code in sync without comments or inline tags.
+2026-12-28T10:11:14.403047Z,lbf-imaging,0.1.0,0,0,https://github.com/LBF-Tools/lbf-sdk,LBF Tools: image decoding through the Windows Imaging Component
+2026-12-28T10:12:26.180221Z,espeak-ng-oxide-data-dict-pap,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for pap_dict
+2026-12-28T10:14:14.469206Z,albanese-variety,0.1.0,0,0,https://github.com/SuperInstance/albanese-variety,Albanese Variety — Rust implementation with the SuperInstance polyformalism canary wired in.
+2026-12-28T10:14:19.711503Z,ciphered-private-bus-lowmem,1.0.0-rc.2,0,0,https://github.com/HunterEwok/ciphered-private-bus,The C library mldsa-native behind safe functions: the ML-DSA of a Ciphered Private Bus build for little memory.
+2026-12-28T10:14:22.681551Z,ciphered-private-bus,1.0.0-rc.2,0,0,https://github.com/HunterEwok/ciphered-private-bus,"Reference implementation of Ciphered Private Bus, a bus for the devices of one group owner."
+2026-12-28T10:14:25.537129Z,ciphered-private-bus-protocols,1.0.0-rc.2,0,0,https://github.com/HunterEwok/ciphered-private-bus,"The standard application protocols of Ciphered Private Bus: Request and Response, Echo, Device Description, Transfer Receipt."
+2026-12-28T10:16:27.667771Z,hyperlane-plugin-subresource-integrity,24.134.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Zero-allocation hot-path W3C Subresource Integrity (SRI) and Integrity-Policy / Integrity-Policy-Report-Only enterprise middleware plugin for Hyperlane with hardware-accelerated SHA-256/384/512 diges…
