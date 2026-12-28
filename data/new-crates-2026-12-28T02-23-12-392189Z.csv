@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-28T01:22:26.310445Z,espeak-ng-oxide-data-dict-fr,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for fr_dict
+2026-12-28T01:23:03.14942Z,mxfrs-capi,0.1.0,0,0,https://github.com/sharriffajar/mxfrs,C ABI layer (libmxfrs.so.0) for mxfrs
+2026-12-28T01:24:42.037333Z,guillemet,0.0.0,0,0,,"Writes a value as Markdown a person can read, and reads the same value back. This version holds the name: the first one with code is on its way."
+2026-12-28T01:24:45.276182Z,manicule,0.0.0,0,0,,"Makes coding agents follow a workflow, one order at a time, and keeps what they answered. This version holds the name: the first one with code is on its way."
+2026-12-28T01:25:02.402456Z,omerta-dns-wire,0.1.0,0,0,,"DNS messages, names, EDNS and DNSSEC records on the wire, and the registrable domain of a name."
+2026-12-28T01:25:16.559511Z,omerta-crypto,0.1.0,0,0,,"The cryptography of a DNS node: DNSSEC, ML-DSA and ECDSA signatures, X-Wing HPKE, AES-256-GCM and seeds sealed under a passphrase."
+2026-12-28T01:25:23.429506Z,omerta-runtime,0.1.0,0,0,,"What a DNS node uses of its Linux host: clocks and timers, checked file access, cgroup memory limits and socket filters."
+2026-12-28T01:25:28.720542Z,omerta-telemetry,0.1.0,0,0,,"The metrics, health and log state of a DNS node on Linux, with an OTLP exporter."
+2026-12-28T01:25:37.715028Z,omerta-config,0.1.0,0,0,,The configuration of a DNS node on Linux and the signed state it keeps on disk.
+2026-12-28T01:26:55.042901Z,dad-venue-virtuals,0.1.0,0,0,https://github.com/solana-dad/router,"Virtuals as a protocol module: one launch curve per coin, paid in VIRTUAL, priced on its two vaults."
+2026-12-28T01:31:40.240489Z,sheaf-laplacian-learn,0.1.0,0,0,https://github.com/SuperInstance/sheaf-laplacian-learn,Learnable cellular-sheaf Laplacians with identity-sheaf ablation built in
+2026-12-28T01:32:25.960747Z,espeak-ng-oxide-data-dict-ga,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for ga_dict
+2026-12-28T01:34:08.452394Z,surroundrs-core,0.1.0,0,0,https://github.com/sharriffajar/surroundrs,Pure-Rust core engine for surroundrs
+2026-12-28T01:36:07.742679Z,omerta-geo,0.1.0,0,0,,"Chooses a site for a DNS client by its location and round-trip time, on Linux."
+2026-12-28T01:37:34.571857Z,dad-venue-voltr,0.1.0,0,0,https://github.com/solana-dad/router,The Voltr module: an asset deposited for a vault's shares and withdrawn at once.
+2026-12-28T01:38:26.003247Z,mossflux-core,0.1.0,0,0,https://github.com/loruorg/mossflux,"Fingerprint primitives: popcount, Tanimoto and BitBound"
+2026-12-28T01:38:43.846484Z,mossflux-index,0.1.0,0,0,https://github.com/loruorg/mossflux,In-memory fingerprint index with exact BitBound similarity search
+2026-12-28T01:39:00.520834Z,mossflux-substruct,0.1.0,0,0,https://github.com/loruorg/mossflux,Exact SMARTS substructure search
+2026-12-28T01:39:58.819034Z,mossflux-server,0.1.0,0,0,https://github.com/loruorg/mossflux,"REST, gRPC and MCP server for mossflux exact molecular search"
+2026-12-28T01:40:27.281689Z,mossflux-cli,0.1.0,0,0,https://github.com/loruorg/mossflux,Command-line tool for mossflux similarity and substructure search
+2026-12-28T01:41:29.343207Z,cargo-underive,0.1.0,0,0,https://github.com/HyeonTee/cargo-underive,"Find derives that nothing uses, and remove them."
+2026-12-28T01:41:58.633218Z,apns-new,0.1.0,0,0,https://github.com/houseme/apns,"Asynchronous Apple Push Notification service client with HTTP/2, rustls, typed payloads and Live Activity broadcasts"
+2026-12-28T01:42:24.327474Z,reforge-anna-modules,0.1.0,0,0,,"Preview Debian Installer anna module selection, low-memory prompts and debconf reply effects from supplied package observations."
+2026-12-28T01:42:25.820551Z,espeak-ng-oxide-data-dict-gd,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for gd_dict
+2026-12-28T01:42:44.068644Z,free-inner-rank,0.1.0,0,0,https://github.com/SuperInstance/free-inner-rank,"Certified inner-rank intervals for matrices over a free algebra, by exact evaluation (Cohn)"
+2026-12-28T01:43:24.025448Z,receiptvet,0.2.0,0,0,https://github.com/xiaoyuzhou21/receiptvet,"Deterministic receipt/1 ledger + taint/1 provenance authorization for tools and agents: status derived from accounts, mandatory uncovered, machine-readable claims, content-addressed cache, source-lab…"
+2026-12-28T01:43:37.688311Z,ctxscrub,0.1.0,0,0,https://github.com/xiaoyuzhou21/ctxscrub,"Cross-framework context governance for agents: provenance schema, write gate (source/TTL/scope/kind), revocable ledger with cascade invalidation, six-rule scan, snapshot/verify/explain. Zero dependen…"
+2026-12-28T01:45:08.591105Z,surroundrs,0.1.0,0,0,https://github.com/sharriffajar/surroundrs,Pure-Rust surround audio bitstream parser and decoder core (AC-3 / E-AC-3 / DTS / TrueHD).
+2026-12-28T01:46:21.482415Z,omerta-cache,0.1.0,0,0,,"A DNS answer cache in memory for Linux, with S3-FIFO eviction and aggressive negative caching."
+2026-12-28T01:48:14.275353Z,dad-venue-xorca,0.1.0,0,0,https://github.com/solana-dad/router,The xORCA module: ORCA staked for xORCA at the rate of the vault that backs it.
+2026-12-28T01:49:27.230032Z,probevet,0.1.0,0,0,https://github.com/xiaoyuzhou21/probevet,"Bounded probe execution engine: run external commands in parallel with timeout, process-group kill, output caps, global budget and a deterministic log. Tier0 bounded execution, not a sandbox; higher…"
+2026-12-28T01:49:44.944517Z,aegis_ui,0.1.0,0,0,,"A modern, zero-legacy, native GUI framework for Windows"
+2026-12-28T01:51:25.39475Z,pulsehud,0.1.0,0,0,https://github.com/bl4ckb1rd/pulsehud,Lightweight pure-Rust Wayland layer-shell system monitor HUD with native KDE frosted blur
+2026-12-28T01:52:26.352779Z,espeak-ng-oxide-data-dict-gn,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for gn_dict
+2026-12-28T01:53:47.633611Z,proof-carrying-negotiation,0.1.0,0,0,https://github.com/SuperInstance/proof-carrying-negotiation,"Proof-carrying negotiation: Nash bargaining where every offer carries a verifier-checkable certificate (PCN-Rec, arXiv:2601.09771)"
+2026-12-28T01:54:31.721752Z,reforge-anna-index,0.1.0,0,0,,"Replay Debian Installer anna package index retries, duplicate handling and the missing kernel modules prompt offline."
+2026-12-28T01:54:51.148637Z,tonemill-nodes,0.0.1,0,0,https://github.com/tonemill-dev/tonemill,"Effects and instruments for Tonemill, an audio engine, and the tools they are made of"
+2026-12-28T01:54:53.00752Z,tonemill-files,0.0.1,0,0,https://github.com/tonemill-dev/tonemill,"Audio and MIDI files for Tonemill, an audio engine"
+2026-12-28T01:54:55.226545Z,tonemill-conformance,0.0.1,0,0,https://github.com/tonemill-dev/tonemill,"Tests that every node for Tonemill, an audio engine, has to pass"
+2026-12-28T01:56:13.50521Z,surroundrs-capi,0.1.0,0,0,https://github.com/sharriffajar/surroundrs,C ABI layer (libsurroundrs.so.0) for surroundrs
+2026-12-28T01:56:32.884611Z,omerta-e2ee,0.1.0,0,0,,"Query logs and statistics of a DNS node on Linux, encrypted so that only the holder of the key can read them."
+2026-12-28T02:01:18.70869Z,aoclp,0.1.0,0,0,https://github.com/clechasseur/adventofcode.rs,Helper library for Advent of Code
+2026-12-28T02:01:18.78063Z,aacrs-core,0.1.0,0,0,https://github.com/sharriffajar/aacrs,Pure-Rust core engine for aacrs
+2026-12-28T02:02:26.351697Z,espeak-ng-oxide-data-dict-grc,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for grc_dict
+2026-12-28T02:04:50.971199Z,sensitivity-uq,0.1.0,0,0,https://github.com/SuperInstance/sensitivity-uq,Sobol + Morris global sensitivity analysis with bootstrap CIs (SALib/Dakota capability in Rust)
+2026-12-28T02:05:16.704355Z,reforge-anna-install,0.1.0,0,0,,"Replay Debian Installer udeb installation outcomes offline to trace retries, progress, cleanup and configuration order."
+2026-12-28T02:07:29.125467Z,gotsimplified,0.1.0,0,0,,"Rust client for Got Simplified: data lake, analytics, machine learning, graph, notes and files."
+2026-12-28T02:07:56.149099Z,omerta-protection,0.1.0,0,0,,"Checks of DNS queries and answers on Linux for floods, listed threats, generated domains, tunneling and DNSSEC downgrades."
+2026-12-28T02:12:09.354807Z,aacrs,0.1.0,0,0,https://github.com/sharriffajar/aacrs,"Pure-Rust AAC-LC ADTS audio encoder with MDCT, psychoacoustic model, and FFmpeg-verified decode."
+2026-12-28T02:12:25.994183Z,espeak-ng-oxide-data-dict-gu,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for gu_dict
+2026-12-28T02:14:02.546242Z,axi-rs,0.3.1,0,0,https://github.com/sigiletlabs/axi-rs,"Helpers for command-line tools called by AI agents: TOON or JSON output, structured errors, exit codes, list truncation and strict flag parsing."
+2026-12-28T02:14:55.893143Z,panes-widgets,0.1.0,0,0,https://github.com/jostled-org/panes,Shared control behavior and FemtoVG drawing for panes layouts
+2026-12-28T02:14:59.457666Z,streambound,0.1.0,0,0,https://github.com/xiaoyuzhou21/streambound,"Bounded-memory streaming NDJSON transform: filter/project/group-by under a hard memory budget declared up front — over-budget plans are refused before the first row is read, high-cardinality group-by…"
+2026-12-28T02:15:54.330316Z,finite-free-convolution,0.1.0,0,0,https://github.com/SuperInstance/finite-free-convolution,"Finite free additive convolution of real-rooted polynomials (Marcus-Spielman-Srivastava): exact mean/variance additivity, expected characteristic polynomials, real-rootedness checks. Zero dependencie…"
+2026-12-28T02:16:04.101739Z,reforge-anna-request,0.1.0,0,0,,Check Debian Installer udeb requests offline to find selected packages and the first unknown name before dependency resolution.
+2026-12-28T02:16:28.007797Z,hyperlane-plugin-origin-shield,24.117.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Zero-overhead CDN origin shielding and direct-to-origin bypass protection middleware plugin for Hyperlane combining an O(1) DIR-16 IPv4 prefix table and sorted binary-search IPv6 CIDR matcher with lo…
+2026-12-28T02:17:31.831447Z,rustproctitle,0.1.0,0,0,https://github.com/Elizafox/rustproctitle.git,"Set the process title shown by ps on Linux, Android, macOS, and the BSDs"
+2026-12-28T02:18:10.311992Z,omerta-resolver,0.1.0,0,0,,"A recursive DNS resolver for Linux with DNSSEC validation, a policy per endpoint and a cache per tenant, served over DoT, DoH, DoQ and DoH3."
+2026-12-28T02:19:08.043678Z,ginger-em,0.2.1,0,0,https://github.com/witchcraft-eda/ginger-spice,Pure-Rust 2.5D/3D PEEC and H(curl) Nedelec FEM electromagnetic solver with in-process circuit co-simulation for Ginger Spice
+2026-12-28T02:22:25.937541Z,espeak-ng-oxide-data-dict-hak,0.3.0,0,0,https://github.com/ZirekHQ/espeak-ng-oxide,eSpeak NG dictionary data for hak_dict
+2026-12-28T02:23:12.130668Z,aacrs-capi,0.1.0,0,0,https://github.com/sharriffajar/aacrs,C ABI layer (libaacrs.so.0) for aacrs
