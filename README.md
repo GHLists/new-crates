@@ -8,86 +8,86 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 22:20 UTC
+## Latest list — 2026-12-29 23:18 UTC
 
-New crates published between 2026-12-29 21:22 UTC and 2026-12-29 22:20 UTC.
+New crates published between 2026-12-29 22:20 UTC and 2026-12-29 23:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-29T22-20-21-450225Z.csv)
+[Full CSV](data/new-crates-2026-12-29T23-18-50-465002Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-29 21:24:15 | [tyrade-forks-arborium-theme](https://crates.io/crates/tyrade-forks-arborium-theme) | 0.1.0 | 0 | Theme support for arborium syntax highlighting (patched for tyrade) |
-| 2026-12-29 21:24:57 | [kalino](https://crates.io/crates/kalino) | 0.2.3 | 0 | Launch Kalino, an open-source, real-time computer-use agent with voice control |
-| 2026-12-29 21:25:17 | [keldstone-auth-sso](https://crates.io/crates/keldstone-auth-sso) | 1.0.0 | 0 | Enterprise per-organization OIDC SSO connections for Keldstone |
-| 2026-12-29 21:26:32 | [phurax-mssql](https://crates.io/crates/phurax-mssql) | 0.1.0 | 0 | Microsoft SQL Server persistence for Phurax (tiberius): connection pool, entiti… |
-| 2026-12-29 21:27:49 | [pesti-cli](https://crates.io/crates/pesti-cli) | 0.1.15 | 0 | PESTI command-line interface — drop-in replacement for llama-cli |
-| 2026-12-29 21:29:20 | [meshcook](https://crates.io/crates/meshcook) | 0.1.0 | 0 | Turn 3D models into game-ready glTF from the command line: convert, simplify, m… |
-| 2026-12-29 21:30:59 | [ternary-crossfader](https://crates.io/crates/ternary-crossfader) | 0.1.0 | 0 | Crossfader dynamics for ternary channels — smooth blending, cut mixing, transfo… |
-| 2026-12-29 21:32:56 | [reforge-aa-include-search](https://crates.io/crates/reforge-aa-include-search) | 0.1.0 | 0 | Replay Debian AppArmor include directory ordering, cache hits and file lookup u… |
-| 2026-12-29 21:34:07 | [dnsgone-core](https://crates.io/crates/dnsgone-core) | 0.1.0 | 0 | Data and logic for dnsgone: public DNS resolvers withdrawn from countries. No I… |
-| 2026-12-29 21:34:11 | [dnsgone](https://crates.io/crates/dnsgone) | 0.1.0 | 0 | Check whether a public DNS resolver you rely on has been withdrawn from your co… |
-| 2026-12-29 21:34:20 | [tyrade-forks-arborium-markdown](https://crates.io/crates/tyrade-forks-arborium-markdown) | 0.1.0 | 0 | Tree-sitter grammar for markdown (a patched arborium-markdown, for tyrade) |
-| 2026-12-29 21:34:57 | [domain_name_stub_resolver](https://crates.io/crates/domain_name_stub_resolver) | 0.1.0 | 0 | The logic of a DNS stub resolver, without sockets: build one question for any r… |
-| 2026-12-29 21:35:22 | [keldstone-scim](https://crates.io/crates/keldstone-scim) | 1.0.0 | 0 | SCIM 2.0 provisioning for Keldstone organizations |
-| 2026-12-29 21:36:50 | [phurax-openapi](https://crates.io/crates/phurax-openapi) | 0.1.0 | 0 | OpenAPI document and Swagger UI for Phurax |
-| 2026-12-29 21:39:44 | [opurs-weights](https://crates.io/crates/opurs-weights) | 0.1.0 | 0 | Neural network models of libopus for the crate opurs |
-| 2026-12-29 21:39:48 | [opurs](https://crates.io/crates/opurs) | 0.1.0 | 0 | Pure Rust port of the Opus audio codec, bit-exact with libopus |
-| 2026-12-29 21:40:26 | [roxlap-physics](https://crates.io/crates/roxlap-physics) | 0.34.0 | 0 | Fixed-step rigid bodies and asynchronous local terrain collision for Roxlap vox… |
-| 2026-12-29 21:41:05 | [roxlap-capture](https://crates.io/crates/roxlap-capture) | 0.34.0 | 0 | Native MP4 gameplay recording for Roxlap with optional stereo game audio. |
-| 2026-12-29 21:41:11 | [roxlap-launcher](https://crates.io/crates/roxlap-launcher) | 0.34.0 | 0 | Native display settings, Windows dialogs and startup diagnostics for Roxlap gam… |
-| 2026-12-29 21:42:01 | [ternary-envelope](https://crates.io/crates/ternary-envelope) | 0.1.0 | 0 | ternary-envelope - SuperInstance ecosystem crate |
-| 2026-12-29 21:43:14 | [fuhencaps-core](https://crates.io/crates/fuhencaps-core) | 0.2.1 | 0 | A software capability layer: the capDL model of objects, capabilities and a `CS… |
-| 2026-12-29 21:43:20 | [fuhencaps-quota](https://crates.io/crates/fuhencaps-quota) | 0.1.1 | 0 | The bridge between capability quota accounting and real data-plane traffic: per… |
-| 2026-12-29 21:43:24 | [fuhencaps](https://crates.io/crates/fuhencaps) | 0.2.0 | 0 | Public facade of the capability contract: the no_std reference-monitor contract… |
-| 2026-12-29 21:44:28 | [tyrade-forks-arborium-perl](https://crates.io/crates/tyrade-forks-arborium-perl) | 0.1.0 | 0 | Tree-sitter grammar for perl (a patched arborium-perl, for tyrade) |
-| 2026-12-29 21:45:27 | [keldstone-sqlx](https://crates.io/crates/keldstone-sqlx) | 1.0.0 | 0 | Official SQLx integration helpers for Keldstone |
-| 2026-12-29 21:45:51 | [syzygy-tablebase](https://crates.io/crates/syzygy-tablebase) | 0.1.1 | 0 | Reader for Syzygy endgame tablebases (WDL and DTZ), with no dependencies |
-| 2026-12-29 21:46:05 | [reforge-aa-load-result](https://crates.io/crates/reforge-aa-load-result) | 0.1.0 | 0 | Reconstruct Debian AppArmor profile operation diagnostics, output streams and s… |
-| 2026-12-29 21:47:10 | [phurax-oracle](https://crates.io/crates/phurax-oracle) | 0.1.0 | 0 | Oracle Database persistence for Phurax (ODPI-C): connection pool, entities and… |
-| 2026-12-29 21:51:54 | [xs-xml](https://crates.io/crates/xs-xml) | 0.1.0 | 0 | A fast and safe XML library |
-| 2026-12-29 21:52:43 | [xs-schema-types](https://crates.io/crates/xs-schema-types) | 0.1.0 | 0 | Atomic types for xs-schema and other related crates |
-| 2026-12-29 21:53:04 | [ternary-epidemic](https://crates.io/crates/ternary-epidemic) | 0.1.0 | 0 | Epidemic gossip protocol for GPU cluster state with ternary infection states. P… |
-| 2026-12-29 21:53:11 | [xs-xpath](https://crates.io/crates/xs-xpath) | 0.1.0 | 0 | A XPath library on top of xs-xml |
-| 2026-12-29 21:53:24 | [xs-xpath-functions](https://crates.io/crates/xs-xpath-functions) | 0.1.0 | 0 | An extention defining functions for xs-xpath |
-| 2026-12-29 21:53:31 | [ahi-cli-pdf](https://crates.io/crates/ahi-cli-pdf) | 0.1.0 | 0 | Agent-friendly standalone pure-Rust PDF viewer CLI (inspect, read, search) for… |
-| 2026-12-29 21:53:33 | [xs-schema](https://crates.io/crates/xs-schema) | 0.1.0 | 0 | Provides XML Schema validation |
-| 2026-12-29 21:53:44 | [ahi-cli-ip](https://crates.io/crates/ahi-cli-ip) | 0.1.0 | 0 | Standalone offline-first Verilog and SystemVerilog IP core manager CLI (ahi-ip) |
-| 2026-12-29 21:53:47 | [ahi-cli-hdl](https://crates.io/crates/ahi-cli-hdl) | 0.1.0 | 0 | Agent-friendly standalone CLI for VCD waveforms, netlists/CDC, register maps, s… |
-| 2026-12-29 21:53:49 | [ahi-cli-signal](https://crates.io/crates/ahi-cli-signal) | 0.1.0 | 0 | Agent-friendly standalone CLI for DSP captures, FFT peaks, fixed-point checks,… |
-| 2026-12-29 21:54:34 | [oxyz](https://crates.io/crates/oxyz) | 0.1.0 | 0 | Async o.xyz testnet client |
-| 2026-12-29 21:54:35 | [tyrade-forks-arborium-php](https://crates.io/crates/tyrade-forks-arborium-php) | 0.1.0 | 0 | Tree-sitter grammar for php (a patched arborium-php, for tyrade) |
-| 2026-12-29 21:55:31 | [keldstone-stack](https://crates.io/crates/keldstone-stack) | 1.0.0 | 0 | Optional typed application context and service wiring for Keldstone |
-| 2026-12-29 21:56:48 | [reforge-aa-policy-output](https://crates.io/crates/reforge-aa-policy-output) | 0.1.0 | 0 | Replay Debian AppArmor policy output routing, cache write diagnostics and neste… |
-| 2026-12-29 21:57:10 | [queria-sqlserver](https://crates.io/crates/queria-sqlserver) | 0.3.0 | 0 | LINQ-style typed queries on SQL Server |
-| 2026-12-29 21:57:15 | [vyu](https://crates.io/crates/vyu) | 0.3.7 | 0 | A Vivid Protocol image viewer and media player for the Vivido terminal |
-| 2026-12-29 21:57:27 | [phurax-redis](https://crates.io/crates/phurax-redis) | 0.1.0 | 0 | Redis client extension for Phurax |
-| 2026-12-29 21:57:31 | [queria-oracle](https://crates.io/crates/queria-oracle) | 0.3.0 | 0 | LINQ-style typed queries on Oracle |
-| 2026-12-29 21:59:02 | [xs-xs](https://crates.io/crates/xs-xs) | 0.1.0 | 0 | Commandline tool for handling xml documents |
-| 2026-12-29 21:59:27 | [h2c-core](https://crates.io/crates/h2c-core) | 0.1.0 | 0 | Hybrid post-quantum cryptography, zero-knowledge #domain commitments, Cloud VLA… |
-| 2026-12-29 22:01:12 | [h2c-advd](https://crates.io/crates/h2c-advd) | 0.1.0 | 0 | OpenH2C Cloud VLAN route advertisement daemon, RFC 1035/SVCB DNS responder, and… |
-| 2026-12-29 22:01:19 | [batt-cast](https://crates.io/crates/batt-cast) | 0.1.0 | 0 | A Rust drop-in replacement for catt (Cast All The Things) |
-| 2026-12-29 22:01:50 | [h2c-vpn-server](https://crates.io/crates/h2c-vpn-server) | 0.1.0 | 0 | OpenH2C Cloud VLAN server plugin engine, RFC 4271/4760 BGP-4 speaker, strongSwa… |
-| 2026-12-29 22:01:58 | [h2c-openvpn-plugin](https://crates.io/crates/h2c-openvpn-plugin) | 0.1.0 | 0 | C-ABI OpenVPN server plugin (libh2c_openvpn_plugin) attaching unmodified OpenVP… |
-| 2026-12-29 22:02:16 | [pwrtop](https://crates.io/crates/pwrtop) | 0.1.0 | 0 | Live view of where a laptop's power goes: SoC parts, cores, processes, apps and… |
-| 2026-12-29 22:02:49 | [h2c-homed](https://crates.io/crates/h2c-homed) | 0.1.0 | 0 | OpenH2C 24/7 home PC and router personal cloud daemon (S3/NFS/WebDAV, SQLite va… |
-| 2026-12-29 22:04:06 | [ternary-membrane](https://crates.io/crates/ternary-membrane) | 0.1.0 | 0 | Membrane transport dynamics in ternary — diffusion, osmosis, channels, and grad… |
-| 2026-12-29 22:04:38 | [tyrade-forks-arborium-prolog](https://crates.io/crates/tyrade-forks-arborium-prolog) | 0.1.0 | 0 | Tree-sitter grammar for prolog (a patched arborium-prolog, for tyrade) |
-| 2026-12-29 22:04:55 | [authzen-rust](https://crates.io/crates/authzen-rust) | 0.1.0 | 0 | OpenID AuthZEN Authorization API 1.0: types, server, and client |
-| 2026-12-29 22:04:57 | [audit-log](https://crates.io/crates/audit-log) | 0.1.0 | 0 | Audit records and decision logs for Rust services: files with a hash chain, sys… |
-| 2026-12-29 22:04:59 | [xacml-rust](https://crates.io/crates/xacml-rust) | 0.1.0 | 0 | XACML 3.0 PDP (Policy Decision Point) engine |
-| 2026-12-29 22:05:01 | [rego-rust](https://crates.io/crates/rego-rust) | 0.1.0 | 0 | Rego v1 policy engine, compatible with Open Policy Agent (OPA) 1.22.2 |
-| 2026-12-29 22:05:35 | [keldstone-testkit](https://crates.io/crates/keldstone-testkit) | 1.0.0 | 0 | Temporary directories, service overrides, and snapshot redaction helpers for Ke… |
-| 2026-12-29 22:07:37 | [reforge-aa-sd-stream](https://crates.io/crates/reforge-aa-sd-stream) | 0.1.0 | 0 | Write Debian AppArmor SD binary stream fields, named containers and aligned blo… |
-| 2026-12-29 22:07:43 | [phurax-security](https://crates.io/crates/phurax-security) | 0.1.0 | 0 | OpenID Connect / JWT authentication for Phurax |
-| 2026-12-29 22:09:04 | [knave-semantics](https://crates.io/crates/knave-semantics) | 0.0.1 | 0 | The type, ownership and interpreter stages of knave |
-| 2026-12-29 22:09:53 | [h2c-admin](https://crates.io/crates/h2c-admin) | 0.1.0 | 0 | OpenH2C CLI for Cloud VLAN provisioning, peer enrollment, zero-knowledge #domai… |
-| 2026-12-29 22:10:16 | [miette-console](https://crates.io/crates/miette-console) | 0.0.0 | 0 | Miette diagnostics, styled with console-rs |
-| 2026-12-29 22:14:44 | [tyrade-forks-arborium-python](https://crates.io/crates/tyrade-forks-arborium-python) | 0.1.0 | 0 | Tree-sitter grammar for python (a patched arborium-python, for tyrade) |
-| 2026-12-29 22:15:39 | [keldstone-tower](https://crates.io/crates/keldstone-tower) | 1.0.0 | 0 | Opt-in Tower service bridge for Keldstone |
-| 2026-12-29 22:16:21 | [comms-macros](https://crates.io/crates/comms-macros) | 0.1.0 | 0 | Macros for comms. |
-| 2026-12-29 22:17:56 | [lau-relativity](https://crates.io/crates/lau-relativity) | 0.1.0 | 0 | Special and general relativity: spacetime, Lorentz transformations, curved geom… |
-| 2026-12-29 22:18:02 | [phurax-sqlx](https://crates.io/crates/phurax-sqlx) | 0.1.0 | 0 | SQL persistence for Phurax on SQLx (PostgreSQL, MySQL/MariaDB, SQLite): connect… |
-| 2026-12-29 22:18:30 | [reforge-aa-sd-dfa](https://crates.io/crates/reforge-aa-sd-dfa) | 0.1.0 | 0 | Write Debian AppArmor DFA cache sections with optional permission tables and al… |
+| 2026-12-29 22:20:37 | [redup-cld2](https://crates.io/crates/redup-cld2) | 0.1.0 | 0 | Compact Language Detector 2 (CLD2) with the full 2014 language tables: language… |
+| 2026-12-29 22:20:38 | [redup-dawg](https://crates.io/crates/redup-dawg) | 0.1.0 | 0 | Read-only readers for dictionary files in the DAWG 0.8 format: DAWG, IntDAWG, C… |
+| 2026-12-29 22:20:38 | [redup-icu](https://crates.io/crates/redup-icu) | 0.1.0 | 0 | Safe Rust wrappers for ICU4C text boundary analysis (grapheme, word, line and s… |
+| 2026-12-29 22:20:38 | [redup-turglem](https://crates.io/crates/redup-turglem) | 0.1.0 | 0 | Runtime port of the libturglem and libMAFSA lemmatizer: MAFSA dictionaries, par… |
+| 2026-12-29 22:20:39 | [redup-turglem-dict-english](https://crates.io/crates/redup-turglem-dict-english) | 0.1.0 | 0 | English dictionary files (word and prediction automata and paradigms) for redup… |
+| 2026-12-29 22:22:03 | [fastlca-solver](https://crates.io/crates/fastlca-solver) | 0.1.0 | 0 | Sparse LU for life cycle assessment technology matrices: block triangular form,… |
+| 2026-12-29 22:22:15 | [fastlca](https://crates.io/crates/fastlca) | 0.1.0 | 0 | Life cycle assessment calculations on the fastLCA solver: impact intensities, s… |
+| 2026-12-29 22:22:52 | [peerdrop](https://crates.io/crates/peerdrop) | 0.3.0 | 0 | PeerDrop: an open protocol for sending files straight from one device to anothe… |
+| 2026-12-29 22:24:30 | [langgraph-rs-langsmith](https://crates.io/crates/langgraph-rs-langsmith) | 0.2.0 | 0 | LangSmith tracing of langgraph-rs, an unofficial Rust port of LangGraph: off by… |
+| 2026-12-29 22:24:50 | [tyrade-forks-arborium-ruby](https://crates.io/crates/tyrade-forks-arborium-ruby) | 0.1.0 | 0 | Tree-sitter grammar for ruby (a patched arborium-ruby, for tyrade) |
+| 2026-12-29 22:25:28 | [forgejo-runner](https://crates.io/crates/forgejo-runner) | 1.0.0-rc.1 | 0 | Forgejo Actions runner, an independent rewrite of Forgejo Runner in Rust |
+| 2026-12-29 22:25:39 | [redup-turglem-dict-russian](https://crates.io/crates/redup-turglem-dict-russian) | 0.1.0 | 0 | Russian dictionary files (word and prediction automata and paradigms) for redup… |
+| 2026-12-29 22:25:42 | [keldstone-webhook](https://crates.io/crates/keldstone-webhook) | 1.0.0 | 0 | Inbound signed webhook verification middleware for Keldstone |
+| 2026-12-29 22:26:57 | [peerdrop-cli](https://crates.io/crates/peerdrop-cli) | 0.3.0 | 0 | Send and receive files directly between two machines over the PeerDrop protocol |
+| 2026-12-29 22:28:19 | [phurax-llm](https://crates.io/crates/phurax-llm) | 0.1.0 | 0 | LLM gateway for Phurax: Anthropic and OpenAI-compatible models with tenant budg… |
+| 2026-12-29 22:28:39 | [rhema-provider-vercel](https://crates.io/crates/rhema-provider-vercel) | 0.6.7 | 0 | Vercel AI Gateway and Token Pass provider for rhema |
+| 2026-12-29 22:28:49 | [rhema-provider-qengine](https://crates.io/crates/rhema-provider-qengine) | 0.6.7 | 0 | QEngine server adapter for the rhema ModelProvider seam |
+| 2026-12-29 22:29:16 | [plato-serialize](https://crates.io/crates/plato-serialize) | 0.1.0 | 0 | Efficient binary serialization for PLATO tiles optimized for low-bandwidth links |
+| 2026-12-29 22:29:20 | [reforge-aa-sd-profile](https://crates.io/crates/reforge-aa-sd-profile) | 0.1.0 | 0 | Assemble Debian AppArmor binary profile envelopes with supplied sections, capab… |
+| 2026-12-29 22:32:21 | [connect-util](https://crates.io/crates/connect-util) | 0.1.0 | 0 | Validate and generate Kafka Connect connector configurations for Confluent Clou… |
+| 2026-12-29 22:35:44 | [aether-wire](https://crates.io/crates/aether-wire) | 0.1.0 | 0 | Zero-dependency binary wire protocol, OCap handle table, epoll, SHM memfd, and… |
+| 2026-12-29 22:35:46 | [keldstone-notify](https://crates.io/crates/keldstone-notify) | 1.0.0 | 0 | Notification fan-out for email, signed webhooks, and Slack for Keldstone |
+| 2026-12-29 22:35:46 | [aether-broker](https://crates.io/crates/aether-broker) | 0.1.0 | 0 | Control-plane capability policy broker for the Aether display server |
+| 2026-12-29 22:35:47 | [aether-input](https://crates.io/crates/aether-input) | 0.1.0 | 0 | Real-time threaded Linux evdev input ingestion, pointer clamping, VT switching,… |
+| 2026-12-29 22:35:48 | [aether-kms](https://crates.io/crates/aether-kms) | 0.1.0 | 0 | Direct Linux DRM/KMS atomic modesetting, VRR, HDR10 metadata, hardware cursor,… |
+| 2026-12-29 22:35:50 | [aether-gpu](https://crates.io/crates/aether-gpu) | 0.1.0 | 0 | Dynamic Vulkan DMA-BUF import, GPU-direct KMS composition, and HDR10 SPIR-V com… |
+| 2026-12-29 22:37:34 | [redup-cliar](https://crates.io/crates/redup-cliar) | 0.6.0 | 0 | Каркас утилит командной строки: команды, аргументы, журнал и коды выхода. |
+| 2026-12-29 22:38:37 | [phurax-knowledge](https://crates.io/crates/phurax-knowledge) | 0.1.0 | 0 | Knowledge for Phurax: documents searched by meaning and answers with sources, f… |
+| 2026-12-29 22:39:52 | [tyrade-forks-arborium-swift](https://crates.io/crates/tyrade-forks-arborium-swift) | 0.1.0 | 0 | Tree-sitter grammar for swift (a patched arborium-swift, for tyrade) |
+| 2026-12-29 22:40:19 | [sarstack](https://crates.io/crates/sarstack) | 0.0.1-alpha.1 | 0 | Coregistered Sentinel-1 SAR stacks. Early development: this release only reads… |
+| 2026-12-29 22:40:19 | [lau-collections](https://crates.io/crates/lau-collections) | 0.1.0 | 0 | Custom data structures optimized for game workloads |
+| 2026-12-29 22:40:21 | [sarstack-cli](https://crates.io/crates/sarstack-cli) | 0.0.1-alpha.1 | 0 | The sarstack command line. Early development: this release only reads burst ids. |
+| 2026-12-29 22:40:26 | [reforge-aa-sd-rlimits](https://crates.io/crates/reforge-aa-sd-rlimits) | 0.1.0 | 0 | Encode the optional Debian amd64 AppArmor binary rlimits record from a mask and… |
+| 2026-12-29 22:42:38 | [verdictan](https://crates.io/crates/verdictan) | 0.1.0 | 0 | Blocking Rust client for the Verdictan gateway and control-plane API |
+| 2026-12-29 22:45:37 | [redup-cliar-mcp](https://crates.io/crates/redup-cliar-mcp) | 0.6.0 | 0 | Режим MCP: команды утилиты становятся инструментами для языковых моделей. |
+| 2026-12-29 22:45:54 | [keldstone-webhooks](https://crates.io/crates/keldstone-webhooks) | 1.0.0 | 0 | Reliable outbound customer webhooks for Keldstone |
+| 2026-12-29 22:47:44 | [id_vtemplate](https://crates.io/crates/id_vtemplate) | 0.1.0 | 0 | The id_v* repository template: a minimal Voltaic program on id_effect, with its… |
+| 2026-12-29 22:48:59 | [phurax](https://crates.io/crates/phurax) | 0.1.0 | 0 | The cloud-native, security-first enterprise framework for Rust that AI agents l… |
+| 2026-12-29 22:50:08 | [aktor-alarm](https://crates.io/crates/aktor-alarm) | 0.0.20 | 0 | A Windows sleep that ends on time and that another thread can end early |
+| 2026-12-29 22:50:17 | [tyrade-forks-arborium-tlaplus](https://crates.io/crates/tyrade-forks-arborium-tlaplus) | 0.1.0 | 0 | Tree-sitter grammar for tlaplus (a patched arborium-tlaplus, for tyrade) |
+| 2026-12-29 22:51:03 | [reforge-aa-sd-xattrs](https://crates.io/crates/reforge-aa-sd-xattrs) | 0.1.0 | 0 | Stream the Debian AppArmor binary xattrs section from ordered extended attribut… |
+| 2026-12-29 22:51:09 | [aether-profiles](https://crates.io/crates/aether-profiles) | 0.1.0 | 0 | Optional Aether protocol profiles for network delta streaming, VM boundaries, T… |
+| 2026-12-29 22:51:20 | [aether-compositor](https://crates.io/crates/aether-compositor) | 0.1.0 | 0 | Data-plane retained scene graph and explicit-sync compositor core for Aether |
+| 2026-12-29 22:51:27 | [ternary-grad](https://crates.io/crates/ternary-grad) | 0.1.0 | 0 | Ternary gradient descent: STE for {-1,0,+1} quantization, TernaryOptimizer (SGD… |
+| 2026-12-29 22:55:06 | [libtorrent-ns-sys-linux-x64](https://crates.io/crates/libtorrent-ns-sys-linux-x64) | 2.1.3-ns.1 | 0 | Native libtorrent-ns libraries and headers for x86_64-unknown-linux-gnu |
+| 2026-12-29 22:55:41 | [gluecksrad-wheel-picker](https://crates.io/crates/gluecksrad-wheel-picker) | 0.1.0 | 0 | A small weighted wheel picker for fair random choices, from Glücksrad Online |
+| 2026-12-29 22:56:07 | [redup-bootstrap-auth](https://crates.io/crates/redup-bootstrap-auth) | 0.6.0 | 0 | Аутентификация запросов по JWT и OpenID Connect. |
+| 2026-12-29 22:56:16 | [pll](https://crates.io/crates/pll) | 1.0.0 | 0 | Finds the dividers of a microcontroller's PLL at compile time, with exact arith… |
+| 2026-12-29 22:56:17 | [percentile](https://crates.io/crates/percentile) | 1.0.0 | 0 | Percentiles that say how sure they are: p99 with its exact confidence interval |
+| 2026-12-29 22:56:20 | [prbs](https://crates.io/crates/prbs) | 1.0.0 | 0 | Pseudo-random test patterns of ITU-T O.150, and a checker that counts bit error… |
+| 2026-12-29 22:56:22 | [goodfit](https://crates.io/crates/goodfit) | 1.0.0 | 0 | Tests random code without false alarms: say how many you accept and what error… |
+| 2026-12-29 22:59:14 | [libtorrent-ns-sys-linux-arm64](https://crates.io/crates/libtorrent-ns-sys-linux-arm64) | 2.1.3-ns.1 | 0 | Native libtorrent-ns libraries and headers for aarch64-unknown-linux-gnu |
+| 2026-12-29 22:59:24 | [libtorrent-ns-sys-macos-x64](https://crates.io/crates/libtorrent-ns-sys-macos-x64) | 2.1.3-ns.1 | 0 | Native libtorrent-ns libraries and headers for x86_64-apple-darwin |
+| 2026-12-29 22:59:33 | [libtorrent-ns-sys-macos-arm64](https://crates.io/crates/libtorrent-ns-sys-macos-arm64) | 2.1.3-ns.1 | 0 | Native libtorrent-ns libraries and headers for aarch64-apple-darwin |
+| 2026-12-29 22:59:43 | [libtorrent-ns-sys-windows-x64](https://crates.io/crates/libtorrent-ns-sys-windows-x64) | 2.1.3-ns.1 | 0 | Native libtorrent-ns libraries and headers for x86_64-pc-windows-gnu |
+| 2026-12-29 22:59:47 | [nishiki-diff](https://crates.io/crates/nishiki-diff) | 0.2.0-rc.6 | 0 | Line and intraline diff engine and unified patch parser for nishiki |
+| 2026-12-29 23:00:24 | [tyrade-forks-arborium-typst](https://crates.io/crates/tyrade-forks-arborium-typst) | 0.1.0 | 0 | Tree-sitter grammar for typst (a patched arborium-typst, for tyrade) |
+| 2026-12-29 23:02:02 | [reforge-aa-sd-xtable](https://crates.io/crates/reforge-aa-sd-xtable) | 0.1.0 | 0 | Stream Debian AppArmor binary execution transition tables with namespace splitt… |
+| 2026-12-29 23:02:32 | [ternary-optimizer](https://crates.io/crates/ternary-optimizer) | 0.1.0 | 0 | ternary-optimizer - SuperInstance ecosystem crate |
+| 2026-12-29 23:04:21 | [libtorrent-ns-sys-windows-arm64](https://crates.io/crates/libtorrent-ns-sys-windows-arm64) | 2.1.3-ns.1 | 0 | Native libtorrent-ns libraries and headers for aarch64-pc-windows-gnullvm |
+| 2026-12-29 23:04:32 | [jsonz](https://crates.io/crates/jsonz) | 0.0.0 | 0 | Zero-dependency, zero-unsafe JSON, JSONC, JSON5, and JSONL parser, emitter, and… |
+| 2026-12-29 23:04:38 | [jsonz-edit](https://crates.io/crates/jsonz-edit) | 0.0.0 | 0 | Verified, comment- and formatting-preserving JSON, JSONC, and JSON5 source edit… |
+| 2026-12-29 23:05:57 | [redup-bootstrap-mcp](https://crates.io/crates/redup-bootstrap-mcp) | 0.6.0 | 0 | Публикация методов gRPC как инструментов MCP. |
+| 2026-12-29 23:08:43 | [upigz](https://crates.io/crates/upigz) | 0.1.0 | 0 | A parallel gzip decoder in safe Rust that decodes even a single-member file on… |
+| 2026-12-29 23:09:59 | [aether-client](https://crates.io/crates/aether-client) | 0.1.0 | 0 | Native OCap client SDK for connecting to Aether broker and compositor daemons |
+| 2026-12-29 23:10:29 | [tyrade-forks-arborium-yaml](https://crates.io/crates/tyrade-forks-arborium-yaml) | 0.1.0 | 0 | Tree-sitter grammar for yaml (a patched arborium-yaml, for tyrade) |
+| 2026-12-29 23:10:35 | [aether-term](https://crates.io/crates/aether-term) | 0.1.0 | 0 | VT100/ANSI grid, PTY shell, and FreeType2 + geometric glyph renderer for aether… |
+| 2026-12-29 23:13:35 | [ternary-routing](https://crates.io/crates/ternary-routing) | 0.1.0 | 0 | Self-optimizing request routing with ternary feedback. Routes get boosted (+1),… |
+| 2026-12-29 23:14:08 | [reforge-aa-include-dispatch](https://crates.io/crates/reforge-aa-include-dispatch) | 0.1.0 | 0 | Replay Debian AppArmor include decisions, directory filtering, preprocessing me… |
+| 2026-12-29 23:14:22 | [libtorrent-ns-sys](https://crates.io/crates/libtorrent-ns-sys) | 2.1.3-ns.1 | 0 | Prebuilt libtorrent-ns native libraries, headers and build metadata |
+| 2026-12-29 23:15:58 | [redup-bootstrap-sql](https://crates.io/crates/redup-bootstrap-sql) | 0.6.0 | 0 | PostgreSQL как зависимость службы: пул соединений и миграции схемы. |
+| 2026-12-29 23:18:19 | [vp9rs-core](https://crates.io/crates/vp9rs-core) | 0.2.2 | 0 | Pure-Rust, zero-dependency VP9 bitstream, entropy, superframe, and IVF core eng… |
 
 ## Data source
 

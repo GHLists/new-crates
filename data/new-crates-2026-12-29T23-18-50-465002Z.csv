@@ -1,0 +1,73 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T22:20:37.170884Z,redup-cld2,0.1.0,0,0,https://github.com/redup-ai/redup.rust.textprocessing,"Compact Language Detector 2 (CLD2) with the full 2014 language tables: language detection with hints, top languages and text chunks."
+2026-12-29T22:20:38.183873Z,redup-dawg,0.1.0,0,0,https://github.com/redup-ai/redup.rust.textprocessing,"Read-only readers for dictionary files in the DAWG 0.8 format: DAWG, IntDAWG, CompletionDAWG, IntCompletionDAWG, BytesDAWG and RecordDAWG."
+2026-12-29T22:20:38.586905Z,redup-icu,0.1.0,0,0,https://github.com/redup-ai/redup.rust.textprocessing,"Safe Rust wrappers for ICU4C text boundary analysis (grapheme, word, line and sentence break iterators)."
+2026-12-29T22:20:38.797806Z,redup-turglem,0.1.0,0,0,https://github.com/redup-ai/redup.rust.textprocessing,"Runtime port of the libturglem and libMAFSA lemmatizer: MAFSA dictionaries, paradigms, prediction and UTF-8 adapters. No dictionaries are bundled."
+2026-12-29T22:20:39.05243Z,redup-turglem-dict-english,0.1.0,0,0,https://github.com/redup-ai/redup.rust.textprocessing,English dictionary files (word and prediction automata and paradigms) for redup-turglem.
+2026-12-29T22:22:03.13712Z,fastlca-solver,0.1.0,0,0,https://github.com/Miguel-g-c/fastlca,"Sparse LU for life cycle assessment technology matrices: block triangular form, multifrontal factorization of the cyclic core, mixed precision, verified solves"
+2026-12-29T22:22:15.934969Z,fastlca,0.1.0,0,0,https://github.com/Miguel-g-c/fastlca,"Life cycle assessment calculations on the fastLCA solver: impact intensities, sensitivities, Monte Carlo"
+2026-12-29T22:22:52.010657Z,peerdrop,0.3.0,0,0,https://github.com/Today20092/peerdrop,"PeerDrop: an open protocol for sending files straight from one device to another, using iroh"
+2026-12-29T22:24:30.06893Z,langgraph-rs-langsmith,0.2.0,0,0,,"LangSmith tracing of langgraph-rs, an unofficial Rust port of LangGraph: off by default, in the form the Python SDK sends."
+2026-12-29T22:24:50.293377Z,tyrade-forks-arborium-ruby,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for ruby (a patched arborium-ruby, for tyrade)"
+2026-12-29T22:25:28.933831Z,forgejo-runner,1.0.0-rc.1,0,0,https://github.com/aellwein/forgejo-runner-rs,"Forgejo Actions runner, an independent rewrite of Forgejo Runner in Rust"
+2026-12-29T22:25:39.522486Z,redup-turglem-dict-russian,0.1.0,0,0,https://github.com/redup-ai/redup.rust.textprocessing,Russian dictionary files (word and prediction automata and paradigms) for redup-turglem.
+2026-12-29T22:25:42.599546Z,keldstone-webhook,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Inbound signed webhook verification middleware for Keldstone
+2026-12-29T22:26:57.609568Z,peerdrop-cli,0.3.0,0,0,https://github.com/Today20092/peerdrop,Send and receive files directly between two machines over the PeerDrop protocol
+2026-12-29T22:28:19.831028Z,phurax-llm,0.1.0,0,0,https://github.com/phr4nky/phurax,"LLM gateway for Phurax: Anthropic and OpenAI-compatible models with tenant budgets, PII redaction, fallback, audit and metrics"
+2026-12-29T22:28:39.974617Z,rhema-provider-vercel,0.6.7,0,0,https://github.com/vhaudiquet/rhema,Vercel AI Gateway and Token Pass provider for rhema
+2026-12-29T22:28:49.774849Z,rhema-provider-qengine,0.6.7,0,0,https://github.com/vhaudiquet/rhema,QEngine server adapter for the rhema ModelProvider seam
+2026-12-29T22:29:16.28023Z,plato-serialize,0.1.0,0,0,https://github.com/SuperInstance/plato-serialize,Efficient binary serialization for PLATO tiles optimized for low-bandwidth links
+2026-12-29T22:29:20.597478Z,reforge-aa-sd-profile,0.1.0,0,0,,"Assemble Debian AppArmor binary profile envelopes with supplied sections, capability masks and legacy network fields."
+2026-12-29T22:32:21.508028Z,connect-util,0.1.0,0,0,https://github.com/brbrown25/confluent-connect-util,Validate and generate Kafka Connect connector configurations for Confluent Cloud and self-managed workers
+2026-12-29T22:35:44.73156Z,aether-wire,0.1.0,0,0,https://github.com/ahcm/aether,"Zero-dependency binary wire protocol, OCap handle table, epoll, SHM memfd, and sync fence primitives for Aether"
+2026-12-29T22:35:46.004536Z,keldstone-notify,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,"Notification fan-out for email, signed webhooks, and Slack for Keldstone"
+2026-12-29T22:35:46.947909Z,aether-broker,0.1.0,0,0,https://github.com/ahcm/aether,Control-plane capability policy broker for the Aether display server
+2026-12-29T22:35:47.513171Z,aether-input,0.1.0,0,0,https://github.com/ahcm/aether,"Real-time threaded Linux evdev input ingestion, pointer clamping, VT switching, and keymap helpers for Aether"
+2026-12-29T22:35:48.155139Z,aether-kms,0.1.0,0,0,https://github.com/ahcm/aether,"Direct Linux DRM/KMS atomic modesetting, VRR, HDR10 metadata, hardware cursor, and DMA-BUF scanout for Aether"
+2026-12-29T22:35:50.761954Z,aether-gpu,0.1.0,0,0,https://github.com/ahcm/aether,"Dynamic Vulkan DMA-BUF import, GPU-direct KMS composition, and HDR10 SPIR-V compute pipeline for Aether"
+2026-12-29T22:37:34.701586Z,redup-cliar,0.6.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,"Каркас утилит командной строки: команды, аргументы, журнал и коды выхода."
+2026-12-29T22:38:37.819757Z,phurax-knowledge,0.1.0,0,0,https://github.com/phr4nky/phurax,"Knowledge for Phurax: documents searched by meaning and answers with sources, filtered by the caller's tenant and rights"
+2026-12-29T22:39:52.257431Z,tyrade-forks-arborium-swift,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for swift (a patched arborium-swift, for tyrade)"
+2026-12-29T22:40:19.596986Z,sarstack,0.0.1-alpha.1,0,0,,Coregistered Sentinel-1 SAR stacks. Early development: this release only reads burst ids.
+2026-12-29T22:40:19.782594Z,lau-collections,0.1.0,0,0,https://github.com/SuperInstance/lau-collections,Custom data structures optimized for game workloads
+2026-12-29T22:40:21.211519Z,sarstack-cli,0.0.1-alpha.1,0,0,,The sarstack command line. Early development: this release only reads burst ids.
+2026-12-29T22:40:26.884558Z,reforge-aa-sd-rlimits,0.1.0,0,0,,Encode the optional Debian amd64 AppArmor binary rlimits record from a mask and sixteen resource limits without allocation.
+2026-12-29T22:42:38.57397Z,verdictan,0.1.0,0,0,https://github.com/verdictan/sdk,Blocking Rust client for the Verdictan gateway and control-plane API
+2026-12-29T22:45:37.96056Z,redup-cliar-mcp,0.6.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,Режим MCP: команды утилиты становятся инструментами для языковых моделей.
+2026-12-29T22:45:54.888197Z,keldstone-webhooks,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Reliable outbound customer webhooks for Keldstone
+2026-12-29T22:47:44.003394Z,id_vtemplate,0.1.0,0,0,https://github.com/Industrial/id_vtemplate,"The id_v* repository template: a minimal Voltaic program on id_effect, with its flake, devenv, CI and release workflow"
+2026-12-29T22:48:59.215359Z,phurax,0.1.0,0,0,https://github.com/phr4nky/phurax,"The cloud-native, security-first enterprise framework for Rust that AI agents love to work with"
+2026-12-29T22:50:08.151488Z,aktor-alarm,0.0.20,0,0,https://github.com/Viterkim/aktor,A Windows sleep that ends on time and that another thread can end early
+2026-12-29T22:50:17.824155Z,tyrade-forks-arborium-tlaplus,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for tlaplus (a patched arborium-tlaplus, for tyrade)"
+2026-12-29T22:51:03.6905Z,reforge-aa-sd-xattrs,0.1.0,0,0,,Stream the Debian AppArmor binary xattrs section from ordered extended attribute names without heap allocation.
+2026-12-29T22:51:09.401794Z,aether-profiles,0.1.0,0,0,https://github.com/ahcm/aether,"Optional Aether protocol profiles for network delta streaming, VM boundaries, TEE bounce buffers, and XR leases"
+2026-12-29T22:51:20.172316Z,aether-compositor,0.1.0,0,0,https://github.com/ahcm/aether,Data-plane retained scene graph and explicit-sync compositor core for Aether
+2026-12-29T22:51:27.532084Z,ternary-grad,0.1.0,0,0,https://github.com/SuperInstance/ternary-grad,"Ternary gradient descent: STE for {-1,0,+1} quantization, TernaryOptimizer (SGD/Adam), gradient clipping, LR scheduling"
+2026-12-29T22:55:06.251309Z,libtorrent-ns-sys-linux-x64,2.1.3-ns.1,0,0,https://github.com/NodeStoneDev/libtorrent-ns,Native libtorrent-ns libraries and headers for x86_64-unknown-linux-gnu
+2026-12-29T22:55:41.590534Z,gluecksrad-wheel-picker,0.1.0,0,0,,"A small weighted wheel picker for fair random choices, from Glücksrad Online"
+2026-12-29T22:56:07.583917Z,redup-bootstrap-auth,0.6.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,Аутентификация запросов по JWT и OpenID Connect.
+2026-12-29T22:56:16.068862Z,pll,1.0.0,0,0,https://github.com/fernandodilland/pll,"Finds the dividers of a microcontroller's PLL at compile time, with exact arithmetic"
+2026-12-29T22:56:17.688438Z,percentile,1.0.0,0,0,https://github.com/fernandodilland/percentile,Percentiles that say how sure they are: p99 with its exact confidence interval
+2026-12-29T22:56:20.035813Z,prbs,1.0.0,0,0,https://github.com/fernandodilland/prbs,"Pseudo-random test patterns of ITU-T O.150, and a checker that counts bit errors exactly"
+2026-12-29T22:56:22.070059Z,goodfit,1.0.0,0,0,https://github.com/fernandodilland/goodfit,Tests random code without false alarms: say how many you accept and what error you want to notice
+2026-12-29T22:59:14.637549Z,libtorrent-ns-sys-linux-arm64,2.1.3-ns.1,0,0,https://github.com/NodeStoneDev/libtorrent-ns,Native libtorrent-ns libraries and headers for aarch64-unknown-linux-gnu
+2026-12-29T22:59:24.614145Z,libtorrent-ns-sys-macos-x64,2.1.3-ns.1,0,0,https://github.com/NodeStoneDev/libtorrent-ns,Native libtorrent-ns libraries and headers for x86_64-apple-darwin
+2026-12-29T22:59:33.83181Z,libtorrent-ns-sys-macos-arm64,2.1.3-ns.1,0,0,https://github.com/NodeStoneDev/libtorrent-ns,Native libtorrent-ns libraries and headers for aarch64-apple-darwin
+2026-12-29T22:59:43.564635Z,libtorrent-ns-sys-windows-x64,2.1.3-ns.1,0,0,https://github.com/NodeStoneDev/libtorrent-ns,Native libtorrent-ns libraries and headers for x86_64-pc-windows-gnu
+2026-12-29T22:59:47.308894Z,nishiki-diff,0.2.0-rc.6,0,0,https://github.com/victor-software-house/nishiki,Line and intraline diff engine and unified patch parser for nishiki
+2026-12-29T23:00:24.101687Z,tyrade-forks-arborium-typst,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for typst (a patched arborium-typst, for tyrade)"
+2026-12-29T23:02:02.35662Z,reforge-aa-sd-xtable,0.1.0,0,0,,Stream Debian AppArmor binary execution transition tables with namespace splitting and minimum entry padding.
+2026-12-29T23:02:32.853039Z,ternary-optimizer,0.1.0,0,0,https://github.com/SuperInstance/ternary-optimizer,ternary-optimizer - SuperInstance ecosystem crate
+2026-12-29T23:04:21.999569Z,libtorrent-ns-sys-windows-arm64,2.1.3-ns.1,0,0,https://github.com/NodeStoneDev/libtorrent-ns,Native libtorrent-ns libraries and headers for aarch64-pc-windows-gnullvm
+2026-12-29T23:04:32.598706Z,jsonz,0.0.0,0,0,https://git.zeropier.com/zeropier/jsonz,"Zero-dependency, zero-unsafe JSON, JSONC, JSON5, and JSONL parser, emitter, and Serde codec."
+2026-12-29T23:04:38.047443Z,jsonz-edit,0.0.0,0,0,https://git.zeropier.com/zeropier/jsonz,"Verified, comment- and formatting-preserving JSON, JSONC, and JSON5 source editor built on jsonz."
+2026-12-29T23:05:57.190287Z,redup-bootstrap-mcp,0.6.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,Публикация методов gRPC как инструментов MCP.
+2026-12-29T23:08:43.138476Z,upigz,0.1.0,0,0,https://github.com/lmmx/upigz,A parallel gzip decoder in safe Rust that decodes even a single-member file on every core
+2026-12-29T23:09:59.676255Z,aether-client,0.1.0,0,0,https://github.com/ahcm/aether,Native OCap client SDK for connecting to Aether broker and compositor daemons
+2026-12-29T23:10:29.202612Z,tyrade-forks-arborium-yaml,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for yaml (a patched arborium-yaml, for tyrade)"
+2026-12-29T23:10:35.666698Z,aether-term,0.1.0,0,0,https://github.com/ahcm/aether,"VT100/ANSI grid, PTY shell, and FreeType2 + geometric glyph renderer for aether-term"
+2026-12-29T23:13:35.980483Z,ternary-routing,0.1.0,0,0,https://github.com/SuperInstance/ternary-routing,"Self-optimizing request routing with ternary feedback. Routes get boosted (+1), penalized (-1), or unchanged (0) based on latency/success. Routes converge to optimal without central config."
+2026-12-29T23:14:08.446934Z,reforge-aa-include-dispatch,0.1.0,0,0,,"Replay Debian AppArmor include decisions, directory filtering, preprocessing messages and lexer buffer pushes offline."
+2026-12-29T23:14:22.815707Z,libtorrent-ns-sys,2.1.3-ns.1,0,0,https://github.com/NodeStoneDev/libtorrent-ns,"Prebuilt libtorrent-ns native libraries, headers and build metadata"
+2026-12-29T23:15:58.368924Z,redup-bootstrap-sql,0.6.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,PostgreSQL как зависимость службы: пул соединений и миграции схемы.
+2026-12-29T23:18:19.859411Z,vp9rs-core,0.2.2,0,0,https://github.com/sharriffajar/vp9rs,"Pure-Rust, zero-dependency VP9 bitstream, entropy, superframe, and IVF core engine"
