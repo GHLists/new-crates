@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T06:29:43.278713Z,webepub,0.1.1,0,0,https://github.com/misaka10987/webepub,Serve .epub on HTTP
+2026-12-29T06:29:55.093097Z,lau-gpu-compute,0.1.0,0,0,https://github.com/SuperInstance/lau-gpu-compute,GPU compute abstractions — tensor operations designed for parallel execution with CPU fallback
+2026-12-29T06:33:55.040127Z,reforge-aa-status-report,0.1.0,0,0,,Reproduce Debian AppArmor service status output and exit codes from saved aa-status streams or a fallback observation.
+2026-12-29T06:35:49.60725Z,rouchdb-cli,0.6.0,0,0,https://github.com/rubylab-app/rouchdb,Command-line tool for inspecting and querying RouchDB redb databases
+2026-12-29T06:40:23.001442Z,yonk-core,0.0.1-beta.1,0,0,https://github.com/kaiserarg/yonk,Core library for Yonk: entity-level (function by function) semantic merge.
+2026-12-29T06:40:33.687318Z,halogen-feature-flags,0.9.0,0,0,https://github.com/halogenhq/halogen-feature-flags,"See whom each feature flag is on for, and turn it on and off, in a Halogen panel."
+2026-12-29T06:40:38.881009Z,halogen-maps,0.9.0,0,0,https://github.com/halogenhq/halogen-maps,"A place on a map in a Halogen panel: in a form, on a record's page, in a list and in a filter."
+2026-12-29T06:40:59.532068Z,lau-neural-networks,0.1.0,0,0,https://github.com/SuperInstance/lau-neural-networks,"Neural network fundamentals: tensors, activations, loss functions, backpropagation, optimizers, regularization, weight initialization, and convolution operations"
+2026-12-29T06:42:03.812117Z,geolith-osm-io,0.3.0,0,0,https://github.com/geolith/geolith,"Our copy of osm-io 0.3.0 with two changes: flate2 uses its Rust backend in place of zlib-ng, and simple_logger is not a dependency"
+2026-12-29T06:42:09.851186Z,yonk,0.0.1-beta.1,0,0,https://github.com/kaiserarg/yonk,Agent-native semantic merge: merges code function by function so parallel AI agents stop hitting false conflicts.
+2026-12-29T06:44:34.577497Z,reforge-aa-socket-condition,0.1.0,0,0,,"Check decoded Debian AppArmor Unix socket conditions for placement, operator and value count with parser diagnostics."
+2026-12-29T06:44:46.806097Z,superoptimize,0.0.1,0,0,https://github.com/shikaku-lang/shikaku,Compile-time search for cheaper integer expressions with Shikaku predicates
+2026-12-29T06:47:40.780063Z,laravel-rust-doctor,0.0.1,0,0,https://github.com/salasebas/web-doctor,Detect required segments after optional parameters in Laravel Rust routes.
+2026-12-29T06:47:48.398127Z,laravel-doctor,0.0.1,0,0,https://github.com/salasebas/web-doctor,Check Laravel Rust routes for required segments after optional parameters.
+2026-12-29T06:47:50.655636Z,actix-doctor,0.0.1,0,0,https://github.com/salasebas/web-doctor,Detect colon-style path parameters in Actix Web routes.
+2026-12-29T06:47:52.981857Z,rocket-doctor,0.0.1,0,0,https://github.com/salasebas/web-doctor,Detect brace-style path parameters in Rocket routes.
+2026-12-29T06:47:55.361155Z,warp-doctor,0.0.1,0,0,https://github.com/salasebas/web-doctor,Check exact path segments before constructing Warp filters.
+2026-12-29T06:52:03.3436Z,lau-tensor-midi,0.1.0,0,0,https://github.com/SuperInstance/lau-tensor-midi,"Tensor field MIDI engine for reactive improvisation — I Ching hexagrams, Taoist conservation of chi, the Book of Changes as a tensor field of possibility."
+2026-12-29T06:53:47.710482Z,nodestone-engine,0.5.3,0,0,https://github.com/NodeStoneDev/NodeStoneSDK,NodeStone libtorrent-ns engine boundary for nodestone-core
+2026-12-29T06:55:11.742308Z,reforge-aa-unix-dump,0.1.0,0,0,,"Render Debian AppArmor Unix socket rule diagnostics from decoded flags and raw fields, including exact peer formatting."
+2026-12-29T06:55:11.963298Z,nodestone-core,0.5.3,0,0,https://github.com/NodeStoneDev/NodeStoneSDK,"Nodestone core: NCP protocol, HTTP, downloads, seeding and client state"
+2026-12-29T06:55:31.715449Z,neutts-mini-1,0.1.1,0,0,https://github.com/lib-x/neutts-mini-1-rs,"Lightweight Rust SDK for local NeuTTS Mini 1 speech synthesis, streaming, word timings and voice cloning"
+2026-12-29T06:58:03.780023Z,salvo-doctor,0.0.1,0,0,https://github.com/salasebas/web-doctor,Detect wildcards before the end of Salvo routes.
+2026-12-29T06:59:47.713508Z,tarskian,0.1.0-alpha.1,0,0,https://github.com/alejandro-soto-franco/tarskian,Proof-directed scientific execution and independent numerical certificates
+2026-12-29T07:02:01.906935Z,razorpdf-edit,0.4.0,0,0,https://github.com/shridhargsabat/razorpdf,"Structural PDF editing for razorpdf: merge, split, rotate, AES-256 encrypt/decrypt"
+2026-12-29T07:03:06.197769Z,morse-theory,0.1.0,0,0,https://github.com/casey-digennaro/morse-theory,A Rust library for Morse Theory
+2026-12-29T07:03:38.872669Z,runleash-core,0.1.0,0,0,https://github.com/AryanRG/runleash,"Core policy, configuration, traits, reason codes, and schemas for runleash"
+2026-12-29T07:04:10.854395Z,runleash-sys,0.1.0,0,0,https://github.com/AryanRG/runleash,OS-specific macOS and Linux primitives for runleash
+2026-12-29T07:04:44.323809Z,runleash-governor,0.1.0,0,0,https://github.com/AryanRG/runleash,"Slot queue, supervisor, guardian, and status reporting for runleash"
+2026-12-29T07:07:31.799826Z,runleash-prune,0.1.0,0,0,https://github.com/AryanRG/runleash,Safe artifact and Git worktree scanner and reaper for runleash
+2026-12-29T07:07:57.781479Z,manyan-cli,0.38.0,0,0,https://github.com/soasme/manyan,"Manyan, a TLA+ model checker: the manyan command, fetched from its release."
+2026-12-29T07:08:03.668062Z,repo-sovereign,0.1.0,0,0,https://github.com/Blobicue/repo-sovereign,"Set up your own code host on a Linux server: Forgejo with HTTPS, encrypted backups and tested restores."
+2026-12-29T07:08:21.850636Z,reforge-aa-unix-order,0.1.0,0,0,,"Compare decoded Debian AppArmor Unix socket rule keys in parser merge order, ignoring permission masks."
+2026-12-29T07:09:06.70464Z,kitrun,0.2.0,0,0,https://github.com/instinct-1/kitrun-cli,"Launch and resume local coding agents with the skills, hooks, instructions, and model you choose for each session."
+2026-12-29T07:09:58.985113Z,netex,0.0.1,0,0,,"NeTEx (CEN/TS 16614): public transport timetables, stops and fares"
+2026-12-29T07:10:04.136535Z,siri-transit,0.0.1,0,0,,"SIRI (EN 15531): live public transport data, arrivals, vehicles and disruptions"
+2026-12-29T07:10:51.864618Z,wakachi,0.0.0,0,0,,"A SQL lexer that follows each database's own rules, with placeholder rewriting"
+2026-12-29T07:12:57.283708Z,tsafe-app-discovery,4.3.0,0,0,,"Side-effect-free help, version, and shell-completion metadata for tsafe companion apps"
+2026-12-29T07:13:16.69642Z,diodor-config,0.2.0,0,0,https://github.com/enode/diodor,Span-preserving parser for TLC model configuration files
+2026-12-29T07:13:17.695667Z,diodor-search,0.2.0,0,0,https://github.com/enode/diodor,Parallel breadth-first state-space search engine for TLA+
+2026-12-29T07:13:18.540245Z,diodor-syntax,0.2.0,0,0,https://github.com/enode/diodor,"Lexer, module loader, and recursive-descent parser for TLA+"
+2026-12-29T07:13:18.839789Z,tsafe-rage-age-core,0.13.0-tsafe.1,0,0,https://github.com/str4d/rage,[BETA] Common functions used across the age crates
+2026-12-29T07:13:19.209308Z,diodor-temporal,0.2.0,0,0,https://github.com/enode/diodor,Tableau construction and SCC liveness checking for TLA+ temporal properties
+2026-12-29T07:13:20.306478Z,diodor-values,0.2.0,0,0,https://github.com/enode/diodor,Canonical runtime value representation and ordering for TLA+
+2026-12-29T07:13:26.046113Z,tsafe-ssh-agent-protocol,0.6.0-tsafe.1,0,0,https://github.com/wiktor-k/ssh-agent-lib,"Crypto-free OpenSSH agent protocol adapter for tsafe, based on ssh-agent-lib"
+2026-12-29T07:13:44.967706Z,pqkeep,0.1.0,0,0,https://github.com/SpecterAoD/pqkeep,"Hybrid post-quantum keys in a passphrase-protected key container, OpenPGP files and signatures, in locked memory (library)"
+2026-12-29T07:14:11.535197Z,lau-sia2-engine-wasm,0.1.0,0,0,https://github.com/SuperInstance/lau-sia2-engine-wasm,SIA² (Self-Improving AI) spectral engine — WASM build for browsers and edge runtimes
+2026-12-29T07:14:30.141933Z,tsafe-rage-age,0.13.0-tsafe.1,0,0,https://github.com/str4d/rage,"[BETA] A simple, secure, and modern encryption library."
+2026-12-29T07:14:41.010256Z,runleash-hook,0.1.0,0,0,https://github.com/AryanRG/runleash,"Shell command lexer, classifier, and agent hook protocols for runleash"
+2026-12-29T07:15:49.134316Z,recheck-sys,5.0.0-beta.4,0,0,https://github.com/makenowjust-labs/recheck,"The C interface of recheck, the trustworthy ReDoS checker"
+2026-12-29T07:15:55.675492Z,recheck,5.0.0-beta.4,0,0,https://github.com/makenowjust-labs/recheck,The trustworthy ReDoS checker
+2026-12-29T07:18:09.711362Z,latih-snap,0.3.0,0,0,https://github.com/straventa/latih,"SNAP BI for Rust apps: verify callbacks, answer them, sign requests, reuse access tokens."
+2026-12-29T07:19:10.949744Z,reforge-aa-unix-fields,0.1.0,0,0,,Build Debian AppArmor Unix socket fields from typed condition values with Linux socket codes and duplicate diagnostics.

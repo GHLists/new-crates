@@ -8,62 +8,67 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 06:22 UTC
+## Latest list — 2026-12-29 07:19 UTC
 
-New crates published between 2026-12-29 05:18 UTC and 2026-12-29 06:22 UTC.
+New crates published between 2026-12-29 06:22 UTC and 2026-12-29 07:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-29T06-22-31-098803Z.csv)
+[Full CSV](data/new-crates-2026-12-29T07-19-40-53509Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-29 05:20:08 | [delin-edit](https://crates.io/crates/delin-edit) | 0.2.0 | 0 | Format- and comment-preserving syntax tree and canonical formatter for Delin (.… |
-| 2026-12-29 05:23:25 | [lau-kalman-hodge](https://crates.io/crates/lau-kalman-hodge) | 0.1.0 | 0 | Hodge-Kalman-Spectral bridge: Kalman filter as Hodge star operator on observati… |
-| 2026-12-29 05:23:25 | [thin-rust-json-pointer](https://crates.io/crates/thin-rust-json-pointer) | 0.0.0 | 0 | Reserved package for the thin-rust JSON Pointer reader |
-| 2026-12-29 05:24:39 | [reforge-aa-lifecycle](https://crates.io/crates/reforge-aa-lifecycle) | 0.1.0 | 0 | Explain Debian AppArmor service helper outcomes and log sequences from recorded… |
-| 2026-12-29 05:25:38 | [subtake](https://crates.io/crates/subtake) | 0.1.0 | 0 | Subdomain takeover detection tool - enumerates subdomains via CT logs and DNS b… |
-| 2026-12-29 05:27:08 | [vq-phy](https://crates.io/crates/vq-phy) | 0.4.0 | 0 | Reception of the P0 profile of VORQALUX: marker detection, homography, sampling… |
-| 2026-12-29 05:34:28 | [plato-spectral](https://crates.io/crates/plato-spectral) | 0.1.0 | 0 | Spectral mathematics for PLATO — DFT alert analysis, Fisher metric rooms, conse… |
-| 2026-12-29 05:36:07 | [graphlink-render](https://crates.io/crates/graphlink-render) | 0.4.1 | 0 | graphlink-render: scenes (2D and 3D) as a graph over shared memory; the seat ed… |
-| 2026-12-29 05:36:15 | [ariadeck](https://crates.io/crates/ariadeck) | 0.1.9 | 0 | Self-hosted web dashboard for aria2c: queue, speed graphs, history, scheduling… |
-| 2026-12-29 05:36:32 | [bruce](https://crates.io/crates/bruce) | 1.0.0 | 0 | Print a banner (text in a colored box) |
-| 2026-12-29 05:36:48 | [prompt-patrol-ir](https://crates.io/crates/prompt-patrol-ir) | 0.1.0 | 0 | Canonical Policy IR types and JSON Schema generator for Prompt Patrol |
-| 2026-12-29 05:37:03 | [hames](https://crates.io/crates/hames) | 0.1.0 | 0 | A learning project for building an agent harness and orchestration runtime |
-| 2026-12-29 05:37:18 | [prompt-patrol-engine](https://crates.io/crates/prompt-patrol-engine) | 0.1.0 | 0 | Cross-agent hook rule evaluation engine for Prompt Patrol |
-| 2026-12-29 05:37:26 | [vq-fast](https://crates.io/crates/vq-fast) | 0.4.0 | 0 | Reception of the FF1 profile of VORQALUX: detection, calibration, LDPC decoding… |
-| 2026-12-29 05:37:48 | [prompt-patrol-adapters](https://crates.io/crates/prompt-patrol-adapters) | 0.1.0 | 0 | Agent hook adapters for Claude Code, Codex CLI, Antigravity, and OpenCode |
-| 2026-12-29 05:38:18 | [prompt-patrol](https://crates.io/crates/prompt-patrol) | 0.1.0 | 0 | Cross-agent hook router and Policy IR engine for Claude Code, Codex CLI, Antigr… |
-| 2026-12-29 05:39:17 | [pond-pool](https://crates.io/crates/pond-pool) | 0.1.0 | 0 | An idiomatic, runtime-agnostic async + blocking worker pool for Rust. |
-| 2026-12-29 05:45:40 | [lau-fluid-dynamics](https://crates.io/crates/lau-fluid-dynamics) | 0.1.0 | 0 | Computational fluid dynamics in Rust: Navier-Stokes, Euler, Lattice Boltzmann (… |
-| 2026-12-29 05:45:59 | [rightkit-pty-keeper](https://crates.io/crates/rightkit-pty-keeper) | 0.1.0 | 0 | Keeps named shell sessions on rightkit-pty in the user's own process so a lost… |
-| 2026-12-29 05:46:28 | [rightkit-remote-desktop](https://crates.io/crates/rightkit-remote-desktop) | 0.1.0 | 0 | Remote desktop session, lease and input rules: view-only default, exclusive con… |
-| 2026-12-29 05:46:34 | [rightkit-remote-desktop-rtc](https://crates.io/crates/rightkit-remote-desktop-rtc) | 0.1.0 | 0 | WebRTC peer for remote desktop: one H.264 track, a reliable control channel and… |
-| 2026-12-29 05:46:40 | [rightkit-remote-desktop-session](https://crates.io/crates/rightkit-remote-desktop-session) | 0.1.0 | 0 | Remote desktop host and viewer sessions: the session, lease and relay rules joi… |
-| 2026-12-29 05:46:44 | [rightkit-remote-desktop-win](https://crates.io/crates/rightkit-remote-desktop-win) | 0.1.0 | 0 | Windows host side of an interactive remote desktop: capture of one chosen monit… |
-| 2026-12-29 05:46:51 | [rightkit-remote-desktop-service](https://crates.io/crates/rightkit-remote-desktop-service) | 0.1.0 | 0 | The computer side of remote desktop inside an app engine: one session at a time… |
-| 2026-12-29 05:47:43 | [vq-rx](https://crates.io/crates/vq-rx) | 0.4.0 | 0 | Persistent receiver of VORQALUX: assembly, symbol store, decoding, Merkle proof… |
-| 2026-12-29 05:56:47 | [lau-stochastic-homotopy](https://crates.io/crates/lau-stochastic-homotopy) | 0.1.0 | 0 | Stochastic processes meet homotopy theory — continuous deformation of agent pol… |
-| 2026-12-29 05:57:57 | [vq-sys](https://crates.io/crates/vq-sys) | 0.4.0 | 0 | System calls used by VORQALUX: thread affinity, current core, process measureme… |
-| 2026-12-29 05:58:00 | [thin-rust-quoted-printable](https://crates.io/crates/thin-rust-quoted-printable) | 0.0.0 | 0 | Reserved package for the thin-rust quoted-printable codec |
-| 2026-12-29 05:58:05 | [thin-rust-mime-transfer](https://crates.io/crates/thin-rust-mime-transfer) | 0.0.0 | 0 | Reserved package for the thin-rust MIME transfer codecs |
-| 2026-12-29 06:00:09 | [laravel-rust-swagger](https://crates.io/crates/laravel-rust-swagger) | 0.3.0 | 0 | Lightweight, L5-Swagger-inspired, code-first OpenAPI 3.1 and Swagger UI integra… |
-| 2026-12-29 06:00:30 | [shikaku-sat](https://crates.io/crates/shikaku-sat) | 0.1.0 | 0 | A dependency-free CDCL SAT solver with optional LRAT proofs for no_std + alloc |
-| 2026-12-29 06:01:20 | [par-toml-derive](https://crates.io/crates/par-toml-derive) | 0.1.0 | 0 | TomlDecode and TomlRow derive macros for Shiori's par-toml decoder |
-| 2026-12-29 06:01:21 | [shiori-edit](https://crates.io/crates/shiori-edit) | 0.1.0 | 0 | Stream, slice and edit large TOML files with typed batch updates and parallel o… |
-| 2026-12-29 06:01:23 | [par-toml](https://crates.io/crates/par-toml) | 0.1.0 | 0 | Shiori's parallel TOML decoder for large arrays and tables, with typed rows and… |
-| 2026-12-29 06:02:17 | [hyperlane-benchmarks](https://crates.io/crates/hyperlane-benchmarks) | 24.136.0 | 0 | Reproducible multi-protocol benchmark tools for Hyperlane. |
-| 2026-12-29 06:04:15 | [sa-token-oauth2](https://crates.io/crates/sa-token-oauth2) | 0.2.2 | 0 | OAuth2 authorization server for sa-token-rust |
-| 2026-12-29 06:04:27 | [sa-token-sso](https://crates.io/crates/sa-token-sso) | 0.2.2 | 0 | Single sign-on for sa-token-rust |
-| 2026-12-29 06:04:37 | [sa-token-online](https://crates.io/crates/sa-token-online) | 0.2.2 | 0 | Online users, WebSocket authentication and distributed sessions for sa-token-ru… |
-| 2026-12-29 06:06:31 | [vectradb](https://crates.io/crates/vectradb) | 0.1.0 | 0 | A modular vector database engine with exact and approximate (HNSW) nearest-neig… |
-| 2026-12-29 06:07:46 | [pspsps](https://crates.io/crates/pspsps) | 0.2.0 | 0 | Native multi-host system monitor over SSH |
-| 2026-12-29 06:07:49 | [ternary-crystal](https://crates.io/crates/ternary-crystal) | 0.1.0 | 0 | Crystallography and lattice symmetry in ternary space — point groups, space gro… |
-| 2026-12-29 06:08:17 | [vorqalux-rx](https://crates.io/crates/vorqalux-rx) | 0.4.0 | 0 | Receive a file sent by light, from a screen to a camera: decodes camera images,… |
-| 2026-12-29 06:09:49 | [thin-rust-time](https://crates.io/crates/thin-rust-time) | 0.0.0 | 0 | Reserved package for the thin-rust RFC 3339 date and time library |
-| 2026-12-29 06:18:51 | [ternary-lattice-gc](https://crates.io/crates/ternary-lattice-gc) | 0.1.0 | 0 | Lattice-based garbage collection for GPU object graphs with ternary liveness |
-| 2026-12-29 06:19:17 | [subframe-metrics](https://crates.io/crates/subframe-metrics) | 0.1.0 | 0 | Background, noise, Gaussian PSF fit and half-flux radius over a caller-supplied… |
-| 2026-12-29 06:22:02 | [web-doctor-core](https://crates.io/crates/web-doctor-core) | 0.0.1 | 0 | Rule definitions, diagnostics, and reports for Rust web framework analyzers. |
-| 2026-12-29 06:22:04 | [axum-doctor](https://crates.io/crates/axum-doctor) | 0.0.1 | 0 | Static production-readiness checks for Axum applications. |
-| 2026-12-29 06:22:05 | [web-doctor](https://crates.io/crates/web-doctor) | 0.0.1 | 0 | Static diagnostics for Rust web backends, starting with Axum. |
+| 2026-12-29 06:29:43 | [webepub](https://crates.io/crates/webepub) | 0.1.1 | 0 | Serve .epub on HTTP |
+| 2026-12-29 06:29:55 | [lau-gpu-compute](https://crates.io/crates/lau-gpu-compute) | 0.1.0 | 0 | GPU compute abstractions — tensor operations designed for parallel execution wi… |
+| 2026-12-29 06:33:55 | [reforge-aa-status-report](https://crates.io/crates/reforge-aa-status-report) | 0.1.0 | 0 | Reproduce Debian AppArmor service status output and exit codes from saved aa-st… |
+| 2026-12-29 06:35:49 | [rouchdb-cli](https://crates.io/crates/rouchdb-cli) | 0.6.0 | 0 | Command-line tool for inspecting and querying RouchDB redb databases |
+| 2026-12-29 06:40:23 | [yonk-core](https://crates.io/crates/yonk-core) | 0.0.1-beta.1 | 0 | Core library for Yonk: entity-level (function by function) semantic merge. |
+| 2026-12-29 06:40:33 | [halogen-feature-flags](https://crates.io/crates/halogen-feature-flags) | 0.9.0 | 0 | See whom each feature flag is on for, and turn it on and off, in a Halogen pane… |
+| 2026-12-29 06:40:38 | [halogen-maps](https://crates.io/crates/halogen-maps) | 0.9.0 | 0 | A place on a map in a Halogen panel: in a form, on a record's page, in a list a… |
+| 2026-12-29 06:40:59 | [lau-neural-networks](https://crates.io/crates/lau-neural-networks) | 0.1.0 | 0 | Neural network fundamentals: tensors, activations, loss functions, backpropagat… |
+| 2026-12-29 06:42:03 | [geolith-osm-io](https://crates.io/crates/geolith-osm-io) | 0.3.0 | 0 | Our copy of osm-io 0.3.0 with two changes: flate2 uses its Rust backend in plac… |
+| 2026-12-29 06:42:09 | [yonk](https://crates.io/crates/yonk) | 0.0.1-beta.1 | 0 | Agent-native semantic merge: merges code function by function so parallel AI ag… |
+| 2026-12-29 06:44:34 | [reforge-aa-socket-condition](https://crates.io/crates/reforge-aa-socket-condition) | 0.1.0 | 0 | Check decoded Debian AppArmor Unix socket conditions for placement, operator an… |
+| 2026-12-29 06:44:46 | [superoptimize](https://crates.io/crates/superoptimize) | 0.0.1 | 0 | Compile-time search for cheaper integer expressions with Shikaku predicates |
+| 2026-12-29 06:47:40 | [laravel-rust-doctor](https://crates.io/crates/laravel-rust-doctor) | 0.0.1 | 0 | Detect required segments after optional parameters in Laravel Rust routes. |
+| 2026-12-29 06:47:48 | [laravel-doctor](https://crates.io/crates/laravel-doctor) | 0.0.1 | 0 | Check Laravel Rust routes for required segments after optional parameters. |
+| 2026-12-29 06:47:50 | [actix-doctor](https://crates.io/crates/actix-doctor) | 0.0.1 | 0 | Detect colon-style path parameters in Actix Web routes. |
+| 2026-12-29 06:47:52 | [rocket-doctor](https://crates.io/crates/rocket-doctor) | 0.0.1 | 0 | Detect brace-style path parameters in Rocket routes. |
+| 2026-12-29 06:47:55 | [warp-doctor](https://crates.io/crates/warp-doctor) | 0.0.1 | 0 | Check exact path segments before constructing Warp filters. |
+| 2026-12-29 06:52:03 | [lau-tensor-midi](https://crates.io/crates/lau-tensor-midi) | 0.1.0 | 0 | Tensor field MIDI engine for reactive improvisation — I Ching hexagrams, Taoist… |
+| 2026-12-29 06:53:47 | [nodestone-engine](https://crates.io/crates/nodestone-engine) | 0.5.3 | 0 | NodeStone libtorrent-ns engine boundary for nodestone-core |
+| 2026-12-29 06:55:11 | [reforge-aa-unix-dump](https://crates.io/crates/reforge-aa-unix-dump) | 0.1.0 | 0 | Render Debian AppArmor Unix socket rule diagnostics from decoded flags and raw… |
+| 2026-12-29 06:55:11 | [nodestone-core](https://crates.io/crates/nodestone-core) | 0.5.3 | 0 | Nodestone core: NCP protocol, HTTP, downloads, seeding and client state |
+| 2026-12-29 06:55:31 | [neutts-mini-1](https://crates.io/crates/neutts-mini-1) | 0.1.1 | 0 | Lightweight Rust SDK for local NeuTTS Mini 1 speech synthesis, streaming, word… |
+| 2026-12-29 06:58:03 | [salvo-doctor](https://crates.io/crates/salvo-doctor) | 0.0.1 | 0 | Detect wildcards before the end of Salvo routes. |
+| 2026-12-29 06:59:47 | [tarskian](https://crates.io/crates/tarskian) | 0.1.0-alpha.1 | 0 | Proof-directed scientific execution and independent numerical certificates |
+| 2026-12-29 07:02:01 | [razorpdf-edit](https://crates.io/crates/razorpdf-edit) | 0.4.0 | 0 | Structural PDF editing for razorpdf: merge, split, rotate, AES-256 encrypt/decr… |
+| 2026-12-29 07:03:06 | [morse-theory](https://crates.io/crates/morse-theory) | 0.1.0 | 0 | A Rust library for Morse Theory |
+| 2026-12-29 07:03:38 | [runleash-core](https://crates.io/crates/runleash-core) | 0.1.0 | 0 | Core policy, configuration, traits, reason codes, and schemas for runleash |
+| 2026-12-29 07:04:10 | [runleash-sys](https://crates.io/crates/runleash-sys) | 0.1.0 | 0 | OS-specific macOS and Linux primitives for runleash |
+| 2026-12-29 07:04:44 | [runleash-governor](https://crates.io/crates/runleash-governor) | 0.1.0 | 0 | Slot queue, supervisor, guardian, and status reporting for runleash |
+| 2026-12-29 07:07:31 | [runleash-prune](https://crates.io/crates/runleash-prune) | 0.1.0 | 0 | Safe artifact and Git worktree scanner and reaper for runleash |
+| 2026-12-29 07:07:57 | [manyan-cli](https://crates.io/crates/manyan-cli) | 0.38.0 | 0 | Manyan, a TLA+ model checker: the manyan command, fetched from its release. |
+| 2026-12-29 07:08:03 | [repo-sovereign](https://crates.io/crates/repo-sovereign) | 0.1.0 | 0 | Set up your own code host on a Linux server: Forgejo with HTTPS, encrypted back… |
+| 2026-12-29 07:08:21 | [reforge-aa-unix-order](https://crates.io/crates/reforge-aa-unix-order) | 0.1.0 | 0 | Compare decoded Debian AppArmor Unix socket rule keys in parser merge order, ig… |
+| 2026-12-29 07:09:06 | [kitrun](https://crates.io/crates/kitrun) | 0.2.0 | 0 | Launch and resume local coding agents with the skills, hooks, instructions, and… |
+| 2026-12-29 07:09:58 | [netex](https://crates.io/crates/netex) | 0.0.1 | 0 | NeTEx (CEN/TS 16614): public transport timetables, stops and fares |
+| 2026-12-29 07:10:04 | [siri-transit](https://crates.io/crates/siri-transit) | 0.0.1 | 0 | SIRI (EN 15531): live public transport data, arrivals, vehicles and disruptions |
+| 2026-12-29 07:10:51 | [wakachi](https://crates.io/crates/wakachi) | 0.0.0 | 0 | A SQL lexer that follows each database's own rules, with placeholder rewriting |
+| 2026-12-29 07:12:57 | [tsafe-app-discovery](https://crates.io/crates/tsafe-app-discovery) | 4.3.0 | 0 | Side-effect-free help, version, and shell-completion metadata for tsafe compani… |
+| 2026-12-29 07:13:16 | [diodor-config](https://crates.io/crates/diodor-config) | 0.2.0 | 0 | Span-preserving parser for TLC model configuration files |
+| 2026-12-29 07:13:17 | [diodor-search](https://crates.io/crates/diodor-search) | 0.2.0 | 0 | Parallel breadth-first state-space search engine for TLA+ |
+| 2026-12-29 07:13:18 | [diodor-syntax](https://crates.io/crates/diodor-syntax) | 0.2.0 | 0 | Lexer, module loader, and recursive-descent parser for TLA+ |
+| 2026-12-29 07:13:18 | [tsafe-rage-age-core](https://crates.io/crates/tsafe-rage-age-core) | 0.13.0-tsafe.1 | 0 | [BETA] Common functions used across the age crates |
+| 2026-12-29 07:13:19 | [diodor-temporal](https://crates.io/crates/diodor-temporal) | 0.2.0 | 0 | Tableau construction and SCC liveness checking for TLA+ temporal properties |
+| 2026-12-29 07:13:20 | [diodor-values](https://crates.io/crates/diodor-values) | 0.2.0 | 0 | Canonical runtime value representation and ordering for TLA+ |
+| 2026-12-29 07:13:26 | [tsafe-ssh-agent-protocol](https://crates.io/crates/tsafe-ssh-agent-protocol) | 0.6.0-tsafe.1 | 0 | Crypto-free OpenSSH agent protocol adapter for tsafe, based on ssh-agent-lib |
+| 2026-12-29 07:13:44 | [pqkeep](https://crates.io/crates/pqkeep) | 0.1.0 | 0 | Hybrid post-quantum keys in a passphrase-protected key container, OpenPGP files… |
+| 2026-12-29 07:14:11 | [lau-sia2-engine-wasm](https://crates.io/crates/lau-sia2-engine-wasm) | 0.1.0 | 0 | SIA² (Self-Improving AI) spectral engine — WASM build for browsers and edge run… |
+| 2026-12-29 07:14:30 | [tsafe-rage-age](https://crates.io/crates/tsafe-rage-age) | 0.13.0-tsafe.1 | 0 | [BETA] A simple, secure, and modern encryption library. |
+| 2026-12-29 07:14:41 | [runleash-hook](https://crates.io/crates/runleash-hook) | 0.1.0 | 0 | Shell command lexer, classifier, and agent hook protocols for runleash |
+| 2026-12-29 07:15:49 | [recheck-sys](https://crates.io/crates/recheck-sys) | 5.0.0-beta.4 | 0 | The C interface of recheck, the trustworthy ReDoS checker |
+| 2026-12-29 07:15:55 | [recheck](https://crates.io/crates/recheck) | 5.0.0-beta.4 | 0 | The trustworthy ReDoS checker |
+| 2026-12-29 07:18:09 | [latih-snap](https://crates.io/crates/latih-snap) | 0.3.0 | 0 | SNAP BI for Rust apps: verify callbacks, answer them, sign requests, reuse acce… |
+| 2026-12-29 07:19:10 | [reforge-aa-unix-fields](https://crates.io/crates/reforge-aa-unix-fields) | 0.1.0 | 0 | Build Debian AppArmor Unix socket fields from typed condition values with Linux… |
 
 ## Data source
 
