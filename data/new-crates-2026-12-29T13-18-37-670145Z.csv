@@ -1,0 +1,81 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T12:20:03.944262Z,scx-boolean,0.1.0,0,0,https://github.com/tangency-labs/scx,"The Boolean of two bodies: union, subtraction and intersection"
+2026-12-29T12:21:09.414023Z,bitview_mempool,2026.12.6,0,0,https://github.com/bitvieworg/bitview,Bitcoin mempool monitor with fee estimation
+2026-12-29T12:21:11.119353Z,zeste-po,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's translation catalogues: gettext .po files read and written, their Plural-Forms, the texts found in a crate's code"
+2026-12-29T12:21:15.096221Z,siltmark-ntfs,1.1.0,0,0,https://github.com/BlizzardBlast/siltmark,"Windows NTFS parallel directory, raw $MFT, and USN journal scanners for Siltmark"
+2026-12-29T12:21:50.280777Z,cefr,0.3.1,0,0,https://github.com/codewiththiha/cefr-rs,CEFR word-level lookups: tiny parquet -> client-side sqlite rebuild + analysis
+2026-12-29T12:22:13.429065Z,siltmark-wof,1.1.0,0,0,https://github.com/BlizzardBlast/siltmark,Handle-pinned Windows Overlay Filter (WOF) compaction and safe purge backends for Siltmark
+2026-12-29T12:22:13.90447Z,zeste-query,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's query layer: typed columns and paths, conditions, joins, SQL rendering, without a database driver"
+2026-12-29T12:23:17.199486Z,zeste-macros,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's derives and attribute macros: models, resources, serializers, inputs, filters, pages, translations"
+2026-12-29T12:23:55.845779Z,band-agent-rs,0.1.0,0,0,https://github.com/SuperInstance/band-agent-rs,Autonomous agent with spectral identity and conservation tracking for Self-Improving Band
+2026-12-29T12:24:07.055588Z,rimdisk,0.12.0,0,0,https://github.com/mkidv/rim,"Portable disk image session, sandbox overlay, and transfer engine for rim"
+2026-12-29T12:24:20.354534Z,zeste-db,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's database layer: queries run on PostgreSQL, transactions, migrations, the reading of a schema"
+2026-12-29T12:25:01.82457Z,erust-cas,0.1.0,0,0,https://github.com/NullDev81/erustllm,"Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CAS, CoW staging, policy gates, and hash-chained audit ledger"
+2026-12-29T12:25:02.471502Z,siltmark-cli,1.1.0,0,0,https://github.com/BlizzardBlast/siltmark,Windows-native developer build artifact scanner and WOF compactor
+2026-12-29T12:25:04.03449Z,erust-ledger,0.1.0,0,0,https://github.com/NullDev81/erustllm,"Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CAS, CoW staging, policy gates, and hash-chained audit ledger"
+2026-12-29T12:25:06.143997Z,erust-router,0.1.0,0,0,https://github.com/NullDev81/erustllm,"Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CAS, CoW staging, policy gates, and hash-chained audit ledger"
+2026-12-29T12:25:11.224823Z,erust-stage,0.1.0,0,0,https://github.com/NullDev81/erustllm,"Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CAS, CoW staging, policy gates, and hash-chained audit ledger"
+2026-12-29T12:25:14.860242Z,erust-policy,0.1.0,0,0,https://github.com/NullDev81/erustllm,"Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CAS, CoW staging, policy gates, and hash-chained audit ledger"
+2026-12-29T12:25:25.382761Z,zeste-api,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's HTTP layer: resources, serializers, inputs, filters, pagination, permissions, OpenAPI, on actix-web or axum"
+2026-12-29T12:27:20.462042Z,relega-device,0.1.0,0,0,https://github.com/bondiano/relega,Portable no_std bounded two-slot flash recovery and Sans-I/O MQTT 5 QoS 1 session engine
+2026-12-29T12:27:35.896606Z,kumadori,0.1.0,0,0,https://github.com/mattcl/kumadori,"a simple, tokio actor library"
+2026-12-29T12:30:02.723582Z,scx-hlr,0.1.0,0,0,https://github.com/tangency-labs/scx,"Hidden-line removal on scx's own evaluators: views, scenes, exact silhouettes"
+2026-12-29T12:31:07.89594Z,bitview_reader,2026.12.6,0,0,https://github.com/bitvieworg/bitview,Streams Bitcoin Core block files in canonical chain order
+2026-12-29T12:31:53.865457Z,batchwright,0.0.1,0,0,https://github.com/jjjjjunhyung/batchwright,"Batch jobs that carry on where they were killed: chunks, restart, parallel parts and exactly-once writes for plain async Rust"
+2026-12-29T12:34:04.926461Z,erust-mcp,0.1.0,0,0,https://github.com/NullDev81/erustllm,"Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CAS, CoW staging, policy gates, and hash-chained audit ledger"
+2026-12-29T12:34:26.966469Z,pars-ai,0.1.0-alpha.1,0,0,,Persistent Autonomous Reasoning System — command-line diagnostics for local AI tooling
+2026-12-29T12:35:07.804933Z,lau-spectral-agent,0.1.0,0,0,https://github.com/SuperInstance/lau-spectral-agent,"Unified spectral agent — belief updates in frequency domain, conservation-aware, GPU-dispatchable"
+2026-12-29T12:35:40.833538Z,zeste-core,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's core: the application's command line, the tests' tools, health checks, behaviours; what plugins depend on"
+2026-12-29T12:37:15.426605Z,relega-discord-ratelimit,0.1.0,0,0,https://github.com/bondiano/relega,"Sans-I/O no_std Discord API v10 rate limiter with per-route buckets, global 50 req/s window, and 10k/10min invalid-request circuit breaker"
+2026-12-29T12:40:03.81584Z,scx-make,0.1.0,0,0,https://github.com/tangency-labs/scx,"Constructors of bodies from a frame and sizes, built with their topology known, with a typed record of their faces"
+2026-12-29T12:41:08.548816Z,bitview_plugin_blocks_v1,2026.12.6,0,0,https://github.com/bitvieworg/bitview,"Pre-materialized extended block rows for /api/v1/blocks, for Bitview"
+2026-12-29T12:43:02.388673Z,rustify-audit,1.0.0,0,0,https://github.com/NerfedJabolo/rustify,"Append-only, safe audit events for Rustify applications"
+2026-12-29T12:43:05.979677Z,rustify-auth-password,1.0.0,0,0,https://github.com/NerfedJabolo/rustify,Argon2id password hashing for Rustify authentication
+2026-12-29T12:43:08.929524Z,rustify-client-gen,1.0.0,0,0,https://github.com/NerfedJabolo/rustify,Client generator for Rustify manifests and OpenAPI with Rust and Python targets
+2026-12-29T12:43:10.698211Z,rustify-clock,1.0.0,0,0,https://github.com/NerfedJabolo/rustify,Small injectable clock abstraction for deterministic Rustify tests
+2026-12-29T12:43:14.208089Z,rustify-auth-totp,1.0.0,0,0,https://github.com/NerfedJabolo/rustify,TOTP and recovery-code authentication for Rustify
+2026-12-29T12:45:57.278057Z,zeste-jobs,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's background jobs, queued and scheduled, on PostgreSQL alone"
+2026-12-29T12:46:20.974687Z,lau-spectral-zeta,0.1.0,0,0,https://github.com/SuperInstance/lau-spectral-zeta,"Spectral zeta function of the agent — heat trace, functional equation, regularized dimension, determinant, and Riemann hypothesis analogue for agent stability"
+2026-12-29T12:46:50.093361Z,funga-mycena-pictures,0.1.2,0,0,https://github.com/intendednull/funga,"Bounded, safe PNG, JPEG, WebP, and GIF decoding and resizing for funga-mycena."
+2026-12-29T12:47:22.630877Z,relega-i18n,0.1.0,0,0,https://github.com/bondiano/relega,"Transport-agnostic localization catalogs, fallback chains, Slavic/English pluralization, and optional Telegram helpers for Relega"
+2026-12-29T12:47:38.173361Z,seyir-mpv,0.1.0,0,0,https://github.com/hardhus/seyir,"A small, safe binding to libmpv, loaded at run time. Made for the media viewer Seyir."
+2026-12-29T12:47:41.561537Z,seyir,0.1.0,0,0,https://github.com/hardhus/seyir,"A small, fast media viewer for video, audio, images, GIF and SVG, built on libmpv."
+2026-12-29T12:48:14.856036Z,xll-abi,0.1.0,0,0,https://github.com/SinisterRob/rust-xll,Pure-Rust 64-bit Microsoft Excel XLL (XLOPER12) ABI runtime with zero C SDK dependencies.
+2026-12-29T12:48:15.878929Z,xll-codegen,0.1.0,0,0,https://github.com/SinisterRob/rust-xll,Config-first syn AST transpiler emitting 64-bit Excel XLL wrapper crates from Rust libraries.
+2026-12-29T12:48:34.156398Z,xll-cli,0.1.0,0,0,https://github.com/SinisterRob/rust-xll,"Standalone CLI for transpiling, cross-compiling, and PE-verifying 64-bit Excel XLL add-ins from Rust crates."
+2026-12-29T12:48:47.953012Z,intermesh-core,0.2.1,0,0,https://github.com/forgesworn/intermesh,"Hardware-free canonical model, clean-room wire codecs, airtime/dedup, and router for Meshtastic, MeshCore, and Nostr"
+2026-12-29T12:48:49.36416Z,intermesh-nostr,0.2.1,0,0,https://github.com/forgesworn/intermesh,"NIP-01, NIP-17, NIP-44 v2, NIP-65, NIP-78, and nsec-tree identity primitives for intermesh"
+2026-12-29T12:48:50.747993Z,intermesh,0.2.1,0,0,https://github.com/forgesworn/intermesh,"CLI daemon bridging Meshtastic, MeshCore, and Nostr"
+2026-12-29T12:50:03.367562Z,scx-local,0.1.0,0,0,https://github.com/tangency-labs/scx,"Local operations on bodies: move, replace and delete faces, untrim, extend, dome, face draft"
+2026-12-29T12:50:07.445725Z,hiroen,0.1.0,0,0,https://github.com/mei28/hiroen,"A read-only terminal view of a git repository: changes, history, branches, worktrees"
+2026-12-29T12:50:41.200681Z,testable,0.1.0,0,0,https://gitlab.com/hkoosha/testable,attributes that make an item or an item and everything in it `pub` in test builds
+2026-12-29T12:51:10.231953Z,bitview_plugin_patoshi,2026.12.6,0,0,https://github.com/bitvieworg/bitview,"The Patoshi mining pattern's blocks and the bitcoin they mined, unspent and moved, for Bitview"
+2026-12-29T12:53:14.820829Z,waylon,0.0.1,0,0,https://github.com/boquila/waylon,"Native audio classification, tagging, detection and representation learning in Rust with Burn"
+2026-12-29T12:53:15.810879Z,rtgeomdl-basis,0.5.4,0,0,https://github.com/kye9216789/rtgeomdl,"Pure Rust scalar B-Spline knot vectors, span search, basis functions, zero-allocation workspaces, and sparse CSR/CSC layouts."
+2026-12-29T12:55:50.266272Z,erust-cli,0.1.0,0,0,https://github.com/NullDev81/erustllm,"Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CAS, CoW staging, policy gates, and hash-chained audit ledger"
+2026-12-29T12:56:13.498374Z,zeste-cache,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's cache: answers kept in memory or Redis, made stale by the writes of the application, ETag and 304"
+2026-12-29T12:57:18.140404Z,relega-storage,0.1.0,0,0,https://github.com/bondiano/relega,"Storage contracts, versioned sessions, shared Store, deduplication, and in-memory backends for Relega"
+2026-12-29T12:57:22.753593Z,oxide-energy-balance,0.1.0,0,0,https://github.com/SuperInstance/oxide-energy-balance,Experiment: energy conservation laws as runtime invariants for GPU workloads. Proves ternary operations preserve algebraic invariants through the full compile→execute→verify cycle.
+2026-12-29T12:58:43.901991Z,shiori-parse-derive,0.2.1,0,0,https://github.com/ShirabeNetwork/Shiori,TomlDecode and TomlRow derive macros for shiori-parse
+2026-12-29T12:58:46.165446Z,shiori-parse,0.2.1,0,0,https://github.com/ShirabeNetwork/Shiori,"Shiori's parallel TOML decoder for large arrays and tables, with typed rows and borrowed strings"
+2026-12-29T13:00:02.588907Z,scx-repair,0.1.0,0,0,https://github.com/tangency-labs/scx,"Certified repair of bodies: heal, sew within a gap, hole patches, analytic rebuild"
+2026-12-29T13:01:08.721238Z,bitview_secp256k1_sys,2026.12.6,0,0,https://github.com/bitvieworg/bitview,Batched affine inversion and GLV comb-cache secp256k1 FFI for Bitview silent payments
+2026-12-29T13:03:27.361693Z,nsh-dirs,0.1.0,0,0,https://github.com/honsunrise/nsh-dirs,"Reusable Native Shell module (nshm) and Rust library for platform-specific standard user directories (XDG, Apple, Windows Known Folders)"
+2026-12-29T13:04:47.185737Z,cakwe-clang,0.2.0,0,0,https://github.com/azamaulanaaa/cakwe,"Internal clang, LLD, and LLVM toolchain helper for cakwe"
+2026-12-29T13:04:52.273919Z,cakwe-versions,0.2.0,0,0,https://github.com/azamaulanaaa/cakwe,"Parses generic section and key pin files, describes license metadata, and bundles prebuilt payloads"
+2026-12-29T13:05:13.968699Z,cakwe-libkrunfw,0.2.0,0,0,https://github.com/azamaulanaaa/cakwe,Builds the libkrunfw shared library with its bundled guest kernel
+2026-12-29T13:05:18.363162Z,cakwe-platform,0.2.0,0,0,https://github.com/azamaulanaaa/cakwe,"CPU architectures, OCI platforms, qemu-user targets, and binfmt_misc entries"
+2026-12-29T13:05:24.059538Z,cakwe-progress,0.2.0,0,0,https://github.com/azamaulanaaa/cakwe,"Progress events for image pull, base disk build, cache, convert, export, and snapshot steps"
+2026-12-29T13:06:29.215351Z,zeste-storage,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's files: stored on a disk or S3, served with ranges, signed addresses"
+2026-12-29T13:07:59.321578Z,relega-telegram-http,0.1.0,0,0,https://github.com/bondiano/relega,Shared Telegram HTTP endpoint and request policy for Relega adapters
+2026-12-29T13:08:24.85282Z,spectral-prosody-rs,0.1.0,0,0,https://github.com/SuperInstance/spectral-prosody-rs,Spectral analysis of prosodic features in agent communication
+2026-12-29T13:08:40.249109Z,telluris_wasm,4.1.1,0,0,https://github.com/azontoghost/telluris-clm,High-performance Rust/WebAssembly reactive transport PDE and left-censored Tobit kernel for Telluris CLM.
+2026-12-29T13:10:04.432352Z,scx-blend,0.1.0,0,0,https://github.com/tangency-labs/scx,Fillets and chamfers on scx's bodies
+2026-12-29T13:10:10.761645Z,doctolib-core,0.0.0,0,0,https://github.com/udondan/doctolib,"Client for Doctolib used by the doctolib CLI and MCP server (unofficial, not affiliated with Doctolib)"
+2026-12-29T13:10:13.497051Z,doctolib,0.0.0,0,0,https://github.com/udondan/doctolib,"CLI and MCP server for Doctolib (unofficial, not affiliated with Doctolib)"
+2026-12-29T13:14:32.689068Z,axe-telemetry,0.18.1,0,0,https://github.com/popodidi/axe,"What Axe's telemetry can send (events.proto), and the code that writes, checks and reads it"
+2026-12-29T13:14:46.513507Z,manual-browser,0.0.0,0,0,https://github.com/litingyes/manual-browser,Browser automation that acts manual. Human-paced CLI for AI agents on your local Chrome.
+2026-12-29T13:15:24.175221Z,rustify-cache,1.0.0,0,0,https://github.com/NerfedJabolo/rustify,"Typed cache with TTL, invalidation, stale fallback, and singleflight for Rustify"
+2026-12-29T13:16:23.008214Z,wape,0.1.1,0,0,https://github.com/maslenn1koff/wape,Row-major SIMD matrix multiplication kernels for Rust
+2026-12-29T13:16:44.734142Z,zeste-docs,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's API documentation, served: the OpenAPI document as each user may see it, and a page that shows it"
+2026-12-29T13:17:17.148047Z,relega-telegram-webapp,0.1.0,0,0,https://github.com/bondiano/relega,"Telegram Mini Apps InitData parsing, cryptographic verification, and WebApp query helpers"
