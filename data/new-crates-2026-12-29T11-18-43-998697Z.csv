@@ -1,0 +1,90 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T10:19:18.437659Z,e-fixed,0.1.0,0,0,,"Anytime-valid e-processes in integer fixed point: a betting martingale kept in Q16 log2 units with tables rounded down, so the integer process is dominated by the true one and Ville's inequality stil…"
+2026-12-29T10:19:25.062744Z,honest-silence,0.1.0,0,0,,"Tell a quiet stream from a dead one. A deadband gate with a certified error band gives CHANGED, UNCHANGED-CERTIFIED or INDETERMINATE; a receiver-side watch on its own clock adds NOT-REPORTING and nev…"
+2026-12-29T10:19:33.008421Z,actor-clocks,0.1.0,0,0,,"Each actor on its own clock: sourced time windows, per-clock offsets known only within a range, and sourced ordering constraints, solved exactly as one integer simple temporal network. Reports exactl…"
+2026-12-29T10:19:51.667351Z,lpg,0.2.0,0,0,https://github.com/FlavioCFOliveira/lpg,"An embeddable, persistent labeled property graph database, queried with GQL (ISO/IEC 39075:2024)"
+2026-12-29T10:19:56.11889Z,easydown-tiktok-keys,0.1.0,0,0,,Borrowed TikTok post and share keys for deduplicating video and photo import queues offline
+2026-12-29T10:20:04.172981Z,scx-surface,0.1.0,0,0,https://github.com/tangency-labs/scx,"The surface kinds of scx: plane, cylinder, cone, sphere, torus, NURBS, and revolved, extruded, swept and blend surfaces, with inversion and bounds"
+2026-12-29T10:21:40.232916Z,nsh-passkey,0.1.0,0,0,https://github.com/honsunrise/nsh-passkey,"FIDO2 / WebAuthn Passkey ceremony engine, verifier, and Native Shell module"
+2026-12-29T10:21:44.01819Z,nsh-passkey-android,0.1.0,0,0,https://github.com/honsunrise/nsh-passkey,Android androidx.credentials.CredentialManager adapter for nsh-passkey
+2026-12-29T10:21:48.27334Z,nsh-passkey-apple,0.1.0,0,0,https://github.com/honsunrise/nsh-passkey,Apple ASAuthorizationController adapter for nsh-passkey
+2026-12-29T10:21:51.475476Z,nsh-passkey-windows,0.1.0,0,0,https://github.com/honsunrise/nsh-passkey,Windows Hello WebAuthn (webauthn.h) adapter for nsh-passkey
+2026-12-29T10:22:16.372975Z,ant-colony,0.1.0,0,0,https://github.com/SuperInstance/ant-colony,"Ant colony optimization with pheromone trails, ACS, MMAS, and TSP solving"
+2026-12-29T10:22:21.943743Z,adaptif-gatotkaca-arc,0.1.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-threadpool,"Intrusive reference-counted pointers with a 32-bit or 64-bit count inside the value, and no weak pointers."
+2026-12-29T10:22:22.493954Z,adaptif-gatotkaca-threadpool-interface,0.1.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-threadpool,"The BlockingExecutor trait: the interface of a blocking thread pool, with no dependencies."
+2026-12-29T10:26:11.520041Z,tritan-codec,0.1.0,0,0,https://github.com/eugenesiow/tritandb-kt,"Time-series codecs for TritanDB: ALP and ALP-RD floats, FOR and delta integers with FastLanes bit-packing, delta-of-delta and Chimp streams"
+2026-12-29T10:26:14.50601Z,tritan-format,0.1.0,0,0,https://github.com/eugenesiow/tritandb-kt,"TritanDB on-disk formats: columnar blocks with summaries, segment files, block index, manifest, block cache"
+2026-12-29T10:26:17.628763Z,tritan-storage,0.1.0,0,0,https://github.com/eugenesiow/tritandb-kt,"TritanDB storage engine: WAL, catalog, head buffers, sealing, partitions, recovery"
+2026-12-29T10:26:20.741047Z,tritan-query,0.1.0,0,0,https://github.com/eugenesiow/tritandb-kt,"TritanDB query engine: tag filters, raw scans, aggregates from block summaries, time-series functions"
+2026-12-29T10:26:23.655007Z,tritan,0.1.0,0,0,https://github.com/eugenesiow/tritandb-kt,"TritanDB: a minimal, fast, embedded time-series database"
+2026-12-29T10:26:41.133346Z,kyu-macros,0.0.1-rc.1,0,0,https://github.com/victor-software-house/kyu,Pure-Rust IDE-ready cue_include! proc-macro for kyu
+2026-12-29T10:27:11.231527Z,reforge-aa-escape,0.1.0,0,0,,Decode a Debian AppArmor profile escape or bounded number and report the value and cursor advance.
+2026-12-29T10:27:32.862207Z,kedgeflow,0.9.0,0,0,https://github.com/openkedge/kedgeflow,Bounded reference gateway for proposed KedgeFlow v0.9 profiles
+2026-12-29T10:30:04.077073Z,scx-brep,0.1.0,0,0,https://github.com/tangency-labs/scx,"The boundary representation: ids, records, the finished Brep and the editable Draft, views and iterators"
+2026-12-29T10:33:18.503126Z,branch-bound,0.1.0,0,0,https://github.com/SuperInstance/branch-bound,"Branch and bound framework with node selection, bounding, pruning, and integer programming"
+2026-12-29T10:36:15.463492Z,aoba-serial,0.1.0,0,0,https://github.com/celestia-island/aoba,"serialport-4 shaped serial port API backed by serial2, for aoba and OpenHarmony targets"
+2026-12-29T10:36:37.700241Z,tritan-server,0.1.0,0,0,https://github.com/eugenesiow/tritandb-kt,"TritanDB server: InfluxDB line protocol, Prometheus remote write and query API, SQL over HTTP"
+2026-12-29T10:36:41.853178Z,kyu,0.0.1-rc.1,0,0,https://github.com/victor-software-house/kyu,"Lossless CUE-to-Rust code generator with Schema IR, pure-Rust and Go frontends, and bok presets"
+2026-12-29T10:37:08.749537Z,mt4-wire,0.1.0,0,0,https://github.com/NUT-JP/d3d12-mt4,"Shared repr(C) Direct3D 12 command stream, generational handles, and Wine unixlib wire ABI for d3d12-mt4"
+2026-12-29T10:37:13.876906Z,mt4-dxbc,0.1.0,0,0,https://github.com/NUT-JP/d3d12-mt4,"Clean-room, zero-LLVM, pure-Rust DXBC Shader Model 4.0/5.0/5.1 to Apple Metal Shading Language (MSL 4) translator"
+2026-12-29T10:37:19.694445Z,mt4-ir,0.1.0,0,0,https://github.com/NUT-JP/d3d12-mt4,"Pure safe Rust Direct3D 12 command stream decoder, TBDR pass optimizer, and Apple Metal 4 barrier resolver"
+2026-12-29T10:37:30.250437Z,mt4-dxil,0.1.0,0,0,https://github.com/NUT-JP/d3d12-mt4,"Clean-room, zero-LLVM, pure-Rust DXIL (LLVM 3.7 bitcode, SM6.0-6.6) to Apple Metal Shading Language (MSL 4) translator"
+2026-12-29T10:37:50.032642Z,kunita,0.1.0-alpha.1,0,0,https://github.com/alejandro-soto-franco/kunita,"Computational stochastic analysis: simulation, rough stochastic geometry, and sensitivities"
+2026-12-29T10:37:55.631993Z,reforge-aa-mount-flags,0.1.0,0,0,,"Inspect decoded Debian AppArmor mount options for conflicting flags, unrecognized tokens and condition placement."
+2026-12-29T10:40:03.176598Z,scx-forms-model,0.1.0,0,0,https://github.com/tangency-labs/scx,"A Forms control cage as plain data (points, faces, creases, corners, pins, seams, symmetry), its primitive cages and edits, Catmull-Clark refinement and limit stencils, on scx-num only, so an applica…"
+2026-12-29T10:40:23.208043Z,tokito-pcb-io,0.1.1,0,0,https://github.com/TokitoAI/tokito-pcb,"Tokito PCB parsing, outline validation, footprint geometry and VRML and STEP mesh decoding"
+2026-12-29T10:44:20.333749Z,branch-prediction,0.1.0,0,0,https://github.com/SuperInstance/branch-prediction,Branch Prediction — Rust implementation with the SuperInstance polyformalism canary wired in.
+2026-12-29T10:44:56.107024Z,mt4-sys,0.1.0,0,0,https://github.com/NUT-JP/d3d12-mt4,Low-level Objective-C Metal 4 C-ABI bridge and raw Rust FFI bindings for Apple Silicon (macOS 26+)
+2026-12-29T10:46:15.912922Z,chemilva-transport,0.3.0,0,0,https://github.com/kent-tokyo/chemilva,"Offline checks for carrying dangerous goods, starting with Japan's Fire Service Act road rules (not a compliance decision)"
+2026-12-29T10:46:17.807318Z,chemilva-classify,0.3.0,0,0,https://github.com/kent-tokyo/chemilva,Rule-based GHS hazard classification of mixtures from published ingredient categories (not a compliance decision)
+2026-12-29T10:46:41.848397Z,kyu-cli,0.0.1-rc.1,0,0,https://github.com/victor-software-house/kyu,Command-line interface for kyu CUE-to-Rust code generation
+2026-12-29T10:46:43.610049Z,sptfydl-lib,0.4.2,0,0,https://github.com/Trevrosa/sptfydl,a library to help with download spotify links
+2026-12-29T10:47:53.691367Z,mt4-hal,0.1.0,0,0,https://github.com/NUT-JP/d3d12-mt4,"Safe RAII Rust Metal 4 HAL with compiler-checked Send/Sync contracts for parallel command encoding, unified compute/blit encoders, argument tables, and residency sets"
+2026-12-29T10:49:00.000674Z,reforge-aa-mount-rule,0.1.0,0,0,,"Build decoded Debian AppArmor mount rules and preview their required flags, optional flags and diagnostic output."
+2026-12-29T10:50:03.091417Z,scx-forms,0.1.0,0,0,https://github.com/tangency-labs/scx,"Forms geometry: control cages and their subdivision limits, pipes, guide curves, fills, matching, surface replacement and view queries"
+2026-12-29T10:52:35.102701Z,tokito-pcb,0.1.1,0,0,https://github.com/TokitoAI/tokito-pcb,"Tokito PCB engine for parsing boards, inspecting geometry and exporting placements, SVG and 3D GLB assemblies"
+2026-12-29T10:54:29.944269Z,bomsmith-model,0.1.0,0,0,https://github.com/KazuyoshiAkiyama/bomsmith,"The RDF graph, the JSON values, and the vocabulary of SPDX 3.0.1 that the crates of bomsmith share"
+2026-12-29T10:54:33.284671Z,bomsmith-check,0.1.0,0,0,https://github.com/KazuyoshiAkiyama/bomsmith,Checks an SPDX 3.0.1 document against the SPDX model and rule packs. The interface can change in any version.
+2026-12-29T10:54:37.398465Z,bomsmith-fmt-cdx,0.1.0,0,0,https://github.com/KazuyoshiAkiyama/bomsmith,Reads and writes CycloneDX 1.6 in JSON
+2026-12-29T10:54:41.370696Z,bomsmith-fmt-spdx2,0.1.0,0,0,https://github.com/KazuyoshiAkiyama/bomsmith,Reads and writes SPDX 2.3 in JSON and tag-value
+2026-12-29T10:54:45.49336Z,bomsmith-fmt-spdx3,0.1.0,0,0,https://github.com/KazuyoshiAkiyama/bomsmith,Reads and writes SPDX 3.0.1 in JSON-LD
+2026-12-29T10:55:22.351147Z,genetic-search,0.1.0,0,0,https://github.com/SuperInstance/genetic-search,"Genetic algorithm engine with selection, crossover, mutation, and convergence detection"
+2026-12-29T10:57:58.702255Z,wwr-gen,0.1.0,0,0,https://codeberg.org/AntonWetzel/wwr,Code generation for wwr
+2026-12-29T10:58:02.496724Z,wwr-runtime,0.1.0,0,0,https://codeberg.org/AntonWetzel/wwr,runtime code for wwr
+2026-12-29T10:58:04.723518Z,wwr,0.1.0,0,0,https://codeberg.org/AntonWetzel/wwr,Generate rust bindgen from Wesl shaders
+2026-12-29T10:58:09.309133Z,mt4-shader,0.1.0,0,0,https://github.com/NUT-JP/d3d12-mt4,Unified Direct3D shader translation layer dispatching pure-Rust DXBC/DXIL to MSL 4 with optional dynamic Apple Metal Shader Converter fallback
+2026-12-29T10:59:22.634993Z,bomsmith-convert,0.1.0,0,0,https://github.com/KazuyoshiAkiyama/bomsmith,"Converts SBOMs between SPDX 2.3, SPDX 3.0.1, and CycloneDX 1.6, and lists the losses. The interface can change in any version."
+2026-12-29T10:59:29.941259Z,bitview_website_media,5.202612.6,0,0,https://github.com/bitvieworg/bitview,"Pictures and films of Bitview's website, a major version for each part: carried for bitview_website, which embeds them"
+2026-12-29T10:59:55.299844Z,bitview_alloc,2026.12.6,0,0,https://github.com/bitvieworg/bitview,mimalloc allocator and eager memory collection for Bitview
+2026-12-29T10:59:58.822891Z,bitview_lsm_tree,2026.12.6,0,0,https://github.com/bitvieworg/bitview,"Bitview-maintained fork of lsm-tree 3.1.10, a minimal log-structured merge tree implementation"
+2026-12-29T11:00:02.191635Z,bitview_fjall,2026.12.6,0,0,https://github.com/bitvieworg/bitview,"Bitview-maintained fork of Fjall 3.1.13, an embeddable log-structured key-value storage engine"
+2026-12-29T11:00:03.666599Z,scx-profile,0.1.0,0,0,https://github.com/tangency-labs/scx,"Loose profile data (segments, loops, regions) and loose sketch planes, holding any value; the checked forms are scx-planar's"
+2026-12-29T11:00:05.500939Z,bitview_exit,2026.12.6,0,0,https://github.com/bitvieworg/bitview,Graceful process shutdown coordination for Bitview
+2026-12-29T11:00:07.951226Z,reforge-aa-mount-expand,0.1.0,0,0,,Preview variable expansion in decoded Debian AppArmor mount rules and locate the first failed field or list entry.
+2026-12-29T11:01:07.449696Z,bitview_pco,2026.12.6,0,0,https://github.com/bitvieworg/bitview,"Bitview-maintained fork of PCO 1.0.3, numerical sequence compression"
+2026-12-29T11:03:59.95368Z,cloud139-interactive,7.0.0,0,0,https://github.com/Cnotech/cloud139,Internal terminal client and background service for cloud139-cli
+2026-12-29T11:06:25.198572Z,grand-pattern-core,0.1.0,0,0,https://github.com/SuperInstance/grand-pattern-core,"The unified Grand Pattern core — mono vibe, pluggable JEPA, venue-as-agent, topology generators"
+2026-12-29T11:07:50.683272Z,mt4-core,0.1.0,0,0,https://github.com/NUT-JP/d3d12-mt4,"Clean-room Direct3D 12 to Apple Metal 4 runtime engine: bindless heaps, sharded PSO cache, residency, StreamOutput, ExecuteIndirect, and SwapChain"
+2026-12-29T11:09:31.080964Z,bomsmith-validate,0.1.0,0,0,https://github.com/KazuyoshiAkiyama/bomsmith,"Validates SPDX 2.3, SPDX 3.0.1, and CycloneDX 1.6 documents. The interface can change in any version."
+2026-12-29T11:09:56.965617Z,precono,0.1.0,0,0,https://github.com/precono/precono-rs,Precono engine: schema-driven diagnostics and logging-channel message contract
+2026-12-29T11:10:03.813657Z,scx-planar,0.1.0,0,0,https://github.com/tangency-labs/scx,"Planar profiles of lines and circular arcs: validated regions (closed, apart, nested, oriented loops) decided by exact and interval-certified tests"
+2026-12-29T11:10:06.198092Z,soro-core,0.0.0,0,0,https://github.com/victor-software-house/soro,"Sans-IO catalog manifest, lockfile, target filters, and sync planner for soro"
+2026-12-29T11:10:15.756942Z,soro-daemon,0.0.0,0,0,https://github.com/victor-software-house/soro,Per-user unixd background refresh daemon and socket client for soro
+2026-12-29T11:10:25.487556Z,soro-forge,0.0.0,0,0,https://github.com/victor-software-house/soro,"Batched forge probing, immutable repo ID tracking, mirror setup, and release sync for soro"
+2026-12-29T11:11:10.199361Z,bitview_error,2026.12.6,0,0,https://github.com/bitvieworg/bitview,Errors used throughout Bitview
+2026-12-29T11:11:51.134593Z,zengate-types,0.0.1,0,0,https://github.com/ferriskey/zengate,Protocol types for the OpenID AuthZEN Authorization API 1.0
+2026-12-29T11:12:05.053762Z,tunbay-proto,0.1.0,0,0,https://github.com/tunbay-rs/tunbay,"Shared wire protocol frames, validation helpers, and API DTOs for Tunbay"
+2026-12-29T11:12:40.86522Z,zengate-client,0.0.1,0,0,https://github.com/ferriskey/zengate,Fail-closed HTTP client for OpenID AuthZEN Authorization API 1.0 policy decision points
+2026-12-29T11:12:52.207822Z,zengate-pdp,0.0.1,0,0,https://github.com/ferriskey/zengate,Policy decision point kit for the OpenID AuthZEN Authorization API 1.0: Pdp trait and axum router
+2026-12-29T11:12:59.1669Z,zengate-axum,0.0.1,0,0,https://github.com/ferriskey/zengate,axum enforcement middleware backed by an OpenID AuthZEN policy decision point
+2026-12-29T11:13:16.85631Z,nsh-map,0.1.0,0,0,https://github.com/honsunrise/nsh-map,"Interactive Web Mercator tile, GeoJSON, marker, and polyline map module and MapView component for Native Shell"
+2026-12-29T11:13:50.725488Z,zengate-cedar,0.0.1,0,0,https://github.com/ferriskey/zengate,Cedar policy engine adapter for zengate OpenID AuthZEN policy decision points
+2026-12-29T11:13:54.612252Z,zengate-conformance,0.0.1,0,0,https://github.com/ferriskey/zengate,Conformance fixtures and checks for OpenID AuthZEN Authorization API 1.0 implementations
+2026-12-29T11:14:00.346239Z,proofsense,0.2.0,0,0,https://github.com/alejandro-soto-franco/proofsense,Proof-linting against reviewable literature
+2026-12-29T11:15:37.045124Z,nsh-map-linux,0.1.0,0,0,https://github.com/honsunrise/nsh-map,"Linux (GTK 4, WebKitGTK 6.0) NativeView adapter for nsh-map"
+2026-12-29T11:16:18.538606Z,tunbay-edge,0.1.0,0,0,https://github.com/tunbay-rs/tunbay,"Edge relay server for Tunbay with TLS/TCP tunneling, SQLite WAL buffering, replay API, and Inspect UI"
+2026-12-29T11:16:36.462913Z,tunbay,0.1.0,0,0,https://github.com/tunbay-rs/tunbay,CLI client and stdio MCP server for Tunbay webhook debugger & tunnel
+2026-12-29T11:17:00.994989Z,nsh-map-apple,0.1.0,0,0,https://github.com/honsunrise/nsh-map,"iOS, Mac Catalyst and macOS NativeView adapter for nsh-map"
+2026-12-29T11:17:29.824114Z,lau-optimal-control,0.1.0,0,0,https://github.com/SuperInstance/lau-optimal-control,"Optimal control theory: LQR, Riccati equations, Pontryagin's maximum principle, HJB, trajectory optimization, and controllability analysis"
+2026-12-29T11:18:24.685133Z,nsh-map-windows,0.1.0,0,0,https://github.com/honsunrise/nsh-map,Windows WebView2 NativeView adapter for nsh-map
+2026-12-29T11:18:37.979026Z,kryptonvcs,0.0.1,0,0,https://github.com/KryptonVCS,"Core library for KryptonVCS, a post-quantum encrypted version control and production pipeline platform."
