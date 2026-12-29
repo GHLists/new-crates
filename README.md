@@ -8,85 +8,69 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 02:18 UTC
+## Latest list — 2026-12-29 03:18 UTC
 
-New crates published between 2026-12-29 01:20 UTC and 2026-12-29 02:18 UTC.
+New crates published between 2026-12-29 02:18 UTC and 2026-12-29 03:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-29T02-18-41-881025Z.csv)
+[Full CSV](data/new-crates-2026-12-29T03-18-37-746431Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-29 01:20:26 | [jeffersongoncalves-jira-rust](https://crates.io/crates/jeffersongoncalves-jira-rust) | 0.1.2 | 0 | Jira Cloud from the terminal: issues, epics, sprints, boards, projects and rele… |
-| 2026-12-29 01:22:17 | [id_vfetch](https://crates.io/crates/id_vfetch) | 0.1.0 | 0 | Concurrent closure substitution from Nix binary caches (a faster nix copy --fro… |
-| 2026-12-29 01:23:50 | [mathwright-speech](https://crates.io/crates/mathwright-speech) | 0.10.0 | 0 | Neutral speech/1 plan from Math IR and an optional basic English renderer |
-| 2026-12-29 01:24:04 | [pdfc-webp](https://crates.io/crates/pdfc-webp) | 0.1.0 | 0 | WebP decoder and encoder (lossy VP8, lossless VP8L, alpha, animation), written… |
-| 2026-12-29 01:24:12 | [pdfc-core](https://crates.io/crates/pdfc-core) | 0.1.0 | 0 | PDF object model, parser, filters and writer, written from scratch (replaces lo… |
-| 2026-12-29 01:24:19 | [pdfc-font](https://crates.io/crates/pdfc-font) | 0.1.0 | 0 | OpenType/TrueType/CFF/WOFF/WOFF2 font parsing, glyph outlines, simple text layo… |
-| 2026-12-29 01:24:19 | [id_vfiles](https://crates.io/crates/id_vfiles) | 0.1.0 | 0 | A declarative file linker: places NixOS-declared user files atomically, owns th… |
-| 2026-12-29 01:24:24 | [pdfc-jbig2](https://crates.io/crates/pdfc-jbig2) | 0.1.0 | 0 | JBIG2 decoder for images embedded in PDF, written from scratch |
-| 2026-12-29 01:24:32 | [pdfc-ocr](https://crates.io/crates/pdfc-ocr) | 0.1.0 | 0 | LSTM text recognition that reads Tesseract's .traineddata models, with image pr… |
-| 2026-12-29 01:24:39 | [id_vcache](https://crates.io/crates/id_vcache) | 0.1.0 | 0 | A Nix binary cache server (narinfo + NAR over HTTP) that reads the local store… |
-| 2026-12-29 01:25:26 | [id_vdaemon-proxy](https://crates.io/crates/id_vdaemon-proxy) | 0.1.0 | 0 | A logging proxy in front of nix-daemon: every worker-protocol op as one JSON li… |
-| 2026-12-29 01:25:36 | [numenomics-kernels](https://crates.io/crates/numenomics-kernels) | 0.8.0 | 0 | Zero-dependency no_std discrete and bit-level kernels with colocated Anneal MIR… |
-| 2026-12-29 01:25:45 | [numenomics-core](https://crates.io/crates/numenomics-core) | 0.8.0 | 0 | Native pure-Rust core traits, bound plan validation, Philox-4x32-10 RNG, typed… |
-| 2026-12-29 01:25:51 | [numenomics-diag](https://crates.io/crates/numenomics-diag) | 0.8.0 | 0 | Native pure-Rust empirical statistical diagnostics (uncapped rank-normalized sp… |
-| 2026-12-29 01:25:52 | [s7comm](https://crates.io/crates/s7comm) | 0.1.0 | 0 | Siemens S7 PLCs over S7comm (PUT/GET): an async client, S7 addresses, and a sma… |
-| 2026-12-29 01:25:55 | [clasp-industrial](https://crates.io/crates/clasp-industrial) | 5.2.0 | 0 | Industrial protocol gateways for CLASP: PLC and device points as CLASP params (… |
-| 2026-12-29 01:26:24 | [numenomics-algo](https://crates.io/crates/numenomics-algo) | 0.8.0 | 0 | Native Rust probabilistic inference algorithms for Numenomics (SIMD + Rayon par… |
-| 2026-12-29 01:26:30 | [numenomics-gpu](https://crates.io/crates/numenomics-gpu) | 0.8.0 | 0 | Vulkan (wgpu + SHADER_F64) GPU compute kernels and batched SoA samplers for Num… |
-| 2026-12-29 01:30:05 | [id_vverify](https://crates.io/crates/id_vverify) | 0.1.0 | 0 | Scheduled parallel verification of the Nix store against its database, reported… |
-| 2026-12-29 01:30:15 | [native-browser-rust](https://crates.io/crates/native-browser-rust) | 0.3.0 | 0 | Pages at native speed: write a page as one Rust file, serve it, and open it in… |
-| 2026-12-29 01:30:32 | [rootsvm-audit](https://crates.io/crates/rootsvm-audit) | 0.1.0 | 0 | Read-only Solana program audit: upgrade authority, dual ProgramData SHA-256, mi… |
-| 2026-12-29 01:30:44 | [jeffersongoncalves-kv-rust](https://crates.io/crates/jeffersongoncalves-kv-rust) | 0.1.2 | 0 | Read-only CLI to inspect Redis (keys, values of any type, INFO) through named c… |
-| 2026-12-29 01:31:01 | [numenomics-ir](https://crates.io/crates/numenomics-ir) | 0.8.0 | 0 | Numenomics Cascade vNext factor-graph IR: typed variables, four evaluation sema… |
-| 2026-12-29 01:31:52 | [caravel-devkit](https://crates.io/crates/caravel-devkit) | 0.1.0 | 0 | Write modules for Caravel, a configuration management tool, in Rust |
-| 2026-12-29 01:33:23 | [rootsvm-lang](https://crates.io/crates/rootsvm-lang) | 0.1.0 | 0 | RootSVM language (.rsvm) parser, static checker, Lean 4 proof emitter, and dete… |
-| 2026-12-29 01:33:36 | [rootsvm-wasm](https://crates.io/crates/rootsvm-wasm) | 0.1.0 | 0 | WebAssembly build of the RootSVM language (.rsvm) compiler and sBPF ELF64 analy… |
-| 2026-12-29 01:33:48 | [rootsvm-cli](https://crates.io/crates/rootsvm-cli) | 0.1.0 | 0 | rootsvm command-line interface: Solana program audits, sBPF ELF analysis, and .… |
-| 2026-12-29 01:34:48 | [caravel-extras](https://crates.io/crates/caravel-extras) | 0.1.0 | 0 | Convenient resources for Caravel, a configuration management tool. Caravel come… |
-| 2026-12-29 01:34:53 | [pdfc-png](https://crates.io/crates/pdfc-png) | 0.1.0 | 0 | PNG and APNG decoder and encoder, written from scratch (replaces the png crate) |
-| 2026-12-29 01:35:44 | [gather-engine](https://crates.io/crates/gather-engine) | 0.0.1 | 0 | The execution core of Gather, a GraphQL engine: plans, the resolve phase and th… |
-| 2026-12-29 01:35:47 | [gather](https://crates.io/crates/gather) | 0.0.1 | 0 | Gather, a GraphQL engine: resolvers as they are written, typed parameters, load… |
-| 2026-12-29 01:36:04 | [id_vwhy](https://crates.io/crates/id_vwhy) | 0.1.0 | 0 | Why one Nix store path depends on another, and what a closure's size is made of… |
-| 2026-12-29 01:39:03 | [clasp-bridge-host](https://crates.io/crates/clasp-bridge-host) | 5.2.0 | 0 | Run CLASP protocol bridges against a router: forwarding, echo suppression, rest… |
-| 2026-12-29 01:41:01 | [jeffersongoncalves-laravel-package-rust](https://crates.io/crates/jeffersongoncalves-laravel-package-rust) | 0.1.2 | 0 | Scaffold new open-source Laravel packages (Spatie-style skeleton, CI workflows,… |
-| 2026-12-29 01:42:31 | [shirabe-kanade-proto](https://crates.io/crates/shirabe-kanade-proto) | 0.4.0-beta | 0 | Sans-IO protocol core of kanade: loss recovery, session pairing, tunnel padding… |
-| 2026-12-29 01:42:34 | [shirabe-kanade-link](https://crates.io/crates/shirabe-kanade-link) | 0.4.0-beta | 0 | Drives one end of the kanade recovery protocol on tokio |
-| 2026-12-29 01:42:36 | [shirabe-kanade](https://crates.io/crates/shirabe-kanade) | 0.4.0-beta | 0 | Minimal kanade client, as a program and a library: SOCKS5 in, HTTP/3 CONNECT ou… |
-| 2026-12-29 01:42:37 | [numenomics-model](https://crates.io/crates/numenomics-model) | 0.8.0 | 0 | Clean-slate ModelGraph v2 IR for the Numenomics PPL: immutable Model, typed Den… |
-| 2026-12-29 01:43:54 | [id_vfim](https://crates.io/crates/id_vfim) | 0.1.0 | 0 | File integrity monitoring outside the Nix store: a signed baseline of /etc and… |
-| 2026-12-29 01:45:11 | [pdfc-zip](https://crates.io/crates/pdfc-zip) | 0.1.0 | 0 | ZIP archive reader and writer, written from scratch (replaces jszip) |
-| 2026-12-29 01:46:16 | [hyperlane-plugin-mtls-guard](https://crates.io/crates/hyperlane-plugin-mtls-guard) | 24.135.0 | 0 | Zero-overhead mutual TLS client certificate enforcement middleware for Hyperlan… |
-| 2026-12-29 01:49:20 | [hayai-ui](https://crates.io/crates/hayai-ui) | 0.1.0 | 0 | A UI framework written from scratch: fast, free to look like anything, native w… |
-| 2026-12-29 01:51:23 | [jeffersongoncalves-laravel-zero-cli-rust](https://crates.io/crates/jeffersongoncalves-laravel-zero-cli-rust) | 0.1.2 | 0 | Scaffold new Laravel Zero CLI projects with the release pipeline (PHAR build, s… |
-| 2026-12-29 01:52:34 | [numenomics-cert](https://crates.io/crates/numenomics-cert) | 0.8.0 | 0 | Minimal trusted certificate format and replay verifier for Numenomics ModelGrap… |
-| 2026-12-29 01:55:33 | [pdfc-content](https://crates.io/crates/pdfc-content) | 0.1.0 | 0 | PDF page content interpreter with bounded resource use |
-| 2026-12-29 01:55:39 | [pdfc-ops](https://crates.io/crates/pdfc-ops) | 0.1.0 | 0 | PDF page and document editing: split, merge, select, rotate, scale, n-up, stamp… |
-| 2026-12-29 01:57:40 | [selagraph](https://crates.io/crates/selagraph) | 0.0.1 | 0 | The Selagraph reference implementation: the model graph, the parser, the evalua… |
-| 2026-12-29 01:58:24 | [id_vexporter](https://crates.io/crates/id_vexporter) | 0.1.0 | 0 | The Nix and fleet metrics no other tool owns, as a node_exporter textfile: the… |
-| 2026-12-29 02:00:19 | [yomi-contract](https://crates.io/crates/yomi-contract) | 0.5.0 | 0 | Contracts for Yomi scripts: rules on commands, variable writes and invariants,… |
-| 2026-12-29 02:00:22 | [yomi-present](https://crates.io/crates/yomi-present) | 0.5.0 | 0 | Packages for presenting scenes with the Yomi scripting language: audio, image a… |
-| 2026-12-29 02:00:24 | [yomi-resolver](https://crates.io/crates/yomi-resolver) | 0.5.0 | 0 | Resolves the projects of the Yomi scripting language for tools: reads yomi.toml… |
-| 2026-12-29 02:00:27 | [yomi-store](https://crates.io/crates/yomi-store) | 0.5.0 | 0 | A store for the Yomi scripting language: scripts get, find and save rows of a t… |
-| 2026-12-29 02:00:28 | [yomi-text-metrics](https://crates.io/crates/yomi-text-metrics) | 0.1.0 | 0 | Font-independent text measurement for Yomi diagrams: the advance widths and ker… |
-| 2026-12-29 02:01:46 | [jeffersongoncalves-obsidian-notes-rust](https://crates.io/crates/jeffersongoncalves-obsidian-notes-rust) | 0.1.3 | 0 | Write structured Markdown notes from Claude Code (or any script) into an Obsidi… |
-| 2026-12-29 02:02:48 | [numenomics-sbi](https://crates.io/crates/numenomics-sbi) | 0.8.0 | 0 | Native pure-Rust simulation-based and amortized Bayesian inference (CAP composi… |
-| 2026-12-29 02:03:08 | [pupcup-mutf8](https://crates.io/crates/pupcup-mutf8) | 0.1.0 | 0 | Modified UTF-8, the string encoding of JVM class files |
-| 2026-12-29 02:03:12 | [pupcup-types](https://crates.io/crates/pupcup-types) | 0.1.0 | 0 | Names, descriptors, signatures and flags of the JVM |
-| 2026-12-29 02:03:16 | [pupcup-pool](https://crates.io/crates/pupcup-pool) | 0.1.0 | 0 | Constant pools of JVM class files, raw and resolved |
-| 2026-12-29 02:03:19 | [pupcup-classfile](https://crates.io/crates/pupcup-classfile) | 0.1.0 | 0 | Reading and writing JVM class files, byte for byte |
-| 2026-12-29 02:03:21 | [pupcup-bytecode](https://crates.io/crates/pupcup-bytecode) | 0.1.0 | 0 | The instructions of the JVM, decoded and assembled |
-| 2026-12-29 02:05:45 | [selagraph-cli](https://crates.io/crates/selagraph-cli) | 0.0.1 | 0 | The selagraph command line |
-| 2026-12-29 02:05:58 | [pdfc-pptx](https://crates.io/crates/pdfc-pptx) | 0.1.0 | 0 | PowerPoint (.pptx) presentation writer, written from scratch (replaces pptxgenj… |
-| 2026-12-29 02:07:16 | [hyperlane-plugin-request-coalesce](https://crates.io/crates/hyperlane-plugin-request-coalesce) | 24.135.0 | 0 | Zero-overhead singleflight request coalescing and thundering-herd protection mi… |
-| 2026-12-29 02:07:44 | [id_vbump](https://crates.io/crates/id_vbump) | 0.1.0 | 0 | Per-input flake.lock updates: relock one input, evaluate and dry-build every ho… |
-| 2026-12-29 02:12:06 | [jeffersongoncalves-packagist-rust](https://crates.io/crates/jeffersongoncalves-packagist-rust) | 0.1.2 | 0 | Publish and manage Composer packages on Packagist from the terminal: submit, up… |
-| 2026-12-29 02:12:53 | [numenomics-cascade](https://crates.io/crates/numenomics-cascade) | 0.8.0 | 0 | Numenomics Cascade posterior inference engine: two-layer Adaptive-WALNUTS, mult… |
-| 2026-12-29 02:13:36 | [pupcup-tree](https://crates.io/crates/pupcup-tree) | 0.1.0 | 0 | JVM classes as plain data, to look at and to change |
-| 2026-12-29 02:15:12 | [rpi-loop](https://crates.io/crates/rpi-loop) | 0.1.0 | 0 | Schedule recurring prompts in a live rpi session with /loop |
-| 2026-12-29 02:15:36 | [id_vgc](https://crates.io/crates/id_vgc) | 0.1.1 | 0 | Nix garbage collector: plans exactly what nix-collect-garbage would delete |
-| 2026-12-29 02:16:19 | [pdfc-shape](https://crates.io/crates/pdfc-shape) | 0.1.0 | 0 | OpenType text shaping for PDF creation: Latin, Arabic, Hebrew and Devanagari |
-| 2026-12-29 02:18:21 | [shakmaty-mat](https://crates.io/crates/shakmaty-mat) | 0.1.0 | 0 | Chess and chess variant rules and operations |
+| 2026-12-29 02:19:46 | [hyphens](https://crates.io/crates/hyphens) | 0.1.0 | 0 | Yet another text hyphenation for Rust. |
+| 2026-12-29 02:22:27 | [jeffersongoncalves-pdf-merge-rust](https://crates.io/crates/jeffersongoncalves-pdf-merge-rust) | 0.1.3 | 0 | Merge PDF files into one from the command line: a single native pypdfmerge bina… |
+| 2026-12-29 02:22:41 | [numenomics-stan](https://crates.io/crates/numenomics-stan) | 0.8.0 | 0 | BridgeStan C ABI shared-library loader and process-isolated worker pool for Num… |
+| 2026-12-29 02:23:51 | [pupcup-cfg](https://crates.io/crates/pupcup-cfg) | 0.1.0 | 0 | Control flow graphs of JVM methods, dominators and loops |
+| 2026-12-29 02:24:23 | [cmdbox](https://crates.io/crates/cmdbox) | 0.2.1 | 0 | CLI/TUI for the commands and snippets you always forget |
+| 2026-12-29 02:24:32 | [id_vopt](https://crates.io/crates/id_vopt) | 0.1.1 | 0 | Nix store optimiser: incremental hard-link deduplication into /nix/store/.links |
+| 2026-12-29 02:26:46 | [pdfc-text](https://crates.io/crates/pdfc-text) | 0.1.0 | 0 | Text, glyph positions, outlines and annotations from PDF pages |
+| 2026-12-29 02:27:38 | [huiyu-db-mapper-gaussdb](https://crates.io/crates/huiyu-db-mapper-gaussdb) | 0.1.5 | 0 | Database Query Tool with Deadpool. Query Wrapper Tool. Orm Tool. Like mybatis p… |
+| 2026-12-29 02:32:35 | [numenomics-syntax](https://crates.io/crates/numenomics-syntax) | 0.8.0 | 0 | Standalone .num modeling language lexer, span-preserving recursive-descent pars… |
+| 2026-12-29 02:32:48 | [jeffersongoncalves-peek-rust](https://crates.io/crates/jeffersongoncalves-peek-rust) | 0.1.2 | 0 | Read-only inspection of remote servers over SSH (ls, cat, tail, grep, ps, df, f… |
+| 2026-12-29 02:34:05 | [pupcup-hierarchy](https://crates.io/crates/pupcup-hierarchy) | 0.1.0 | 0 | Which JVM classes extend which, and where their members are declared |
+| 2026-12-29 02:37:06 | [pdfc-wasm](https://crates.io/crates/pdfc-wasm) | 0.1.0 | 0 | WASM bindings for pdfc-ops over a small C ABI, with no imports and no wasm-bind… |
+| 2026-12-29 02:37:30 | [id_vbuild](https://crates.io/crates/id_vbuild) | 0.1.0 | 0 | A load-aware Nix build hook: speaks build-remote's protocol, ranks builders by… |
+| 2026-12-29 02:41:02 | [bovista](https://crates.io/crates/bovista) | 0.1.0-alpha.1 | 0 | A WebGPU renderer for large volumes, images and annotations, for native apps an… |
+| 2026-12-29 02:41:16 | [bscode_programs](https://crates.io/crates/bscode_programs) | 0.1.1 | 0 | Supervise child processes, recover abandoned launches and manage Unix pseudo-te… |
+| 2026-12-29 02:41:40 | [bscode_provider](https://crates.io/crates/bscode_provider) | 0.1.1 | 0 | Run Codex, Claude Code and other coding agents from Rust with streaming, approv… |
+| 2026-12-29 02:42:48 | [numenomics-ref](https://crates.io/crates/numenomics-ref) | 0.8.0 | 0 | Zero-shared-kernel Reference Interpreter for Numenomics ModelGraph v2: direct l… |
+| 2026-12-29 02:43:07 | [jeffersongoncalves-plump-rust](https://crates.io/crates/jeffersongoncalves-plump-rust) | 0.1.2 | 0 | Query PHP package quality scores from Plumb (plumbphp.dev) in the terminal: sho… |
+| 2026-12-29 02:43:42 | [yomi-diagram](https://crates.io/crates/yomi-diagram) | 0.1.0 | 0 | Charts of Yomi scripts (labels, variables, paths, coverage, explored states) fr… |
+| 2026-12-29 02:43:45 | [yomi-ui](https://crates.io/crates/yomi-ui) | 0.5.0 | 0 | The package ui of the Yomi scripting language: scripts build HUDs and screens a… |
+| 2026-12-29 02:44:28 | [pupcup-verify](https://crates.io/crates/pupcup-verify) | 0.1.0 | 0 | Checks and computes the stack maps of JVM methods |
+| 2026-12-29 02:44:59 | [dl-governor](https://crates.io/crates/dl-governor) | 0.1.0 | 0 | The fleet download governor's policy as a library: serial queue, smallest-first… |
+| 2026-12-29 02:47:29 | [pdfc-render](https://crates.io/crates/pdfc-render) | 0.1.0 | 0 | Renders PDF pages to RGBA pixels |
+| 2026-12-29 02:47:31 | [id_vgen](https://crates.io/crates/id_vgen) | 0.1.0 | 0 | Nix generation manager: list with closure diffs, pin, and prune with the boot e… |
+| 2026-12-29 02:48:11 | [reforge-aa-ipproto](https://crates.io/crates/reforge-aa-ipproto) | 0.1.0 | 0 | Format numeric IP protocols in AppArmor audit logs like Debian libapparmor 4.1.… |
+| 2026-12-29 02:52:39 | [numenomics-passes](https://crates.io/crates/numenomics-passes) | 0.8.0 | 0 | Fixed pass stack (Passes 0..6) for Numenomics ModelGraph v2: sufficient statist… |
+| 2026-12-29 02:53:27 | [jeffersongoncalves-repos-rust](https://crates.io/crates/jeffersongoncalves-repos-rust) | 0.1.2 | 0 | Multi-host bulk git repository manager: clone, pull, list open issues and audit… |
+| 2026-12-29 02:54:42 | [pupcup-rename](https://crates.io/crates/pupcup-rename) | 0.1.0 | 0 | Rename classes, fields and methods in JVM class files |
+| 2026-12-29 02:56:02 | [escrow-governor](https://crates.io/crates/escrow-governor) | 0.1.0 | 0 | The escrow governor composition: pre-allocated escrow quotas (escrow-crdt) + go… |
+| 2026-12-29 02:57:50 | [pdfc-build](https://crates.io/crates/pdfc-build) | 0.1.0 | 0 | PDF creation, drawing and resource embedding |
+| 2026-12-29 02:58:44 | [ooxmlsdk-visio](https://crates.io/crates/ooxmlsdk-visio) | 0.1.0 | 0 | Create and edit Visio drawings and ShapeSheet values with ooxmlsdk |
+| 2026-12-29 03:00:38 | [reforge-aa-ignore](https://crates.io/crates/reforge-aa-ignore) | 0.1.0 | 0 | Explain which profile filenames Debian AppArmor ignores silently or with a warn… |
+| 2026-12-29 03:02:48 | [numenomics-lower](https://crates.io/crates/numenomics-lower) | 0.8.0 | 0 | Sampling and analysis layer of the Numenomics PPL: Cascade/NUTS sampling bridge… |
+| 2026-12-29 03:04:00 | [id_vdeploy](https://crates.io/crates/id_vdeploy) | 0.1.0 | 0 | Pull-based deploy agent: poll main, verify the commit, evaluate and realise thi… |
+| 2026-12-29 03:04:05 | [jeffersongoncalves-screentest-rust](https://crates.io/crates/jeffersongoncalves-screentest-rust) | 0.1.2 | 0 | Automated light/dark screenshots for Filament plugins: spins up a throwaway Lar… |
+| 2026-12-29 03:04:25 | [jeffersongoncalves-secure-lock-rust](https://crates.io/crates/jeffersongoncalves-secure-lock-rust) | 0.1.2 | 0 | Audit Composer, npm, pnpm, bun and yarn lockfiles for known vulnerabilities and… |
+| 2026-12-29 03:04:58 | [pupcup-ssa](https://crates.io/crates/pupcup-ssa) | 0.1.0 | 0 | JVM methods in SSA form, and back |
+| 2026-12-29 03:07:06 | [staleness-cone](https://crates.io/crates/staleness-cone) | 0.1.0 | 0 | Staleness detection and exact recompute cones for memoised evaluation graphs, w… |
+| 2026-12-29 03:07:26 | [eevee-os](https://crates.io/crates/eevee-os) | 0.1.0 | 0 | The operating-system plumbing eevee's crates and the products share: the spawn… |
+| 2026-12-29 03:07:28 | [eevee-sandbox](https://crates.io/crates/eevee-sandbox) | 0.1.0 | 0 | eevee's sandbox layer: the provider contract's message types, and the client th… |
+| 2026-12-29 03:07:30 | [eevee-env](https://crates.io/crates/eevee-env) | 0.1.0 | 0 | Environment files: the image, setup, secrets, and dependency store a repository… |
+| 2026-12-29 03:07:32 | [rust-eevee](https://crates.io/crates/rust-eevee) | 0.1.0 | 0 | eevee's agent layer: runs coding-agent CLIs on top of eevee-sandbox |
+| 2026-12-29 03:07:37 | [eevee-chat](https://crates.io/crates/eevee-chat) | 0.1.0 | 0 | One chat layer for every product's agent: a host that keeps a conversation on a… |
+| 2026-12-29 03:08:12 | [pdfc-compress](https://crates.io/crates/pdfc-compress) | 0.1.0 | 0 | Bounded PDF stream and image recompression |
+| 2026-12-29 03:09:02 | [tricore-types](https://crates.io/crates/tricore-types) | 0.1.0 | 0 | Zero-GPU, no_std + alloc POD display-batch, span, instancing, and exact section… |
+| 2026-12-29 03:11:24 | [reforge-aa-walk](https://crates.io/crates/reforge-aa-walk) | 0.1.0 | 0 | Replay Debian AppArmor directory callbacks from recorded entries, including lin… |
+| 2026-12-29 03:11:56 | [repo-gate-mcp](https://crates.io/crates/repo-gate-mcp) | 0.1.0 | 0 | Local MCP server and terminal agent with policy-limited access to GitHub or sel… |
+| 2026-12-29 03:12:34 | [numenomics-lsp](https://crates.io/crates/numenomics-lsp) | 0.8.0 | 0 | Zero-dependency Language Server Protocol (LSP) server for .num models: sub-5ms… |
+| 2026-12-29 03:13:46 | [guidekit](https://crates.io/crates/guidekit) | 0.1.0 | 0 | A headless Rust evaluator and annotation protocol for interactive onboarding gu… |
+| 2026-12-29 03:15:00 | [jeffersongoncalves-svg2png-rust](https://crates.io/crates/jeffersongoncalves-svg2png-rust) | 0.1.2 | 0 | Convert SVG to PNG from the command line: one native svg2png binary built on re… |
+| 2026-12-29 03:15:13 | [pupcup](https://crates.io/crates/pupcup) | 0.1.0 | 0 | Read, check and change JVM class files |
+| 2026-12-29 03:16:07 | [alibabacloud-oss-v2](https://crates.io/crates/alibabacloud-oss-v2) | 1.0.0 | 0 | Rust SDK of Alibaba Cloud OSS Service V2 |
+| 2026-12-29 03:17:50 | [eevee-memory](https://crates.io/crates/eevee-memory) | 0.1.0 | 0 | Merges the memory notes a run's agent changed into the user's memories: by stru… |
+| 2026-12-29 03:18:18 | [homology-engine](https://crates.io/crates/homology-engine) | 0.1.0 | 0 | Persistent homology computation engine for topological data analysis |
+| 2026-12-29 03:18:32 | [talyon-ai](https://crates.io/crates/talyon-ai) | 0.1.1 | 0 | talyon family: pure-Rust zero-external-API trading AI — Nexus v6/v9 SIMD kernel… |
 
 ## Data source
 
