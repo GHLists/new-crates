@@ -8,72 +8,71 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 08:22 UTC
+## Latest list — 2026-12-29 09:18 UTC
 
-New crates published between 2026-12-29 07:19 UTC and 2026-12-29 08:22 UTC.
+New crates published between 2026-12-29 08:22 UTC and 2026-12-29 09:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-29T08-22-07-653277Z.csv)
+[Full CSV](data/new-crates-2026-12-29T09-18-37-984799Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-29 07:23:55 | [tsafe-provider-runtime](https://crates.io/crates/tsafe-provider-runtime) | 4.3.0 | 0 | Exact-version external secret provider adapters for tsafe |
-| 2026-12-29 07:24:42 | [f-office-macros](https://crates.io/crates/f-office-macros) | 0.16.0 | 0 | The macros of an Office file: what they are, without running them, and a sandbo… |
-| 2026-12-29 07:25:14 | [ternary-auto-vectorizer](https://crates.io/crates/ternary-auto-vectorizer) | 0.1.0 | 0 | Automatically lifts scalar Z₃ ternary operations to warp-level parallel version… |
-| 2026-12-29 07:25:27 | [runleash](https://crates.io/crates/runleash) | 0.1.0 | 0 | Limit heavy commands from parallel coding agents and safely reap leftover build… |
-| 2026-12-29 07:25:58 | [naui-ios](https://crates.io/crates/naui-ios) | 0.22.0 | 0 | iOS backend for naui, using real UIKit controls |
-| 2026-12-29 07:28:32 | [naui-extras](https://crates.io/crates/naui-extras) | 0.22.0 | 0 | Widgets no platform has, for naui: tags and badges built from each platform's o… |
-| 2026-12-29 07:28:38 | [insulr-core](https://crates.io/crates/insulr-core) | 0.1.0 | 0 | What Insulr's programs share: its files, its daemon's protocol, workspaces and… |
-| 2026-12-29 07:28:41 | [insulr](https://crates.io/crates/insulr) | 0.1.0 | 0 | The command line of Insulr, a desktop app for Linux with terminals, browsers an… |
-| 2026-12-29 07:28:43 | [insulr-keeper](https://crates.io/crates/insulr-keeper) | 0.1.0 | 0 | The Wayland compositor behind application panes, without a window: inside the a… |
-| 2026-12-29 07:28:45 | [insulrd](https://crates.io/crates/insulrd) | 0.1.0 | 0 | Insulr's daemon, which keeps terminals running when the app closes |
-| 2026-12-29 07:28:49 | [insulr-compositor](https://crates.io/crates/insulr-compositor) | 0.1.0 | 0 | A GTK 4 widget that is a Wayland compositor, for running other applications ins… |
-| 2026-12-29 07:28:56 | [tusi](https://crates.io/crates/tusi) | 0.0.1 | 0 | A stupidly powerful, insanely fast, hardcore mathematical infrastructure librar… |
-| 2026-12-29 07:30:06 | [reforge-aa-unix-compat](https://crates.io/crates/reforge-aa-unix-compat) | 0.1.0 | 0 | Inspect dropped denies and legacy mask changes during Debian AppArmor Unix sock… |
-| 2026-12-29 07:31:24 | [dpc-monty-types](https://crates.io/crates/dpc-monty-types) | 1.8.0-beta.2 | 0 | Tau fork of the Monty boundary types. |
-| 2026-12-29 07:31:26 | [dpc-monty](https://crates.io/crates/dpc-monty) | 1.8.0-beta.2 | 0 | Tau fork of the Monty Python interpreter. |
-| 2026-12-29 07:31:27 | [dpc-monty-alloc](https://crates.io/crates/dpc-monty-alloc) | 1.8.0-beta.2 | 0 | Global allocator for the Tau fork of Monty. |
-| 2026-12-29 07:34:03 | [elixcee-vba](https://crates.io/crates/elixcee-vba) | 0.1.0 | 0 | VBA language front end and runtime of elixcee |
-| 2026-12-29 07:36:16 | [floer_homology](https://crates.io/crates/floer_homology) | 0.1.0 | 0 | Floer Homology — Rust implementation with the SuperInstance polyformalism canar… |
-| 2026-12-29 07:40:24 | [molrs-core](https://crates.io/crates/molrs-core) | 0.1.0 | 0 | Zero-dependency pure-Rust cheminformatics library: SMILES/CXSMILES/SMARTS, 2D d… |
-| 2026-12-29 07:40:55 | [reforge-aa-unix-perms](https://crates.io/crates/reforge-aa-unix-perms) | 0.1.0 | 0 | Resolve decoded Debian AppArmor Unix socket permission tokens with peer checks,… |
-| 2026-12-29 07:41:02 | [insulr-gtk](https://crates.io/crates/insulr-gtk) | 0.1.0 | 0 | Insulr's app, with terminals, browsers and apps side by side, in GTK 4 and liba… |
-| 2026-12-29 07:43:49 | [plancherel](https://crates.io/crates/plancherel) | 1.0.0 | 0 | GPU FFT for Rust on Vulkan through VkFFT and on CUDA through cuFFT. |
-| 2026-12-29 07:47:18 | [si-tropical-transport](https://crates.io/crates/si-tropical-transport) | 0.1.0 | 0 | Tropical geometry meets optimal transport — min-plus algebra over Wasserstein d… |
-| 2026-12-29 07:49:09 | [xwasser](https://crates.io/crates/xwasser) | 0.0.1 | 0 | XWasser for Rust: German drinking-water test reports for the health office, rea… |
-| 2026-12-29 07:49:34 | [halfpane](https://crates.io/crates/halfpane) | 0.1.0 | 0 | Interface kit for e-paper, OLED and small color screens. Widgets fit themselves… |
-| 2026-12-29 07:49:38 | [wscage-protocol](https://crates.io/crates/wscage-protocol) | 0.1.0 | 0 | wscage.v2 wire protocol: handshake, sealed records and stream multiplexing |
-| 2026-12-29 07:51:29 | [robot-rust-choreolib](https://crates.io/crates/robot-rust-choreolib) | 0.1.1 | 0 | The Choreo path follower, ported for use in robot-rust. |
-| 2026-12-29 07:51:52 | [reforge-aa-unix-trace](https://crates.io/crates/reforge-aa-unix-trace) | 0.1.0 | 0 | Trace Debian AppArmor extended Unix socket rule emission from preconverted patt… |
-| 2026-12-29 07:53:28 | [nsh-autostart](https://crates.io/crates/nsh-autostart) | 0.1.0 | 0 | Cross-platform launch-at-login (autostart) manager for Native Shell |
-| 2026-12-29 07:53:48 | [nsh-usb](https://crates.io/crates/nsh-usb) | 0.1.0 | 0 | Cross-platform pure-Rust USB enumeration, descriptor parsing, hotplug, and tran… |
-| 2026-12-29 07:53:51 | [wscage-client](https://crates.io/crates/wscage-client) | 0.1.0 | 0 | Client side of wscage: terminals, TCP relays, identities and gateway pins |
-| 2026-12-29 07:53:55 | [wscaged-linux](https://crates.io/crates/wscaged-linux) | 0.1.0 | 0 | Linux system interfaces of the wscage server: processes, privileges, namespaces… |
-| 2026-12-29 07:53:56 | [cortexkit-cli-output](https://crates.io/crates/cortexkit-cli-output) | 0.1.0 | 0 | Printing for command-line programs whose reader may stop early: reports end qui… |
-| 2026-12-29 07:54:02 | [wscaged-runtime](https://crates.io/crates/wscaged-runtime) | 0.1.0 | 0 | Privileged supervisor of the wscage server: configuration, policy, cages and li… |
-| 2026-12-29 07:54:12 | [wscaged](https://crates.io/crates/wscaged) | 0.1.0 | 0 | Server side of wscage: HTTP frontend, authenticator, connection workers and adm… |
-| 2026-12-29 07:55:23 | [nsh-screen-capture](https://crates.io/crates/nsh-screen-capture) | 0.1.0 | 0 | Cross-platform screen, window, and region capture module and CapturePreview com… |
-| 2026-12-29 07:55:33 | [nsh-file-watcher](https://crates.io/crates/nsh-file-watcher) | 0.1.0 | 0 | Cross-platform filesystem watcher with debouncing, .gitignore filtering, and NS… |
-| 2026-12-29 07:55:45 | [nsh-rive](https://crates.io/crates/nsh-rive) | 0.1.0 | 0 | Pure-Rust Rive (.riv v7) binary parser, state machine, timeline evaluator, and… |
-| 2026-12-29 07:56:22 | [nsh-mdns](https://crates.io/crates/nsh-mdns) | 0.1.0 | 0 | Multicast DNS (RFC 6762) and DNS-SD (RFC 6763) service discovery and advertisem… |
-| 2026-12-29 07:58:04 | [wscage](https://crates.io/crates/wscage) | 0.1.0 | 0 | Disposable Linux terminals and TCP forwarding over untrusted WebSockets |
-| 2026-12-29 07:58:22 | [lau-sheaf-automata](https://crates.io/crates/lau-sheaf-automata) | 0.1.0 | 0 | Sheaf-theoretic protocol verification — deadlock-free iff H¹=0, composition as… |
-| 2026-12-29 08:02:44 | [reforge-aa-unix-prefix](https://crates.io/crates/reforge-aa-unix-prefix) | 0.1.0 | 0 | Check Debian AppArmor Unix rule qualifiers, inspect audit and mode conflicts an… |
-| 2026-12-29 08:06:25 | [thin-rust-mime](https://crates.io/crates/thin-rust-mime) | 0.0.0 | 0 | Reserved package for the thin-rust MIME message structure reader |
-| 2026-12-29 08:06:28 | [thin-rust-gcd](https://crates.io/crates/thin-rust-gcd) | 0.0.0 | 0 | Reserved package for the thin-rust greatest common divisor library |
-| 2026-12-29 08:09:11 | [picket-core](https://crates.io/crates/picket-core) | 0.1.0 | 0 | In-process authorization for agent tools with scoped, time-limited capabilities |
-| 2026-12-29 08:09:20 | [picket](https://crates.io/crates/picket) | 0.1.0 | 0 | A small authorization API for AI agent tool requests |
-| 2026-12-29 08:09:27 | [lau-sheaf-neural](https://crates.io/crates/lau-sheaf-neural) | 0.1.0 | 0 | Sheaf-theoretic neural networks — replacing graph Laplacians with sheaf Laplaci… |
-| 2026-12-29 08:10:18 | [lichtung-clock](https://crates.io/crates/lichtung-clock) | 0.1.0 | 0 | Vector clock and Lamport timestamp primitives |
-| 2026-12-29 08:10:21 | [lichtung-log](https://crates.io/crates/lichtung-log) | 0.1.0 | 0 | Structured causal event log and schema |
-| 2026-12-29 08:10:23 | [lichtung-core](https://crates.io/crates/lichtung-core) | 0.1.0 | 0 | Actor and causal message interfaces |
-| 2026-12-29 08:10:25 | [lichtung-prod](https://crates.io/crates/lichtung-prod) | 0.1.0 | 0 | Tokio actor executor with causal log recording |
-| 2026-12-29 08:10:27 | [lichtung-replay](https://crates.io/crates/lichtung-replay) | 0.1.0 | 0 | Deterministic causal log replay and fidelity checking |
-| 2026-12-29 08:10:53 | [nsh-serial](https://crates.io/crates/nsh-serial) | 0.1.0 | 0 | Cross-platform serial port enumeration, configuration, and async I/O for Native… |
-| 2026-12-29 08:12:36 | [lolka-macros](https://crates.io/crates/lolka-macros) | 0.1.1 | 0 | Slash command attribute macros for the lolka Rust bot framework |
-| 2026-12-29 08:12:38 | [lolka](https://crates.io/crates/lolka) | 0.1.1 | 0 | Fast, flexible and ergonomic async Rust library for the Lolka Bot API v10 and G… |
-| 2026-12-29 08:13:40 | [reforge-aa-all-expansion](https://crates.io/crates/reforge-aa-all-expansion) | 0.1.0 | 0 | Inspect Debian AppArmor all-rule expansion, implied file entries, child request… |
-| 2026-12-29 08:15:38 | [f-office-macros-word](https://crates.io/crates/f-office-macros-word) | 0.16.0 | 0 | Word's object model for the macros of a document: the objects that a macro sees… |
-| 2026-12-29 08:20:30 | [plato-math](https://crates.io/crates/plato-math) | 0.1.0 | 0 | Shared vector math primitives for the PLATO ecosystem — distance functions, vec… |
+| 2026-12-29 08:22:32 | [nsh-audio](https://crates.io/crates/nsh-audio) | 0.1.0 | 0 | Audio decoding, resampling, FFT spectrum analysis, multi-track mixing, and wave… |
+| 2026-12-29 08:23:06 | [koetaba](https://crates.io/crates/koetaba) | 0.1.0 | 0 | Silero voice activity detection for many concurrent calls on one CPU session |
+| 2026-12-29 08:23:12 | [local-official-languages](https://crates.io/crates/local-official-languages) | 0.3.0 | 0 | Official languages of countries, subdivisions and municipalities |
+| 2026-12-29 08:23:42 | [hana-order-check](https://crates.io/crates/hana-order-check) | 0.2.0 | 0 | Offline input checks for Hana Securities order and account requests. |
+| 2026-12-29 08:24:25 | [tomlstone](https://crates.io/crates/tomlstone) | 0.1.0 | 0 | TOML 1.0 parser that borrows strings from the input and keeps the order and the… |
+| 2026-12-29 08:24:31 | [decodin](https://crates.io/crates/decodin) | 0.1.0 | 0 | UTF-8 decoder that reads one character at a time and tells invalid bytes from i… |
+| 2026-12-29 08:24:44 | [reforge-aa-prefix-dump](https://crates.io/crates/reforge-aa-prefix-dump) | 0.1.0 | 0 | Format Debian AppArmor debug prefixes and all-rule dumps with exact qualifier o… |
+| 2026-12-29 08:25:06 | [mutualzz-api-types](https://crates.io/crates/mutualzz-api-types) | 0.1.0 | 0 | Names, numbers and routes of the Mutualzz bot API |
+| 2026-12-29 08:25:18 | [hana-secure](https://crates.io/crates/hana-secure) | 0.4.0 | 0 | Manage Hana Securities REST requests and subscribe to public market data. |
+| 2026-12-29 08:25:58 | [hana-symbol](https://crates.io/crates/hana-symbol) | 0.2.0 | 0 | Search Hana Securities instrument masters and preview the closest matches. |
+| 2026-12-29 08:30:22 | [brn-sdk](https://crates.io/crates/brn-sdk) | 0.2.0 | 0 | Typed methods between authenticated clients and servers, over brn (TCP or QUIC) |
+| 2026-12-29 08:31:32 | [sheaf-coherence-rs](https://crates.io/crates/sheaf-coherence-rs) | 0.1.0 | 0 | Cellular sheaf coherence — measuring how well local data assembles into global… |
+| 2026-12-29 08:35:49 | [nsh-pele-text](https://crates.io/crates/nsh-pele-text) | 1.13.0 | 0 | Internal macros of nsh-pele-core: templates written as direct appends to a stri… |
+| 2026-12-29 08:35:51 | [nsh-pele-core](https://crates.io/crates/nsh-pele-core) | 1.13.0 | 0 | Render Mermaid diagrams to SVG in Rust with the Pele layout engine. |
+| 2026-12-29 08:35:53 | [nsh-pele](https://crates.io/crates/nsh-pele) | 0.2.0 | 0 | Mermaid diagrams for Native Shell, drawn on a native canvas. |
+| 2026-12-29 08:36:06 | [reforge-aa-flag-table](https://crates.io/crates/reforge-aa-flag-table) | 0.1.0 | 0 | Apply Debian AppArmor parser flag options to caller-defined masks and reproduce… |
+| 2026-12-29 08:36:16 | [nsh-vecanim](https://crates.io/crates/nsh-vecanim) | 0.1.0 | 0 | VA01 vector, Lottie JSON, animated SVG/SMIL, and rigged 2D puppet animation eng… |
+| 2026-12-29 08:37:10 | [starloom-sdk](https://crates.io/crates/starloom-sdk) | 0.0.0-stage | 0 | Worker runtime for the Starloom durable job queue |
+| 2026-12-29 08:37:46 | [rec-core](https://crates.io/crates/rec-core) | 0.1.0 | 0 | Core library for the rec version control system |
+| 2026-12-29 08:42:16 | [cargo-tetanus](https://crates.io/crates/cargo-tetanus) | 0.1.0 | 0 | Installs tetanus, which lets programs in the Blood language use Rust crates |
+| 2026-12-29 08:42:30 | [neostream](https://crates.io/crates/neostream) | 0.0.1 | 0 | Pull-based asynchronous streams with bounded concurrency |
+| 2026-12-29 08:42:34 | [kan-extension](https://crates.io/crates/kan-extension) | 0.1.0 | 0 | Category theory Kan extensions for capability composition |
+| 2026-12-29 08:45:46 | [playford-render](https://crates.io/crates/playford-render) | 0.2.0 | 0 | Engraving for Playford: lays a score out as positioned SMuFL glyphs, lines and… |
+| 2026-12-29 08:45:48 | [playford-audio](https://crates.io/crates/playford-audio) | 0.2.0 | 0 | Playback for Playford: a score as a schedule of timed MIDI messages, played thr… |
+| 2026-12-29 08:45:51 | [playford-fonts](https://crates.io/crates/playford-fonts) | 0.2.0 | 0 | Fonts for Playford's text in any script: found on the computer, or downloaded o… |
+| 2026-12-29 08:46:40 | [nsh-webrtc](https://crates.io/crates/nsh-webrtc) | 0.1.0 | 0 | Peer-to-peer WebRTC (SDP, ICE, DTLS-SRTP, SCTP DataChannels) powered by str0m a… |
+| 2026-12-29 08:46:55 | [reforge-aa-condition](https://crates.io/crates/reforge-aa-condition) | 0.1.0 | 0 | Evaluate Debian AppArmor parser conditional variables offline with caller-resol… |
+| 2026-12-29 08:46:59 | [eleven-vox](https://crates.io/crates/eleven-vox) | 0.1.0 | 0 | Rust SDK for Vox: transcription, speech synthesis and conversation calls over g… |
+| 2026-12-29 08:50:25 | [bellcheck-core](https://crates.io/crates/bellcheck-core) | 0.2.0 | 0 | Core model, project loading and Protocol 28/30 migration rules for Bellcheck |
+| 2026-12-29 08:50:35 | [bellcheck-report](https://crates.io/crates/bellcheck-report) | 0.2.0 | 0 | Text, JSON and SARIF 2.1.0 report writers for Bellcheck |
+| 2026-12-29 08:50:52 | [bellcheck-chain](https://crates.io/crates/bellcheck-chain) | 0.2.0 | 0 | Read a deployed Soroban contract spec over Stellar RPC and check it (BELL002C) |
+| 2026-12-29 08:51:08 | [bellcheck-cli](https://crates.io/crates/bellcheck-cli) | 0.2.0 | 0 | Command line interface for Bellcheck |
+| 2026-12-29 08:53:52 | [limits-colimits](https://crates.io/crates/limits-colimits) | 0.1.0 | 0 | Category theory limits and colimits: concrete implementations for Set with prod… |
+| 2026-12-29 08:54:27 | [mnnx-sys](https://crates.io/crates/mnnx-sys) | 0.1.0 | 0 | Raw C ABI shim and native build policy for MNN. |
+| 2026-12-29 08:54:32 | [xuma-core](https://crates.io/crates/xuma-core) | 0.1.0-alpha.1 | 0 | Rust implementation of xDS Unified Matcher API |
+| 2026-12-29 08:54:33 | [xuma-cel](https://crates.io/crates/xuma-cel) | 0.1.0-alpha.1 | 0 | CEL expressions for x.uma: the xDS CelMatcher, bounded when the config loads |
+| 2026-12-29 08:54:34 | [xuma-config](https://crates.io/crates/xuma-config) | 0.1.0-alpha.1 | 0 | xDS and xuma proto types for x.uma, with Any resolution and Matcher conversion |
+| 2026-12-29 08:54:35 | [xuma-agent](https://crates.io/crates/xuma-agent) | 0.1.0-alpha.1 | 0 | Agent matching domain for x.uma: one event of an agent host, with adapters for… |
+| 2026-12-29 08:54:35 | [xuma-http](https://crates.io/crates/xuma-http) | 0.1.0-alpha.1 | 0 | HTTP matching domain for x.uma — method, path, headers, query parameters |
+| 2026-12-29 08:58:02 | [reforge-aa-dbus-perms](https://crates.io/crates/reforge-aa-dbus-perms) | 0.1.0 | 0 | Resolve decoded Debian AppArmor D-Bus permissions with message and service chec… |
+| 2026-12-29 09:00:55 | [mnnx](https://crates.io/crates/mnnx) | 0.1.0 | 0 | Faithful low-level Rust bindings for Alibaba MNN and MNN-LLM. |
+| 2026-12-29 09:01:18 | [xuma](https://crates.io/crates/xuma) | 0.1.0-alpha.1 | 0 | Match JSON against xDS matcher rules, and answer agent hooks with them |
+| 2026-12-29 09:03:52 | [tanita-proto](https://crates.io/crates/tanita-proto) | 0.2.0 | 0 | no_std codec for the Tanita BLE protocol. |
+| 2026-12-29 09:04:56 | [numtheory](https://crates.io/crates/numtheory) | 0.1.0 | 0 | Number theory in Rust — primes, modular arithmetic, Diophantine equations, quad… |
+| 2026-12-29 09:05:22 | [enum-gg](https://crates.io/crates/enum-gg) | 0.7.0 | 0 | Live game server events, status and player lists from Enum, for your own Discor… |
+| 2026-12-29 09:08:47 | [reforge-aa-dbus-fields](https://crates.io/crates/reforge-aa-dbus-fields) | 0.1.0 | 0 | Extract and classify decoded AppArmor D-Bus conditions with subject, peer, dupl… |
+| 2026-12-29 09:11:01 | [lolka-model](https://crates.io/crates/lolka-model) | 0.2.0 | 0 | Typed Lolka API models, events and identifiers |
+| 2026-12-29 09:11:04 | [lolka-cache](https://crates.io/crates/lolka-cache) | 0.2.0 | 0 | Shared Lolka guild and channel cache |
+| 2026-12-29 09:11:05 | [lolka-http](https://crates.io/crates/lolka-http) | 0.2.0 | 0 | Lolka REST transport, rate limits and pagination |
+| 2026-12-29 09:11:08 | [lolka-gateway](https://crates.io/crates/lolka-gateway) | 0.2.0 | 0 | Lolka WebSocket client and dispatcher |
+| 2026-12-29 09:11:10 | [lolka-framework](https://crates.io/crates/lolka-framework) | 0.2.0 | 0 | Command routing and middleware for Lolka |
+| 2026-12-29 09:12:18 | [nexaccess-winit](https://crates.io/crates/nexaccess-winit) | 0.1.0 | 0 | AccessKit adapter for winit windows, with nexaccess on Linux and macOS; indepen… |
+| 2026-12-29 09:12:51 | [lolka-test](https://crates.io/crates/lolka-test) | 0.2.0 | 0 | Loopback HTTP and Gateway test utilities for Lolka |
+| 2026-12-29 09:14:48 | [pileus](https://crates.io/crates/pileus) | 0.1.1 | 0 | A client for iCloud Photos: read libraries and changes, download, upload, and a… |
+| 2026-12-29 09:15:59 | [number-theory-core](https://crates.io/crates/number-theory-core) | 0.1.0 | 0 | Core number theory algorithms: prime sieve, Miller-Rabin test, factorization, d… |
+| 2026-12-29 09:16:22 | [wanxiang](https://crates.io/crates/wanxiang) | 0.6.0 | 0 | Declarative native Rust GPU GUI framework with fine-grained signals, Liquid Gla… |
+| 2026-12-29 09:18:02 | [intact-nes](https://crates.io/crates/intact-nes) | 0.1.0 | 0 | An NES (Famicom) emulator core |
 
 ## Data source
 

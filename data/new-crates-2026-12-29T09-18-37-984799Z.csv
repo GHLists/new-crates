@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T08:22:32.016123Z,nsh-audio,0.1.0,0,0,https://github.com/honsunrise/nsh-audio,"Audio decoding, resampling, FFT spectrum analysis, multi-track mixing, and waveform UI component for Native Shell (nshm)"
+2026-12-29T08:23:06.585154Z,koetaba,0.1.0,0,0,https://github.com/ynishimura/koetaba,Silero voice activity detection for many concurrent calls on one CPU session
+2026-12-29T08:23:12.376548Z,local-official-languages,0.3.0,0,0,https://github.com/brawer/local-official-languages,"Official languages of countries, subdivisions and municipalities"
+2026-12-29T08:23:42.763602Z,hana-order-check,0.2.0,0,0,https://github.com/uizuKim/hana-openapi-mcp-lab,Offline input checks for Hana Securities order and account requests.
+2026-12-29T08:24:25.839907Z,tomlstone,0.1.0,0,0,https://github.com/riya-amemiya/tomlstone,"TOML 1.0 parser that borrows strings from the input and keeps the order and the line of every key, without dependencies"
+2026-12-29T08:24:31.63994Z,decodin,0.1.0,0,0,https://github.com/riya-amemiya/decodin,"UTF-8 decoder that reads one character at a time and tells invalid bytes from incomplete ones, without dependencies"
+2026-12-29T08:24:44.12994Z,reforge-aa-prefix-dump,0.1.0,0,0,,"Format Debian AppArmor debug prefixes and all-rule dumps with exact qualifier order and spacing, without allocation."
+2026-12-29T08:25:06.79894Z,mutualzz-api-types,0.1.0,0,0,https://github.com/Mutualzz/api-types,"Names, numbers and routes of the Mutualzz bot API"
+2026-12-29T08:25:18.065485Z,hana-secure,0.4.0,0,0,https://github.com/uizuKim/hana-openapi-mcp-lab,Manage Hana Securities REST requests and subscribe to public market data.
+2026-12-29T08:25:58.72512Z,hana-symbol,0.2.0,0,0,https://github.com/uizuKim/hana-openapi-mcp-lab,Search Hana Securities instrument masters and preview the closest matches.
+2026-12-29T08:30:22.341251Z,brn-sdk,0.2.0,0,0,,"Typed methods between authenticated clients and servers, over brn (TCP or QUIC)"
+2026-12-29T08:31:32.78307Z,sheaf-coherence-rs,0.1.0,0,0,https://github.com/SuperInstance/sheaf-coherence-rs,Cellular sheaf coherence — measuring how well local data assembles into global structure
+2026-12-29T08:35:49.874706Z,nsh-pele-text,1.13.0,0,0,https://github.com/hui/nsh-pele,Internal macros of nsh-pele-core: templates written as direct appends to a string.
+2026-12-29T08:35:51.747132Z,nsh-pele-core,1.13.0,0,0,https://github.com/hui/nsh-pele,Render Mermaid diagrams to SVG in Rust with the Pele layout engine.
+2026-12-29T08:35:53.738804Z,nsh-pele,0.2.0,0,0,https://github.com/hui/nsh-pele,"Mermaid diagrams for Native Shell, drawn on a native canvas."
+2026-12-29T08:36:06.825878Z,reforge-aa-flag-table,0.1.0,0,0,,Apply Debian AppArmor parser flag options to caller-defined masks and reproduce selected flags and table help as bytes.
+2026-12-29T08:36:16.18197Z,nsh-vecanim,0.1.0,0,0,https://github.com/honsunrise/nsh-vecanim,"VA01 vector, Lottie JSON, animated SVG/SMIL, and rigged 2D puppet animation engine and VecAnim component for Native Shell"
+2026-12-29T08:37:10.902343Z,starloom-sdk,0.0.0-stage,0,0,https://gitlab.com/starloom-dev/sdks,Worker runtime for the Starloom durable job queue
+2026-12-29T08:37:46.128279Z,rec-core,0.1.0,0,0,https://github.com/viewsogx/rec,Core library for the rec version control system
+2026-12-29T08:42:16.170269Z,cargo-tetanus,0.1.0,0,0,https://github.com/cB-Sigma/tetanus,"Installs tetanus, which lets programs in the Blood language use Rust crates"
+2026-12-29T08:42:30.65192Z,neostream,0.0.1,0,0,https://github.com/fast/neostream,Pull-based asynchronous streams with bounded concurrency
+2026-12-29T08:42:34.760728Z,kan-extension,0.1.0,0,0,https://github.com/SuperInstance/kan-extension,Category theory Kan extensions for capability composition
+2026-12-29T08:45:46.265461Z,playford-render,0.2.0,0,0,https://github.com/TekGadgt/playford,"Engraving for Playford: lays a score out as positioned SMuFL glyphs, lines and curves, each tagged with what it draws, and writes SVG and PDF."
+2026-12-29T08:45:48.9121Z,playford-audio,0.2.0,0,0,https://github.com/TekGadgt/playford,"Playback for Playford: a score as a schedule of timed MIDI messages, played through a SoundFont synth or sent to a MIDI device."
+2026-12-29T08:45:51.783652Z,playford-fonts,0.2.0,0,0,https://github.com/TekGadgt/playford,"Fonts for Playford's text in any script: found on the computer, or downloaded once from Playford's font mirror and kept."
+2026-12-29T08:46:40.740274Z,nsh-webrtc,0.1.0,0,0,https://github.com/honsunrise/nsh-webrtc,"Peer-to-peer WebRTC (SDP, ICE, DTLS-SRTP, SCTP DataChannels) powered by str0m and Tokio for Native Shell (nshm)"
+2026-12-29T08:46:55.208982Z,reforge-aa-condition,0.1.0,0,0,,Evaluate Debian AppArmor parser conditional variables offline with caller-resolved symbols and byte-preserving diagnostics.
+2026-12-29T08:46:59.620548Z,eleven-vox,0.1.0,0,0,https://github.com/eleven-am/vox-sdks,"Rust SDK for Vox: transcription, speech synthesis and conversation calls over gRPC"
+2026-12-29T08:50:25.084091Z,bellcheck-core,0.2.0,0,0,https://github.com/bellcheck-org/bellcheck,"Core model, project loading and Protocol 28/30 migration rules for Bellcheck"
+2026-12-29T08:50:35.598144Z,bellcheck-report,0.2.0,0,0,https://github.com/bellcheck-org/bellcheck,"Text, JSON and SARIF 2.1.0 report writers for Bellcheck"
+2026-12-29T08:50:52.654948Z,bellcheck-chain,0.2.0,0,0,https://github.com/bellcheck-org/bellcheck,Read a deployed Soroban contract spec over Stellar RPC and check it (BELL002C)
+2026-12-29T08:51:08.516902Z,bellcheck-cli,0.2.0,0,0,https://github.com/bellcheck-org/bellcheck,Command line interface for Bellcheck
+2026-12-29T08:53:52.925425Z,limits-colimits,0.1.0,0,0,https://github.com/SuperInstance/limits-colimits,"Category theory limits and colimits: concrete implementations for Set with products, coproducts, pullbacks, pushouts, equalizers, and coequalizers"
+2026-12-29T08:54:27.084127Z,mnnx-sys,0.1.0,0,0,https://github.com/ryaningli/mnnx,Raw C ABI shim and native build policy for MNN.
+2026-12-29T08:54:32.190316Z,xuma-core,0.1.0-alpha.1,0,0,https://github.com/mox-nexus/x.uma,Rust implementation of xDS Unified Matcher API
+2026-12-29T08:54:33.751077Z,xuma-cel,0.1.0-alpha.1,0,0,https://github.com/mox-nexus/x.uma,"CEL expressions for x.uma: the xDS CelMatcher, bounded when the config loads"
+2026-12-29T08:54:34.037263Z,xuma-config,0.1.0-alpha.1,0,0,https://github.com/mox-nexus/x.uma,"xDS and xuma proto types for x.uma, with Any resolution and Matcher conversion"
+2026-12-29T08:54:35.140024Z,xuma-agent,0.1.0-alpha.1,0,0,https://github.com/mox-nexus/x.uma,"Agent matching domain for x.uma: one event of an agent host, with adapters for Claude Code and Antigravity"
+2026-12-29T08:54:35.41042Z,xuma-http,0.1.0-alpha.1,0,0,https://github.com/mox-nexus/x.uma,"HTTP matching domain for x.uma — method, path, headers, query parameters"
+2026-12-29T08:58:02.031854Z,reforge-aa-dbus-perms,0.1.0,0,0,,"Resolve decoded Debian AppArmor D-Bus permissions with message and service checks, implied masks and warning state."
+2026-12-29T09:00:55.581337Z,mnnx,0.1.0,0,0,https://github.com/ryaningli/mnnx,Faithful low-level Rust bindings for Alibaba MNN and MNN-LLM.
+2026-12-29T09:01:18.255515Z,xuma,0.1.0-alpha.1,0,0,https://github.com/mox-nexus/x.uma,"Match JSON against xDS matcher rules, and answer agent hooks with them"
+2026-12-29T09:03:52.311113Z,tanita-proto,0.2.0,0,0,https://codeberg.org/mbodmer/tanita,no_std codec for the Tanita BLE protocol.
+2026-12-29T09:04:56.949044Z,numtheory,0.1.0,0,0,https://github.com/SuperInstance/number-theory,"Number theory in Rust — primes, modular arithmetic, Diophantine equations, quadratic residues, continued fractions"
+2026-12-29T09:05:22.422285Z,enum-gg,0.7.0,0,0,https://github.com/enum-gg/sdk,"Live game server events, status and player lists from Enum, for your own Discord bot, dashboard or script."
+2026-12-29T09:08:47.849147Z,reforge-aa-dbus-fields,0.1.0,0,0,,"Extract and classify decoded AppArmor D-Bus conditions with subject, peer, duplicate and owner diagnostics."
+2026-12-29T09:11:01.50314Z,lolka-model,0.2.0,0,0,https://github.com/iamarheys/lolka-rs,"Typed Lolka API models, events and identifiers"
+2026-12-29T09:11:04.644636Z,lolka-cache,0.2.0,0,0,https://github.com/iamarheys/lolka-rs,Shared Lolka guild and channel cache
+2026-12-29T09:11:05.70825Z,lolka-http,0.2.0,0,0,https://github.com/iamarheys/lolka-rs,"Lolka REST transport, rate limits and pagination"
+2026-12-29T09:11:08.624777Z,lolka-gateway,0.2.0,0,0,https://github.com/iamarheys/lolka-rs,Lolka WebSocket client and dispatcher
+2026-12-29T09:11:10.69126Z,lolka-framework,0.2.0,0,0,https://github.com/iamarheys/lolka-rs,Command routing and middleware for Lolka
+2026-12-29T09:12:18.327444Z,nexaccess-winit,0.1.0,0,0,https://github.com/thirawat27/nexaccess,"AccessKit adapter for winit windows, with nexaccess on Linux and macOS; independent fork of accesskit_winit with the same API."
+2026-12-29T09:12:51.233756Z,lolka-test,0.2.0,0,0,https://github.com/iamarheys/lolka-rs,Loopback HTTP and Gateway test utilities for Lolka
+2026-12-29T09:14:48.828818Z,pileus,0.1.1,0,0,https://github.com/parry-jack/pileus,"A client for iCloud Photos: read libraries and changes, download, upload, and attach RAW files"
+2026-12-29T09:15:59.12587Z,number-theory-core,0.1.0,0,0,https://github.com/SuperInstance/number-theory-core,"Core number theory algorithms: prime sieve, Miller-Rabin test, factorization, divisor functions, and Möbius function"
+2026-12-29T09:16:22.051943Z,wanxiang,0.6.0,0,0,https://github.com/hamflx/wanxiang,"Declarative native Rust GPU GUI framework with fine-grained signals, Liquid Glass / Fluent 2 styling, and hosted cross-thread runtime"
+2026-12-29T09:18:02.884801Z,intact-nes,0.1.0,0,0,https://github.com/famio/intact-nes,An NES (Famicom) emulator core
