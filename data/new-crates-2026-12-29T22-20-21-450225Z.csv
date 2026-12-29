@@ -1,0 +1,73 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T21:24:15.037685Z,tyrade-forks-arborium-theme,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,Theme support for arborium syntax highlighting (patched for tyrade)
+2026-12-29T21:24:57.417352Z,kalino,0.2.3,0,0,https://github.com/anycua/kalino,"Launch Kalino, an open-source, real-time computer-use agent with voice control"
+2026-12-29T21:25:17.937334Z,keldstone-auth-sso,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Enterprise per-organization OIDC SSO connections for Keldstone
+2026-12-29T21:26:32.722321Z,phurax-mssql,0.1.0,0,0,https://github.com/phr4nky/phurax,"Microsoft SQL Server persistence for Phurax (tiberius): connection pool, entities and repositories"
+2026-12-29T21:27:49.689461Z,pesti-cli,0.1.15,0,0,https://github.com/CromboJambo/pesti,PESTI command-line interface — drop-in replacement for llama-cli
+2026-12-29T21:29:20.294104Z,meshcook,0.1.0,0,0,https://github.com/Tavrin/meshcook,"Turn 3D models into game-ready glTF from the command line: convert, simplify, make LODs and colliders, check budgets"
+2026-12-29T21:30:59.125594Z,ternary-crossfader,0.1.0,0,0,https://github.com/SuperInstance/ternary-crossfader,"Crossfader dynamics for ternary channels — smooth blending, cut mixing, transform weighting"
+2026-12-29T21:32:56.06842Z,reforge-aa-include-search,0.1.0,0,0,,"Replay Debian AppArmor include directory ordering, cache hits and file lookup using caller-provided probes."
+2026-12-29T21:34:07.137068Z,dnsgone-core,0.1.0,0,0,https://github.com/adaschevici/dnsgone,Data and logic for dnsgone: public DNS resolvers withdrawn from countries. No I/O.
+2026-12-29T21:34:11.047617Z,dnsgone,0.1.0,0,0,https://github.com/adaschevici/dnsgone,Check whether a public DNS resolver you rely on has been withdrawn from your country.
+2026-12-29T21:34:20.652449Z,tyrade-forks-arborium-markdown,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for markdown (a patched arborium-markdown, for tyrade)"
+2026-12-29T21:34:57.459332Z,domain_name_stub_resolver,0.1.0,0,0,https://github.com/partsfoundry/domain_name_stub_resolver,"The logic of a DNS stub resolver, without sockets: build one question for any record type, check one reply against it, and get back the verified records"
+2026-12-29T21:35:22.725128Z,keldstone-scim,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,SCIM 2.0 provisioning for Keldstone organizations
+2026-12-29T21:36:50.196092Z,phurax-openapi,0.1.0,0,0,https://github.com/phr4nky/phurax,OpenAPI document and Swagger UI for Phurax
+2026-12-29T21:39:44.681734Z,opurs-weights,0.1.0,0,0,https://github.com/dignifiedquire/opurs,Neural network models of libopus for the crate opurs
+2026-12-29T21:39:48.237018Z,opurs,0.1.0,0,0,https://github.com/dignifiedquire/opurs,"Pure Rust port of the Opus audio codec, bit-exact with libopus"
+2026-12-29T21:40:26.067747Z,roxlap-physics,0.34.0,0,0,https://github.com/NCrashed/roxlap,Fixed-step rigid bodies and asynchronous local terrain collision for Roxlap voxel scenes.
+2026-12-29T21:41:05.455738Z,roxlap-capture,0.34.0,0,0,https://github.com/NCrashed/roxlap,Native MP4 gameplay recording for Roxlap with optional stereo game audio.
+2026-12-29T21:41:11.684105Z,roxlap-launcher,0.34.0,0,0,https://github.com/NCrashed/roxlap,"Native display settings, Windows dialogs and startup diagnostics for Roxlap games"
+2026-12-29T21:42:01.263166Z,ternary-envelope,0.1.0,0,0,https://github.com/SuperInstance/ternary-envelope,ternary-envelope - SuperInstance ecosystem crate
+2026-12-29T21:43:14.988265Z,fuhencaps-core,0.2.1,0,0,https://github.com/fuhenlabs/fuhencaps,"A software capability layer: the capDL model of objects, capabilities and a `CSpace` checked on every access, as a reference monitor that does not depend on the base system's security model. The same…"
+2026-12-29T21:43:20.954883Z,fuhencaps-quota,0.1.1,0,0,https://github.com/fuhenlabs/fuhencaps,"The bridge between capability quota accounting and real data-plane traffic: per-period byte accounting charged against the thread-safe capability space, without coupling the data plane to the capabil…"
+2026-12-29T21:43:24.991645Z,fuhencaps,0.2.0,0,0,https://github.com/fuhenlabs/fuhencaps,"Public facade of the capability contract: the no_std reference-monitor contract of fuhencaps-core always at the root, the thread-safe shared view and the quota bridge opt-in, one feature per capabili…"
+2026-12-29T21:44:28.121113Z,tyrade-forks-arborium-perl,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for perl (a patched arborium-perl, for tyrade)"
+2026-12-29T21:45:27.950821Z,keldstone-sqlx,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Official SQLx integration helpers for Keldstone
+2026-12-29T21:45:51.76598Z,syzygy-tablebase,0.1.1,0,0,https://github.com/clgustafsson/syzygy-tablebase,"Reader for Syzygy endgame tablebases (WDL and DTZ), with no dependencies"
+2026-12-29T21:46:05.41082Z,reforge-aa-load-result,0.1.0,0,0,,"Reconstruct Debian AppArmor profile operation diagnostics, output streams and status from a recorded serializer result."
+2026-12-29T21:47:10.009212Z,phurax-oracle,0.1.0,0,0,https://github.com/phr4nky/phurax,"Oracle Database persistence for Phurax (ODPI-C): connection pool, entities and repositories"
+2026-12-29T21:51:54.428178Z,xs-xml,0.1.0,0,0,https://gitlab.com/barry.van.acker/xml-suite,A fast and safe XML library
+2026-12-29T21:52:43.401079Z,xs-schema-types,0.1.0,0,0,https://gitlab.com/barry.van.acker/xml-suite,Atomic types for xs-schema and other related crates
+2026-12-29T21:53:04.38185Z,ternary-epidemic,0.1.0,0,0,https://github.com/SuperInstance/ternary-epidemic,"Epidemic gossip protocol for GPU cluster state with ternary infection states. Push-pull propagation, convergence detection, rumor mongering."
+2026-12-29T21:53:11.356924Z,xs-xpath,0.1.0,0,0,https://gitlab.com/barry.van.acker/xml-suite,A XPath library on top of xs-xml
+2026-12-29T21:53:24.799985Z,xs-xpath-functions,0.1.0,0,0,https://gitlab.com/barry.van.acker/xml-suite,An extention defining functions for xs-xpath
+2026-12-29T21:53:31.455461Z,ahi-cli-pdf,0.1.0,0,0,https://github.com/ahi-sh/ahi,"Agent-friendly standalone pure-Rust PDF viewer CLI (inspect, read, search) for datasheets, manuals, and reports"
+2026-12-29T21:53:33.589012Z,xs-schema,0.1.0,0,0,https://gitlab.com/barry.van.acker/xml-suite,Provides XML Schema validation
+2026-12-29T21:53:44.054186Z,ahi-cli-ip,0.1.0,0,0,https://github.com/ahi-sh/ahi,Standalone offline-first Verilog and SystemVerilog IP core manager CLI (ahi-ip)
+2026-12-29T21:53:47.065397Z,ahi-cli-hdl,0.1.0,0,0,https://github.com/ahi-sh/ahi,"Agent-friendly standalone CLI for VCD waveforms, netlists/CDC, register maps, synthesis reports, SystemVerilog units, and read-only IP inspection"
+2026-12-29T21:53:49.997149Z,ahi-cli-signal,0.1.0,0,0,https://github.com/ahi-sh/ahi,"Agent-friendly standalone CLI for DSP captures, FFT peaks, fixed-point checks, and PCAP/bit-frame inspection"
+2026-12-29T21:54:34.80094Z,oxyz,0.1.0,0,0,,Async o.xyz testnet client
+2026-12-29T21:54:35.124441Z,tyrade-forks-arborium-php,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for php (a patched arborium-php, for tyrade)"
+2026-12-29T21:55:31.583484Z,keldstone-stack,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Optional typed application context and service wiring for Keldstone
+2026-12-29T21:56:48.43095Z,reforge-aa-policy-output,0.1.0,0,0,,"Replay Debian AppArmor policy output routing, cache write diagnostics and nested profile return codes offline."
+2026-12-29T21:57:10.669958Z,queria-sqlserver,0.3.0,0,0,https://github.com/Levyks/queria,LINQ-style typed queries on SQL Server
+2026-12-29T21:57:15.168434Z,vyu,0.3.7,0,0,https://github.com/vivido-dev/vyu,A Vivid Protocol image viewer and media player for the Vivido terminal
+2026-12-29T21:57:27.232889Z,phurax-redis,0.1.0,0,0,https://github.com/phr4nky/phurax,Redis client extension for Phurax
+2026-12-29T21:57:31.037931Z,queria-oracle,0.3.0,0,0,https://github.com/Levyks/queria,LINQ-style typed queries on Oracle
+2026-12-29T21:59:02.298038Z,xs-xs,0.1.0,0,0,https://gitlab.com/barry.van.acker/xml-suite,Commandline tool for handling xml documents
+2026-12-29T21:59:27.703026Z,h2c-core,0.1.0,0,0,https://github.com/openh2c/openh2c,"Hybrid post-quantum cryptography, zero-knowledge #domain commitments, Cloud VLAN addressing, and capability tokens for OpenH2C"
+2026-12-29T22:01:12.661194Z,h2c-advd,0.1.0,0,0,https://github.com/openh2c/openh2c,"OpenH2C Cloud VLAN route advertisement daemon, RFC 1035/SVCB DNS responder, and multi-provider async client SDK"
+2026-12-29T22:01:19.991827Z,batt-cast,0.1.0,0,0,https://github.com/Benjmhart/batt,A Rust drop-in replacement for catt (Cast All The Things)
+2026-12-29T22:01:50.238904Z,h2c-vpn-server,0.1.0,0,0,https://github.com/openh2c/openh2c,"OpenH2C Cloud VLAN server plugin engine, RFC 4271/4760 BGP-4 speaker, strongSwan VICI bridge, and h2c-popd daemon"
+2026-12-29T22:01:58.366276Z,h2c-openvpn-plugin,0.1.0,0,0,https://github.com/openh2c/openh2c,C-ABI OpenVPN server plugin (libh2c_openvpn_plugin) attaching unmodified OpenVPN clients to OpenH2C Cloud VLANs
+2026-12-29T22:02:16.254751Z,pwrtop,0.1.0,0,0,https://github.com/Momentow/pwr-toolkit,"Live view of where a laptop's power goes: SoC parts, cores, processes, apps and devices"
+2026-12-29T22:02:49.871416Z,h2c-homed,0.1.0,0,0,https://github.com/openh2c/openh2c,"OpenH2C 24/7 home PC and router personal cloud daemon (S3/NFS/WebDAV, SQLite vaults, IMAP mail, Opt-In RDP, USB pool, and :9801 web panel)"
+2026-12-29T22:04:06.618984Z,ternary-membrane,0.1.0,0,0,https://github.com/SuperInstance/ternary-membrane,"Membrane transport dynamics in ternary — diffusion, osmosis, channels, and gradient flow"
+2026-12-29T22:04:38.783632Z,tyrade-forks-arborium-prolog,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for prolog (a patched arborium-prolog, for tyrade)"
+2026-12-29T22:04:55.431566Z,authzen-rust,0.1.0,0,0,https://github.com/samuelwd/authzen-rust,"OpenID AuthZEN Authorization API 1.0: types, server, and client"
+2026-12-29T22:04:57.437984Z,audit-log,0.1.0,0,0,https://github.com/samuelwd/audit-log-rust,"Audit records and decision logs for Rust services: files with a hash chain, syslog, OPA's decision log protocol, and forwarding to SIEMs"
+2026-12-29T22:04:59.394105Z,xacml-rust,0.1.0,0,0,https://github.com/samuelwd/xacml-rust,XACML 3.0 PDP (Policy Decision Point) engine
+2026-12-29T22:05:01.527919Z,rego-rust,0.1.0,0,0,https://github.com/samuelwd/rego-rust,"Rego v1 policy engine, compatible with Open Policy Agent (OPA) 1.22.2"
+2026-12-29T22:05:35.051885Z,keldstone-testkit,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,"Temporary directories, service overrides, and snapshot redaction helpers for Keldstone tests"
+2026-12-29T22:07:37.347774Z,reforge-aa-sd-stream,0.1.0,0,0,,"Write Debian AppArmor SD binary stream fields, named containers and aligned blobs for offline cache fixtures."
+2026-12-29T22:07:43.781826Z,phurax-security,0.1.0,0,0,https://github.com/phr4nky/phurax,OpenID Connect / JWT authentication for Phurax
+2026-12-29T22:09:04.487326Z,knave-semantics,0.0.1,0,0,https://github.com/knave-lang/knave,"The type, ownership and interpreter stages of knave"
+2026-12-29T22:09:53.008456Z,h2c-admin,0.1.0,0,0,https://github.com/openh2c/openh2c,"OpenH2C CLI for Cloud VLAN provisioning, peer enrollment, zero-knowledge #domain claims, and multi-provider route search"
+2026-12-29T22:10:16.253392Z,miette-console,0.0.0,0,0,https://github.com/noirbizarre/miette-console,"Miette diagnostics, styled with console-rs"
+2026-12-29T22:14:44.114319Z,tyrade-forks-arborium-python,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for python (a patched arborium-python, for tyrade)"
+2026-12-29T22:15:39.71147Z,keldstone-tower,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Opt-in Tower service bridge for Keldstone
+2026-12-29T22:16:21.630081Z,comms-macros,0.1.0,0,0,https://github.com/harsha7addanki/comms,Macros for comms.
+2026-12-29T22:17:56.598636Z,lau-relativity,0.1.0,0,0,https://github.com/SuperInstance/lau-relativity,"Special and general relativity: spacetime, Lorentz transformations, curved geometry, geodesics, and cosmology"
+2026-12-29T22:18:02.887585Z,phurax-sqlx,0.1.0,0,0,https://github.com/phr4nky/phurax,"SQL persistence for Phurax on SQLx (PostgreSQL, MySQL/MariaDB, SQLite): connection pool, entities and repositories"
+2026-12-29T22:18:30.116846Z,reforge-aa-sd-dfa,0.1.0,0,0,,Write Debian AppArmor DFA cache sections with optional permission tables and aligned automaton bytes offline.
