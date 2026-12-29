@@ -8,94 +8,92 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 13:18 UTC
+## Latest list — 2026-12-29 14:19 UTC
 
-New crates published between 2026-12-29 12:18 UTC and 2026-12-29 13:18 UTC.
+New crates published between 2026-12-29 13:18 UTC and 2026-12-29 14:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-29T13-18-37-670145Z.csv)
+[Full CSV](data/new-crates-2026-12-29T14-19-13-806968Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-29 12:20:03 | [scx-boolean](https://crates.io/crates/scx-boolean) | 0.1.0 | 0 | The Boolean of two bodies: union, subtraction and intersection |
-| 2026-12-29 12:21:09 | [bitview_mempool](https://crates.io/crates/bitview_mempool) | 2026.12.6 | 0 | Bitcoin mempool monitor with fee estimation |
-| 2026-12-29 12:21:11 | [zeste-po](https://crates.io/crates/zeste-po) | 0.0.1 | 0 | zeste's translation catalogues: gettext .po files read and written, their Plura… |
-| 2026-12-29 12:21:15 | [siltmark-ntfs](https://crates.io/crates/siltmark-ntfs) | 1.1.0 | 0 | Windows NTFS parallel directory, raw $MFT, and USN journal scanners for Siltmark |
-| 2026-12-29 12:21:50 | [cefr](https://crates.io/crates/cefr) | 0.3.1 | 0 | CEFR word-level lookups: tiny parquet -> client-side sqlite rebuild + analysis |
-| 2026-12-29 12:22:13 | [siltmark-wof](https://crates.io/crates/siltmark-wof) | 1.1.0 | 0 | Handle-pinned Windows Overlay Filter (WOF) compaction and safe purge backends f… |
-| 2026-12-29 12:22:13 | [zeste-query](https://crates.io/crates/zeste-query) | 0.0.1 | 0 | zeste's query layer: typed columns and paths, conditions, joins, SQL rendering,… |
-| 2026-12-29 12:23:17 | [zeste-macros](https://crates.io/crates/zeste-macros) | 0.0.1 | 0 | zeste's derives and attribute macros: models, resources, serializers, inputs, f… |
-| 2026-12-29 12:23:55 | [band-agent-rs](https://crates.io/crates/band-agent-rs) | 0.1.0 | 0 | Autonomous agent with spectral identity and conservation tracking for Self-Impr… |
-| 2026-12-29 12:24:07 | [rimdisk](https://crates.io/crates/rimdisk) | 0.12.0 | 0 | Portable disk image session, sandbox overlay, and transfer engine for rim |
-| 2026-12-29 12:24:20 | [zeste-db](https://crates.io/crates/zeste-db) | 0.0.1 | 0 | zeste's database layer: queries run on PostgreSQL, transactions, migrations, th… |
-| 2026-12-29 12:25:01 | [erust-cas](https://crates.io/crates/erust-cas) | 0.1.0 | 0 | Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CA… |
-| 2026-12-29 12:25:02 | [siltmark-cli](https://crates.io/crates/siltmark-cli) | 1.1.0 | 0 | Windows-native developer build artifact scanner and WOF compactor |
-| 2026-12-29 12:25:04 | [erust-ledger](https://crates.io/crates/erust-ledger) | 0.1.0 | 0 | Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CA… |
-| 2026-12-29 12:25:06 | [erust-router](https://crates.io/crates/erust-router) | 0.1.0 | 0 | Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CA… |
-| 2026-12-29 12:25:11 | [erust-stage](https://crates.io/crates/erust-stage) | 0.1.0 | 0 | Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CA… |
-| 2026-12-29 12:25:14 | [erust-policy](https://crates.io/crates/erust-policy) | 0.1.0 | 0 | Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CA… |
-| 2026-12-29 12:25:25 | [zeste-api](https://crates.io/crates/zeste-api) | 0.0.1 | 0 | zeste's HTTP layer: resources, serializers, inputs, filters, pagination, permis… |
-| 2026-12-29 12:27:20 | [relega-device](https://crates.io/crates/relega-device) | 0.1.0 | 0 | Portable no_std bounded two-slot flash recovery and Sans-I/O MQTT 5 QoS 1 sessi… |
-| 2026-12-29 12:27:35 | [kumadori](https://crates.io/crates/kumadori) | 0.1.0 | 0 | a simple, tokio actor library |
-| 2026-12-29 12:30:02 | [scx-hlr](https://crates.io/crates/scx-hlr) | 0.1.0 | 0 | Hidden-line removal on scx's own evaluators: views, scenes, exact silhouettes |
-| 2026-12-29 12:31:07 | [bitview_reader](https://crates.io/crates/bitview_reader) | 2026.12.6 | 0 | Streams Bitcoin Core block files in canonical chain order |
-| 2026-12-29 12:31:53 | [batchwright](https://crates.io/crates/batchwright) | 0.0.1 | 0 | Batch jobs that carry on where they were killed: chunks, restart, parallel part… |
-| 2026-12-29 12:34:04 | [erust-mcp](https://crates.io/crates/erust-mcp) | 0.1.0 | 0 | Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CA… |
-| 2026-12-29 12:34:26 | [pars-ai](https://crates.io/crates/pars-ai) | 0.1.0-alpha.1 | 0 | Persistent Autonomous Reasoning System — command-line diagnostics for local AI… |
-| 2026-12-29 12:35:07 | [lau-spectral-agent](https://crates.io/crates/lau-spectral-agent) | 0.1.0 | 0 | Unified spectral agent — belief updates in frequency domain, conservation-aware… |
-| 2026-12-29 12:35:40 | [zeste-core](https://crates.io/crates/zeste-core) | 0.0.1 | 0 | zeste's core: the application's command line, the tests' tools, health checks,… |
-| 2026-12-29 12:37:15 | [relega-discord-ratelimit](https://crates.io/crates/relega-discord-ratelimit) | 0.1.0 | 0 | Sans-I/O no_std Discord API v10 rate limiter with per-route buckets, global 50… |
-| 2026-12-29 12:40:03 | [scx-make](https://crates.io/crates/scx-make) | 0.1.0 | 0 | Constructors of bodies from a frame and sizes, built with their topology known,… |
-| 2026-12-29 12:41:08 | [bitview_plugin_blocks_v1](https://crates.io/crates/bitview_plugin_blocks_v1) | 2026.12.6 | 0 | Pre-materialized extended block rows for /api/v1/blocks, for Bitview |
-| 2026-12-29 12:43:02 | [rustify-audit](https://crates.io/crates/rustify-audit) | 1.0.0 | 0 | Append-only, safe audit events for Rustify applications |
-| 2026-12-29 12:43:05 | [rustify-auth-password](https://crates.io/crates/rustify-auth-password) | 1.0.0 | 0 | Argon2id password hashing for Rustify authentication |
-| 2026-12-29 12:43:08 | [rustify-client-gen](https://crates.io/crates/rustify-client-gen) | 1.0.0 | 0 | Client generator for Rustify manifests and OpenAPI with Rust and Python targets |
-| 2026-12-29 12:43:10 | [rustify-clock](https://crates.io/crates/rustify-clock) | 1.0.0 | 0 | Small injectable clock abstraction for deterministic Rustify tests |
-| 2026-12-29 12:43:14 | [rustify-auth-totp](https://crates.io/crates/rustify-auth-totp) | 1.0.0 | 0 | TOTP and recovery-code authentication for Rustify |
-| 2026-12-29 12:45:57 | [zeste-jobs](https://crates.io/crates/zeste-jobs) | 0.0.1 | 0 | zeste's background jobs, queued and scheduled, on PostgreSQL alone |
-| 2026-12-29 12:46:20 | [lau-spectral-zeta](https://crates.io/crates/lau-spectral-zeta) | 0.1.0 | 0 | Spectral zeta function of the agent — heat trace, functional equation, regulari… |
-| 2026-12-29 12:46:50 | [funga-mycena-pictures](https://crates.io/crates/funga-mycena-pictures) | 0.1.2 | 0 | Bounded, safe PNG, JPEG, WebP, and GIF decoding and resizing for funga-mycena. |
-| 2026-12-29 12:47:22 | [relega-i18n](https://crates.io/crates/relega-i18n) | 0.1.0 | 0 | Transport-agnostic localization catalogs, fallback chains, Slavic/English plura… |
-| 2026-12-29 12:47:38 | [seyir-mpv](https://crates.io/crates/seyir-mpv) | 0.1.0 | 0 | A small, safe binding to libmpv, loaded at run time. Made for the media viewer… |
-| 2026-12-29 12:47:41 | [seyir](https://crates.io/crates/seyir) | 0.1.0 | 0 | A small, fast media viewer for video, audio, images, GIF and SVG, built on libm… |
-| 2026-12-29 12:48:14 | [xll-abi](https://crates.io/crates/xll-abi) | 0.1.0 | 0 | Pure-Rust 64-bit Microsoft Excel XLL (XLOPER12) ABI runtime with zero C SDK dep… |
-| 2026-12-29 12:48:15 | [xll-codegen](https://crates.io/crates/xll-codegen) | 0.1.0 | 0 | Config-first syn AST transpiler emitting 64-bit Excel XLL wrapper crates from R… |
-| 2026-12-29 12:48:34 | [xll-cli](https://crates.io/crates/xll-cli) | 0.1.0 | 0 | Standalone CLI for transpiling, cross-compiling, and PE-verifying 64-bit Excel… |
-| 2026-12-29 12:48:47 | [intermesh-core](https://crates.io/crates/intermesh-core) | 0.2.1 | 0 | Hardware-free canonical model, clean-room wire codecs, airtime/dedup, and route… |
-| 2026-12-29 12:48:49 | [intermesh-nostr](https://crates.io/crates/intermesh-nostr) | 0.2.1 | 0 | NIP-01, NIP-17, NIP-44 v2, NIP-65, NIP-78, and nsec-tree identity primitives fo… |
-| 2026-12-29 12:48:50 | [intermesh](https://crates.io/crates/intermesh) | 0.2.1 | 0 | CLI daemon bridging Meshtastic, MeshCore, and Nostr |
-| 2026-12-29 12:50:03 | [scx-local](https://crates.io/crates/scx-local) | 0.1.0 | 0 | Local operations on bodies: move, replace and delete faces, untrim, extend, dom… |
-| 2026-12-29 12:50:07 | [hiroen](https://crates.io/crates/hiroen) | 0.1.0 | 0 | A read-only terminal view of a git repository: changes, history, branches, work… |
-| 2026-12-29 12:50:41 | [testable](https://crates.io/crates/testable) | 0.1.0 | 0 | attributes that make an item or an item and everything in it `pub` in test buil… |
-| 2026-12-29 12:51:10 | [bitview_plugin_patoshi](https://crates.io/crates/bitview_plugin_patoshi) | 2026.12.6 | 0 | The Patoshi mining pattern's blocks and the bitcoin they mined, unspent and mov… |
-| 2026-12-29 12:53:14 | [waylon](https://crates.io/crates/waylon) | 0.0.1 | 0 | Native audio classification, tagging, detection and representation learning in… |
-| 2026-12-29 12:53:15 | [rtgeomdl-basis](https://crates.io/crates/rtgeomdl-basis) | 0.5.4 | 0 | Pure Rust scalar B-Spline knot vectors, span search, basis functions, zero-allo… |
-| 2026-12-29 12:55:50 | [erust-cli](https://crates.io/crates/erust-cli) | 0.1.0 | 0 | Pure-Rust, single-binary transactional runtime for coding agents with BLAKE3 CA… |
-| 2026-12-29 12:56:13 | [zeste-cache](https://crates.io/crates/zeste-cache) | 0.0.1 | 0 | zeste's cache: answers kept in memory or Redis, made stale by the writes of the… |
-| 2026-12-29 12:57:18 | [relega-storage](https://crates.io/crates/relega-storage) | 0.1.0 | 0 | Storage contracts, versioned sessions, shared Store, deduplication, and in-memo… |
-| 2026-12-29 12:57:22 | [oxide-energy-balance](https://crates.io/crates/oxide-energy-balance) | 0.1.0 | 0 | Experiment: energy conservation laws as runtime invariants for GPU workloads. P… |
-| 2026-12-29 12:58:43 | [shiori-parse-derive](https://crates.io/crates/shiori-parse-derive) | 0.2.1 | 0 | TomlDecode and TomlRow derive macros for shiori-parse |
-| 2026-12-29 12:58:46 | [shiori-parse](https://crates.io/crates/shiori-parse) | 0.2.1 | 0 | Shiori's parallel TOML decoder for large arrays and tables, with typed rows and… |
-| 2026-12-29 13:00:02 | [scx-repair](https://crates.io/crates/scx-repair) | 0.1.0 | 0 | Certified repair of bodies: heal, sew within a gap, hole patches, analytic rebu… |
-| 2026-12-29 13:01:08 | [bitview_secp256k1_sys](https://crates.io/crates/bitview_secp256k1_sys) | 2026.12.6 | 0 | Batched affine inversion and GLV comb-cache secp256k1 FFI for Bitview silent pa… |
-| 2026-12-29 13:03:27 | [nsh-dirs](https://crates.io/crates/nsh-dirs) | 0.1.0 | 0 | Reusable Native Shell module (nshm) and Rust library for platform-specific stan… |
-| 2026-12-29 13:04:47 | [cakwe-clang](https://crates.io/crates/cakwe-clang) | 0.2.0 | 0 | Internal clang, LLD, and LLVM toolchain helper for cakwe |
-| 2026-12-29 13:04:52 | [cakwe-versions](https://crates.io/crates/cakwe-versions) | 0.2.0 | 0 | Parses generic section and key pin files, describes license metadata, and bundl… |
-| 2026-12-29 13:05:13 | [cakwe-libkrunfw](https://crates.io/crates/cakwe-libkrunfw) | 0.2.0 | 0 | Builds the libkrunfw shared library with its bundled guest kernel |
-| 2026-12-29 13:05:18 | [cakwe-platform](https://crates.io/crates/cakwe-platform) | 0.2.0 | 0 | CPU architectures, OCI platforms, qemu-user targets, and binfmt_misc entries |
-| 2026-12-29 13:05:24 | [cakwe-progress](https://crates.io/crates/cakwe-progress) | 0.2.0 | 0 | Progress events for image pull, base disk build, cache, convert, export, and sn… |
-| 2026-12-29 13:06:29 | [zeste-storage](https://crates.io/crates/zeste-storage) | 0.0.1 | 0 | zeste's files: stored on a disk or S3, served with ranges, signed addresses |
-| 2026-12-29 13:07:59 | [relega-telegram-http](https://crates.io/crates/relega-telegram-http) | 0.1.0 | 0 | Shared Telegram HTTP endpoint and request policy for Relega adapters |
-| 2026-12-29 13:08:24 | [spectral-prosody-rs](https://crates.io/crates/spectral-prosody-rs) | 0.1.0 | 0 | Spectral analysis of prosodic features in agent communication |
-| 2026-12-29 13:08:40 | [telluris_wasm](https://crates.io/crates/telluris_wasm) | 4.1.1 | 0 | High-performance Rust/WebAssembly reactive transport PDE and left-censored Tobi… |
-| 2026-12-29 13:10:04 | [scx-blend](https://crates.io/crates/scx-blend) | 0.1.0 | 0 | Fillets and chamfers on scx's bodies |
-| 2026-12-29 13:10:10 | [doctolib-core](https://crates.io/crates/doctolib-core) | 0.0.0 | 0 | Client for Doctolib used by the doctolib CLI and MCP server (unofficial, not af… |
-| 2026-12-29 13:10:13 | [doctolib](https://crates.io/crates/doctolib) | 0.0.0 | 0 | CLI and MCP server for Doctolib (unofficial, not affiliated with Doctolib) |
-| 2026-12-29 13:14:32 | [axe-telemetry](https://crates.io/crates/axe-telemetry) | 0.18.1 | 0 | What Axe's telemetry can send (events.proto), and the code that writes, checks… |
-| 2026-12-29 13:14:46 | [manual-browser](https://crates.io/crates/manual-browser) | 0.0.0 | 0 | Browser automation that acts manual. Human-paced CLI for AI agents on your loca… |
-| 2026-12-29 13:15:24 | [rustify-cache](https://crates.io/crates/rustify-cache) | 1.0.0 | 0 | Typed cache with TTL, invalidation, stale fallback, and singleflight for Rustify |
-| 2026-12-29 13:16:23 | [wape](https://crates.io/crates/wape) | 0.1.1 | 0 | Row-major SIMD matrix multiplication kernels for Rust |
-| 2026-12-29 13:16:44 | [zeste-docs](https://crates.io/crates/zeste-docs) | 0.0.1 | 0 | zeste's API documentation, served: the OpenAPI document as each user may see it… |
-| 2026-12-29 13:17:17 | [relega-telegram-webapp](https://crates.io/crates/relega-telegram-webapp) | 0.1.0 | 0 | Telegram Mini Apps InitData parsing, cryptographic verification, and WebApp que… |
+| 2026-12-29 13:19:28 | [spectral-shape](https://crates.io/crates/spectral-shape) | 0.1.0 | 0 | Spectral methods for shape analysis of agent behavior distributions |
+| 2026-12-29 13:20:00 | [memflush](https://crates.io/crates/memflush) | 0.3.0 | 0 | Lightweight local HTTP proxy that caps coding-agent context growth with baselin… |
+| 2026-12-29 13:20:02 | [scx-p21](https://crates.io/crates/scx-p21) | 0.1.0 | 0 | STEP Part 21 read and write, Part 42 entities as plain data, units and product… |
+| 2026-12-29 13:25:28 | [rustify-config](https://crates.io/crates/rustify-config) | 0.0.0 | 0 | Layered TOML/environment configuration loading for Rustify apps |
+| 2026-12-29 13:27:00 | [zeste-diagram](https://crates.io/crates/zeste-diagram) | 0.0.1 | 0 | zeste's diagrams of an application's models, in D2, Mermaid, Graphviz or PlantU… |
+| 2026-12-29 13:27:13 | [beluga](https://crates.io/crates/beluga) | 0.0.1 | 0 | hello world |
+| 2026-12-29 13:27:24 | [relega-cluster-net](https://crates.io/crates/relega-cluster-net) | 0.1.0 | 0 | Live Tokio TCP+mTLS cluster driver, fsync replica disks, SWIM/HRW placement, li… |
+| 2026-12-29 13:29:22 | [kastor](https://crates.io/crates/kastor) | 0.0.1 | 0 | The compiler of Prava, a proof language for mathematics |
+| 2026-12-29 13:29:24 | [mekuba](https://crates.io/crates/mekuba) | 0.0.1 | 0 | The build system of Prava, a proof language for mathematics |
+| 2026-12-29 13:29:25 | [pollux-vm](https://crates.io/crates/pollux-vm) | 0.0.1 | 0 | The interpreter for the instruction set of Prava, a proof language for mathemat… |
+| 2026-12-29 13:29:26 | [prava](https://crates.io/crates/prava) | 0.0.1 | 0 | Prava, a proof language and checker for mathematics |
+| 2026-12-29 13:29:32 | [iced-win11](https://crates.io/crates/iced-win11) | 0.1.0 | 0 | The Windows 11 (Fluent) look for iced 0.14: colors, accent color, Fluent icons,… |
+| 2026-12-29 13:30:03 | [scx-mesh](https://crates.io/crates/scx-mesh) | 0.1.0 | 0 | Triangle meshes: the weld, exact or within a stated distance, the manifold chec… |
+| 2026-12-29 13:30:07 | [frust-coretext](https://crates.io/crates/frust-coretext) | 0.6.11 | 0 | CoreText glyph outlines for Apple fonts whose outlines the Rust font stack cann… |
+| 2026-12-29 13:30:17 | [frust-text-raster](https://crates.io/crates/frust-text-raster) | 0.6.11 | 0 | Rasterizes a styled string to RGBA pixels on the CPU for Frust: the framework's… |
+| 2026-12-29 13:30:22 | [frust-notifications](https://crates.io/crates/frust-notifications) | 0.6.11 | 0 | Notifications for Frust apps: show, schedule and cancel local ones, badge count… |
+| 2026-12-29 13:30:30 | [ternary-ising](https://crates.io/crates/ternary-ising) | 0.1.0 | 0 | Ising model simulation for ternary {-1,0,+1} spin systems with Metropolis-Hasti… |
+| 2026-12-29 13:33:23 | [xform](https://crates.io/crates/xform) | 0.2.0 | 0 | Compile-time loop-fused monadic transducers for push and pull pipelines in pure… |
+| 2026-12-29 13:35:33 | [rustify-core](https://crates.io/crates/rustify-core) | 0.0.0 | 0 | Router, contract, context, and error model for Rustify |
+| 2026-12-29 13:37:16 | [zeste-audit](https://crates.io/crates/zeste-audit) | 0.0.1 | 0 | zeste's audit log: an entry per call to a resource, written in batches to a tab… |
+| 2026-12-29 13:37:20 | [relega-discord-cache](https://crates.io/crates/relega-discord-cache) | 0.1.0 | 0 | Configurable in-memory and KeyValueStore-backed Discord state cache with exact… |
+| 2026-12-29 13:38:51 | [gtbuchanan-test-utils](https://crates.io/crates/gtbuchanan-test-utils) | 0.1.0 | 0 | Test fixtures for command-line programs: a temporary sandbox and stub commands… |
+| 2026-12-29 13:38:58 | [laravel-rust-session](https://crates.io/crates/laravel-rust-session) | 0.1.0 | 0 | A database session driver for Laravel for Rust that keeps what overlapping requ… |
+| 2026-12-29 13:39:33 | [prism-term](https://crates.io/crates/prism-term) | 0.1.0 | 0 | Terminal colors, styles, hyperlinks and column-aware layout with automatic capa… |
+| 2026-12-29 13:40:02 | [scx-step](https://crates.io/crates/scx-step) | 0.1.0 | 0 | STEP import and export of solids and sheets |
+| 2026-12-29 13:41:32 | [ternary-locks](https://crates.io/crates/ternary-locks) | 0.1.0 | 0 | Lock algebra inspired by Oracle1's research |
+| 2026-12-29 13:42:18 | [sc-atomic-writes](https://crates.io/crates/sc-atomic-writes) | 0.1.0 | 0 | Atomic replacement of files for the SoulCrafted Slicer: a failed write keeps th… |
+| 2026-12-29 13:43:04 | [cakwe-ext4](https://crates.io/crates/cakwe-ext4) | 0.2.0 | 0 | Creates and reads a basic ext4 filesystem subset in pure Rust |
+| 2026-12-29 13:43:14 | [cakwe-protocol](https://crates.io/crates/cakwe-protocol) | 0.2.0 | 0 | Guest control protocol, host client, and guest server for cakwe |
+| 2026-12-29 13:43:28 | [cakwe-agent](https://crates.io/crates/cakwe-agent) | 0.2.0 | 0 | Static in-guest agent and PID 1 that composes the overlay root, mounts volumes,… |
+| 2026-12-29 13:45:31 | [cakwe-vm](https://crates.io/crates/cakwe-vm) | 0.2.0 | 0 | Boots libkrun VMs in a supervised worker and runs guest commands through a vsoc… |
+| 2026-12-29 13:45:32 | [k9o-keep-core](https://crates.io/crates/k9o-keep-core) | 1.1.0 | 0 | Keep — the portable guardrail core. One backend-agnostic engine (normalize -> d… |
+| 2026-12-29 13:45:39 | [sc-png](https://crates.io/crates/sc-png) | 0.18.1 | 0 | PNG decoding and encoding library in pure Rust |
+| 2026-12-29 13:47:22 | [relega-discord-http](https://crates.io/crates/relega-discord-http) | 0.1.0 | 0 | Shared Discord HTTP v10 endpoint, auth, header, and multipart policy for Relega… |
+| 2026-12-29 13:47:26 | [oxify-connect-comm](https://crates.io/crates/oxify-connect-comm) | 0.2.0 | 0 | Communication connectors for OxiFY - Slack, SMTP, and more |
+| 2026-12-29 13:47:33 | [zeste-metrics](https://crates.io/crates/zeste-metrics) | 0.0.1 | 0 | zeste's metrics for Prometheus: the calls and the SQL statements, at /metrics |
+| 2026-12-29 13:47:52 | [sc-polygon-booleans](https://crates.io/crates/sc-polygon-booleans) | 0.1.0 | 0 | Exact plane geometry on a fixed integer grid for the SoulCrafted Slicer: grid c… |
+| 2026-12-29 13:48:07 | [oxify-connect-db](https://crates.io/crates/oxify-connect-db) | 0.2.0 | 0 | Database connectors for OxiFY - PostgreSQL, MySQL, MongoDB |
+| 2026-12-29 13:48:25 | [wardgate](https://crates.io/crates/wardgate) | 0.6.1 | 0 | Single-binary MCP and AI agent security gateway |
+| 2026-12-29 13:48:43 | [wardmem](https://crates.io/crates/wardmem) | 0.6.1 | 0 | Security-first, local-first shared memory for AI agents |
+| 2026-12-29 13:48:47 | [oxify-connect-storage](https://crates.io/crates/oxify-connect-storage) | 0.2.0 | 0 | Object storage connectors for OxiFY - S3, MinIO, GCS, Azure Blob |
+| 2026-12-29 13:50:02 | [scx-cadir](https://crates.io/crates/scx-cadir) | 0.1.0 | 0 | Reads and writes scx's bodies as the neutral CAD model of scx-cadir-model |
+| 2026-12-29 13:50:09 | [printhor-labs-embassy-stm32mp13](https://crates.io/crates/printhor-labs-embassy-stm32mp13) | 0.0.1 | 0 | Bare-metal Embassy HAL for the STM32MP13 (Cortex-A7): start-up, MMU, GIC, time… |
+| 2026-12-29 13:50:49 | [printhor-labs-usb-msc](https://crates.io/crates/printhor-labs-usb-msc) | 0.0.1 | 0 | USB mass storage class for embassy-usb: the application as a removable disk, as… |
+| 2026-12-29 13:50:57 | [schemaguard-core](https://crates.io/crates/schemaguard-core) | 0.1.0 | 0 | Zero-downtime PostgreSQL migration linter and environment schema drift detector |
+| 2026-12-29 13:51:00 | [schemaguard-drift](https://crates.io/crates/schemaguard-drift) | 0.1.0 | 0 | Zero-downtime PostgreSQL migration linter and environment schema drift detector |
+| 2026-12-29 13:51:02 | [schemaguard-parser](https://crates.io/crates/schemaguard-parser) | 0.1.0 | 0 | Zero-downtime PostgreSQL migration linter and environment schema drift detector |
+| 2026-12-29 13:51:04 | [schemaguard-cloud](https://crates.io/crates/schemaguard-cloud) | 0.1.0 | 0 | Zero-downtime PostgreSQL migration linter and environment schema drift detector |
+| 2026-12-29 13:51:06 | [schemaguard-linter](https://crates.io/crates/schemaguard-linter) | 0.1.0 | 0 | Zero-downtime PostgreSQL migration linter and environment schema drift detector |
+| 2026-12-29 13:51:39 | [sc-voxl](https://crates.io/crates/sc-voxl) | 0.1.0 | 0 | VOXL vocabulary crate: the scene container of the DragonFruit slicer. |
+| 2026-12-29 13:52:34 | [entropy-flow-rs](https://crates.io/crates/entropy-flow-rs) | 0.1.0 | 0 | Entropy Flow Rs — Rust implementation with the SuperInstance polyformalism cana… |
+| 2026-12-29 13:52:53 | [kaks](https://crates.io/crates/kaks) | 0.1.1 | 0 | Pure-Rust port of KaKs_Calculator: calculate Ka, Ks and Ka/Ks from aligned codi… |
+| 2026-12-29 13:54:21 | [printhor-labs-stm32mp13-fsbl](https://crates.io/crates/printhor-labs-stm32mp13-fsbl) | 0.0.1 | 0 | First stage boot loader of the bare-metal STM32MP13 firmwares: supplies, clocks… |
+| 2026-12-29 13:57:38 | [relega-flow](https://crates.io/crates/relega-flow) | 0.1.0 | 0 | Persistent multi-step flows, live-message dialogs, dual deadlines, and durable… |
+| 2026-12-29 13:57:50 | [zeste-mail](https://crates.io/crates/zeste-mail) | 0.0.1 | 0 | zeste's mail: SMTP, Mailgun, console or file, templates, delivery events, a log |
+| 2026-12-29 13:58:31 | [cakwe-core](https://crates.io/crates/cakwe-core) | 0.2.0 | 0 | Turns OCI images into booted libkrun VMs and manages jobs, images, base-disk ca… |
+| 2026-12-29 14:00:01 | [scx-deform](https://crates.io/crates/scx-deform) | 0.1.0 | 0 | Deformations of bodies by closed-form maps: bend, twist and unbend |
+| 2026-12-29 14:02:03 | [ariadne-pnr](https://crates.io/crates/ariadne-pnr) | 0.1.0 | 0 | Clean-room MIT Rust place-and-route engine, under development: currently reads… |
+| 2026-12-29 14:03:34 | [crawlora-fanaticslive](https://crates.io/crates/crawlora-fanaticslive) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Fanatics Live API. Access league and sh… |
+| 2026-12-29 14:03:37 | [entropy-gpu](https://crates.io/crates/entropy-gpu) | 0.1.0 | 0 | GPU-ready batch entropy computation (pure Rust data structures + operations) |
+| 2026-12-29 14:03:40 | [crawlora-collectr](https://crates.io/crates/crawlora-collectr) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Collectr API. Access trading card and s… |
+| 2026-12-29 14:03:45 | [crawlora-kream](https://crates.io/crates/crawlora-kream) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted KREAM API. Access product search, brand… |
+| 2026-12-29 14:03:56 | [mcutt-embedded](https://crates.io/crates/mcutt-embedded) | 0.3.0 | 0 | Async MQTT client of the mcutt library for embedded systems, without allocating |
+| 2026-12-29 14:04:11 | [oxify-connect-data](https://crates.io/crates/oxify-connect-data) | 0.2.0 | 0 | SaaS data connectors for OxiFY - Google Sheets, Airtable, Notion |
+| 2026-12-29 14:04:32 | [crawlora-arenaclub](https://crates.io/crates/crawlora-arenaclub) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Arena Club API. Access marketplace list… |
+| 2026-12-29 14:04:44 | [crawlora-tcdb](https://crates.io/crates/crawlora-tcdb) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted TCDB API. Access trading card search, s… |
+| 2026-12-29 14:04:52 | [oxify-connect-graphql](https://crates.io/crates/oxify-connect-graphql) | 0.2.0 | 0 | GraphQL client connector for OxiFY - queries, mutations, custom auth, introspec… |
+| 2026-12-29 14:07:24 | [relega-postgres](https://crates.io/crates/relega-postgres) | 0.1.0 | 0 | PostgreSQL key-value store and transactional durable turn host for Relega |
+| 2026-12-29 14:07:45 | [cakwe](https://crates.io/crates/cakwe) | 0.2.0 | 0 | Fast, ephemeral CI jobs and one-off commands in lightweight VMs, from the OCI i… |
+| 2026-12-29 14:08:06 | [zeste-events](https://crates.io/crates/zeste-events) | 0.0.1 | 0 | zeste's events between processes, by PostgreSQL's LISTEN and NOTIFY, pushed to… |
+| 2026-12-29 14:10:03 | [scx-dxf](https://crates.io/crates/scx-dxf) | 0.1.0 | 0 | DXF read (ASCII and binary) to exact planar geometry: lines, arcs, bulged polyl… |
+| 2026-12-29 14:14:40 | [entropy-gradient](https://crates.io/crates/entropy-gradient) | 0.1.0 | 0 | Entropy Gradient — Rust implementation with the SuperInstance polyformalism can… |
+| 2026-12-29 14:14:52 | [oxify-celers](https://crates.io/crates/oxify-celers) | 0.2.0 | 0 | Bridge OxiFY workflow execution to the CeleRS distributed task queue |
+| 2026-12-29 14:14:53 | [crawlora-bunjang](https://crates.io/crates/crawlora-bunjang) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Bunjang API. Access marketplace listing… |
+| 2026-12-29 14:17:21 | [relega-redis](https://crates.io/crates/relega-redis) | 0.1.0 | 0 | Redis and Valkey key-value storage backend with native TTL, atomic Lua CAS, and… |
+| 2026-12-29 14:17:25 | [schemaguard-report](https://crates.io/crates/schemaguard-report) | 0.1.0 | 0 | Zero-downtime PostgreSQL migration linter and environment schema drift detector |
+| 2026-12-29 14:17:32 | [schemaguard](https://crates.io/crates/schemaguard) | 0.1.0 | 0 | Zero-downtime PostgreSQL migration linter and environment schema drift detector |
+| 2026-12-29 14:18:22 | [zeste-embed](https://crates.io/crates/zeste-embed) | 0.0.1 | 0 | zeste's embeddings: vector columns filled from an application's texts, search b… |
 
 ## Data source
 

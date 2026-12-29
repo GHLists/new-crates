@@ -1,0 +1,79 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T13:19:28.905067Z,spectral-shape,0.1.0,0,0,https://github.com/SuperInstance/spectral-shape,Spectral methods for shape analysis of agent behavior distributions
+2026-12-29T13:20:00.45249Z,memflush,0.3.0,0,0,https://github.com/devxdh/memflush,Lightweight local HTTP proxy that caps coding-agent context growth with baseline masking and cooldown-gated cliff flushes.
+2026-12-29T13:20:02.459869Z,scx-p21,0.1.0,0,0,https://github.com/tangency-labs/scx,"STEP Part 21 read and write, Part 42 entities as plain data, units and product structure"
+2026-12-29T13:25:28.545469Z,rustify-config,0.0.0,0,0,https://github.com/NerfedJabolo/rustify,Layered TOML/environment configuration loading for Rustify apps
+2026-12-29T13:27:00.119103Z,zeste-diagram,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's diagrams of an application's models, in D2, Mermaid, Graphviz or PlantUML, and the command `zeste diagram`"
+2026-12-29T13:27:13.905809Z,beluga,0.0.1,0,0,,hello world
+2026-12-29T13:27:24.038794Z,relega-cluster-net,0.1.0,0,0,https://github.com/bondiano/relega,"Live Tokio TCP+mTLS cluster driver, fsync replica disks, SWIM/HRW placement, live handoff, and external delivery for Relega"
+2026-12-29T13:29:22.945865Z,kastor,0.0.1,0,0,https://github.com/ambhora/prava,"The compiler of Prava, a proof language for mathematics"
+2026-12-29T13:29:24.089204Z,mekuba,0.0.1,0,0,https://github.com/ambhora/prava,"The build system of Prava, a proof language for mathematics"
+2026-12-29T13:29:25.172326Z,pollux-vm,0.0.1,0,0,https://github.com/ambhora/prava,"The interpreter for the instruction set of Prava, a proof language for mathematics"
+2026-12-29T13:29:26.188962Z,prava,0.0.1,0,0,https://github.com/ambhora/prava,"Prava, a proof language and checker for mathematics"
+2026-12-29T13:29:32.696712Z,iced-win11,0.1.0,0,0,https://github.com/Kernwaechter/iced-win11,"The Windows 11 (Fluent) look for iced 0.14: colors, accent color, Fluent icons, styles, widgets and a sidebar"
+2026-12-29T13:30:03.118043Z,scx-mesh,0.1.0,0,0,https://github.com/tangency-labs/scx,"Triangle meshes: the weld, exact or within a stated distance, the manifold check, and the two-sided distance proof"
+2026-12-29T13:30:07.123763Z,frust-coretext,0.6.11,0,0,https://github.com/frust-rs/frust,"CoreText glyph outlines for Apple fonts whose outlines the Rust font stack cannot read, for Frust."
+2026-12-29T13:30:17.718138Z,frust-text-raster,0.6.11,0,0,https://github.com/frust-rs/frust,"Rasterizes a styled string to RGBA pixels on the CPU for Frust: the framework's own text layout, no window and no GPU."
+2026-12-29T13:30:22.712703Z,frust-notifications,0.6.11,0,0,https://github.com/frust-rs/frust,"Notifications for Frust apps: show, schedule and cancel local ones, badge count, tap events, and push device tokens (APNs, optional FCM), behind one platform-independent API."
+2026-12-29T13:30:30.792348Z,ternary-ising,0.1.0,0,0,https://github.com/SuperInstance/ternary-ising,"Ising model simulation for ternary {-1,0,+1} spin systems with Metropolis-Hastings and critical temperature detection"
+2026-12-29T13:33:23.460741Z,xform,0.2.0,0,0,https://github.com/geronimo-iia/xform,Compile-time loop-fused monadic transducers for push and pull pipelines in pure safe Rust
+2026-12-29T13:35:33.693026Z,rustify-core,0.0.0,0,0,https://github.com/NerfedJabolo/rustify,"Router, contract, context, and error model for Rustify"
+2026-12-29T13:37:16.746055Z,zeste-audit,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's audit log: an entry per call to a resource, written in batches to a table"
+2026-12-29T13:37:20.626688Z,relega-discord-cache,0.1.0,0,0,https://github.com/bondiano/relega,Configurable in-memory and KeyValueStore-backed Discord state cache with exact effective channel permission calculation
+2026-12-29T13:38:51.435873Z,gtbuchanan-test-utils,0.1.0,0,0,https://github.com/gtbuchanan/tooling,Test fixtures for command-line programs: a temporary sandbox and stub commands that record how they ran
+2026-12-29T13:38:58.115343Z,laravel-rust-session,0.1.0,0,0,https://github.com/bastianhenneberg/laravel-rust-session,"A database session driver for Laravel for Rust that keeps what overlapping requests store: a request that changes nothing overwrites nothing. Community package, not by Laravel."
+2026-12-29T13:39:33.567273Z,prism-term,0.1.0,0,0,https://github.com/thirawat27/prism-term,"Terminal colors, styles, hyperlinks and column-aware layout with automatic capability detection. no_std and allocation-free."
+2026-12-29T13:40:02.816085Z,scx-step,0.1.0,0,0,https://github.com/tangency-labs/scx,STEP import and export of solids and sheets
+2026-12-29T13:41:32.729674Z,ternary-locks,0.1.0,0,0,https://github.com/SuperInstance/ternary-locks,Lock algebra inspired by Oracle1's research
+2026-12-29T13:42:18.262102Z,sc-atomic-writes,0.1.0,0,0,https://codeberg.org/SoulCrafted/Slicer,Atomic replacement of files for the SoulCrafted Slicer: a failed write keeps the earlier file.
+2026-12-29T13:43:04.132803Z,cakwe-ext4,0.2.0,0,0,https://github.com/azamaulanaaa/cakwe,Creates and reads a basic ext4 filesystem subset in pure Rust
+2026-12-29T13:43:14.144633Z,cakwe-protocol,0.2.0,0,0,https://github.com/azamaulanaaa/cakwe,"Guest control protocol, host client, and guest server for cakwe"
+2026-12-29T13:43:28.385046Z,cakwe-agent,0.2.0,0,0,https://github.com/azamaulanaaa/cakwe,"Static in-guest agent and PID 1 that composes the overlay root, mounts volumes, serves the guest control channel and monitor stats, registers binfmt, and keeps the VM alive without guest tools"
+2026-12-29T13:45:31.629665Z,cakwe-vm,0.2.0,0,0,https://github.com/azamaulanaaa/cakwe,"Boots libkrun VMs in a supervised worker and runs guest commands through a vsock-to-AF_UNIX-socket control channel, with consoles, guest networking, and pause/resume"
+2026-12-29T13:45:32.168705Z,k9o-keep-core,1.1.0,0,0,https://github.com/k9o-platform/keep-core,Keep — the portable guardrail core. One backend-agnostic engine (normalize -> deny -> output stream-filter) behind the Moat + Barbican SDKs; the local-decision half of Rampart + Warden.
+2026-12-29T13:45:39.563961Z,sc-png,0.18.1,0,0,https://codeberg.org/SoulCrafted/Slicer,PNG decoding and encoding library in pure Rust
+2026-12-29T13:47:22.01007Z,relega-discord-http,0.1.0,0,0,https://github.com/bondiano/relega,"Shared Discord HTTP v10 endpoint, auth, header, and multipart policy for Relega transports"
+2026-12-29T13:47:26.386512Z,oxify-connect-comm,0.2.0,0,0,https://cooljapan.tech/license/oxify/,"Communication connectors for OxiFY - Slack, SMTP, and more"
+2026-12-29T13:47:33.254935Z,zeste-metrics,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's metrics for Prometheus: the calls and the SQL statements, at /metrics"
+2026-12-29T13:47:52.771986Z,sc-polygon-booleans,0.1.0,0,0,https://codeberg.org/SoulCrafted/Slicer,"Exact plane geometry on a fixed integer grid for the SoulCrafted Slicer: grid coordinates, the snap rounding of rings to the grid, the union of rings by the positive fill rule, and the union, the dif…"
+2026-12-29T13:48:07.817566Z,oxify-connect-db,0.2.0,0,0,https://cooljapan.tech/license/oxify/,"Database connectors for OxiFY - PostgreSQL, MySQL, MongoDB"
+2026-12-29T13:48:25.766332Z,wardgate,0.6.1,0,0,https://github.com/monxley/wardgate,Single-binary MCP and AI agent security gateway
+2026-12-29T13:48:43.065952Z,wardmem,0.6.1,0,0,https://github.com/monxley/wardmem,"Security-first, local-first shared memory for AI agents"
+2026-12-29T13:48:47.016472Z,oxify-connect-storage,0.2.0,0,0,https://cooljapan.tech/license/oxify/,"Object storage connectors for OxiFY - S3, MinIO, GCS, Azure Blob"
+2026-12-29T13:50:02.966124Z,scx-cadir,0.1.0,0,0,https://github.com/tangency-labs/scx,Reads and writes scx's bodies as the neutral CAD model of scx-cadir-model
+2026-12-29T13:50:09.989922Z,printhor-labs-embassy-stm32mp13,0.0.1,0,0,https://github.com/printhor-labs/embassy-stm32mp13,"Bare-metal Embassy HAL for the STM32MP13 (Cortex-A7): start-up, MMU, GIC, time driver and peripherals"
+2026-12-29T13:50:49.609222Z,printhor-labs-usb-msc,0.0.1,0,0,https://github.com/printhor-labs/embassy-stm32mp13,"USB mass storage class for embassy-usb: the application as a removable disk, async and without allocator"
+2026-12-29T13:50:57.653987Z,schemaguard-core,0.1.0,0,0,https://github.com/schemaguard/schemaguard,Zero-downtime PostgreSQL migration linter and environment schema drift detector
+2026-12-29T13:51:00.847644Z,schemaguard-drift,0.1.0,0,0,https://github.com/schemaguard/schemaguard,Zero-downtime PostgreSQL migration linter and environment schema drift detector
+2026-12-29T13:51:02.030645Z,schemaguard-parser,0.1.0,0,0,https://github.com/schemaguard/schemaguard,Zero-downtime PostgreSQL migration linter and environment schema drift detector
+2026-12-29T13:51:04.8378Z,schemaguard-cloud,0.1.0,0,0,https://github.com/schemaguard/schemaguard,Zero-downtime PostgreSQL migration linter and environment schema drift detector
+2026-12-29T13:51:06.066059Z,schemaguard-linter,0.1.0,0,0,https://github.com/schemaguard/schemaguard,Zero-downtime PostgreSQL migration linter and environment schema drift detector
+2026-12-29T13:51:39.942568Z,sc-voxl,0.1.0,0,0,https://codeberg.org/SoulCrafted/Slicer,VOXL vocabulary crate: the scene container of the DragonFruit slicer.
+2026-12-29T13:52:34.448063Z,entropy-flow-rs,0.1.0,0,0,https://github.com/SuperInstance/entropy-flow-rs,Entropy Flow Rs — Rust implementation with the SuperInstance polyformalism canary wired in.
+2026-12-29T13:52:53.328573Z,kaks,0.1.1,0,0,https://github.com/Kiri2002/kaks,"Pure-Rust port of KaKs_Calculator: calculate Ka, Ks and Ka/Ks from aligned coding sequences"
+2026-12-29T13:54:21.00621Z,printhor-labs-stm32mp13-fsbl,0.0.1,0,0,https://github.com/printhor-labs/embassy-stm32mp13,"First stage boot loader of the bare-metal STM32MP13 firmwares: supplies, clocks, DDR, and loads the application"
+2026-12-29T13:57:38.321406Z,relega-flow,0.1.0,0,0,https://github.com/bondiano/relega,"Persistent multi-step flows, live-message dialogs, dual deadlines, and durable workflow drivers"
+2026-12-29T13:57:50.575669Z,zeste-mail,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's mail: SMTP, Mailgun, console or file, templates, delivery events, a log"
+2026-12-29T13:58:31.509118Z,cakwe-core,0.2.0,0,0,https://github.com/azamaulanaaa/cakwe,"Turns OCI images into booted libkrun VMs and manages jobs, images, base-disk caches, volumes, directory snapshots, VM sessions, admission, and monitoring"
+2026-12-29T14:00:01.966172Z,scx-deform,0.1.0,0,0,https://github.com/tangency-labs/scx,"Deformations of bodies by closed-form maps: bend, twist and unbend"
+2026-12-29T14:02:03.359604Z,ariadne-pnr,0.1.0,0,0,https://github.com/2AMLogic/ariadne-pnr,"Clean-room MIT Rust place-and-route engine, under development: currently reads and writes a LEF 5.8 subset (units, sites, layers, vias, generated via rules, and macro abstracts) and a DEF 5.8 subset…"
+2026-12-29T14:03:34.89504Z,crawlora-fanaticslive,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-fanaticslive,"Async Rust client for Crawlora's hosted Fanatics Live API. Access league and shop discovery, live and replay shows, card breaks, and spot search. Requires a Crawlora API key."
+2026-12-29T14:03:37.921046Z,entropy-gpu,0.1.0,0,0,https://github.com/SuperInstance/entropy-gpu-rs,GPU-ready batch entropy computation (pure Rust data structures + operations)
+2026-12-29T14:03:40.317922Z,crawlora-collectr,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-collectr,"Async Rust client for Crawlora's hosted Collectr API. Access trading card and sealed product discovery, set analytics, trending items, and public showcases. Requires a Crawlora API key."
+2026-12-29T14:03:45.260855Z,crawlora-kream,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-kream,"Async Rust client for Crawlora's hosted KREAM API. Access product search, brands and categories, product options, market snapshots, and price charts. Requires a Crawlora API key."
+2026-12-29T14:03:56.704604Z,mcutt-embedded,0.3.0,0,0,https://github.com/joshuachp/mcutt,"Async MQTT client of the mcutt library for embedded systems, without allocating"
+2026-12-29T14:04:11.590994Z,oxify-connect-data,0.2.0,0,0,https://cooljapan.tech/license/oxify/,"SaaS data connectors for OxiFY - Google Sheets, Airtable, Notion"
+2026-12-29T14:04:32.988125Z,crawlora-arenaclub,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-arenaclub,"Async Rust client for Crawlora's hosted Arena Club API. Access marketplace listings and filters, auctions, graded item lookup, comparable sales, and population reports. Requires a Crawlora API key."
+2026-12-29T14:04:44.076816Z,crawlora-tcdb,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-tcdb,"Async Rust client for Crawlora's hosted TCDB API. Access trading card search, sets and checklists, card prices, players, teams, and card shows. Requires a Crawlora API key."
+2026-12-29T14:04:52.952259Z,oxify-connect-graphql,0.2.0,0,0,https://cooljapan.tech/license/oxify/,"GraphQL client connector for OxiFY - queries, mutations, custom auth, introspection"
+2026-12-29T14:07:24.710859Z,relega-postgres,0.1.0,0,0,https://github.com/bondiano/relega,PostgreSQL key-value store and transactional durable turn host for Relega
+2026-12-29T14:07:45.13354Z,cakwe,0.2.0,0,0,https://github.com/azamaulanaaa/cakwe,"Fast, ephemeral CI jobs and one-off commands in lightweight VMs, from the OCI images you already use — with persistent build caches, clean directory snapshots, and a built-in job server"
+2026-12-29T14:08:06.207921Z,zeste-events,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's events between processes, by PostgreSQL's LISTEN and NOTIFY, pushed to the browser as server-sent events"
+2026-12-29T14:10:03.042334Z,scx-dxf,0.1.0,0,0,https://github.com/tangency-labs/scx,"DXF read (ASCII and binary) to exact planar geometry: lines, arcs, bulged polylines, ellipses, splines, blocks and inserts, units"
+2026-12-29T14:14:40.315065Z,entropy-gradient,0.1.0,0,0,https://github.com/SuperInstance/entropy-gradient,Entropy Gradient — Rust implementation with the SuperInstance polyformalism canary wired in.
+2026-12-29T14:14:52.561471Z,oxify-celers,0.2.0,0,0,https://cooljapan.tech/license/oxify/,Bridge OxiFY workflow execution to the CeleRS distributed task queue
+2026-12-29T14:14:53.965713Z,crawlora-bunjang,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-bunjang,"Async Rust client for Crawlora's hosted Bunjang API. Access marketplace listings, categories, similar products, shop profiles and reviews, and trending keywords. Requires a Crawlora API key."
+2026-12-29T14:17:21.714829Z,relega-redis,0.1.0,0,0,https://github.com/bondiano/relega,"Redis and Valkey key-value storage backend with native TTL, atomic Lua CAS, and opaque-cursor SCAN"
+2026-12-29T14:17:25.937659Z,schemaguard-report,0.1.0,0,0,https://github.com/schemaguard/schemaguard,Zero-downtime PostgreSQL migration linter and environment schema drift detector
+2026-12-29T14:17:32.078007Z,schemaguard,0.1.0,0,0,https://github.com/schemaguard/schemaguard,Zero-downtime PostgreSQL migration linter and environment schema drift detector
+2026-12-29T14:18:22.373513Z,zeste-embed,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's embeddings: vector columns filled from an application's texts, search by meaning with pgvector"
