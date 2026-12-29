@@ -1,0 +1,131 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T20:20:55.975148Z,guides,0.0.1,0,0,https://github.com/davep/guides,Cross-platform GUI Norton Guide reader
+2026-12-29T20:20:56.163942Z,duplex-provider-driver-stream,1.0.0,0,0,https://github.com/ayecue/typeport,Accept or adopt a Tokio byte stream for Duplex providers
+2026-12-29T20:21:21.630861Z,cpclib-amsdos,0.13.1,0,0,https://github.com/cpcsdk/rust.cpclib,AMSDOS's file system on Amstrad CPC discs
+2026-12-29T20:21:26.783597Z,cpclib-parados,0.13.1,0,0,https://github.com/cpcsdk/rust.cpclib,ParaDOS's disc formats on Amstrad CPC discs
+2026-12-29T20:22:43.792239Z,svgshrink,0.1.0,0,0,https://github.com/Servus-Altissimi/svgshrink,"Shrinks SVG path art by re-fitting its outlines, and checks that the result renders the same"
+2026-12-29T20:23:34.298937Z,df-binio,0.1.0,0,0,https://github.com/Dark-Furnace/foundry-core,"A small reader and writer for ForgeLight and other little-endian formats, with errors that name the field"
+2026-12-29T20:23:34.774349Z,df-hashes,0.1.0,0,0,https://github.com/Dark-Furnace/foundry-core,"ForgeLight-compatible CRC and Jenkins hashes for asset archives, materials, textures and localization"
+2026-12-29T20:24:14.686789Z,stripe-fake,0.2.0,0,0,https://github.com/jonobuilds/stripe-fake,"A Stripe that remembers, for the tests of Rust applications. Experimental."
+2026-12-29T20:24:28.488675Z,keldstone-auth-oauth,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,OAuth2/OIDC login client flows for Keldstone
+2026-12-29T20:24:41.919415Z,songline-math-wasm,0.1.0,0,0,https://github.com/SuperInstance/songline-math-wasm,Navigable knowledge graphs compiled to WebAssembly
+2026-12-29T20:24:43.232293Z,dijeng,0.1.0,0,0,https://github.com/punnerud/mpee,"Offline road routing from OpenStreetMap: contraction hierarchies, distance matrices and geocoding"
+2026-12-29T20:24:43.727118Z,matcodec,0.1.0,0,0,https://github.com/punnerud/mpee,Lossless structural codec for travel-time/distance matrices: cluster + per-block min-plus rank-1 base + exact residual. Compresses N×N matrices with road-bottleneck structure; exact roundtrip (decomp…
+2026-12-29T20:24:45.009213Z,phurax-web,0.1.0,0,0,https://github.com/phr4nky/phurax,"HTTP layer of the Phurax framework: controllers, responses, router and server"
+2026-12-29T20:24:46.555332Z,brooom,0.1.0,0,0,https://github.com/punnerud/mpee,VRP solver in Rust — open alternative to Vroom
+2026-12-29T20:26:09.190759Z,releasaurus-config,1.5.0-rc.1,0,0,https://github.com/robgonnella/releasaurus,Configuration types for Releasaurus and its releasaurus.toml file
+2026-12-29T20:26:26.084044Z,releasaurus-types,1.5.0-rc.1,0,0,https://github.com/robgonnella/releasaurus,Shared domain types for the Releasaurus release automation libraries
+2026-12-29T20:26:40.485002Z,simpleidevice,1.5.0,0,0,https://github.com/GoldensHQ/simpleidevice,Rust FFI bindings to the simpleidevice high-level C API
+2026-12-29T20:27:31.387394Z,reforge-aa-net-compat,0.1.0,0,0,,"Accumulate legacy Debian AppArmor network allow, audit, deny and quiet masks from decoded socket rules."
+2026-12-29T20:27:36.141705Z,mpee,0.10.0,0,0,https://github.com/punnerud/mpee,Offline route calculations and optimization: road routing from OpenStreetMap and a vehicle routing solver
+2026-12-29T20:28:41.078914Z,releasaurus-forge,1.5.0-rc.1,0,0,https://github.com/robgonnella/releasaurus,"GitHub, GitLab, Gitea, Forgejo, and Azure DevOps clients behind the Releasaurus forge trait"
+2026-12-29T20:28:51.660623Z,releasaurus-updater,1.5.0-rc.1,0,0,https://github.com/robgonnella/releasaurus,"Version updates for language manifests and lock files, used by Releasaurus"
+2026-12-29T20:29:04.715834Z,qwen2-bpe,0.1.14,0,0,https://github.com/CromboJambo/pesti,Pure Rust implementation of Qwen2's custom byte-level BPE tokenizer
+2026-12-29T20:29:09.412122Z,releasaurus-analyzer,1.5.0-rc.1,0,0,https://github.com/robgonnella/releasaurus,"Conventional commit analysis, version calculation, and changelog generation for Releasaurus"
+2026-12-29T20:29:25.662781Z,pesti-structural,0.1.14,0,0,https://github.com/CromboJambo/pesti,PESTI structural grammar engine - PEG-based structural tokenization with embedding features
+2026-12-29T20:29:36.001525Z,pesti-expert-cache,0.1.14,0,0,https://github.com/CromboJambo/pesti,Three-tier MoE expert memory management for PESTI (VRAM → RAM → SSD)
+2026-12-29T20:29:46.480875Z,pesti-safetensors,0.1.14,0,0,https://github.com/CromboJambo/pesti,"Safe model weight serialization: candle-core safetensors integration for SQLite-backed storage, zero-copy lazy loading, avoiding pickle-style code execution"
+2026-12-29T20:30:04.327304Z,pesti-plug-in,0.1.14,0,0,,"LLM runner plug-in protocol: weight manifest, inference request/response, runner config for external model runtime integration"
+2026-12-29T20:30:13.230808Z,q0,0.0.1,0,0,,"A lossless, zero-allocation tokenizer for the Q0 programming language"
+2026-12-29T20:30:14.249893Z,k9o-barbican,1.6.0,0,0,,Barbican for the Kilimanjaro Rust SDK: a free guardrail that checks model input and redacts model output inside your own process. Signed rulesets are verified by the k9o-keep-core engine.
+2026-12-29T20:32:06.24833Z,canonic-driver-kit-desktop,0.4.0,0,0,https://github.com/canonic2/canonic,"Authorized desktop application sessions, observations and background actions"
+2026-12-29T20:32:49.301585Z,ci-v-derive,0.2.0,0,0,https://github.com/in3hkf/icctl,Derive macro for CI-V commands
+2026-12-29T20:32:49.924162Z,ci-v-link,0.2.0,0,0,https://github.com/in3hkf/icctl,Icom radio control using CI-V protocol
+2026-12-29T20:33:03.741963Z,bvw_world_file,0.1.0,0,0,https://github.com/splashdust/bevy_voxel_world,The world file format of bevy_voxel_world: reading and checking world files
+2026-12-29T20:33:03.879601Z,homestead-core,0.2.0,0,0,https://github.com/myhomestead/homestead,"Homestead core: SQLite data store, dynamic AEP schemas, CEL permissions, Auth v2, proposals, hooks, and encrypted backups"
+2026-12-29T20:33:09.142425Z,bvw_terrain_core,0.1.0,0,0,https://github.com/splashdust/bevy_voxel_world,"The terrain of bevy_voxel_world: its settings and everything that decides its voxels, with no Bevy dependency"
+2026-12-29T20:33:11.763335Z,bvw_terrain,0.1.0,0,0,https://github.com/splashdust/bevy_voxel_world,The terrain of bevy_voxel_world: a generator that streams a terrain beneath a world's other generators
+2026-12-29T20:34:50.037801Z,keldstone-auth-passkey,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,WebAuthn/passkey ceremonies and credential storage for Keldstone
+2026-12-29T20:35:00.730431Z,phurax-ai,0.1.0,0,0,https://github.com/phr4nky/phurax,"AI security for Phurax: MCP server with tool-call authorization, prompt-injection guards"
+2026-12-29T20:35:43.708191Z,lau-audio,0.1.0,0,0,https://github.com/SuperInstance/lau-audio,"Procedural audio generation for games — no audio files, all synthesized from math. Deterministic."
+2026-12-29T20:36:29.05429Z,homestead-server,0.2.0,0,0,https://github.com/myhomestead/homestead,"Homestead server library: AEP REST API, live OpenAPI 3.1, MCP server, brokered AI, passkeys, OAuth 2.1, encrypted backups, and console UI"
+2026-12-29T20:37:27.374835Z,homestead-cli,0.2.0,0,0,https://github.com/myhomestead/homestead,"Homestead: single-binary AI-native AEP backend with Data UI, OpenAPI 3.1, Client SDK, MCP server, hooks, actions, and local-first AI"
+2026-12-29T20:37:28.788241Z,termagotchi-game,1.1.0,0,0,https://github.com/KakiGit/Termagotchi,"A cozy pixel-art terminal pet with a 3D Studio, powered by the Termforge shell game engine."
+2026-12-29T20:37:29.870919Z,tandem-cache,1.0.0,0,0,https://github.com/fernandodilland/tandem-cache,"Memory and Valkey or Redis working as one cache: the server keeps every copy in memory up to date, and a slow server never holds a request back"
+2026-12-29T20:37:32.416338Z,snugpress,1.0.0,0,0,https://github.com/fernandodilland/snugpress,HTTP response compression for Tower and axum that uses the length of the body to spend less CPU time
+2026-12-29T20:37:34.563208Z,fake-valkey,1.0.0,0,0,https://github.com/fernandodilland/fake-valkey,"An in-process Valkey and Redis server for tests, with a clock you control and no dependencies"
+2026-12-29T20:37:36.992742Z,valkey-footprint,1.0.0,0,0,https://github.com/fernandodilland/valkey-footprint,"Find out which key prefixes use the memory of a Valkey or Redis server, and which keys never expire"
+2026-12-29T20:38:12.708376Z,reforge-aa-policy-version,0.1.0,0,0,,Encode the Debian AppArmor binary policy version word and little-endian cache bytes for legacy and extended kernel ABIs.
+2026-12-29T20:38:55.089944Z,vkx,0.1.0+1.4.372,0,0,https://github.com/vxpm/vkx,Auto-generated Vulkan bindings with utilities and a loader.
+2026-12-29T20:40:00.399341Z,vkx-vma,0.1.0,0,0,https://github.com/vxpm/vkx,Auto-generated Vulkan Memory Allocator (VMA) bindings for usage with `vkx`.
+2026-12-29T20:41:14.474049Z,ailoop-openai,1.0.0-rc.8,0,0,https://github.com/KonorOko/ailoop,"OpenAI Chat Completions adapter for ailoop, also for OpenAI-compatible servers (OpenRouter, Ollama, LM Studio)"
+2026-12-29T20:44:26.720286Z,vte-with-sixel,0.15.0-vte-with-sixel-0.15.1,0,0,https://github.com/ozars/vte-with-sixel,"This is a fork of vte to have a sixel interface, tracked separately since rejected by upstream"
+2026-12-29T20:44:31.213788Z,mmvt,0.1.0,0,0,https://github.com/ARU-life-sciences/mmvt,"Reads and writes VCF 4.3 and BCF 2.2, and normalises variants against a reference as bcftools norm -f does, byte for byte."
+2026-12-29T20:44:49.246984Z,gltf-kit,0.1.1,0,0,https://github.com/Tavrin/gltf-kit,"Read, edit, write and validate glTF 2.0 files without losing data"
+2026-12-29T20:44:59.346666Z,keldstone-auth-sqlx,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,SQLx-backed fixed-schema auth stores for Keldstone
+2026-12-29T20:45:20.698377Z,phurax-cassandra,0.1.0,0,0,https://github.com/phr4nky/phurax,"Apache Cassandra and ScyllaDB persistence for Phurax: session, entities and repositories"
+2026-12-29T20:46:46.261444Z,agent-field,0.1.0,0,0,https://github.com/SuperInstance/agent-field-rs,"Particle physics fields, boids flocking, and vector math for agent-based simulation"
+2026-12-29T20:48:55.852037Z,reforge-aa-diagnostics,0.1.0,0,0,,"Preview Debian AppArmor parser diagnostic bytes, warning filters, repeated profile notices and exit requests."
+2026-12-29T20:49:06.586652Z,pesti-runner,0.1.15,0,0,https://github.com/CromboJambo/pesti,Core inference engine for PESTI: pure-Rust GGUF transformer stack with CUDA dispatch and a llama.cpp FFI backend
+2026-12-29T20:49:14.63269Z,lawful,1.0.0,0,0,https://github.com/fernandodilland/lawful,"Tests that your iterator keeps the promises of Iterator, DoubleEndedIterator, ExactSizeIterator and FusedIterator, and shows the calls that break them"
+2026-12-29T20:49:17.281269Z,cachefit,1.0.0,0,0,https://github.com/fernandodilland/cachefit,"What size should your cache be? The exact hit ratio of an LRU cache for every size at once, from the keys that you ask for"
+2026-12-29T20:49:19.79566Z,releasaurus-resolver,1.5.0-rc.1,0,0,https://github.com/robgonnella/releasaurus,"Resolves Releasaurus configuration, overrides, and defaults into per-package settings"
+2026-12-29T20:50:32.159278Z,tyrade-forks-arborium-agda,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for agda (a patched arborium-agda, for tyrade)"
+2026-12-29T20:50:33.629397Z,tyrade-forks-arborium-cobol,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for cobol (a patched arborium-cobol, for tyrade)"
+2026-12-29T20:50:34.330426Z,tyrade-forks-arborium-elm,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for elm (a patched arborium-elm, for tyrade)"
+2026-12-29T20:50:35.278043Z,tyrade-forks-arborium-fsharp,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for fsharp (a patched arborium-fsharp, for tyrade)"
+2026-12-29T20:50:36.476331Z,tyrade-forks-arborium-idris,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for idris (a patched arborium-idris, for tyrade)"
+2026-12-29T20:51:25.690655Z,releasaurus-orchestrator,1.5.0-rc.1,0,0,https://github.com/robgonnella/releasaurus,"Runs the Releasaurus release pipeline, from commits to release pull requests and releases"
+2026-12-29T20:53:04.229944Z,pesti-mcp-server,0.1.15,0,0,https://github.com/CromboJambo/pesti,MCP server exposing pesti's structural tokenizer tools and crabjar-sandbox proxy
+2026-12-29T20:53:33.335667Z,icctl-tools,0.2.0,0,0,https://github.com/in3hkf/icctl,Icom radio control using CI-V protocol
+2026-12-29T20:53:35.759777Z,ci-v,0.2.0,0,0,https://github.com/in3hkf/icctl,Icom radio control using CI-V protocol
+2026-12-29T20:53:37.187056Z,ic-705,0.2.0,0,0,https://github.com/in3hkf/icctl,Icom radio control using CI-V protocol
+2026-12-29T20:53:37.895034Z,icctl-drivers,0.2.0,0,0,https://github.com/in3hkf/icctl,Icom radio control using CI-V protocol
+2026-12-29T20:53:38.301165Z,icctl-models,0.2.0,0,0,https://github.com/in3hkf/icctl,Icom radio control using CI-V protocol
+2026-12-29T20:55:03.805193Z,keldstone-panel,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Optional embedded developer panel for Keldstone applications
+2026-12-29T20:55:05.383948Z,spasim,0.5.0,0,0,https://github.com/jabowery/spasim,"SPASIM (1974, PLATO/TUTOR) reverse-engineered into a dependency-free, agent-native Rust training ground"
+2026-12-29T20:55:38.22521Z,phurax-client,0.1.0,0,0,https://github.com/phr4nky/phurax,REST client with SSRF protection for Phurax
+2026-12-29T20:57:49.840714Z,constraint-dynamics-rs,0.1.0,0,0,https://github.com/SuperInstance/constraint-dynamics-rs,Constraint dynamics — how constraints shape agent behavior over time
+2026-12-29T20:59:32.049203Z,phorest,0.1.0,0,0,https://github.com/axsaucedo/phorest,"Every git worktree of every repository, from one program"
+2026-12-29T20:59:33.62151Z,flesh-kernel,0.0.0,0,0,https://github.com/cstrainge/flesh-carver,Signed distance field geometry kernel for FleshCarver
+2026-12-29T20:59:34.706118Z,flesh-syntax,0.0.0,0,0,https://github.com/cstrainge/flesh-carver,Lossless parser for FleshCarver .flesh creature files
+2026-12-29T20:59:35.418373Z,reforge-aa-profile-aliases,0.1.0,0,0,,"Preview Debian AppArmor profile aliases, alternate attachments, file and link path copies, and duplicate diagnostics."
+2026-12-29T20:59:35.954333Z,flesh-creature,0.0.0,0,0,https://github.com/cstrainge/flesh-carver,Turns FleshCarver .flesh files into armatures
+2026-12-29T20:59:37.021742Z,flesh-mesh,0.0.0,0,0,https://github.com/cstrainge/flesh-carver,Quad meshes for FleshCarver creatures
+2026-12-29T20:59:38.526954Z,flesh-viewport,0.0.0,0,0,https://github.com/cstrainge/flesh-carver,"FleshCarver without its window: what the tools do, and the sphere-traced picture"
+2026-12-29T21:00:35.552776Z,icctl-cli,0.2.0,0,0,https://github.com/in3hkf/icctl,Icom radio control using CI-V protocol
+2026-12-29T21:02:22.850272Z,flesh-cli,0.0.0,0,0,https://github.com/cstrainge/flesh-carver,FleshCarver's commands for scripts and build processes
+2026-12-29T21:03:19.303054Z,tyrade-forks-arborium-kotlin,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,"Tree-sitter grammar for kotlin (a patched arborium-kotlin, for tyrade)"
+2026-12-29T21:04:19.59163Z,pesti-durable-objects,0.1.15,0,0,https://github.com/CromboJambo/pesti,"Durable objects layer with snapshot persistence, versioning, and migration handling — extracted from herdr's session management architecture."
+2026-12-29T21:04:36.146182Z,falak-flow,1.1.1,0,0,https://github.com/falakme/framework,"Portable Falak Flow compiler, validator, lock renderer and pure state machine. No I/O."
+2026-12-29T21:04:41.496944Z,dotlens-core,0.1.0,0,0,https://github.com/J-HernandezInzunza/dotlens,"The dotlens engine: scan, compare, capture and apply tracked config files"
+2026-12-29T21:04:43.71129Z,dotlens-tui,0.1.0,0,0,https://github.com/J-HernandezInzunza/dotlens,"The dotlens full-screen view, over the engine"
+2026-12-29T21:04:45.61207Z,dotlens,0.1.0,0,0,https://github.com/J-HernandezInzunza/dotlens,"Sync your dotfiles across machines, and see every change first"
+2026-12-29T21:04:47.834743Z,picks,1.0.0,0,0,https://github.com/fernandodilland/picks,"Random picks without repetition, already in order and without storing them"
+2026-12-29T21:04:50.599594Z,falak-models,1.1.1,0,0,https://github.com/falakme/framework,"Outbound model gateway, offline fixtures, egress-checked HTTP provider, budgets and document evidence verification."
+2026-12-29T21:05:08.267632Z,keldstone-tenancy,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Optional tenant resolution middleware for Keldstone
+2026-12-29T21:05:10.865442Z,falak-flow-runtime,1.1.1,0,0,https://github.com/falakme/framework,"Native durable execution runtime for Falak Flow (SQLite/PostgreSQL stores, scheduler, approvals, effects, Office bridge and /flow/v1 API)."
+2026-12-29T21:05:53.300916Z,portals-e2ee,0.2.0-beta.1,0,0,https://github.com/ceil-portals/portals-rust,End-to-end encryption for the frames that two sides exchange through a relay
+2026-12-29T21:05:55.276791Z,phurax-messaging,0.1.0,0,0,https://github.com/phr4nky/phurax,Messaging extension for Phurax: typed consumers and publishers on NATS or Kafka
+2026-12-29T21:06:11.716672Z,guestbox-javascript,0.0.0,0,0,https://github.com/zifeo/substantial,The engine of Guestbox for JavaScript: QuickJS-NG in WebAssembly. This version holds the name: the first one with code is on its way.
+2026-12-29T21:06:16.746824Z,guestbox-luau,0.0.0,0,0,https://github.com/zifeo/substantial,The engine of Guestbox for Luau: Luau in WebAssembly. This version holds the name: the first one with code is on its way.
+2026-12-29T21:06:22.075806Z,guestbox-python,0.0.0,0,0,https://github.com/zifeo/substantial,The engine of Guestbox for Python: CPython in WebAssembly. This version holds the name: the first one with code is on its way.
+2026-12-29T21:06:28.123581Z,guestbox-shell,0.0.0,0,0,https://github.com/zifeo/substantial,The engine of Guestbox for a shell: bashkit in WebAssembly. This version holds the name: the first one with code is on its way.
+2026-12-29T21:08:54.679917Z,lau-numerical-pde,0.1.0,0,0,https://github.com/SuperInstance/lau-numerical-pde,"Numerical methods for partial differential equations — finite differences, heat/wave/Poisson/advection-diffusion solvers, boundary conditions, and error analysis"
+2026-12-29T21:11:00.70813Z,hybrid-core,0.1.0-alpha.1,0,0,https://github.com/DmitryGolitsyn/hybrid,Deterministic state transitions and finite budgets for Hybrid Framework
+2026-12-29T21:11:04.05736Z,reforge-aa-prompt-compat,0.1.0,0,0,,"Inspect Debian AppArmor prompt compatibility modes, option acceptance, feature defaults and diagnostic destinations."
+2026-12-29T21:11:08.348496Z,flesh-carver,0.0.0,0,0,https://github.com/cstrainge/flesh-carver,Parametric flesh CAD: an expressive creature design suite
+2026-12-29T21:11:29.132611Z,hybrid-runtime,0.1.0-alpha.1,0,0,https://github.com/DmitryGolitsyn/hybrid,"Async Rust components, event routing and bounded model calls on Tokio"
+2026-12-29T21:11:47.240563Z,hybrid,0.1.0-alpha.1,0,0,https://github.com/DmitryGolitsyn/hybrid,"Async Rust framework for typed workflows, events and bounded AI agents"
+2026-12-29T21:12:05.024649Z,hybrid-host,0.1.0-alpha.1,0,0,https://github.com/DmitryGolitsyn/hybrid,"Service lifecycle, health checks and supervised workers for Hybrid Framework"
+2026-12-29T21:12:24.939913Z,hybrid-postgres,0.1.0-alpha.1,0,0,https://github.com/DmitryGolitsyn/hybrid,"PostgreSQL journal, durable consent and delivery receipts for Hybrid Framework"
+2026-12-29T21:13:08.386326Z,naos-api,0.1.0,0,0,https://github.com/donaldgifford/naos,"What naos programs say to each other: a VM's definition, the VMM's control protocol, and the manager's API types"
+2026-12-29T21:13:10.120833Z,naos-linux,0.1.0,0,0,https://github.com/donaldgifford/naos,"Minimum viable KVM-based hypervisor, Linux x86_64 backend"
+2026-12-29T21:13:10.6871Z,naos-manager,0.1.0,0,0,https://github.com/donaldgifford/naos,"naosd, the manager that runs a host's naos VMs, and naos, its command-line client"
+2026-12-29T21:14:01.066759Z,rmlx-plugin-template,0.3.2,0,0,https://github.com/SilentDemonSD/RMLX,"Test RMLX plugins without a bot: a mock host with recorded HTTP, AI and tool answers"
+2026-12-29T21:14:12.0037Z,tyrade-forks-arborium-tree-sitter,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,Rust bindings to the Tree-sitter parsing library (vendored for arborium WASM support) (patched for tyrade)
+2026-12-29T21:15:12.04135Z,keldstone-orgs,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,"Organizations, memberships, roles, invitations, and lifecycle operations for Keldstone applications"
+2026-12-29T21:15:24.498783Z,rwg-gl,0.1.2,0,0,https://github.com/vsrs/rwg,OpenGL renderer for rwg
+2026-12-29T21:15:37.247154Z,pesti-embeddings,0.1.15,0,0,https://github.com/CromboJambo/pesti,PESTI embedding model inference - text-to-vector conversion
+2026-12-29T21:15:39.008792Z,rwg-linux-text,0.1.2,0,0,https://github.com/vsrs/rwg,"Fontconfig, HarfBuzz and FreeType text for rwg"
+2026-12-29T21:15:41.108902Z,rwg-linux,0.1.2,0,0,https://github.com/vsrs/rwg,Linux desktop host for rwg
+2026-12-29T21:15:42.404042Z,snaptrade,0.1.0,0,0,https://github.com/snaptrade-sdks,Community Rust SDK for the SnapTrade API
+2026-12-29T21:15:49.46704Z,addsup,1.0.0,0,0,https://github.com/fernandodilland/addsup,"Rounds a table so that its rows, its columns and its total still add up"
+2026-12-29T21:15:51.789828Z,swinging-door,1.0.0,0,0,https://github.com/fernandodilland/swinging-door,"Keeps only the readings of a sensor that matter, with a maximum error that is never exceeded"
+2026-12-29T21:16:13.857669Z,phurax-mongodb,0.1.0,0,0,https://github.com/phr4nky/phurax,"MongoDB persistence for Phurax: client, entities and repositories"
+2026-12-29T21:17:06.19684Z,ripplet-update,2.4.0,0,0,https://github.com/irah02/ripplet,"Signed in-app updates for Ripplet apps: check, What's New, download, install, restart"
+2026-12-29T21:19:50.785227Z,division,0.0.1,0,0,,A Linux client for the Rex terminal. This version only announces the app.
+2026-12-29T21:19:57.156723Z,chronicle-engine,0.1.0,0,0,https://github.com/SuperInstance/chronicle-engine,"Universal distillation engine — assistants, people, characters, musicians, all the same math"
+2026-12-29T21:21:25.24549Z,hybrid-recording,0.1.0-alpha.1,0,0,https://github.com/DmitryGolitsyn/hybrid,File recording and replay adapter for the Hybrid choices protocol
+2026-12-29T21:21:50.994628Z,reforge-aa-include-stack,0.1.0,0,0,,Track byte filenames and restore signed line numbers across nested Debian AppArmor policy includes.
+2026-12-29T21:22:04.971943Z,efm32-s1-hal,0.1.0,0,0,https://github.com/BogdanOlar/efm32-s1-hal,Hardware abstraction layer (HAL) for the Silicon Labs EFM32 Gecko Series 1 microcontrollers
