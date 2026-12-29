@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T04:23:30.639515Z,n3e,0.5.0,0,0,https://github.com/scopemachine/n3,"n³, a flexible and efficient engine for local adaptive systems, from Rust: its C runtime's public face, safe and without allocation"
+2026-12-29T04:25:55.558331Z,pled-harness-doc-types,1.3.0,0,0,https://github.com/tridtsatx/pled,"Wire types, limits, and lightweight sniffers shared between pled-harness-docworker, pled-doc-worker, pled-harness-pdf, and pled-harness-office"
+2026-12-29T04:27:58.790127Z,lau-cryptography,0.1.0,0,0,https://github.com/SuperInstance/lau-cryptography,Cryptographic primitives and protocols — the math behind secure communication
+2026-12-29T04:28:44.722191Z,reforge-aa-service-dispatch,0.1.0,0,0,,"Explain Debian AppArmor service dispatch, container skips and helper exit statuses from recorded observations."
+2026-12-29T04:28:53.19722Z,pled-harness-office,1.3.0,0,0,https://github.com/tridtsatx/pled,"Office document reader (DOCX/PPTX/XLSX/XLS/ODS/CSV to markdown), XML DSL parser, and DOCX/PPTX/XLSX writer"
+2026-12-29T04:29:00.337189Z,pled-harness-docworker,1.3.0,0,0,https://github.com/tridtsatx/pled,Parent-side supervisor for the sandboxed pled-doc-worker child process
+2026-12-29T04:29:05.736234Z,pled-harness-remote-proto,1.3.0,0,0,https://github.com/tridtsatx/pled,"Sans-IO Noise remote-control protocol core: keys, pairing codes, Noise handshakes, transport framing, and URL validation"
+2026-12-29T04:29:14.993395Z,pled-harness-remote-wasm,1.3.0,0,0,https://github.com/tridtsatx/pled,Raw C-ABI WebAssembly bridge over pled-harness-remote-proto for the web remote-control client
+2026-12-29T04:34:44.285164Z,pled-harness-pdf,1.3.0,0,0,https://github.com/tridtsatx/pled,"Pure-Rust PDF reading: markdown extraction, embedded image extraction, and page rasterization (run in the sandboxed document worker)"
+2026-12-29T04:35:35.452163Z,vq-content,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"File preparation and verification for VORQALUX: SHA-256, Merkle tree, chunk catalogue, safe file names. Internal component of vorqalux-tx and vorqalux-rx."
+2026-12-29T04:35:38.164784Z,vq-p0,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"P0 profile of VORQALUX, format and emission without I/O: geometry, ArUco markers, Haar layer, modulator, sRGB. Internal component of vorqalux-tx and vorqalux-rx."
+2026-12-29T04:35:41.431491Z,vq-wire,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"Wire formats of VORQALUX, file transfer by light from a screen to a camera: CRC32C, Reed-Solomon over GF(256), packets and manifest. Internal component of vorqalux-tx and vorqalux-rx."
+2026-12-29T04:35:45.003357Z,vq-softfec,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"Soft-decision LDPC blocks for the VORQALUX fast profile: codes, reproducible integer decoder, scrambling, CRC32C per block. Internal component of vorqalux-tx and vorqalux-rx."
+2026-12-29T04:35:48.669854Z,vq-ff1,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"FF1 format of VORQALUX and rendering of one state, without I/O: geometry, banner, type program, blocks. Internal component of vorqalux-tx and vorqalux-rx."
+2026-12-29T04:35:59.401047Z,clathrate-core,0.1.0,0,0,https://github.com/mutedloop/clathrate,Experimental no_std XDRBG core with source health tests and SHA3-512 conditioning
+2026-12-29T04:36:06.066257Z,clathrate-sys,0.1.0,0,0,https://github.com/mutedloop/clathrate,Experimental system-backed random byte generators with source monitoring and platform-dependent memory protection
+2026-12-29T04:36:12.305331Z,clathrate-rng,0.1.0,0,0,https://github.com/mutedloop/clathrate,Experimental fallible random bytes and uniform integer sampling for Rust
+2026-12-29T04:39:02.327887Z,lau-symplectic-geometry,0.1.0,0,0,https://github.com/SuperInstance/lau-symplectic-geometry,"Symplectic geometry bridge between contact geometry, optimal control, and Hamiltonian mechanics for robotics trajectory planning"
+2026-12-29T04:40:02.185132Z,reforge-aa-profile-load,0.1.0,0,0,,Predict Debian AppArmor profile-load parser attempts and wrapper exit status from a saved host snapshot.
+2026-12-29T04:40:09.904411Z,thin-rust-base64,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Reserved package for the thin-rust base64 encoder and decoder
+2026-12-29T04:40:31.404398Z,intact-arm,0.1.0,0,0,https://github.com/famio/intact-gba,"The ARM7TDMI and ARM946E-S, the CPUs of the Game Boy Advance and the Nintendo DS"
+2026-12-29T04:40:59.194337Z,intact-gba,0.1.0,0,0,https://github.com/famio/intact-gba,A Game Boy Advance emulator core
+2026-12-29T04:44:44.937725Z,pled-daemon,1.3.0,0,0,https://github.com/tridtsatx/pled,"Headless Pled Harness daemon and backend CLI workers (serve, acp, plugins, import, calibrate, measurements, shell-worker)"
+2026-12-29T04:46:03.07843Z,vq-fountain,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"RaptorQ (RFC 6330) adapter for VORQALUX, over the raptorq crate, with fixed parameters. Internal component of vorqalux-tx and vorqalux-rx."
+2026-12-29T04:50:05.535572Z,witness-topology-rs,0.1.0,0,0,https://github.com/SuperInstance/witness-topology-rs,Witness complex for topology approximation from point clouds
+2026-12-29T04:51:03.029198Z,reforge-aa-environment,0.1.0,0,0,,Replay Debian AppArmor container policy and securityfs startup checks from recorded observations.
+2026-12-29T04:51:55.332648Z,agogica,0.1.0,0,0,https://github.com/MiSawa/agogica,"Per-device acceleration curve, key bindings and scroll modes for Linux mice and trackballs"
+2026-12-29T04:54:44.331739Z,pled-doc-worker,1.3.0,0,0,https://github.com/tridtsatx/pled,Sandboxed standalone worker binary for untrusted PDF and Office parsing/building
+2026-12-29T04:56:20.042364Z,vq-sched,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"Emission session and scheduling of VORQALUX: carousels, FF1 state producer, presentation clock. Internal component of vorqalux-tx."
+2026-12-29T04:58:15.877671Z,circt,0.0.1-alpha.1,0,0,https://github.com/circtio/circt-rs,Verify hardware MLIR and generate CIRCT bytecode with a local circt-opt
+2026-12-29T05:00:17.648861Z,mineral-runtime,0.6.3,0,0,https://github.com/10knamesmore/Mineral,Mineral 宿主运行时与后台任务调度
+2026-12-29T05:01:08.83489Z,emergent-coupling,0.1.0,0,0,https://github.com/SuperInstance/emergent-coupling,Spectral gap coupling: emergence when two systems produce structure larger than either alone
+2026-12-29T05:02:21.788881Z,reforge-aa-profile-dir,0.1.0,0,0,,"Replay Debian AppArmor directory load and reload calls, diagnostics and accumulated failures from snapshots."
+2026-12-29T05:04:42.868396Z,pled-harness-remote-ffi,1.3.0,0,0,https://github.com/tridtsatx/pled,UniFFI bindings over pled-harness-remote-client for native Android (Kotlin) and iOS (Swift) clients
+2026-12-29T05:06:37.559919Z,vorqalux-tx,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"Send a file by light, from a screen to a camera: prepares the file and produces the images to show. Experimental 0.x API."
+2026-12-29T05:06:40.09839Z,bike,0.0.1,0,0,https://github.com/serai-dex/serai/tree/develop/crypto/bike,Bit Flipping Key Encapsulation
+2026-12-29T05:12:12.31451Z,lau-ecosystem-unified,0.1.0,0,0,https://github.com/SuperInstance/lau-ecosystem-unified,THE SYNERGY CRATE — bridges all 320+ lau-* crates in the SuperInstance ecosystem
+2026-12-29T05:12:33.162737Z,limits-exact,0.1.0,0,0,https://github.com/Ru0k3/limits-exact,"Fixed, moving and sliding-window-counter rate limit strategies with limits-compatible semantics"
+2026-12-29T05:13:33.011246Z,reforge-aa-unload-report,0.1.0,0,0,,"Audit a recorded Debian AppArmor stop operation using profile listings and observed results, without touching the host."
+2026-12-29T05:16:51.735369Z,vq-frame,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"Camera image contracts of VORQALUX: image metadata and lease, synthetic source, PNG replay. Internal component of vorqalux-rx."
+2026-12-29T05:17:05.968341Z,zilliax,0.9.0,0,0,https://github.com/NozdormuCDN/zilliax,Automatic HTTPS and certificate lifecycle management for public and private trust domains

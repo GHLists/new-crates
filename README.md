@@ -8,71 +8,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 04:22 UTC
+## Latest list — 2026-12-29 05:18 UTC
 
-New crates published between 2026-12-29 03:18 UTC and 2026-12-29 04:22 UTC.
+New crates published between 2026-12-29 04:22 UTC and 2026-12-29 05:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-29T04-22-48-53759Z.csv)
+[Full CSV](data/new-crates-2026-12-29T05-18-57-543269Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-29 03:18:38 | [pdfc-office](https://crates.io/crates/pdfc-office) | 0.1.0 | 0 | OOXML document conversion to PDF |
-| 2026-12-29 03:18:38 | [talyon-otel](https://crates.io/crates/talyon-otel) | 0.1.1 | 0 | talyon workspace: lightweight W3C OpenTelemetry OTLP/HTTP JSON tracing with sec… |
-| 2026-12-29 03:18:49 | [talyon-chart-gpu](https://crates.io/crates/talyon-chart-gpu) | 0.1.1 | 0 | talyon workspace: low-latency instanced GPU chart renderer and DOM ladder engine |
-| 2026-12-29 03:19:00 | [talyon-ai-harness](https://crates.io/crates/talyon-ai-harness) | 0.1.1 | 0 | talyon workspace: multi-provider AI and MCP assistant harness for trading workf… |
-| 2026-12-29 03:19:46 | [talyon-computer](https://crates.io/crates/talyon-computer) | 0.1.1 | 0 | talyon workspace: companion device bridge for local AI tools |
-| 2026-12-29 03:21:04 | [laravel-smtp](https://crates.io/crates/laravel-smtp) | 0.3.0 | 0 | SMTP mail transport for laravel-rust (0.6 & 0.7) built on lettre: TLS/STARTTLS,… |
-| 2026-12-29 03:22:14 | [open-ax6680-bench](https://crates.io/crates/open-ax6680-bench) | 0.1.1 | 0 | Latency benchmark for .axmodel files on AX8860P devices |
-| 2026-12-29 03:22:14 | [open-ax6680-tinyc](https://crates.io/crates/open-ax6680-tinyc) | 0.1.1 | 0 | Assembler, disassembler and matmul generator for AX8860P (Neutron v7) .axmodel… |
-| 2026-12-29 03:22:15 | [open-ax6680-prof](https://crates.io/crates/open-ax6680-prof) | 0.1.1 | 0 | NPU use reports, timelines and .axmodel instruction counts for AX8860P |
-| 2026-12-29 03:22:15 | [open-ax6680-sim](https://crates.io/crates/open-ax6680-sim) | 0.1.1 | 0 | Functional and latency simulator for verified AX8860P (Neutron v7) SDMA hfm_dec… |
-| 2026-12-29 03:22:47 | [numenomics-stan-import](https://crates.io/crates/numenomics-stan-import) | 0.8.0 | 0 | Quarantined Stan / brms migration importer translating supported .stan models d… |
-| 2026-12-29 03:24:18 | [choros](https://crates.io/crates/choros) | 0.1.0 | 0 | Offline country, currency and subdivision catalogs from a pinned Choros data ex… |
-| 2026-12-29 03:26:19 | [overtrue-pinyin](https://crates.io/crates/overtrue-pinyin) | 0.1.0 | 0 | Framework-agnostic Chinese-to-pinyin conversion (overtrue/pinyin 6.x API, Rust… |
-| 2026-12-29 03:27:11 | [overtrue-laravel-pinyin](https://crates.io/crates/overtrue-laravel-pinyin) | 0.1.0 | 0 | Laravel Rust integration for Overtrue Pinyin: service provider, config, and DI… |
-| 2026-12-29 03:28:57 | [pdfc](https://crates.io/crates/pdfc) | 0.1.0 | 0 | PDF toolkit in Rust with no third-party dependencies: turn on only the groups y… |
-| 2026-12-29 03:29:23 | [lau-topological-data-analysis](https://crates.io/crates/lau-topological-data-analysis) | 0.1.0 | 0 | Topological data analysis (TDA) — extracting shape from data via persistent hom… |
-| 2026-12-29 03:31:02 | [id_vswitch](https://crates.io/crates/id_vswitch) | 0.1.0 | 0 | Local NixOS rebuild from the Layer A pieces: build (through vmon), closure diff… |
-| 2026-12-29 03:31:44 | [reforge-aa-test-log](https://crates.io/crates/reforge-aa-test-log) | 0.1.0 | 0 | Replay Debian AppArmor’s DejaGNU log check from captured bytes, preserving fail… |
-| 2026-12-29 03:32:55 | [numenomics-cli](https://crates.io/crates/numenomics-cli) | 0.8.0 | 0 | Unified CLI for the Numenomics PPL (`numenomics check \| fmt \| explain \| sample… |
-| 2026-12-29 03:35:06 | [prompting-time-plugin](https://crates.io/crates/prompting-time-plugin) | 0.1.0 | 0 | The plugin side of Prompting Time's plugin contract, for plugins written in Rust |
-| 2026-12-29 03:40:26 | [quantum-thermo](https://crates.io/crates/quantum-thermo) | 0.1.0 | 0 | Quantum thermodynamics: quantum limits on computation, heat, and information |
-| 2026-12-29 03:41:49 | [pixivink](https://crates.io/crates/pixivink) | 0.1.0 | 0 | Unofficial async Rust client for the Pixiv App API with typed queries, paginati… |
-| 2026-12-29 03:42:59 | [persist-queue](https://crates.io/crates/persist-queue) | 0.1.0 | 0 | A thread-safe, disk-based persistent queue for Rust — a faithful port of the Py… |
-| 2026-12-29 03:43:01 | [numenomics-engine](https://crates.io/crates/numenomics-engine) | 0.8.0 | 0 | Top-level Rust orchestration facade for Numenomics PPL, Cascade v0.8, BridgeSta… |
-| 2026-12-29 03:43:26 | [reforge-aa-generator-flags](https://crates.io/crates/reforge-aa-generator-flags) | 0.1.0 | 0 | Resolve Debian AppArmor parser flags for Bison, Flex and linking from a major v… |
-| 2026-12-29 03:48:50 | [id_vci](https://crates.io/crates/id_vci) | 0.1.0 | 0 | Fleet CI on the cache host: build every host's toplevel for main and every open… |
-| 2026-12-29 03:51:31 | [topological-flow](https://crates.io/crates/topological-flow) | 0.1.0 | 0 | Persistent homology for flow networks: Vietoris-Rips filtration, Betti numbers,… |
-| 2026-12-29 03:53:18 | [omprs-ecs-macros](https://crates.io/crates/omprs-ecs-macros) | 1.0.0 | 0 | Codegen for omprs-ecs |
-| 2026-12-29 03:53:30 | [omprs-ecs-core](https://crates.io/crates/omprs-ecs-core) | 3.0.0 | 0 | Core FFI bindings and Bevy runtime for omprs-ecs |
-| 2026-12-29 03:53:41 | [omprs-ecs](https://crates.io/crates/omprs-ecs) | 3.0.1 | 0 | Rust SDK for developing open.mp gamemodes |
-| 2026-12-29 03:54:02 | [markbrew-core](https://crates.io/crates/markbrew-core) | 0.5.0 | 0 | Core offline document-to-Markdown parsers, IR, LLM transform passes, and token… |
-| 2026-12-29 03:54:18 | [reforge-aa-parser-build](https://crates.io/crates/reforge-aa-parser-build) | 0.1.0 | 0 | Replay compiler and unit test settings for Debian AppArmor parser builds, inclu… |
-| 2026-12-29 03:54:39 | [blood-bikram-sambat](https://crates.io/crates/blood-bikram-sambat) | 0.1.0-rc.1 | 0 | Nepali Bikram Sambat calendar engine written in Blood and distributed as portab… |
-| 2026-12-29 03:56:17 | [markbrew](https://crates.io/crates/markbrew) | 0.5.0 | 0 | Pure-Rust offline document-to-Markdown CLI and stdio MCP server |
-| 2026-12-29 04:00:22 | [jdx-err-derive](https://crates.io/crates/jdx-err-derive) | 0.1.0 | 0 | Derive macro for jdx-err Diagnostic |
-| 2026-12-29 04:00:24 | [jdx-err](https://crates.io/crates/jdx-err) | 0.1.0 | 0 | Unified error reporting, bounded source diagnostics, and CLI exit handling for… |
-| 2026-12-29 04:02:41 | [gatehouse-verified-kernels](https://crates.io/crates/gatehouse-verified-kernels) | 0.1.0 | 0 | Pure-Rust, Lean 4 formally verified decision kernels for GateHouse |
-| 2026-12-29 04:05:05 | [reforge-aa-errno-table](https://crates.io/crates/reforge-aa-errno-table) | 0.1.0 | 0 | Recover ordered error names and AppArmor parser errnos.h rows from a saved errn… |
-| 2026-12-29 04:05:53 | [grand-pattern-experiments](https://crates.io/crates/grand-pattern-experiments) | 0.1.0 | 0 | Low-level experiments testing Grand Pattern theory — diffusion, conservation, t… |
-| 2026-12-29 04:09:44 | [k-k](https://crates.io/crates/k-k) | 1.0.2 | 0 | Local-first communication primitives between trusted devices |
-| 2026-12-29 04:10:26 | [homebody](https://crates.io/crates/homebody) | 0.1.0 | 0 | CLI and stdio MCP bridge for Homebody self-hosted cloud servers |
-| 2026-12-29 04:11:18 | [lang-api-openai](https://crates.io/crates/lang-api-openai) | 0.1.0 | 0 | OpenAI adapter for lang-api (early release) |
-| 2026-12-29 04:11:21 | [lang-api](https://crates.io/crates/lang-api) | 0.1.0 | 0 | One API for many LLM providers (early release) |
-| 2026-12-29 04:11:24 | [lang-api-cli](https://crates.io/crates/lang-api-cli) | 0.1.0 | 0 | Command line interface for lang-api (early release) |
-| 2026-12-29 04:16:49 | [szk](https://crates.io/crates/szk) | 0.1.0 | 0 | A Simple CLI for Szkopuł |
-| 2026-12-29 04:16:54 | [grand-pattern-topology](https://crates.io/crates/grand-pattern-topology) | 0.1.0 | 0 | Topology sweep — finding the sweet spot between star speed and mesh robustness |
-| 2026-12-29 04:17:08 | [reforge-aa-install-targets](https://crates.io/crates/reforge-aa-install-targets) | 0.1.0 | 0 | Preview Debian AppArmor parser installation prerequisites and staging paths fro… |
-| 2026-12-29 04:21:00 | [night-heron-quark](https://crates.io/crates/night-heron-quark) | 0.1.0 | 0 | Wire format, symbol tables, and notation for Night Heron text normalization. |
-| 2026-12-29 04:21:01 | [night-heron-structure](https://crates.io/crates/night-heron-structure) | 0.1.0 | 0 | Typed linguistic AST, ambiguity envelope, and Datalog constraint checker for Ni… |
-| 2026-12-29 04:21:04 | [night-heron-normalizer](https://crates.io/crates/night-heron-normalizer) | 0.1.0 | 0 | Core neurosymbolic text-normalization runtime (OpenFST WFST grammars and option… |
-| 2026-12-29 04:21:06 | [night-heron](https://crates.io/crates/night-heron) | 0.1.0 | 0 | Neurosymbolic text normalization combining OpenFST grammars, structural constra… |
-| 2026-12-29 04:21:07 | [night-heron-cli](https://crates.io/crates/night-heron-cli) | 0.1.0 | 0 | Command-line neurosymbolic text normalizer for Night Heron grammars and optiona… |
-| 2026-12-29 04:21:14 | [fidius-catalog](https://crates.io/crates/fidius-catalog) | 0.7.0 | 0 | The plugin catalog of Fidius: storage for published plugins |
-| 2026-12-29 04:21:38 | [meow-module](https://crates.io/crates/meow-module) | 0.34.0 | 0 | Surge module parsing and rule translation for the meow-rs proxy kernel. |
-| 2026-12-29 04:21:49 | [goichi-otel](https://crates.io/crates/goichi-otel) | 0.0.1 | 0 | OpenTelemetry tracing for goichi: a server span for every request, and the trac… |
-| 2026-12-29 04:21:52 | [meow-quickjs](https://crates.io/crates/meow-quickjs) | 0.34.0 | 0 | Isolated, deadline-bound QuickJS-NG scripts for meow-rs. |
-| 2026-12-29 04:22:13 | [meow-http](https://crates.io/crates/meow-http) | 0.34.0 | 0 | Opt-in HTTPS processing for the meow-rs proxy kernel. |
+| 2026-12-29 04:23:30 | [n3e](https://crates.io/crates/n3e) | 0.5.0 | 0 | n³, a flexible and efficient engine for local adaptive systems, from Rust: its… |
+| 2026-12-29 04:25:55 | [pled-harness-doc-types](https://crates.io/crates/pled-harness-doc-types) | 1.3.0 | 0 | Wire types, limits, and lightweight sniffers shared between pled-harness-docwor… |
+| 2026-12-29 04:27:58 | [lau-cryptography](https://crates.io/crates/lau-cryptography) | 0.1.0 | 0 | Cryptographic primitives and protocols — the math behind secure communication |
+| 2026-12-29 04:28:44 | [reforge-aa-service-dispatch](https://crates.io/crates/reforge-aa-service-dispatch) | 0.1.0 | 0 | Explain Debian AppArmor service dispatch, container skips and helper exit statu… |
+| 2026-12-29 04:28:53 | [pled-harness-office](https://crates.io/crates/pled-harness-office) | 1.3.0 | 0 | Office document reader (DOCX/PPTX/XLSX/XLS/ODS/CSV to markdown), XML DSL parser… |
+| 2026-12-29 04:29:00 | [pled-harness-docworker](https://crates.io/crates/pled-harness-docworker) | 1.3.0 | 0 | Parent-side supervisor for the sandboxed pled-doc-worker child process |
+| 2026-12-29 04:29:05 | [pled-harness-remote-proto](https://crates.io/crates/pled-harness-remote-proto) | 1.3.0 | 0 | Sans-IO Noise remote-control protocol core: keys, pairing codes, Noise handshak… |
+| 2026-12-29 04:29:14 | [pled-harness-remote-wasm](https://crates.io/crates/pled-harness-remote-wasm) | 1.3.0 | 0 | Raw C-ABI WebAssembly bridge over pled-harness-remote-proto for the web remote-… |
+| 2026-12-29 04:34:44 | [pled-harness-pdf](https://crates.io/crates/pled-harness-pdf) | 1.3.0 | 0 | Pure-Rust PDF reading: markdown extraction, embedded image extraction, and page… |
+| 2026-12-29 04:35:35 | [vq-content](https://crates.io/crates/vq-content) | 0.4.0 | 0 | File preparation and verification for VORQALUX: SHA-256, Merkle tree, chunk cat… |
+| 2026-12-29 04:35:38 | [vq-p0](https://crates.io/crates/vq-p0) | 0.4.0 | 0 | P0 profile of VORQALUX, format and emission without I/O: geometry, ArUco marker… |
+| 2026-12-29 04:35:41 | [vq-wire](https://crates.io/crates/vq-wire) | 0.4.0 | 0 | Wire formats of VORQALUX, file transfer by light from a screen to a camera: CRC… |
+| 2026-12-29 04:35:45 | [vq-softfec](https://crates.io/crates/vq-softfec) | 0.4.0 | 0 | Soft-decision LDPC blocks for the VORQALUX fast profile: codes, reproducible in… |
+| 2026-12-29 04:35:48 | [vq-ff1](https://crates.io/crates/vq-ff1) | 0.4.0 | 0 | FF1 format of VORQALUX and rendering of one state, without I/O: geometry, banne… |
+| 2026-12-29 04:35:59 | [clathrate-core](https://crates.io/crates/clathrate-core) | 0.1.0 | 0 | Experimental no_std XDRBG core with source health tests and SHA3-512 conditioni… |
+| 2026-12-29 04:36:06 | [clathrate-sys](https://crates.io/crates/clathrate-sys) | 0.1.0 | 0 | Experimental system-backed random byte generators with source monitoring and pl… |
+| 2026-12-29 04:36:12 | [clathrate-rng](https://crates.io/crates/clathrate-rng) | 0.1.0 | 0 | Experimental fallible random bytes and uniform integer sampling for Rust |
+| 2026-12-29 04:39:02 | [lau-symplectic-geometry](https://crates.io/crates/lau-symplectic-geometry) | 0.1.0 | 0 | Symplectic geometry bridge between contact geometry, optimal control, and Hamil… |
+| 2026-12-29 04:40:02 | [reforge-aa-profile-load](https://crates.io/crates/reforge-aa-profile-load) | 0.1.0 | 0 | Predict Debian AppArmor profile-load parser attempts and wrapper exit status fr… |
+| 2026-12-29 04:40:09 | [thin-rust-base64](https://crates.io/crates/thin-rust-base64) | 0.0.0 | 0 | Reserved package for the thin-rust base64 encoder and decoder |
+| 2026-12-29 04:40:31 | [intact-arm](https://crates.io/crates/intact-arm) | 0.1.0 | 0 | The ARM7TDMI and ARM946E-S, the CPUs of the Game Boy Advance and the Nintendo DS |
+| 2026-12-29 04:40:59 | [intact-gba](https://crates.io/crates/intact-gba) | 0.1.0 | 0 | A Game Boy Advance emulator core |
+| 2026-12-29 04:44:44 | [pled-daemon](https://crates.io/crates/pled-daemon) | 1.3.0 | 0 | Headless Pled Harness daemon and backend CLI workers (serve, acp, plugins, impo… |
+| 2026-12-29 04:46:03 | [vq-fountain](https://crates.io/crates/vq-fountain) | 0.4.0 | 0 | RaptorQ (RFC 6330) adapter for VORQALUX, over the raptorq crate, with fixed par… |
+| 2026-12-29 04:50:05 | [witness-topology-rs](https://crates.io/crates/witness-topology-rs) | 0.1.0 | 0 | Witness complex for topology approximation from point clouds |
+| 2026-12-29 04:51:03 | [reforge-aa-environment](https://crates.io/crates/reforge-aa-environment) | 0.1.0 | 0 | Replay Debian AppArmor container policy and securityfs startup checks from reco… |
+| 2026-12-29 04:51:55 | [agogica](https://crates.io/crates/agogica) | 0.1.0 | 0 | Per-device acceleration curve, key bindings and scroll modes for Linux mice and… |
+| 2026-12-29 04:54:44 | [pled-doc-worker](https://crates.io/crates/pled-doc-worker) | 1.3.0 | 0 | Sandboxed standalone worker binary for untrusted PDF and Office parsing/building |
+| 2026-12-29 04:56:20 | [vq-sched](https://crates.io/crates/vq-sched) | 0.4.0 | 0 | Emission session and scheduling of VORQALUX: carousels, FF1 state producer, pre… |
+| 2026-12-29 04:58:15 | [circt](https://crates.io/crates/circt) | 0.0.1-alpha.1 | 0 | Verify hardware MLIR and generate CIRCT bytecode with a local circt-opt |
+| 2026-12-29 05:00:17 | [mineral-runtime](https://crates.io/crates/mineral-runtime) | 0.6.3 | 0 | Mineral 宿主运行时与后台任务调度 |
+| 2026-12-29 05:01:08 | [emergent-coupling](https://crates.io/crates/emergent-coupling) | 0.1.0 | 0 | Spectral gap coupling: emergence when two systems produce structure larger than… |
+| 2026-12-29 05:02:21 | [reforge-aa-profile-dir](https://crates.io/crates/reforge-aa-profile-dir) | 0.1.0 | 0 | Replay Debian AppArmor directory load and reload calls, diagnostics and accumul… |
+| 2026-12-29 05:04:42 | [pled-harness-remote-ffi](https://crates.io/crates/pled-harness-remote-ffi) | 1.3.0 | 0 | UniFFI bindings over pled-harness-remote-client for native Android (Kotlin) and… |
+| 2026-12-29 05:06:37 | [vorqalux-tx](https://crates.io/crates/vorqalux-tx) | 0.4.0 | 0 | Send a file by light, from a screen to a camera: prepares the file and produces… |
+| 2026-12-29 05:06:40 | [bike](https://crates.io/crates/bike) | 0.0.1 | 0 | Bit Flipping Key Encapsulation |
+| 2026-12-29 05:12:12 | [lau-ecosystem-unified](https://crates.io/crates/lau-ecosystem-unified) | 0.1.0 | 0 | THE SYNERGY CRATE — bridges all 320+ lau-* crates in the SuperInstance ecosystem |
+| 2026-12-29 05:12:33 | [limits-exact](https://crates.io/crates/limits-exact) | 0.1.0 | 0 | Fixed, moving and sliding-window-counter rate limit strategies with limits-comp… |
+| 2026-12-29 05:13:33 | [reforge-aa-unload-report](https://crates.io/crates/reforge-aa-unload-report) | 0.1.0 | 0 | Audit a recorded Debian AppArmor stop operation using profile listings and obse… |
+| 2026-12-29 05:16:51 | [vq-frame](https://crates.io/crates/vq-frame) | 0.4.0 | 0 | Camera image contracts of VORQALUX: image metadata and lease, synthetic source,… |
+| 2026-12-29 05:17:05 | [zilliax](https://crates.io/crates/zilliax) | 0.9.0 | 0 | Automatic HTTPS and certificate lifecycle management for public and private tru… |
 
 ## Data source
 
