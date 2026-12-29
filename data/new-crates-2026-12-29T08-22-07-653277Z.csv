@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T07:23:55.951263Z,tsafe-provider-runtime,4.3.0,0,0,,Exact-version external secret provider adapters for tsafe
+2026-12-29T07:24:42.607425Z,f-office-macros,0.16.0,0,0,https://github.com/f-hq/f-office,"The macros of an Office file: what they are, without running them, and a sandbox that runs one against a host's object model."
+2026-12-29T07:25:14.021169Z,ternary-auto-vectorizer,0.1.0,0,0,https://github.com/SuperInstance/ternary-auto-vectorizer,Automatically lifts scalar Z₃ ternary operations to warp-level parallel versions. Proves vectorized output is equivalent to scalar input — a real compiler optimization pass for ternary GPU code.
+2026-12-29T07:25:27.53751Z,runleash,0.1.0,0,0,https://github.com/AryanRG/runleash,Limit heavy commands from parallel coding agents and safely reap leftover build artifacts
+2026-12-29T07:25:58.69571Z,naui-ios,0.22.0,0,0,https://github.com/mokuichi147/naui,"iOS backend for naui, using real UIKit controls"
+2026-12-29T07:28:32.126141Z,naui-extras,0.22.0,0,0,https://github.com/mokuichi147/naui,"Widgets no platform has, for naui: tags and badges built from each platform's own text element on macOS, iOS, Linux, Windows and the Web"
+2026-12-29T07:28:38.287018Z,insulr-core,0.1.0,0,0,https://github.com/insulr/insulr,"What Insulr's programs share: its files, its daemon's protocol, workspaces and connections"
+2026-12-29T07:28:41.95997Z,insulr,0.1.0,0,0,https://github.com/insulr/insulr,"The command line of Insulr, a desktop app for Linux with terminals, browsers and apps side by side"
+2026-12-29T07:28:43.8563Z,insulr-keeper,0.1.0,0,0,https://github.com/insulr/insulr,"The Wayland compositor behind application panes, without a window: inside the app, or kept by a process of its own"
+2026-12-29T07:28:45.812389Z,insulrd,0.1.0,0,0,https://github.com/insulr/insulr,"Insulr's daemon, which keeps terminals running when the app closes"
+2026-12-29T07:28:49.460083Z,insulr-compositor,0.1.0,0,0,https://github.com/insulr/insulr,"A GTK 4 widget that is a Wayland compositor, for running other applications inside it"
+2026-12-29T07:28:56.687601Z,tusi,0.0.1,0,0,https://github.com/sobhanmohammadi-dev/tusi,"A stupidly powerful, insanely fast, hardcore mathematical infrastructure library."
+2026-12-29T07:30:06.672492Z,reforge-aa-unix-compat,0.1.0,0,0,,"Inspect dropped denies and legacy mask changes during Debian AppArmor Unix socket rule downgrade, offline."
+2026-12-29T07:31:24.246083Z,dpc-monty-types,1.8.0-beta.2,0,0,https://github.com/dpc/monty/tree/tau,Tau fork of the Monty boundary types.
+2026-12-29T07:31:26.397097Z,dpc-monty,1.8.0-beta.2,0,0,https://github.com/dpc/monty/tree/tau,Tau fork of the Monty Python interpreter.
+2026-12-29T07:31:27.605662Z,dpc-monty-alloc,1.8.0-beta.2,0,0,https://github.com/dpc/monty/tree/tau,Global allocator for the Tau fork of Monty.
+2026-12-29T07:34:03.045586Z,elixcee-vba,0.1.0,0,0,https://github.com/kent-tokyo/elixcee,VBA language front end and runtime of elixcee
+2026-12-29T07:36:16.012276Z,floer_homology,0.1.0,0,0,https://github.com/SuperInstance/floer-homology,Floer Homology — Rust implementation with the SuperInstance polyformalism canary wired in.
+2026-12-29T07:40:24.198361Z,molrs-core,0.1.0,0,0,https://github.com/nobyt/molrs,"Zero-dependency pure-Rust cheminformatics library: SMILES/CXSMILES/SMARTS, 2D depiction, 3D conformers, Standard InChI, fingerprints, and topological indices"
+2026-12-29T07:40:55.803091Z,reforge-aa-unix-perms,0.1.0,0,0,,"Resolve decoded Debian AppArmor Unix socket permission tokens with peer checks, defaults and uppercase warnings."
+2026-12-29T07:41:02.526749Z,insulr-gtk,0.1.0,0,0,https://github.com/insulr/insulr,"Insulr's app, with terminals, browsers and apps side by side, in GTK 4 and libadwaita"
+2026-12-29T07:43:49.535011Z,plancherel,1.0.0,0,0,https://github.com/alejandro-soto-franco/plancherel,GPU FFT for Rust on Vulkan through VkFFT and on CUDA through cuFFT.
+2026-12-29T07:47:18.73284Z,si-tropical-transport,0.1.0,0,0,https://github.com/SuperInstance/si-tropical-transport,Tropical geometry meets optimal transport — min-plus algebra over Wasserstein distances for fleet rebalancing
+2026-12-29T07:49:09.300739Z,xwasser,0.0.1,0,0,https://github.com/hupe1980/xwasser,"XWasser for Rust: German drinking-water test reports for the health office, read, written and checked"
+2026-12-29T07:49:34.353077Z,halfpane,0.1.0,0,0,https://github.com/vincentkoc/halfpane,"Interface kit for e-paper, OLED and small color screens. Widgets fit themselves to the space they have."
+2026-12-29T07:49:38.344705Z,wscage-protocol,0.1.0,0,0,https://github.com/menhera-org/wscage,"wscage.v2 wire protocol: handshake, sealed records and stream multiplexing"
+2026-12-29T07:51:29.415638Z,robot-rust-choreolib,0.1.1,0,0,https://github.com/carsonetb/robot-rust,"The Choreo path follower, ported for use in robot-rust."
+2026-12-29T07:51:52.94968Z,reforge-aa-unix-trace,0.1.0,0,0,,"Trace Debian AppArmor extended Unix socket rule emission from preconverted patterns, including mapped masks and sink failures."
+2026-12-29T07:53:28.979314Z,nsh-autostart,0.1.0,0,0,https://github.com/honsunrise/nsh-autostart,Cross-platform launch-at-login (autostart) manager for Native Shell
+2026-12-29T07:53:48.698897Z,nsh-usb,0.1.0,0,0,https://github.com/honsunrise/nsh-usb,"Cross-platform pure-Rust USB enumeration, descriptor parsing, hotplug, and transfers for Native Shell"
+2026-12-29T07:53:51.651237Z,wscage-client,0.1.0,0,0,https://github.com/menhera-org/wscage,"Client side of wscage: terminals, TCP relays, identities and gateway pins"
+2026-12-29T07:53:55.026972Z,wscaged-linux,0.1.0,0,0,https://github.com/menhera-org/wscage,"Linux system interfaces of the wscage server: processes, privileges, namespaces and netlink"
+2026-12-29T07:53:56.519707Z,cortexkit-cli-output,0.1.0,0,0,https://github.com/cortexkit/commons,"Printing for command-line programs whose reader may stop early: reports end quietly, results that must arrive don't."
+2026-12-29T07:54:02.635943Z,wscaged-runtime,0.1.0,0,0,https://github.com/menhera-org/wscage,"Privileged supervisor of the wscage server: configuration, policy, cages and lifecycle"
+2026-12-29T07:54:12.491402Z,wscaged,0.1.0,0,0,https://github.com/menhera-org/wscage,"Server side of wscage: HTTP frontend, authenticator, connection workers and administration"
+2026-12-29T07:55:23.602105Z,nsh-screen-capture,0.1.0,0,0,https://github.com/honsunrise/nsh-screen-capture,"Cross-platform screen, window, and region capture module and CapturePreview component for Native Shell"
+2026-12-29T07:55:33.818451Z,nsh-file-watcher,0.1.0,0,0,https://github.com/honsunrise/nsh-file-watcher,"Cross-platform filesystem watcher with debouncing, .gitignore filtering, and NSH capability enforcement"
+2026-12-29T07:55:45.413838Z,nsh-rive,0.1.0,0,0,https://github.com/honsunrise/nsh-rive,"Pure-Rust Rive (.riv v7) binary parser, state machine, timeline evaluator, and Rive component for Native Shell"
+2026-12-29T07:56:22.906252Z,nsh-mdns,0.1.0,0,0,https://github.com/honsunrise/nsh-mdns,Multicast DNS (RFC 6762) and DNS-SD (RFC 6763) service discovery and advertisement for Native Shell (nshm)
+2026-12-29T07:58:04.337901Z,wscage,0.1.0,0,0,https://github.com/menhera-org/wscage,Disposable Linux terminals and TCP forwarding over untrusted WebSockets
+2026-12-29T07:58:22.745138Z,lau-sheaf-automata,0.1.0,0,0,https://github.com/SuperInstance/lau-sheaf-automata,"Sheaf-theoretic protocol verification — deadlock-free iff H¹=0, composition as cup product"
+2026-12-29T08:02:44.881714Z,reforge-aa-unix-prefix,0.1.0,0,0,,"Check Debian AppArmor Unix rule qualifiers, inspect audit and mode conflicts and reproduce post-call prefix state."
+2026-12-29T08:06:25.481658Z,thin-rust-mime,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Reserved package for the thin-rust MIME message structure reader
+2026-12-29T08:06:28.743984Z,thin-rust-gcd,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Reserved package for the thin-rust greatest common divisor library
+2026-12-29T08:09:11.114176Z,picket-core,0.1.0,0,0,https://github.com/senthil1216/picket-core,"In-process authorization for agent tools with scoped, time-limited capabilities"
+2026-12-29T08:09:20.717299Z,picket,0.1.0,0,0,https://github.com/senthil1216/picket-core,A small authorization API for AI agent tool requests
+2026-12-29T08:09:27.720566Z,lau-sheaf-neural,0.1.0,0,0,https://github.com/SuperInstance/lau-sheaf-neural,Sheaf-theoretic neural networks — replacing graph Laplacians with sheaf Laplacians
+2026-12-29T08:10:18.682692Z,lichtung-clock,0.1.0,0,0,https://github.com/alejandro-soto-franco/lichtung,Vector clock and Lamport timestamp primitives
+2026-12-29T08:10:21.183584Z,lichtung-log,0.1.0,0,0,https://github.com/alejandro-soto-franco/lichtung,Structured causal event log and schema
+2026-12-29T08:10:23.227862Z,lichtung-core,0.1.0,0,0,https://github.com/alejandro-soto-franco/lichtung,Actor and causal message interfaces
+2026-12-29T08:10:25.344287Z,lichtung-prod,0.1.0,0,0,https://github.com/alejandro-soto-franco/lichtung,Tokio actor executor with causal log recording
+2026-12-29T08:10:27.259858Z,lichtung-replay,0.1.0,0,0,https://github.com/alejandro-soto-franco/lichtung,Deterministic causal log replay and fidelity checking
+2026-12-29T08:10:53.874529Z,nsh-serial,0.1.0,0,0,https://github.com/honsunrise/nsh-serial,"Cross-platform serial port enumeration, configuration, and async I/O for Native Shell"
+2026-12-29T08:12:36.417524Z,lolka-macros,0.1.1,0,0,https://github.com/iamarheys/lolka-rs,Slash command attribute macros for the lolka Rust bot framework
+2026-12-29T08:12:38.868976Z,lolka,0.1.1,0,0,https://github.com/iamarheys/lolka-rs,"Fast, flexible and ergonomic async Rust library for the Lolka Bot API v10 and Gateway"
+2026-12-29T08:13:40.197231Z,reforge-aa-all-expansion,0.1.0,0,0,,"Inspect Debian AppArmor all-rule expansion, implied file entries, child requests and capability mask changes offline."
+2026-12-29T08:15:38.007354Z,f-office-macros-word,0.16.0,0,0,https://github.com/f-hq/f-office,"Word's object model for the macros of a document: the objects that a macro sees, on a document that a program edits without a view."
+2026-12-29T08:20:30.593091Z,plato-math,0.1.0,0,0,https://github.com/SuperInstance/plato-math,"Shared vector math primitives for the PLATO ecosystem — distance functions, vector ops, statistics, mono operations"
