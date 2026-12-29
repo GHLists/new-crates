@@ -1,0 +1,80 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T14:19:36.290687Z,melstride-core,0.1.0-alpha.1,0,0,https://github.com/kevnoutsawo/melstride,"Shared types, configuration, routing, and runner protocol for Melstride"
+2026-12-29T14:19:58.711027Z,melstride-asr,0.1.0-alpha.1,0,0,https://github.com/kevnoutsawo/melstride,ASR backend traits and cloud transcription adapters for Melstride
+2026-12-29T14:20:02.317704Z,scx-frames,0.1.0,0,0,https://github.com/tangency-labs/scx,"Structural frame members: a section swept along a tangent chain of lines and arcs, with its axes and end planes"
+2026-12-29T14:20:10.467757Z,melstride-audio,0.1.0-alpha.1,0,0,https://github.com/kevnoutsawo/melstride,"Audio decoding, resampling, and normalization for Melstride"
+2026-12-29T14:20:36.867817Z,melstride-models,0.1.0-alpha.1,0,0,https://github.com/kevnoutsawo/melstride,"Model registry, hardware profiling, and download manager for Melstride"
+2026-12-29T14:21:22.959661Z,melstride-polish,0.1.0-alpha.1,0,0,https://github.com/kevnoutsawo/melstride,LLM text cleanup and chat backends for Melstride
+2026-12-29T14:22:29.115651Z,hawdb-storage-codec,0.58.0,0,0,https://github.com/nowledge-co/hawdb,An embedded Rust graph database for local data-plane workloads
+2026-12-29T14:22:56.645394Z,jointwork-expression,0.1.0,0,0,https://bitbucket.org/sbitz/jointwork-feel,"The expression seam: the ExpressionEvaluator trait, Expression, Variables and error types for BPMN condition expressions."
+2026-12-29T14:24:03.257038Z,quickasr,0.8.0-rc.1,0,0,https://github.com/nexustar/quickasr,"Speech to text on this machine (Qwen3-ASR, Cohere Transcribe 2), offline and streaming"
+2026-12-29T14:25:05.37775Z,crawlora-yahooflea,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-yahooflea,"Async Rust client for Crawlora's hosted Yahoo! Flea Market API. Access marketplace listings, categories and brands, products, seller ratings, catalogs, and public barter listings. Requires a Crawlora…"
+2026-12-29T14:25:35.226953Z,jointwork-feel,0.1.0,0,0,https://bitbucket.org/sbitz/jointwork-feel,A deterministic evaluator for the Jointwork FEEL subset of BPMN condition expressions (urn:jointwork:feel-subset:1).
+2026-12-29T14:25:43.572745Z,entropy-lint,0.1.0,0,0,https://github.com/SuperInstance/entropy-lint,Information entropy analysis for code quality — predicts bug-prone files via Shannon entropy
+2026-12-29T14:26:09.765404Z,librats-sys,4.0.2,0,0,https://github.com/DEgITx/librats,"Raw FFI bindings to the librats C ABI, and a build of the C++ core"
+2026-12-29T14:26:12.879072Z,librats,4.0.2,0,0,https://github.com/DEgITx/librats,Safe Rust API for librats: encrypted peer-to-peer networking
+2026-12-29T14:27:21.183935Z,relega-sqlite,0.1.0,0,0,https://github.com/bondiano/relega,SQLite WAL storage backend and single-process durable turn host for Relega
+2026-12-29T14:28:39.179972Z,zeste-images,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's images: their size read at upload, galleries, logos, resized copies"
+2026-12-29T14:29:14.064722Z,maomi-ai,0.1.0-preview.1,0,0,https://github.com/whuanle/nsh_maomiui,"Headless agent runtime, streaming protocols and frontend tools for Native Shell (NSH)"
+2026-12-29T14:29:23.561628Z,maomi-ui-chat,0.1.0-preview.1,0,0,https://github.com/whuanle/nsh_maomiui,"Chat timeline, composer, attachments and tool approvals for Maomi UI and Native Shell (NSH)"
+2026-12-29T14:29:53.393963Z,melstride,0.1.0-alpha.1,0,0,https://github.com/kevnoutsawo/melstride,"Local-first audio inference Rust SDK, CLI, and OpenAI-compatible HTTP daemon"
+2026-12-29T14:30:03.006007Z,scx-iges,0.1.0,0,0,https://github.com/tangency-labs/scx,"IGES 5.3 import and export of solids and sheets, through scx-step's geometry and topology mapping"
+2026-12-29T14:30:38.178705Z,keldstone-audit,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,"Append-only, safe audit events for Keldstone applications"
+2026-12-29T14:36:49.440962Z,gossip-sub,0.1.0,0,0,https://github.com/SuperInstance/gossip-sub,Gossip protocol for efficient message dissemination in distributed systems with membership management and anti-entropy synchronization
+2026-12-29T14:38:45.129359Z,relega-telegram-reqwest,0.1.0,0,0,https://github.com/bondiano/relega,Async Telegram Bot API transport for Relega using reqwest and Tokio
+2026-12-29T14:38:55.537357Z,zeste-pages,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's HTML pages: a site's pages and page sets, forms, kept fragments, languages, the front end's files"
+2026-12-29T14:39:11.872935Z,crawlora-mcdonalds,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-mcdonalds,"Async Rust client for Crawlora's hosted McDonald's API. Access restaurant locations, national and restaurant menus, menu categories, and nutrition details. Requires a Crawlora API key."
+2026-12-29T14:39:24.29309Z,crawlora-doordash,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-doordash,"Async Rust client for Crawlora's hosted DoorDash API. Access local store discovery, restaurant and item search, menus, fulfillment, and reviews. Requires a Crawlora API key."
+2026-12-29T14:40:01.930045Z,scx-interchange,0.1.0,0,0,https://github.com/tangency-labs/scx,"Geometry services for interchange (IFC) source facets and profile sweeps: placements, decoded curves and sections, straight sweeps, planar faces recovered from facets, ear-clip triangulation"
+2026-12-29T14:40:42.570179Z,keldstone-auth-password,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Argon2id password hashing for Keldstone authentication
+2026-12-29T14:46:36.113619Z,aliyun-captcha-rust-sdk,0.1.0,0,0,,Aliyun Captcha 2.0 server SDK for Rust with ACS3 signing and V3 encrypted scene IDs
+2026-12-29T14:46:36.876645Z,persian-numbers,0.1.0,0,0,https://github.com/mpzadmin/persian-numbers,"Converts whole numbers to Persian words and back, as cardinals and ordinals"
+2026-12-29T14:46:52.681521Z,mif-retrieval-core,0.20.0,0,0,https://github.com/modeled-information-format/mif-rs,"The types that the mif-retrieval crates share: documents, scopes, relationships, validity, and log events"
+2026-12-29T14:46:56.827241Z,mif-retrieval-models,0.20.0,0,0,https://github.com/modeled-information-format/mif-rs,Embedder and Reranker traits and their local candle implementations for mif-retrieval
+2026-12-29T14:47:01.157158Z,mif-retrieval-store,0.20.0,0,0,https://github.com/modeled-information-format/mif-rs,"The SQLite index of mif-retrieval: schema, migrations, full-text and vector search"
+2026-12-29T14:47:06.473371Z,mif-retrieval-graph,0.20.0,0,0,https://github.com/modeled-information-format/mif-rs,"Graph loading, traversal primitives, and personalized PageRank for mif-retrieval"
+2026-12-29T14:47:13.781451Z,mif-retrieval-ingest,0.20.0,0,0,https://github.com/modeled-information-format/mif-rs,"Reading, sanitizing, personal-data scan, scope assignment, extraction, contextual headers, and entity linking for mif-retrieval"
+2026-12-29T14:47:31.003993Z,crawlora-ubereats,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-ubereats,"Async Rust client for Crawlora's hosted Uber Eats API. Access local restaurant discovery, store details, menus, and public reviews. Requires a Crawlora API key."
+2026-12-29T14:47:51.918942Z,relega-telegram-ureq,0.1.0,0,0,https://github.com/bondiano/relega,Synchronous Telegram Bot API transport for Relega using ureq
+2026-12-29T14:47:53.612857Z,information-theory,0.1.0,0,0,https://github.com/SuperInstance/information-theory,"Information theory in Rust — Shannon entropy, KL divergence, mutual information, channel capacity, source coding"
+2026-12-29T14:47:53.663999Z,ksv,0.1.3,0,0,https://github.com/keelspar/vault,Self-healing encrypted container: XChaCha20-Poly1305 + Reed-Solomon erasure coding (KSV1)
+2026-12-29T14:49:11.681507Z,zeste-translate,0.0.1,0,0,https://github.com/solidev/zeste,"zeste's translations: tr!, #[derive(Translate)], gettext catalogues checked when the code compiles, zeste messages"
+2026-12-29T14:50:02.990031Z,scx-offset,0.1.0,0,0,https://github.com/tangency-labs/scx,"Offset faces, shell and thicken"
+2026-12-29T14:53:12.190959Z,noodlebowl,0.1.0,0,0,https://github.com/happyx94/noodlebowl,Unofficial async client for the ComfyUI HTTP and websocket API
+2026-12-29T14:54:05.530374Z,bdk_waterfalls,0.1.0,0,0,https://github.com/RCasatta/bdk_waterfalls,Fetch data from a waterfalls server in the form that BDK accepts
+2026-12-29T14:57:30.69597Z,relega-discord-reqwest,0.1.0,0,0,https://github.com/bondiano/relega,"Async Discord REST API v10 transport for Relega using reqwest, Tokio, and relega-discord-ratelimit"
+2026-12-29T14:57:33.14898Z,mif-retrieval-pipeline,0.20.0,0,0,https://github.com/modeled-information-format/mif-rs,"The mif-retrieval pipeline: filters, hybrid retrieval, routing, fusion, reranking, and context assembly"
+2026-12-29T14:58:01.54772Z,crawlora-therealreal,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-therealreal,"Async Rust client for Crawlora's hosted The RealReal API. Access luxury consignment listings, designer and category catalogs, and filters. Requires a Crawlora API key."
+2026-12-29T14:58:43.552252Z,xpn,4.0.0,0,0,https://github.com/wenxueanxianglai/xpn-rs,Offline package manager and deployer for C++ and ROS 2 artifacts
+2026-12-29T14:58:55.267438Z,transfer-entropy,0.1.0,0,0,https://github.com/SuperInstance/transfer-entropy,Transfer entropy computation for detecting information flow between time series with significance testing
+2026-12-29T14:59:28.094061Z,zeste-django,0.0.1,0,0,https://github.com/solidev/zeste,zeste's interoperability with Django: its date formats and time zones in serializers
+2026-12-29T15:00:01.553152Z,scx-paths,0.1.0,0,0,https://github.com/tangency-labs/scx,"Space paths, point-path and helix sweeps, lofts to a point and projection onto a face"
+2026-12-29T15:00:06.996957Z,aimer-sig,0.1.0,0,0,https://github.com/p14jeffwest/kpqc-rs,Pure Rust implementation of the AIMer v3.0 post-quantum signature scheme (KpqC digital signature)
+2026-12-29T15:04:04.351749Z,keldstone-cli,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Project scaffolding and developer commands for Keldstone
+2026-12-29T15:05:32.917223Z,utopia-svg,0.1.0,0,0,https://github.com/appwrite/appwrite,"An SVG sanitizer: keeps what draws, and drops scripts, event handlers and everything that reaches outside the drawing."
+2026-12-29T15:05:38.223419Z,utopia-video,0.1.0,0,0,https://github.com/appwrite/appwrite,"Probes, encodes and packages video with ffmpeg: media details, HLS, DASH and CMAF ladders, stills, sprite sheets and WebVTT subtitles."
+2026-12-29T15:05:45.053359Z,utopia-vcs,0.1.0,0,0,https://github.com/utopia-rs/vcs,"Version control system adapters: GitHub, GitLab, Gitea, Forgejo, Gogs, Bitbucket, Origin and Entire: repositories, branches, tags, files, commits, pull requests, comments, statuses and check runs, we…"
+2026-12-29T15:07:05.404393Z,parse-exact,0.1.0,0,0,https://codeberg.org/vidi/parse-exact,Parse fixed-length binary structures without out-of-bounds reads
+2026-12-29T15:07:20.28814Z,relega-discord-ureq,0.1.0,0,0,https://github.com/bondiano/relega,Synchronous blocking Discord REST API v10 transport for Relega using ureq and relega-discord-ratelimit (zero Tokio)
+2026-12-29T15:08:02.903322Z,mif-retrieval-mcp,0.20.0,0,0,https://github.com/modeled-information-format/mif-rs,The mif-retrieval Model Context Protocol server over standard input and output
+2026-12-29T15:08:11.2033Z,crawlora-yahooauctions,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-yahooauctions,"Async Rust client for Crawlora's hosted Yahoo! Auctions API. Access open and completed auctions, bid history, product catalogs, and category filters. Requires a Crawlora API key."
+2026-12-29T15:09:44.387247Z,zeste,0.0.1,0,0,https://github.com/solidev/zeste,"A web framework for REST APIs and sites on PostgreSQL, for people who know Django and Django REST framework"
+2026-12-29T15:09:57.320072Z,differential-regression,0.1.0,0,0,https://github.com/SuperInstance/differential-regression,Regression testing for specification patches — simulation-driven synthesis gatekeeper
+2026-12-29T15:10:02.078642Z,scx-prismatic,0.1.0,0,0,https://github.com/tangency-labs/scx,"Holes, pockets, cuts and bosses from a profile and a direction, up to the next body, and patterns of them"
+2026-12-29T15:12:36.892515Z,semdio,0.1.0-alpha.1,0,0,,Editable P&ID plant object model by Schemantics
+2026-12-29T15:13:27.771596Z,lipos-preview,0.5.3,0,0,https://github.com/dxsl-org/lipos,Live .lipos UI preview and dynamic widget-tree evaluator for Lipos
+2026-12-29T15:14:39.705131Z,drawen-fonts-display,1.0.0,0,0,https://github.com/NMogolev/drawen,Optional bundled display and script TrueType font pack for Drawen
+2026-12-29T15:14:53.380954Z,drawen-fonts-mono,1.0.0,0,0,https://github.com/NMogolev/drawen,Optional bundled monospace TrueType font pack for Drawen
+2026-12-29T15:14:59.185795Z,drawen-fonts-sans,1.0.0,0,0,https://github.com/NMogolev/drawen,Optional bundled sans-serif TrueType font pack for Drawen
+2026-12-29T15:15:48.840877Z,docker-embed-vite-react-example,0.2.0-alpha,0,0,https://github.com/jzombie/rust-docker-embed,Barebones Vite + React app built in Docker at compile time and served from the binary by docker-embed-tiny-http-service; debug builds proxy to the Vite dev server in Docker
+2026-12-29T15:16:04.610382Z,drawen-fonts-serif,1.0.0,0,0,https://github.com/NMogolev/drawen,Optional bundled serif TrueType font pack for Drawen
+2026-12-29T15:16:43.233244Z,flektor-plugin-sdk,0.1.0,0,0,https://github.com/flektor-io/flektor,Transport-neutral contracts for Flektor plugin authors and hosts
+2026-12-29T15:16:46.526198Z,flektor-contracts,0.1.0,0,0,https://github.com/flektor-io/flektor,Canonical Flektor domain and port contracts for Rust adapters
+2026-12-29T15:16:48.906606Z,flektor-core,0.1.0,0,0,https://github.com/flektor-io/flektor,"Workflow expressions, validation, planning, and extension contracts for Flektor"
+2026-12-29T15:16:51.539509Z,flektor-runtime,0.1.0,0,0,https://github.com/flektor-io/flektor,"Deterministic workflow runtime, adapters, and durable coordination for Flektor"
+2026-12-29T15:16:54.30409Z,flektor-host,0.1.0,0,0,https://github.com/flektor-io/flektor,"Managed Flektor Host, authenticated transport, and PostgreSQL composition"
+2026-12-29T15:17:45.677929Z,relega-tokio,0.1.0,0,0,https://github.com/bondiano/relega,Bounded keyed actors and optional Telegram long polling on an application-owned Tokio runtime
+2026-12-29T15:17:55.370173Z,ascirox,0.2.0,0,0,https://github.com/Rinneway/ascirox,A software 3D renderer for ASCII wireframes and filled meshes
+2026-12-29T15:18:00.737174Z,flektor-sdk,0.1.0,0,0,https://github.com/flektor-io/flektor,Rust authoring and replay SDK for Flektor
+2026-12-29T15:18:20.652109Z,crawlora-yuyutei,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-yuyutei,"Async Rust client for Crawlora's hosted Yuyu-tei API. Access trading card games, sets, singles, buy and sell prices, and sealed products. Requires a Crawlora API key."
+2026-12-29T15:18:24.313226Z,mif-retrieval-commands,0.20.0,0,0,https://github.com/modeled-information-format/mif-rs,"The commands of mif-retrieval, for every program that offers them"
