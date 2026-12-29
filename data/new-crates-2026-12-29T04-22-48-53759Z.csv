@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T03:18:38.401757Z,pdfc-office,0.1.0,0,0,https://github.com/megabyte0x/pdf-common,OOXML document conversion to PDF
+2026-12-29T03:18:38.639858Z,talyon-otel,0.1.1,0,0,https://github.com/Jordan-Hall/talyon,talyon workspace: lightweight W3C OpenTelemetry OTLP/HTTP JSON tracing with secret scrubbing
+2026-12-29T03:18:49.437908Z,talyon-chart-gpu,0.1.1,0,0,https://github.com/Jordan-Hall/talyon,talyon workspace: low-latency instanced GPU chart renderer and DOM ladder engine
+2026-12-29T03:19:00.795715Z,talyon-ai-harness,0.1.1,0,0,https://github.com/Jordan-Hall/talyon,talyon workspace: multi-provider AI and MCP assistant harness for trading workflows
+2026-12-29T03:19:46.592291Z,talyon-computer,0.1.1,0,0,https://github.com/Jordan-Hall/talyon,talyon workspace: companion device bridge for local AI tools
+2026-12-29T03:21:04.091544Z,laravel-smtp,0.3.0,0,0,https://github.com/mohrad/laravel-smtp,"SMTP mail transport for laravel-rust (0.6 & 0.7) built on lettre: TLS/STARTTLS, MAIL_URL, private CA, connection pooling, round-robin, Return-Path, and Mailpit."
+2026-12-29T03:22:14.68136Z,open-ax6680-bench,0.1.1,0,0,https://github.com/kindlingai/open-ax6680,Latency benchmark for .axmodel files on AX8860P devices
+2026-12-29T03:22:14.965976Z,open-ax6680-tinyc,0.1.1,0,0,https://github.com/kindlingai/open-ax6680,"Assembler, disassembler and matmul generator for AX8860P (Neutron v7) .axmodel files"
+2026-12-29T03:22:15.780703Z,open-ax6680-prof,0.1.1,0,0,https://github.com/kindlingai/open-ax6680,"NPU use reports, timelines and .axmodel instruction counts for AX8860P"
+2026-12-29T03:22:15.929598Z,open-ax6680-sim,0.1.1,0,0,https://github.com/kindlingai/open-ax6680,Functional and latency simulator for verified AX8860P (Neutron v7) SDMA hfm_dec and CONV weight_lut0..7 behavior
+2026-12-29T03:22:47.025751Z,numenomics-stan-import,0.8.0,0,0,https://github.com/Numenomics/numenomics,"Quarantined Stan / brms migration importer translating supported .stan models directly into canonical ModelGraph v2 IR and .num (Evidence::Assumed, zero C++ required)"
+2026-12-29T03:24:18.026906Z,choros,0.1.0,0,0,https://github.com/tabularium-orbis/choros-rs,"Offline country, currency and subdivision catalogs from a pinned Choros data export"
+2026-12-29T03:26:19.94733Z,overtrue-pinyin,0.1.0,0,0,https://github.com/overtrue/laravel-rust-pinyin,"Framework-agnostic Chinese-to-pinyin conversion (overtrue/pinyin 6.x API, Rust idioms)."
+2026-12-29T03:27:11.773412Z,overtrue-laravel-pinyin,0.1.0,0,0,https://github.com/overtrue/laravel-rust-pinyin,"Laravel Rust integration for Overtrue Pinyin: service provider, config, and DI helpers."
+2026-12-29T03:28:57.564106Z,pdfc,0.1.0,0,0,https://github.com/megabyte0x/pdf-common,PDF toolkit in Rust with no third-party dependencies: turn on only the groups you need
+2026-12-29T03:29:23.229859Z,lau-topological-data-analysis,0.1.0,0,0,https://github.com/SuperInstance/lau-topological-data-analysis,"Topological data analysis (TDA) — extracting shape from data via persistent homology, simplicial complexes, and Mapper algorithm"
+2026-12-29T03:31:02.487761Z,id_vswitch,0.1.0,0,0,https://github.com/Industrial/id_vswitch,"Local NixOS rebuild from the Layer A pieces: build (through vmon), closure diff (vdiff), then vdeploy's health-checked apply transaction with rollback (replaces nixos-rebuild and nh)"
+2026-12-29T03:31:44.567019Z,reforge-aa-test-log,0.1.0,0,0,,"Replay Debian AppArmor’s DejaGNU log check from captured bytes, preserving failure output and exit status."
+2026-12-29T03:32:55.345568Z,numenomics-cli,0.8.0,0,0,https://github.com/Numenomics/numenomics,Unified CLI for the Numenomics PPL (`numenomics check | fmt | explain | sample | bisect | audit`)
+2026-12-29T03:35:06.526252Z,prompting-time-plugin,0.1.0,0,0,https://github.com/mattliu-mygit/prompting-time,"The plugin side of Prompting Time's plugin contract, for plugins written in Rust"
+2026-12-29T03:40:26.849751Z,quantum-thermo,0.1.0,0,0,https://github.com/SuperInstance/quantum-thermo,"Quantum thermodynamics: quantum limits on computation, heat, and information"
+2026-12-29T03:41:49.478982Z,pixivink,0.1.0,0,0,https://git.134333.xyz/eezd/pixivink-rs,"Unofficial async Rust client for the Pixiv App API with typed queries, pagination and downloads"
+2026-12-29T03:42:59.706943Z,persist-queue,0.1.0,0,0,https://github.com/peter-wangxu/persist-queue-rs,"A thread-safe, disk-based persistent queue for Rust — a faithful port of the Python persist-queue library"
+2026-12-29T03:43:01.207925Z,numenomics-engine,0.8.0,0,0,https://github.com/Numenomics/numenomics,"Top-level Rust orchestration facade for Numenomics PPL, Cascade v0.8, BridgeStan, and SBI"
+2026-12-29T03:43:26.223931Z,reforge-aa-generator-flags,0.1.0,0,0,,"Resolve Debian AppArmor parser flags for Bison, Flex and linking from a major version and literal Make overrides."
+2026-12-29T03:48:50.248508Z,id_vci,0.1.0,0,0,https://github.com/Industrial/id_vci,"Fleet CI on the cache host: build every host's toplevel for main and every open same-repository PR, keep the results in the cache's store, record eval and build times (GH-242)"
+2026-12-29T03:51:31.866814Z,topological-flow,0.1.0,0,0,https://github.com/SuperInstance/topological-flow,"Persistent homology for flow networks: Vietoris-Rips filtration, Betti numbers, bottleneck distance, persistence spectra"
+2026-12-29T03:53:18.109787Z,omprs-ecs-macros,1.0.0,0,0,https://github.com/Sreyas-Sreelal/omprs-gdk,Codegen for omprs-ecs
+2026-12-29T03:53:30.504706Z,omprs-ecs-core,3.0.0,0,0,https://github.com/Sreyas-Sreelal/omprs-gdk,Core FFI bindings and Bevy runtime for omprs-ecs
+2026-12-29T03:53:41.526828Z,omprs-ecs,3.0.1,0,0,https://github.com/Sreyas-Sreelal/omprs-gdk,Rust SDK for developing open.mp gamemodes
+2026-12-29T03:54:02.747938Z,markbrew-core,0.5.0,0,0,https://github.com/usehaoV/markbrew,"Core offline document-to-Markdown parsers, IR, LLM transform passes, and token metering"
+2026-12-29T03:54:18.963561Z,reforge-aa-parser-build,0.1.0,0,0,,"Replay compiler and unit test settings for Debian AppArmor parser builds, including CFLAGS precedence."
+2026-12-29T03:54:39.935949Z,blood-bikram-sambat,0.1.0-rc.1,0,0,https://github.com/rohan7408/blood-bikram-sambat,Nepali Bikram Sambat calendar engine written in Blood and distributed as portable WebAssembly
+2026-12-29T03:56:17.530435Z,markbrew,0.5.0,0,0,https://github.com/usehaoV/markbrew,Pure-Rust offline document-to-Markdown CLI and stdio MCP server
+2026-12-29T04:00:22.771558Z,jdx-err-derive,0.1.0,0,0,https://github.com/jdx/jdx-err,Derive macro for jdx-err Diagnostic
+2026-12-29T04:00:24.529616Z,jdx-err,0.1.0,0,0,https://github.com/jdx/jdx-err,"Unified error reporting, bounded source diagnostics, and CLI exit handling for Rust libraries and CLIs"
+2026-12-29T04:02:41.91073Z,gatehouse-verified-kernels,0.1.0,0,0,https://github.com/musutrade/GateHouse,"Pure-Rust, Lean 4 formally verified decision kernels for GateHouse"
+2026-12-29T04:05:05.024615Z,reforge-aa-errno-table,0.1.0,0,0,,Recover ordered error names and AppArmor parser errnos.h rows from a saved errno.h preprocessor dump.
+2026-12-29T04:05:53.151278Z,grand-pattern-experiments,0.1.0,0,0,https://github.com/SuperInstance/grand-pattern-experiments,"Low-level experiments testing Grand Pattern theory — diffusion, conservation, topology, dissolution"
+2026-12-29T04:09:44.190276Z,k-k,1.0.2,0,0,https://github.com/kpihx-labs/kk,Local-first communication primitives between trusted devices
+2026-12-29T04:10:26.346067Z,homebody,0.1.0,0,0,https://github.com/bytebury/homebody,CLI and stdio MCP bridge for Homebody self-hosted cloud servers
+2026-12-29T04:11:18.130029Z,lang-api-openai,0.1.0,0,0,https://github.com/jmishra01/lang-api,OpenAI adapter for lang-api (early release)
+2026-12-29T04:11:21.204756Z,lang-api,0.1.0,0,0,https://github.com/jmishra01/lang-api,One API for many LLM providers (early release)
+2026-12-29T04:11:24.247068Z,lang-api-cli,0.1.0,0,0,https://github.com/jmishra01/lang-api,Command line interface for lang-api (early release)
+2026-12-29T04:16:49.171125Z,szk,0.1.0,0,0,https://github.com/yesdisown/szk,A Simple CLI for Szkopuł
+2026-12-29T04:16:54.922828Z,grand-pattern-topology,0.1.0,0,0,https://github.com/SuperInstance/grand-pattern-topology,Topology sweep — finding the sweet spot between star speed and mesh robustness
+2026-12-29T04:17:08.623264Z,reforge-aa-install-targets,0.1.0,0,0,,Preview Debian AppArmor parser installation prerequisites and staging paths from recorded host markers and RPM probes.
+2026-12-29T04:21:00.108645Z,night-heron-quark,0.1.0,0,0,https://github.com/rimelabs/night-heron,"Wire format, symbol tables, and notation for Night Heron text normalization."
+2026-12-29T04:21:01.997927Z,night-heron-structure,0.1.0,0,0,https://github.com/rimelabs/night-heron,"Typed linguistic AST, ambiguity envelope, and Datalog constraint checker for Night Heron."
+2026-12-29T04:21:04.180835Z,night-heron-normalizer,0.1.0,0,0,https://github.com/rimelabs/night-heron,Core neurosymbolic text-normalization runtime (OpenFST WFST grammars and optional ONNX span scorer) for Night Heron.
+2026-12-29T04:21:06.283639Z,night-heron,0.1.0,0,0,https://github.com/rimelabs/night-heron,"Neurosymbolic text normalization combining OpenFST grammars, structural constraints, and an optional neural ONNX span scorer."
+2026-12-29T04:21:07.803698Z,night-heron-cli,0.1.0,0,0,https://github.com/rimelabs/night-heron,Command-line neurosymbolic text normalizer for Night Heron grammars and optional ONNX span scorer.
+2026-12-29T04:21:14.188417Z,fidius-catalog,0.7.0,0,0,https://github.com/colliery-io/fidius,The plugin catalog of Fidius: storage for published plugins
+2026-12-29T04:21:38.71999Z,meow-module,0.34.0,0,0,https://github.com/meow-rs/meow-rs,Surge module parsing and rule translation for the meow-rs proxy kernel.
+2026-12-29T04:21:49.872159Z,goichi-otel,0.0.1,0,0,https://github.com/goichi-dev/goichi-rs,"OpenTelemetry tracing for goichi: a server span for every request, and the trace passed on to proxied upstreams"
+2026-12-29T04:21:52.669455Z,meow-quickjs,0.34.0,0,0,https://github.com/meow-rs/meow-rs,"Isolated, deadline-bound QuickJS-NG scripts for meow-rs."
+2026-12-29T04:22:13.151119Z,meow-http,0.34.0,0,0,https://github.com/meow-rs/meow-rs,Opt-in HTTPS processing for the meow-rs proxy kernel.
