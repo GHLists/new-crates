@@ -8,55 +8,62 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 05:18 UTC
+## Latest list — 2026-12-29 06:22 UTC
 
-New crates published between 2026-12-29 04:22 UTC and 2026-12-29 05:18 UTC.
+New crates published between 2026-12-29 05:18 UTC and 2026-12-29 06:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-29T05-18-57-543269Z.csv)
+[Full CSV](data/new-crates-2026-12-29T06-22-31-098803Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-29 04:23:30 | [n3e](https://crates.io/crates/n3e) | 0.5.0 | 0 | n³, a flexible and efficient engine for local adaptive systems, from Rust: its… |
-| 2026-12-29 04:25:55 | [pled-harness-doc-types](https://crates.io/crates/pled-harness-doc-types) | 1.3.0 | 0 | Wire types, limits, and lightweight sniffers shared between pled-harness-docwor… |
-| 2026-12-29 04:27:58 | [lau-cryptography](https://crates.io/crates/lau-cryptography) | 0.1.0 | 0 | Cryptographic primitives and protocols — the math behind secure communication |
-| 2026-12-29 04:28:44 | [reforge-aa-service-dispatch](https://crates.io/crates/reforge-aa-service-dispatch) | 0.1.0 | 0 | Explain Debian AppArmor service dispatch, container skips and helper exit statu… |
-| 2026-12-29 04:28:53 | [pled-harness-office](https://crates.io/crates/pled-harness-office) | 1.3.0 | 0 | Office document reader (DOCX/PPTX/XLSX/XLS/ODS/CSV to markdown), XML DSL parser… |
-| 2026-12-29 04:29:00 | [pled-harness-docworker](https://crates.io/crates/pled-harness-docworker) | 1.3.0 | 0 | Parent-side supervisor for the sandboxed pled-doc-worker child process |
-| 2026-12-29 04:29:05 | [pled-harness-remote-proto](https://crates.io/crates/pled-harness-remote-proto) | 1.3.0 | 0 | Sans-IO Noise remote-control protocol core: keys, pairing codes, Noise handshak… |
-| 2026-12-29 04:29:14 | [pled-harness-remote-wasm](https://crates.io/crates/pled-harness-remote-wasm) | 1.3.0 | 0 | Raw C-ABI WebAssembly bridge over pled-harness-remote-proto for the web remote-… |
-| 2026-12-29 04:34:44 | [pled-harness-pdf](https://crates.io/crates/pled-harness-pdf) | 1.3.0 | 0 | Pure-Rust PDF reading: markdown extraction, embedded image extraction, and page… |
-| 2026-12-29 04:35:35 | [vq-content](https://crates.io/crates/vq-content) | 0.4.0 | 0 | File preparation and verification for VORQALUX: SHA-256, Merkle tree, chunk cat… |
-| 2026-12-29 04:35:38 | [vq-p0](https://crates.io/crates/vq-p0) | 0.4.0 | 0 | P0 profile of VORQALUX, format and emission without I/O: geometry, ArUco marker… |
-| 2026-12-29 04:35:41 | [vq-wire](https://crates.io/crates/vq-wire) | 0.4.0 | 0 | Wire formats of VORQALUX, file transfer by light from a screen to a camera: CRC… |
-| 2026-12-29 04:35:45 | [vq-softfec](https://crates.io/crates/vq-softfec) | 0.4.0 | 0 | Soft-decision LDPC blocks for the VORQALUX fast profile: codes, reproducible in… |
-| 2026-12-29 04:35:48 | [vq-ff1](https://crates.io/crates/vq-ff1) | 0.4.0 | 0 | FF1 format of VORQALUX and rendering of one state, without I/O: geometry, banne… |
-| 2026-12-29 04:35:59 | [clathrate-core](https://crates.io/crates/clathrate-core) | 0.1.0 | 0 | Experimental no_std XDRBG core with source health tests and SHA3-512 conditioni… |
-| 2026-12-29 04:36:06 | [clathrate-sys](https://crates.io/crates/clathrate-sys) | 0.1.0 | 0 | Experimental system-backed random byte generators with source monitoring and pl… |
-| 2026-12-29 04:36:12 | [clathrate-rng](https://crates.io/crates/clathrate-rng) | 0.1.0 | 0 | Experimental fallible random bytes and uniform integer sampling for Rust |
-| 2026-12-29 04:39:02 | [lau-symplectic-geometry](https://crates.io/crates/lau-symplectic-geometry) | 0.1.0 | 0 | Symplectic geometry bridge between contact geometry, optimal control, and Hamil… |
-| 2026-12-29 04:40:02 | [reforge-aa-profile-load](https://crates.io/crates/reforge-aa-profile-load) | 0.1.0 | 0 | Predict Debian AppArmor profile-load parser attempts and wrapper exit status fr… |
-| 2026-12-29 04:40:09 | [thin-rust-base64](https://crates.io/crates/thin-rust-base64) | 0.0.0 | 0 | Reserved package for the thin-rust base64 encoder and decoder |
-| 2026-12-29 04:40:31 | [intact-arm](https://crates.io/crates/intact-arm) | 0.1.0 | 0 | The ARM7TDMI and ARM946E-S, the CPUs of the Game Boy Advance and the Nintendo DS |
-| 2026-12-29 04:40:59 | [intact-gba](https://crates.io/crates/intact-gba) | 0.1.0 | 0 | A Game Boy Advance emulator core |
-| 2026-12-29 04:44:44 | [pled-daemon](https://crates.io/crates/pled-daemon) | 1.3.0 | 0 | Headless Pled Harness daemon and backend CLI workers (serve, acp, plugins, impo… |
-| 2026-12-29 04:46:03 | [vq-fountain](https://crates.io/crates/vq-fountain) | 0.4.0 | 0 | RaptorQ (RFC 6330) adapter for VORQALUX, over the raptorq crate, with fixed par… |
-| 2026-12-29 04:50:05 | [witness-topology-rs](https://crates.io/crates/witness-topology-rs) | 0.1.0 | 0 | Witness complex for topology approximation from point clouds |
-| 2026-12-29 04:51:03 | [reforge-aa-environment](https://crates.io/crates/reforge-aa-environment) | 0.1.0 | 0 | Replay Debian AppArmor container policy and securityfs startup checks from reco… |
-| 2026-12-29 04:51:55 | [agogica](https://crates.io/crates/agogica) | 0.1.0 | 0 | Per-device acceleration curve, key bindings and scroll modes for Linux mice and… |
-| 2026-12-29 04:54:44 | [pled-doc-worker](https://crates.io/crates/pled-doc-worker) | 1.3.0 | 0 | Sandboxed standalone worker binary for untrusted PDF and Office parsing/building |
-| 2026-12-29 04:56:20 | [vq-sched](https://crates.io/crates/vq-sched) | 0.4.0 | 0 | Emission session and scheduling of VORQALUX: carousels, FF1 state producer, pre… |
-| 2026-12-29 04:58:15 | [circt](https://crates.io/crates/circt) | 0.0.1-alpha.1 | 0 | Verify hardware MLIR and generate CIRCT bytecode with a local circt-opt |
-| 2026-12-29 05:00:17 | [mineral-runtime](https://crates.io/crates/mineral-runtime) | 0.6.3 | 0 | Mineral 宿主运行时与后台任务调度 |
-| 2026-12-29 05:01:08 | [emergent-coupling](https://crates.io/crates/emergent-coupling) | 0.1.0 | 0 | Spectral gap coupling: emergence when two systems produce structure larger than… |
-| 2026-12-29 05:02:21 | [reforge-aa-profile-dir](https://crates.io/crates/reforge-aa-profile-dir) | 0.1.0 | 0 | Replay Debian AppArmor directory load and reload calls, diagnostics and accumul… |
-| 2026-12-29 05:04:42 | [pled-harness-remote-ffi](https://crates.io/crates/pled-harness-remote-ffi) | 1.3.0 | 0 | UniFFI bindings over pled-harness-remote-client for native Android (Kotlin) and… |
-| 2026-12-29 05:06:37 | [vorqalux-tx](https://crates.io/crates/vorqalux-tx) | 0.4.0 | 0 | Send a file by light, from a screen to a camera: prepares the file and produces… |
-| 2026-12-29 05:06:40 | [bike](https://crates.io/crates/bike) | 0.0.1 | 0 | Bit Flipping Key Encapsulation |
-| 2026-12-29 05:12:12 | [lau-ecosystem-unified](https://crates.io/crates/lau-ecosystem-unified) | 0.1.0 | 0 | THE SYNERGY CRATE — bridges all 320+ lau-* crates in the SuperInstance ecosystem |
-| 2026-12-29 05:12:33 | [limits-exact](https://crates.io/crates/limits-exact) | 0.1.0 | 0 | Fixed, moving and sliding-window-counter rate limit strategies with limits-comp… |
-| 2026-12-29 05:13:33 | [reforge-aa-unload-report](https://crates.io/crates/reforge-aa-unload-report) | 0.1.0 | 0 | Audit a recorded Debian AppArmor stop operation using profile listings and obse… |
-| 2026-12-29 05:16:51 | [vq-frame](https://crates.io/crates/vq-frame) | 0.4.0 | 0 | Camera image contracts of VORQALUX: image metadata and lease, synthetic source,… |
-| 2026-12-29 05:17:05 | [zilliax](https://crates.io/crates/zilliax) | 0.9.0 | 0 | Automatic HTTPS and certificate lifecycle management for public and private tru… |
+| 2026-12-29 05:20:08 | [delin-edit](https://crates.io/crates/delin-edit) | 0.2.0 | 0 | Format- and comment-preserving syntax tree and canonical formatter for Delin (.… |
+| 2026-12-29 05:23:25 | [lau-kalman-hodge](https://crates.io/crates/lau-kalman-hodge) | 0.1.0 | 0 | Hodge-Kalman-Spectral bridge: Kalman filter as Hodge star operator on observati… |
+| 2026-12-29 05:23:25 | [thin-rust-json-pointer](https://crates.io/crates/thin-rust-json-pointer) | 0.0.0 | 0 | Reserved package for the thin-rust JSON Pointer reader |
+| 2026-12-29 05:24:39 | [reforge-aa-lifecycle](https://crates.io/crates/reforge-aa-lifecycle) | 0.1.0 | 0 | Explain Debian AppArmor service helper outcomes and log sequences from recorded… |
+| 2026-12-29 05:25:38 | [subtake](https://crates.io/crates/subtake) | 0.1.0 | 0 | Subdomain takeover detection tool - enumerates subdomains via CT logs and DNS b… |
+| 2026-12-29 05:27:08 | [vq-phy](https://crates.io/crates/vq-phy) | 0.4.0 | 0 | Reception of the P0 profile of VORQALUX: marker detection, homography, sampling… |
+| 2026-12-29 05:34:28 | [plato-spectral](https://crates.io/crates/plato-spectral) | 0.1.0 | 0 | Spectral mathematics for PLATO — DFT alert analysis, Fisher metric rooms, conse… |
+| 2026-12-29 05:36:07 | [graphlink-render](https://crates.io/crates/graphlink-render) | 0.4.1 | 0 | graphlink-render: scenes (2D and 3D) as a graph over shared memory; the seat ed… |
+| 2026-12-29 05:36:15 | [ariadeck](https://crates.io/crates/ariadeck) | 0.1.9 | 0 | Self-hosted web dashboard for aria2c: queue, speed graphs, history, scheduling… |
+| 2026-12-29 05:36:32 | [bruce](https://crates.io/crates/bruce) | 1.0.0 | 0 | Print a banner (text in a colored box) |
+| 2026-12-29 05:36:48 | [prompt-patrol-ir](https://crates.io/crates/prompt-patrol-ir) | 0.1.0 | 0 | Canonical Policy IR types and JSON Schema generator for Prompt Patrol |
+| 2026-12-29 05:37:03 | [hames](https://crates.io/crates/hames) | 0.1.0 | 0 | A learning project for building an agent harness and orchestration runtime |
+| 2026-12-29 05:37:18 | [prompt-patrol-engine](https://crates.io/crates/prompt-patrol-engine) | 0.1.0 | 0 | Cross-agent hook rule evaluation engine for Prompt Patrol |
+| 2026-12-29 05:37:26 | [vq-fast](https://crates.io/crates/vq-fast) | 0.4.0 | 0 | Reception of the FF1 profile of VORQALUX: detection, calibration, LDPC decoding… |
+| 2026-12-29 05:37:48 | [prompt-patrol-adapters](https://crates.io/crates/prompt-patrol-adapters) | 0.1.0 | 0 | Agent hook adapters for Claude Code, Codex CLI, Antigravity, and OpenCode |
+| 2026-12-29 05:38:18 | [prompt-patrol](https://crates.io/crates/prompt-patrol) | 0.1.0 | 0 | Cross-agent hook router and Policy IR engine for Claude Code, Codex CLI, Antigr… |
+| 2026-12-29 05:39:17 | [pond-pool](https://crates.io/crates/pond-pool) | 0.1.0 | 0 | An idiomatic, runtime-agnostic async + blocking worker pool for Rust. |
+| 2026-12-29 05:45:40 | [lau-fluid-dynamics](https://crates.io/crates/lau-fluid-dynamics) | 0.1.0 | 0 | Computational fluid dynamics in Rust: Navier-Stokes, Euler, Lattice Boltzmann (… |
+| 2026-12-29 05:45:59 | [rightkit-pty-keeper](https://crates.io/crates/rightkit-pty-keeper) | 0.1.0 | 0 | Keeps named shell sessions on rightkit-pty in the user's own process so a lost… |
+| 2026-12-29 05:46:28 | [rightkit-remote-desktop](https://crates.io/crates/rightkit-remote-desktop) | 0.1.0 | 0 | Remote desktop session, lease and input rules: view-only default, exclusive con… |
+| 2026-12-29 05:46:34 | [rightkit-remote-desktop-rtc](https://crates.io/crates/rightkit-remote-desktop-rtc) | 0.1.0 | 0 | WebRTC peer for remote desktop: one H.264 track, a reliable control channel and… |
+| 2026-12-29 05:46:40 | [rightkit-remote-desktop-session](https://crates.io/crates/rightkit-remote-desktop-session) | 0.1.0 | 0 | Remote desktop host and viewer sessions: the session, lease and relay rules joi… |
+| 2026-12-29 05:46:44 | [rightkit-remote-desktop-win](https://crates.io/crates/rightkit-remote-desktop-win) | 0.1.0 | 0 | Windows host side of an interactive remote desktop: capture of one chosen monit… |
+| 2026-12-29 05:46:51 | [rightkit-remote-desktop-service](https://crates.io/crates/rightkit-remote-desktop-service) | 0.1.0 | 0 | The computer side of remote desktop inside an app engine: one session at a time… |
+| 2026-12-29 05:47:43 | [vq-rx](https://crates.io/crates/vq-rx) | 0.4.0 | 0 | Persistent receiver of VORQALUX: assembly, symbol store, decoding, Merkle proof… |
+| 2026-12-29 05:56:47 | [lau-stochastic-homotopy](https://crates.io/crates/lau-stochastic-homotopy) | 0.1.0 | 0 | Stochastic processes meet homotopy theory — continuous deformation of agent pol… |
+| 2026-12-29 05:57:57 | [vq-sys](https://crates.io/crates/vq-sys) | 0.4.0 | 0 | System calls used by VORQALUX: thread affinity, current core, process measureme… |
+| 2026-12-29 05:58:00 | [thin-rust-quoted-printable](https://crates.io/crates/thin-rust-quoted-printable) | 0.0.0 | 0 | Reserved package for the thin-rust quoted-printable codec |
+| 2026-12-29 05:58:05 | [thin-rust-mime-transfer](https://crates.io/crates/thin-rust-mime-transfer) | 0.0.0 | 0 | Reserved package for the thin-rust MIME transfer codecs |
+| 2026-12-29 06:00:09 | [laravel-rust-swagger](https://crates.io/crates/laravel-rust-swagger) | 0.3.0 | 0 | Lightweight, L5-Swagger-inspired, code-first OpenAPI 3.1 and Swagger UI integra… |
+| 2026-12-29 06:00:30 | [shikaku-sat](https://crates.io/crates/shikaku-sat) | 0.1.0 | 0 | A dependency-free CDCL SAT solver with optional LRAT proofs for no_std + alloc |
+| 2026-12-29 06:01:20 | [par-toml-derive](https://crates.io/crates/par-toml-derive) | 0.1.0 | 0 | TomlDecode and TomlRow derive macros for Shiori's par-toml decoder |
+| 2026-12-29 06:01:21 | [shiori-edit](https://crates.io/crates/shiori-edit) | 0.1.0 | 0 | Stream, slice and edit large TOML files with typed batch updates and parallel o… |
+| 2026-12-29 06:01:23 | [par-toml](https://crates.io/crates/par-toml) | 0.1.0 | 0 | Shiori's parallel TOML decoder for large arrays and tables, with typed rows and… |
+| 2026-12-29 06:02:17 | [hyperlane-benchmarks](https://crates.io/crates/hyperlane-benchmarks) | 24.136.0 | 0 | Reproducible multi-protocol benchmark tools for Hyperlane. |
+| 2026-12-29 06:04:15 | [sa-token-oauth2](https://crates.io/crates/sa-token-oauth2) | 0.2.2 | 0 | OAuth2 authorization server for sa-token-rust |
+| 2026-12-29 06:04:27 | [sa-token-sso](https://crates.io/crates/sa-token-sso) | 0.2.2 | 0 | Single sign-on for sa-token-rust |
+| 2026-12-29 06:04:37 | [sa-token-online](https://crates.io/crates/sa-token-online) | 0.2.2 | 0 | Online users, WebSocket authentication and distributed sessions for sa-token-ru… |
+| 2026-12-29 06:06:31 | [vectradb](https://crates.io/crates/vectradb) | 0.1.0 | 0 | A modular vector database engine with exact and approximate (HNSW) nearest-neig… |
+| 2026-12-29 06:07:46 | [pspsps](https://crates.io/crates/pspsps) | 0.2.0 | 0 | Native multi-host system monitor over SSH |
+| 2026-12-29 06:07:49 | [ternary-crystal](https://crates.io/crates/ternary-crystal) | 0.1.0 | 0 | Crystallography and lattice symmetry in ternary space — point groups, space gro… |
+| 2026-12-29 06:08:17 | [vorqalux-rx](https://crates.io/crates/vorqalux-rx) | 0.4.0 | 0 | Receive a file sent by light, from a screen to a camera: decodes camera images,… |
+| 2026-12-29 06:09:49 | [thin-rust-time](https://crates.io/crates/thin-rust-time) | 0.0.0 | 0 | Reserved package for the thin-rust RFC 3339 date and time library |
+| 2026-12-29 06:18:51 | [ternary-lattice-gc](https://crates.io/crates/ternary-lattice-gc) | 0.1.0 | 0 | Lattice-based garbage collection for GPU object graphs with ternary liveness |
+| 2026-12-29 06:19:17 | [subframe-metrics](https://crates.io/crates/subframe-metrics) | 0.1.0 | 0 | Background, noise, Gaussian PSF fit and half-flux radius over a caller-supplied… |
+| 2026-12-29 06:22:02 | [web-doctor-core](https://crates.io/crates/web-doctor-core) | 0.0.1 | 0 | Rule definitions, diagnostics, and reports for Rust web framework analyzers. |
+| 2026-12-29 06:22:04 | [axum-doctor](https://crates.io/crates/axum-doctor) | 0.0.1 | 0 | Static production-readiness checks for Axum applications. |
+| 2026-12-29 06:22:05 | [web-doctor](https://crates.io/crates/web-doctor) | 0.0.1 | 0 | Static diagnostics for Rust web backends, starting with Axum. |
 
 ## Data source
 

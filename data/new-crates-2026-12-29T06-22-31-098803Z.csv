@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T05:20:08.862811Z,delin-edit,0.2.0,0,0,https://github.com/delin-lang/delin,Format- and comment-preserving syntax tree and canonical formatter for Delin (.dln)
+2026-12-29T05:23:25.25609Z,lau-kalman-hodge,0.1.0,0,0,https://github.com/SuperInstance/lau-kalman-hodge,Hodge-Kalman-Spectral bridge: Kalman filter as Hodge star operator on observation bundles
+2026-12-29T05:23:25.741973Z,thin-rust-json-pointer,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Reserved package for the thin-rust JSON Pointer reader
+2026-12-29T05:24:39.314913Z,reforge-aa-lifecycle,0.1.0,0,0,,Explain Debian AppArmor service helper outcomes and log sequences from recorded startup and reload observations.
+2026-12-29T05:25:38.858707Z,subtake,0.1.0,0,0,https://github.com/zuwardo-zero/subdomain-takeover,"Subdomain takeover detection tool - enumerates subdomains via CT logs and DNS brute force, checks for dangling DNS records pointing to unclaimed cloud resources"
+2026-12-29T05:27:08.108254Z,vq-phy,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"Reception of the P0 profile of VORQALUX: marker detection, homography, sampling, calibration, demodulation. Internal component of vorqalux-rx."
+2026-12-29T05:34:28.690142Z,plato-spectral,0.1.0,0,0,https://github.com/SuperInstance/plato-spectral,"Spectral mathematics for PLATO — DFT alert analysis, Fisher metric rooms, conservation laws, Sinkhorn distillation"
+2026-12-29T05:36:07.02777Z,graphlink-render,0.4.1,0,0,https://github.com/chedim/graphlink,"graphlink-render: scenes (2D and 3D) as a graph over shared memory; the seat edits the entities, the peer draws them"
+2026-12-29T05:36:15.007633Z,ariadeck,0.1.9,0,0,https://github.com/cumulus13/ariadeck,"Self-hosted web dashboard for aria2c: queue, speed graphs, history, scheduling and notifications, backed by PostgreSQL"
+2026-12-29T05:36:32.974012Z,bruce,1.0.0,0,0,https://github.com/tessus/bruce,Print a banner (text in a colored box)
+2026-12-29T05:36:48.047972Z,prompt-patrol-ir,0.1.0,0,0,https://github.com/nalejandroveron/prompt-patrol,Canonical Policy IR types and JSON Schema generator for Prompt Patrol
+2026-12-29T05:37:03.052877Z,hames,0.1.0,0,0,,A learning project for building an agent harness and orchestration runtime
+2026-12-29T05:37:18.553574Z,prompt-patrol-engine,0.1.0,0,0,https://github.com/nalejandroveron/prompt-patrol,Cross-agent hook rule evaluation engine for Prompt Patrol
+2026-12-29T05:37:26.444008Z,vq-fast,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"Reception of the FF1 profile of VORQALUX: detection, calibration, LDPC decoding and state assembly from camera images. Internal component of vorqalux-rx."
+2026-12-29T05:37:48.076512Z,prompt-patrol-adapters,0.1.0,0,0,https://github.com/nalejandroveron/prompt-patrol,"Agent hook adapters for Claude Code, Codex CLI, Antigravity, and OpenCode"
+2026-12-29T05:38:18.727695Z,prompt-patrol,0.1.0,0,0,https://github.com/nalejandroveron/prompt-patrol,"Cross-agent hook router and Policy IR engine for Claude Code, Codex CLI, Antigravity, and OpenCode"
+2026-12-29T05:39:17.483726Z,pond-pool,0.1.0,0,0,https://github.com/NoobforAl/pond-rs,"An idiomatic, runtime-agnostic async + blocking worker pool for Rust."
+2026-12-29T05:45:40.18616Z,lau-fluid-dynamics,0.1.0,0,0,https://github.com/SuperInstance/lau-fluid-dynamics,"Computational fluid dynamics in Rust: Navier-Stokes, Euler, Lattice Boltzmann (D2Q9), vortex methods, and agent flow dynamics"
+2026-12-29T05:45:59.191636Z,rightkit-pty-keeper,0.1.0,0,0,https://github.com/bogusyogi/rightkit,Keeps named shell sessions on rightkit-pty in the user's own process so a lost connection can resume them; ConPTY on Windows.
+2026-12-29T05:46:28.690951Z,rightkit-remote-desktop,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Remote desktop session, lease and input rules: view-only default, exclusive control, stale-input rejection, key and button release, and the control and pointer wire messages."
+2026-12-29T05:46:34.035279Z,rightkit-remote-desktop-rtc,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"WebRTC peer for remote desktop: one H.264 track, a reliable control channel and a lossy pointer channel, STUN and TURN candidates and ICE restart, in pure Rust on str0m."
+2026-12-29T05:46:40.808307Z,rightkit-remote-desktop-session,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Remote desktop host and viewer sessions: the session, lease and relay rules joined to the WebRTC peer and the sealed signaling envelope."
+2026-12-29T05:46:44.796009Z,rightkit-remote-desktop-win,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Windows host side of an interactive remote desktop: capture of one chosen monitor, low latency H.264 Annex B access units, and keyboard and pointer injection with release on stop."
+2026-12-29T05:46:51.303264Z,rightkit-remote-desktop-service,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"The computer side of remote desktop inside an app engine: one session at a time, signaling over the app's own link, and a local socket to the process that captures the screen."
+2026-12-29T05:47:43.041584Z,vq-rx,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"Persistent receiver of VORQALUX: assembly, symbol store, decoding, Merkle proofs, final file. Internal component of vorqalux-rx."
+2026-12-29T05:56:47.545315Z,lau-stochastic-homotopy,0.1.0,0,0,https://github.com/SuperInstance/lau-stochastic-homotopy,Stochastic processes meet homotopy theory — continuous deformation of agent policies
+2026-12-29T05:57:57.139661Z,vq-sys,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"System calls used by VORQALUX: thread affinity, current core, process measurements. Internal component of vorqalux-rx."
+2026-12-29T05:58:00.774513Z,thin-rust-quoted-printable,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Reserved package for the thin-rust quoted-printable codec
+2026-12-29T05:58:05.367471Z,thin-rust-mime-transfer,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Reserved package for the thin-rust MIME transfer codecs
+2026-12-29T06:00:09.177898Z,laravel-rust-swagger,0.3.0,0,0,https://github.com/mohrad/laravel-rust-swagger,"Lightweight, L5-Swagger-inspired, code-first OpenAPI 3.1 and Swagger UI integration for laravel-rust"
+2026-12-29T06:00:30.602505Z,shikaku-sat,0.1.0,0,0,https://github.com/shikaku-lang/shikaku,A dependency-free CDCL SAT solver with optional LRAT proofs for no_std + alloc
+2026-12-29T06:01:20.712346Z,par-toml-derive,0.1.0,0,0,https://github.com/ShirabeNetwork/Shiori,TomlDecode and TomlRow derive macros for Shiori's par-toml decoder
+2026-12-29T06:01:21.253512Z,shiori-edit,0.1.0,0,0,https://github.com/ShirabeNetwork/Shiori,"Stream, slice and edit large TOML files with typed batch updates and parallel output"
+2026-12-29T06:01:23.366466Z,par-toml,0.1.0,0,0,https://github.com/ShirabeNetwork/Shiori,"Shiori's parallel TOML decoder for large arrays and tables, with typed rows and borrowed strings"
+2026-12-29T06:02:17.016737Z,hyperlane-benchmarks,24.136.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,Reproducible multi-protocol benchmark tools for Hyperlane.
+2026-12-29T06:04:15.891737Z,sa-token-oauth2,0.2.2,0,0,https://github.com/sa-tokens/sa-token-rust.git,OAuth2 authorization server for sa-token-rust
+2026-12-29T06:04:27.223294Z,sa-token-sso,0.2.2,0,0,https://github.com/sa-tokens/sa-token-rust.git,Single sign-on for sa-token-rust
+2026-12-29T06:04:37.785443Z,sa-token-online,0.2.2,0,0,https://github.com/sa-tokens/sa-token-rust.git,"Online users, WebSocket authentication and distributed sessions for sa-token-rust"
+2026-12-29T06:06:31.23239Z,vectradb,0.1.0,0,0,https://github.com/Smitbafna/vectradb,"A modular vector database engine with exact and approximate (HNSW) nearest-neighbor search, optional int8 quantization, collections, and snapshot persistence."
+2026-12-29T06:07:46.523885Z,pspsps,0.2.0,0,0,https://github.com/amaanq/pspsps,Native multi-host system monitor over SSH
+2026-12-29T06:07:49.518385Z,ternary-crystal,0.1.0,0,0,https://github.com/SuperInstance/ternary-crystal,"Crystallography and lattice symmetry in ternary space — point groups, space groups, Brillouin zones"
+2026-12-29T06:08:17.703565Z,vorqalux-rx,0.4.0,0,0,https://github.com/freeKC/VORQALUX,"Receive a file sent by light, from a screen to a camera: decodes camera images, rebuilds the file and checks its SHA-256. Experimental 0.x API."
+2026-12-29T06:09:49.58977Z,thin-rust-time,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Reserved package for the thin-rust RFC 3339 date and time library
+2026-12-29T06:18:51.412603Z,ternary-lattice-gc,0.1.0,0,0,https://github.com/SuperInstance/ternary-lattice-gc,Lattice-based garbage collection for GPU object graphs with ternary liveness
+2026-12-29T06:19:17.992979Z,subframe-metrics,0.1.0,0,0,https://github.com/platevault/platevault,"Background, noise, Gaussian PSF fit and half-flux radius over a caller-supplied grid of astronomical image samples."
+2026-12-29T06:22:02.628337Z,web-doctor-core,0.0.1,0,0,https://github.com/salasebas/web-doctor,"Rule definitions, diagnostics, and reports for Rust web framework analyzers."
+2026-12-29T06:22:04.762913Z,axum-doctor,0.0.1,0,0,https://github.com/salasebas/web-doctor,Static production-readiness checks for Axum applications.
+2026-12-29T06:22:05.877079Z,web-doctor,0.0.1,0,0,https://github.com/salasebas/web-doctor,"Static diagnostics for Rust web backends, starting with Axum."
