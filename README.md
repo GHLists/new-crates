@@ -8,103 +8,79 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 11:18 UTC
+## Latest list — 2026-12-29 12:18 UTC
 
-New crates published between 2026-12-29 10:18 UTC and 2026-12-29 11:18 UTC.
+New crates published between 2026-12-29 11:18 UTC and 2026-12-29 12:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-29T11-18-43-998697Z.csv)
+[Full CSV](data/new-crates-2026-12-29T12-18-42-222324Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-29 10:19:18 | [e-fixed](https://crates.io/crates/e-fixed) | 0.1.0 | 0 | Anytime-valid e-processes in integer fixed point: a betting martingale kept in… |
-| 2026-12-29 10:19:25 | [honest-silence](https://crates.io/crates/honest-silence) | 0.1.0 | 0 | Tell a quiet stream from a dead one. A deadband gate with a certified error ban… |
-| 2026-12-29 10:19:33 | [actor-clocks](https://crates.io/crates/actor-clocks) | 0.1.0 | 0 | Each actor on its own clock: sourced time windows, per-clock offsets known only… |
-| 2026-12-29 10:19:51 | [lpg](https://crates.io/crates/lpg) | 0.2.0 | 0 | An embeddable, persistent labeled property graph database, queried with GQL (IS… |
-| 2026-12-29 10:19:56 | [easydown-tiktok-keys](https://crates.io/crates/easydown-tiktok-keys) | 0.1.0 | 0 | Borrowed TikTok post and share keys for deduplicating video and photo import qu… |
-| 2026-12-29 10:20:04 | [scx-surface](https://crates.io/crates/scx-surface) | 0.1.0 | 0 | The surface kinds of scx: plane, cylinder, cone, sphere, torus, NURBS, and revo… |
-| 2026-12-29 10:21:40 | [nsh-passkey](https://crates.io/crates/nsh-passkey) | 0.1.0 | 0 | FIDO2 / WebAuthn Passkey ceremony engine, verifier, and Native Shell module |
-| 2026-12-29 10:21:44 | [nsh-passkey-android](https://crates.io/crates/nsh-passkey-android) | 0.1.0 | 0 | Android androidx.credentials.CredentialManager adapter for nsh-passkey |
-| 2026-12-29 10:21:48 | [nsh-passkey-apple](https://crates.io/crates/nsh-passkey-apple) | 0.1.0 | 0 | Apple ASAuthorizationController adapter for nsh-passkey |
-| 2026-12-29 10:21:51 | [nsh-passkey-windows](https://crates.io/crates/nsh-passkey-windows) | 0.1.0 | 0 | Windows Hello WebAuthn (webauthn.h) adapter for nsh-passkey |
-| 2026-12-29 10:22:16 | [ant-colony](https://crates.io/crates/ant-colony) | 0.1.0 | 0 | Ant colony optimization with pheromone trails, ACS, MMAS, and TSP solving |
-| 2026-12-29 10:22:21 | [adaptif-gatotkaca-arc](https://crates.io/crates/adaptif-gatotkaca-arc) | 0.1.0 | 0 | Intrusive reference-counted pointers with a 32-bit or 64-bit count inside the v… |
-| 2026-12-29 10:22:22 | [adaptif-gatotkaca-threadpool-interface](https://crates.io/crates/adaptif-gatotkaca-threadpool-interface) | 0.1.0 | 0 | The BlockingExecutor trait: the interface of a blocking thread pool, with no de… |
-| 2026-12-29 10:26:11 | [tritan-codec](https://crates.io/crates/tritan-codec) | 0.1.0 | 0 | Time-series codecs for TritanDB: ALP and ALP-RD floats, FOR and delta integers… |
-| 2026-12-29 10:26:14 | [tritan-format](https://crates.io/crates/tritan-format) | 0.1.0 | 0 | TritanDB on-disk formats: columnar blocks with summaries, segment files, block… |
-| 2026-12-29 10:26:17 | [tritan-storage](https://crates.io/crates/tritan-storage) | 0.1.0 | 0 | TritanDB storage engine: WAL, catalog, head buffers, sealing, partitions, recov… |
-| 2026-12-29 10:26:20 | [tritan-query](https://crates.io/crates/tritan-query) | 0.1.0 | 0 | TritanDB query engine: tag filters, raw scans, aggregates from block summaries,… |
-| 2026-12-29 10:26:23 | [tritan](https://crates.io/crates/tritan) | 0.1.0 | 0 | TritanDB: a minimal, fast, embedded time-series database |
-| 2026-12-29 10:26:41 | [kyu-macros](https://crates.io/crates/kyu-macros) | 0.0.1-rc.1 | 0 | Pure-Rust IDE-ready cue_include! proc-macro for kyu |
-| 2026-12-29 10:27:11 | [reforge-aa-escape](https://crates.io/crates/reforge-aa-escape) | 0.1.0 | 0 | Decode a Debian AppArmor profile escape or bounded number and report the value… |
-| 2026-12-29 10:27:32 | [kedgeflow](https://crates.io/crates/kedgeflow) | 0.9.0 | 0 | Bounded reference gateway for proposed KedgeFlow v0.9 profiles |
-| 2026-12-29 10:30:04 | [scx-brep](https://crates.io/crates/scx-brep) | 0.1.0 | 0 | The boundary representation: ids, records, the finished Brep and the editable D… |
-| 2026-12-29 10:33:18 | [branch-bound](https://crates.io/crates/branch-bound) | 0.1.0 | 0 | Branch and bound framework with node selection, bounding, pruning, and integer… |
-| 2026-12-29 10:36:15 | [aoba-serial](https://crates.io/crates/aoba-serial) | 0.1.0 | 0 | serialport-4 shaped serial port API backed by serial2, for aoba and OpenHarmony… |
-| 2026-12-29 10:36:37 | [tritan-server](https://crates.io/crates/tritan-server) | 0.1.0 | 0 | TritanDB server: InfluxDB line protocol, Prometheus remote write and query API,… |
-| 2026-12-29 10:36:41 | [kyu](https://crates.io/crates/kyu) | 0.0.1-rc.1 | 0 | Lossless CUE-to-Rust code generator with Schema IR, pure-Rust and Go frontends,… |
-| 2026-12-29 10:37:08 | [mt4-wire](https://crates.io/crates/mt4-wire) | 0.1.0 | 0 | Shared repr(C) Direct3D 12 command stream, generational handles, and Wine unixl… |
-| 2026-12-29 10:37:13 | [mt4-dxbc](https://crates.io/crates/mt4-dxbc) | 0.1.0 | 0 | Clean-room, zero-LLVM, pure-Rust DXBC Shader Model 4.0/5.0/5.1 to Apple Metal S… |
-| 2026-12-29 10:37:19 | [mt4-ir](https://crates.io/crates/mt4-ir) | 0.1.0 | 0 | Pure safe Rust Direct3D 12 command stream decoder, TBDR pass optimizer, and App… |
-| 2026-12-29 10:37:30 | [mt4-dxil](https://crates.io/crates/mt4-dxil) | 0.1.0 | 0 | Clean-room, zero-LLVM, pure-Rust DXIL (LLVM 3.7 bitcode, SM6.0-6.6) to Apple Me… |
-| 2026-12-29 10:37:50 | [kunita](https://crates.io/crates/kunita) | 0.1.0-alpha.1 | 0 | Computational stochastic analysis: simulation, rough stochastic geometry, and s… |
-| 2026-12-29 10:37:55 | [reforge-aa-mount-flags](https://crates.io/crates/reforge-aa-mount-flags) | 0.1.0 | 0 | Inspect decoded Debian AppArmor mount options for conflicting flags, unrecogniz… |
-| 2026-12-29 10:40:03 | [scx-forms-model](https://crates.io/crates/scx-forms-model) | 0.1.0 | 0 | A Forms control cage as plain data (points, faces, creases, corners, pins, seam… |
-| 2026-12-29 10:40:23 | [tokito-pcb-io](https://crates.io/crates/tokito-pcb-io) | 0.1.1 | 0 | Tokito PCB parsing, outline validation, footprint geometry and VRML and STEP me… |
-| 2026-12-29 10:44:20 | [branch-prediction](https://crates.io/crates/branch-prediction) | 0.1.0 | 0 | Branch Prediction — Rust implementation with the SuperInstance polyformalism ca… |
-| 2026-12-29 10:44:56 | [mt4-sys](https://crates.io/crates/mt4-sys) | 0.1.0 | 0 | Low-level Objective-C Metal 4 C-ABI bridge and raw Rust FFI bindings for Apple… |
-| 2026-12-29 10:46:15 | [chemilva-transport](https://crates.io/crates/chemilva-transport) | 0.3.0 | 0 | Offline checks for carrying dangerous goods, starting with Japan's Fire Service… |
-| 2026-12-29 10:46:17 | [chemilva-classify](https://crates.io/crates/chemilva-classify) | 0.3.0 | 0 | Rule-based GHS hazard classification of mixtures from published ingredient cate… |
-| 2026-12-29 10:46:41 | [kyu-cli](https://crates.io/crates/kyu-cli) | 0.0.1-rc.1 | 0 | Command-line interface for kyu CUE-to-Rust code generation |
-| 2026-12-29 10:46:43 | [sptfydl-lib](https://crates.io/crates/sptfydl-lib) | 0.4.2 | 0 | a library to help with download spotify links |
-| 2026-12-29 10:47:53 | [mt4-hal](https://crates.io/crates/mt4-hal) | 0.1.0 | 0 | Safe RAII Rust Metal 4 HAL with compiler-checked Send/Sync contracts for parall… |
-| 2026-12-29 10:49:00 | [reforge-aa-mount-rule](https://crates.io/crates/reforge-aa-mount-rule) | 0.1.0 | 0 | Build decoded Debian AppArmor mount rules and preview their required flags, opt… |
-| 2026-12-29 10:50:03 | [scx-forms](https://crates.io/crates/scx-forms) | 0.1.0 | 0 | Forms geometry: control cages and their subdivision limits, pipes, guide curves… |
-| 2026-12-29 10:52:35 | [tokito-pcb](https://crates.io/crates/tokito-pcb) | 0.1.1 | 0 | Tokito PCB engine for parsing boards, inspecting geometry and exporting placeme… |
-| 2026-12-29 10:54:29 | [bomsmith-model](https://crates.io/crates/bomsmith-model) | 0.1.0 | 0 | The RDF graph, the JSON values, and the vocabulary of SPDX 3.0.1 that the crate… |
-| 2026-12-29 10:54:33 | [bomsmith-check](https://crates.io/crates/bomsmith-check) | 0.1.0 | 0 | Checks an SPDX 3.0.1 document against the SPDX model and rule packs. The interf… |
-| 2026-12-29 10:54:37 | [bomsmith-fmt-cdx](https://crates.io/crates/bomsmith-fmt-cdx) | 0.1.0 | 0 | Reads and writes CycloneDX 1.6 in JSON |
-| 2026-12-29 10:54:41 | [bomsmith-fmt-spdx2](https://crates.io/crates/bomsmith-fmt-spdx2) | 0.1.0 | 0 | Reads and writes SPDX 2.3 in JSON and tag-value |
-| 2026-12-29 10:54:45 | [bomsmith-fmt-spdx3](https://crates.io/crates/bomsmith-fmt-spdx3) | 0.1.0 | 0 | Reads and writes SPDX 3.0.1 in JSON-LD |
-| 2026-12-29 10:55:22 | [genetic-search](https://crates.io/crates/genetic-search) | 0.1.0 | 0 | Genetic algorithm engine with selection, crossover, mutation, and convergence d… |
-| 2026-12-29 10:57:58 | [wwr-gen](https://crates.io/crates/wwr-gen) | 0.1.0 | 0 | Code generation for wwr |
-| 2026-12-29 10:58:02 | [wwr-runtime](https://crates.io/crates/wwr-runtime) | 0.1.0 | 0 | runtime code for wwr |
-| 2026-12-29 10:58:04 | [wwr](https://crates.io/crates/wwr) | 0.1.0 | 0 | Generate rust bindgen from Wesl shaders |
-| 2026-12-29 10:58:09 | [mt4-shader](https://crates.io/crates/mt4-shader) | 0.1.0 | 0 | Unified Direct3D shader translation layer dispatching pure-Rust DXBC/DXIL to MS… |
-| 2026-12-29 10:59:22 | [bomsmith-convert](https://crates.io/crates/bomsmith-convert) | 0.1.0 | 0 | Converts SBOMs between SPDX 2.3, SPDX 3.0.1, and CycloneDX 1.6, and lists the l… |
-| 2026-12-29 10:59:29 | [bitview_website_media](https://crates.io/crates/bitview_website_media) | 5.202612.6 | 0 | Pictures and films of Bitview's website, a major version for each part: carried… |
-| 2026-12-29 10:59:55 | [bitview_alloc](https://crates.io/crates/bitview_alloc) | 2026.12.6 | 0 | mimalloc allocator and eager memory collection for Bitview |
-| 2026-12-29 10:59:58 | [bitview_lsm_tree](https://crates.io/crates/bitview_lsm_tree) | 2026.12.6 | 0 | Bitview-maintained fork of lsm-tree 3.1.10, a minimal log-structured merge tree… |
-| 2026-12-29 11:00:02 | [bitview_fjall](https://crates.io/crates/bitview_fjall) | 2026.12.6 | 0 | Bitview-maintained fork of Fjall 3.1.13, an embeddable log-structured key-value… |
-| 2026-12-29 11:00:03 | [scx-profile](https://crates.io/crates/scx-profile) | 0.1.0 | 0 | Loose profile data (segments, loops, regions) and loose sketch planes, holding… |
-| 2026-12-29 11:00:05 | [bitview_exit](https://crates.io/crates/bitview_exit) | 2026.12.6 | 0 | Graceful process shutdown coordination for Bitview |
-| 2026-12-29 11:00:07 | [reforge-aa-mount-expand](https://crates.io/crates/reforge-aa-mount-expand) | 0.1.0 | 0 | Preview variable expansion in decoded Debian AppArmor mount rules and locate th… |
-| 2026-12-29 11:01:07 | [bitview_pco](https://crates.io/crates/bitview_pco) | 2026.12.6 | 0 | Bitview-maintained fork of PCO 1.0.3, numerical sequence compression |
-| 2026-12-29 11:03:59 | [cloud139-interactive](https://crates.io/crates/cloud139-interactive) | 7.0.0 | 0 | Internal terminal client and background service for cloud139-cli |
-| 2026-12-29 11:06:25 | [grand-pattern-core](https://crates.io/crates/grand-pattern-core) | 0.1.0 | 0 | The unified Grand Pattern core — mono vibe, pluggable JEPA, venue-as-agent, top… |
-| 2026-12-29 11:07:50 | [mt4-core](https://crates.io/crates/mt4-core) | 0.1.0 | 0 | Clean-room Direct3D 12 to Apple Metal 4 runtime engine: bindless heaps, sharded… |
-| 2026-12-29 11:09:31 | [bomsmith-validate](https://crates.io/crates/bomsmith-validate) | 0.1.0 | 0 | Validates SPDX 2.3, SPDX 3.0.1, and CycloneDX 1.6 documents. The interface can… |
-| 2026-12-29 11:09:56 | [precono](https://crates.io/crates/precono) | 0.1.0 | 0 | Precono engine: schema-driven diagnostics and logging-channel message contract |
-| 2026-12-29 11:10:03 | [scx-planar](https://crates.io/crates/scx-planar) | 0.1.0 | 0 | Planar profiles of lines and circular arcs: validated regions (closed, apart, n… |
-| 2026-12-29 11:10:06 | [soro-core](https://crates.io/crates/soro-core) | 0.0.0 | 0 | Sans-IO catalog manifest, lockfile, target filters, and sync planner for soro |
-| 2026-12-29 11:10:15 | [soro-daemon](https://crates.io/crates/soro-daemon) | 0.0.0 | 0 | Per-user unixd background refresh daemon and socket client for soro |
-| 2026-12-29 11:10:25 | [soro-forge](https://crates.io/crates/soro-forge) | 0.0.0 | 0 | Batched forge probing, immutable repo ID tracking, mirror setup, and release sy… |
-| 2026-12-29 11:11:10 | [bitview_error](https://crates.io/crates/bitview_error) | 2026.12.6 | 0 | Errors used throughout Bitview |
-| 2026-12-29 11:11:51 | [zengate-types](https://crates.io/crates/zengate-types) | 0.0.1 | 0 | Protocol types for the OpenID AuthZEN Authorization API 1.0 |
-| 2026-12-29 11:12:05 | [tunbay-proto](https://crates.io/crates/tunbay-proto) | 0.1.0 | 0 | Shared wire protocol frames, validation helpers, and API DTOs for Tunbay |
-| 2026-12-29 11:12:40 | [zengate-client](https://crates.io/crates/zengate-client) | 0.0.1 | 0 | Fail-closed HTTP client for OpenID AuthZEN Authorization API 1.0 policy decisio… |
-| 2026-12-29 11:12:52 | [zengate-pdp](https://crates.io/crates/zengate-pdp) | 0.0.1 | 0 | Policy decision point kit for the OpenID AuthZEN Authorization API 1.0: Pdp tra… |
-| 2026-12-29 11:12:59 | [zengate-axum](https://crates.io/crates/zengate-axum) | 0.0.1 | 0 | axum enforcement middleware backed by an OpenID AuthZEN policy decision point |
-| 2026-12-29 11:13:16 | [nsh-map](https://crates.io/crates/nsh-map) | 0.1.0 | 0 | Interactive Web Mercator tile, GeoJSON, marker, and polyline map module and Map… |
-| 2026-12-29 11:13:50 | [zengate-cedar](https://crates.io/crates/zengate-cedar) | 0.0.1 | 0 | Cedar policy engine adapter for zengate OpenID AuthZEN policy decision points |
-| 2026-12-29 11:13:54 | [zengate-conformance](https://crates.io/crates/zengate-conformance) | 0.0.1 | 0 | Conformance fixtures and checks for OpenID AuthZEN Authorization API 1.0 implem… |
-| 2026-12-29 11:14:00 | [proofsense](https://crates.io/crates/proofsense) | 0.2.0 | 0 | Proof-linting against reviewable literature |
-| 2026-12-29 11:15:37 | [nsh-map-linux](https://crates.io/crates/nsh-map-linux) | 0.1.0 | 0 | Linux (GTK 4, WebKitGTK 6.0) NativeView adapter for nsh-map |
-| 2026-12-29 11:16:18 | [tunbay-edge](https://crates.io/crates/tunbay-edge) | 0.1.0 | 0 | Edge relay server for Tunbay with TLS/TCP tunneling, SQLite WAL buffering, repl… |
-| 2026-12-29 11:16:36 | [tunbay](https://crates.io/crates/tunbay) | 0.1.0 | 0 | CLI client and stdio MCP server for Tunbay webhook debugger & tunnel |
-| 2026-12-29 11:17:00 | [nsh-map-apple](https://crates.io/crates/nsh-map-apple) | 0.1.0 | 0 | iOS, Mac Catalyst and macOS NativeView adapter for nsh-map |
-| 2026-12-29 11:17:29 | [lau-optimal-control](https://crates.io/crates/lau-optimal-control) | 0.1.0 | 0 | Optimal control theory: LQR, Riccati equations, Pontryagin's maximum principle,… |
-| 2026-12-29 11:18:24 | [nsh-map-windows](https://crates.io/crates/nsh-map-windows) | 0.1.0 | 0 | Windows WebView2 NativeView adapter for nsh-map |
-| 2026-12-29 11:18:37 | [kryptonvcs](https://crates.io/crates/kryptonvcs) | 0.0.1 | 0 | Core library for KryptonVCS, a post-quantum encrypted version control and produ… |
+| 2026-12-29 11:19:37 | [soro-git](https://crates.io/crates/soro-git) | 0.0.0 | 0 | Pure-Rust Git probing, pack fetch, Smart HTTP ref-lease push, and checkouts for… |
+| 2026-12-29 11:19:37 | [bomsmith-compare](https://crates.io/crates/bomsmith-compare) | 0.1.0 | 0 | Compares, merges, and slices SBOMs in the SPDX 3.0.1 model, and writes third-pa… |
+| 2026-12-29 11:20:04 | [scx-ssi](https://crates.io/crates/scx-ssi) | 0.1.0 | 0 | Surface-surface intersection |
+| 2026-12-29 11:21:10 | [bitview_logger](https://crates.io/crates/bitview_logger) | 2026.12.6 | 0 | Tracing setup with a console and daily log files |
+| 2026-12-29 11:21:39 | [tween2d_core](https://crates.io/crates/tween2d_core) | 0.1.1 | 0 | Tween2d's math library |
+| 2026-12-29 11:21:40 | [tween2d_render](https://crates.io/crates/tween2d_render) | 0.1.1 | 0 | Tween2d's rendering library |
+| 2026-12-29 11:21:43 | [tween2d_skeleton](https://crates.io/crates/tween2d_skeleton) | 0.1.1 | 0 | Tween2d's skeleton library |
+| 2026-12-29 11:21:45 | [tween2d_skeleton_asset](https://crates.io/crates/tween2d_skeleton_asset) | 0.1.1 | 0 | Tween2d's skeleton file loader |
+| 2026-12-29 11:21:46 | [tween2d_skeleton_render](https://crates.io/crates/tween2d_skeleton_render) | 0.1.1 | 0 | Tween2d's skeleton renderer |
+| 2026-12-29 11:22:50 | [nsh-map-gpui](https://crates.io/crates/nsh-map-gpui) | 0.1.0 | 0 | GPUI NativeView adapter for nsh-map |
+| 2026-12-29 11:23:49 | [aimux-devtools](https://crates.io/crates/aimux-devtools) | 0.9.0 | 0 | Recording, replay, session tracking, cache-audit trace middleware, and logging… |
+| 2026-12-29 11:28:34 | [simplicial-agent](https://crates.io/crates/simplicial-agent) | 0.1.0 | 0 | Simplicial complexes modeling agent collaboration topology |
+| 2026-12-29 11:29:43 | [soro-sdk](https://crates.io/crates/soro-sdk) | 0.0.0 | 0 | Public workspace SDK, scheduler, task runner, hooks, and facade for soro |
+| 2026-12-29 11:29:44 | [bomsmith](https://crates.io/crates/bomsmith) | 0.1.0 | 0 | Converts SBOMs between SPDX 2.3, SPDX 3.0.1, and CycloneDX 1.6, validates them,… |
+| 2026-12-29 11:30:05 | [scx-bodyq](https://crates.io/crates/scx-bodyq) | 0.1.0 | 0 | Queries of a body: which region or boundary entity a point lies in |
+| 2026-12-29 11:30:16 | [rustopt](https://crates.io/crates/rustopt) | 0.1.0 | 0 | Size-aware release-profile ablation and binary-size budget gates for Rust proje… |
+| 2026-12-29 11:30:22 | [kryptonvcs-cli](https://crates.io/crates/kryptonvcs-cli) | 0.0.1 | 0 | Official command-line client for KryptonVCS. |
+| 2026-12-29 11:30:48 | [viewr](https://crates.io/crates/viewr) | 0.1.0 | 0 | Ready-made components for egui: forms, tables, menus, dialogs and window parts,… |
+| 2026-12-29 11:31:08 | [bitview_oracle](https://crates.io/crates/bitview_oracle) | 2026.12.6 | 0 | BTC/USD price tracking from round-dollar transaction-output patterns |
+| 2026-12-29 11:31:43 | [warpin-process-sandbox](https://crates.io/crates/warpin-process-sandbox) | 0.1.0 | 0 | Isolated process-group sandbox runner with 2 MiB UTF-8-safe ring logs, loopback… |
+| 2026-12-29 11:31:54 | [warpin-ui-observer](https://crates.io/crates/warpin-ui-observer) | 0.1.0 | 0 | Pure Rust loopback-guarded CDP headless web observer and PID-bound macOS native… |
+| 2026-12-29 11:32:05 | [tween2d_bevy](https://crates.io/crates/tween2d_bevy) | 0.1.1 | 0 | 2D skeletal animation for Bevy |
+| 2026-12-29 11:34:29 | [zengate-mcp](https://crates.io/crates/zengate-mcp) | 0.0.1 | 0 | OpenID AuthZEN authorization binding for Model Context Protocol servers |
+| 2026-12-29 11:34:40 | [zengate](https://crates.io/crates/zengate) | 0.0.1 | 0 | OpenID AuthZEN Authorization API 1.0 toolkit: types, PDP kit, Cedar adapter, PE… |
+| 2026-12-29 11:34:57 | [relega-cluster](https://crates.io/crates/relega-cluster) | 0.1.0 | 0 | Sans-I/O replication and deterministic simulation for Relega actors |
+| 2026-12-29 11:35:06 | [xdefend-console](https://crates.io/crates/xdefend-console) | 0.1.0 | 0 | The Xtarwall console plug-in for the XDefend Rust guard: signed rule-match even… |
+| 2026-12-29 11:35:11 | [relega-discord-types](https://crates.io/crates/relega-discord-types) | 0.1.0 | 0 | Pure no_std Discord API v10 models, Snowflakes, Permissions, Gateway v10, Voice… |
+| 2026-12-29 11:35:28 | [relega-macros](https://crates.io/crates/relega-macros) | 0.1.0 | 0 | Derive macros for statically typed Relega scenes |
+| 2026-12-29 11:36:01 | [relega-telegram-types](https://crates.io/crates/relega-telegram-types) | 0.1.0 | 0 | Pure, generated Telegram Bot API data types and spec metadata for Relega |
+| 2026-12-29 11:37:03 | [relega-core](https://crates.io/crates/relega-core) | 0.1.0 | 0 | Typed actors, plugins, routes and scenes with optional Telegram bindings |
+| 2026-12-29 11:38:55 | [relega-discord-activities](https://crates.io/crates/relega-discord-activities) | 0.1.0 | 0 | Discord Embedded App (Activities) OAuth2 PKCE token exchange, PRIMARY_ENTRY_POI… |
+| 2026-12-29 11:39:38 | [superinstance-splay-tree](https://crates.io/crates/superinstance-splay-tree) | 0.1.0 | 0 | Splay tree with zig/zig-zig/zig-zag operations, amortized O(log n) access, spli… |
+| 2026-12-29 11:39:44 | [soro](https://crates.io/crates/soro) | 0.0.0 | 0 | Sync Git workspaces, mirrors, and tasks from one file |
+| 2026-12-29 11:40:03 | [scx-record](https://crates.io/crates/scx-record) | 0.1.0 | 0 | The record format, bytes and text, for bodies and their geometry |
+| 2026-12-29 11:41:10 | [bitview_api](https://crates.io/crates/bitview_api) | 2026.12.6 | 0 | Query protocol and schema types shared throughout Bitview |
+| 2026-12-29 11:46:03 | [oxiview-platform-web](https://crates.io/crates/oxiview-platform-web) | 0.0.1-beta.1 | 0 | Browser canvas, input, text editing, and event-loop adapter for oxiview on WebA… |
+| 2026-12-29 11:46:26 | [fm-bridge](https://crates.io/crates/fm-bridge) | 0.2.0 | 0 | Async Rust bindings for Apple's on-device Foundation Models, via a Swift helper. |
+| 2026-12-29 11:46:26 | [ai-pool](https://crates.io/crates/ai-pool) | 0.4.0 | 0 | Fault-tolerant client for OpenAI-compatible APIs with key pooling, rotation, pe… |
+| 2026-12-29 11:47:16 | [relega-discord-client](https://crates.io/crates/relega-discord-client) | 0.1.0 | 0 | Transport-independent no_std Discord REST API v10 client (all 250 OpenAPI opera… |
+| 2026-12-29 11:47:29 | [oxiview-luminous](https://crates.io/crates/oxiview-luminous) | 0.0.1-beta.1 | 0 | Luminous Precision controls, kinetic typography, glass surfaces, and live telem… |
+| 2026-12-29 11:48:45 | [paternity](https://crates.io/crates/paternity) | 0.1.0 | 0 | A paternity test for code. Finds out whether a rewrite was derived from an orig… |
+| 2026-12-29 11:50:03 | [scx-mass](https://crates.io/crates/scx-mass) | 0.1.0 | 0 | Mass properties of a body: volume, area, moments, by boundary integrals over it… |
+| 2026-12-29 11:50:48 | [bayesian_inference](https://crates.io/crates/bayesian_inference) | 0.1.0 | 0 | Bayesian Inference — Rust implementation with the SuperInstance polyformalism c… |
+| 2026-12-29 11:51:07 | [bitview_cpfp](https://crates.io/crates/bitview_cpfp) | 2026.12.6 | 0 | Ancestor-set linearization of CPFP transaction clusters |
+| 2026-12-29 11:52:21 | [nsh-pixijs](https://crates.io/crates/nsh-pixijs) | 0.0.0 | 0 | PixiJS integration for Native Shell (NSH) |
+| 2026-12-29 11:52:32 | [avngr](https://crates.io/crates/avngr) | 0.1.0 | 0 | AVNGR - a tiny transpiled language that compiles to Rust (Tokio + Axum + sqlx +… |
+| 2026-12-29 11:57:18 | [relega-discord-gateway](https://crates.io/crates/relega-discord-gateway) | 0.1.0 | 0 | Sans-I/O Discord Gateway v10 state machine, sharding coordinator, zlib/zstd str… |
+| 2026-12-29 11:59:17 | [euv-showcase](https://crates.io/crates/euv-showcase) | 0.78.4 | 0 | Cross-platform native showcase application demonstrating euv fine-grained react… |
+| 2026-12-29 11:59:20 | [euv-benchmarks](https://crates.io/crates/euv-benchmarks) | 0.78.4 | 0 | Reproducible CPU, layout, rasterization, and allocation benchmarks for the cros… |
+| 2026-12-29 12:00:03 | [scx-check](https://crates.io/crates/scx-check) | 0.1.0 | 0 | The body contract: a manifold, closed, outward body, proved |
+| 2026-12-29 12:01:07 | [bitview_rpc](https://crates.io/crates/bitview_rpc) | 2026.12.6 | 0 | A Bitcoin Core JSON-RPC client with retries and cookie refresh |
+| 2026-12-29 12:01:50 | [bayesian-update](https://crates.io/crates/bayesian-update) | 0.1.0 | 0 | Bayesian belief updating with conjugate priors, credible intervals, and Kalman… |
+| 2026-12-29 12:03:25 | [tinbox-proto](https://crates.io/crates/tinbox-proto) | 0.3.0 | 0 | Cross-platform host/guest RPC, exec, and proxy wire protocol for Tinbox |
+| 2026-12-29 12:04:21 | [token-trigger](https://crates.io/crates/token-trigger) | 0.2.0 | 0 | Start subscription usage windows with a minimal request |
+| 2026-12-29 12:04:28 | [tinbox](https://crates.io/crates/tinbox) | 0.3.0 | 0 | Lightweight native Windows microVM container engine (WHPX & OpenVMM) with OCI v… |
+| 2026-12-29 12:05:39 | [tinbox-ui](https://crates.io/crates/tinbox-ui) | 0.3.0 | 0 | OrbStack-style native Windows desktop GUI for tinbox (egui/eframe) |
+| 2026-12-29 12:07:21 | [relega-discord-voice](https://crates.io/crates/relega-discord-voice) | 0.1.0 | 0 | Pure-Rust Discord Voice Gateway v8 FSM, AEAD RTP transport encryption, DAVE E2E… |
+| 2026-12-29 12:09:20 | [tldextract-rs-core](https://crates.io/crates/tldextract-rs-core) | 0.2.0 | 0 | Fast, zero-dependency Rust drop-in replacement for tldextract. |
+| 2026-12-29 12:10:03 | [scx-stitch](https://crates.io/crates/scx-stitch) | 0.1.0 | 0 | Stitching sheets into one body: vertices and edges within coincidence identified |
+| 2026-12-29 12:11:12 | [bitview_store](https://crates.io/crates/bitview_store) | 2026.12.6 | 0 | Typed fjall key-value stores with version checks and batched ingestion |
+| 2026-12-29 12:11:21 | [coap-verified-dtls](https://crates.io/crates/coap-verified-dtls) | 0.3.0 | 0 | A copy of dimpl 0.10.0 (DTLS 1.2/1.3, sans-I/O) with the changes that CoAP need… |
+| 2026-12-29 12:11:25 | [coap-verified](https://crates.io/crates/coap-verified) | 0.3.0 | 0 | Strict, sans-I/O CoAP (RFC 7252) codec and server core for devices, servers and… |
+| 2026-12-29 12:12:53 | [spacetime-rs](https://crates.io/crates/spacetime-rs) | 0.1.0 | 0 | Relativity in Rust — Lorentz transforms, spacetime metrics, geodesics, energy-m… |
+| 2026-12-29 12:17:20 | [relega-telegram-client](https://crates.io/crates/relega-telegram-client) | 0.1.0 | 0 | Typed Telegram Bot API requests and a transport-independent JSON client |
+| 2026-12-29 12:18:32 | [siltmark-core](https://crates.io/crates/siltmark-core) | 1.1.0 | 0 | Pure domain types, detectors, dormancy scorer, and action planner for Siltmark |
 
 ## Data source
 

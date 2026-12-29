@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T11:19:37.038566Z,soro-git,0.0.0,0,0,https://github.com/victor-software-house/soro,"Pure-Rust Git probing, pack fetch, Smart HTTP ref-lease push, and checkouts for soro"
+2026-12-29T11:19:37.778888Z,bomsmith-compare,0.1.0,0,0,https://github.com/KazuyoshiAkiyama/bomsmith,"Compares, merges, and slices SBOMs in the SPDX 3.0.1 model, and writes third-party notices. The interface can change in any version."
+2026-12-29T11:20:04.073514Z,scx-ssi,0.1.0,0,0,https://github.com/tangency-labs/scx,Surface-surface intersection
+2026-12-29T11:21:10.033924Z,bitview_logger,2026.12.6,0,0,https://github.com/bitvieworg/bitview,Tracing setup with a console and daily log files
+2026-12-29T11:21:39.972787Z,tween2d_core,0.1.1,0,0,https://github.com/Lior-Dahapour/Tween2d,Tween2d's math library
+2026-12-29T11:21:40.81647Z,tween2d_render,0.1.1,0,0,https://github.com/Lior-Dahapour/Tween2d,Tween2d's rendering library
+2026-12-29T11:21:43.367805Z,tween2d_skeleton,0.1.1,0,0,https://github.com/Lior-Dahapour/Tween2d,Tween2d's skeleton library
+2026-12-29T11:21:45.520726Z,tween2d_skeleton_asset,0.1.1,0,0,https://github.com/Lior-Dahapour/Tween2d,Tween2d's skeleton file loader
+2026-12-29T11:21:46.517378Z,tween2d_skeleton_render,0.1.1,0,0,https://github.com/Lior-Dahapour/Tween2d,Tween2d's skeleton renderer
+2026-12-29T11:22:50.92123Z,nsh-map-gpui,0.1.0,0,0,https://github.com/honsunrise/nsh-map,GPUI NativeView adapter for nsh-map
+2026-12-29T11:23:49.832245Z,aimux-devtools,0.9.0,0,0,,"Recording, replay, session tracking, cache-audit trace middleware, and logging subscriber initialization for aimux"
+2026-12-29T11:28:34.602146Z,simplicial-agent,0.1.0,0,0,https://github.com/SuperInstance/simplicial-agent,Simplicial complexes modeling agent collaboration topology
+2026-12-29T11:29:43.551419Z,soro-sdk,0.0.0,0,0,https://github.com/victor-software-house/soro,"Public workspace SDK, scheduler, task runner, hooks, and facade for soro"
+2026-12-29T11:29:44.19966Z,bomsmith,0.1.0,0,0,https://github.com/KazuyoshiAkiyama/bomsmith,"Converts SBOMs between SPDX 2.3, SPDX 3.0.1, and CycloneDX 1.6, validates them, and checks them against rule packs"
+2026-12-29T11:30:05.519929Z,scx-bodyq,0.1.0,0,0,https://github.com/tangency-labs/scx,Queries of a body: which region or boundary entity a point lies in
+2026-12-29T11:30:16.296764Z,rustopt,0.1.0,0,0,https://github.com/LosEcher/rustopt,"Size-aware release-profile ablation and binary-size budget gates for Rust projects: plan a smaller artifact by actually building the variants, then fail the build when it grows past a budget."
+2026-12-29T11:30:22.081204Z,kryptonvcs-cli,0.0.1,0,0,https://github.com/KryptonVCS,Official command-line client for KryptonVCS.
+2026-12-29T11:30:48.490853Z,viewr,0.1.0,0,0,https://github.com/eleatools/viewr,"Ready-made components for egui: forms, tables, menus, dialogs and window parts, in five styles you can mix in one app"
+2026-12-29T11:31:08.476646Z,bitview_oracle,2026.12.6,0,0,https://github.com/bitvieworg/bitview,BTC/USD price tracking from round-dollar transaction-output patterns
+2026-12-29T11:31:43.126159Z,warpin-process-sandbox,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"Isolated process-group sandbox runner with 2 MiB UTF-8-safe ring logs, loopback-guarded readiness probes, macOS Seatbelt write guardrails, and sub-2s process-tree cleanup"
+2026-12-29T11:31:54.629768Z,warpin-ui-observer,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,Pure Rust loopback-guarded CDP headless web observer and PID-bound macOS native window capture and Accessibility (AXUIElement) observer for the Warpin Harness SDK
+2026-12-29T11:32:05.169451Z,tween2d_bevy,0.1.1,0,0,https://github.com/Lior-Dahapour/Tween2d,2D skeletal animation for Bevy
+2026-12-29T11:34:29.207025Z,zengate-mcp,0.0.1,0,0,https://github.com/ferriskey/zengate,OpenID AuthZEN authorization binding for Model Context Protocol servers
+2026-12-29T11:34:40.154986Z,zengate,0.0.1,0,0,https://github.com/ferriskey/zengate,"OpenID AuthZEN Authorization API 1.0 toolkit: types, PDP kit, Cedar adapter, PEP client and middleware"
+2026-12-29T11:34:57.22898Z,relega-cluster,0.1.0,0,0,https://github.com/bondiano/relega,Sans-I/O replication and deterministic simulation for Relega actors
+2026-12-29T11:35:06.785899Z,xdefend-console,0.1.0,0,0,https://github.com/xtarwall/xdefend,"The Xtarwall console plug-in for the XDefend Rust guard: signed rule-match events, pulls and slam (trap) events to your console, verified answers back to the guard, and signed decoy-touch reports. Th…"
+2026-12-29T11:35:11.450045Z,relega-discord-types,0.1.0,0,0,https://github.com/bondiano/relega,"Pure no_std Discord API v10 models, Snowflakes, Permissions, Gateway v10, Voice v8, Webhook Events, and Components V2 types for Relega"
+2026-12-29T11:35:28.844232Z,relega-macros,0.1.0,0,0,https://github.com/bondiano/relega,Derive macros for statically typed Relega scenes
+2026-12-29T11:36:01.095752Z,relega-telegram-types,0.1.0,0,0,https://github.com/bondiano/relega,"Pure, generated Telegram Bot API data types and spec metadata for Relega"
+2026-12-29T11:37:03.559388Z,relega-core,0.1.0,0,0,https://github.com/bondiano/relega,"Typed actors, plugins, routes and scenes with optional Telegram bindings"
+2026-12-29T11:38:55.976487Z,relega-discord-activities,0.1.0,0,0,https://github.com/bondiano/relega,"Discord Embedded App (Activities) OAuth2 PKCE token exchange, PRIMARY_ENTRY_POINT command builder, LAUNCH_ACTIVITY callback, and frame context validation"
+2026-12-29T11:39:38.240288Z,superinstance-splay-tree,0.1.0,0,0,https://github.com/SuperInstance/splay-tree-rs,"Splay tree with zig/zig-zig/zig-zag operations, amortized O(log n) access, split/merge, sequential access optimization"
+2026-12-29T11:39:44.407374Z,soro,0.0.0,0,0,https://github.com/victor-software-house/soro,"Sync Git workspaces, mirrors, and tasks from one file"
+2026-12-29T11:40:03.410829Z,scx-record,0.1.0,0,0,https://github.com/tangency-labs/scx,"The record format, bytes and text, for bodies and their geometry"
+2026-12-29T11:41:10.688881Z,bitview_api,2026.12.6,0,0,https://github.com/bitvieworg/bitview,Query protocol and schema types shared throughout Bitview
+2026-12-29T11:46:03.341613Z,oxiview-platform-web,0.0.1-beta.1,0,0,https://github.com/oxiview/oxiview,"Browser canvas, input, text editing, and event-loop adapter for oxiview on WebAssembly"
+2026-12-29T11:46:26.008981Z,fm-bridge,0.2.0,0,0,https://github.com/codewiththiha/fm-bridge,"Async Rust bindings for Apple's on-device Foundation Models, via a Swift helper."
+2026-12-29T11:46:26.146555Z,ai-pool,0.4.0,0,0,https://github.com/codewiththiha/ai-pool,"Fault-tolerant client for OpenAI-compatible APIs with key pooling, rotation, per-key rate quotas, and encrypted key storage."
+2026-12-29T11:47:16.464241Z,relega-discord-client,0.1.0,0,0,https://github.com/bondiano/relega,"Transport-independent no_std Discord REST API v10 client (all 250 OpenAPI operations, multipart, CDN, OAuth2/Bot auth)"
+2026-12-29T11:47:29.115028Z,oxiview-luminous,0.0.1-beta.1,0,0,https://github.com/oxiview/oxiview,"Luminous Precision controls, kinetic typography, glass surfaces, and live telemetry for oxiview"
+2026-12-29T11:48:45.088812Z,paternity,0.1.0,0,0,https://github.com/sx4im/paternity,"A paternity test for code. Finds out whether a rewrite was derived from an original, even in another language."
+2026-12-29T11:50:03.396139Z,scx-mass,0.1.0,0,0,https://github.com/tangency-labs/scx,"Mass properties of a body: volume, area, moments, by boundary integrals over its faces"
+2026-12-29T11:50:48.360154Z,bayesian_inference,0.1.0,0,0,https://github.com/SuperInstance/bayesian-inference,Bayesian Inference — Rust implementation with the SuperInstance polyformalism canary wired in.
+2026-12-29T11:51:07.883702Z,bitview_cpfp,2026.12.6,0,0,https://github.com/bitvieworg/bitview,Ancestor-set linearization of CPFP transaction clusters
+2026-12-29T11:52:21.504678Z,nsh-pixijs,0.0.0,0,0,https://github.com/Teages/nsh-pixijs,PixiJS integration for Native Shell (NSH)
+2026-12-29T11:52:32.342162Z,avngr,0.1.0,0,0,https://github.com/praveeneswaramoorthi/AVNGR,AVNGR - a tiny transpiled language that compiles to Rust (Tokio + Axum + sqlx + serde)
+2026-12-29T11:57:18.02526Z,relega-discord-gateway,0.1.0,0,0,https://github.com/bondiano/relega,"Sans-I/O Discord Gateway v10 state machine, sharding coordinator, zlib/zstd stream decompression, and Tokio WebSocket driver"
+2026-12-29T11:59:17.809075Z,euv-showcase,0.78.4,0,0,https://github.com/euv-dev/euv.git,"Cross-platform native showcase application demonstrating euv fine-grained reactivity, multi-mode rendering, window controls, and euv-ui components."
+2026-12-29T11:59:20.731079Z,euv-benchmarks,0.78.4,0,0,https://github.com/euv-dev/euv.git,"Reproducible CPU, layout, rasterization, and allocation benchmarks for the cross-platform euv runtime."
+2026-12-29T12:00:03.248129Z,scx-check,0.1.0,0,0,https://github.com/tangency-labs/scx,"The body contract: a manifold, closed, outward body, proved"
+2026-12-29T12:01:07.560693Z,bitview_rpc,2026.12.6,0,0,https://github.com/bitvieworg/bitview,A Bitcoin Core JSON-RPC client with retries and cookie refresh
+2026-12-29T12:01:50.000273Z,bayesian-update,0.1.0,0,0,https://github.com/SuperInstance/bayesian-update,"Bayesian belief updating with conjugate priors, credible intervals, and Kalman filtering"
+2026-12-29T12:03:25.741323Z,tinbox-proto,0.3.0,0,0,https://github.com/jaon13/tinbox,"Cross-platform host/guest RPC, exec, and proxy wire protocol for Tinbox"
+2026-12-29T12:04:21.158713Z,token-trigger,0.2.0,0,0,https://github.com/leni8ec/token-trigger,Start subscription usage windows with a minimal request
+2026-12-29T12:04:28.027474Z,tinbox,0.3.0,0,0,https://github.com/jaon13/tinbox,"Lightweight native Windows microVM container engine (WHPX & OpenVMM) with OCI v2 pull, pure-Rust EROFS builder, Compose, TUI, and desktop GUI"
+2026-12-29T12:05:39.456232Z,tinbox-ui,0.3.0,0,0,https://github.com/jaon13/tinbox,OrbStack-style native Windows desktop GUI for tinbox (egui/eframe)
+2026-12-29T12:07:21.682501Z,relega-discord-voice,0.1.0,0,0,https://github.com/bondiano/relega,"Pure-Rust Discord Voice Gateway v8 FSM, AEAD RTP transport encryption, DAVE E2EE protocol bridge, and Lavalink v4 client"
+2026-12-29T12:09:20.930588Z,tldextract-rs-core,0.2.0,0,0,https://github.com/halcyon-past/tldextract-rs,"Fast, zero-dependency Rust drop-in replacement for tldextract."
+2026-12-29T12:10:03.862329Z,scx-stitch,0.1.0,0,0,https://github.com/tangency-labs/scx,Stitching sheets into one body: vertices and edges within coincidence identified
+2026-12-29T12:11:12.230908Z,bitview_store,2026.12.6,0,0,https://github.com/bitvieworg/bitview,Typed fjall key-value stores with version checks and batched ingestion
+2026-12-29T12:11:21.381966Z,coap-verified-dtls,0.3.0,0,0,https://github.com/adarrshpaul/coap-verified,"A copy of dimpl 0.10.0 (DTLS 1.2/1.3, sans-I/O) with the changes that CoAP needs. See PATCHES.md."
+2026-12-29T12:11:25.629652Z,coap-verified,0.3.0,0,0,https://github.com/adarrshpaul/coap-verified,"Strict, sans-I/O CoAP (RFC 7252) codec and server core for devices, servers and serverless functions"
+2026-12-29T12:12:53.10084Z,spacetime-rs,0.1.0,0,0,https://github.com/SuperInstance/relativity,"Relativity in Rust — Lorentz transforms, spacetime metrics, geodesics, energy-momentum, cosmological models"
+2026-12-29T12:17:20.180351Z,relega-telegram-client,0.1.0,0,0,https://github.com/bondiano/relega,Typed Telegram Bot API requests and a transport-independent JSON client
+2026-12-29T12:18:32.852133Z,siltmark-core,1.1.0,0,0,https://github.com/BlizzardBlast/siltmark,"Pure domain types, detectors, dormancy scorer, and action planner for Siltmark"
