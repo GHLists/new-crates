@@ -8,52 +8,57 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 23:20 UTC
+## Latest list — 2026-12-29 00:21 UTC
 
-New crates published between 2026-12-28 22:19 UTC and 2026-12-28 23:20 UTC.
+New crates published between 2026-12-28 23:20 UTC and 2026-12-29 00:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-28T23-20-25-429055Z.csv)
+[Full CSV](data/new-crates-2026-12-29T00-21-10-814487Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-28 22:22:00 | [pasio](https://crates.io/crates/pasio) | 0.2.1 | 0 | Zero-copy ISO 8583 parsing for high-throughput message routers. |
-| 2026-12-28 22:22:32 | [rasp-swift](https://crates.io/crates/rasp-swift) | 0.1.7 | 0 | The Swift formatter and linter behind rasp, matching swift-format and SwiftLint |
-| 2026-12-28 22:23:29 | [hashtools](https://crates.io/crates/hashtools) | 0.0.2 | 0 | Convenience methods for hashing |
-| 2026-12-28 22:23:37 | [ohmic-control](https://crates.io/crates/ohmic-control) | 0.1.0 | 0 | Runs ngspice control scripts on a simulator |
-| 2026-12-28 22:25:08 | [entrepot-hub](https://crates.io/crates/entrepot-hub) | 0.0.0 | 0 | Tracks machines and jobs for entrepot. Experimental: this version only reserves… |
-| 2026-12-28 22:25:12 | [crowprims-transcripts](https://crates.io/crates/crowprims-transcripts) | 0.6.1 | 0 | Opt-in, stateless, read-only session transcript pagination and text search |
-| 2026-12-28 22:26:30 | [entropy-production](https://crates.io/crates/entropy-production) | 0.1.0 | 0 | Non-equilibrium thermodynamics: entropy production, irreversible processes, Ons… |
-| 2026-12-28 22:30:23 | [torero](https://crates.io/crates/torero) | 1.1.0 | 0 | Unofficial Rust SDK for Matador bots with async HTTP, gateway events, command r… |
-| 2026-12-28 22:31:11 | [testificate-api](https://crates.io/crates/testificate-api) | 0.0.0 | 0 | Reserved for Testificate |
-| 2026-12-28 22:32:24 | [rasp-svelte-fmt](https://crates.io/crates/rasp-svelte-fmt) | 0.1.7 | 0 | The Svelte formatter of rasp, a port of prettier-plugin-svelte |
-| 2026-12-28 22:33:04 | [coding-kit](https://crates.io/crates/coding-kit) | 0.5.0 | 0 | Finds mistakes in Rust that rustc and Clippy accept. |
-| 2026-12-28 22:33:51 | [ohmic-server](https://crates.io/crates/ohmic-server) | 0.1.0 | 0 | A simulation server: check netlists, run jobs and fetch results over HTTP |
-| 2026-12-28 22:35:33 | [pitchfork-client](https://crates.io/crates/pitchfork-client) | 0.0.0 | 0 | Client library for the pitchfork supervisor. This version only reserves the nam… |
-| 2026-12-28 22:35:55 | [tree-sitter-raku](https://crates.io/crates/tree-sitter-raku) | 0.1.0 | 0 | Raku grammar for tree-sitter, made for highlighting |
-| 2026-12-28 22:36:05 | [funga-armillaria](https://crates.io/crates/funga-armillaria) | 0.1.0 | 0 | WebSocket server and client plugins for funga-stroma. |
-| 2026-12-28 22:36:07 | [funga-trametes](https://crates.io/crates/funga-trametes) | 0.1.0 | 0 | Trametes: storage for the Stroma runtime. Values by key, states that come back,… |
-| 2026-12-28 22:36:08 | [funga-xylaria](https://crates.io/crates/funga-xylaria) | 0.1.0 | 0 | Supervised child processes and pseudo-terminals as funga-stroma plugins (Unix). |
-| 2026-12-28 22:36:30 | [gdbm-sasldb2](https://crates.io/crates/gdbm-sasldb2) | 0.1.0-rc.1 | 0 | Pure-Rust reader and writer for Cyrus SASL sasldb2 password databases in the GD… |
-| 2026-12-28 22:37:38 | [id_vwatch](https://crates.io/crates/id_vwatch) | 0.1.0 | 0 | Watches upstream security baselines (the Anduril NixOS STIG, OpenSSH, tracked u… |
-| 2026-12-28 22:38:35 | [id_vaudit](https://crates.io/crates/id_vaudit) | 0.1.0 | 0 | Audit log summaries for STIG evidence: auditd's log read incrementally, summari… |
-| 2026-12-28 22:38:48 | [id_vhealth](https://crates.io/crates/id_vhealth) | 0.1.0 | 0 | Service health probes (TCP, HTTP, unix socket, command, file freshness) run con… |
-| 2026-12-28 22:39:32 | [id_vposture](https://crates.io/crates/id_vposture) | 0.1.0 | 0 | Per-host security scorecard: declared posture from the evaluated config, observ… |
-| 2026-12-28 22:39:59 | [scx-cadir-model](https://crates.io/crates/scx-cadir-model) | 0.1.0 | 0 | scx's neutral CAD model: plain data types for bodies, faces, edges, curves and… |
-| 2026-12-28 22:42:45 | [actix-fcgi](https://crates.io/crates/actix-fcgi) | 0.1.0 | 0 | FastCGI server support for Actix Web |
-| 2026-12-28 22:43:00 | [id_vnotify](https://crates.io/crates/id_vnotify) | 0.1.0 | 0 | Notify when NixOS flake updates are available, listing exact package changes |
-| 2026-12-28 22:44:06 | [ohmic-tui](https://crates.io/crates/ohmic-tui) | 0.1.0 | 0 | Graphical terminal interface built on Termite |
-| 2026-12-28 22:46:07 | [github-action-monitor](https://crates.io/crates/github-action-monitor) | 0.1.0 | 0 | Terminal dashboard for the GitHub Actions queue of a repository or an organisat… |
-| 2026-12-28 22:48:40 | [linux-anything](https://crates.io/crates/linux-anything) | 0.19.1 | 0 | Analyze OS dependencies and verify native Linux migrations against recorded Win… |
-| 2026-12-28 22:49:30 | [id_vdiff](https://crates.io/crates/id_vdiff) | 0.1.0 | 0 | Package-level closure diff between two Nix store paths or system generations (r… |
-| 2026-12-28 22:50:47 | [sorane-trust](https://crates.io/crates/sorane-trust) | 0.1.0 | 0 | Clean-room, Sans-IO pure-Rust X.509, PKI path validation, CMS SignedData, RFC 3… |
-| 2026-12-28 22:54:26 | [ohmic](https://crates.io/crates/ohmic) | 0.1.0 | 0 | A circuit simulator for SPICE netlists, Verilog-A and digital Verilog, in pure… |
-| 2026-12-28 22:54:42 | [rmlx-plugin-api](https://crates.io/crates/rmlx-plugin-api) | 0.3.1 | 0 | Write plugins for the RMLX bot: the WIT interface and a Rust SDK over it |
-| 2026-12-28 22:56:59 | [shipgate](https://crates.io/crates/shipgate) | 0.1.0 | 0 | Export a private development repository to its public repository, and check wha… |
-| 2026-12-28 22:57:48 | [rmlx-plugin-mock](https://crates.io/crates/rmlx-plugin-mock) | 0.3.1 | 0 | Test RMLX plugins without a bot: a mock host with recorded HTTP, AI and tool an… |
-| 2026-12-28 23:02:41 | [tebure](https://crates.io/crates/tebure) | 0.1.0 | 0 | Video stabilization without a camera profile, as a command line tool for AI age… |
-| 2026-12-28 23:05:54 | [vivid_gpu_share](https://crates.io/crates/vivid_gpu_share) | 0.1.0 | 0 | Bounded immutable native GPU frames for Vivid application hosts |
-| 2026-12-28 23:06:44 | [id_vctx](https://crates.io/crates/id_vctx) | 0.1.0 | 0 | Policy-enforcing read, search, tree and glob for agents, and a code index that… |
-| 2026-12-28 23:15:36 | [id_vlocate](https://crates.io/crates/id_vlocate) | 0.1.0 | 0 | Where a command comes from: the fleet's own systems (from the store database),… |
+| 2026-12-28 23:21:29 | [ticklake-core](https://crates.io/crates/ticklake-core) | 0.1.0 | 0 | A part of Ticklake. Errors, series keys and placement: pure code, no I/O |
+| 2026-12-28 23:21:31 | [ticklake-store](https://crates.io/crates/ticklake-store) | 0.1.0 | 0 | A part of Ticklake. The object-store contract, its emulator and the local direc… |
+| 2026-12-28 23:21:33 | [ticklake-control](https://crates.io/crates/ticklake-control) | 0.1.0 | 0 | A part of Ticklake. Leases and the scheduler's versioned documents |
+| 2026-12-28 23:21:35 | [ticklake-s3](https://crates.io/crates/ticklake-s3) | 0.1.0 | 0 | A part of Ticklake. The S3 backend of the object-store contract |
+| 2026-12-28 23:21:37 | [ticklake-iceberg](https://crates.io/crates/ticklake-iceberg) | 0.1.0 | 0 | A part of Ticklake. Iceberg tables whose only catalog is the object store, on i… |
+| 2026-12-28 23:24:27 | [seatify](https://crates.io/crates/seatify) | 0.1.0 | 0 | Add license keys, trials and update checks to a Rust app with Seatify. |
+| 2026-12-28 23:24:29 | [tauri-plugin-seatify](https://crates.io/crates/tauri-plugin-seatify) | 0.1.0 | 0 | Add license keys, trials and update checks to a Tauri app with Seatify. |
+| 2026-12-28 23:24:34 | [sorane-pdf](https://crates.io/crates/sorane-pdf) | 0.1.0 | 0 | Clean-room, #![forbid(unsafe_code)] pure-Rust PDF inspection, Strict-CSP-safe S… |
+| 2026-12-28 23:27:01 | [rustmath-series](https://crates.io/crates/rustmath-series) | 0.3.1 | 0 | RustMath sampled curves, numerical calculus and column arithmetic |
+| 2026-12-28 23:27:01 | [rustmath-units](https://crates.io/crates/rustmath-units) | 0.3.1 | 0 | Physical units, dimensions and quantities. Knows nothing of formulas or the mat… |
+| 2026-12-28 23:27:04 | [rustmath-core](https://crates.io/crates/rustmath-core) | 0.3.1 | 0 | Headless math engine: notation tree, LaTeX/MathML/Lean translation, exact and a… |
+| 2026-12-28 23:27:07 | [rustmath](https://crates.io/crates/rustmath) | 0.3.1 | 0 | Exact arithmetic, LaTeX evaluation, symbolic algebra and sampled data analysis |
+| 2026-12-28 23:27:18 | [carbonplot-core](https://crates.io/crates/carbonplot-core) | 0.3.1 | 0 | Scientific plotting core: axes, series geometry, analysis, layout and 3D scenes… |
+| 2026-12-28 23:31:50 | [ticklake-table](https://crates.io/crates/ticklake-table) | 0.1.0 | 0 | A part of Ticklake. Tables of series: sorted, divided Parquet files, and lookup… |
+| 2026-12-28 23:33:37 | [fuhenexec-core](https://crates.io/crates/fuhenexec-core) | 0.6.1 | 0 | A cooperative executor core with a single-threaded or cross-thread queue, opt-i… |
+| 2026-12-28 23:33:51 | [fuhenexec-reactor-linux](https://crates.io/crates/fuhenexec-reactor-linux) | 0.4.0 | 0 | Linux backend for fuhenexec — epoll readiness reactor (register/wait/unregister… |
+| 2026-12-28 23:34:05 | [fuhenexec-reactor-windows](https://crates.io/crates/fuhenexec-reactor-windows) | 0.2.0 | 0 | Windows backend for fuhenexec — proactor over IOCP (completion seam). Declares… |
+| 2026-12-28 23:34:16 | [fuhenexec-std](https://crates.io/crates/fuhenexec-std) | 0.5.0 | 0 | Std executor for fuhenexec: a multi-threaded worker pool (per-worker admission… |
+| 2026-12-28 23:35:12 | [rustcue-core](https://crates.io/crates/rustcue-core) | 0.5.0 | 0 | Automatic language-agnostic subtitle synchronization library |
+| 2026-12-28 23:35:14 | [rustcue](https://crates.io/crates/rustcue) | 0.5.0 | 0 | Automatic language-agnostic subtitle synchronization |
+| 2026-12-28 23:37:25 | [carbonplot](https://crates.io/crates/carbonplot) | 0.3.1 | 0 | Scientific plotting in Rust with interactive 2D charts, 3D scenes and statistic… |
+| 2026-12-28 23:37:51 | [poster-api-sdk](https://crates.io/crates/poster-api-sdk) | 0.1.0 | 0 | Unofficial strongly typed asynchronous Rust SDK for the Poster POS Web API |
+| 2026-12-28 23:38:02 | [blockscope-parallel](https://crates.io/crates/blockscope-parallel) | 0.6.1 | 0 | Bounded synchronous CPU workers shared by Blockscope pipelines. |
+| 2026-12-28 23:38:12 | [blockscope-entity](https://crates.io/crates/blockscope-entity) | 0.6.1 | 0 | Entity registry and model data for Blockscope entity rendering. |
+| 2026-12-28 23:38:32 | [blockscope-text](https://crates.io/crates/blockscope-text) | 0.6.1 | 0 | Minecraft font, text component, and layout rendering for Blockscope. |
+| 2026-12-28 23:38:36 | [blockscope-item](https://crates.io/crates/blockscope-item) | 0.6.1 | 0 | Minecraft item stack, model, tint, and geometry rendering for Blockscope. |
+| 2026-12-28 23:38:41 | [blockscope-entity-mesh](https://crates.io/crates/blockscope-entity-mesh) | 0.6.1 | 0 | Static entity geometry and mesh placement for Blockscope. |
+| 2026-12-28 23:42:04 | [ticklake-finance](https://crates.io/crates/ticklake-finance) | 0.1.0 | 0 | A part of Ticklake. Joins by time, trading sessions, corporate actions and orde… |
+| 2026-12-28 23:45:01 | [lcd-toucan-unifei](https://crates.io/crates/lcd-toucan-unifei) | 0.1.3 | 0 | Driver para display LCD HD44780 em modo 4 bits para ARM Cortex-M (Ported to Rus… |
+| 2026-12-28 23:46:42 | [persian-calendar-rs](https://crates.io/crates/persian-calendar-rs) | 0.9.0 | 0 | Conversion of dates between the Persian and the Gregorian calendars. |
+| 2026-12-28 23:50:45 | [caravan-perl](https://crates.io/crates/caravan-perl) | 1.0.0 | 0 | A fast installer for Perl modules, with the cpanm, cpm, Carton and Carmel comma… |
+| 2026-12-28 23:52:17 | [ticklake-node](https://crates.io/crates/ticklake-node) | 0.1.0 | 0 | A part of Ticklake. Nodes that take live rows, their scheduler, and the client |
+| 2026-12-28 23:56:08 | [busfactor-rs-core](https://crates.io/crates/busfactor-rs-core) | 0.1.0 | 0 | Bus factor metric core: pure Rust, no I/O, WebAssembly-safe |
+| 2026-12-28 23:56:11 | [busfactor-rs-git](https://crates.io/crates/busfactor-rs-git) | 0.1.0 | 0 | Reads git history into a busfactor-rs-core History (native only) |
+| 2026-12-28 23:56:12 | [busfactor-rs](https://crates.io/crates/busfactor-rs) | 0.1.0 | 0 | Bus factor analysis of git repositories |
+| 2026-12-28 23:58:21 | [sapien](https://crates.io/crates/sapien) | 0.1.0 | 0 | S.A.P.I.E.N.: Semi-Autonomous Primate for Industry, Extraction and Nepeta. A tr… |
+| 2026-12-28 23:58:33 | [resident](https://crates.io/crates/resident) | 0.1.0 | 0 | One node's workers: a team of resident threads, or of tasks, that serves the it… |
+| 2026-12-29 00:01:18 | [chemilva-hs](https://crates.io/crates/chemilva-hs) | 0.2.0 | 0 | Offline HS code tables for chemicals (Japan, HS 2022), with sources; not a clas… |
+| 2026-12-29 00:02:31 | [ticklake-gateway](https://crates.io/crates/ticklake-gateway) | 0.1.0 | 0 | A part of Ticklake. The line protocol of InfluxDB and metrics for Prometheus, o… |
+| 2026-12-29 00:08:13 | [albox-ipc-codegen](https://crates.io/crates/albox-ipc-codegen) | 0.1.0 | 0 | Schema validator and build.rs Rust code generator for Albox IPC interface decla… |
+| 2026-12-29 00:12:44 | [ticklake](https://crates.io/crates/ticklake) | 0.1.0 | 0 | Ticklake: live and historical time series on an object store, in Apache Iceberg |
+| 2026-12-29 00:14:03 | [chotu-tts-core](https://crates.io/crates/chotu-tts-core) | 0.1.2 | 0 | Zero-bloat, zero-libm pure-Rust wasm32+simd128 streaming inference engine for C… |
+| 2026-12-29 00:20:06 | [nakara-events](https://crates.io/crates/nakara-events) | 0.2.0 | 0 | Application events with async listeners and the make:event and make:listener ge… |
 
 ## Data source
 
