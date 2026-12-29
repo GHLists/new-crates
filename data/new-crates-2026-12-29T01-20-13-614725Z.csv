@@ -1,0 +1,40 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T00:21:58.185363Z,guestbox,0.0.0,0,0,,"Runs a script its program did not write, in JavaScript, Python, Luau or a shell, inside WebAssembly and within bounds. This version holds the name: the first one with code is on its way."
+2026-12-29T00:23:00.63885Z,ticklake-sql,0.1.0,0,0,https://github.com/josephnowak/ticklake,"SQL over a lake with DataFusion, and Arrow Flight SQL"
+2026-12-29T00:25:10.005162Z,durabletask-rust,0.1.1,0,0,https://github.com/Carvalh0XYZ/durabletask-rust,"Rust client, worker and replay APIs for Azure Durable Task Scheduler"
+2026-12-29T00:27:44.04619Z,multichain-hdwallet,0.1.1,0,0,https://github.com/X-Vlad/multichain-hdwallet,"HD wallet for 17 blockchains: one BIP39 mnemonic to keys and addresses, checked against real wallets"
+2026-12-29T00:31:30.98273Z,skirt-core,0.0.1,0,0,https://github.com/Evelyn-H/skirt,a tunnel and socks5 proxy over veilid - library
+2026-12-29T00:31:34.097465Z,servo-mind,0.2.1,0,0,https://github.com/SuperInstance/servo-mind-rs,"Self-tuning belief store for agents: claims must disprove or extend what exists, and evidence fades when unused"
+2026-12-29T00:32:30.2962Z,skirt,0.0.1,0,0,https://github.com/Evelyn-H/skirt,a tunnel and socks5 proxy over veilid - cli
+2026-12-29T00:38:32.969024Z,jeffersongoncalves-banners-rust,0.1.2,0,0,https://github.com/jeffersongoncalves/banners-rust,"Generate banner images for your projects with the banners.beyondco.de service, with saved defaults and optional resizing."
+2026-12-29T00:38:59.450722Z,jeffersongoncalves-bb-rust,0.1.2,0,0,https://github.com/jeffersongoncalves/bb-rust,"Bitbucket Cloud from the terminal: pull requests, pipelines, branches, deployment environments and variables."
+2026-12-29T00:39:04.697439Z,jeffersongoncalves-context7-rust,0.1.2,0,0,https://github.com/jeffersongoncalves/context7-rust,"Context7 from the terminal: search libraries, fetch up-to-date documentation snippets, submit sources for indexing and manage teamspace policies."
+2026-12-29T00:39:10.484724Z,jeffersongoncalves-db-rust,0.2.2,0,0,https://github.com/jeffersongoncalves/db-rust,"Read-only CLI to inspect and query MySQL, PostgreSQL and SQLite through named connection profiles, with SSH tunnels and table/json/csv output."
+2026-12-29T00:39:15.74459Z,jeffersongoncalves-deps-rust,0.1.2,0,0,https://github.com/jeffersongoncalves/deps-rust,"Detect composer.json, package.json and lockfiles (npm, pnpm, yarn, bun), go.mod and Cargo.toml in a project and run the matching install and build steps."
+2026-12-29T00:44:25.120179Z,gpui-flowbite,0.2.1,0,0,https://github.com/ParallelCodigo/gpui-flowbite,Flowbite-inspired native components with theme tokens and controlled interactions for GPUI
+2026-12-29T00:45:29.137174Z,pulzros-manager,0.3.0,0,0,https://github.com/pulzar-net/pulzros-manager,Manage PulzrOS gateways: the management protocol's types and every decision a manager must make the same way
+2026-12-29T00:47:15.886545Z,tebiki,0.2.0,0,0,https://github.com/nimuo/tebiki,A Rust library for rendering bot command menus with Nimuo
+2026-12-29T00:49:33.623624Z,jeffersongoncalves-filakit-rust,0.1.2,0,0,https://github.com/jeffersongoncalves/filakit-rust,"Scaffold Laravel apps from Filakit (Filament) starter kits: pick a kit, run laravel new --using, register private kits over SSH."
+2026-12-29T00:50:48.655315Z,trilith-icons,0.1.0,0,0,https://github.com/MegalithOfficial/trilith,Icons for Trilith widgets and designs
+2026-12-29T00:50:52.15591Z,trilith,0.1.0,0,0,https://github.com/MegalithOfficial/trilith,Write desktop widgets for Trilith
+2026-12-29T00:50:52.906066Z,trilith-design,0.1.0,0,0,https://github.com/MegalithOfficial/trilith,Draw Trilith widgets your own way
+2026-12-29T00:53:19.200704Z,holobase-derive,0.1.0,0,0,https://github.com/ShelbyJenkins/holobase,Derive macros for holobase.
+2026-12-29T00:53:56.45809Z,holobase,0.1.0,0,0,https://github.com/ShelbyJenkins/holobase,"A typed, embedded key-value store for local apps, in pure Rust. Built on redb and rkyv."
+2026-12-29T00:54:30.472554Z,mcbtodo-gpui-linux,0.14.0,0,0,https://github.com/MCB-SMART-BOY/mcbtodo-desktop,GPUI Linux window backend with the mcbtodo Desktop live modal compositor
+2026-12-29T00:56:32.307087Z,scimitar-types,0.0.1,0,0,https://github.com/ferriskey/scimitar,"SCIM 2.0 data model: resources, schemas and protocol messages (RFC 7643, RFC 7644)"
+2026-12-29T00:56:56.320189Z,scimitar-client,0.0.1,0,0,https://github.com/ferriskey/scimitar,SCIM 2.0 client that provisions users and groups to a remote service (RFC 7644)
+2026-12-29T00:57:00.142112Z,scimitar-filter,0.0.1,0,0,https://github.com/ferriskey/scimitar,"SCIM 2.0 filter and attribute path parser, evaluator and visitor (RFC 7644)"
+2026-12-29T00:57:06.823335Z,scimitar-server,0.0.1,0,0,https://github.com/ferriskey/scimitar,"SCIM 2.0 provisioning server for axum: PATCH, ETag, pagination, projection and bulk (RFC 7644)"
+2026-12-29T00:57:09.639998Z,scimitar,0.0.1,0,0,https://github.com/ferriskey/scimitar,"SCIM 2.0 toolkit (RFC 7643, RFC 7644): data model, filters, axum provisioning server and client"
+2026-12-29T00:57:25.92142Z,mcbtodo-desktop,0.14.0,0,0,https://github.com/MCB-SMART-BOY/mcbtodo-desktop,Native desktop for mcbtodo workspaces using the mcbtodo-client SDK
+2026-12-29T00:59:51.728791Z,jeffersongoncalves-filament-plugin-rust,0.1.2,0,0,https://github.com/jeffersongoncalves/filament-plugin-rust,"Scaffold, verify and publish open-source Filament plugins with multi-branch git (1.x, 2.x, 3.x mapped to Filament majors), fully non-interactive."
+2026-12-29T01:00:38.290749Z,id_vmon,0.1.0,0,0,https://github.com/Industrial/id_vmon,"A Nix build-log monitor: a live build/download tree from --log-format internal-json, a plain mode, failure summaries and build-time metrics (replaces nix-output-monitor)"
+2026-12-29T01:01:24.763101Z,rbmt-test-tools,0.1.0,0,0,https://git.rust-bitcoin.org/rust-bitcoin/rust-bitcoin-maintainer-tools,Test tooling for rust-bitcoin crates
+2026-12-29T01:09:55.326516Z,enip,0.1.0,0,0,https://github.com/lumencanvas/clasp,"EtherNet/IP for Allen-Bradley Logix controllers: an async tag client, the tag list and UDTs, and a small controller in memory for tests"
+2026-12-29T01:09:55.675539Z,fins,0.1.0,0,0,https://github.com/lumencanvas/clasp,"Omron PLCs over FINS: an async client for FINS/UDP and FINS/TCP, memory area addresses as CX-Programmer writes them, and a small PLC in memory for tests"
+2026-12-29T01:09:55.968272Z,melsec,0.1.0,0,0,https://github.com/lumencanvas/clasp,"Mitsubishi MELSEC PLCs over the MC protocol (SLMP): an async client for 3E and 4E frames, binary and ASCII, over TCP and UDP, device addresses, and a small PLC in memory for tests"
+2026-12-29T01:09:56.312948Z,mtconnect,0.1.0,0,0,https://github.com/lumencanvas/clasp,"MTConnect: an async client for an agent's probe, current and sample documents, their device model and observations, and a small agent in memory for tests"
+2026-12-29T01:09:56.638326Z,opcua-pubsub,0.1.0,0,0,https://github.com/lumencanvas/clasp,"OPC UA PubSub (Part 14): UADP and JSON network messages, data set messages in every field encoding, DataSetMetaData and discovery, with no I/O of its own"
+2026-12-29T01:10:08.49285Z,jeffersongoncalves-git-worktree-rust,0.1.2,0,0,https://github.com/jeffersongoncalves/git-worktree-rust,"Audit git worktrees: check whether their branches are merged into main, clean merged ones, add, remove, list, prune and open worktrees."
+2026-12-29T01:12:38.850749Z,offline-protocol-mavlink,0.1.4,0,0,https://github.com/Offline-Protocol/offline-protocol-mavlink,Carry MAVLink between drones and ground stations over the Offline Protocol mesh
+2026-12-29T01:17:50.83934Z,id_vpush,0.1.0,0,0,https://github.com/Industrial/id_vpush,Push locally built Nix store paths to the fleet's vcache host over the nix-daemon worker protocol (post-build-hook + spool daemon)
