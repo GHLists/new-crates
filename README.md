@@ -8,71 +8,75 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 09:18 UTC
+## Latest list — 2026-12-29 10:18 UTC
 
-New crates published between 2026-12-29 08:22 UTC and 2026-12-29 09:18 UTC.
+New crates published between 2026-12-29 09:18 UTC and 2026-12-29 10:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-29T09-18-37-984799Z.csv)
+[Full CSV](data/new-crates-2026-12-29T10-18-42-679421Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-29 08:22:32 | [nsh-audio](https://crates.io/crates/nsh-audio) | 0.1.0 | 0 | Audio decoding, resampling, FFT spectrum analysis, multi-track mixing, and wave… |
-| 2026-12-29 08:23:06 | [koetaba](https://crates.io/crates/koetaba) | 0.1.0 | 0 | Silero voice activity detection for many concurrent calls on one CPU session |
-| 2026-12-29 08:23:12 | [local-official-languages](https://crates.io/crates/local-official-languages) | 0.3.0 | 0 | Official languages of countries, subdivisions and municipalities |
-| 2026-12-29 08:23:42 | [hana-order-check](https://crates.io/crates/hana-order-check) | 0.2.0 | 0 | Offline input checks for Hana Securities order and account requests. |
-| 2026-12-29 08:24:25 | [tomlstone](https://crates.io/crates/tomlstone) | 0.1.0 | 0 | TOML 1.0 parser that borrows strings from the input and keeps the order and the… |
-| 2026-12-29 08:24:31 | [decodin](https://crates.io/crates/decodin) | 0.1.0 | 0 | UTF-8 decoder that reads one character at a time and tells invalid bytes from i… |
-| 2026-12-29 08:24:44 | [reforge-aa-prefix-dump](https://crates.io/crates/reforge-aa-prefix-dump) | 0.1.0 | 0 | Format Debian AppArmor debug prefixes and all-rule dumps with exact qualifier o… |
-| 2026-12-29 08:25:06 | [mutualzz-api-types](https://crates.io/crates/mutualzz-api-types) | 0.1.0 | 0 | Names, numbers and routes of the Mutualzz bot API |
-| 2026-12-29 08:25:18 | [hana-secure](https://crates.io/crates/hana-secure) | 0.4.0 | 0 | Manage Hana Securities REST requests and subscribe to public market data. |
-| 2026-12-29 08:25:58 | [hana-symbol](https://crates.io/crates/hana-symbol) | 0.2.0 | 0 | Search Hana Securities instrument masters and preview the closest matches. |
-| 2026-12-29 08:30:22 | [brn-sdk](https://crates.io/crates/brn-sdk) | 0.2.0 | 0 | Typed methods between authenticated clients and servers, over brn (TCP or QUIC) |
-| 2026-12-29 08:31:32 | [sheaf-coherence-rs](https://crates.io/crates/sheaf-coherence-rs) | 0.1.0 | 0 | Cellular sheaf coherence — measuring how well local data assembles into global… |
-| 2026-12-29 08:35:49 | [nsh-pele-text](https://crates.io/crates/nsh-pele-text) | 1.13.0 | 0 | Internal macros of nsh-pele-core: templates written as direct appends to a stri… |
-| 2026-12-29 08:35:51 | [nsh-pele-core](https://crates.io/crates/nsh-pele-core) | 1.13.0 | 0 | Render Mermaid diagrams to SVG in Rust with the Pele layout engine. |
-| 2026-12-29 08:35:53 | [nsh-pele](https://crates.io/crates/nsh-pele) | 0.2.0 | 0 | Mermaid diagrams for Native Shell, drawn on a native canvas. |
-| 2026-12-29 08:36:06 | [reforge-aa-flag-table](https://crates.io/crates/reforge-aa-flag-table) | 0.1.0 | 0 | Apply Debian AppArmor parser flag options to caller-defined masks and reproduce… |
-| 2026-12-29 08:36:16 | [nsh-vecanim](https://crates.io/crates/nsh-vecanim) | 0.1.0 | 0 | VA01 vector, Lottie JSON, animated SVG/SMIL, and rigged 2D puppet animation eng… |
-| 2026-12-29 08:37:10 | [starloom-sdk](https://crates.io/crates/starloom-sdk) | 0.0.0-stage | 0 | Worker runtime for the Starloom durable job queue |
-| 2026-12-29 08:37:46 | [rec-core](https://crates.io/crates/rec-core) | 0.1.0 | 0 | Core library for the rec version control system |
-| 2026-12-29 08:42:16 | [cargo-tetanus](https://crates.io/crates/cargo-tetanus) | 0.1.0 | 0 | Installs tetanus, which lets programs in the Blood language use Rust crates |
-| 2026-12-29 08:42:30 | [neostream](https://crates.io/crates/neostream) | 0.0.1 | 0 | Pull-based asynchronous streams with bounded concurrency |
-| 2026-12-29 08:42:34 | [kan-extension](https://crates.io/crates/kan-extension) | 0.1.0 | 0 | Category theory Kan extensions for capability composition |
-| 2026-12-29 08:45:46 | [playford-render](https://crates.io/crates/playford-render) | 0.2.0 | 0 | Engraving for Playford: lays a score out as positioned SMuFL glyphs, lines and… |
-| 2026-12-29 08:45:48 | [playford-audio](https://crates.io/crates/playford-audio) | 0.2.0 | 0 | Playback for Playford: a score as a schedule of timed MIDI messages, played thr… |
-| 2026-12-29 08:45:51 | [playford-fonts](https://crates.io/crates/playford-fonts) | 0.2.0 | 0 | Fonts for Playford's text in any script: found on the computer, or downloaded o… |
-| 2026-12-29 08:46:40 | [nsh-webrtc](https://crates.io/crates/nsh-webrtc) | 0.1.0 | 0 | Peer-to-peer WebRTC (SDP, ICE, DTLS-SRTP, SCTP DataChannels) powered by str0m a… |
-| 2026-12-29 08:46:55 | [reforge-aa-condition](https://crates.io/crates/reforge-aa-condition) | 0.1.0 | 0 | Evaluate Debian AppArmor parser conditional variables offline with caller-resol… |
-| 2026-12-29 08:46:59 | [eleven-vox](https://crates.io/crates/eleven-vox) | 0.1.0 | 0 | Rust SDK for Vox: transcription, speech synthesis and conversation calls over g… |
-| 2026-12-29 08:50:25 | [bellcheck-core](https://crates.io/crates/bellcheck-core) | 0.2.0 | 0 | Core model, project loading and Protocol 28/30 migration rules for Bellcheck |
-| 2026-12-29 08:50:35 | [bellcheck-report](https://crates.io/crates/bellcheck-report) | 0.2.0 | 0 | Text, JSON and SARIF 2.1.0 report writers for Bellcheck |
-| 2026-12-29 08:50:52 | [bellcheck-chain](https://crates.io/crates/bellcheck-chain) | 0.2.0 | 0 | Read a deployed Soroban contract spec over Stellar RPC and check it (BELL002C) |
-| 2026-12-29 08:51:08 | [bellcheck-cli](https://crates.io/crates/bellcheck-cli) | 0.2.0 | 0 | Command line interface for Bellcheck |
-| 2026-12-29 08:53:52 | [limits-colimits](https://crates.io/crates/limits-colimits) | 0.1.0 | 0 | Category theory limits and colimits: concrete implementations for Set with prod… |
-| 2026-12-29 08:54:27 | [mnnx-sys](https://crates.io/crates/mnnx-sys) | 0.1.0 | 0 | Raw C ABI shim and native build policy for MNN. |
-| 2026-12-29 08:54:32 | [xuma-core](https://crates.io/crates/xuma-core) | 0.1.0-alpha.1 | 0 | Rust implementation of xDS Unified Matcher API |
-| 2026-12-29 08:54:33 | [xuma-cel](https://crates.io/crates/xuma-cel) | 0.1.0-alpha.1 | 0 | CEL expressions for x.uma: the xDS CelMatcher, bounded when the config loads |
-| 2026-12-29 08:54:34 | [xuma-config](https://crates.io/crates/xuma-config) | 0.1.0-alpha.1 | 0 | xDS and xuma proto types for x.uma, with Any resolution and Matcher conversion |
-| 2026-12-29 08:54:35 | [xuma-agent](https://crates.io/crates/xuma-agent) | 0.1.0-alpha.1 | 0 | Agent matching domain for x.uma: one event of an agent host, with adapters for… |
-| 2026-12-29 08:54:35 | [xuma-http](https://crates.io/crates/xuma-http) | 0.1.0-alpha.1 | 0 | HTTP matching domain for x.uma — method, path, headers, query parameters |
-| 2026-12-29 08:58:02 | [reforge-aa-dbus-perms](https://crates.io/crates/reforge-aa-dbus-perms) | 0.1.0 | 0 | Resolve decoded Debian AppArmor D-Bus permissions with message and service chec… |
-| 2026-12-29 09:00:55 | [mnnx](https://crates.io/crates/mnnx) | 0.1.0 | 0 | Faithful low-level Rust bindings for Alibaba MNN and MNN-LLM. |
-| 2026-12-29 09:01:18 | [xuma](https://crates.io/crates/xuma) | 0.1.0-alpha.1 | 0 | Match JSON against xDS matcher rules, and answer agent hooks with them |
-| 2026-12-29 09:03:52 | [tanita-proto](https://crates.io/crates/tanita-proto) | 0.2.0 | 0 | no_std codec for the Tanita BLE protocol. |
-| 2026-12-29 09:04:56 | [numtheory](https://crates.io/crates/numtheory) | 0.1.0 | 0 | Number theory in Rust — primes, modular arithmetic, Diophantine equations, quad… |
-| 2026-12-29 09:05:22 | [enum-gg](https://crates.io/crates/enum-gg) | 0.7.0 | 0 | Live game server events, status and player lists from Enum, for your own Discor… |
-| 2026-12-29 09:08:47 | [reforge-aa-dbus-fields](https://crates.io/crates/reforge-aa-dbus-fields) | 0.1.0 | 0 | Extract and classify decoded AppArmor D-Bus conditions with subject, peer, dupl… |
-| 2026-12-29 09:11:01 | [lolka-model](https://crates.io/crates/lolka-model) | 0.2.0 | 0 | Typed Lolka API models, events and identifiers |
-| 2026-12-29 09:11:04 | [lolka-cache](https://crates.io/crates/lolka-cache) | 0.2.0 | 0 | Shared Lolka guild and channel cache |
-| 2026-12-29 09:11:05 | [lolka-http](https://crates.io/crates/lolka-http) | 0.2.0 | 0 | Lolka REST transport, rate limits and pagination |
-| 2026-12-29 09:11:08 | [lolka-gateway](https://crates.io/crates/lolka-gateway) | 0.2.0 | 0 | Lolka WebSocket client and dispatcher |
-| 2026-12-29 09:11:10 | [lolka-framework](https://crates.io/crates/lolka-framework) | 0.2.0 | 0 | Command routing and middleware for Lolka |
-| 2026-12-29 09:12:18 | [nexaccess-winit](https://crates.io/crates/nexaccess-winit) | 0.1.0 | 0 | AccessKit adapter for winit windows, with nexaccess on Linux and macOS; indepen… |
-| 2026-12-29 09:12:51 | [lolka-test](https://crates.io/crates/lolka-test) | 0.2.0 | 0 | Loopback HTTP and Gateway test utilities for Lolka |
-| 2026-12-29 09:14:48 | [pileus](https://crates.io/crates/pileus) | 0.1.1 | 0 | A client for iCloud Photos: read libraries and changes, download, upload, and a… |
-| 2026-12-29 09:15:59 | [number-theory-core](https://crates.io/crates/number-theory-core) | 0.1.0 | 0 | Core number theory algorithms: prime sieve, Miller-Rabin test, factorization, d… |
-| 2026-12-29 09:16:22 | [wanxiang](https://crates.io/crates/wanxiang) | 0.6.0 | 0 | Declarative native Rust GPU GUI framework with fine-grained signals, Liquid Gla… |
-| 2026-12-29 09:18:02 | [intact-nes](https://crates.io/crates/intact-nes) | 0.1.0 | 0 | An NES (Famicom) emulator core |
+| 2026-12-29 09:19:08 | [renderdog-cli](https://crates.io/crates/renderdog-cli) | 0.4.0 | 0 | Zero-compile, persistent-session RenderDoc CLI for AI agents and graphics engin… |
+| 2026-12-29 09:19:32 | [reforge-aa-dbus-dump](https://crates.io/crates/reforge-aa-dbus-dump) | 0.1.0 | 0 | Render Debian AppArmor D-Bus rule diagnostics as bytes with parser qualifier or… |
+| 2026-12-29 09:20:10 | [nsh-screen-capture-linux](https://crates.io/crates/nsh-screen-capture-linux) | 0.1.1 | 0 | Linux (xdg-desktop-portal ScreenCast + PipeWire) adapter for nsh-screen-capture |
+| 2026-12-29 09:21:21 | [nsh-screen-capture-apple](https://crates.io/crates/nsh-screen-capture-apple) | 0.1.1 | 0 | macOS ScreenCaptureKit adapter for nsh-screen-capture |
+| 2026-12-29 09:21:49 | [docker-embed-python-interpreter-service-macros](https://crates.io/crates/docker-embed-python-interpreter-service-macros) | 0.2.0-alpha | 0 | Proc-macro wrapper declaring an embedded Python asset (version, build, packages… |
+| 2026-12-29 09:26:46 | [short-sdk](https://crates.io/crates/short-sdk) | 0.1.0 | 0 | A client for the API of short, the self-hosted URL shortener. |
+| 2026-12-29 09:27:01 | [bregman-divergence](https://crates.io/crates/bregman-divergence) | 0.1.0 | 0 | Bregman divergences: KL, squared Euclidean, Itakura-Saito, convex generating fu… |
+| 2026-12-29 09:29:29 | [marlcoop](https://crates.io/crates/marlcoop) | 0.1.2 | 0 | Temporal cooperation profiles and bounded certification for multi-agent tasks |
+| 2026-12-29 09:30:29 | [reforge-aa-dbus-expand](https://crates.io/crates/reforge-aa-dbus-expand) | 0.1.0 | 0 | Expand set references in six decoded AppArmor D-Bus fields with ordered alterna… |
+| 2026-12-29 09:31:12 | [acp-helm](https://crates.io/crates/acp-helm) | 0.1.0 | 0 | Asynchronous ACP stdio bridge daemon and CLI tool |
+| 2026-12-29 09:32:10 | [rondine-workflows](https://crates.io/crates/rondine-workflows) | 0.0.5 | 0 | Durable workflows for Rondine apps: functions that save their progress, survive… |
+| 2026-12-29 09:35:27 | [ermak](https://crates.io/crates/ermak) | 0.4.0 | 0 | Brownian dynamics of ligand diffusion and binding kinetics in crowded environme… |
+| 2026-12-29 09:38:04 | [fleet-consciousness](https://crates.io/crates/fleet-consciousness) | 0.1.0 | 0 | Integrated Information Theory (IIT) applied to fleet dynamics — Phi, causal den… |
+| 2026-12-29 09:38:06 | [nsh-screen-capture-windows](https://crates.io/crates/nsh-screen-capture-windows) | 0.1.1 | 0 | Windows Graphics Capture / GDI adapter for nsh-screen-capture |
+| 2026-12-29 09:39:05 | [felo-providers](https://crates.io/crates/felo-providers) | 0.2.0 | 0 | HTTP model providers for the felo agent harness |
+| 2026-12-29 09:40:32 | [portrait-image-check](https://crates.io/crates/portrait-image-check) | 0.1.0 | 0 | Zero-dependency binary image header parser (PNG/JPEG/WebP/GIF) and portrait cro… |
+| 2026-12-29 09:41:12 | [mcutt-core](https://crates.io/crates/mcutt-core) | 0.2.0 | 0 | Generic types and traits shared by the mcutt MQTT crates |
+| 2026-12-29 09:41:15 | [mcutt-packets](https://crates.io/crates/mcutt-packets) | 0.2.0 | 0 | Encoding and decoding of the MQTT packets for the mcutt client library |
+| 2026-12-29 09:41:16 | [reforge-aa-dbus-vectors](https://crates.io/crates/reforge-aa-dbus-vectors) | 0.1.0 | 0 | Assemble AppArmor D-Bus rule vectors and trace ordered permission submissions w… |
+| 2026-12-29 09:41:17 | [mcutt-store](https://crates.io/crates/mcutt-store) | 0.2.0 | 0 | Storage of the MQTT packets waiting for an acknowledgement, for the mcutt clien… |
+| 2026-12-29 09:41:19 | [mcutt-session](https://crates.io/crates/mcutt-session) | 0.2.0 | 0 | State of an MQTT connection, without I/O, shared by the mcutt clients |
+| 2026-12-29 09:41:22 | [mcutt-sync](https://crates.io/crates/mcutt-sync) | 0.2.0 | 0 | Sync MQTT client of the mcutt library, using the mio sockets |
+| 2026-12-29 09:45:37 | [mcutt-tokio](https://crates.io/crates/mcutt-tokio) | 0.2.0 | 0 | Async MQTT client of the mcutt library, using the tokio sockets |
+| 2026-12-29 09:45:46 | [bulkcrawl](https://crates.io/crates/bulkcrawl) | 0.1.0 | 0 | Native Rust web crawler and clients for self-hosted Bulkcrawl and Bulkgrid Cloud |
+| 2026-12-29 09:45:54 | [rembrandt](https://crates.io/crates/rembrandt) | 0.0.1 | 0 | Early work on a renderer for virtual geometry. So far: how much geometric error… |
+| 2026-12-29 09:46:02 | [webhook-testkit-core](https://crates.io/crates/webhook-testkit-core) | 0.2.0 | 0 | Constant-time webhook HMAC verifiers, SQLite raw-byte capture vault, tunnel pro… |
+| 2026-12-29 09:46:03 | [webhook-testkit](https://crates.io/crates/webhook-testkit) | 0.2.0 | 0 | Local-first webhook wiretap, HMAC signer/verifier, and idempotency chaos CLI. |
+| 2026-12-29 09:47:54 | [rsconnect_freya](https://crates.io/crates/rsconnect_freya) | 0.5.1 | 0 | Freya bindings for rsconnect: signals-based reactive state in Freya apps |
+| 2026-12-29 09:49:07 | [lau-dynamical-systems](https://crates.io/crates/lau-dynamical-systems) | 0.1.0 | 0 | Dynamical systems theory: bifurcations, attractors, chaos, and agent behavioral… |
+| 2026-12-29 09:49:14 | [cupeler-esr](https://crates.io/crates/cupeler-esr) | 0.1.0 | 0 | Generic std-only MIP-0003 bounded Eventually Stable Reconciliation (ESR) verifi… |
+| 2026-12-29 09:49:16 | [cupeler-k8s-model](https://crates.io/crates/cupeler-k8s-model) | 0.1.0 | 0 | Reusable Kubernetes model types, canonicalization, clock, and dev-only in-memor… |
+| 2026-12-29 09:49:18 | [cupeler-kube-runtime](https://crates.io/crates/cupeler-kube-runtime) | 0.1.0 | 0 | Reusable production HA runtime, client-side epoch write-gating, probes/metrics,… |
+| 2026-12-29 09:49:20 | [cupeler-kine-harness](https://crates.io/crates/cupeler-kine-harness) | 0.1.0 | 0 | Reusable Tier-3 local kine + kube-apiserver test harness: ephemeral ECDSA P-256… |
+| 2026-12-29 09:51:35 | [commensal](https://crates.io/crates/commensal) | 0.2.0 | 0 | Gut commensal analysis: amplicon sequences, consortium dynamics, and host recep… |
+| 2026-12-29 09:51:55 | [reforge-aa-dbus-order](https://crates.io/crates/reforge-aa-dbus-order) | 0.1.0 | 0 | Compare decoded Debian AppArmor D-Bus rules by the parser merge key, preserving… |
+| 2026-12-29 09:54:11 | [buildcrab-core](https://crates.io/crates/buildcrab-core) | 0.1.0 | 0 | Core types for the buildcrab build engine |
+| 2026-12-29 09:54:54 | [buildcrab-backends](https://crates.io/crates/buildcrab-backends) | 0.1.0 | 0 | Recipe backends for the buildcrab build engine |
+| 2026-12-29 09:55:19 | [gridclaw](https://crates.io/crates/gridclaw) | 0.1.0 | 0 | Pure-Rust command queue and cell-grid execution core: the CPU-first heart of th… |
+| 2026-12-29 09:55:35 | [buildcrab](https://crates.io/crates/buildcrab) | 0.1.0 | 0 | Rust build engine replacing obs-build |
+| 2026-12-29 09:55:36 | [chandelle](https://crates.io/crates/chandelle) | 0.1.0 | 0 | Split Chandelle text into words, kinds and byte positions. |
+| 2026-12-29 09:59:19 | [rust_matching](https://crates.io/crates/rust_matching) | 0.1.0 | 0 | Minimum-weight perfect matching decoder for quantum error correction: a Rust po… |
+| 2026-12-29 10:00:10 | [spectral-music-v2](https://crates.io/crates/spectral-music-v2) | 0.1.0 | 0 | Complete spectral music theory: chords as nodes, voice-leading as edges, CR as… |
+| 2026-12-29 10:03:30 | [reforge-aa-file-masks](https://crates.io/crates/reforge-aa-file-masks) | 0.1.0 | 0 | Inspect Debian AppArmor file permission masks, pack audit controls and check ex… |
+| 2026-12-29 10:04:50 | [scx-base](https://crates.io/crates/scx-base) | 0.1.0 | 0 | Fixed hashing, seeded RNG, disjoint sets and the error kinds the whole kernel s… |
+| 2026-12-29 10:04:53 | [scx-num](https://crates.io/crates/scx-num) | 0.1.0 | 0 | The numbers under scx: vectors, transforms, extents, interval arithmetic, exact… |
+| 2026-12-29 10:04:55 | [scx-algo](https://crates.io/crates/scx-algo) | 0.1.0 | 0 | Generic numerical algorithms (polynomial roots, local solvers) over scx-num |
+| 2026-12-29 10:04:57 | [scx-nurbs](https://crates.io/crates/scx-nurbs) | 0.1.0 | 0 | Knot vectors, B-spline basis functions, Bezier helpers and NURBS curves as plai… |
+| 2026-12-29 10:04:59 | [scx-curve](https://crates.io/crates/scx-curve) | 0.1.0 | 0 | The curve kinds of scx, in 3-D and 2-D: line, circle, ellipse, parabola, hyperb… |
+| 2026-12-29 10:06:28 | [kyu-ir](https://crates.io/crates/kyu-ir) | 0.0.0 | 0 | Versioned lossless CUE schema intermediate representation for kyu |
+| 2026-12-29 10:06:35 | [kyu-config](https://crates.io/crates/kyu-config) | 0.0.0 | 0 | Caller-scoped multi-format configuration and @rust(...) attribute parser for kyu |
+| 2026-12-29 10:06:42 | [kyu-pure](https://crates.io/crates/kyu-pure) | 0.0.0 | 0 | Pure-Rust declarative CUE frontend for kyu |
+| 2026-12-29 10:06:47 | [kyu-emit](https://crates.io/crates/kyu-emit) | 0.0.0 | 0 | Pure-Rust 2024 code emitter for kyu schemas and presets |
+| 2026-12-29 10:06:53 | [kyu-go](https://crates.io/crates/kyu-go) | 0.0.0 | 0 | Opt-in Go cuelang.org/go CUE extraction and cue vet backend for kyu |
+| 2026-12-29 10:07:31 | [honest-core](https://crates.io/crates/honest-core) | 0.1.0 | 0 | Shared studs for honest building blocks: per-clock stamps that never compare ac… |
+| 2026-12-29 10:09:51 | [chonkie-cli](https://crates.io/crates/chonkie-cli) | 2.0.0-rc0 | 0 | CLI and HTTP server for chonkie — small, fast, correct text chunking |
+| 2026-12-29 10:10:04 | [scx-nurbs-surface](https://crates.io/crates/scx-nurbs-surface) | 0.1.0 | 0 | NURBS surfaces as plain data (a flat control net on two scx-nurbs knot vectors,… |
+| 2026-12-29 10:10:32 | [signet-ring](https://crates.io/crates/signet-ring) | 0.1.0 | 0 | Generate keys, hashes and UUIDs, and encrypt or decrypt files |
+| 2026-12-29 10:11:13 | [tminus-music](https://crates.io/crates/tminus-music) | 0.1.0 | 0 | T-minus musical event prediction using conservation spectral theory |
+| 2026-12-29 10:11:37 | [mat-in-1](https://crates.io/crates/mat-in-1) | 1.0.0 | 0 | Mate in 1 puzzles in your terminal |
+| 2026-12-29 10:14:29 | [reforge-aa-uring-rule](https://crates.io/crates/reforge-aa-uring-rule) | 0.1.0 | 0 | Build and preview decoded Debian AppArmor io_uring rules with permission defaul… |
+| 2026-12-29 10:16:39 | [kyu-extract](https://crates.io/crates/kyu-extract) | 0.0.0 | 0 | Shared CUE extractor interface unifying kyu-pure and kyu-go |
 
 ## Data source
 

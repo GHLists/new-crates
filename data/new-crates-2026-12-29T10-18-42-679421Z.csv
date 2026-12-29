@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T09:19:08.332727Z,renderdog-cli,0.4.0,0,0,https://github.com/Latias94/renderdog,"Zero-compile, persistent-session RenderDoc CLI for AI agents and graphics engineers on Windows and Linux."
+2026-12-29T09:19:32.151751Z,reforge-aa-dbus-dump,0.1.0,0,0,,"Render Debian AppArmor D-Bus rule diagnostics as bytes with parser qualifier order, permissions and peer formatting."
+2026-12-29T09:20:10.250188Z,nsh-screen-capture-linux,0.1.1,0,0,https://github.com/honsunrise/nsh-screen-capture,Linux (xdg-desktop-portal ScreenCast + PipeWire) adapter for nsh-screen-capture
+2026-12-29T09:21:21.578769Z,nsh-screen-capture-apple,0.1.1,0,0,https://github.com/honsunrise/nsh-screen-capture,macOS ScreenCaptureKit adapter for nsh-screen-capture
+2026-12-29T09:21:49.934042Z,docker-embed-python-interpreter-service-macros,0.2.0-alpha,0,0,https://github.com/jzombie/rust-docker-embed,"Proc-macro wrapper declaring an embedded Python asset (version, build, packages) over docker_embed"
+2026-12-29T09:26:46.838502Z,short-sdk,0.1.0,0,0,https://github.com/gsoultan/short-sdk,"A client for the API of short, the self-hosted URL shortener."
+2026-12-29T09:27:01.670975Z,bregman-divergence,0.1.0,0,0,https://github.com/SuperInstance/bregman-divergence,"Bregman divergences: KL, squared Euclidean, Itakura-Saito, convex generating functions, and mirror descent"
+2026-12-29T09:29:29.286417Z,marlcoop,0.1.2,0,0,https://github.com/ulb-mlg/marlcoop,Temporal cooperation profiles and bounded certification for multi-agent tasks
+2026-12-29T09:30:29.153267Z,reforge-aa-dbus-expand,0.1.0,0,0,,"Expand set references in six decoded AppArmor D-Bus fields with ordered alternatives, path normalization and bounded output."
+2026-12-29T09:31:12.896251Z,acp-helm,0.1.0,0,0,https://github.com/zerodegress/acp-helm,Asynchronous ACP stdio bridge daemon and CLI tool
+2026-12-29T09:32:10.907735Z,rondine-workflows,0.0.5,0,0,https://github.com/aaaristo/rondine,"Durable workflows for Rondine apps: functions that save their progress, survive crashes and wait for days without running"
+2026-12-29T09:35:27.825937Z,ermak,0.4.0,0,0,https://github.com/alejandro-soto-franco/ermak,Brownian dynamics of ligand diffusion and binding kinetics in crowded environments
+2026-12-29T09:38:04.193884Z,fleet-consciousness,0.1.0,0,0,https://github.com/SuperInstance/fleet-consciousness,"Integrated Information Theory (IIT) applied to fleet dynamics — Phi, causal density, and attention matrices for multi-agent systems."
+2026-12-29T09:38:06.726024Z,nsh-screen-capture-windows,0.1.1,0,0,https://github.com/honsunrise/nsh-screen-capture,Windows Graphics Capture / GDI adapter for nsh-screen-capture
+2026-12-29T09:39:05.726086Z,felo-providers,0.2.0,0,0,https://github.com/wangtao94/felo,HTTP model providers for the felo agent harness
+2026-12-29T09:40:32.126905Z,portrait-image-check,0.1.0,0,0,https://github.com/facelookup/portrait-image-check,Zero-dependency binary image header parser (PNG/JPEG/WebP/GIF) and portrait crop framing validator.
+2026-12-29T09:41:12.858098Z,mcutt-core,0.2.0,0,0,https://github.com/joshuachp/mcutt,Generic types and traits shared by the mcutt MQTT crates
+2026-12-29T09:41:15.220015Z,mcutt-packets,0.2.0,0,0,https://github.com/joshuachp/mcutt,Encoding and decoding of the MQTT packets for the mcutt client library
+2026-12-29T09:41:16.283516Z,reforge-aa-dbus-vectors,0.1.0,0,0,,Assemble AppArmor D-Bus rule vectors and trace ordered permission submissions with caller-provided pattern and sink callbacks.
+2026-12-29T09:41:17.542889Z,mcutt-store,0.2.0,0,0,https://github.com/joshuachp/mcutt,"Storage of the MQTT packets waiting for an acknowledgement, for the mcutt clients"
+2026-12-29T09:41:19.828191Z,mcutt-session,0.2.0,0,0,https://github.com/joshuachp/mcutt,"State of an MQTT connection, without I/O, shared by the mcutt clients"
+2026-12-29T09:41:22.376754Z,mcutt-sync,0.2.0,0,0,https://github.com/joshuachp/mcutt,"Sync MQTT client of the mcutt library, using the mio sockets"
+2026-12-29T09:45:37.214085Z,mcutt-tokio,0.2.0,0,0,https://github.com/joshuachp/mcutt,"Async MQTT client of the mcutt library, using the tokio sockets"
+2026-12-29T09:45:46.95065Z,bulkcrawl,0.1.0,0,0,https://github.com/bulkgrid/bulkcrawl,Native Rust web crawler and clients for self-hosted Bulkcrawl and Bulkgrid Cloud
+2026-12-29T09:45:54.907601Z,rembrandt,0.0.1,0,0,,"Early work on a renderer for virtual geometry. So far: how much geometric error is too small to see, and what a camera sees."
+2026-12-29T09:46:02.389499Z,webhook-testkit-core,0.2.0,0,0,https://github.com/kjmin-dev/webhook-testkit,"Constant-time webhook HMAC verifiers, SQLite raw-byte capture vault, tunnel protocol, and idempotency chaos planner."
+2026-12-29T09:46:03.954841Z,webhook-testkit,0.2.0,0,0,https://github.com/kjmin-dev/webhook-testkit,"Local-first webhook wiretap, HMAC signer/verifier, and idempotency chaos CLI."
+2026-12-29T09:47:54.724328Z,rsconnect_freya,0.5.1,0,0,https://github.com/guitarino/rsconnect,Freya bindings for rsconnect: signals-based reactive state in Freya apps
+2026-12-29T09:49:07.49353Z,lau-dynamical-systems,0.1.0,0,0,https://github.com/SuperInstance/lau-dynamical-systems,"Dynamical systems theory: bifurcations, attractors, chaos, and agent behavioral dynamics"
+2026-12-29T09:49:14.759942Z,cupeler-esr,0.1.0,0,0,https://github.com/cupeler/cupeler,Generic std-only MIP-0003 bounded Eventually Stable Reconciliation (ESR) verifier and explorer.
+2026-12-29T09:49:16.687372Z,cupeler-k8s-model,0.1.0,0,0,https://github.com/cupeler/cupeler,"Reusable Kubernetes model types, canonicalization, clock, and dev-only in-memory API server harness for bounded ESR verification."
+2026-12-29T09:49:18.565124Z,cupeler-kube-runtime,0.1.0,0,0,https://github.com/cupeler/cupeler,"Reusable production HA runtime, client-side epoch write-gating, probes/metrics, structured logging, strict YAML validation, and ESR-safe controller combinators for kube-rs."
+2026-12-29T09:49:20.6532Z,cupeler-kine-harness,0.1.0,0,0,https://github.com/cupeler/cupeler,"Reusable Tier-3 local kine + kube-apiserver test harness: ephemeral ECDSA P-256 PKI, direct kine SQLite pre-seeding, environment status replay, and local process runner."
+2026-12-29T09:51:35.2362Z,commensal,0.2.0,0,0,https://github.com/alejandro-soto-franco/commensal,"Gut commensal analysis: amplicon sequences, consortium dynamics, and host receptor kinetics"
+2026-12-29T09:51:55.645061Z,reforge-aa-dbus-order,0.1.0,0,0,,"Compare decoded Debian AppArmor D-Bus rules by the parser merge key, preserving absent and empty byte fields."
+2026-12-29T09:54:11.540287Z,buildcrab-core,0.1.0,0,0,https://github.com/geckonia/buildcrab,Core types for the buildcrab build engine
+2026-12-29T09:54:54.586187Z,buildcrab-backends,0.1.0,0,0,https://github.com/geckonia/buildcrab,Recipe backends for the buildcrab build engine
+2026-12-29T09:55:19.966704Z,gridclaw,0.1.0,0,0,https://github.com/SuperInstance/gridclaw,Pure-Rust command queue and cell-grid execution core: the CPU-first heart of the gridclaw engine.
+2026-12-29T09:55:35.658618Z,buildcrab,0.1.0,0,0,https://github.com/geckonia/buildcrab,Rust build engine replacing obs-build
+2026-12-29T09:55:36.799357Z,chandelle,0.1.0,0,0,,"Split Chandelle text into words, kinds and byte positions."
+2026-12-29T09:59:19.668301Z,rust_matching,0.1.0,0,0,https://github.com/durmusgulbahar/rust_matching,"Minimum-weight perfect matching decoder for quantum error correction: a Rust port of PyMatching 2's sparse blossom, bit-identical to PyMatching"
+2026-12-29T10:00:10.261891Z,spectral-music-v2,0.1.0,0,0,https://github.com/SuperInstance/spectral-music-v2,"Complete spectral music theory: chords as nodes, voice-leading as edges, CR as consonance, splines as voice-leading paths. Pure Rust."
+2026-12-29T10:03:30.65287Z,reforge-aa-file-masks,0.1.0,0,0,,"Inspect Debian AppArmor file permission masks, pack audit controls and check execution type consistency before merging."
+2026-12-29T10:04:50.895815Z,scx-base,0.1.0,0,0,https://github.com/tangency-labs/scx,"Fixed hashing, seeded RNG, disjoint sets and the error kinds the whole kernel shares"
+2026-12-29T10:04:53.080747Z,scx-num,0.1.0,0,0,https://github.com/tangency-labs/scx,"The numbers under scx: vectors, transforms, extents, interval arithmetic, exact predicates, certified elementary functions, tolerances and work budgets"
+2026-12-29T10:04:55.541343Z,scx-algo,0.1.0,0,0,https://github.com/tangency-labs/scx,"Generic numerical algorithms (polynomial roots, local solvers) over scx-num"
+2026-12-29T10:04:57.494795Z,scx-nurbs,0.1.0,0,0,https://github.com/tangency-labs/scx,"Knot vectors, B-spline basis functions, Bezier helpers and NURBS curves as plain data (evaluation, derivatives, knot insertion, splitting, degree elevation)"
+2026-12-29T10:04:59.96108Z,scx-curve,0.1.0,0,0,https://github.com/tangency-labs/scx,"The curve kinds of scx, in 3-D and 2-D: line, circle, ellipse, parabola, hyperbola and NURBS, with derivatives, nearest points, offsets, helices and arc length"
+2026-12-29T10:06:28.510397Z,kyu-ir,0.0.0,0,0,https://github.com/victor-software-house/kyu,Versioned lossless CUE schema intermediate representation for kyu
+2026-12-29T10:06:35.391723Z,kyu-config,0.0.0,0,0,https://github.com/victor-software-house/kyu,Caller-scoped multi-format configuration and @rust(...) attribute parser for kyu
+2026-12-29T10:06:42.357781Z,kyu-pure,0.0.0,0,0,https://github.com/victor-software-house/kyu,Pure-Rust declarative CUE frontend for kyu
+2026-12-29T10:06:47.590668Z,kyu-emit,0.0.0,0,0,https://github.com/victor-software-house/kyu,Pure-Rust 2024 code emitter for kyu schemas and presets
+2026-12-29T10:06:53.259506Z,kyu-go,0.0.0,0,0,https://github.com/victor-software-house/kyu,Opt-in Go cuelang.org/go CUE extraction and cue vet backend for kyu
+2026-12-29T10:07:31.585174Z,honest-core,0.1.0,0,0,,"Shared studs for honest building blocks: per-clock stamps that never compare across clocks, typed certificates that are never summed, a closed refusal vocabulary, and a domain-separated SHA-256 recor…"
+2026-12-29T10:09:51.729957Z,chonkie-cli,2.0.0-rc0,0,0,https://github.com/feyninc/chonkie,"CLI and HTTP server for chonkie — small, fast, correct text chunking"
+2026-12-29T10:10:04.453846Z,scx-nurbs-surface,0.1.0,0,0,https://github.com/tangency-labs/scx,"NURBS surfaces as plain data (a flat control net on two scx-nurbs knot vectors, validated construction)"
+2026-12-29T10:10:32.062194Z,signet-ring,0.1.0,0,0,https://github.com/blspeiser/signet-ring,"Generate keys, hashes and UUIDs, and encrypt or decrypt files"
+2026-12-29T10:11:13.352091Z,tminus-music,0.1.0,0,0,https://github.com/SuperInstance/tminus-music,T-minus musical event prediction using conservation spectral theory
+2026-12-29T10:11:37.663284Z,mat-in-1,1.0.0,0,0,https://git.sr.ht/~asibahi/mat,Mate in 1 puzzles in your terminal
+2026-12-29T10:14:29.629663Z,reforge-aa-uring-rule,0.1.0,0,0,,"Build and preview decoded Debian AppArmor io_uring rules with permission defaults, label checks and parser diagnostics."
+2026-12-29T10:16:39.920997Z,kyu-extract,0.0.0,0,0,https://github.com/victor-software-house/kyu,Shared CUE extractor interface unifying kyu-pure and kyu-go
