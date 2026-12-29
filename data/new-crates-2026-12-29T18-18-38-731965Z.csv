@@ -1,0 +1,68 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T17:21:58.369695Z,paradoxicai,0.0.1,0,0,https://github.com/PARADOXICALtd/homebrew-tap,Calculate remaining AI context space offline from token counts
+2026-12-29T17:22:18.796551Z,prusik-lfs,0.0.0,0,0,https://tangled.org/so1ve.dev/prusik,Git LFS Batch API v1 implementation for Prusik
+2026-12-29T17:22:24.396538Z,forge-hash,0.3.0,0,0,https://github.com/0xtlt/forge,"Fast hash tables, SHA-256, HMAC-SHA256 and BLAKE3 without dependencies"
+2026-12-29T17:23:09.991875Z,signaling-games,0.1.0,0,0,https://github.com/SuperInstance/signaling-games,"Bayesian signaling games: sender/receiver equilibria, information cascades, and belief revision"
+2026-12-29T17:23:33.754712Z,reforge-aa-mount-order,0.1.0,0,0,,Compare decoded Debian AppArmor mount rule pairs for merge review and detect contradictory flag comparisons.
+2026-12-29T17:23:53.335276Z,vybe-cli,0.0.7,0,0,https://github.com/sulram/vybe,"The `vybe` command: runs a creative-coding program in a window or a browser, and checks, draws and plays a .vy patch."
+2026-12-29T17:24:40.09334Z,abi-fuzz,0.0.0,0,0,,Placeholder: work in progress.
+2026-12-29T17:24:42.739613Z,tuner,0.0.0,0,0,,Placeholder: work in progress.
+2026-12-29T17:25:22.489009Z,kts-arianna,0.1.0,0,0,https://github.com/KekkoTech-Softwares/arianna,"Arianna, the KekkoTech Dependency Tracer: which file, and which function, uses what"
+2026-12-29T17:31:09.263515Z,duplex-metrics-transport,1.0.0,0,0,https://github.com/ayecue/typeport,Duplex transport traffic and pressure metrics
+2026-12-29T17:31:32.421765Z,keldstone-acme,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Optional HTTP-01 ACME certificate provisioning for Keldstone
+2026-12-29T17:32:15.2671Z,target-feature-generic-proc-macros,0.1.0,0,0,https://codeberg.org/Noam2Stein/target-feature-generic,Defines proc macros used by the `target-feature-generic` crate.
+2026-12-29T17:32:22.945552Z,forge-time,0.3.0,0,0,https://github.com/0xtlt/forge,"Unix timestamps, civil dates and allocation-free RFC 3339 for Forge and Cargo"
+2026-12-29T17:32:23.275624Z,target-feature-generic,0.1.0,0,0,https://codeberg.org/Noam2Stein/target-feature-generic,A crate enabling code to be generic over enabled target features.
+2026-12-29T17:32:55.343308Z,prusik-social,0.0.0,0,0,https://tangled.org/so1ve.dev/prusik,"Tangled 1.0 social records, ACLs, and patch submission for Prusik"
+2026-12-29T17:34:11.963838Z,ternary-ecology,0.1.0,0,0,https://github.com/SuperInstance/ternary-ecology,"Ecological dynamics in ternary — Lotka-Volterra, food webs, population cycles, and ecosystem stability"
+2026-12-29T17:34:36.609203Z,voicemeeter-remote,0.1.0,0,0,https://github.com/ChxGuillaume/voicemeeter-remote-rs,"Unofficial async client for the Voicemeeter Remote API: strips, buses, mute, gain, levels and live events"
+2026-12-29T17:35:39.423987Z,consonance,0.1.1,0,0,https://github.com/pstlab/Consonance,"A timeline-based automated planner in Rust, powered by RiDDLe and SeMiTONE, combining causal-graph search and mutex propagation"
+2026-12-29T17:36:26.360379Z,reforge-aa-pivot-slots,0.1.0,0,0,,Check Debian AppArmor pivot_root profile transition slots for reuse or exhaustion before compiling policy.
+2026-12-29T17:37:48.749929Z,soroban-bench-core,0.8.0,0,0,https://github.com/stellar-crucible/soroban-bench,Core macro-benchmarking and storage rent calculation engine for Soroban
+2026-12-29T17:38:28.48005Z,soroban-bench-cli,0.8.0,0,0,https://github.com/stellar-crucible/soroban-bench,CLI tool for continuous macro-benchmarking and rent simulation on Soroban
+2026-12-29T17:39:17.332879Z,rsswind-macros,0.2.0,0,0,https://github.com/AriajSarkar/rsswind,Zero-dependency compile-time Tailwind CSS v4 class validation macros for rsswind
+2026-12-29T17:39:58.584719Z,soroban-guard-engine,0.8.0,0,0,https://github.com/stellar-crucible/soroban-guard,"Core static analysis engine, cross-module call graph, taint analyzer, and vulnerability rules for Soroban smart contracts"
+2026-12-29T17:40:19.975167Z,soroban-guard-cli,0.8.0,0,0,https://github.com/stellar-crucible/soroban-guard,Command-line interface for the Soroban-Guard security analysis engine
+2026-12-29T17:41:06.789882Z,duplex-relay,1.0.0,0,0,https://github.com/ayecue/typeport,Duplex batch forwarding with transport backpressure
+2026-12-29T17:41:29.032759Z,nereids-counts,0.4.0,0,0,https://github.com/ornlneutronimaging/NEREIDS,Poisson likelihood fitting for neutron counts
+2026-12-29T17:41:57.361139Z,keldstone-auth-jwt,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,"JWT, JWKS, and optional OIDC ID-token verification for Keldstone"
+2026-12-29T17:42:10.27508Z,rtci-gov,0.1.0,0,0,https://github.com/rtci-dev/rtci-gov,"Federal, Defense & Regulated Compliance Pack for rtci (NSA CNSA 2.0, FIPS 140-3, DoD PKI CRL/OCSP, NIST SP 800-53 SHA-384 SIEM audit trails, CycloneDX 1.6 CBOM)"
+2026-12-29T17:42:28.333777Z,forge-log,0.3.0,0,0,https://github.com/0xtlt/forge,Structured text and JSON Lines logging with module filters for Forge and Cargo
+2026-12-29T17:42:32.247038Z,nereids-transmission,0.4.0,0,0,https://github.com/ornlneutronimaging/NEREIDS,Weighted least squares for neutron transmission fitting
+2026-12-29T17:43:30.836776Z,prusik-core,0.0.0,0,0,https://tangled.org/so1ve.dev/prusik,Transport-agnostic Tangled 1.0 Knot service core for Prusik
+2026-12-29T17:43:42.639235Z,nereids-analysis,0.4.0,0,0,https://github.com/ornlneutronimaging/NEREIDS,Dataset analysis and reporting for neutron resonance imaging
+2026-12-29T17:45:14.718493Z,ternary-tensor-parallel,0.1.0,0,0,https://github.com/SuperInstance/ternary-tensor-parallel,ternary-tensor-parallel - SuperInstance ecosystem crate
+2026-12-29T17:47:19.014539Z,reforge-aa-mqueue-rule,0.1.0,0,0,,"Validate decoded Debian AppArmor message queue rules, infer queue types and inspect mapped permission masks."
+2026-12-29T17:49:02.295838Z,pgwhy,0.1.1,0,0,https://github.com/Nebu0528/pgwhy,"Explains why a Postgres query is slow, and whether a rewrite is really faster"
+2026-12-29T17:51:05.793515Z,duplex-transport-stream,1.0.0,0,0,https://github.com/ayecue/typeport,Length-delimited Duplex records on connected Tokio byte streams
+2026-12-29T17:52:01.031979Z,keldstone-auth-ui,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Embedded account UI for Keldstone's JSON authentication routes
+2026-12-29T17:52:24.475694Z,forge-regex,0.3.0,0,0,https://github.com/0xtlt/forge,Linear-time regular expression search and captures on UTF-8 strings
+2026-12-29T17:52:42.715026Z,coeus-spatial,0.2.0,0,0,https://github.com/ryancinsight/Coeus.git,"Morphology, physical distance maps and level-set operators on Cartesian grids"
+2026-12-29T17:54:06.37923Z,prusik-server,0.0.0,0,0,https://tangled.org/so1ve.dev/prusik,Standalone and compute-offload native server for the Prusik Tangled knot
+2026-12-29T17:54:41.401472Z,oxzed,1.0.0,0,0,https://github.com/ferrokit/oxzed,Read and write .zed encrypted archives (Prim'X ZED!): a library and a command-line tool
+2026-12-29T17:55:08.330324Z,geos-rs,3.15.1,0,0,https://github.com/jafreck/geos-rs,"Zero-dependency, 100% safe-Rust port of GEOS 3.15.1 (C-API 1.21.2 / JTS 1.20.0)."
+2026-12-29T17:56:18.432273Z,adjunction,0.1.0,0,0,https://github.com/SuperInstance/adjunction,"Category theory adjunctions for agent composition — concrete implementations of free, forgetful, and reflective functors"
+2026-12-29T17:56:43.741466Z,urc-lint,0.1.2,0,0,https://github.com/iglsh/urc,"The linter of URC: rustc's and clippy's lints on URC's own syntax tree, HIR and types"
+2026-12-29T17:57:51.097486Z,octomailkeep,0.2.0,0,0,https://github.com/octoleo/octomailkeep,Encrypted S3 backups and recovery for Mailcow and native mail stores
+2026-12-29T17:58:48.960837Z,gheppio-embed,0.0.2,0,0,https://github.com/aaaristo/gheppio,Text embeddings in Rust for Gheppio: the same vectors on every cloud
+2026-12-29T17:59:20.434796Z,phantom-charts,0.1.0,0,0,https://github.com/axsaucedo/phantom-charts,"Charts for the terminal: painted where it shows pictures, in letters where it does not"
+2026-12-29T17:59:31.669414Z,telltop,0.4.0,0,0,https://github.com/victornoleto/telltop,"A system monitor that says what your programs are, in plain language"
+2026-12-29T17:59:47.24869Z,feruscad-exchange,0.3.0,0,0,https://github.com/praveenperera/feruscad,Portable inspection and conversion of CAD files
+2026-12-29T17:59:55.869621Z,tick-tape,0.1.0,0,0,,"A fixed-step simulation clock kept apart from rendering: an integer microsecond accumulator that runs every owed tick, a render-only alpha, hashed checkpoints, rewind by snapshot plus input tape, and…"
+2026-12-29T18:01:04.803811Z,duplex-channel,1.0.0,0,0,https://github.com/ayecue/typeport,"Duplex sessions, dispatch, requests and streaming responses"
+2026-12-29T18:02:17.119742Z,keldstone-authz-casbin,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Apache Casbin authorization adapter for Keldstone
+2026-12-29T18:02:27.006456Z,forge-std,0.3.0,0,0,https://github.com/0xtlt/forge,"JSON, YAML, TOML, allocation, hashing, time, logging and regex for Rust without external dependencies"
+2026-12-29T18:03:51.0467Z,tscope-core,0.1.0,0,0,https://github.com/lisboaigor/tscope,Understands the structure of a software project. Knows no UI.
+2026-12-29T18:03:54.159738Z,tscope-editor,0.1.0,0,0,https://github.com/lisboaigor/tscope,Opens files in the editor in use and asks where the cursor is.
+2026-12-29T18:03:57.554726Z,tscope,0.1.0,0,0,https://github.com/lisboaigor/tscope,Terminal UI of tscope.
+2026-12-29T18:04:42.235513Z,cadmpeg-codec-c3d,0.7.19,0,0,https://github.com/cadmpeg/cadmpeg,Read C3D Labs geometric modeling kernel standalone model streams (.c3d).
+2026-12-29T18:04:42.536418Z,prusik-ssh,0.0.0,0,0,https://tangled.org/so1ve.dev/prusik,Serverless SSH gateway for the Prusik Tangled knot
+2026-12-29T18:04:43.407324Z,cadmpeg-codec-ckd,0.7.19,0,0,https://github.com/cadmpeg/cadmpeg,Read Kubotek KeyCreator / CADKEY (.ckd) containers.
+2026-12-29T18:04:43.588055Z,cadmpeg-codec-cocreate,0.7.19,0,0,https://github.com/cadmpeg/cadmpeg,"Read PTC Creo Elements/Direct (CoCreate / OneSpace Designer) packages and content files (.pkg, .bdl, .sdpc, .sdac)."
+2026-12-29T18:04:44.618592Z,cadmpeg-codec-dwf,0.7.19,0,0,https://github.com/cadmpeg/cadmpeg,Read Autodesk DWF and DWFx packages and legacy DWF streams.
+2026-12-29T18:07:20.371946Z,categorical-coordination,0.1.0,0,0,https://github.com/SuperInstance/categorical-coordination,"Category theory abstractions for multi-agent coordination: functors, natural transformations, limits, and colimits"
+2026-12-29T18:11:02.288828Z,duplex-client,1.0.0,0,0,https://github.com/ayecue/typeport,Open a typed Duplex protocol channel
+2026-12-29T18:12:29.063367Z,keldstone-http-client,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,"Optional outbound HTTP client with bounded responses, retries, and safe diagnostics"
+2026-12-29T18:14:19.267119Z,nowplaying-rs,0.1.0,0,0,https://github.com/aymanbagabas/nowplaying,Read and control media players with the native API of each operating system
+2026-12-29T18:14:29.220382Z,nowplaying-cli,0.1.0,0,0,https://github.com/aymanbagabas/nowplaying,Read and control the media player that is playing now
+2026-12-29T18:18:24.057969Z,lau-number-theory,0.1.0,0,0,https://github.com/SuperInstance/lau-number-theory,"Algebraic and analytic number theory — primes, modular arithmetic, Diophantine equations, and cryptographic agent ID generation"
