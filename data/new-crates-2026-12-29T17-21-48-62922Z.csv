@@ -1,0 +1,111 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T16:22:18.522369Z,quaui-vector,0.1.0,0,0,https://github.com/QuaDevTeam/QuaUI,GPU SVG and 2D vector rendering on wgpu 30 for QuaUI hosts
+2026-12-29T16:23:27.933712Z,crawlora-starbucks,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-starbucks,"Async Rust client for Crawlora's hosted Starbucks API. Access store locations, national menus, product details, and nutrition. Requires a Crawlora API key."
+2026-12-29T16:24:01.611298Z,electra-review,0.1.0,0,0,https://github.com/ryancinsight/electra,"Design review of schematics: stress, robustness, consolidation and modernization findings with evidence"
+2026-12-29T16:24:05.137951Z,crawlora-7now,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-7now,"Async Rust client for Crawlora's hosted 7NOW API. Access store discovery, product catalogs, category and keyword search, deals, and availability. Requires a Crawlora API key."
+2026-12-29T16:24:14.140725Z,crawlora-whatnot,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-whatnot,"Async Rust client for Crawlora's hosted Whatnot API. Access marketplace categories, live show discovery and details, and public seller profiles. Requires a Crawlora API key."
+2026-12-29T16:27:17.69603Z,relega,0.1.0,0,0,https://github.com/bondiano/relega,"Typed Rust framework for stateful multi-channel agents (Telegram, Discord, Web, Embedded, and Clusters)"
+2026-12-29T16:27:23.562099Z,lattice-crypto,0.1.0,0,0,https://github.com/SuperInstance/lattice-crypto,"Lattice-based cryptography primitives including LLL reduction, shortest vector approximation, and LWE encryption"
+2026-12-29T16:27:29.403189Z,crawlora-lazada,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-lazada,"Async Rust client for Crawlora's hosted Lazada API. Access regional storefronts, category trees, product discovery, flash sales, and item details. Requires a Crawlora API key."
+2026-12-29T16:29:11.104578Z,forge-rt,0.3.0,0,0,https://github.com/0xtlt/forge,"Small, format-independent types for Forge libraries"
+2026-12-29T16:29:16.974843Z,forge-serde-derive,0.3.0,0,0,https://github.com/0xtlt/forge,Token-only serialization derives for Forge formats
+2026-12-29T16:29:23.602363Z,forge-serde,0.3.0,0,0,https://github.com/0xtlt/forge,Static serialization traits for Forge formats
+2026-12-29T16:29:30.091742Z,forge-json,0.3.0,0,0,https://github.com/0xtlt/forge,Typed JSON for Forge and Cargo
+2026-12-29T16:29:35.980295Z,forge-yaml,0.3.0,0,0,https://github.com/0xtlt/forge,Bounded native YAML 1.2 core documents for Forge formats
+2026-12-29T16:30:01.225381Z,scx-threads,0.1.0,0,0,https://github.com/tangency-labs/scx,"Screw-thread standards: designations, basic dimensions and limits of size"
+2026-12-29T16:30:38.293712Z,keldstone-flags,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,In-process typed feature flags with deterministic rules and runtime reload for Keldstone
+2026-12-29T16:30:39.411585Z,anoma-pa-solana-bindings,0.17.0,0,0,https://github.com/anoma/anoma-pa-solana-client,Client bindings for the Solana Anoma Protocol Adapter
+2026-12-29T16:31:10.016994Z,cellforge-core,0.1.1,0,0,https://github.com/chr0mzyy/cellforge-tui,"Unicode cell buffers, layers and differential rendering"
+2026-12-29T16:31:12.682016Z,cellforge-fx,0.1.1,0,0,https://github.com/chr0mzyy/cellforge-tui,Time-based animation and color interpolation for terminal cells
+2026-12-29T16:31:13.283981Z,cellforge-ratatui,0.1.1,0,0,https://github.com/chr0mzyy/cellforge-tui,Optional export of CellForge buffers to Ratatui
+2026-12-29T16:31:13.623999Z,cellforge-terminal,0.1.1,0,0,https://github.com/chr0mzyy/cellforge-tui,Crossterm sessions and a state-driven application loop
+2026-12-29T16:31:14.2491Z,cellforge-themes,0.1.1,0,0,https://github.com/chr0mzyy/cellforge-tui,TOML palettes for CellForge terminal applications
+2026-12-29T16:31:28.00118Z,fastzip,0.1.0,0,0,https://github.com/Fee0/fastzip,Parallel ZIP compression and extraction in pure Rust
+2026-12-29T16:31:38.076789Z,fastzip-cli,0.1.0,0,0,https://github.com/Fee0/fastzip,Fast parallel zip and unzip
+2026-12-29T16:32:03.728646Z,quajs_audio_effects,0.1.0,0,0,https://github.com/QuaDevTeam/QuaEngine,"Live audio effects of QuaEngine: one implementation for Native, Godot, Unity and, compiled to WASM, for Web"
+2026-12-29T16:32:22.551923Z,forge-toml,0.3.0,0,0,https://github.com/0xtlt/forge,Native TOML 1.0 reader and writer for Forge formats
+2026-12-29T16:33:35.233092Z,krell-lexer,0.5.2,0,0,https://github.com/jojin1709/Krell,Lexer for the Krell programming language.
+2026-12-29T16:33:57.993294Z,krell-parser,0.5.2,0,0,https://github.com/jojin1709/Krell,Parser and AST for the Krell programming language.
+2026-12-29T16:34:30.145359Z,krell-types,0.5.2,0,0,https://github.com/jojin1709/Krell,Type checker for the Krell programming language.
+2026-12-29T16:34:47.640976Z,cf-gears-vault-credstore-plugin,0.1.0,0,0,https://github.com/constructorfabric/gears-rust,CredStore plugin storing secret values in HashiCorp Vault / OpenBao (KV v2)
+2026-12-29T16:34:56.248615Z,krell-ir,0.5.2,0,0,https://github.com/jojin1709/Krell,Stack-machine IR lowering for the Krell programming language.
+2026-12-29T16:35:00.76395Z,nsh-hwinfo,0.1.0,0,0,https://github.com/honsunrise/nsh-hwinfo,Cross-platform hardware and target device information module for Native Shell
+2026-12-29T16:35:23.131863Z,krell-codegen,0.5.2,0,0,https://github.com/jojin1709/Krell,Cranelift native code generator for the Krell programming language.
+2026-12-29T16:37:41.091101Z,crawlora-hackernews,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-hackernews,"Async Rust client for Crawlora's hosted Hacker News API. Access story and comment search, item threads, public user profiles, and story lists. Requires a Crawlora API key."
+2026-12-29T16:38:25.078075Z,spectral-deadband-v2,0.1.0,0,0,https://github.com/SuperInstance/spectral-deadband-v2,Experimental refinement: the thermostat deadband IS the spectral gap
+2026-12-29T16:38:51.089683Z,connor-backend,0.1.0,0,0,https://github.com/aiman2039/connor,"Connor scoped agent harness backend library (agent loop, check engine, One-by-One review)."
+2026-12-29T16:38:55.105837Z,connor-cli,0.1.0,0,0,https://github.com/aiman2039/connor,Connor: architecture checks (`connor check`) and a scoped coding agent for the terminal (`connor tui`).
+2026-12-29T16:38:55.835376Z,provide-uterm,0.6.0,0,0,https://github.com/provide-io/provide-uterm,"Rust port of the provide-uterm terminal session platform, wire-compatible with the Python reference and the Go, C# and TypeScript ports."
+2026-12-29T16:39:13.994113Z,egui_cpu,0.1.0,0,0,https://github.com/Speedy37/egui_cpu,"A CPU renderer for egui, with an optional winit backend."
+2026-12-29T16:40:01.656869Z,scx-weld,0.1.0,0,0,https://github.com/tangency-labs/scx,Weld beads on scx's bodies
+2026-12-29T16:40:45.099191Z,keldstone-http,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,HTTP/1.1 engine for Keldstone
+2026-12-29T16:40:58.028053Z,dugum,0.1.0,0,0,https://github.com/yenilikci/dugum,Embedded graph database that keeps a property graph in one file and answers openCypher queries
+2026-12-29T16:41:15.58664Z,cellforge-ui,0.1.1,0,0,https://github.com/chr0mzyy/cellforge-tui,"Borrowed widgets, layout constraints and focus management"
+2026-12-29T16:42:00.724073Z,quajs_audio_hrtf,0.1.0,0,0,https://github.com/QuaDevTeam/QuaEngine,"Cleanroom structural binaural HRTF DSP engine for QuaEngine native, Godot, and Unity targets"
+2026-12-29T16:42:24.701399Z,forge-allocator-core,0.3.0,0,0,https://github.com/0xtlt/forge,"Platform independent engine of the Forge allocator: size classes, pages, thread heaps and remote frees"
+2026-12-29T16:42:57.03681Z,krell-runtime,0.5.2,0,0,https://github.com/jojin1709/Krell,Reference-counted native runtime library for the Krell programming language.
+2026-12-29T16:43:51.830311Z,codecite-core,0.1.0,0,0,https://github.com/jamescrowley321/codecite,Schema and query engine for codecite corpora
+2026-12-29T16:44:00.335603Z,codecite-spec,0.1.0,0,0,https://github.com/jamescrowley321/codecite,"The spec adapter for codecite: RFC and OpenID parsing, BCP 14, requirements and diff"
+2026-12-29T16:44:16.581477Z,tanita,0.2.0,0,0,https://codeberg.org/mbodmer/tanita,Asynchronous BLE client for Tanita body-composition scales.
+2026-12-29T16:44:17.769872Z,codecite-index,0.1.0,0,0,https://github.com/jamescrowley321/codecite,Index pipeline and providers for codecite
+2026-12-29T16:44:51.606243Z,codecite-embed,0.1.0,0,0,https://github.com/jamescrowley321/codecite,Pinned local embedding model for codecite's opt-in embedding index
+2026-12-29T16:44:56.638051Z,codecite-lsp,0.1.0,0,0,https://github.com/jamescrowley321/codecite,LSP live provider for codecite
+2026-12-29T16:46:25.302804Z,szp-sys,0.3.0,0,0,https://github.com/arwenizEr/szp,"Raw bindings to libszp, a lossless compressor for numeric arrays (f16, bf16, f32 and more); the safe API is the szp crate"
+2026-12-29T16:46:28.233921Z,mevit,0.1.0,0,0,https://github.com/mevit-org/mevit-rs,An Ethereum MEV tool
+2026-12-29T16:46:38.17842Z,tanita-cli,0.2.0,0,0,https://codeberg.org/mbodmer/tanita,Command-line client for Tanita body-composition scales over BLE.
+2026-12-29T16:46:44.365213Z,szp,0.3.0,0,0,https://github.com/arwenizEr/szp,"Lossless compression for numeric arrays (f16, bf16, f32): model weights, KV caches, embeddings"
+2026-12-29T16:47:53.284478Z,crawlora-steamcharts,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-steamcharts,"Async Rust client for Crawlora's hosted SteamCharts API. Access game search, player counts and history, rankings, and trending games. Requires a Crawlora API key."
+2026-12-29T16:49:28.095338Z,ternary-dice,0.1.0,0,0,https://github.com/SuperInstance/ternary-dice,Stochastic exploration with configurable randomness for balanced ternary systems
+2026-12-29T16:50:02.055452Z,scx-drawing,0.1.0,0,0,https://github.com/tangency-labs/scx,"Drawing features: hatch line families, paper strokes cut around crossings, broken views, dimensions and their snaps"
+2026-12-29T16:50:48.572184Z,keldstone-lease,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Fenced distributed leases for Keldstone
+2026-12-29T16:51:16.299439Z,cellforge-cli,0.1.1,0,0,https://github.com/chr0mzyy/cellforge-tui,Interactive CellForge showcase and CPU profiler
+2026-12-29T16:52:25.684147Z,forge-allocator-os,0.3.0,0,0,https://github.com/0xtlt/forge,"Virtual memory, thread state and entropy for the Forge allocator on Linux, macOS and Windows"
+2026-12-29T16:52:27.286831Z,dappr-macros,0.1.0,0,0,https://github.com/davidedelpapa/dappr,"Procedural macros for Dappr: style! and style_file!, which scope and minify CSS at compile time, and the built-in stylesheets"
+2026-12-29T16:52:30.46135Z,dappr,0.1.0,0,0,https://github.com/davidedelpapa/dappr,Data Apps in Rust made easy
+2026-12-29T16:55:02.829417Z,krell-cli,0.5.2,0,0,https://github.com/jojin1709/Krell,"CLI, formatter, LSP server, and test runner for the Krell programming language."
+2026-12-29T16:55:04.88892Z,demangler-cli,0.6.0,0,0,https://github.com/polazarus/demangler,"Demangle symbol names of any language on the command line, in any text or explained piece by piece."
+2026-12-29T16:55:24.802192Z,codecite-mcp,0.1.0,0,0,https://github.com/jamescrowley321/codecite,MCP server for codecite
+2026-12-29T16:56:45.808341Z,holosight,0.0.1,0,0,https://github.com/divotmaker/holosight,Vision and radar golf swing analysis
+2026-12-29T16:56:49.832633Z,ffb-core,0.1.0,0,0,https://github.com/librecorsa/librecorsa-ffb-bridge,"Cross-platform racing wheel force-feedback engine, hardware registry, HID/DirectInput/evdev backends, and DualSense haptics"
+2026-12-29T16:57:22.560766Z,librecorsa-ffb-bridge,0.1.0,0,0,https://github.com/librecorsa/librecorsa-ffb-bridge,Standalone cross-platform force-feedback WebSocket bridge and UDP telemetry relay for web racing sims
+2026-12-29T17:00:31.887632Z,lau-morse-homology-agents,0.1.0,0,0,https://github.com/SuperInstance/lau-morse-homology-agents,Morse theory applied to agent fitness landscapes — topology of the landscape determines learning dynamics
+2026-12-29T17:00:54.692672Z,keldstone-telemetry,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Optional tracing and OpenTelemetry setup for Keldstone applications
+2026-12-29T17:01:53.42882Z,paxdox,0.0.1,0,0,https://github.com/PARADOXICALtd/homebrew-tap,Find commands and detect conflicting executables on PATH without running them
+2026-12-29T17:01:56.059867Z,pdox,0.0.1,0,0,https://github.com/PARADOXICALtd/homebrew-tap,Remove duplicate directories from PATH while keeping search order
+2026-12-29T17:02:07.224752Z,p555dox,0.0.1,0,0,https://github.com/PARADOXICALtd/homebrew-tap,Translate octal Unix permission modes into symbolic permissions
+2026-12-29T17:02:12.193877Z,paradoxica,0.0.1,0,0,https://github.com/PARADOXICALtd/homebrew-tap,"Look up PARADOXICA Ltd. commands, package IDs and installation paths offline"
+2026-12-29T17:02:29.087189Z,forge-allocator-abi,0.3.0,0,0,https://github.com/0xtlt/forge,"Rust global allocator, private compiler entry points and C interface of the Forge allocator"
+2026-12-29T17:05:43.111894Z,codecite-policy,0.1.0,0,0,https://github.com/jamescrowley321/codecite,Opt-in license policy for codecite manifests
+2026-12-29T17:06:32.770401Z,nafru-downspout,0.1.0,0,0,,"Downloads one file over several connections, fast and with little memory"
+2026-12-29T17:10:09.678573Z,anomapay-spl-token-forwarder-bindings,0.16.0,0,0,https://github.com/anoma/anomapay-spl-token-forwarder,"Client bindings for the AnomaPay SPL token forwarder: instruction builders, CPI segments, wire formats, events"
+2026-12-29T17:10:43.942553Z,iq-ts-tunnel,0.1.0+0.8.1,0,0,https://github.com/iqlusioninc/tailscale-rs,WireGuard adapter for iq-tailscale using iq-sanstun
+2026-12-29T17:10:45.894183Z,iq-ts-dataplane,0.1.0+0.8.1,0,0,https://github.com/iqlusioninc/tailscale-rs,Packet processing and reply authorization for iq-tailscale
+2026-12-29T17:10:48.386026Z,iq-ts-runtime,0.1.0+0.8.1,0,0,https://github.com/iqlusioninc/tailscale-rs,Control and networking runtime for iq-tailscale
+2026-12-29T17:10:50.832318Z,iq-tailscale,0.1.0+0.8.1,0,0,https://github.com/iqlusioninc/tailscale-rs,iqlusion fork of the Tailscale Rust SDK using iq-sanstun
+2026-12-29T17:10:56.764827Z,keldstone-trace,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Small W3C Trace Context propagation helpers for Keldstone
+2026-12-29T17:11:06.553057Z,prusik-types,0.0.0,0,0,https://tangled.org/so1ve.dev/prusik,Core protocol and domain types for the Prusik serverless Tangled knot
+2026-12-29T17:11:11.867259Z,prusik-ports,0.0.0,0,0,https://tangled.org/so1ve.dev/prusik,Async port traits and boundaries for the Prusik serverless Tangled knot
+2026-12-29T17:11:15.271259Z,prusik-atrepo,0.0.0,0,0,https://tangled.org/so1ve.dev/prusik,"ATProto MST, DAG-CBOR, CAR, and Firehose framing for Prusik"
+2026-12-29T17:11:20.339692Z,prusik-atproto,0.0.0,0,0,https://tangled.org/so1ve.dev/prusik,"ATProto identity, signing, PLC, and Service JWT verification for Prusik"
+2026-12-29T17:11:26.544112Z,prusik-git,0.0.0,0,0,https://tangled.org/so1ve.dev/prusik,Pure-Rust Git packfile and Smart HTTP engine for Prusik
+2026-12-29T17:11:31.893707Z,prusik-reads,0.0.0,0,0,https://tangled.org/so1ve.dev/prusik,"Repository read views (tree, commits, diff, blame, archive) for Prusik"
+2026-12-29T17:11:37.080333Z,lau-persistent-homology,0.1.0,0,0,https://github.com/SuperInstance/lau-persistent-homology,"Persistent homology for agent behavior analysis — filtrations, barcodes, and stability"
+2026-12-29T17:11:42.728622Z,truck-assembly,0.1.0,0,0,https://github.com/ricosjp/truck,"CAD assemblies with reusable parts, instance transforms, and custom attributes"
+2026-12-29T17:11:58.298942Z,binaria,0.0.2,0,0,https://github.com/PARADOXICALtd/homebrew-tap,Identify build output formats with a utility from Pax Binaria
+2026-12-29T17:12:27.387053Z,forge-allocator,0.3.0,0,0,https://github.com/0xtlt/forge,Forge's thread-local memory allocator for Rust applications
+2026-12-29T17:13:55.618799Z,truck-drafting,0.1.0,0,0,https://github.com/ricosjp/truck,"2D CAD drafting with lines, circular arcs, Bézier curves, fillets, and chamfers"
+2026-12-29T17:15:00.715872Z,kumbukumbu-embeddings,0.1.0,0,0,https://github.com/kionowo/kumbukumbu-embeddings,"Embedding providers behind one trait: local ONNX models, OpenAI-compatible services and Google Gemini, with caching, retry and rate limiting"
+2026-12-29T17:15:15.499289Z,duplex-provider-strategy,1.0.0,0,0,https://github.com/ayecue/typeport,Typed outgoing delivery bindings for Duplex providers
+2026-12-29T17:15:19.607063Z,duplex-provider-strategy-batch,1.0.0,0,0,https://github.com/ayecue/typeport,Ordered and prompt send policy for Duplex providers
+2026-12-29T17:15:20.10384Z,duplex-provider-strategy-snapshot,1.0.0,0,0,https://github.com/ayecue/typeport,Keyed snapshot submissions for Duplex providers
+2026-12-29T17:15:20.579626Z,duplex-transport,1.0.0,0,0,https://github.com/ayecue/typeport,"Duplex framing, transport drivers, scheduling and bounded output"
+2026-12-29T17:15:20.987171Z,duplex-transport-http,1.0.0,0,0,https://github.com/ayecue/typeport,"Shared Duplex HTTP headers, sequences, records, and event streams"
+2026-12-29T17:16:22.623545Z,cadmpeg-brep,0.7.19,0,0,https://github.com/cadmpeg/cadmpeg,"Shared Open CASCADE BRep text and binary topology, geometry, and CADIR transfer parsers."
+2026-12-29T17:16:22.988313Z,cadmpeg-check,0.7.19,0,0,https://github.com/cadmpeg/cadmpeg,"Validation of cadmpeg CAD models, the drafts that decoders build, and checked design edits."
+2026-12-29T17:16:23.477554Z,cadmpeg-codec-cgr,0.7.19,0,0,https://github.com/cadmpeg/cadmpeg,Read CATIA Graphical Representation (.cgr) files.
+2026-12-29T17:16:27.915478Z,cadmpeg-codec-brep,0.7.19,0,0,https://github.com/cadmpeg/cadmpeg,"Inspect, decode, and write standalone Open CASCADE BRep (.brep, .brp) files."
+2026-12-29T17:16:32.377424Z,cadmpeg-codec-brlcad,0.7.19,0,0,https://github.com/cadmpeg/cadmpeg,Read BRL-CAD v4 and v5 geometry databases (.g).
+2026-12-29T17:16:39.474996Z,codecite,0.1.0,0,0,https://github.com/jamescrowley321/codecite,Index code and specs into SQLite and answer AI agents with cited results
+2026-12-29T17:19:11.605719Z,bimu,1.0.0,0,0,https://github.com/sqwuzze/bimu,"Терминальный редактор: палитра команд, git, AI, Lua-конфиг"
+2026-12-29T17:21:07.652374Z,keldstone,1.0.0,0,0,https://github.com/NerfedJabolo/keldstone,Rust-first backend HTTP framework
+2026-12-29T17:21:18.515186Z,duplex-event-log,1.0.0,0,0,https://github.com/ayecue/typeport,Bounded local event log for Duplex transports and their routes

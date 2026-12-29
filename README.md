@@ -8,127 +8,124 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 16:21 UTC
+## Latest list — 2026-12-29 17:21 UTC
 
-New crates published between 2026-12-29 15:18 UTC and 2026-12-29 16:21 UTC.
+New crates published between 2026-12-29 16:21 UTC and 2026-12-29 17:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-29T16-21-13-177279Z.csv)
+[Full CSV](data/new-crates-2026-12-29T17-21-48-62922Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-29 15:19:24 | [ecsui-mirx](https://crates.io/crates/ecsui-mirx) | 0.1.0 | 0 | MIRX binary image format — flat & chunk-based container for ahead-of-time UI as… |
-| 2026-12-29 15:19:25 | [drawen-custom-widget](https://crates.io/crates/drawen-custom-widget) | 1.0.0 | 0 | Safe custom-widget abstractions and typed stratagem components for Drawen |
-| 2026-12-29 15:19:25 | [ecsui-schema](https://crates.io/crates/ecsui-schema) | 0.1.0 | 0 | Shared no_std widget, style, property, event, and extension schema for ecsui, e… |
-| 2026-12-29 15:19:27 | [ecsui-il](https://crates.io/crates/ecsui-il) | 0.1.0 | 0 | Shared syn frontend and normalized intermediate language for ecsui-macros and m… |
-| 2026-12-29 15:19:29 | [ecsui-macros](https://crates.io/crates/ecsui-macros) | 0.1.0 | 0 | Attribute and declarative macros for ecsui |
-| 2026-12-29 15:19:32 | [ecsui](https://crates.io/crates/ecsui) | 0.1.0 | 0 | A lightweight, no_std ECS-driven UI framework for embedded targets |
-| 2026-12-29 15:20:02 | [zeste-auth](https://crates.io/crates/zeste-auth) | 0.0.1 | 0 | Signing in for zeste: tokens, passwords, sign-up, activation, sign-in codes, on… |
-| 2026-12-29 15:20:02 | [scx-sheetmetal](https://crates.io/crates/scx-sheetmetal) | 0.1.0 | 0 | Flat pattern and fold of sheet metal parts from a stated sheet |
-| 2026-12-29 15:20:11 | [keldstone-client-gen](https://crates.io/crates/keldstone-client-gen) | 1.0.0 | 0 | Client generator for Keldstone manifests and OpenAPI with Rust and Python targe… |
-| 2026-12-29 15:20:55 | [framework_axum](https://crates.io/crates/framework_axum) | 0.1.0 | 0 | Petite base réutilisable pour construire des API Axum |
-| 2026-12-29 15:21:05 | [quantum-coin](https://crates.io/crates/quantum-coin) | 0.1.0 | 0 | Quantum-inspired probabilistic decision making with superposition, measurement,… |
-| 2026-12-29 15:24:44 | [drawen-ipc](https://crates.io/crates/drawen-ipc) | 1.0.0 | 0 | Local inter-process communication, framing, RPC, and single-instance handoff fo… |
-| 2026-12-29 15:25:12 | [logato](https://crates.io/crates/logato) | 0.1.0 | 0 | An encrypted, tamper-evident audit log for Rust applications, with configurable… |
-| 2026-12-29 15:27:05 | [cargo-js2rust](https://crates.io/crates/cargo-js2rust) | 0.20.3 | 0 | js2rust 的唯一命令行入口：`cargo js2rust check\|manifest\|sites\|report\|baseline\|version`。 |
-| 2026-12-29 15:27:14 | [relega-axum](https://crates.io/crates/relega-axum) | 0.1.0 | 0 | Thin Axum 0.8 adapter for Relega Telegram webhooks and WebSocket realtime actors |
-| 2026-12-29 15:28:38 | [crawlora-cardtrader](https://crates.io/crates/crawlora-cardtrader) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted CardTrader API. Access trading card gam… |
-| 2026-12-29 15:28:43 | [mif-retrieval-eval](https://crates.io/crates/mif-retrieval-eval) | 0.20.0 | 0 | The evaluation harness behind mif-retrieval eval: gold sets, arms, metrics, sta… |
-| 2026-12-29 15:30:01 | [scx-sketch](https://crates.io/crates/scx-sketch) | 0.1.0 | 0 | The sketch constraint residuals over f64, intervals and gradient duals, and the… |
-| 2026-12-29 15:30:13 | [keldstone-clock](https://crates.io/crates/keldstone-clock) | 1.0.0 | 0 | Small injectable clock abstraction for deterministic Keldstone tests |
-| 2026-12-29 15:30:17 | [zeste-cli](https://crates.io/crates/zeste-cli) | 0.0.1 | 0 | The zeste tool: creates projects, domains, models and resources, starts from a… |
-| 2026-12-29 15:31:08 | [metastore-rs](https://crates.io/crates/metastore-rs) | 0.1.0 | 0 | Save, compare and restore file metadata on Unix and Windows |
-| 2026-12-29 15:31:10 | [zenzinfer](https://crates.io/crates/zenzinfer) | 0.1.0 | 0 | Rust bindings for the Zenz v3 GGUF inference engine for Japanese input methods |
-| 2026-12-29 15:31:18 | [mailersend-rs](https://crates.io/crates/mailersend-rs) | 0.1.0 | 0 | Typed asynchronous Rust SDK for the MailerSend API |
-| 2026-12-29 15:31:54 | [serde-overlap-derive](https://crates.io/crates/serde-overlap-derive) | 0.1.0 | 0 | Derive macro for structural overlap checks on untagged Serde enums |
-| 2026-12-29 15:32:09 | [simulation-ledger](https://crates.io/crates/simulation-ledger) | 0.1.0 | 0 | Behavioral simulation and ledger capture — simulation-driven synthesis for self… |
-| 2026-12-29 15:32:37 | [serde-overlap](https://crates.io/crates/serde-overlap) | 0.1.0 | 0 | Detect ambiguous JSON and silent field loss in untagged Serde enums |
-| 2026-12-29 15:33:17 | [ruvyxa-axum](https://crates.io/crates/ruvyxa-axum) | 2.0.0 | 0 | Serve a Ruvyxa static build from your own axum application, as one binary |
-| 2026-12-29 15:33:30 | [treesitter-powershell](https://crates.io/crates/treesitter-powershell) | 0.3.0 | 0 | Powershell grammar for tree-sitter |
-| 2026-12-29 15:33:38 | [grapharch-documentors-things](https://crates.io/crates/grapharch-documentors-things) | 0.3.80 | 0 | GraphArch Thing Documentor Suite: a page for each thing that RDF files describe |
-| 2026-12-29 15:33:46 | [iris-shared-gemini](https://crates.io/crates/iris-shared-gemini) | 0.1.0 | 0 | Gemini and Vertex AI response types, event stream decoding, endpoints and key h… |
-| 2026-12-29 15:34:53 | [drawen-os](https://crates.io/crates/drawen-os) | 1.0.0 | 0 | Cross-platform desktop OS services outside the window event loop for Drawen |
-| 2026-12-29 15:37:16 | [relega-inspect](https://crates.io/crates/relega-inspect) | 0.1.0 | 0 | Embeddable admin HTTP, JSON, and SSE introspection server for Relega actors, du… |
-| 2026-12-29 15:37:49 | [ferrum-gpu-core](https://crates.io/crates/ferrum-gpu-core) | 0.4.0 | 0 | Core substrate types for ferrum-gpu: Backend trait, KernelArtifact, errors. no_… |
-| 2026-12-29 15:38:52 | [crawlora-hltb](https://crates.io/crates/crawlora-hltb) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted HowLongToBeat API. Access game completi… |
-| 2026-12-29 15:39:06 | [mif-retrieval-cli](https://crates.io/crates/mif-retrieval-cli) | 0.20.0 | 0 | Search MIF documents by words and by meaning, and ask the graph that they form |
-| 2026-12-29 15:39:45 | [ferrum-gpu-cuda](https://crates.io/crates/ferrum-gpu-cuda) | 0.4.0 | 0 | CUDA backend for ferrum-gpu. impl Backend for Cuda over cudarc. |
-| 2026-12-29 15:40:02 | [scx-surfacing](https://crates.io/crates/scx-surfacing) | 0.1.0 | 0 | Fair, fill and bridge surfaces |
-| 2026-12-29 15:40:17 | [keldstone-auth-totp](https://crates.io/crates/keldstone-auth-totp) | 1.0.0 | 0 | TOTP and recovery-code authentication for Keldstone |
-| 2026-12-29 15:40:33 | [zeste-pages-cli](https://crates.io/crates/zeste-pages-cli) | 0.0.1 | 0 | zeste add pages: writes a page set for a model and its templates, for the zeste… |
-| 2026-12-29 15:41:19 | [vasak-system-protocol](https://crates.io/crates/vasak-system-protocol) | 0.1.0 | 0 | Contrato D-Bus compartido del servicio de salud del sistema de VasakOS |
-| 2026-12-29 15:42:30 | [ferrum-gpu](https://crates.io/crates/ferrum-gpu) | 0.4.0 | 0 | Pure-Rust GPU compute substrate. Facade crate re-exporting the core trait + erg… |
-| 2026-12-29 15:43:12 | [lau-variational-methods](https://crates.io/crates/lau-variational-methods) | 0.1.0 | 0 | Calculus of variations and variational methods — finding functions that minimiz… |
-| 2026-12-29 15:44:55 | [ox-sqlite](https://crates.io/crates/ox-sqlite) | 0.1.0+sqlite.3.55.0 | 0 | SQLite 3.55.0 in pure Rust, with SQLite's own API: SQLite's code, translated fr… |
-| 2026-12-29 15:45:41 | [ox-rusqlite](https://crates.io/crates/ox-rusqlite) | 0.1.0+sqlite.3.55.0 | 0 | rusqlite 0.43's API over SQLite 3.55.0 in pure Rust: SQLite's code, translated… |
-| 2026-12-29 15:46:30 | [duplex-strategy](https://crates.io/crates/duplex-strategy) | 1.0.0 | 0 | Delivery contracts for Typeport Duplex |
-| 2026-12-29 15:46:32 | [duplex-provider-tokio](https://crates.io/crates/duplex-provider-tokio) | 1.0.0 | 0 | TCP accept retries and worker dispatch for Duplex providers |
-| 2026-12-29 15:46:32 | [duplex-strategy-batch](https://crates.io/crates/duplex-strategy-batch) | 1.0.0 | 0 | Ordered batch planning for Typeport Duplex |
-| 2026-12-29 15:46:33 | [duplex-strategy-snapshot](https://crates.io/crates/duplex-strategy-snapshot) | 1.0.0 | 0 | Keyed snapshot delivery for Typeport Duplex |
-| 2026-12-29 15:46:41 | [duplex-client-strategy](https://crates.io/crates/duplex-client-strategy) | 1.0.0 | 0 | Typed outgoing delivery bindings for Duplex clients |
-| 2026-12-29 15:46:42 | [masu-builder](https://crates.io/crates/masu-builder) | 0.1.0 | 0 | A daemonless Dockerfile builder for Linux |
-| 2026-12-29 15:46:43 | [masu-oci](https://crates.io/crates/masu-oci) | 0.1.0 | 0 | Rootless OCI runtime and client for Masu |
-| 2026-12-29 15:46:44 | [masu](https://crates.io/crates/masu) | 0.1.0 | 0 | A rootless container engine for Linux |
-| 2026-12-29 15:46:44 | [masu-run](https://crates.io/crates/masu-run) | 0.1.0 | 0 | Native Linux container launcher for Masu |
-| 2026-12-29 15:47:10 | [candle-oxide-kernels](https://crates.io/crates/candle-oxide-kernels) | 0.2.0 | 0 | Candle's elementwise CUDA kernels as PTX generated by cuda-oxide |
-| 2026-12-29 15:47:16 | [relega-discord](https://crates.io/crates/relega-discord) | 0.1.0 | 0 | Ergonomic typed Discord API v10 bot facade for Relega with compile-time DSLs, a… |
-| 2026-12-29 15:48:19 | [teak](https://crates.io/crates/teak) | 0.1.0 | 0 | Primitives for building robot applications in Rust |
-| 2026-12-29 15:50:02 | [scx-taper](https://crates.io/crates/scx-taper) | 0.1.0 | 0 | Tapered extrusion of scx's bodies |
-| 2026-12-29 15:50:21 | [keldstone-cache](https://crates.io/crates/keldstone-cache) | 1.0.0 | 0 | Typed cache with TTL, invalidation, stale fallback, and singleflight for Keldst… |
-| 2026-12-29 15:51:22 | [crawlora-cotopaxi](https://crates.io/crates/crawlora-cotopaxi) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Cotopaxi API. Access product listings a… |
-| 2026-12-29 15:51:55 | [duplex-client-strategy-batch](https://crates.io/crates/duplex-client-strategy-batch) | 1.0.0 | 0 | Ordered and prompt send policy for Duplex clients |
-| 2026-12-29 15:52:25 | [uniffi-bindgen-blood](https://crates.io/crates/uniffi-bindgen-blood) | 0.1.0-alpha.1 | 0 | Generate Blood bindings for UniFFI libraries |
-| 2026-12-29 15:54:17 | [ternary-signals](https://crates.io/crates/ternary-signals) | 0.1.0 | 0 | Signal processing for ternary data with Fourier analysis, autocorrelation, spec… |
-| 2026-12-29 15:56:18 | [lang198x-acme](https://crates.io/crates/lang198x-acme) | 0.1.0 | 0 | Reads source for the ACME cross-assembler, for Lang198x. |
-| 2026-12-29 15:56:20 | [open-ax8860-bench](https://crates.io/crates/open-ax8860-bench) | 0.1.2 | 0 | Latency benchmark for .axmodel files on AX8860P devices |
-| 2026-12-29 15:56:20 | [open-ax8860-tinyc](https://crates.io/crates/open-ax8860-tinyc) | 0.1.2 | 0 | Assembler, disassembler and matmul generator for AX8860P (Neutron v7) .axmodel… |
-| 2026-12-29 15:56:22 | [open-ax8860-prof](https://crates.io/crates/open-ax8860-prof) | 0.1.2 | 0 | NPU use reports, timelines and .axmodel instruction counts for AX8860P |
-| 2026-12-29 15:56:22 | [open-ax8860-sim](https://crates.io/crates/open-ax8860-sim) | 0.1.2 | 0 | Functional and latency simulator for verified AX8860P (Neutron v7) SDMA hfm_dec… |
-| 2026-12-29 15:57:32 | [relega-observer](https://crates.io/crates/relega-observer) | 0.1.0 | 0 | Interactive ratatui BEAM-Observer-style TUI for live Relega actor runtimes, dur… |
-| 2026-12-29 16:00:01 | [scx-teeth](https://crates.io/crates/scx-teeth) | 0.1.0 | 0 | Involute spline teeth as exact 2-D curve pieces and outlines |
-| 2026-12-29 16:00:25 | [keldstone-config](https://crates.io/crates/keldstone-config) | 1.0.0 | 0 | Layered TOML/environment configuration loading for Keldstone apps |
-| 2026-12-29 16:01:30 | [duplex-client-strategy-snapshot](https://crates.io/crates/duplex-client-strategy-snapshot) | 1.0.0 | 0 | Keyed snapshot submissions for Duplex clients |
-| 2026-12-29 16:01:56 | [quaui](https://crates.io/crates/quaui) | 0.1.0 | 0 | Cross-platform UI authoring, layout and native surface rendering |
-| 2026-12-29 16:02:39 | [qualix](https://crates.io/crates/qualix) | 0.1.0 | 0 | QuaLix game video bitstream and portable software decoder |
-| 2026-12-29 16:02:53 | [quaaudio](https://crates.io/crates/quaaudio) | 0.1.0 | 0 | Cleanroom high-compression spectral lossless & perceptual spatial VBR audio cod… |
-| 2026-12-29 16:02:59 | [quaui-display](https://crates.io/crates/quaui-display) | 0.1.1 | 0 | Display refresh information for host-owned game windows |
-| 2026-12-29 16:03:12 | [qualix-cli](https://crates.io/crates/qualix-cli) | 0.1.0 | 0 | Command-line encoder, decoder and inspector for QuaLix QLX game video |
-| 2026-12-29 16:03:19 | [gheppio](https://crates.io/crates/gheppio) | 0.0.1 | 0 | Full-text search that runs on any cloud and costs nothing in compute while idle |
-| 2026-12-29 16:03:54 | [emblem-types](https://crates.io/crates/emblem-types) | 0.1.0 | 0 | Canonical account identifiers, profiles and lifecycle events for Emblem |
-| 2026-12-29 16:03:59 | [emblem-client](https://crates.io/crates/emblem-client) | 0.1.0 | 0 | OAuth 2.0 and OpenID Connect client for the Emblem Account Platform |
-| 2026-12-29 16:04:06 | [emblem-native](https://crates.io/crates/emblem-native) | 0.1.0 | 0 | Native OAuth 2.0 and OpenID Connect sessions for Emblem |
-| 2026-12-29 16:05:19 | [band-midi-rs](https://crates.io/crates/band-midi-rs) | 0.1.0 | 0 | MIDI I/O and tensor coordinate mapping for Self-Improving Band |
-| 2026-12-29 16:07:15 | [relega-omni](https://crates.io/crates/relega-omni) | 0.1.0 | 0 | Omni-channel shared actor layer unifying Telegram, Discord, and Web with cross-… |
-| 2026-12-29 16:08:35 | [lazyjava-decompose](https://crates.io/crates/lazyjava-decompose) | 0.1.0 | 0 | Proc-macro for deriving partial copies of structs by including or excluding fie… |
-| 2026-12-29 16:08:36 | [lazyjava-toml-edit-derive-macro](https://crates.io/crates/lazyjava-toml-edit-derive-macro) | 0.1.0 | 0 | Procedural macro implementation for lazyjava-toml-edit-derive (modified fork of… |
-| 2026-12-29 16:08:37 | [lazyjava-toml-edit-derive](https://crates.io/crates/lazyjava-toml-edit-derive) | 0.1.0 | 0 | Typed read/write access to toml_edit documents via a derive macro, preserving c… |
-| 2026-12-29 16:08:39 | [lazy-java](https://crates.io/crates/lazy-java) | 0.1.0 | 0 | Simple and Intuitive Java build tool |
-| 2026-12-29 16:09:32 | [archsage-plugin-api](https://crates.io/crates/archsage-plugin-api) | 0.1.0 | 0 | ArchSage plugin contract: the generic entity/relation model + the LanguagePlugi… |
-| 2026-12-29 16:09:34 | [archsage-graph](https://crates.io/crates/archsage-graph) | 0.1.0 | 0 | Operations over the ArchSage property-graph model: cycles, coupling, stats, sna… |
-| 2026-12-29 16:09:36 | [archsage-plugins](https://crates.io/crates/archsage-plugins) | 0.1.0 | 0 | ArchSage language plugins (Rust, Python, JavaScript, TypeScript) and the shared… |
-| 2026-12-29 16:09:37 | [archsage-viewer](https://crates.io/crates/archsage-viewer) | 0.1.0 | 0 | ArchSage HTML viewer: self-contained interactive report with embedded snapshots. |
-| 2026-12-29 16:09:38 | [archsage](https://crates.io/crates/archsage) | 0.1.0 | 0 | ArchSage CLI — pluggable multi-language structural analysis platform. |
-| 2026-12-29 16:10:01 | [scx-tess-model](https://crates.io/crates/scx-tess-model) | 0.1.0 | 0 | A body's display plan and mesh as data (plan, mesh, spec, stats, errors), on sc… |
-| 2026-12-29 16:10:24 | [sator](https://crates.io/crates/sator) | 0.0.1 | 0 | Procedural content generation for Rust, starting with deterministic 2D point gr… |
-| 2026-12-29 16:10:29 | [keldstone-core](https://crates.io/crates/keldstone-core) | 1.0.0 | 0 | Router, contract, context, and error model for Keldstone |
-| 2026-12-29 16:11:25 | [duplex-local-messaging](https://crates.io/crates/duplex-local-messaging) | 1.0.0 | 0 | Local Duplex message pairs with explicit batch acknowledgments |
-| 2026-12-29 16:12:05 | [quaui-desktop](https://crates.io/crates/quaui-desktop) | 0.1.0 | 0 | Desktop windows and optional wgpu presentation for QuaUI hosts |
-| 2026-12-29 16:13:40 | [rosetta-ptf](https://crates.io/crates/rosetta-ptf) | 0.1.0 | 0 | Rosetta3 H2–H5 soil hydraulic property estimates from embedded neural network e… |
-| 2026-12-29 16:15:41 | [docker-embed-minimal-example](https://crates.io/crates/docker-embed-minimal-example) | 0.2.0-alpha | 0 | Minimal docker-embed fixture: a scratch Dockerfile whose exported tree is embed… |
-| 2026-12-29 16:16:21 | [curvature-learning](https://crates.io/crates/curvature-learning) | 0.1.0 | 0 | Agents learning on curved manifolds — Riemannian gradient descent and natural g… |
-| 2026-12-29 16:16:57 | [cuopt-sys](https://crates.io/crates/cuopt-sys) | 1.0.0 | 0 | Raw bindings to the NVIDIA cuOpt mathematical optimization C API |
-| 2026-12-29 16:17:00 | [cuopt-rs](https://crates.io/crates/cuopt-rs) | 1.0.0 | 0 | Safe Rust interface and algebraic model builder for NVIDIA cuOpt |
-| 2026-12-29 16:17:18 | [relega-testing](https://crates.io/crates/relega-testing) | 0.1.0 | 0 | Deterministic conversation tests and offline Telegram Bot API fixtures |
-| 2026-12-29 16:17:32 | [accredifi-bitcoin](https://crates.io/crates/accredifi-bitcoin) | 0.1.0 | 0 | Bitcoin address, derivation, and signature verification for Accredifi Core |
-| 2026-12-29 16:17:35 | [accredifi-ethereum](https://crates.io/crates/accredifi-ethereum) | 0.1.0 | 0 | Ethereum address checksum validation and EIP-191 signature verification for Acc… |
-| 2026-12-29 16:17:39 | [accredifi-core](https://crates.io/crates/accredifi-core) | 0.1.0 | 0 | Privacy-preserving digital asset verification primitives |
-| 2026-12-29 16:18:28 | [day-canvas-apple](https://crates.io/crates/day-canvas-apple) | 0.0.1 | 0 | Part of Day, which builds native apps from one Rust codebase. This placeholder… |
-| 2026-12-29 16:18:34 | [rustial-engine](https://crates.io/crates/rustial-engine) | 0.9.2 | 0 | Framework-agnostic 2.5D map engine for rustial |
-| 2026-12-29 16:18:56 | [rustial-renderer-wgpu](https://crates.io/crates/rustial-renderer-wgpu) | 0.9.2 | 0 | Pure WGPU renderer for the rustial 2.5D map engine |
-| 2026-12-29 16:20:02 | [scx-tess](https://crates.io/crates/scx-tess) | 0.1.0 | 0 | Tessellation of a body, watertight by edge samples that are a pure function of… |
-| 2026-12-29 16:20:34 | [keldstone-derive](https://crates.io/crates/keldstone-derive) | 1.0.0 | 0 | Derive macros for Keldstone route contracts |
-| 2026-12-29 16:20:37 | [rustial-renderer-bevy](https://crates.io/crates/rustial-renderer-bevy) | 0.9.2 | 0 | Bevy Engine renderer for the rustial 2.5D map engine |
-| 2026-12-29 16:20:50 | [rustial-renderer-scena](https://crates.io/crates/rustial-renderer-scena) | 0.9.2 | 0 | Scena scene-graph renderer for the rustial 2.5D map engine |
-| 2026-12-29 16:21:00 | [rustial](https://crates.io/crates/rustial) | 0.9.2 | 0 | A geospatial map library for Rust |
+| 2026-12-29 16:22:18 | [quaui-vector](https://crates.io/crates/quaui-vector) | 0.1.0 | 0 | GPU SVG and 2D vector rendering on wgpu 30 for QuaUI hosts |
+| 2026-12-29 16:23:27 | [crawlora-starbucks](https://crates.io/crates/crawlora-starbucks) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Starbucks API. Access store locations,… |
+| 2026-12-29 16:24:01 | [electra-review](https://crates.io/crates/electra-review) | 0.1.0 | 0 | Design review of schematics: stress, robustness, consolidation and modernizatio… |
+| 2026-12-29 16:24:05 | [crawlora-7now](https://crates.io/crates/crawlora-7now) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted 7NOW API. Access store discovery, produ… |
+| 2026-12-29 16:24:14 | [crawlora-whatnot](https://crates.io/crates/crawlora-whatnot) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Whatnot API. Access marketplace categor… |
+| 2026-12-29 16:27:17 | [relega](https://crates.io/crates/relega) | 0.1.0 | 0 | Typed Rust framework for stateful multi-channel agents (Telegram, Discord, Web,… |
+| 2026-12-29 16:27:23 | [lattice-crypto](https://crates.io/crates/lattice-crypto) | 0.1.0 | 0 | Lattice-based cryptography primitives including LLL reduction, shortest vector… |
+| 2026-12-29 16:27:29 | [crawlora-lazada](https://crates.io/crates/crawlora-lazada) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Lazada API. Access regional storefronts… |
+| 2026-12-29 16:29:11 | [forge-rt](https://crates.io/crates/forge-rt) | 0.3.0 | 0 | Small, format-independent types for Forge libraries |
+| 2026-12-29 16:29:16 | [forge-serde-derive](https://crates.io/crates/forge-serde-derive) | 0.3.0 | 0 | Token-only serialization derives for Forge formats |
+| 2026-12-29 16:29:23 | [forge-serde](https://crates.io/crates/forge-serde) | 0.3.0 | 0 | Static serialization traits for Forge formats |
+| 2026-12-29 16:29:30 | [forge-json](https://crates.io/crates/forge-json) | 0.3.0 | 0 | Typed JSON for Forge and Cargo |
+| 2026-12-29 16:29:35 | [forge-yaml](https://crates.io/crates/forge-yaml) | 0.3.0 | 0 | Bounded native YAML 1.2 core documents for Forge formats |
+| 2026-12-29 16:30:01 | [scx-threads](https://crates.io/crates/scx-threads) | 0.1.0 | 0 | Screw-thread standards: designations, basic dimensions and limits of size |
+| 2026-12-29 16:30:38 | [keldstone-flags](https://crates.io/crates/keldstone-flags) | 1.0.0 | 0 | In-process typed feature flags with deterministic rules and runtime reload for… |
+| 2026-12-29 16:30:39 | [anoma-pa-solana-bindings](https://crates.io/crates/anoma-pa-solana-bindings) | 0.17.0 | 0 | Client bindings for the Solana Anoma Protocol Adapter |
+| 2026-12-29 16:31:10 | [cellforge-core](https://crates.io/crates/cellforge-core) | 0.1.1 | 0 | Unicode cell buffers, layers and differential rendering |
+| 2026-12-29 16:31:12 | [cellforge-fx](https://crates.io/crates/cellforge-fx) | 0.1.1 | 0 | Time-based animation and color interpolation for terminal cells |
+| 2026-12-29 16:31:13 | [cellforge-ratatui](https://crates.io/crates/cellforge-ratatui) | 0.1.1 | 0 | Optional export of CellForge buffers to Ratatui |
+| 2026-12-29 16:31:13 | [cellforge-terminal](https://crates.io/crates/cellforge-terminal) | 0.1.1 | 0 | Crossterm sessions and a state-driven application loop |
+| 2026-12-29 16:31:14 | [cellforge-themes](https://crates.io/crates/cellforge-themes) | 0.1.1 | 0 | TOML palettes for CellForge terminal applications |
+| 2026-12-29 16:31:28 | [fastzip](https://crates.io/crates/fastzip) | 0.1.0 | 0 | Parallel ZIP compression and extraction in pure Rust |
+| 2026-12-29 16:31:38 | [fastzip-cli](https://crates.io/crates/fastzip-cli) | 0.1.0 | 0 | Fast parallel zip and unzip |
+| 2026-12-29 16:32:03 | [quajs_audio_effects](https://crates.io/crates/quajs_audio_effects) | 0.1.0 | 0 | Live audio effects of QuaEngine: one implementation for Native, Godot, Unity an… |
+| 2026-12-29 16:32:22 | [forge-toml](https://crates.io/crates/forge-toml) | 0.3.0 | 0 | Native TOML 1.0 reader and writer for Forge formats |
+| 2026-12-29 16:33:35 | [krell-lexer](https://crates.io/crates/krell-lexer) | 0.5.2 | 0 | Lexer for the Krell programming language. |
+| 2026-12-29 16:33:57 | [krell-parser](https://crates.io/crates/krell-parser) | 0.5.2 | 0 | Parser and AST for the Krell programming language. |
+| 2026-12-29 16:34:30 | [krell-types](https://crates.io/crates/krell-types) | 0.5.2 | 0 | Type checker for the Krell programming language. |
+| 2026-12-29 16:34:47 | [cf-gears-vault-credstore-plugin](https://crates.io/crates/cf-gears-vault-credstore-plugin) | 0.1.0 | 0 | CredStore plugin storing secret values in HashiCorp Vault / OpenBao (KV v2) |
+| 2026-12-29 16:34:56 | [krell-ir](https://crates.io/crates/krell-ir) | 0.5.2 | 0 | Stack-machine IR lowering for the Krell programming language. |
+| 2026-12-29 16:35:00 | [nsh-hwinfo](https://crates.io/crates/nsh-hwinfo) | 0.1.0 | 0 | Cross-platform hardware and target device information module for Native Shell |
+| 2026-12-29 16:35:23 | [krell-codegen](https://crates.io/crates/krell-codegen) | 0.5.2 | 0 | Cranelift native code generator for the Krell programming language. |
+| 2026-12-29 16:37:41 | [crawlora-hackernews](https://crates.io/crates/crawlora-hackernews) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Hacker News API. Access story and comme… |
+| 2026-12-29 16:38:25 | [spectral-deadband-v2](https://crates.io/crates/spectral-deadband-v2) | 0.1.0 | 0 | Experimental refinement: the thermostat deadband IS the spectral gap |
+| 2026-12-29 16:38:51 | [connor-backend](https://crates.io/crates/connor-backend) | 0.1.0 | 0 | Connor scoped agent harness backend library (agent loop, check engine, One-by-O… |
+| 2026-12-29 16:38:55 | [connor-cli](https://crates.io/crates/connor-cli) | 0.1.0 | 0 | Connor: architecture checks (`connor check`) and a scoped coding agent for the… |
+| 2026-12-29 16:38:55 | [provide-uterm](https://crates.io/crates/provide-uterm) | 0.6.0 | 0 | Rust port of the provide-uterm terminal session platform, wire-compatible with… |
+| 2026-12-29 16:39:13 | [egui_cpu](https://crates.io/crates/egui_cpu) | 0.1.0 | 0 | A CPU renderer for egui, with an optional winit backend. |
+| 2026-12-29 16:40:01 | [scx-weld](https://crates.io/crates/scx-weld) | 0.1.0 | 0 | Weld beads on scx's bodies |
+| 2026-12-29 16:40:45 | [keldstone-http](https://crates.io/crates/keldstone-http) | 1.0.0 | 0 | HTTP/1.1 engine for Keldstone |
+| 2026-12-29 16:40:58 | [dugum](https://crates.io/crates/dugum) | 0.1.0 | 0 | Embedded graph database that keeps a property graph in one file and answers ope… |
+| 2026-12-29 16:41:15 | [cellforge-ui](https://crates.io/crates/cellforge-ui) | 0.1.1 | 0 | Borrowed widgets, layout constraints and focus management |
+| 2026-12-29 16:42:00 | [quajs_audio_hrtf](https://crates.io/crates/quajs_audio_hrtf) | 0.1.0 | 0 | Cleanroom structural binaural HRTF DSP engine for QuaEngine native, Godot, and… |
+| 2026-12-29 16:42:24 | [forge-allocator-core](https://crates.io/crates/forge-allocator-core) | 0.3.0 | 0 | Platform independent engine of the Forge allocator: size classes, pages, thread… |
+| 2026-12-29 16:42:57 | [krell-runtime](https://crates.io/crates/krell-runtime) | 0.5.2 | 0 | Reference-counted native runtime library for the Krell programming language. |
+| 2026-12-29 16:43:51 | [codecite-core](https://crates.io/crates/codecite-core) | 0.1.0 | 0 | Schema and query engine for codecite corpora |
+| 2026-12-29 16:44:00 | [codecite-spec](https://crates.io/crates/codecite-spec) | 0.1.0 | 0 | The spec adapter for codecite: RFC and OpenID parsing, BCP 14, requirements and… |
+| 2026-12-29 16:44:16 | [tanita](https://crates.io/crates/tanita) | 0.2.0 | 0 | Asynchronous BLE client for Tanita body-composition scales. |
+| 2026-12-29 16:44:17 | [codecite-index](https://crates.io/crates/codecite-index) | 0.1.0 | 0 | Index pipeline and providers for codecite |
+| 2026-12-29 16:44:51 | [codecite-embed](https://crates.io/crates/codecite-embed) | 0.1.0 | 0 | Pinned local embedding model for codecite's opt-in embedding index |
+| 2026-12-29 16:44:56 | [codecite-lsp](https://crates.io/crates/codecite-lsp) | 0.1.0 | 0 | LSP live provider for codecite |
+| 2026-12-29 16:46:25 | [szp-sys](https://crates.io/crates/szp-sys) | 0.3.0 | 0 | Raw bindings to libszp, a lossless compressor for numeric arrays (f16, bf16, f3… |
+| 2026-12-29 16:46:28 | [mevit](https://crates.io/crates/mevit) | 0.1.0 | 0 | An Ethereum MEV tool |
+| 2026-12-29 16:46:38 | [tanita-cli](https://crates.io/crates/tanita-cli) | 0.2.0 | 0 | Command-line client for Tanita body-composition scales over BLE. |
+| 2026-12-29 16:46:44 | [szp](https://crates.io/crates/szp) | 0.3.0 | 0 | Lossless compression for numeric arrays (f16, bf16, f32): model weights, KV cac… |
+| 2026-12-29 16:47:53 | [crawlora-steamcharts](https://crates.io/crates/crawlora-steamcharts) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted SteamCharts API. Access game search, pl… |
+| 2026-12-29 16:49:28 | [ternary-dice](https://crates.io/crates/ternary-dice) | 0.1.0 | 0 | Stochastic exploration with configurable randomness for balanced ternary systems |
+| 2026-12-29 16:50:02 | [scx-drawing](https://crates.io/crates/scx-drawing) | 0.1.0 | 0 | Drawing features: hatch line families, paper strokes cut around crossings, brok… |
+| 2026-12-29 16:50:48 | [keldstone-lease](https://crates.io/crates/keldstone-lease) | 1.0.0 | 0 | Fenced distributed leases for Keldstone |
+| 2026-12-29 16:51:16 | [cellforge-cli](https://crates.io/crates/cellforge-cli) | 0.1.1 | 0 | Interactive CellForge showcase and CPU profiler |
+| 2026-12-29 16:52:25 | [forge-allocator-os](https://crates.io/crates/forge-allocator-os) | 0.3.0 | 0 | Virtual memory, thread state and entropy for the Forge allocator on Linux, macO… |
+| 2026-12-29 16:52:27 | [dappr-macros](https://crates.io/crates/dappr-macros) | 0.1.0 | 0 | Procedural macros for Dappr: style! and style_file!, which scope and minify CSS… |
+| 2026-12-29 16:52:30 | [dappr](https://crates.io/crates/dappr) | 0.1.0 | 0 | Data Apps in Rust made easy |
+| 2026-12-29 16:55:02 | [krell-cli](https://crates.io/crates/krell-cli) | 0.5.2 | 0 | CLI, formatter, LSP server, and test runner for the Krell programming language. |
+| 2026-12-29 16:55:04 | [demangler-cli](https://crates.io/crates/demangler-cli) | 0.6.0 | 0 | Demangle symbol names of any language on the command line, in any text or expla… |
+| 2026-12-29 16:55:24 | [codecite-mcp](https://crates.io/crates/codecite-mcp) | 0.1.0 | 0 | MCP server for codecite |
+| 2026-12-29 16:56:45 | [holosight](https://crates.io/crates/holosight) | 0.0.1 | 0 | Vision and radar golf swing analysis |
+| 2026-12-29 16:56:49 | [ffb-core](https://crates.io/crates/ffb-core) | 0.1.0 | 0 | Cross-platform racing wheel force-feedback engine, hardware registry, HID/Direc… |
+| 2026-12-29 16:57:22 | [librecorsa-ffb-bridge](https://crates.io/crates/librecorsa-ffb-bridge) | 0.1.0 | 0 | Standalone cross-platform force-feedback WebSocket bridge and UDP telemetry rel… |
+| 2026-12-29 17:00:31 | [lau-morse-homology-agents](https://crates.io/crates/lau-morse-homology-agents) | 0.1.0 | 0 | Morse theory applied to agent fitness landscapes — topology of the landscape de… |
+| 2026-12-29 17:00:54 | [keldstone-telemetry](https://crates.io/crates/keldstone-telemetry) | 1.0.0 | 0 | Optional tracing and OpenTelemetry setup for Keldstone applications |
+| 2026-12-29 17:01:53 | [paxdox](https://crates.io/crates/paxdox) | 0.0.1 | 0 | Find commands and detect conflicting executables on PATH without running them |
+| 2026-12-29 17:01:56 | [pdox](https://crates.io/crates/pdox) | 0.0.1 | 0 | Remove duplicate directories from PATH while keeping search order |
+| 2026-12-29 17:02:07 | [p555dox](https://crates.io/crates/p555dox) | 0.0.1 | 0 | Translate octal Unix permission modes into symbolic permissions |
+| 2026-12-29 17:02:12 | [paradoxica](https://crates.io/crates/paradoxica) | 0.0.1 | 0 | Look up PARADOXICA Ltd. commands, package IDs and installation paths offline |
+| 2026-12-29 17:02:29 | [forge-allocator-abi](https://crates.io/crates/forge-allocator-abi) | 0.3.0 | 0 | Rust global allocator, private compiler entry points and C interface of the For… |
+| 2026-12-29 17:05:43 | [codecite-policy](https://crates.io/crates/codecite-policy) | 0.1.0 | 0 | Opt-in license policy for codecite manifests |
+| 2026-12-29 17:06:32 | [nafru-downspout](https://crates.io/crates/nafru-downspout) | 0.1.0 | 0 | Downloads one file over several connections, fast and with little memory |
+| 2026-12-29 17:10:09 | [anomapay-spl-token-forwarder-bindings](https://crates.io/crates/anomapay-spl-token-forwarder-bindings) | 0.16.0 | 0 | Client bindings for the AnomaPay SPL token forwarder: instruction builders, CPI… |
+| 2026-12-29 17:10:43 | [iq-ts-tunnel](https://crates.io/crates/iq-ts-tunnel) | 0.1.0+0.8.1 | 0 | WireGuard adapter for iq-tailscale using iq-sanstun |
+| 2026-12-29 17:10:45 | [iq-ts-dataplane](https://crates.io/crates/iq-ts-dataplane) | 0.1.0+0.8.1 | 0 | Packet processing and reply authorization for iq-tailscale |
+| 2026-12-29 17:10:48 | [iq-ts-runtime](https://crates.io/crates/iq-ts-runtime) | 0.1.0+0.8.1 | 0 | Control and networking runtime for iq-tailscale |
+| 2026-12-29 17:10:50 | [iq-tailscale](https://crates.io/crates/iq-tailscale) | 0.1.0+0.8.1 | 0 | iqlusion fork of the Tailscale Rust SDK using iq-sanstun |
+| 2026-12-29 17:10:56 | [keldstone-trace](https://crates.io/crates/keldstone-trace) | 1.0.0 | 0 | Small W3C Trace Context propagation helpers for Keldstone |
+| 2026-12-29 17:11:06 | [prusik-types](https://crates.io/crates/prusik-types) | 0.0.0 | 0 | Core protocol and domain types for the Prusik serverless Tangled knot |
+| 2026-12-29 17:11:11 | [prusik-ports](https://crates.io/crates/prusik-ports) | 0.0.0 | 0 | Async port traits and boundaries for the Prusik serverless Tangled knot |
+| 2026-12-29 17:11:15 | [prusik-atrepo](https://crates.io/crates/prusik-atrepo) | 0.0.0 | 0 | ATProto MST, DAG-CBOR, CAR, and Firehose framing for Prusik |
+| 2026-12-29 17:11:20 | [prusik-atproto](https://crates.io/crates/prusik-atproto) | 0.0.0 | 0 | ATProto identity, signing, PLC, and Service JWT verification for Prusik |
+| 2026-12-29 17:11:26 | [prusik-git](https://crates.io/crates/prusik-git) | 0.0.0 | 0 | Pure-Rust Git packfile and Smart HTTP engine for Prusik |
+| 2026-12-29 17:11:31 | [prusik-reads](https://crates.io/crates/prusik-reads) | 0.0.0 | 0 | Repository read views (tree, commits, diff, blame, archive) for Prusik |
+| 2026-12-29 17:11:37 | [lau-persistent-homology](https://crates.io/crates/lau-persistent-homology) | 0.1.0 | 0 | Persistent homology for agent behavior analysis — filtrations, barcodes, and st… |
+| 2026-12-29 17:11:42 | [truck-assembly](https://crates.io/crates/truck-assembly) | 0.1.0 | 0 | CAD assemblies with reusable parts, instance transforms, and custom attributes |
+| 2026-12-29 17:11:58 | [binaria](https://crates.io/crates/binaria) | 0.0.2 | 0 | Identify build output formats with a utility from Pax Binaria |
+| 2026-12-29 17:12:27 | [forge-allocator](https://crates.io/crates/forge-allocator) | 0.3.0 | 0 | Forge's thread-local memory allocator for Rust applications |
+| 2026-12-29 17:13:55 | [truck-drafting](https://crates.io/crates/truck-drafting) | 0.1.0 | 0 | 2D CAD drafting with lines, circular arcs, Bézier curves, fillets, and chamfers |
+| 2026-12-29 17:15:00 | [kumbukumbu-embeddings](https://crates.io/crates/kumbukumbu-embeddings) | 0.1.0 | 0 | Embedding providers behind one trait: local ONNX models, OpenAI-compatible serv… |
+| 2026-12-29 17:15:15 | [duplex-provider-strategy](https://crates.io/crates/duplex-provider-strategy) | 1.0.0 | 0 | Typed outgoing delivery bindings for Duplex providers |
+| 2026-12-29 17:15:19 | [duplex-provider-strategy-batch](https://crates.io/crates/duplex-provider-strategy-batch) | 1.0.0 | 0 | Ordered and prompt send policy for Duplex providers |
+| 2026-12-29 17:15:20 | [duplex-provider-strategy-snapshot](https://crates.io/crates/duplex-provider-strategy-snapshot) | 1.0.0 | 0 | Keyed snapshot submissions for Duplex providers |
+| 2026-12-29 17:15:20 | [duplex-transport](https://crates.io/crates/duplex-transport) | 1.0.0 | 0 | Duplex framing, transport drivers, scheduling and bounded output |
+| 2026-12-29 17:15:20 | [duplex-transport-http](https://crates.io/crates/duplex-transport-http) | 1.0.0 | 0 | Shared Duplex HTTP headers, sequences, records, and event streams |
+| 2026-12-29 17:16:22 | [cadmpeg-brep](https://crates.io/crates/cadmpeg-brep) | 0.7.19 | 0 | Shared Open CASCADE BRep text and binary topology, geometry, and CADIR transfer… |
+| 2026-12-29 17:16:22 | [cadmpeg-check](https://crates.io/crates/cadmpeg-check) | 0.7.19 | 0 | Validation of cadmpeg CAD models, the drafts that decoders build, and checked d… |
+| 2026-12-29 17:16:23 | [cadmpeg-codec-cgr](https://crates.io/crates/cadmpeg-codec-cgr) | 0.7.19 | 0 | Read CATIA Graphical Representation (.cgr) files. |
+| 2026-12-29 17:16:27 | [cadmpeg-codec-brep](https://crates.io/crates/cadmpeg-codec-brep) | 0.7.19 | 0 | Inspect, decode, and write standalone Open CASCADE BRep (.brep, .brp) files. |
+| 2026-12-29 17:16:32 | [cadmpeg-codec-brlcad](https://crates.io/crates/cadmpeg-codec-brlcad) | 0.7.19 | 0 | Read BRL-CAD v4 and v5 geometry databases (.g). |
+| 2026-12-29 17:16:39 | [codecite](https://crates.io/crates/codecite) | 0.1.0 | 0 | Index code and specs into SQLite and answer AI agents with cited results |
+| 2026-12-29 17:19:11 | [bimu](https://crates.io/crates/bimu) | 1.0.0 | 0 | Терминальный редактор: палитра команд, git, AI, Lua-конфиг |
+| 2026-12-29 17:21:07 | [keldstone](https://crates.io/crates/keldstone) | 1.0.0 | 0 | Rust-first backend HTTP framework |
+| 2026-12-29 17:21:18 | [duplex-event-log](https://crates.io/crates/duplex-event-log) | 1.0.0 | 0 | Bounded local event log for Duplex transports and their routes |
 
 ## Data source
 
