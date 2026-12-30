@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T18:19:25.663204Z,cortexkit-avatar-abstract,0.4.0,0,0,https://github.com/cortexkit/avatar,"Draws the creature.abstract avatar type: a stored 16,384-byte genome becomes a render tree."
+2026-12-30T18:24:08.903915Z,laravel-docusign,0.1.0,0,0,https://github.com/mostafaismaileltawel/laravel-rust-docusign,"Full-featured DocuSign eSignature REST API v2.1 package for laravel-rust (0.7): OAuth JWT & Auth Code, Envelopes, Templates, Embedded Views, Documents, Bulk Send, PowerForms, Connect HMAC webhooks, d…"
+2026-12-30T18:27:15.221171Z,agentir-core,0.1.0,0,0,https://github.com/creova-gif/agentir,"AgentIR compiler core: schema → grammar IR → token-mask FSM, artifact format, mask provider"
+2026-12-30T18:27:24.341458Z,acteon-crypto,0.1.0,0,0,https://github.com/penserai/acteon,Shared AES-256-GCM encryption utilities for Acteon config secrets
+2026-12-30T18:27:47.144238Z,acteon-http,0.1.0,0,0,https://github.com/penserai/acteon,Outbound HTTP destination enforcement for Acteon
+2026-12-30T18:27:55.870051Z,acteon-secrets,0.1.0,0,0,https://github.com/penserai/acteon,Host-owned secret references and runtime resolution for Acteon
+2026-12-30T18:28:05.848825Z,acteon-core,0.1.0,0,0,https://github.com/penserai/acteon,Core types and shared abstractions for the Acteon action gateway
+2026-12-30T18:28:17.166437Z,ccwkolib,1.0.0,0,0,,"Work-order records and lifecycle rules for Code Chi: scope, partners, landing sets, promotion policy and correction decisions."
+2026-12-30T18:28:24.594891Z,acteon-audit,0.1.0,0,0,https://github.com/penserai/acteon,Audit trail trait and core types for Acteon
+2026-12-30T18:28:30.279013Z,ccutillib-interfaces,1.0.0,0,0,,Configuration filesystem trait and install outcome type for ccutillib
+2026-12-30T18:28:31.990305Z,ccutillib,1.0.0,0,0,,"Descriptor validation, platform selection, and optional repository configuration for Code Chi tools"
+2026-12-30T18:29:00.72777Z,gridz,0.2.1,0,0,,"Open, calculate, query with SQL, pivot, filter, sort and save Excel, CSV and .gridz workbooks. No Excel needed. API 0.x: names may still change before 1.0."
+2026-12-30T18:29:24.94183Z,agentir-cli,0.1.0,0,0,https://github.com/creova-gif/agentir,"AgentIR command-line interface: bench, doctor, explain"
+2026-12-30T18:32:34.909614Z,rynt,0.1.0,0,0,,Safe native Rust adapter for the separately distributed RYNT v1 binary
+2026-12-30T18:32:37.629902Z,libautostart,0.1.1,0,0,https://github.com/honsunrise/libautostart,"Cross-platform pure-Rust launch-at-login (autostart) manager for Linux XDG, macOS LaunchAgents, and Windows Registry"
+2026-12-30T18:33:07.629906Z,acteon-audit-clickhouse,0.1.0,0,0,https://github.com/penserai/acteon,ClickHouse audit store backend for Acteon
+2026-12-30T18:33:07.712587Z,strapdown,0.7.0,0,0,https://github.com/jbrodovsky/strapdown-rs,"Inertial navigation in the Earth-centred, Earth-fixed frame."
+2026-12-30T18:33:09.108391Z,strapdown-physics,0.7.0,0,0,https://github.com/jbrodovsky/strapdown-rs,Exactly known motion and simulated sensors for testing inertial navigation.
+2026-12-30T18:33:10.533035Z,strapdown-cli,0.7.0,0,0,https://github.com/jbrodovsky/strapdown-rs,Command-line tool and log format for strapdown.
+2026-12-30T18:33:18.346887Z,cargo-san,0.1.0,0,0,https://github.com/t1mlange/cargo-san,"Cargo subcommands that run any cargo command with AddressSanitizer, LeakSanitizer, HWAddressSanitizer or ThreadSanitizer enabled"
+2026-12-30T18:34:58.628117Z,consigliere,0.0.0,0,0,,Shares secrets between services over inherited file descriptors
+2026-12-30T18:35:01.448165Z,libusb-rs,0.1.1,0,0,https://github.com/honsunrise/libusb-rs,"Cross-platform pure-Rust USB enumeration, binary descriptor parsing, hotplug watching, and control/bulk/interrupt transfers"
+2026-12-30T18:38:05.431005Z,fume,0.0.0,0,0,https://codeberg.org/nagaa/fume,Heavily in-development assembly parser
+2026-12-30T18:38:16.612422Z,cec-playback,0.1.1,0,0,https://github.com/richardwooding/cec-rs,A small HDMI-CEC playback device for Linux on the kernel CEC framework (/dev/cecN): no libcec
+2026-12-30T18:40:27.626192Z,pipit-core,0.1.0,0,0,https://github.com/pipitry/pipit-engine,"Pure rendering, timing, fixed-point, save protocol and lifecycle invariants for the Pipit engine"
+2026-12-30T18:40:32.620696Z,pipit-ecs,0.1.0,0,0,https://github.com/pipitry/pipit-engine,Typed columnar entity tables and deterministic staged systems for Pipit
+2026-12-30T18:40:47.012889Z,pipit-flow,0.1.0,0,0,https://github.com/pipitry/pipit-engine,Deterministic typed flows and event dispatch for Pipit
+2026-12-30T18:40:51.222865Z,pipit-playback,0.1.0,0,0,https://github.com/pipitry/pipit-engine,Renderer-agnostic animation playback snapshot and event data for Pipit
+2026-12-30T18:40:54.614771Z,pipit-pshd,0.1.0,0,0,https://github.com/pipitry/pipit-engine,"Validated, borrowed shader packages for Pipit"
+2026-12-30T18:43:07.560373Z,acteon-audit-dynamodb,0.1.0,0,0,https://github.com/penserai/acteon,DynamoDB audit store backend for Acteon
+2026-12-30T18:45:05.884986Z,librive,0.1.1,0,0,https://github.com/honsunrise/librive,"Pure-Rust Rive (.riv v7) binary parser, writer, validated scene builder, timeline and state-machine evaluator, and tiny-skia RGBA8 renderer"
+2026-12-30T18:45:07.123469Z,chess-core,0.1.0,0,0,https://github.com/SuperInstance/chess-core,"Zero-dependency no_std chess rules core for host and MCU: 64-square mailbox, 16-bit move encoding, single-letter move tokens, fixed-shape tensor view, FEN, game record, perft."
+2026-12-30T18:45:09.145608Z,deitty,0.3.0,0,0,https://github.com/codersauce/deitty,"Where a program runs, what shows it, whether the screen is local or remote, and what the terminal can do, with evidence."
+2026-12-30T18:45:12.570178Z,matrix-sim,0.1.0,0,0,https://github.com/SuperInstance/matrix-sim,"Zero-dependency host-side simulator and A/B experiment for the UNO Q 8x13 monochrome blue LED matrix: binary frames, temporal piece codes, dithering feasibility, ASCII and PNG frame dumps."
+2026-12-30T18:46:30.693055Z,mas,0.2.0,0,0,https://github.com/pinecat/mas,A lightweight pager
+2026-12-30T18:46:38.941573Z,libmap-rs,0.1.1,0,0,https://github.com/honsunrise/libmap-rs,"Pure-Rust Web Mercator projection, slippy-map tile cache and fetcher, RFC 7946 GeoJSON parser, and straight-RGBA8 map compositor"
+2026-12-30T18:47:12.766867Z,granted,5.13.0,0,0,https://github.com/softwarity/granted,"Decide, route by route, who may call your axum service: roles, ownership, tenant and claims, from gateway headers or a verified JWT."
+2026-12-30T18:47:20.921995Z,rs-enablebanking,0.1.0,0,0,https://github.com/imyumichan/rs-enablebanking,Pure-Rust Enable Banking (PSD2 AIS) client library with pluggable key custody and ASPSP quirk resilience
+2026-12-30T18:50:11.998645Z,tokito-schematic,0.1.0,0,0,https://github.com/TokitoAI/tokito-schematic,"Schematic editing, placement, routing, connectivity and electrical checks in Rust"
+2026-12-30T18:50:43.78172Z,pipit-addressables,0.1.0,0,0,https://github.com/pipitry/pipit-engine,"Platform-filtered XML asset groups, atlas packing, Basis Universal encoding and compressed packs for Pipit"
+2026-12-30T18:52:38.968455Z,ytmusic-client,1.0.0,0,0,https://github.com/Leuvex/ytmusicapi-rs,Unofficial async Rust client for YouTube Music
+2026-12-30T18:53:07.542652Z,acteon-audit-elasticsearch,0.1.0,0,0,https://github.com/penserai/acteon,Elasticsearch audit store backend for Acteon
+2026-12-30T18:55:08.609373Z,motion-replay-cert,0.1.0,0,0,https://github.com/SuperInstance/motion-replay-cert,"Replay-agreement contracts for animation: declared quantised motion programs with canonical bytes + digest, per-window increment fingerprints, outward-rounding float-to-Q adapter, admissible clock-of…"
+2026-12-30T18:57:40.713708Z,libmdns-rs,0.1.1,0,0,https://github.com/honsunrise/libmdns-rs,"Pure-Rust Multicast DNS (RFC 6762) and DNS-SD (RFC 6763) service discovery, browsing, and advertisement engine"
+2026-12-30T19:00:01.163991Z,koil-core,0.1.0,0,0,https://github.com/Barni228/koil-core,"Edit a directory as a list of entries, like oil.nvim"
+2026-12-30T19:00:11.781383Z,qoolr,0.1.0,0,0,https://github.com/minimaxir/qoolr,"High-capacity color codes that hold kilobytes and survive photos, damage and cropping."
+2026-12-30T19:00:19.712293Z,libscreencap,0.1.2,0,0,https://github.com/honsunrise/libscreencap,"Pure-Rust cross-platform screen, window, and region capture core, RGBA/PNG/JPEG image pipeline, and Linux xdg-desktop-portal ScreenCast client"
+2026-12-30T19:00:43.961024Z,pipit-css,0.1.0,0,0,https://github.com/pipitry/pipit-engine,"Strict, fail-fast Game CSS engine for Pipit UI v2"
+2026-12-30T19:00:48.648585Z,oxispan-core,0.0.1,0,0,https://github.com/alfanowski/oxispan,Fine-grained reactive state for Oxispan.
+2026-12-30T19:00:49.357402Z,oxispan-protocol,0.0.1,0,0,https://github.com/alfanowski/oxispan,The wire contract between the Oxispan core and its native renderers.
+2026-12-30T19:00:51.371422Z,oxispan,0.0.1,0,0,https://github.com/alfanowski/oxispan,"The semantic vocabulary of Oxispan: say what a page means, not how it looks."
+2026-12-30T19:01:16.78423Z,scraps_ui,0.4.0,0,0,https://github.com/naieum/scraps_ui,"scrapsUI, an independent Rust port of Scrakk-Team's BamboUI framework with a wgpu renderer"
+2026-12-30T19:02:43.663904Z,rust-mcp-cloudflare,0.2.0,0,0,https://github.com/rust-mcp-stack/rust-mcp-sdk,Cloudflare Workers adapter for runtime-free stateless MCP servers
+2026-12-30T19:03:02.322233Z,rustx-blitz-cdp-server,0.3.0-beta.10,0,0,https://github.com/dioxuslabs/blitz,Chrome DevTools Protocol server for rustx's Blitz fork (from blitz-vibey-cdp-server)
+2026-12-30T19:03:08.4759Z,acteon-audit-postgres,0.1.0,0,0,https://github.com/penserai/acteon,PostgreSQL audit store backend for Acteon
+2026-12-30T19:03:22.769328Z,transport-mesher,0.8.0,0,0,https://github.com/fusion-energy/transport-mesher,Watertight triangle and conformal tetrahedral meshing for particle transport
+2026-12-30T19:05:00.295442Z,cargo-async-vet,0.3.0,0,0,https://github.com/sonyinteractive/async-vet-lints,"Run the async-vet lints on a Cargo workspace, with setup, a stable exit status and a JSON report"
+2026-12-30T19:07:48.546468Z,libserial,0.1.1,0,0,https://github.com/honsunrise/libserial,"Pure-Rust cross-platform serial port enumeration, configuration, and async/evented I/O"
+2026-12-30T19:08:34.174728Z,mme-candle,0.0.1,0,0,https://github.com/alvarobartt/mme,Candle-based multimodal and text embedding inference engine for MME
+2026-12-30T19:09:24.705488Z,mme-onnx,0.0.1,0,0,https://github.com/alvarobartt/mme,ONNX Runtime backend for MME
+2026-12-30T19:10:13.72754Z,mountkeeper-core,0.1.0,0,0,https://github.com/vijethph/mountkeeper,Core library for finding NFS mounts and safely linking/moving files to local disk
+2026-12-30T19:10:42.665797Z,pipit-quickjs,0.1.0,0,0,https://github.com/pipitry/pipit-engine,Isolated JavaScript realms and deterministic ES module bundles for Pipit
+2026-12-30T19:11:45.491191Z,mountkeeper,0.1.0,0,0,https://github.com/vijethph/mountkeeper,"CLI/TUI for mountkeeper: find NFS mounts, rank space use, link or move files locally"
+2026-12-30T19:11:48.930711Z,shadow-charts,1.0.0-alpha.3,0,0,https://source.shadowfenix.net/development/shadow-design,"Native SVG data-visualization chart suite for Dioxus 0.7: area, bar, line, pie, radar, scatter, sparkline, gauge and heatmap charts"
+2026-12-30T19:12:36.199717Z,bvh-canon,0.1.0,0,0,https://github.com/SuperInstance/bvh-canon,"Strict Biovision Hierarchy parser with a byte-canonical form and a SHA-256 digest, so that two independent readers can agree on the identity of a motion file."
+2026-12-30T19:13:02.651009Z,mme-router,0.0.1,0,0,https://github.com/alvarobartt/mme,OpenAI and JinaAI compatible HTTP server for MME
+2026-12-30T19:13:07.391931Z,acteon-provider,0.1.0,0,0,https://github.com/penserai/acteon,"Provider traits, registry, and webhook provider for Acteon"
+2026-12-30T19:18:27.147887Z,nanopool-tls,0.9.0,0,0,https://github.com/fboulnois/nanopool,"A TLS connector for tokio-postgres, built on native-tls or rustls"
+2026-12-30T19:20:42.957715Z,pipit-save,0.1.0,0,0,https://github.com/pipitry/pipit-engine,Versioned transactional SQLite save documents for Pipit
+2026-12-30T19:21:10.83687Z,ccfndlib,1.0.0,0,0,,Repository-local findings and review guidance for Code Chi
