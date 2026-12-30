@@ -1,0 +1,70 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T04:18:37.416181Z,psys-masking,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,"Masks secrets in text before it is shown, stored or sent to a model. Unstable."
+2026-12-30T04:19:08.806933Z,overtrue-laravel-subscribe,0.1.0,0,0,https://github.com/overtrue/laravel-rust-subscribe,Laravel for Rust service provider for SQLite-backed subscriptions and batch status queries.
+2026-12-30T04:22:44.400748Z,gpui-intelligent-ui,0.1.0,0,0,https://github.com/Ariember/gpui-intelligent-ui,"OpenUI Lang programs, state and interactive native GPUI views"
+2026-12-30T04:23:18.425636Z,bodycheck,1.0.0,0,0,https://github.com/fernandodilland/bodycheck,"Check that an http-body Body keeps its contract (size_hint, is_end_stream, trailers, wakeups) and say what it costs in hyper"
+2026-12-30T04:23:43.91902Z,oxpage-cli,0.1.2,0,0,https://github.com/oxpage/oxpage,Command-line renderer and document inspection tool for oxpage
+2026-12-30T04:25:24.110797Z,reforge-aa-variable-values,0.1.0,0,0,,"Decode Debian AppArmor variable names and preview boolean assignment attempts, duplicate errors and raw diagnostics."
+2026-12-30T04:26:01.003156Z,foliarch-html,0.4.0,0,0,https://github.com/hakistack/foliarch,"Lays out HTML with CSS on pages and writes them as PDF, without a browser"
+2026-12-30T04:26:22.59456Z,rightkit-media-gen-core,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Shared core of rightkit-media-gen: provider contract, model catalogue, credentials, durable job store, spend ledger, library and result descriptors"
+2026-12-30T04:27:55.234932Z,psys-loop,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,The agent loop as pure state transitions over run events and host effects
+2026-12-30T04:29:07.070109Z,overtrue-emoji,0.1.0,0,0,https://github.com/overtrue/laravel-rust-emoji,Unicode emoji and shortcode conversion with escaped HTML image output.
+2026-12-30T04:36:12.225924Z,reforge-aa-identifier,0.1.0,0,0,,"Decode Debian AppArmor lexer identifiers, quoted strings and pattern escapes with byte-preserving numeric conversions."
+2026-12-30T04:36:18.17604Z,rightkit-media-gen-local,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"On-device provider adapters of rightkit-media-gen (sd.cpp, Blender, lip-sync, Wan2GP, MusicGen, Real-ESRGAN, QTS)"
+2026-12-30T04:36:32.137777Z,foliarch-ooxml,0.4.0,0,0,https://github.com/hakistack/foliarch,"Bounded OPC package reader and importer of DOCX, XLSX and PPTX for Foliarch"
+2026-12-30T04:37:56.589162Z,psys-outlets,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,"Outlet and Plug interfaces for extending an agent run, with session storage and model contracts"
+2026-12-30T04:39:10.076776Z,overtrue-laravel-emoji,0.1.0,0,0,https://github.com/overtrue/laravel-rust-emoji,Configurable emoji service provider for Laravel Rust.
+2026-12-30T04:39:57.905387Z,codewhale-tui-support,0.10.6,0,0,https://github.com/codewhale-hq/Codewhale,Terminal-independent support utilities split out of the Codewhale terminal UI
+2026-12-30T04:40:02.477079Z,codewhale-integrations,0.10.6,0,0,https://github.com/codewhale-hq/Codewhale,Third-party harness integrations (DeepSeek Harness) split out of the terminal UI
+2026-12-30T04:42:18.304945Z,mokashot,0.3.1,0,0,https://github.com/cmfc31/mokashot,"A quick screenshot and video recording utility for Windows, with static and scrolling screenshots"
+2026-12-30T04:44:13.75746Z,foliarch-rtf,0.4.0,0,0,https://github.com/hakistack/foliarch,Reads documents in the Rich Text Format for Foliarch
+2026-12-30T04:46:20.858073Z,rightkit-media-gen-providers,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Cloud provider adapters of rightkit-media-gen (fal, WaveSpeed, Veo/Gemini, OpenAI Images, ElevenLabs, HeyGen, EvoLink, Higgsfield, Muapi, NanoBanana, Replicate) and the fal upload path"
+2026-12-30T04:47:55.751227Z,psys-permission,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,Checks an agent's exact outward acts and the user's decisions against host policy
+2026-12-30T04:48:07.582487Z,abp-realtime,0.1.0,0,0,https://github.com/abpilot-cc/daemon,Native Rust client for ABP realtime game sessions over a local gateway
+2026-12-30T04:48:08.007915Z,abp-game-client,0.1.0,0,0,https://github.com/abpilot-cc/daemon,ABP multiplayer lobby and room API for client-side Bevy WASM guests
+2026-12-30T04:48:08.343871Z,abp-game-server,0.1.0,0,0,https://github.com/abpilot-cc/daemon,Supervised ABP multiplayer game server with isolated WASM rooms
+2026-12-30T04:48:23.943414Z,rscord_patterns,0.1.0,0,0,https://github.com/voctal/rscord,Rust crate to interact with the Discord API
+2026-12-30T04:48:32.192303Z,rscord_utils,0.1.0,0,0,https://github.com/voctal/rscord,Rust crate to interact with the Discord API
+2026-12-30T04:48:47.781877Z,rscord_api_types,0.1.0,0,0,https://github.com/voctal/rscord,Rust crate to interact with the Discord API
+2026-12-30T04:49:08.050923Z,overtrue-opencc,0.1.0,0,0,https://github.com/overtrue/laravel-rust-opencc,"OpenCC phrase-based conversion for Simplified, Traditional, Taiwanese, Hong Kong and Japanese Chinese characters."
+2026-12-30T04:49:44.34825Z,poly-contract,0.0.2,0,0,https://github.com/Yrrrrrf/poly-core,"The contract between a poly-core cargo crate and every target: manifest, Type Lattice, and the Target plugin trait."
+2026-12-30T04:49:46.059588Z,poly-codegen,0.0.2,0,0,https://github.com/Yrrrrrf/poly-core,Runs registered poly-core targets over a manifest and lays out their output. Knows no language by name.
+2026-12-30T04:49:46.483898Z,poly-face-wasm,0.0.2,0,0,https://github.com/Yrrrrrf/poly-core,In-process WASM face for poly-core: generates wasm-bindgen glue inside the cargo crate.
+2026-12-30T04:49:46.899529Z,poly-lang-csharp,0.0.2,0,0,https://github.com/Yrrrrrf/poly-core,"C# (.NET) target for poly-core: generates the exe-lane shim, types, and parity harness."
+2026-12-30T04:49:47.466462Z,poly-lang-go,0.0.2,0,0,https://github.com/Yrrrrrf/poly-core,"Go target for poly-core: generates the exe-lane shim, types, and parity harness."
+2026-12-30T04:49:52.377369Z,reforge-aa-compact-perms,0.1.0,0,0,,Parse compact Debian AppArmor read and write permissions across six rule classes with shared deprecation warnings.
+2026-12-30T04:54:41.785951Z,foliarch-template,0.4.0,0,0,https://github.com/hakistack/foliarch,"HTML and Word templates with data, filled by Scribra"
+2026-12-30T04:56:20.280727Z,rightkit-tui-terminal,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Terminal host control, components, navigation pickers and text wrapping for rightkit-terminal-ui"
+2026-12-30T04:56:43.201396Z,nitori_snafu_derive,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/snafu,Procedural macros for nitori_snafu (Open Gensokyo Network fork of snafu 0.9.2 pending upstream PR #565)
+2026-12-30T04:56:50.742622Z,bevy_html_ui,0.1.0,0,0,https://github.com/alexdesander/bevy_html_ui,HTML and CSS UI for Bevy games
+2026-12-30T04:56:56.391427Z,nitori_snafu,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/snafu,Open Gensokyo Network fork of snafu 0.9.2 (pending upstream PR #565); drop-in library exposing `snafu`
+2026-12-30T04:57:27.263392Z,poly-lang-typescript,0.0.2,0,0,https://github.com/Yrrrrrf/poly-core,"TypeScript target for poly-core: generates the exe-lane shim, types, and parity harness."
+2026-12-30T04:57:56.134513Z,psys-behavior,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,"Pieria, the Psyche behavior engine: compiles an agent definition into instructions and turn evidence"
+2026-12-30T04:59:09.41492Z,overtrue-laravel-opencc,0.1.0,0,0,https://github.com/overtrue/laravel-rust-opencc,OpenCC conversion service provider for Laravel Rust.
+2026-12-30T05:00:42.638701Z,reforge-aa-file-perms,0.1.0,0,0,,Decode a complete Debian AppArmor file mode into user and other permission masks with execution conflicts and ordered warnings.
+2026-12-30T05:02:53.464532Z,k9rs-core,0.1.0,0,0,https://github.com/cwam/k9rs,"Core domain types for k9rs: ids, rows, values, actions. No cluster I/O, no UI."
+2026-12-30T05:02:53.790241Z,k9rs-filter,0.1.0,0,0,https://github.com/cwam/k9rs,"Filter language for k9rs: regex (smart-case), inverse, fuzzy."
+2026-12-30T05:02:54.819564Z,k9rs-config,0.1.0,0,0,https://github.com/cwam/k9rs,"k9rs configuration types, paths and loaders."
+2026-12-30T05:02:55.234312Z,k9rs-helm,0.1.0,0,0,https://github.com/cwam/k9rs,"Helm release browsing for k9rs: metadata-only index, lazy decode, rows, values, diff. No kube dependency."
+2026-12-30T05:02:55.699636Z,k9rs-kube,0.1.0,0,0,https://github.com/cwam/k9rs,"Kubernetes data plane for k9rs: sessions, watches, logs, exec."
+2026-12-30T05:04:52.470804Z,rscord_gateway,0.1.0,0,0,https://github.com/voctal/rscord,Rust crate to interact with the Discord API
+2026-12-30T05:05:00.699597Z,rscord_rest,0.1.0,0,0,https://github.com/voctal/rscord,Rust crate to interact with the Discord API
+2026-12-30T05:05:10.497876Z,rscord_collectors,0.1.0,0,0,https://github.com/voctal/rscord,Rust crate to interact with the Discord API
+2026-12-30T05:05:10.888718Z,foliarch,0.4.0,0,0,https://github.com/hakistack/foliarch,"Native document conversion to PDF and plain text: DOCX, DOC, XLSX, XLSB, XLS, PPTX, PPT, ODT, ODS, ODP, ODG, RTF, CSV, HTML, scanned PDF files and pictures"
+2026-12-30T05:05:25.296289Z,rscord_builders,0.1.0,0,0,https://github.com/voctal/rscord,Rust crate to interact with the Discord API
+2026-12-30T05:06:19.403849Z,rightkit-tui-composer,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Multi-line prompt composer for terminal UIs: textarea, Vim keymap, history, drafts and completion popups"
+2026-12-30T05:06:19.985995Z,ScrubRS,0.5.1,0,0,https://github.com/andrei0x309/ScrubRS,"A fast, lightweight Windows file and folder shredder with GUI and CLI modes."
+2026-12-30T05:07:57.514099Z,psys-cognition,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,"Moirai, the Psyche cognition engine: records memories, tracks their sources and ranks evidence for recall"
+2026-12-30T05:09:07.402093Z,overtrue-filesystem-cos,0.1.0,0,0,https://github.com/overtrue/laravel-rust-filesystem-cos,"Async Tencent Cloud COS storage with prefixed keys, paginated listings and signed upload and download URLs."
+2026-12-30T05:09:15.978361Z,nitori_bytes,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/nitori,"Independent read cursors, concatenation and splitting for byte sequences"
+2026-12-30T05:09:30.174953Z,nitori_call_macros,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/nitori,"Procedural macros for Nitori calls, capabilities and I/O mapping"
+2026-12-30T05:09:41.162879Z,nitori_clock,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/nitori,A monotonic clock trait with asynchronous timers
+2026-12-30T05:09:52.948212Z,nitori_crypto,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/nitori,Cryptographic capability traits and TLS algorithm identifiers
+2026-12-30T05:10:13.010565Z,nitori_driver_macros,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/nitori,Procedural macros for component identifiers and resource requirements in nitori_driver
+2026-12-30T05:10:42.112737Z,explained,1.0.0,0,0,https://github.com/fernandodilland/explained,"Check in a test that a SQL query uses an index, from its EXPLAIN in PostgreSQL, MySQL, MariaDB and SQLite"
+2026-12-30T05:10:47.057674Z,anysplit,1.0.0,0,0,https://github.com/fernandodilland/anysplit,Check in a test that a streaming parser gives the same result wherever its input is split
+2026-12-30T05:11:36.48332Z,reforge-aa-label,0.1.0,0,0,,Split Debian AppArmor policy labels into borrowed namespace and profile bytes with stacking and parser diagnostics.
+2026-12-30T05:14:30.751858Z,poly-macros,0.0.2,0,0,https://github.com/Yrrrrrf/poly-core,"Procedural macros for poly-core: #[port], #[derive(Wire)], and ports!."
+2026-12-30T05:15:53.57653Z,foliarch-cli,0.4.0,0,0,https://github.com/hakistack/foliarch,Command-line document converter
+2026-12-30T05:16:23.24306Z,rightkit-tui-markdown,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Markdown, syntax highlighting, math and Mermaid rendering for terminal transcripts"
+2026-12-30T05:17:57.16456Z,psys-model,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,"RIYA, the Psyche model gateway: provider calls, subscriptions, streaming and a budget ledger"
