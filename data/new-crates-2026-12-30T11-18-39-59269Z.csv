@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T10:21:42.632639Z,exact-units,0.1.1,0,0,https://github.com/SuperInstance/exact-units,"Exact rational unit conversion and dimensional checks with typed errors. Zero deps, no_std, forbid(unsafe). Factors are exact-by-definition i128 rationals with checked arithmetic; the float path is e…"
+2026-12-30T10:22:35.417323Z,rmdv-iced-selection,0.5.0,0,0,https://github.com/minchenlee/rmdv,rmdv's fork of iced_selection 0.5 (text selection for `iced`) with cross-widget selection hooks
+2026-12-30T10:22:54.988239Z,qrace-control-spirack,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,Qblox SPI rack support for qrace-control
+2026-12-30T10:23:10.419962Z,vokril-vkex,0.1.0,0,0,https://github.com/vokril/vokril-handbook,"Verify Vokril .vkex v1 plugin archives, signatures and manifests with optional Wasmi execution."
+2026-12-30T10:23:18.161128Z,peerdrop-wormhole,0.1.0,0,0,https://github.com/Today20092/peerdrop,Send to and receive from Magic Wormhole programs with the sources and destinations of peerdrop
+2026-12-30T10:24:07.425106Z,neargpu,0.1.0,0,0,https://github.com/nearGPU/neargpu,Scale-to-zero multi-provider GPU inference SDK re-exporting nearGPU wire protocol types and compute provider drivers.
+2026-12-30T10:25:06.663454Z,rmdv,0.14.1,0,0,https://github.com/minchenlee/rmdv,Lightweight beautiful markdown viewer
+2026-12-30T10:27:48.127077Z,camel,0.1.1,0,0,https://github.com/SuperInstance/camel,"Exact CAM pair verification in one crate: checked i128 rational geometry kernel (orient, intersection, point-in-polygon, simple-polygon) + camel/cam-pair@0 schema with canonical SHA-256 certificates…"
+2026-12-30T10:28:43.789522Z,minecraft-rust-core,27.1.0,0,0,https://github.com/CentralCorp/minecraft-rust-core,"Async Rust core library for launching Minecraft: Java Edition (Vanilla & Modded, Multi-Instance, Microsoft/AzAuth/Mojang Auth)"
+2026-12-30T10:29:06.959787Z,reforge-aa-conditional-chain,0.1.0,0,0,,"Trace Debian AppArmor if and else-if chains, eager variable lookups, retained policy blocks and discard order."
+2026-12-30T10:31:39.643909Z,interval-core,0.1.1,0,0,https://github.com/SuperInstance/interval-core,"Checked i128 interval arithmetic with outward rounding, typed status errors, and first-class empty/entire intervals. Zero dependencies, no_std, forbid(unsafe)."
+2026-12-30T10:32:54.148216Z,qrace-twin,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"A twin of a chip behind the emulated instruments of qrace-control, for tests"
+2026-12-30T10:35:52.29536Z,openfiliate,1.1.1,0,0,https://github.com/openfiliate/openfiliate,"Official Rust Server SDK for OpenFiliate attribution, creator promo codes & HMAC webhooks"
+2026-12-30T10:38:20.949735Z,tsugi,0.2.1,0,0,https://github.com/salamtec/tsugi,"Deterministic, AST-aware multi-language code inspector and batch patching engine"
+2026-12-30T10:38:27.850686Z,rustsentry,0.1.0,0,0,https://github.com/Netrunner-sec/RustSentry,Windows-first endpoint security research preview
+2026-12-30T10:39:49.541302Z,reforge-aa-file-rule,0.1.0,0,0,,"Build decoded Debian AppArmor file and hard link entries, checking subset, named transitions and execution qualifiers."
+2026-12-30T10:40:16.907041Z,kelson-auth,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,"Check loopback requests, browser origins and Unix socket peer credentials."
+2026-12-30T10:40:21.735273Z,kelson-secret,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,A nonempty string that hides its value in Debug output.
+2026-12-30T10:40:29.288061Z,kelson-macros,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,"Procedural macros for kelson errors, translations and messages."
+2026-12-30T10:40:37.792933Z,kelson-format,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,"Read and write JSON, TOML and YAML with Serde. Choose the format by file extension."
+2026-12-30T10:40:44.37101Z,kelson-fs,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,"Atomic writes, private files, and file locks for services."
+2026-12-30T10:42:53.612613Z,qrace-control,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"Turns OpenQASM 3 programs into instructions for radio frequency controllers, and runs them"
+2026-12-30T10:43:32.33704Z,box-state,0.1.0,0,0,https://github.com/SuperInstance/box-state,"Honest machine-state telemetry for benchmarks: SoC power rails, thermals with trip points, clocks, load, memory — one-line labels, JSON snapshots, energy integration, thermal guards. Built for Jetson…"
+2026-12-30T10:43:57.30423Z,weight-journal,0.1.0,0,0,https://github.com/SuperInstance/weight-journal,"Append-only, hash-chained journal for live weight edits: tamper-evident records, join-semilattice merge of concurrent editor lanes, canonical encoding, and a verdict-log/run/v1 mapping."
+2026-12-30T10:50:24.148541Z,fiduswriter-cli-rs,0.1.31,0,0,https://git.fiduswriter.org/fiduswriter/fiduswriter-cli-ts,"Standalone Fidus Writer command-line converter (Rust + embedded QuickJS, no Node.js required at runtime)"
+2026-12-30T10:50:29.382394Z,reforge-aa-network-grammar,0.1.0,0,0,,"Preview Debian AppArmor network rule arguments, selector slots and ordered local and peer conditions from decoded tokens."
+2026-12-30T10:50:53.597094Z,kelson-time,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,A clock for deadlines and wall time in async Rust services.
+2026-12-30T10:50:54.854373Z,smeltc,0.0.1,0,0,,"Smelt, a Rust compiler that runs on the GPU. In development; not released yet."
+2026-12-30T10:51:17.95289Z,workrs-macro,0.4.1,0,0,,"The #[event] attribute macro of workrs-sdk, the Rust SDK for writing Workrs edge workers"
+2026-12-30T10:51:21.402871Z,workrs-sdk,0.4.1,0,0,,"Rust SDK for writing Workrs edge workers: HTTP and scheduled handlers with KV, cache and outbound fetch, compiled to WebAssembly"
+2026-12-30T10:52:54.796252Z,qrace-tuner-fit,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"Datasets, models and least squares for calibrating a quantum chip"
+2026-12-30T10:52:55.620687Z,uringo,0.1.0,0,0,https://github.com/NikoMalik/uringo,"io_uring ring of one thread with tagged operations, a task pool and provided buffers"
+2026-12-30T10:53:37.334687Z,draki-contract,0.1.0,0,0,https://github.com/draki-apps/draki,"Zero-dependency proc-macros (#[draki_model], #[draki_actions], #[draki_enum]) for GUI-free Draki ViewModels"
+2026-12-30T10:53:46.936662Z,draki-ops,0.1.0,0,0,https://github.com/draki-apps/draki,Zero-dependency borrow-friendly Rust view derivation operators mapped 1-to-1 from Draki TypeScript expressions
+2026-12-30T10:53:56.661762Z,draki-runtime,0.1.0,0,0,https://github.com/draki-apps/draki,"Target-agnostic Rust core runtime (router, theme, lifecycle, plugins, shortcuts, clock) for Draki"
+2026-12-30T10:54:08.413648Z,draki,0.1.0,0,0,https://github.com/draki-apps/draki,Compile-time TSX-to-Native declarative routing and view framework facade for Rust UI engines
+2026-12-30T10:54:21.526031Z,draki-bundler,0.1.0,0,0,https://github.com/draki-apps/draki,Cross-platform desktop application bundler and updater manifest generator for Draki
+2026-12-30T10:59:19.599838Z,draki-cli,0.1.0,0,0,https://github.com/draki-apps/draki,"Pure-Rust CLI (`draki` and `cargo-draki`) for scaffolding, compiling, running, and bundling Draki apps"
+2026-12-30T11:01:08.596445Z,kelson-ipc,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,"Exchange bytes over standard I/O, supervised child processes and same-user Unix sockets."
+2026-12-30T11:01:15.634764Z,diffle-rs,0.2.0,0,0,https://tangled.org/degorath.tngl.sh/diffle,"Code diffing with word-level changes, cross-file move detection and annotation reanchoring."
+2026-12-30T11:02:55.022942Z,qrace-tuner,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,Tunes up a chip of transmons and tunable couplers through qrace-control
+2026-12-30T11:03:01.327542Z,reforge-aa-mount-grammar,0.1.0,0,0,,"Check decoded AppArmor mount and pivot_root grammar, source diagnostics, path routing and raw permissions for Debian policy editors."
+2026-12-30T11:03:31.505911Z,spreat-core,0.1.0,0,0,https://github.com/curoli/spreat,Pure Rust rules and exact move evaluation for the Spreat hexagonal board game
+2026-12-30T11:03:53.91865Z,spreat-engine,0.1.0,0,0,https://github.com/curoli/spreat,"Deterministic, budgeted computer player for the Spreat hexagonal game"
+2026-12-30T11:04:23.250106Z,spreat-cli,0.1.0,0,0,https://github.com/curoli/spreat,Play Spreat in the terminal with human and computer players
+2026-12-30T11:05:27.997919Z,claimlock,0.3.0,0,0,https://github.com/TheQmaks/ClaimLock,"Deterministic offline CLI linter and typed AST lockfile for non-compiler-checked claims across docs, agent instructions, configs, and polyglot codebases"
+2026-12-30T11:07:22.98145Z,potpie-core,2.2.0,0,0,https://github.com/potpie-ai/potpie,"Types, wire protocol and rules of the Potpie context graph"
+2026-12-30T11:07:23.760592Z,potpie-parsing,2.2.0,0,0,https://github.com/potpie-ai/potpie,Parses code and documents for the Potpie context graph
+2026-12-30T11:07:24.854259Z,potpie-store,2.2.0,0,0,https://github.com/potpie-ai/potpie,The storage interface of the Potpie context graph
+2026-12-30T11:07:25.443995Z,potpie-store-local,2.2.0,0,0,https://github.com/potpie-ai/potpie,The local LMDB and SQLite store of the Potpie context graph
+2026-12-30T11:07:26.070288Z,potpie-engine,2.2.0,0,0,https://github.com/potpie-ai/potpie,The engine that reads and writes the Potpie context graph
+2026-12-30T11:08:52.632466Z,continued-fractions,0.1.0,0,0,https://github.com/SuperInstance/continued-fractions,"Exact continued fractions for rationals: canonical expansion, convergents, semiconvergents, provably best rational approximation with exact error bounds, and Stern-Brocot paths. Zero dependencies, no…"
+2026-12-30T11:09:20.46925Z,draki-motion,0.1.0,0,0,https://github.com/draki-apps/draki,"Engine-agnostic spring physics, decay, FLIP layout tracking, and keyframe animation kernel for Draki"
+2026-12-30T11:09:26.840174Z,gitwt,0.1.0,0,0,https://github.com/markuslevonyak/gitwt,Initialize or clone a Git repository into the bare + worktrees layout
+2026-12-30T11:10:34.003259Z,pmd-parser,0.1.0,0,0,https://github.com/portable-markdown/pmd-rs,Parser for the Portable Markdown
+2026-12-30T11:10:36.844039Z,pmd-font,0.1.0,0,0,https://github.com/portable-markdown/pmd-rs,"Font files of the Portable Markdown: their tables, and smaller files"
+2026-12-30T11:10:37.598571Z,pmd-style,0.1.0,0,0,https://github.com/portable-markdown/pmd-rs,Style language of the Portable Markdown
+2026-12-30T11:10:40.24583Z,pmd-layout,0.1.0,0,0,https://github.com/portable-markdown/pmd-rs,Layout engine of the Portable Markdown
+2026-12-30T11:10:44.038398Z,pmd-compile,0.1.0,0,0,https://github.com/portable-markdown/pmd-rs,Compiler from Markdown to the Portable Markdown
+2026-12-30T11:11:28.283923Z,kelson-websocket,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,Exchange WebSocket text and JSON messages on Tokio and in browsers.
+2026-12-30T11:12:16.795227Z,potpie,2.2.0,0,0,https://github.com/potpie-ai/potpie,The Potpie CLI and local daemon for a context graph of your engineering work
+2026-12-30T11:13:07.11774Z,qrace-sdk-evaluator,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,What an OpenQASM 3 program comes to: its gates and measurements on numbered qubits
+2026-12-30T11:13:55.472576Z,fidelity-cert,0.1.0,0,0,https://github.com/SuperInstance/fidelity-cert,"Certified bounds for quantized-weight error: rigorous per-element enclosures of the error a GGUF quantized block introduces, with digest-bound, verifiable certificates."
+2026-12-30T11:14:35.978935Z,reforge-aa-permission-grammar,0.1.0,0,0,,"Preview decoded permission lists across seven Debian AppArmor grammars, including keyword aliases, raw masks and diagnostics."
+2026-12-30T11:15:02.255771Z,relega-otel,0.2.0,0,0,https://github.com/bondiano/relega,"Isolated OpenTelemetry OTLP exporter, W3C traceparent propagation across TurnScope/DurableHost/ClusterNode/Agent/MCP, and GenAI semantic conventions (gen_ai.*) with privacy-first defaults"
+2026-12-30T11:18:35.796276Z,weight-diff,0.1.0,0,0,https://github.com/SuperInstance/weight-diff,"Tensor-by-tensor diff of two GGUF model files: streaming SHA-256, exact numeric stats for f32/f16/bf16, per-block diff for quantized tensors, metadata diff, JSON reports"
