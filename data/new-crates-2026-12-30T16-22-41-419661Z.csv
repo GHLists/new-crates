@@ -1,0 +1,74 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T15:20:07.765178Z,lexer-conformance-corpus,0.1.0,0,0,https://github.com/SuperInstance/lexer-conformance-corpus,Zero-dependency golden corpus (Lean 4 snippets + expected token streams) and a token-diff conformance harness for hand-rolled Lean lexers.
+2026-12-30T15:20:17.815117Z,unidbg-art,0.1.5,0,0,https://github.com/2noScript/unidbg-rs,"Android DEX/ART bytecode parser, Dalvik interpreter, Xposed method hooks, and ArtApp runtime (unidbg-rs)"
+2026-12-30T15:21:20.659385Z,varycheck,1.0.0,0,0,https://github.com/fernandodilland/varycheck,"Check that a tower service names in Vary the request headers that change its response, so that no cache gives one user's response to another"
+2026-12-30T15:22:03.713424Z,jflib-anim,0.2.3,0,0,https://github.com/JFLibrary/JFLib,"Skeletal animation for games: skeletons, clips, blending, a state machine, root motion, IK; deterministic"
+2026-12-30T15:22:18.479549Z,reforge-aa-header-consistency,0.1.0,0,0,,Compare ordered AppArmor family and capability tables and render the Debian 4.1.0-1 build headers offline.
+2026-12-30T15:22:31.11131Z,mpl-rs,0.1.0,0,0,https://github.com/MuhammadSadiyev/mpl-rs,"High-performance static 2D scientific plotting engine inspired by Matplotlib (PNG, SVG, PDF)"
+2026-12-30T15:23:32.919791Z,framebind-plugin-notifications-desktop,0.1.0,0,0,https://github.com/Framebind/Framebind,"The notifications plugin's platform half for Linux, over the desktop portal, and Windows, as toasts, for Framebind apps."
+2026-12-30T15:23:40.574294Z,tinpack-core,0.1.0,0,0,https://github.com/jaon13/tinpack,"Core installer engine, PE overlay container, 5-format config deep-merge, SQLite WAL migrations, and .tpbak backup library for TinPack"
+2026-12-30T15:24:21.074078Z,tinpack-update,0.1.0,0,0,https://github.com/jaon13/tinpack,Ed25519-signed static feed and bsdiff+zstd delta auto-update engine for TinPack
+2026-12-30T15:25:49.959419Z,cargo-reap,0.1.0,0,0,https://github.com/deep-in-sky/cargo-reap,"Zero-overhead Cargo target/ garbage collector, rustc-wrapper auto-reaper, and fingerprint-thrashing doctor"
+2026-12-30T15:25:54.235366Z,tinpack-ui,0.1.0,0,0,https://github.com/jaon13/tinpack,Floating Design B native egui/eframe desktop installer UI for TinPack
+2026-12-30T15:26:50.178948Z,tinpack,0.1.0,0,0,https://github.com/jaon13/tinpack,"Pure-Rust Windows single-EXE installer builder, Ed25519 release packager, and inspector CLI"
+2026-12-30T15:27:44.432059Z,tinpack-stub,0.1.0,0,0,https://github.com/jaon13/tinpack,Self-extracting Windows installer and maintenance runtime stub for TinPack
+2026-12-30T15:29:05.349327Z,antelope-ship,0.1.0,0,0,https://github.com/blocdraig/antelope-ship,Decode Antelope SHIP v0 frames offline or stream irreversible blocks over WebSockets
+2026-12-30T15:30:10.012149Z,arrivals,1.0.0,0,0,https://github.com/fernandodilland/arrivals,"Random arrival times for load tests and simulations, with a rate that changes: ramps, steps, peaks and whole days"
+2026-12-30T15:31:23.335755Z,ogsrch,0.1.2,0,0,https://github.com/thedevpiyush/ogsrch,"One simple command in place of find, grep, cat, touch and rm"
+2026-12-30T15:31:27.231685Z,br-utils-commons,0.0.1,0,0,https://github.com/LacusSolutions/br-utils-rust,Reusable utilities shared by the BR Utils crates
+2026-12-30T15:32:01.018696Z,cpf-dv,0.0.1,0,0,https://github.com/LacusSolutions/br-utils-rust,Utility to calculate check digits on CPF (Brazilian Individual Taxpayer ID)
+2026-12-30T15:32:30.182769Z,cnpj-dv,0.0.1,0,0,https://github.com/LacusSolutions/br-utils-rust,Utility to calculate check digits on CNPJ (Brazilian Business Tax ID)
+2026-12-30T15:33:04.02817Z,cpf-fmt,0.0.1,0,0,https://github.com/LacusSolutions/br-utils-rust,Utility to format CPF (Brazilian Individual Taxpayer ID)
+2026-12-30T15:33:26.933465Z,cpf-gen,0.0.1,0,0,https://github.com/LacusSolutions/br-utils-rust,Utility to generate valid CPF (Brazilian Individual Taxpayer ID)
+2026-12-30T15:33:33.813908Z,framebind-plugin-secure-store,0.1.0,0,0,https://github.com/Framebind/Framebind,"Keeps a Framebind app's small secrets in the platform's secure store, at a strength the app names."
+2026-12-30T15:35:25.903687Z,reverb-mesh,0.7.1,0,0,https://github.com/benddailey/rust-reverb-mesh,A fork of the Laravel for Rust Reverb server that scales across a mesh of peer servers
+2026-12-30T15:39:09.547386Z,libarchiver,0.1.0,0,0,https://github.com/honsunrise/libarchiver,"Hardened pure-Rust multi-format archive (ZIP, TAR+gz/zst/bz2/xz, 7z) and age encryption engine with Zip Slip and decompression bomb defense"
+2026-12-30T15:39:11.110549Z,nsh-archive,0.1.0,0,0,https://github.com/honsunrise/libarchiver,"Hardened pure-Rust multi-format archive (ZIP, TAR, 7z) and age encryption module for Native Shell"
+2026-12-30T15:40:25.234372Z,tinpack-updater,0.1.0,0,0,https://github.com/jaon13/tinpack,Standalone Ed25519 delta auto-updater and .tpbak snapshot CLI for TinPack
+2026-12-30T15:43:28.124698Z,framebind-plugin-secure-store-apple,0.1.0,0,0,https://github.com/Framebind/Framebind,"The secure store plugin's platform half for Apple systems, over the data protection keychain, for Framebind apps."
+2026-12-30T15:45:30.302475Z,feluqa,0.1.1,0,0,,Feluqa: a modular enterprise resource planning (ERP) platform built on a Rust foundation.
+2026-12-30T15:47:00.703244Z,camel-codec,0.1.0,0,0,https://github.com/SuperInstance/camel-codec,"camel/path-codec@0: tolerance-labelled macro-primitive + residual codec (exact line, exact rational-parametrised arc, residual waypoint) with deterministic expansion and exact integer/rational deviat…"
+2026-12-30T15:47:34.866235Z,tinpack-studio,0.1.0,0,0,https://github.com/jaon13/tinpack,Visual GUI builder for tinpack.toml manifests with live Design B preview and 1-click Setup.exe packing
+2026-12-30T15:49:14.040204Z,korch-acl-sys,0.1.0,0,0,https://github.com/Rexagon/korch-acl-sys.git,ACL bindings for the Korch game engine
+2026-12-30T15:49:48.159148Z,ferrikit-neighbors,0.9.0,0,0,https://github.com/whispem/ferrikit,Nearest neighbors estimators of ferrikit: sklearn.neighbors.
+2026-12-30T15:53:35.084347Z,framebind-plugin-secure-store-desktop,0.1.0,0,0,https://github.com/Framebind/Framebind,"The secure store plugin's platform half for desktop systems, over the user's keyring on Linux and DPAPI on Windows, for Framebind apps."
+2026-12-30T15:55:01.304301Z,prova,0.1.0,0,0,https://github.com/sylcyn/prova,"Zero-dependency deterministic verification, capability injection, and state-space model checking for Rust."
+2026-12-30T15:57:00.000501Z,concord-core,1.0.0,0,0,https://github.com/gqsnt/concord_api,The traits and the engine of Concord. Applications depend on `concord-api`.
+2026-12-30T15:57:07.239929Z,bromate,0.1.0,0,0,https://github.com/ducan-ne/bromate-sdks,"Work in the browsers of the people in your Bromate workspace, from your own programs"
+2026-12-30T15:57:21.687378Z,concord-macros,1.0.0,0,0,https://github.com/gqsnt/concord_api,The macro `api!` of Concord. Applications depend on `concord-api`.
+2026-12-30T15:57:43.26269Z,concord-extras,1.0.0,0,0,https://github.com/gqsnt/concord_api,"The formats, pagers and middleware that ship with Concord. Applications depend on `concord-api`."
+2026-12-30T15:58:03.248653Z,concord-testkit,1.0.0,0,0,https://github.com/gqsnt/concord_api,Test tools for Concord clients: a scripted transport on a virtual clock and a scripted local server.
+2026-12-30T15:58:24.975116Z,concord-api,1.0.0,0,0,https://github.com/gqsnt/concord_api,"Describe an HTTP API once, as a tree, and call it as typed Rust."
+2026-12-30T15:59:37.510549Z,concinnity-api,0.0.0,0,0,https://github.com/concinnitygg/concinnity,The shared layer behind Concinnity's front ends
+2026-12-30T16:00:07.575918Z,libimage,0.1.0,0,0,https://github.com/honsunrise/libimage,"Pure-Rust SIMD image processing, EXIF/privacy metadata, PNG optimization, palette extraction, and perceptual hashing engine"
+2026-12-30T16:00:09.433958Z,nsh-image,0.1.0,0,0,https://github.com/honsunrise/libimage,"SIMD image processing, EXIF/privacy metadata, optimization, palette, and perceptual-hash module for Native Shell"
+2026-12-30T16:00:47.417221Z,aum-aul,1.5.0,0,0,https://github.com/bwasty/aum,"Shared core of AUM, a terse command language for coding agents: grammar, words, board, sessions."
+2026-12-30T16:00:49.54636Z,aum,1.5.0,0,0,https://github.com/bwasty/aum,"AUM, a terse command language for coding agents: the CLI, the terminal harness and aum serve."
+2026-12-30T16:00:49.926332Z,aum-am,1.5.0,0,0,https://github.com/bwasty/aum,"am: the dense, K-inspired mode of AUM (one-character primitives, no model)."
+2026-12-30T16:00:50.685812Z,aumsh,1.5.0,0,0,https://github.com/bwasty/aum,aumsh: a shell where AUM words become one visible bash line each.
+2026-12-30T16:00:56.920033Z,cipetpet-core,0.1.0,0,0,https://github.com/IsaEs/delicious-cipetpet,"Bounded CPET v1 model pack reader with CRC, SHA-256, gzip and tensor validation"
+2026-12-30T16:00:58.441261Z,cipetpet-native,0.1.0,0,0,https://github.com/IsaEs/delicious-cipetpet,Offline Turkish and English speech recognition with Duyu-small INT8
+2026-12-30T16:00:59.976517Z,cipetpet-cli,0.1.0,0,0,https://github.com/IsaEs/delicious-cipetpet,Offline Turkish and English speech recognition and Duyu model management
+2026-12-30T16:02:20.819021Z,wurda-pronounce,0.1.0,0,0,https://github.com/andskur/wurda-voice,Spelling to reconstructed phonetic spelling (IPA) engine for Wurda
+2026-12-30T16:02:23.962153Z,wurda-speak,0.1.0,0,0,https://github.com/andskur/wurda-voice,Offline speech synthesis from IPA for Wurda
+2026-12-30T16:03:34.468461Z,framebind-settings,0.1.0,0,0,https://github.com/Framebind/Framebind,"Small app settings for Framebind in one plain file, saved in the background. Never for secrets."
+2026-12-30T16:06:50.811115Z,leptoskit_canvist,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"The canvist text editor for leptoskit: a canvas editor whose browser host is Rust compiled to Wasm, with no hand-written JavaScript."
+2026-12-30T16:06:53.727813Z,leptoskit_cms,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Instant-first, type-safe CMS runtime for LeptosKit with Canvist rich-text/canvas models, L0/L1/L2 stale-while-revalidate caching, and strict live-only freshness."
+2026-12-30T16:06:56.323745Z,leptoskit_cms_macros,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Procedural macros (`#[derive(Slots)]`, `#[derive(Document)]`, `#[derive(Collection)]`) for typed LeptosKit CMS schemas."
+2026-12-30T16:06:59.341556Z,leptoskit_cms_studio,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Lazy-loaded LeptosKit CMS Studio UI: Canvist collaborative editor, visual drag-and-drop Zone builder, Canvas OG card designer, media library, releases/diff viewer, and Workings drawer."
+2026-12-30T16:07:01.78876Z,leptoskit_cms_templates,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Official LeptosKit CMS templates (blog, docs, changelog, landing, portfolio), [cms.sites] subdomain/path router, canonical SEO, Atom/JSON/RSS/llms.txt feeds, Canvist OG card rendering, and ejectable…"
+2026-12-30T16:10:59.44127Z,anytop,0.1.0,0,0,https://github.com/EpicLiem/anytop,A system monitor and programmable terminal dashboard
+2026-12-30T16:11:42.861821Z,laravel-rust-word,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-word,"Independent Rust implementation of the behaviour of phpoffice/phpword: create Word documents, fill DOCX templates, and read and convert DOCX, ODT, RTF, HTML and Word 97 files. Community package, not…"
+2026-12-30T16:13:30.142515Z,edging-registry,0.1.0,0,0,,"Typed source registry for Edging, the NTRanch source-material discovery tool."
+2026-12-30T16:13:30.679647Z,framebind-test,0.1.0,0,0,https://github.com/Framebind/Framebind,"The test harness for Framebind apps, widgets and plugins: a test app with a fake clock and a fixture font, read through the accessibility tree."
+2026-12-30T16:14:05.440464Z,mil_capi,0.1.0,0,0,https://github.com/savageAZfck/mil_spec,"Stable C ABI for mil_verify: validate, plan, evaluate, and inspect MIL packages without Python."
+2026-12-30T16:16:18.025605Z,archicad-codegen,25.7000.0,0,0,https://github.com/LiteApplication/archicad-rs,Generates safe Rust wrappers from the Archicad DevKit headers
+2026-12-30T16:16:18.569195Z,cargo-archicad,25.7000.0,0,0,https://github.com/LiteApplication/archicad-rs,cargo build-extension-win / build-extension-macos for Archicad add-ons written in Rust
+2026-12-30T16:16:20.374041Z,archicad,25.7000.0,0,0,https://github.com/LiteApplication/archicad-rs,"Write native Archicad add-ons in Rust, without unsafe code"
+2026-12-30T16:17:13.720838Z,rivet-oracledb,26.0.0-beta.7,0,0,https://github.com/rivet-lab/rust-oracledb,Unofficial fork of Oracle's rust-oracledb driver that hands rows on while their response arrives; made for rivet
+2026-12-30T16:17:25.733644Z,edging-core,0.1.0,0,0,,"Clean-room metasearch core for Edging, the NTRanch source-material discovery tool."
+2026-12-30T16:18:05.488796Z,enojs-wasm,0.1.1-alpha,0,0,https://github.com/eno-sh/enojs,Launcher for the Eno.js 0.1.1-alpha wasm edition (https://eno.js.org; https://github.com/eno-sh/enojs)
+2026-12-30T16:18:20.645519Z,libprint,0.1.0,0,0,https://github.com/honsunrise/libprint,"Cross-platform printer discovery, pure-Rust IPP 1.1/2.0 client, raw TCP 9100 transport, and ESC/POS, ZPL II, TSPL2, and 1-bit bitmap/QR thermal printing engine"
+2026-12-30T16:18:22.419686Z,nsh-print,0.1.0,0,0,https://github.com/honsunrise/libprint,Cross-platform printer/IPP/TCP-9100 queue and pure-Rust thermal receipt and label protocol module for Native Shell (backed by libprint)
+2026-12-30T16:19:16.390145Z,edging-mcp,0.1.0,0,0,,"MCP stdio server for Edging, the NTRanch source-material discovery tool."
+2026-12-30T16:20:38.179292Z,edging,0.1.0,0,0,,"CLI for Edging, the NTRanch source-material discovery tool; delegates to edging-core."
