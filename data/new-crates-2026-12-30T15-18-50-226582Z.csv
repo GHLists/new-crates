@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T14:19:35.204876Z,draki-plugin-deep-link,0.1.0,0,0,https://github.com/draki-apps/draki,Custom URL scheme and deep-link routing plugin for Draki applications
+2026-12-30T14:22:56.579293Z,manifest-audit-verifier,0.1.0,0,0,https://github.com/SuperInstance/manifest-audit-verifier,"Prove an audit pipeline consumed exactly the crate outputs it claims: line-based MAV1 consumption manifests, SHA-256 artifact verification, registry-snapshot version agreement, and cross-crate edge c…"
+2026-12-30T14:23:32.733339Z,framebind-plugin-file-picker-desktop,0.1.0,0,0,https://github.com/Framebind/Framebind,"The file picker plugin's platform half for desktop systems, for Framebind apps."
+2026-12-30T14:25:21.656539Z,glory-term,0.1.0,0,0,https://github.com/taidge/glitty,Terminal sessions and Glory screen component for Glitty
+2026-12-30T14:25:23.938636Z,glitty,0.1.0,0,0,https://github.com/taidge/glitty,A desktop terminal built with Glory and Alacritty
+2026-12-30T14:29:21.02181Z,draki-plugin-autostart,0.1.0,0,0,https://github.com/draki-apps/draki,Cross-platform launch-at-login management plugin for Draki desktop applications
+2026-12-30T14:30:22.746046Z,ophydra-core,0.4.1,0,0,https://github.com/manustik/ophydra,"Typed domain model, policy and adapter contract for Ophydra"
+2026-12-30T14:30:37.452628Z,ophydra-conformance,0.4.1,0,0,https://github.com/manustik/ophydra,Reusable ProtocolAdapter conformance suite for Ophydra
+2026-12-30T14:30:49.331414Z,ophydra-lab,0.4.1,0,0,https://github.com/manustik/ophydra,"Deterministic, in-process simulated authentication laboratory for Ophydra"
+2026-12-30T14:30:59.340406Z,mothtrap,0.1.0,0,0,https://github.com/amedina068/mothtrap-rust,"The Rust SDK of Mothtrap, the self-hosted error tracker"
+2026-12-30T14:31:03.860395Z,ophydra-engine,0.4.1,0,0,https://github.com/manustik/ophydra,Bounded asynchronous execution engine for Ophydra
+2026-12-30T14:31:14.194583Z,ophydra-report,0.4.1,0,0,https://github.com/manustik/ophydra,"JSON, CSV and HTML report rendering for Ophydra audit results"
+2026-12-30T14:31:21.730843Z,darkflow,0.0.0,0,0,https://github.com/bayramkotan/darkflow,"Placeholder, real release follows"
+2026-12-30T14:33:58.845287Z,ophydra-store,0.4.1,0,0,https://github.com/manustik/ophydra,Versioned SQLite audit history persistence for Ophydra
+2026-12-30T14:34:22.677006Z,filter_design_lsp,0.2.0,0,0,https://github.com/AlfredWeirich/filter_design,"Passive LC filter synthesis (Darlington/Fujisawa), losses, E-series, loudspeaker driver models, 2-/3-way crossover AC/transient simulation, schematics, and chifit optimization."
+2026-12-30T14:34:40.323254Z,gvdb-client,0.40.0,0,0,https://github.com/JonathanBerhe/gvdb,Rust client for GVDB distributed vector database
+2026-12-30T14:39:19.061639Z,draki-plugin-secret-store,0.1.0,0,0,https://github.com/draki-apps/draki,OS keychain and secure credential storage plugin for Draki applications
+2026-12-30T14:40:15.351288Z,framebind-plugin-https,0.1.0,0,0,https://github.com/Framebind/Framebind,"A hardened HTTPS client plugin for Framebind apps: HTTPS only, allowed hosts, no redirects, a deadline, a body cap and cancellation."
+2026-12-30T14:43:14.878848Z,ophydra-cli,0.4.1,0,0,https://github.com/manustik/ophydra,Command-line interface for Ophydra
+2026-12-30T14:43:35.676064Z,framebind-plugin-https-apple,0.1.0,0,0,https://github.com/Framebind/Framebind,"The HTTPS plugin's platform half for Apple systems, in Rust over NSURLSession, for Framebind apps."
+2026-12-30T14:46:15.39242Z,libnetcfg,0.1.0,0,0,https://github.com/honsunrise/libnetcfg,"Pure-Rust cross-platform system proxy management, PAC rule engine, host network stack inspection, and active TLS/TCP/DNS/HTTP diagnostics"
+2026-12-30T14:46:17.169916Z,nsh-netcfg,0.1.0,0,0,https://github.com/honsunrise/libnetcfg,"Cross-platform network configuration, system proxy management, PAC rule evaluation, host stack inspection, and active network diagnostics for Native Shell"
+2026-12-30T14:47:17.434785Z,rail0-sdk,0.2.0,0,0,https://github.com/commercelayer/rail0-rust,Rust SDK for the RAIL0 stablecoin payment gateway
+2026-12-30T14:47:21.882569Z,reforge-aa-unix-expand,0.1.1,0,0,,Expand Debian AppArmor Unix socket labels and addresses with ordered set alternatives and namespace-aware slash handling.
+2026-12-30T14:48:22.545815Z,jflib-voice,0.2.3,0,0,https://github.com/JFLibrary/JFLib,"Voice chat for JFLib: a speech codec, jitter buffer, voice activation, a client and a relay for rooms and channels, no_std"
+2026-12-30T14:49:17.924333Z,draki-plugin-virtual,0.1.0,0,0,https://github.com/draki-apps/draki,Virtual list and windowed viewport range calculator plugin for Draki
+2026-12-30T14:52:06.838049Z,reforge-aa-entry-expand,0.1.1,0,0,,"Expand AppArmor variables in a single decoded peer label, preserving byte strings, alternation order and diagnostic messages."
+2026-12-30T14:53:37.193637Z,framebind-plugin-https-desktop,0.1.0,0,0,https://github.com/Framebind/Framebind,"The HTTPS plugin's platform half for Linux and Windows, over the system's libcurl and WinHTTP, for Framebind apps."
+2026-12-30T14:53:45.783989Z,roskva,0.1.0-rc.3,0,0,https://github.com/MAminSFV/roskva,Standalone roskva-agent for ROS 2 telemetry with OTLP/HTTP export
+2026-12-30T14:55:07.874067Z,macbeth-core,0.1.0,0,0,https://github.com/francescopaolopassaro/MACBETH,"Core types, topic matcher and storage frame codec for MACBETH (MQTT And Cloud Broker for Event Transport Handling)"
+2026-12-30T14:55:10.349197Z,macbeth-client,0.1.0,0,0,https://github.com/francescopaolopassaro/MACBETH,"Rust client for the MACBETH server: publish, read, work queues, retry and bounded overflow"
+2026-12-30T14:55:11.099293Z,macbeth-log,0.1.0,0,0,https://github.com/francescopaolopassaro/MACBETH,"Append-only segmented log for MACBETH, byte-compatible with the .NET Macbeth.Storage.Log format"
+2026-12-30T14:55:13.355618Z,macbeth-cli,0.1.0,0,0,https://github.com/francescopaolopassaro/MACBETH,The `macbeth` command: work with a MACBETH server (.NET or Rust) from a terminal
+2026-12-30T14:55:14.479649Z,macbeth-server,0.1.0,0,0,https://github.com/francescopaolopassaro/MACBETH,Small MACBETH server for Linux and Windows: TCP text protocol over the Rust append-only log
+2026-12-30T14:56:07.946293Z,hullo-cli,0.1.4,0,0,https://github.com/DotNetAge/hullo,hullo 项目脚手架：一条命令立起宿主工程、军规与技能
+2026-12-30T14:57:42.555652Z,cordel-cli,0.1.0,0,0,https://github.com/victorfernandesraton/cordel,Normative corpus CLI for AI agents: scope-based selective injection of .md rules with token measurement
+2026-12-30T14:58:40.923657Z,waxjack-engine,0.1.0,0,0,https://github.com/UpdevUK/waxjack,"The encryption and blind indexes of Waxjack, without the framework. Compatible with the formats of CipherSweet"
+2026-12-30T14:58:41.453013Z,waxjack-macros,0.1.0,0,0,https://github.com/UpdevUK/waxjack,"The derive macro of Waxjack, searchable encrypted columns for Laravel for Rust"
+2026-12-30T14:58:43.701235Z,waxjack,0.1.0,0,0,https://github.com/UpdevUK/waxjack,"Searchable encrypted columns for Laravel for Rust models, a Rust alternative to CipherSweet"
+2026-12-30T14:58:44.142931Z,mizzle-macros,0.1.0,0,0,https://github.com/mizzle-rs/mizzle,Derive macros for mizzle.
+2026-12-30T14:58:46.756997Z,mizzle,0.1.0,0,0,https://github.com/mizzle-rs/mizzle,"Typed SQL-like query builder for PostgreSQL, ported from Drizzle ORM. Driver-free."
+2026-12-30T14:58:49.992715Z,mizzle-kit,0.1.0,0,0,https://github.com/mizzle-rs/mizzle,"drizzle-kit-style migrations for mizzle: snapshots, diffs, SQL generation and check."
+2026-12-30T14:58:50.970607Z,mizzle-postgres,0.1.0,0,0,https://github.com/mizzle-rs/mizzle,Runs mizzle queries on PostgreSQL through tokio-postgres.
+2026-12-30T14:59:21.025084Z,draki-plugin-a11y,0.1.0,0,0,https://github.com/draki-apps/draki,Cross-platform accessibility tree and AccessKit integration plugin for Draki
+2026-12-30T14:59:33.073827Z,phone-tray,1.0.0,0,0,https://github.com/Aghabeiki/PhoneTray,Linux tray app that opens your Android phone's apps in their own scrcpy windows
+2026-12-30T14:59:37.078869Z,reforge-aa-cache-read,0.1.1,0,0,,"Replay Debian AppArmor cache eligibility, timestamp checks and diagnostics from recorded file metadata and header bytes."
+2026-12-30T15:03:32.654445Z,libgit-rs,0.1.0,0,0,https://github.com/honsunrise/libgit-rs,"Dual-backend Rust Git engine (gitoxide + libgit2 + imara-diff) for repository inspection, commit graph, blame, staging, committing, and structured diffs"
+2026-12-30T15:03:34.436481Z,nsh-git,0.1.0,0,0,https://github.com/honsunrise/libgit-rs,Native Shell (nshm) module for libgit-rs (gitoxide + libgit2 + imara-diff) with capability sandboxing
+2026-12-30T15:03:37.100975Z,framebind-plugin-notifications,0.1.0,0,0,https://github.com/Framebind/Framebind,"Local notifications for Framebind apps: post, replace, schedule and remove them, and learn which one the user tapped. For Android, iPhone, Mac, Linux and Windows."
+2026-12-30T15:03:38.418612Z,cyanoplan,1.0.0,0,0,https://github.com/orodrigue12/cyanoplan,"The Software Design Blueprint Framework: design your whole application (vision, domain, business rules, UML, architecture, data, API, UX/UI) as text before implementation, for AI coding agents."
+2026-12-30T15:04:39.804016Z,rusty_glass,0.1.0,0,0,https://github.com/u7407528293-art/glasskit,A Rust library providing Windows API utilities and abstractions.
+2026-12-30T15:06:08.250073Z,axa-audit-log,0.1.0,0,0,https://github.com/publicprojects-io/axa/,Tamper-evident hash-chained and optionally MAC-keyed append-only Postgres audit log for Axum services.
+2026-12-30T15:07:24.234033Z,axa-oidc-auth,0.1.0,0,0,https://github.com/publicprojects-io/axa/,OIDC JWT access-token verification with JWKS discovery and role mapping for Axum services.
+2026-12-30T15:07:56.659946Z,cloud-sdk-scaleway,1.2.0,0,0,https://github.com/valkyoth/cloud-sdk,"Typed Scaleway APIs for Rust, including compute, storage, messaging, observability and AI."
+2026-12-30T15:08:39.428317Z,renames,1.0.0,0,0,https://github.com/fernandodilland/renames,"Renames many files at once without losing any: swaps, cycles and changes of case, and if something fails everything goes back"
+2026-12-30T15:08:44.206343Z,ledmix,1.0.0,0,0,https://github.com/fernandodilland/ledmix,"Splits a color among the channels of an RGBW, RGBCCT or any other LED light, with the exact color and as much light as possible"
+2026-12-30T15:09:05.174303Z,jflib-netfs,0.2.3,0,0,https://github.com/JFLibrary/JFLib,"Files on servers: S3 (SigV4), WebDAV and SFTP clients on netio"
+2026-12-30T15:09:33.186679Z,draki-plugin-i18n,0.1.0,0,0,https://github.com/draki-apps/draki,"Dynamic locale negotiation, message catalog, and interpolation plugin for Draki"
+2026-12-30T15:13:52.453668Z,framebind-plugin-notifications-apple,0.1.0,0,0,https://github.com/Framebind/Framebind,"The notifications plugin's platform half for Apple systems, for Framebind apps."
+2026-12-30T15:14:02.047222Z,iocheck,1.0.0,0,0,https://github.com/fernandodilland/iocheck,"Check in a test that your AsyncRead or AsyncWrite keeps the rules of tokio, with pauses, small pieces and errors"
+2026-12-30T15:16:19.606555Z,hex-editor,0.1.0,0,0,https://github.com/honsunrise/hex-editor,"High-performance mmap-backed piece-table binary hex editor, wildcard search, binary diff, entropy analyzer, and declarative struct schema decoder"
+2026-12-30T15:16:21.32081Z,nsh-hex,0.1.0,0,0,https://github.com/honsunrise/hex-editor,"High-performance mmap-backed binary hex editor, diff, and declarative struct schema inspector module for Native Shell"
