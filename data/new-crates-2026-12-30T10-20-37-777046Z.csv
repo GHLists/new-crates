@@ -1,0 +1,78 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T09:22:44.38704Z,gpui-mpv,0.1.0,0,0,https://github.com/bretanac93/gpui-mpv,"Video playback for gpui applications using libmpv, with custom controls and overlays"
+2026-12-30T09:23:41.919283Z,rondine-models,0.0.10,0,0,https://github.com/aaaristo/rondine,"Language and embedding models for Rondine apps: one API for text, tools, JSON and streaming, with the provider chosen per environment"
+2026-12-30T09:26:22.144605Z,rightkit-context-signals,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Signals layer of the context runtime: adapt, background review, blueprint delivery, freshness and sensors."
+2026-12-30T09:26:43.876961Z,ssh_t,0.1.1,0,0,https://github.com/stbestichhh/ssht,Save and run named SSH commands.
+2026-12-30T09:27:55.794917Z,ccsrv-link,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,"Proxy link from a Code Chi tool client to its daemon, with reconnection and offline handling"
+2026-12-30T09:30:38.955655Z,commit-msg-lint,0.4.0,0,0,https://github.com/sgryjp/commit-msg-lint,Git commit message linter with agents in mind
+2026-12-30T09:30:40.115225Z,reforge-aa-file-block,0.1.0,0,0,,"Preview AppArmor file rule block transfers, priority rejection, reversed parent order and partial results after qualifier conflicts."
+2026-12-30T09:34:44.458217Z,dogfood,0.1.0,0,0,https://github.com/LupumLabs/lupum,"Deterministic fault injection, planted bugs that show your checks can fail, and evidence on whether one implementation may replace another"
+2026-12-30T09:35:08.212294Z,sarathi-log,0.1.1,0,0,https://github.com/KrishivAI/sarathi,"Append-only session log, stores, compaction events, resume and fork"
+2026-12-30T09:35:17.259182Z,sarathi-tools,0.1.1,0,0,https://github.com/KrishivAI/sarathi,"Tool trait, permission rules, host callback and hooks"
+2026-12-30T09:35:20.923017Z,sarathi-context,0.1.1,0,0,https://github.com/KrishivAI/sarathi,"Context management: the deterministic overflow fallback, compaction seeds and the tool-output spill store"
+2026-12-30T09:35:31.508865Z,sarathi-core,0.1.1,0,0,https://github.com/KrishivAI/sarathi,The IO-free run-loop state machine and its driver
+2026-12-30T09:35:39.858631Z,sarathi,0.1.1,0,0,https://github.com/KrishivAI/sarathi,"An embeddable agent harness: run loop, tools and permissions, session log and context management"
+2026-12-30T09:36:26.158228Z,rightkit-agent-server-contract,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Foundation types of the RightKit agent server: host options, crash-safe store writes, session leases, project binding, model policy and terminal status state"
+2026-12-30T09:37:18.479793Z,worker-macro,0.4.0,0,0,,Procedural macros for EU Edge Platform worker SDK
+2026-12-30T09:37:26.777896Z,worker-sdk,0.4.0,0,0,,SDK for building EU Edge Platform workers
+2026-12-30T09:37:56.574285Z,ccsrv-host,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,"Daemon host for Code Chi tool servers: socket binding, connection serving, client reaping and shutdown"
+2026-12-30T09:39:44.320475Z,ruzora-av1,0.3.0,0,0,,Ruzora 自研 AV1 编码器（纯 Rust，不依赖 rav1e）
+2026-12-30T09:41:24.660689Z,durablegres,0.1.0-alpha.1,0,0,https://github.com/Aditya-1304/durable-workflows-rs,Durable workflows for Rust on Postgres
+2026-12-30T09:41:47.233747Z,reforge-aa-network-insert,0.1.0,0,0,,"Trace AppArmor network rule insertion, ordered UNIX socket companion requests and legacy masks from decoded family and type rows."
+2026-12-30T09:42:23.858952Z,nbt2_java_string,0.0.2,0,0,https://github.com/Vonr/nbt2_java_string,Fork of valence's java_string crate for use in nbt2
+2026-12-30T09:42:37.128274Z,qrace-control-dataset,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"Measured values over named axes, in files that numpy reads"
+2026-12-30T09:42:37.938645Z,qrace-control-emulator,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"Emulators of the instruments qrace-control controls, speaking their wire protocols"
+2026-12-30T09:42:38.643985Z,qrace-control-error,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,The error type shared by the qrace-control crates
+2026-12-30T09:42:39.242769Z,qrace-control-gates,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"The matrices of gates on one and two qubits, and the gates a matrix is taken apart into"
+2026-12-30T09:42:39.847222Z,qrace-control-timeouts,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,Timeouts of a connection that hold though signals interrupt a wait
+2026-12-30T09:43:15.614677Z,hippo-mem,0.31.0,0,0,https://github.com/Kaiz3n-M/hippo-mem,"Local long-term memory for AI agents over MCP. CPU only, no LLM calls, one binary."
+2026-12-30T09:45:26.553559Z,gpui-html-protocol,0.1.0,0,0,https://github.com/Ariember/gpui-html,"Serializable scene, config, metrics, and IPC protocol types for gpui-html"
+2026-12-30T09:45:29.332245Z,gpui-html-engine,0.1.0,0,0,https://github.com/Ariember/gpui-html,Blitz-backed HTML/CSS layout and display-list extraction engine for gpui-html
+2026-12-30T09:45:31.978218Z,gpui-html,0.1.0,0,0,https://github.com/Ariember/gpui-html,Native HTML preview component for GPUI Kit windows backed by Blitz
+2026-12-30T09:45:33.858574Z,gpui-html-script-host,0.1.0,0,0,https://github.com/Ariember/gpui-html,Isolated QuickJS helper process for trusted interactive gpui-html previews
+2026-12-30T09:46:07.561254Z,symbolgen-core,0.2.1,0,0,https://github.com/yushulx/symbolgen,Core symbology encoders and structure-annotated symbol model for SymbolGen
+2026-12-30T09:46:09.819233Z,sarathi-eval,0.1.1,0,0,https://github.com/KrishivAI/sarathi,"Scripted provider, cassette record and replay, brief runner and metrics"
+2026-12-30T09:46:14.141192Z,rightkit-send-core,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"The lower half of rightkit-send: the LocalSend wire and TLS identity, multicast and Bonjour discovery, the identity store and hand-over, and a desktop surface's reader of the sharing service. Apps de…"
+2026-12-30T09:46:17.394978Z,symbolgen-payload,0.2.1,0,0,https://github.com/yushulx/symbolgen,"Structured payload models (GS1, AAMVA, BCBP, EMV, VIN, MRZ, Tax Stamp, vCard) for SymbolGen"
+2026-12-30T09:46:27.793241Z,symbolgen-render,0.2.1,0,0,https://github.com/yushulx/symbolgen,"Bitmap, SVG and PNG renderers for SymbolGen symbols"
+2026-12-30T09:46:41.968328Z,gguf-mmap,0.1.2,0,0,https://github.com/SuperInstance/gguf-mmap,"Zero-dependency GGUF reader, witnessed in-place tensor patcher with undo journal, and /proc/pid/mem live-edit locator for running llama.cpp processes"
+2026-12-30T09:46:42.890203Z,symbolgen-synth,0.2.1,0,0,https://github.com/yushulx/symbolgen,Pure-Rust deterministic scene synthesis and dataset generation for SymbolGen
+2026-12-30T09:46:51.326455Z,symbolgen,0.2.1,0,0,https://github.com/yushulx/symbolgen,"Pure-Rust cross-platform generator for barcodes, MRZ and machine-readable marks (SymbolGen facade)"
+2026-12-30T09:47:57.867018Z,ccsrv-reach,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Client connections and graceful shutdown requests for local Code Chi servers
+2026-12-30T09:50:22.788317Z,rgpui-audio,0.1.2,0,0,https://github.com/launcher-rs/rgpui-media,rgpui 的游戏音频运行时：混音总线、SFX 并发池、BGM 状态机与 2D 声像（纯逻辑调度核心 + 可选真实输出后端）
+2026-12-30T09:50:52.309554Z,otf-http-net,0.1.0,0,0,https://github.com/Open-Tech-Foundation/HTTP,"Connecting for HTTP: name resolution, TCP with Happy Eyeballs, proxies, and TLS configuration with its trust store. Policy comes from the caller."
+2026-12-30T09:50:56.593012Z,otf-http-proto,0.1.0,0,0,https://github.com/Open-Tech-Foundation/HTTP,"HTTP/1.1, HTTP/2 (HPACK) and WebSocket as sans-I/O state machines, for clients and servers. No I/O, no dependencies, no unsafe."
+2026-12-30T09:51:12.45266Z,otf-http-ws,0.1.0,0,0,https://github.com/Open-Tech-Foundation/HTTP,"One WebSocket connection (RFC 6455) after its handshake, client or server, on any tokio stream."
+2026-12-30T09:51:20.127622Z,otf-http-client,0.1.0,0,0,https://github.com/Open-Tech-Foundation/HTTP,"An HTTP client: connection pools, HTTP/1.1 and HTTP/2, redirects, decompression, and WebSocket. Policy comes from the caller."
+2026-12-30T09:51:24.570935Z,otf-http-server,0.1.0,0,0,https://github.com/Open-Tech-Foundation/HTTP,"HTTP server connections: HTTP/1.1 and HTTP/2 on one port, streamed bodies, and WebSocket upgrades. Policy comes from the caller."
+2026-12-30T09:51:27.617841Z,rgpui-video,0.1.2,0,0,https://github.com/launcher-rs/rgpui-media,rgpui 的视频视图：Player、transport 与可替换控制条
+2026-12-30T09:51:34.699632Z,thin-rust-glob,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,"Compiled Unicode glob patterns and pattern sets with bounded work, allocation accounting and a caller-driven file-system walk"
+2026-12-30T09:53:18.063344Z,reforge-aa-change-profile,0.1.0,0,0,,"Preview decoded AppArmor change_profile rules, including execution conditions, downgrade warnings, target defaults and audit modifiers."
+2026-12-30T09:56:14.993112Z,rightkit-circle-list,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Reads the owner's signed device roster and answers whether an iroh endpoint is one of the owner's active devices, and until when that may be believed."
+2026-12-30T09:56:32.836802Z,nsh-hex-converter,0.1.0,0,0,https://github.com/phk-mvn/nsh-hex-converter,"Comprehensive HEX conversion, encoding, color, network, IEEE-754, and hexdump toolkit for Native Shell (Rust & TSX)"
+2026-12-30T09:57:55.884779Z,ccsrv-daemon,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,"Daemon facade for Code Chi tool servers: identity, state, hello, install checks, server lock, stop, hosting and supervision"
+2026-12-30T09:59:17.610068Z,typst-layout-lint,0.2.0,0,0,https://github.com/convexio/typst-layout-lint,Post-layout static/geometric linter for Typst PagedDocument frames with source-mapped diagnostics
+2026-12-30T09:59:38.920841Z,tauri-plugin-ai-sdk-catalog,0.1.0,0,0,https://github.com/sincekmori/ai-sdk-utils,"The file and the keychain behind the settings screen of ai-sdk-catalog-settings: reads and saves the app's config file, and stores and looks up keys."
+2026-12-30T10:00:44.197567Z,qrace-control-qasm,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"A hand-written OpenQASM 3 parser, and its syntax tree"
+2026-12-30T10:02:58.144762Z,qrace-control-schedule,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"Schedules of gates, pulses and acquisitions, as qrace-control passes them between its stages"
+2026-12-30T10:05:57.663025Z,neargpu-protocol,0.1.0,0,0,https://github.com/nearGPU/neargpu,"Wire types shared by the nearGPU gateway, node agent and provisioner: deployments, leases and tunnel frames."
+2026-12-30T10:05:59.347706Z,neargpu-provisioner,0.1.0,0,0,https://github.com/nearGPU/neargpu,"Compute provider drivers (AWS EC2, RunPod, Akash, OpenStack, Prime Intellect) that the nearGPU gateway uses to start and stop GPU workers."
+2026-12-30T10:06:02.21867Z,neargpu-gateway,0.1.0,0,0,https://github.com/nearGPU/neargpu,nearGPU gateway: OpenAI- and Anthropic-style inference endpoints that wake GPU workers on demand and scale them back to zero.
+2026-12-30T10:06:03.118418Z,neargpu-node-agent,0.1.0,0,0,https://github.com/nearGPU/neargpu,"nearGPU worker: downloads model weights from S3, runs llama-server, and connects out to the nearGPU gateway."
+2026-12-30T10:06:14.302536Z,rightkit-circle-key,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"A key for cloud containers that allows chat and nothing else: an owner device signs a cloud key, the cloud key signs a short credential for each session, and a checker verifies both, their ends and t…"
+2026-12-30T10:06:39.543449Z,reforge-aa-capability-rules,0.1.0,0,0,,"Check decoded AppArmor capability rules against a supplied target table and inspect allow, audit, deny and quiet masks up to the first error."
+2026-12-30T10:06:59.274279Z,fuzzy-inference-engine,0.1.0,0,0,https://github.com/sergipumi/fuzzy-inference-engine,A fuzzy inference engine for Rust.
+2026-12-30T10:08:02.338738Z,ccsrv-relay,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Client relay interface for connecting to and stopping local Code Chi servers
+2026-12-30T10:08:40.353838Z,tokito-spice,0.1.0,0,0,https://github.com/TokitoAI/tokito-spice,"Simulate SPICE circuits in Rust with DC, AC, transient and noise analysis"
+2026-12-30T10:12:58.344808Z,smudge-locale,0.0.0,0,0,https://github.com/QaidVoid/smudge,Translated texts and formats by language for the Smudge GUI library
+2026-12-30T10:13:03.126652Z,qrace-control-qblox,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,Qblox cluster support for qrace-control
+2026-12-30T10:13:33.741146Z,base-deflate,0.1.0,0,0,https://github.com/base-rs/base-deflate,"Safe, streaming DEFLATE, zlib and gzip compression, derived from zlib-rs, with buffers sized from their options"
+2026-12-30T10:13:41.964654Z,z-torrent-utp,0.1.0,0,0,https://github.com/skrylnikov/z-torrent,"BEP 29 transport for Z-Torrent, derived from librqbit-utp 0.7.0"
+2026-12-30T10:13:57.09316Z,pqblocks-spki,0.1.0,0,0,https://github.com/PQBlocks/pqblocks-spki,Borrow and classify post-quantum SubjectPublicKeyInfo fields for certificate inventory
+2026-12-30T10:14:17.223793Z,pqblocks-verify,0.1.0,0,0,https://github.com/PQBlocks/pqblocks-verify,Verify pure ML-DSA signatures and detached Ed25519 plus ML-DSA DSSE releases with pinned keys
+2026-12-30T10:15:45.908475Z,pqblocks-tls-evidence,0.1.0,0,0,https://github.com/PQBlocks/pqblocks-tls-evidence,Capture locally negotiated rustls key exchange evidence without logging peer or session data
+2026-12-30T10:16:14.071995Z,rightkit-chat-mailbox,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Chat between computers that have no direct way: sealed end to end messages through a mailbox, with receipts, reconnecting and HTTPS proxy support."
+2026-12-30T10:17:21.098567Z,reforge-aa-rlimit-rules,0.1.0,0,0,,"Validate decoded AppArmor set rlimit rules and preview resource slots, unit warnings and assignment failures for Debian amd64."
+2026-12-30T10:17:50.243429Z,ccsrvlib,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,"The server libraries of a Code Chi tool behind one crate: daemon, IPC, lock, MCP and relay."
+2026-12-30T10:19:53.665473Z,camel-exact,0.1.0,0,0,https://github.com/SuperInstance/camel-exact,"Checked exact rational (i128-backed) arithmetic and 2D geometric predicates: orient, segment intersection, point-in-polygon, simple-polygon — no floating point, forbid(unsafe_code)."
+2026-12-30T10:20:24.010821Z,camel-cam-core,0.1.0,0,0,https://github.com/SuperInstance/camel-cam-core,"camel/cam-pair@0 schema: strict parser, canonical encoding, pure-Rust SHA-256 digest, exact 2.5D CAM pair verifier returning Accepted(Certificate) or named violations. Includes camel-verify CLI. No f…"
