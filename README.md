@@ -8,80 +8,64 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 08:21 UTC
+## Latest list — 2026-12-30 09:20 UTC
 
-New crates published between 2026-12-30 07:22 UTC and 2026-12-30 08:21 UTC.
+New crates published between 2026-12-30 08:21 UTC and 2026-12-30 09:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-30T08-21-46-504113Z.csv)
+[Full CSV](data/new-crates-2026-12-30T09-20-52-445638Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-30 07:22:54 | [laravel-rust-state-machine](https://crates.io/crates/laravel-rust-state-machine) | 0.1.0 | 0 | Rust port of symfony/workflow: weighted workflows and single-state transitions… |
-| 2026-12-30 07:22:58 | [bhote-agent-audit](https://crates.io/crates/bhote-agent-audit) | 0.1.0 | 0 | Capability-based sentinel that audits and repairs AI-agent permission/settings… |
-| 2026-12-30 07:23:34 | [entropa-egress](https://crates.io/crates/entropa-egress) | 0.2.0 | 0 | Egress Guard engine (EG1): a deterministic, offline check of every outbound mod… |
-| 2026-12-30 07:23:39 | [entropa-witness](https://crates.io/crates/entropa-witness) | 0.2.0 | 0 | Checkpoint witness core: checks that a log's signed checkpoint extends the last… |
-| 2026-12-30 07:23:42 | [entropa-approvals](https://crates.io/crates/entropa-approvals) | 0.2.0 | 0 | Signed approval records (request, approve, deny, consume) and a human gate over… |
-| 2026-12-30 07:24:04 | [ws2tcp-netstack](https://crates.io/crates/ws2tcp-netstack) | 0.2.6 | 0 | TUN userspace network stack for ws2tcp, forked from netstack-smoltcp with resil… |
-| 2026-12-30 07:24:13 | [bhote-secrets](https://crates.io/crates/bhote-secrets) | 0.1.0 | 0 | Zero-network regex secrets scanner and VCS .gitignore hygiene auditor |
-| 2026-12-30 07:24:31 | [klinegp-tui](https://crates.io/crates/klinegp-tui) | 0.5.0 | 0 | Terminal (ratatui) rasterizer and optional application state for KLineGP render… |
-| 2026-12-30 07:25:01 | [bhote-posture](https://crates.io/crates/bhote-posture) | 0.1.0 | 0 | Zero-network declarative host-posture policy engine (process allow/deny, child-… |
-| 2026-12-30 07:26:16 | [rightkit-repo-graph-parse](https://crates.io/crates/rightkit-repo-graph-parse) | 0.1.0 | 0 | Parsing layer of the repository code graph: tree-sitter extraction, module reso… |
-| 2026-12-30 07:27:50 | [nitori_codec](https://crates.io/crates/nitori_codec) | 0.1.0-alpha.2 | 0 | Encode and decode values on Nitori I/O sinks and sources |
-| 2026-12-30 07:27:52 | [ccsrv-pipes](https://crates.io/crates/ccsrv-pipes) | 1.1.2 | 0 | Windows named pipe transport for Code Chi servers |
-| 2026-12-30 07:27:55 | [shardis](https://crates.io/crates/shardis) | 0.1.1 | 0 | An in-memory key-value server that speaks the Redis protocol, with sharded lock… |
-| 2026-12-30 07:28:31 | [laravel-rust-xml-core](https://crates.io/crates/laravel-rust-xml-core) | 0.1.0 | 0 | Rust port of sabre/xml: read and write XML with Clark names, ordered attributes… |
-| 2026-12-30 07:28:34 | [laravel-rust-xml](https://crates.io/crates/laravel-rust-xml) | 0.1.0 | 0 | Rust port of sabre/xml: read and write XML with Clark names, ordered attributes… |
-| 2026-12-30 07:28:39 | [reforge-aa-policydb-build](https://crates.io/crates/reforge-aa-policydb-build) | 0.1.0 | 0 | Trace Debian AppArmor policydb assembly from recorded rule outcomes, including… |
-| 2026-12-30 07:30:14 | [hane](https://crates.io/crates/hane) | 0.0.1 | 0 | Minimal Linux virtual machine monitor |
-| 2026-12-30 07:31:19 | [pdfc-brotli](https://crates.io/crates/pdfc-brotli) | 0.1.1 | 0 | Brotli compression and decompression (RFC 7932, with the large window of RFC 98… |
-| 2026-12-30 07:31:22 | [axutils-image](https://crates.io/crates/axutils-image) | 4.0.3 | 0 | Bounded anti-bomb multi-format image content validator for axutils |
-| 2026-12-30 07:31:33 | [pdfc-check](https://crates.io/crates/pdfc-check) | 0.1.1 | 0 | Checks a PDF against the object model of PDF 2.0 (the Arlington PDF Model): req… |
-| 2026-12-30 07:31:36 | [pdfc-sign](https://crates.io/crates/pdfc-sign) | 0.1.1 | 0 | Checks digital signatures in PDFs: certificates (X.509), signature containers (… |
-| 2026-12-30 07:31:37 | [pdfc-view](https://crates.io/crates/pdfc-view) | 0.1.1 | 0 | Draws any PDF page the way a viewer does: tolerant parsing, display lists and p… |
-| 2026-12-30 07:31:43 | [pdfc-ua](https://crates.io/crates/pdfc-ua) | 0.1.1 | 0 | PDF/UA checks, a structure tree reader, and tags for PDFs without them |
-| 2026-12-30 07:36:16 | [rightkit-repo-graph-store](https://crates.io/crates/rightkit-repo-graph-store) | 0.1.0 | 0 | Persistence layer of the repository code graph: SQLite store, migrations, delta… |
-| 2026-12-30 07:36:24 | [bhote-host](https://crates.io/crates/bhote-host) | 0.30.0 | 0 | Fail-closed zandbox (>=0.2.0) launcher and PATH-shim wrapper for bhote |
-| 2026-12-30 07:37:50 | [nitori_driver_timer](https://crates.io/crates/nitori_driver_timer) | 0.1.0-alpha.2 | 0 | Schedule component wakeups in a Nitori connection driver |
-| 2026-12-30 07:37:56 | [ccsrv-sessions](https://crates.io/crates/ccsrv-sessions) | 1.1.2 | 0 | Client session management for Code Chi servers |
-| 2026-12-30 07:39:38 | [reforge-aa-file-pass](https://crates.io/crates/reforge-aa-file-pass) | 0.1.0 | 0 | Drive the Debian AppArmor file rule pass with custom converters, preserving ent… |
-| 2026-12-30 07:44:33 | [product-os-pathway](https://crates.io/crates/product-os-pathway) | 0.0.1 | 0 | Asynchronous service and middleware primitives for Product OS |
-| 2026-12-30 07:44:54 | [comfort-protocol](https://crates.io/crates/comfort-protocol) | 1.3.0 | 0 | Versioned transport-independent binary gameplay protocol and transport capabili… |
-| 2026-12-30 07:45:24 | [solis](https://crates.io/crates/solis) | 0.0.1 | 0 | hello world |
-| 2026-12-30 07:45:37 | [bare-lattice](https://crates.io/crates/bare-lattice) | 0.1.0 | 0 | no_std, zero-heap CRDT join cells, 64-byte CAN-FD frame codec and tear-free ato… |
-| 2026-12-30 07:46:20 | [rightkit-repo-graph-analysis](https://crates.io/crates/rightkit-repo-graph-analysis) | 0.1.0 | 0 | Read side of the repository code graph: queries, traversal, ranking, architectu… |
-| 2026-12-30 07:47:08 | [fraktor-config-domain](https://crates.io/crates/fraktor-config-domain) | 0.1.0 | 0 | Pure no_std, zero-allocation value objects and judgments for HOCON configuration |
-| 2026-12-30 07:47:31 | [fraktor-config-port](https://crates.io/crates/fraktor-config-port) | 0.1.0 | 0 | Sans-IO no_std (alloc) port traits for HOCON configuration: includes and enviro… |
-| 2026-12-30 07:47:45 | [egui-skin](https://crates.io/crates/egui-skin) | 0.1.1 | 0 | A pure-Rust design system and UI component library for egui, modeled after QSki… |
-| 2026-12-30 07:47:50 | [nitori_tlv](https://crates.io/crates/nitori_tlv) | 0.1.0-alpha.2 | 0 | Protocol-independent type-length-value envelopes |
-| 2026-12-30 07:47:54 | [ccsrv-lockfile](https://crates.io/crates/ccsrv-lockfile) | 1.1.2 | 0 | Exclusive lock file creation, snapshot and guarded removal of stale locks for C… |
-| 2026-12-30 07:47:54 | [fraktor-config-kernel](https://crates.io/crates/fraktor-config-kernel) | 0.1.0 | 0 | Sans-IO no_std (alloc) HOCON and JSON configuration parser, resolver, and query… |
-| 2026-12-30 07:48:17 | [fraktor-config-adaptor-std](https://crates.io/crates/fraktor-config-adaptor-std) | 0.1.0 | 0 | Standard library file includes and environment variables for HOCON configuration |
-| 2026-12-30 07:48:37 | [openoppai](https://crates.io/crates/openoppai) | 0.1.0 | 0 | Pure-Rust OpenOPPAI 2D dual-dome soft-body physics, hand gesture recognizers, t… |
-| 2026-12-30 07:48:42 | [fraktor-config](https://crates.io/crates/fraktor-config) | 0.1.0 | 0 | Loads HOCON application configuration over registered reference configuration |
-| 2026-12-30 07:50:40 | [reforge-aa-aare](https://crates.io/crates/reforge-aa-aare) | 0.1.0 | 0 | Translate ASCII Debian AppArmor globs and value lists into parser regex bytes w… |
-| 2026-12-30 07:52:35 | [lang-api-agent](https://crates.io/crates/lang-api-agent) | 0.2.0 | 0 | A tool loop with limits for any LLM provider (early release) |
-| 2026-12-30 07:52:37 | [lang-api-gateway](https://crates.io/crates/lang-api-gateway) | 0.2.0 | 0 | HTTP gateway that serves many LLM providers in OpenAI, Anthropic and Gemini for… |
-| 2026-12-30 07:54:06 | [tarpi-tract-wgpu](https://crates.io/crates/tarpi-tract-wgpu) | 0.23.12 | 0 | tarpi's temporary tract-wgpu fork (Vulkan-only wgpu on Android/Termux) |
-| 2026-12-30 07:54:55 | [calamo-macros](https://crates.io/crates/calamo-macros) | 0.0.1 | 0 | The templates! macro of calamo |
-| 2026-12-30 07:55:02 | [calamo](https://crates.io/crates/calamo) | 0.0.1 | 0 | PDF documents from templates and JSON, on any cloud |
-| 2026-12-30 07:55:07 | [calamo-fonts](https://crates.io/crates/calamo-fonts) | 0.0.1 | 0 | Lists fonts for Calamo that are loaded when a document needs them |
-| 2026-12-30 07:57:54 | [ccsrv-parent](https://crates.io/crates/ccsrv-parent) | 1.1.2 | 0 | Parent process monitoring for Code Chi servers |
-| 2026-12-30 08:01:45 | [reforge-aa-symbols](https://crates.io/crates/reforge-aa-symbols) | 0.1.0 | 0 | Track raw Debian AppArmor boolean and set declarations, temporary variables, di… |
-| 2026-12-30 08:04:01 | [xml-sec-xslt](https://crates.io/crates/xml-sec-xslt) | 0.1.1 | 0 | Safe Rust XSLT 1.0 compiler and runtime |
-| 2026-12-30 08:06:31 | [dxlink-rs](https://crates.io/crates/dxlink-rs) | 0.4.0-alpha.1 | 0 | Unofficial Rust client for the dxLink WebSocket protocol: real-time market data… |
-| 2026-12-30 08:07:56 | [ccsrv-http-server](https://crates.io/crates/ccsrv-http-server) | 1.1.2 | 0 | Local HTTP listener that serves MCP requests with host and origin checks for Co… |
-| 2026-12-30 08:09:43 | [kartta-legend](https://crates.io/crates/kartta-legend) | 0.0.0 | 0 | The legend of a kartta code graph: the description of each symbol, and a search… |
-| 2026-12-30 08:10:48 | [cupeler](https://crates.io/crates/cupeler) | 0.1.0 | 0 | Zero-dependency std-only verification library: MIP-0003 bounded Eventually Stab… |
-| 2026-12-30 08:13:25 | [reforge-aa-set-expand](https://crates.io/crates/reforge-aa-set-expand) | 0.1.0 | 0 | Resolve nested Debian AppArmor set variables, inspect ordered expansions and re… |
-| 2026-12-30 08:14:31 | [seiza-science](https://crates.io/crates/seiza-science) | 0.2.0 | 0 | Time-domain astronomy on plate-solved Seiza exposures |
-| 2026-12-30 08:14:48 | [megumi-macros](https://crates.io/crates/megumi-macros) | 0.1.0 | 0 | Command attributes and choice parameter derives for the Megumi WhatsApp bot fra… |
-| 2026-12-30 08:14:51 | [megumi](https://crates.io/crates/megumi) | 0.1.0 | 0 | A prefix command framework for WhatsApp bots using whatsapp-rust |
-| 2026-12-30 08:18:05 | [ccsrv-local](https://crates.io/crates/ccsrv-local) | 1.1.2 | 0 | Local listener and stream types for Code Chi tool servers across Unix sockets a… |
-| 2026-12-30 08:18:58 | [kokoro-tts-rs](https://crates.io/crates/kokoro-tts-rs) | 0.1.0 | 0 | Kokoro text to speech in Rust through ONNX Runtime |
-| 2026-12-30 08:18:59 | [deterministic-transcendental](https://crates.io/crates/deterministic-transcendental) | 0.1.0 | 0 | Interval-bounded, pinned-rounding fixed-point replacements for sin/cos/exp/log/… |
-| 2026-12-30 08:19:06 | [mdx-split-rs](https://crates.io/crates/mdx-split-rs) | 0.1.0 | 0 | Splits a song into vocals and instrumental with MDX-Net, through ONNX Runtime |
-| 2026-12-30 08:19:28 | [dxlink-rs-build](https://crates.io/crates/dxlink-rs-build) | 0.1.0-alpha.1 | 0 | prost-build service generator for typed dxlink-rs protobuf RPC clients |
-| 2026-12-30 08:19:55 | [helium_identifier](https://crates.io/crates/helium_identifier) | 1.0.0 | 0 | helium path format |
+| 2026-12-30 08:27:15 | [rightkit-agent-platform-assurance](https://crates.io/crates/rightkit-agent-platform-assurance) | 0.1.0 | 0 | Agent platform assurance: execution contracts and controls, inventories, host a… |
+| 2026-12-30 08:27:53 | [rightkit-repo-graph-ops](https://crates.io/crates/rightkit-repo-graph-ops) | 0.1.0 | 0 | Operations of the repository code graph: rules, diagnostics delivery, certifica… |
+| 2026-12-30 08:28:00 | [ccsrv-state](https://crates.io/crates/ccsrv-state) | 1.1.2 | 0 | Per-tool runtime state and local endpoint paths for Code Chi servers |
+| 2026-12-30 08:28:38 | [rightkit-tauri-domain-bridges](https://crates.io/crates/rightkit-tauri-domain-bridges) | 0.1.0 | 0 | Optional Tauri commands for one product domain each: Agent Room and vendor CLI… |
+| 2026-12-30 08:29:21 | [rightkit-tauri-updater](https://crates.io/crates/rightkit-tauri-updater) | 0.1.0 | 0 | Background update checks for Tauri apps: native scheduling around tauri-plugin-… |
+| 2026-12-30 08:30:02 | [bhote-observe](https://crates.io/crates/bhote-observe) | 0.1.0 | 0 | Zero-network ownership-aware Linux system observability, process-tree attributi… |
+| 2026-12-30 08:31:42 | [reforge-aa-profile-variables](https://crates.io/crates/reforge-aa-profile-variables) | 0.1.0 | 0 | Replay AppArmor profile variable processing, inspect escaped profile_name bindi… |
+| 2026-12-30 08:35:29 | [bevy_cucumber_protocol](https://crates.io/crates/bevy_cucumber_protocol) | 0.1.0 | 0 | The messages between bevy_cucumber and the game that it tests |
+| 2026-12-30 08:35:30 | [bevy_cucumber](https://crates.io/crates/bevy_cucumber) | 0.1.0 | 0 | Runs Gherkin system tests against real, windowed Bevy games |
+| 2026-12-30 08:35:32 | [bevy_cucumber_plugin](https://crates.io/crates/bevy_cucumber_plugin) | 0.1.0 | 0 | The Bevy plugin that lets bevy_cucumber drive a game frame by frame |
+| 2026-12-30 08:36:26 | [rightkit-agent-coding-orchestrator](https://crates.io/crates/rightkit-agent-coding-orchestrator) | 0.1.0 | 0 | Base layer of coding-agent orchestration: teams, governance, personas, role pac… |
+| 2026-12-30 08:37:52 | [ccsrv-server-lock](https://crates.io/crates/ccsrv-server-lock) | 1.1.2 | 0 | Single-instance locking and stale lock recovery for Code Chi servers |
+| 2026-12-30 08:42:55 | [reforge-aa-policy-abi](https://crates.io/crates/reforge-aa-policy-abi) | 0.1.0 | 0 | Explain AppArmor policy feature ABI selection from recorded declarations, cache… |
+| 2026-12-30 08:44:12 | [open-zebra](https://crates.io/crates/open-zebra) | 2.7.0 | 0 | High-performance pure-Rust construction engineering schedule engine: MS Project… |
+| 2026-12-30 08:45:45 | [meshbudget](https://crates.io/crates/meshbudget) | 0.1.0 | 0 | Zero-dependency offline binary GLB (glTF 2.0) and binary STL header inspector +… |
+| 2026-12-30 08:46:21 | [rightkit-context-store](https://crates.io/crates/rightkit-context-store) | 0.1.0 | 0 | Durable memory store layer of the context runtime: records, admission, recall,… |
+| 2026-12-30 08:46:51 | [hasard-esp32-c3-pac](https://crates.io/crates/hasard-esp32-c3-pac) | 0.1.0 | 0 | Peripheral Access Crate (PAC) for the Espressif ESP32-C3 (RISC-V RV32IMC), part… |
+| 2026-12-30 08:47:48 | [ccsrv-lock](https://crates.io/crates/ccsrv-lock) | 1.1.2 | 0 | Lock facade for Code Chi tools: lock files and, on Windows, owner-only file acc… |
+| 2026-12-30 08:49:09 | [libtorrent-ns-sys-windows-x64-msvc](https://crates.io/crates/libtorrent-ns-sys-windows-x64-msvc) | 2.1.3-ns.3 | 0 | Native libtorrent-ns libraries and headers for x86_64-pc-windows-msvc |
+| 2026-12-30 08:54:02 | [reforge-aa-profile-header](https://crates.io/crates/reforge-aa-profile-header) | 0.1.0 | 0 | Check decoded AppArmor profile and hat headers for namespace overrides, attachm… |
+| 2026-12-30 08:54:33 | [nsh-openoppai](https://crates.io/crates/nsh-openoppai) | 0.1.0 | 0 | Native Shell module and interactive 2D/3D UI components backed by openoppai |
+| 2026-12-30 08:54:50 | [packaging-hygiene-lint](https://crates.io/crates/packaging-hygiene-lint) | 0.1.0 | 0 | Static packaging-hygiene lint for crates.io-bound Rust crates: README freshness… |
+| 2026-12-30 08:56:18 | [rightkit-account-client](https://crates.io/crates/rightkit-account-client) | 0.1.0 | 0 | Client of the Ward account service: the account password verifier, sign-up and… |
+| 2026-12-30 08:56:37 | [maximum](https://crates.io/crates/maximum) | 0.1.4 | 0 | Opt-in deterministic components and views for lupum |
+| 2026-12-30 08:57:22 | [openharmony-ability-plugin-certificate-manager](https://crates.io/crates/openharmony-ability-plugin-certificate-manager) | 1.0.0-beta.12 | 0 | Read-only certificate-manager bridge plugin for openharmony-ability |
+| 2026-12-30 08:58:01 | [ccsrv-hello](https://crates.io/crates/ccsrv-hello) | 1.1.2 | 0 | Client and server hello exchange and release comparison for Code Chi tool serve… |
+| 2026-12-30 09:01:51 | [lyot-windows](https://crates.io/crates/lyot-windows) | 0.1.7 | 0 | The Windows calls Lyot needs that the standard library does not cover. Internal… |
+| 2026-12-30 09:02:22 | [lyot](https://crates.io/crates/lyot) | 0.1.7 | 0 | Shape tool output before it enters model context |
+| 2026-12-30 09:05:14 | [kalamdb-serialization](https://crates.io/crates/kalamdb-serialization) | 0.9.3 | 0 | Central persisted-object codec for KalamDB |
+| 2026-12-30 09:05:16 | [hw-model-host-io](https://crates.io/crates/hw-model-host-io) | 0.1.0 | 0 | Asynchronous service ports and fixed-size frames for model hosts |
+| 2026-12-30 09:05:28 | [hw-model-pipeline-ffi](https://crates.io/crates/hw-model-pipeline-ffi) | 0.1.0 | 0 | C host bindings and serialized calls to hardware models |
+| 2026-12-30 09:06:15 | [reforge-aa-preamble](https://crates.io/crates/reforge-aa-preamble) | 0.1.0 | 0 | Check decoded AppArmor alias and variable declarations in order, preserving dia… |
+| 2026-12-30 09:06:21 | [rightkit-context-ledger](https://crates.io/crates/rightkit-context-ledger) | 0.1.0 | 0 | Ledger layer of the context runtime: document navigation, provenance, authoriza… |
+| 2026-12-30 09:07:22 | [fusion](https://crates.io/crates/fusion) | 0.1.0 | 0 | Bounded simplicial geometry, Whitney cochains, and WGSL volume rendering for st… |
+| 2026-12-30 09:07:56 | [ccsrv-ipc](https://crates.io/crates/ccsrv-ipc) | 1.1.2 | 0 | Inter-process communication facade for Code Chi tools: local streams, pipe name… |
+| 2026-12-30 09:08:34 | [rsnews](https://crates.io/crates/rsnews) | 0.2.0 | 0 | News fetching, extraction, ranking and clustering (pure-Rust dependencies) |
+| 2026-12-30 09:08:48 | [rspack_sort](https://crates.io/crates/rspack_sort) | 0.104.0 | 0 | rspack sort |
+| 2026-12-30 09:09:31 | [hoistpm](https://crates.io/crates/hoistpm) | 0.1.0 | 0 | A fast, npm-compatible package manager for Node.js projects |
+| 2026-12-30 09:11:46 | [lemu-emulator](https://crates.io/crates/lemu-emulator) | 0.2.0 | 0 | A programmable instruction set emulator: run, stop, copy, change and replay who… |
+| 2026-12-30 09:11:48 | [lemu-cli](https://crates.io/crates/lemu-cli) | 0.2.0 | 0 | Run and debug RISC-V programs from the command line, forwards and backwards |
+| 2026-12-30 09:12:24 | [bl-wgpu-layer2d](https://crates.io/crates/bl-wgpu-layer2d) | 0.1.0 | 0 | Layered 2D game map rendering with wgpu |
+| 2026-12-30 09:12:30 | [micosim5186](https://crates.io/crates/micosim5186) | 1.0.0 | 0 | Portable Official MIDAS MDA-8086 & MDA-8051 Microprocessor/Microcontroller Simu… |
+| 2026-12-30 09:13:30 | [lemu-difftest](https://crates.io/crates/lemu-difftest) | 0.2.0 | 0 | A reference that checks a RISC-V design instruction by instruction, also where… |
+| 2026-12-30 09:16:14 | [bl-topdown-entity](https://crates.io/crates/bl-topdown-entity) | 0.1.0 | 0 | Input-driven top-down entity movement and collision, independent of graphics |
+| 2026-12-30 09:16:22 | [rightkit-context-pipeline](https://crates.io/crates/rightkit-context-pipeline) | 0.1.0 | 0 | Pull and reduction layer of the context runtime: federation, selection, compres… |
+| 2026-12-30 09:17:48 | [ccsrv-mcp](https://crates.io/crates/ccsrv-mcp) | 1.1.2 | 0 | MCP server facade for Code Chi tools: HTTP messages, HTTP listener and sessions |
+| 2026-12-30 09:18:44 | [warpin-self-updater](https://crates.io/crates/warpin-self-updater) | 0.1.0 | 0 | macOS-first anti-brick atomic self-updater library and detached warpin-updater… |
+| 2026-12-30 09:18:52 | [reforge-aa-profile-flags](https://crates.io/crates/reforge-aa-profile-flags) | 0.1.0 | 0 | Parse decoded AppArmor profile flags in order, including mode conflicts, path b… |
+| 2026-12-30 09:19:40 | [vincire](https://crates.io/crates/vincire) | 0.0.1 | 0 | Vincire, from the terminal. The first release only shows the way to vincire.ai. |
+| 2026-12-30 09:19:53 | [peerdrop-sendme](https://crates.io/crates/peerdrop-sendme) | 0.1.0 | 0 | Receive from sendme with the destinations of peerdrop |
 
 ## Data source
 

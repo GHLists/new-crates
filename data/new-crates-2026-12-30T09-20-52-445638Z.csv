@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T08:27:15.508397Z,rightkit-agent-platform-assurance,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Agent platform assurance: execution contracts and controls, inventories, host adapters and platform release layers"
+2026-12-30T08:27:53.906508Z,rightkit-repo-graph-ops,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Operations of the repository code graph: rules, diagnostics delivery, certificates, hooks and incremental proof support."
+2026-12-30T08:28:00.912229Z,ccsrv-state,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Per-tool runtime state and local endpoint paths for Code Chi servers
+2026-12-30T08:28:38.175433Z,rightkit-tauri-domain-bridges,0.1.0,0,0,https://github.com/bogusyogi/rightkit,Optional Tauri commands for one product domain each: Agent Room and vendor CLI accounts.
+2026-12-30T08:29:21.946176Z,rightkit-tauri-updater,0.1.0,0,0,https://github.com/bogusyogi/rightkit,Background update checks for Tauri apps: native scheduling around tauri-plugin-updater.
+2026-12-30T08:30:02.542642Z,bhote-observe,0.1.0,0,0,https://github.com/nixpt/bhote,"Zero-network ownership-aware Linux system observability, process-tree attribution, socket-inode correlation, and cross-source verification"
+2026-12-30T08:31:42.413782Z,reforge-aa-profile-variables,0.1.0,0,0,,"Replay AppArmor profile variable processing, inspect escaped profile_name bindings, disconnected paths and cleanup after errors."
+2026-12-30T08:35:29.160321Z,bevy_cucumber_protocol,0.1.0,0,0,https://gitlab.com/cyloncore/bevy_cucumber,The messages between bevy_cucumber and the game that it tests
+2026-12-30T08:35:30.887271Z,bevy_cucumber,0.1.0,0,0,https://gitlab.com/cyloncore/bevy_cucumber,"Runs Gherkin system tests against real, windowed Bevy games"
+2026-12-30T08:35:32.365103Z,bevy_cucumber_plugin,0.1.0,0,0,https://gitlab.com/cyloncore/bevy_cucumber,The Bevy plugin that lets bevy_cucumber drive a game frame by frame
+2026-12-30T08:36:26.684628Z,rightkit-agent-coding-orchestrator,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Base layer of coding-agent orchestration: teams, governance, personas, role packs, repository map, bakeoff and proof harnesses"
+2026-12-30T08:37:52.322557Z,ccsrv-server-lock,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Single-instance locking and stale lock recovery for Code Chi servers
+2026-12-30T08:42:55.474863Z,reforge-aa-policy-abi,0.1.0,0,0,,"Explain AppArmor policy feature ABI selection from recorded declarations, cache hits, conflicts, overrides and load failures."
+2026-12-30T08:44:12.909308Z,open-zebra,2.7.0,0,0,https://github.com/yqy624/open-zebra,"High-performance pure-Rust construction engineering schedule engine: MS Project (.mpp/.xml), Primavera P6 (.xer), Zebra (.gzp) & Excel/BoQ (.xlsx) -> 1:1 WBS Gantt, JGJ/T 121 Dual-Code Network, Peak-…"
+2026-12-30T08:45:45.646389Z,meshbudget,0.1.0,0,0,https://github.com/Threedgpt/meshbudget-rs,Zero-dependency offline binary GLB (glTF 2.0) and binary STL header inspector + WebGL GPU VRAM estimator.
+2026-12-30T08:46:21.513795Z,rightkit-context-store,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Durable memory store layer of the context runtime: records, admission, recall, lifecycle and host paths."
+2026-12-30T08:46:51.621657Z,hasard-esp32-c3-pac,0.1.0,0,0,https://github.com/jorgeandrecastro/Hasard,"Peripheral Access Crate (PAC) for the Espressif ESP32-C3 (RISC-V RV32IMC), part of the Hasard ecosystem"
+2026-12-30T08:47:48.115658Z,ccsrv-lock,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,"Lock facade for Code Chi tools: lock files and, on Windows, owner-only file access"
+2026-12-30T08:49:09.324436Z,libtorrent-ns-sys-windows-x64-msvc,2.1.3-ns.3,0,0,https://github.com/NodeStoneDev/libtorrent-ns,Native libtorrent-ns libraries and headers for x86_64-pc-windows-msvc
+2026-12-30T08:54:02.694607Z,reforge-aa-profile-header,0.1.0,0,0,,"Check decoded AppArmor profile and hat headers for namespace overrides, attachment and xattr errors, and ABI-specific complain mode."
+2026-12-30T08:54:33.944671Z,nsh-openoppai,0.1.0,0,0,https://github.com/honsunrise/openoppai,Native Shell module and interactive 2D/3D UI components backed by openoppai
+2026-12-30T08:54:50.890121Z,packaging-hygiene-lint,0.1.0,0,0,,"Static packaging-hygiene lint for crates.io-bound Rust crates: README freshness, metadata fields, repository ownership, shipped target/, image refs, examples backing, dangling workspace. Zero externa…"
+2026-12-30T08:56:18.827687Z,rightkit-account-client,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Client of the Ward account service: the account password verifier, sign-up and sign-in over a caller-supplied transport, for native and WebAssembly."
+2026-12-30T08:56:37.60694Z,maximum,0.1.4,0,0,https://github.com/LupumLabs/lupum,Opt-in deterministic components and views for lupum
+2026-12-30T08:57:22.506872Z,openharmony-ability-plugin-certificate-manager,1.0.0-beta.12,0,0,https://github.com/harmony-contrib/openharmony-ability,Read-only certificate-manager bridge plugin for openharmony-ability
+2026-12-30T08:58:01.981173Z,ccsrv-hello,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Client and server hello exchange and release comparison for Code Chi tool servers
+2026-12-30T09:01:51.330043Z,lyot-windows,0.1.7,0,0,https://github.com/AgentOSS-org/lyot,The Windows calls Lyot needs that the standard library does not cover. Internal part of Lyot: the API can change in any release.
+2026-12-30T09:02:22.755791Z,lyot,0.1.7,0,0,https://github.com/AgentOSS-org/lyot,Shape tool output before it enters model context
+2026-12-30T09:05:14.821062Z,kalamdb-serialization,0.9.3,0,0,https://github.com/kalamdb/KalamDB,Central persisted-object codec for KalamDB
+2026-12-30T09:05:16.00571Z,hw-model-host-io,0.1.0,0,0,https://github.com/shady831213/hw-model-rs,Asynchronous service ports and fixed-size frames for model hosts
+2026-12-30T09:05:28.950908Z,hw-model-pipeline-ffi,0.1.0,0,0,https://github.com/shady831213/hw-model-rs,C host bindings and serialized calls to hardware models
+2026-12-30T09:06:15.024177Z,reforge-aa-preamble,0.1.0,0,0,,"Check decoded AppArmor alias and variable declarations in order, preserving diagnostics, first fatal statement and partial symbol dump."
+2026-12-30T09:06:21.803267Z,rightkit-context-ledger,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Ledger layer of the context runtime: document navigation, provenance, authorization, catalog and checkpoints."
+2026-12-30T09:07:22.228057Z,fusion,0.1.0,0,0,https://github.com/LupumLabs/marcellus,"Bounded simplicial geometry, Whitney cochains, and WGSL volume rendering for staggered scientific fields"
+2026-12-30T09:07:56.825834Z,ccsrv-ipc,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,"Inter-process communication facade for Code Chi tools: local streams, pipe names and readiness"
+2026-12-30T09:08:34.149786Z,rsnews,0.2.0,0,0,https://github.com/alphap365/rsnews,"News fetching, extraction, ranking and clustering (pure-Rust dependencies)"
+2026-12-30T09:08:48.926908Z,rspack_sort,0.104.0,0,0,https://github.com/web-infra-dev/rspack,rspack sort
+2026-12-30T09:09:31.845807Z,hoistpm,0.1.0,0,0,https://github.com/bhuvaneshwararaja/hoistpm,"A fast, npm-compatible package manager for Node.js projects"
+2026-12-30T09:11:46.432864Z,lemu-emulator,0.2.0,0,0,https://github.com/waterrr1389/lemu,"A programmable instruction set emulator: run, stop, copy, change and replay whole computers as ordinary values"
+2026-12-30T09:11:48.244521Z,lemu-cli,0.2.0,0,0,https://github.com/waterrr1389/lemu,"Run and debug RISC-V programs from the command line, forwards and backwards"
+2026-12-30T09:12:24.933236Z,bl-wgpu-layer2d,0.1.0,0,0,,Layered 2D game map rendering with wgpu
+2026-12-30T09:12:30.109147Z,micosim5186,1.0.0,0,0,https://github.com/CaptAbrar/MicroSIM5186,Portable Official MIDAS MDA-8086 & MDA-8051 Microprocessor/Microcontroller Simulator
+2026-12-30T09:13:30.6408Z,lemu-difftest,0.2.0,0,0,https://github.com/waterrr1389/lemu,"A reference that checks a RISC-V design instruction by instruction, also where it talks to devices"
+2026-12-30T09:16:14.22725Z,bl-topdown-entity,0.1.0,0,0,,"Input-driven top-down entity movement and collision, independent of graphics"
+2026-12-30T09:16:22.167115Z,rightkit-context-pipeline,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Pull and reduction layer of the context runtime: federation, selection, compression, delivery and recovery."
+2026-12-30T09:17:48.556873Z,ccsrv-mcp,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,"MCP server facade for Code Chi tools: HTTP messages, HTTP listener and sessions"
+2026-12-30T09:18:44.886262Z,warpin-self-updater,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"macOS-first anti-brick atomic self-updater library and detached warpin-updater CLI with pre-flight codesign/Mach-O/SHA-256 verification, LastKnownGood backup slot, 20s boot_ack watchdog, and automati…"
+2026-12-30T09:18:52.902913Z,reforge-aa-profile-flags,0.1.0,0,0,,"Parse decoded AppArmor profile flags in order, including mode conflicts, path bits, signal numbers and target errno aliases."
+2026-12-30T09:19:40.160001Z,vincire,0.0.1,0,0,,"Vincire, from the terminal. The first release only shows the way to vincire.ai."
+2026-12-30T09:19:53.377479Z,peerdrop-sendme,0.1.0,0,0,https://github.com/Today20092/peerdrop,Receive from sendme with the destinations of peerdrop
