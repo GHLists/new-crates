@@ -1,0 +1,80 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T02:20:09.278089Z,overtrue-laravel-socialite,0.1.0,0,0,https://github.com/overtrue/laravel-rust-socialite,"Laravel Rust integration for Overtrue Socialite: service provider, config, and registration helpers."
+2026-12-30T02:22:26.2726Z,chainette-server,0.5.0,0,0,https://github.com/CharmingGroot/chainette,HTTP service that applies correlation rules to events and explains the results
+2026-12-30T02:22:46.989712Z,receptacle,0.5.0,0,0,https://github.com/davidlee/receptacle,"A permissive notebook for an agent's mutable entity graph: declare linked JSON entities, read them back as JSON or Markdown."
+2026-12-30T02:23:42.176927Z,foliarch-core,0.4.0,0,0,https://github.com/hakistack/foliarch,"Document models, units, limits and diagnostics shared by the Foliarch crates"
+2026-12-30T02:23:52.276409Z,foliarch-net,0.4.0,0,0,https://github.com/hakistack/foliarch,Runs the neural networks that read text for Foliarch
+2026-12-30T02:23:58.573679Z,foliarch-calc,0.4.0,0,0,https://github.com/hakistack/foliarch,Evaluates formulas and number formats of workbooks for Foliarch
+2026-12-30T02:24:03.299907Z,foliarch-csv,0.4.0,0,0,https://github.com/hakistack/foliarch,Reads tables in text files for Foliarch
+2026-12-30T02:24:07.365047Z,foliarch-embed,0.4.0,0,0,https://github.com/hakistack/foliarch,"Tells for Foliarch what texts are about, as vectors that can be compared"
+2026-12-30T02:24:18.385127Z,foliarch-image,0.4.0,0,0,https://github.com/hakistack/foliarch,"Reads metafiles, BMP and TIFF images for Foliarch"
+2026-12-30T02:27:01.445858Z,cassia-rules-hsts,0.1.0,0,0,https://github.com/phr4nky/cassia,Cassia rules for HTTP Strict Transport Security (RFC 6797)
+2026-12-30T02:27:36.422541Z,id_vmem,0.1.0,0,0,https://github.com/Industrial/id_vmem,"Agent memory recalled on demand: BM25 recall, remember, lint and a prompt hook over a Claude Code memory directory"
+2026-12-30T02:29:06.8973Z,overtrue-versionable,0.1.0,0,0,https://github.com/overtrue/laravel-rust-versionable,"SQLite-backed JSON version history with field-level diffs, snapshots and rollback."
+2026-12-30T02:29:23.470584Z,everygen,0.1.0,0,0,https://github.com/everygenai/everygen,"Official Rust SDK for EveryGen AI (everygen-ai.com) — Automation API v1 request builders, validation, OAuth 2.1 S256 PKCE, and async polling helpers for AI video and image workflows."
+2026-12-30T02:29:35.999481Z,everygen-ai,0.1.0,0,0,https://github.com/everygenai/everygen-ai,"Official EveryGen AI CLI, MCP connector generator, and OAuth 2.1 PKCE toolkit for everygen-ai.com."
+2026-12-30T02:31:09.661171Z,mif-resolve,0.0.1,0,0,https://github.com/modeled-information-format/mif-rs,Resolves the identifiers of the MIF (Modeled Information Format) ecosystem to their records. This first version is empty: use 0.22.0 or later
+2026-12-30T02:32:38.686213Z,review-bingo,0.1.0,0,0,https://github.com/partrita/review-bingo,"Generate a bingo card of cliché code review comments. Nothing is reviewed, nothing is fixed. Satire."
+2026-12-30T02:34:02.566577Z,servo-agent-plugin-search,0.0.1,0,0,https://github.com/brandonburrus/servo,Placeholder for the web search plugin of the Servo agent harness
+2026-12-30T02:34:28.740915Z,foliarch-package,0.4.0,0,0,https://github.com/hakistack/foliarch,Bounded reader of ZIP containers and XML for Foliarch
+2026-12-30T02:35:41.358179Z,reforge-aa-kernel-setup,0.1.0,0,0,,"Replay Debian AppArmor kernel feature setup, legacy matching fallback, cache warnings and compiler controls offline."
+2026-12-30T02:36:49.120287Z,laravel-rust-oauth2-server-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-oauth2-server,"Rust port of league/oauth2-server: framework-free OAuth 2.0 authorization and resource server core. Community package, not affiliated with Laravel."
+2026-12-30T02:36:51.682234Z,laravel-rust-oauth2-server,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-oauth2-server,"Rust port of league/oauth2-server: OAuth 2.0 authorization and resource server for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-30T02:37:30.916956Z,cassia-rules-rfc9110,0.1.0,0,0,https://github.com/phr4nky/cassia,Cassia rules for HTTP semantics (RFC 9110)
+2026-12-30T02:38:19.752391Z,forkline-kafka,1.0.0-rc.3,0,0,https://github.com/xihe92/forkline,"Kafka for Forkline: a consumer source that runs a plan per record, and a producer service kind"
+2026-12-30T02:39:07.835093Z,overtrue-laravel-versionable,0.1.0,0,0,https://github.com/overtrue/laravel-rust-versionable,Model version history and rollback for Laravel Rust.
+2026-12-30T02:40:36.435355Z,mybin,0.1.0,0,0,https://github.com/myyrakle/mysql-binlog-rs,MySQL replication (binlog) client and CDC engine in pure Rust
+2026-12-30T02:40:38.773861Z,simee-hostapp,0.0.1,0,0,https://github.com/auto-mobile-oss/simee,Placeholder: the first working version comes with simee 0.7.1. Part of simee's experimental host_app for iOS.
+2026-12-30T02:42:50.962753Z,rightkit-agent-llm-providers,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Request, response, error and price types of rightkit-llm, plus an opt-in OpenAI-compatible provider protocol for agent hosts."
+2026-12-30T02:44:10.830494Z,rightkit-automation-core,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"OS backends and shared types of rightkit-automation: macOS AX and Windows UIA primitives, safety policy, capture and redaction."
+2026-12-30T02:44:37.839346Z,foliarch-search,0.4.0,0,0,https://github.com/hakistack/foliarch,"Finds words in documents and scanned pages for Foliarch, in spite of typing and reading errors"
+2026-12-30T02:46:15.877179Z,rightkit-mcp-core,0.12.0,0,0,https://github.com/bogusyogi/rightkit,"MCP client (stdio and streamable HTTP, trust gate, pool, OAuth hook) and server host (stdio and loopback HTTP, per-tool admission). Apps use it through rightkit-mcp."
+2026-12-30T02:46:35.15227Z,open-ax8860-client,0.4.0,0,0,https://github.com/kindlingai/open-ax8860,"The C functions of the AX8860P vendor runtime, for kernels that run in an ax-sim server"
+2026-12-30T02:47:39.785087Z,rightkit-kws,0.1.0,0,0,https://github.com/bogusyogi/rightkit,Streaming keyword spotting (Zipformer2 transducer on ONNX Runtime) for Right Suite applications
+2026-12-30T02:47:47.057327Z,reforge-aa-binary-action,0.1.0,0,0,,"Replay Debian AppArmor binary profile requests and diagnostics for cached files or stdin, including skipped kernel loads."
+2026-12-30T02:48:11.369506Z,cassia-rules-openapi,0.1.0,0,0,https://github.com/phr4nky/cassia,Cassia rules that compare traffic with its OpenAPI description
+2026-12-30T02:49:03.545069Z,rightkit-daemon-lan,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"The host layer of rightkit-daemon: loopback HTTP host, LAN discovery, and the current-user-only local host, transport and peer checks."
+2026-12-30T02:49:07.521156Z,overtrue-chinese-calendar,0.1.0,0,0,https://github.com/overtrue/laravel-rust-chinese-calendar,"Chinese lunar and Gregorian calendar conversion, solar terms, zodiac and sexagenary cycles for 1900-2100."
+2026-12-30T02:50:09.213581Z,pdep,1.0.0,0,0,https://github.com/RReverser/pdep-rs,"Parallel bit deposit and extract (PDEP/PEXT, bit expand/compress) for every target: the CPU's instructions where they are fast, software elsewhere"
+2026-12-30T02:50:27.517354Z,rightkit-automation-desktop,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Dictation-grade desktop context for rightkit-automation: focus continuity, clipboard staging, window text and native writes on macOS and Windows."
+2026-12-30T02:50:31.521273Z,braggfit-io,0.1.0,0,0,https://github.com/physwkim/braggfit,"Reads powder diffraction patterns, instrument resolution files and CIF text for BraggFit"
+2026-12-30T02:50:35.907662Z,braggfit-magnetic,0.1.0,0,0,https://github.com/physwkim/braggfit,"Magnetic neutron diffraction: symmetry, representations and intensities of magnetic structures"
+2026-12-30T02:50:38.307347Z,braggfit-threads,0.1.0,0,0,https://github.com/physwkim/braggfit,"Worker threads of BraggFit: a number asked for becomes threads, never more than processors"
+2026-12-30T02:50:59.209856Z,braggfit-engine,0.1.0,0,0,https://github.com/physwkim/braggfit,Rietveld and Le Bail refinement of X-ray and neutron powder patterns: the calculation behind BraggFit
+2026-12-30T02:51:05.910371Z,braggfit-index,0.1.0,0,0,https://github.com/physwkim/braggfit,Peak search and indexing of powder diffraction patterns
+2026-12-30T02:52:01.396728Z,phantom-3d-render,0.1.0,0,0,https://github.com/axsaucedo/phantom-3d-render,"A renderer for glTF scenes that shows them in a terminal pane, and writes pictures, films and numbers"
+2026-12-30T02:53:39.956355Z,cassia-engine,0.1.0,0,0,https://github.com/phr4nky/cassia,"Runs Cassia rules on descriptions, live servers and recordings"
+2026-12-30T02:53:53.245994Z,mcp-budget,0.1.2,0,0,https://github.com/Lychan23/mcp-budget,Measure the context-window token cost of your MCP servers and fail CI on schema bloat.
+2026-12-30T02:54:47.494941Z,foliarch-art,0.4.0,0,0,https://github.com/hakistack/foliarch,Reads what the binary documents of Microsoft Office have in common for Foliarch
+2026-12-30T02:54:54.593695Z,opcon-runtime,0.6.0,0,0,https://github.com/reyamira/opcon,"Shared contract runtime for OpCon, including static-only targets"
+2026-12-30T02:56:20.259473Z,rightkit-agent-llm-router,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Agent-host LLM adapters: Anthropic client, subscription sign-in, credential broker, model registry and route selection."
+2026-12-30T02:56:54.52835Z,braggfit-pcr,0.1.0,0,0,https://github.com/physwkim/braggfit,Reads and writes FullProf control files (PCR) and converts them for BraggFit
+2026-12-30T02:58:33.790502Z,reforge-aa-profile-flow,0.1.0,0,0,,"Replay Debian AppArmor source profile processing, disable markers, cache hits, rebuilds, dump modes and cleanup offline."
+2026-12-30T02:58:52.021928Z,claim-surface,0.1.0,0,0,,"Zero-dependency extractor for a Lean challenge file's claim surface: theorems, clauses, Prop-valued declarations, collisions, closure, digests, diff, JSONL. Evidence + review units, never a fidelity…"
+2026-12-30T02:58:56.082487Z,lean-trust-scan,0.1.1,0,0,,Lean-aware lexer-level static scanner for trust and build hazards in Lean source (heuristic triage; not a trust proof).
+2026-12-30T02:59:00.721663Z,verdict-log,0.1.0,0,0,,"Tool-neutral verification-run record schema (verdict-log/run/v1), aggregation, coverage accounting and adapters"
+2026-12-30T02:59:04.6744Z,lean-export-index,0.1.1,0,0,,"Constant-memory on-disk index, positional stats and checker-capacity model for lean4export NDJSON streams"
+2026-12-30T02:59:08.743998Z,overtrue-laravel-chinese-calendar,0.1.0,0,0,https://github.com/overtrue/laravel-rust-chinese-calendar,Chinese lunar calendar service provider for Laravel Rust.
+2026-12-30T03:01:12.343356Z,vidloom,0.4.0,0,0,https://github.com/zok213/vidloom,"Browser-free multi-threaded Rust video editing & localization engine unifying auto-clipping, script-to-reel storyboarding, karaoke subtitle pacing, motion inpaint routing, EBU R128 ducking, and CapCu…"
+2026-12-30T03:01:56.117346Z,cargo-ai-clean,0.1.0,0,0,https://github.com/n2ns/cargo-ai-clean,"Keeps the debug build cache in Cargo's target directory under a size limit, with notes that AI coding agents act on"
+2026-12-30T03:02:21.624964Z,edge-sahi-rs,0.1.0,0,0,https://github.com/zok213/edge-sahi-rs,"Zero-dependency Rust Slicing-Aided Hyper Inference (SAHI), altitude-adaptive tiling, YOLO26/YOLOv8 decoders, and Weighted Boxes Fusion for fixed-tensor Edge NPUs (Hailo, Qualcomm QNN, Rockchip RKNN,…"
+2026-12-30T03:02:49.266979Z,warpin-sandbox-sdk,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,Ultra-thin Rust silent-install and loopback HTTP/SSE communication SDK for the standalone Warpin Sandbox runtime
+2026-12-30T03:04:10.66102Z,cassia-capture,0.1.0,0,0,https://github.com/phr4nky/cassia,Local reverse proxy that records HTTP traffic for Cassia
+2026-12-30T03:04:19.75871Z,pactum-axum,0.8.0,0,0,https://github.com/kevinrodriguez-io/pactum,"Opt-in Axum 0.8 host adapter for pactum contracts: compile-time typed routes, JSON/MessagePack negotiation, and validated extractors"
+2026-12-30T03:05:42.894538Z,foliarch-layout,0.4.0,0,0,https://github.com/hakistack/foliarch,"Fonts, text shaping, pagination and page display lists for Foliarch"
+2026-12-30T03:06:18.802388Z,rightkit-job-supervisor,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Engine supervisor, client and stdio/CLI dispatcher of rightkit-job-queue, without a database."
+2026-12-30T03:06:50.376094Z,braggfit-search,0.1.0,0,0,https://github.com/physwkim/braggfit,Structure solution from diffraction intensities by simulated annealing
+2026-12-30T03:09:06.623041Z,overtrue-like,0.1.0,0,0,https://github.com/overtrue/laravel-rust-like,"Persistent polymorphic likes, counts and batch status queries for Rust and SQLite."
+2026-12-30T03:10:05.414708Z,nomosica,0.1.0,0,0,https://github.com/Sublica/Nomosica,"Adaptive trajectory-corridor, dual-mode rule and evolvable probe governor above Acativa and Agent-Hook-Engine"
+2026-12-30T03:10:22.778652Z,aor-defense-core,0.1.0,0,0,https://github.com/Sublica/AgentOps-Runtime,"Command risk analysis, protected path checks and hook verdicts for agent hosts."
+2026-12-30T03:10:29.655367Z,nl-netfilter,0.1.0,0,0,https://github.com/rust-netlink/nl-netfilter,Linux netlink library for nftables management
+2026-12-30T03:10:40.527586Z,aor-defense,0.4.0,0,0,https://github.com/Sublica/AgentOps-Runtime,AgentOps-Runtime gate for command risk and upstream defense verdicts.
+2026-12-30T03:12:04.869301Z,reforge-aa-parallel-tuning,0.1.0,0,0,,"Predict Debian AppArmor parser worker counts, CPU scaling and caps from saved meminfo and CPU readings offline."
+2026-12-30T03:13:47.786293Z,orditela-core,0.1.0,0,0,https://github.com/Sublica/Orditela,"Zero-dependency effect kernel, authority receipts, and recovery invariants for Orditela."
+2026-12-30T03:13:53.02311Z,orditela-sandbox,0.1.0,0,0,https://github.com/Sublica/Orditela,"Cross-platform OS sandbox adapters (Seatbelt, Landlock/bubblewrap, Windows Job Objects) for Orditela."
+2026-12-30T03:14:26.053793Z,orditela-policy-ir,0.1.0,0,0,https://github.com/Sublica/Orditela,Canonical deterministic policy graph intermediate representation for Orditela.
+2026-12-30T03:14:48.351627Z,cassia-test,0.1.0,0,0,https://github.com/phr4nky/cassia,"HTTP conformance tests for axum, tower and Phurax applications, inside cargo test"
+2026-12-30T03:15:50.681174Z,foliarch-ocr,0.4.0,0,0,https://github.com/hakistack/foliarch,Reads text in pictures for Foliarch
+2026-12-30T03:16:22.509098Z,rightkit-agent-mcp,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Agent-side MCP client layer: configured servers, shared transports, OAuth sign-in, trust gate and server mode. Apps use it through rightkit-mcp with feature agent_mcp."
+2026-12-30T03:16:52.543655Z,braggfit-crystal,0.1.0,0,0,https://github.com/physwkim/braggfit,"Crystal symmetry, CIF and single-crystal calculations of BraggFit"
+2026-12-30T03:18:25.043453Z,lean-export-shard,0.1.0,0,0,,"Dependency-closed, capacity-bounded shard planning, writing and validation for lean4export NDJSON streams (prefix mechanics)"
