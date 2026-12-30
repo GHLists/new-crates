@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T01:24:06.125593Z,id_vcheck,0.1.0,0,0,https://github.com/Industrial/id_vcheck,"Diagnostics after each edit, without a language server"
+2026-12-30T01:24:12.508164Z,openai-compatible-rs,0.1.0,0,0,https://github.com/fredericois/openai-compatible-rs,"A blocking client for OpenAI-compatible model APIs: streaming chat completions with tool calling, model detection, and token usage"
+2026-12-30T01:24:50.342436Z,id_vtest,0.1.0,0,0,https://github.com/Industrial/id_vtest,"Run the tests a change reaches: select, run and mutate only what the diff touches"
+2026-12-30T01:25:17.396855Z,id_vvcs,0.1.0,0,0,https://github.com/Industrial/id_vvcs,"Version control for many agents sharing one checkout: path-exact commits, an operation log with undo, worktrees"
+2026-12-30T01:25:27.804314Z,id_vledger,0.1.0,0,0,https://github.com/Industrial/id_vledger,"Token and time accounting for agent tool calls, from Claude Code transcripts"
+2026-12-30T01:25:39.098062Z,id_vdap,0.1.0,0,0,https://github.com/Industrial/id_vdap,"A debugger for agents: DAP sessions (lldb-dap, voltaic dap) driven over MCP"
+2026-12-30T01:27:31.857042Z,storestring,0.1.0,0,0,https://github.com/jzombie/StoreString,"Cross-language, sandbox-safe Smalltalk-80 #storeString and chunk fileout parser/serializer (zero dependencies)."
+2026-12-30T01:30:57.049881Z,cortexkit-mail-source,0.1.0,0,0,https://github.com/cortexkit/commons,Fail-closed matching for individual messages and assigned mail addresses.
+2026-12-30T01:32:53.818162Z,rumble-core,1.0.0-rc.5,0,0,https://github.com/m1212e/rumble,The engine behind rumble-graphql and the rumble TypeScript package. Use rumble-graphql instead
+2026-12-30T01:32:54.322826Z,rumble-derive,1.0.0-rc.5,0,0,https://github.com/m1212e/rumble,Derive macros for rumble's typed custom fields
+2026-12-30T01:32:55.744535Z,rumble-graphql,1.0.0-rc.5,0,0,https://github.com/m1212e/rumble,"GraphQL API with row and column level abilities, generated from your Toasty models"
+2026-12-30T01:34:31.172297Z,ledgeline-reporter-core,0.5.1,0,0,https://github.com/zmre/ledgeline,"Ledgeline Reporter core: report files, the ledgeline-report block grammar, the hledger allowlist, the SVG renderer, template blocks and snapshots."
+2026-12-30T01:34:33.920306Z,ledgeline-apple-email-import,0.5.1,0,0,https://github.com/zmre/ledgeline,"Turns Apple's ""Your receipt from Apple."" emails (from IMAP, .eml files or an mbox) into a CSV with one row per line item, for hledger CSV rules and a clearing account."
+2026-12-30T01:34:34.691266Z,ledgeline-assistant,0.5.1,0,0,https://github.com/zmre/ledgeline,"The assistant shared by Ledgeline's apps: model providers, the agent loop, tools over hledger books, proposals and the /api/ai routes."
+2026-12-30T01:34:36.950101Z,ledgeline-sync,0.5.1,0,0,https://github.com/zmre/ledgeline,"Ledgeline's bank sync and imports engine (SimpleFIN, the keychain, the sync runner) and ledgeline-fetcher, which fetches records from REST APIs into a CSV for hledger rules files. A library and a CLI."
+2026-12-30T01:34:42.342308Z,ledgeline-reporter,0.5.1,0,0,https://github.com/zmre/ledgeline,"Ledgeline Reporter: reports and trackers over hledger journals: the desktop app, its local server and the CLI."
+2026-12-30T01:37:39.07238Z,id_vedit,0.1.0,0,0,https://github.com/Industrial/id_vedit,"Hash-anchored reads and edits for agents, as an MCP server and a CLI: every edit is checked against the file as it is now"
+2026-12-30T01:38:29.126576Z,mskr,0.0.0,0,0,https://github.com/kryptic-sh/mskr,Pure-Rust constrained decoding and grammar-guided token masking for LLMs
+2026-12-30T01:39:42.201574Z,overtrue-easy-sms,0.1.0,0,0,https://github.com/overtrue/laravel-rust-easy-sms,Async SMS delivery with configurable gateways and failover for Rust.
+2026-12-30T01:39:44.015988Z,tinypg,0.0.0,0,0,,Reserved.
+2026-12-30T01:39:45.193074Z,overtrue-laravel-easy-sms,0.1.0,0,0,https://github.com/overtrue/laravel-rust-easy-sms,EasySms service provider and notification channel for Laravel Rust.
+2026-12-30T01:40:39.221768Z,p2p-tunnel-core,0.1.0,0,0,https://github.com/xiaomizh0u/p2p-tunnel-core,NAT traversal and UDP hole-punching engine with multi-socket UDP transport and QUIC/KCP tunnels over punched paths.
+2026-12-30T01:44:06.97233Z,fred-harness-tui,0.1.0,0,0,,A terminal LLM harness with LuaJIT tools
+2026-12-30T01:44:31.34607Z,overtrue-wechat,0.1.0,0,0,https://github.com/overtrue/laravel-rust-wechat,Async WeChat Official Account and Mini Program clients with per-account access token caching.
+2026-12-30T01:44:34.656619Z,overtrue-laravel-wechat,0.1.0,0,0,https://github.com/overtrue/laravel-rust-wechat,WeChat Official Account and Mini Program service provider for Laravel Rust.
+2026-12-30T01:44:43.26771Z,overtrue-follow,0.1.0,0,0,https://github.com/overtrue/laravel-rust-follow,"Persistent polymorphic follows, mutual relationships and approval requests for Rust and SQLite."
+2026-12-30T01:46:32.070866Z,oregano,0.0.1,0,0,https://github.com/ymvk/oregano,"Phase heterozygous variants from RNA molecules, DNA reads, a reference panel, or any mix of them"
+2026-12-30T01:47:58.230262Z,helixtex,0.1.0,0,0,https://github.com/wang-q/helixtex,A standalone parser for a mathematical subset of TeX
+2026-12-30T01:49:04.035546Z,overtrue-laravel-follow,0.1.0,0,0,https://github.com/overtrue/laravel-rust-follow,Laravel for Rust service provider for SQLite-backed follows and approval requests.
+2026-12-30T01:50:47.525713Z,id_vscript,0.1.0,0,0,https://github.com/Industrial/id_vscript,"Code mode for agents: run one short Voltaic script over vctx, vrun, git and gh, and return only its result"
+2026-12-30T01:51:45.510693Z,flightaway,0.1.1,0,0,https://github.com/ltoddy/rust-projects,初始化 Rust 和 Python 项目并检查环境依赖
+2026-12-30T01:57:30.130832Z,smallcheck,1.0.0,0,0,https://github.com/fernandodilland/smallcheck,"Tests a property with every case within the limits you set, in parallel, and never passes if any was left out"
+2026-12-30T01:57:35.488439Z,panicsafe,1.0.0,0,0,https://github.com/fernandodilland/panicsafe,"Tests that a container with unsafe code survives a panic in each call to Clone, Drop, Ord or a closure"
+2026-12-30T01:57:43.443431Z,eseries,1.0.0,0,0,https://github.com/fernandodilland/eseries,"The standard values of resistors and capacitors: the nearest one, the best pair and the best voltage divider"
+2026-12-30T01:58:26.610175Z,jnjr,0.0.0,0,0,https://github.com/kryptic-sh/jnjr,"Pure-Rust, fuel-bounded, Python-semantics Jinja2 engine for LLM chat templates"
+2026-12-30T01:59:03.801358Z,overtrue-socialite,0.1.0,0,0,https://github.com/overtrue/laravel-rust-socialite,Framework-agnostic OAuth helpers and user mapping for Overtrue Socialite drivers.
+2026-12-30T02:02:18.724065Z,id_vweb,0.1.0,0,0,https://github.com/Industrial/id_vweb,"Web search and fetch for agents: SearXNG results and readable, redacted Markdown pages, over MCP"
+2026-12-30T02:03:18.580068Z,oxpage-font,0.1.0,0,0,https://github.com/oxpage/oxpage,"Pure-Rust OpenType/TrueType font discovery, metric-compatible fallback, and ODTTF loader for oxpage"
+2026-12-30T02:03:19.034301Z,oxpage-model,0.1.0,0,0,https://github.com/oxpage/oxpage,"Shared geometry, color, ScenePage/LayoutPage IR, and security limits for oxpage"
+2026-12-30T02:03:20.38197Z,oxpage-chart,0.1.0,0,0,https://github.com/oxpage/oxpage,Shared OOXML DrawingML chart (c:chartSpace) vector layout engine for oxpage
+2026-12-30T02:03:20.678911Z,oxpage-docx,0.1.0,0,0,https://github.com/oxpage/oxpage,Pure-Rust OOXML WordprocessingML (.docx) parser and VML/DrawingML extractor for oxpage
+2026-12-30T02:03:20.998174Z,oxpage-drawing,0.1.0,0,0,https://github.com/oxpage/oxpage,"DrawingML bounding boxes, rotation transforms, and tight polygon text-wrapping for oxpage"
+2026-12-30T02:04:18.095225Z,spaced,1.0.0,0,0,https://github.com/fernandodilland/spaced,"Shuffles without two equal neighbors, and every valid order is equally likely"
+2026-12-30T02:04:58.902893Z,rb-detection,0.1.0,0,0,https://github.com/danifunker/rusty-backup,"Identify what is on a disk image: its partition table, volumes, logical volumes and the filesystem in each"
+2026-12-30T02:06:47.270731Z,shuhi,0.1.0,0,0,https://github.com/NavistAu/shuhi,"Safe secret injection, trust-gated config evaluation, and leak auditing for commands and agents"
+2026-12-30T02:08:13.394963Z,ifc-units,0.1.0,0,0,https://github.com/openbimrs/ifc,"What one unit of an IFC file means in SI: SI, conversion-based and derived units, resolved exactly or refused."
+2026-12-30T02:09:05.444822Z,overtrue-socialite-wechat,0.1.0,0,0,https://github.com/overtrue/laravel-rust-socialite,Experimental WeChat driver for Laravel Rust. Live token exchange requires framework support.
+2026-12-30T02:14:10.311995Z,shinqlx_plugin_api,0.10.0,0,0,https://github.com/mgaertne/shinqlx,"The API for plugins of shinqlx that are written in Rust, and a host to test them without a server"
+2026-12-30T02:14:57.045707Z,id_vdocs,0.1.0,0,0,https://github.com/Industrial/id_vdocs,"Offline docs for exactly the versions in Cargo.lock, for agents: search and item over the local crate sources"
+2026-12-30T02:16:19.195295Z,cassia-core,0.1.0,0,0,https://github.com/phr4nky/cassia,"Core of the Cassia HTTP conformance framework: exchanges, rules, runner, reports"
+2026-12-30T02:16:22.960895Z,cassia-har,0.1.0,0,0,https://github.com/phr4nky/cassia,Streaming HAR reader and writer for Cassia
+2026-12-30T02:16:28.075635Z,cassia-openapi,0.1.0,0,0,https://github.com/phr4nky/cassia,OpenAPI 3 loader for Cassia
+2026-12-30T02:16:32.487698Z,cassia-plugin,0.1.0,0,0,https://github.com/phr4nky/cassia,"Kit for Cassia rules in native libraries, and the sandboxed host that runs them"
+2026-12-30T02:16:35.484225Z,cassia-rules-cookies,0.1.0,0,0,https://github.com/phr4nky/cassia,Cassia rules for cookies (RFC 6265bis)
