@@ -1,0 +1,99 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T03:18:53.037901Z,jian-host-ohos,0.5.0,0,0,https://github.com/zseven-w/jian,"Native HarmonyOS PC host for Jian UI, NativeDrawing and OHNativeWindow"
+2026-12-30T03:19:03.256735Z,useverdict-macros,0.1.0-alpha.0,0,0,https://github.com/useverdict/verdict-rs,Derive macros for Verdict identities and query rows
+2026-12-30T03:19:04.720419Z,useverdict,0.1.0-alpha.0,0,0,https://github.com/useverdict/verdict-rs,Logic-to-SQL compiler and embedded authorization client for Verdict
+2026-12-30T03:19:06.423911Z,useverdict-build,0.1.0-alpha.0,0,0,https://github.com/useverdict/verdict-rs,Build-time Rust and PostgreSQL generation for Verdict
+2026-12-30T03:19:07.586198Z,overtrue-laravel-like,0.1.0,0,0,https://github.com/overtrue/laravel-rust-like,Laravel for Rust service provider for SQLite-backed likes and batch status queries.
+2026-12-30T03:19:14.693673Z,s2-node,0.6.4,0,0,https://github.com/sylin-org/s2,"Single-binary Semantic Substrate CLI, Web Console, and MCP server for inspecting and operating Windows, Linux, and FreeBSD hosts."
+2026-12-30T03:21:06.325165Z,ketum-core,0.1.0,0,0,https://github.com/fcakyon/ketum,"Pure Rust PII redaction rules, Unicode normalization, chunking, and typed placeholder pipeline"
+2026-12-30T03:21:24.196673Z,ketum-ort,0.1.0,0,0,https://github.com/fcakyon/ketum,Native ONNX Runtime GLiNER2 backend for ketum
+2026-12-30T03:21:36.205403Z,ketum-server,0.1.0,0,0,https://github.com/fcakyon/ketum,HTTP v3 PII redaction sidecar compatible with Alim's /health and /redact contract
+2026-12-30T03:22:23.005178Z,typelith,0.0.0,0,0,,Typelith: a compiler from strict TypeScript to native code. Placeholder until the first release.
+2026-12-30T03:22:24.571726Z,lapisui,0.0.0,0,0,,"Lapis UI: a native UI framework for TypeScript, part of Typelith. Placeholder until the first release."
+2026-12-30T03:23:00.942891Z,reforge-aa-parser-dispatch,0.1.0,0,0,,"Replay Debian AppArmor parser startup, cache fallback, directory callbacks and source or binary batch dispatch offline."
+2026-12-30T03:23:48.061895Z,tantu-model,0.1.0,0,0,https://github.com/shorterloop/tantu-core,"Property graph types, evidence and validity intervals for Tantu"
+2026-12-30T03:24:07.518813Z,tantu-storage,0.1.0,0,0,https://github.com/shorterloop/tantu-core,Local revision storage and transactions for Tantu graphs
+2026-12-30T03:24:14.820999Z,tantu-query,0.1.0,0,0,https://github.com/shorterloop/tantu-core,Directed property graph traversal over Tantu snapshots
+2026-12-30T03:24:20.844352Z,tantu-versioning,0.1.0,0,0,https://github.com/shorterloop/tantu-core,"Three-way merges, conflicts and reverts for Tantu graphs"
+2026-12-30T03:24:27.316434Z,tantu,0.1.0,0,0,https://github.com/shorterloop/tantu-core,"Embedded, versioned property graphs for Rust"
+2026-12-30T03:24:46.114592Z,nsh-llm-common,0.1.0,0,0,https://github.com/honsunrise/nsh-llm,"Shared contracts, execution provider resolution, offline validation, capability probing, and error types for nsh-llm"
+2026-12-30T03:24:47.735443Z,nsh-onnx,0.1.0,0,0,https://github.com/honsunrise/nsh-llm,Offline ONNX Runtime session and local text embedding pipeline for nsh-llm
+2026-12-30T03:24:48.06894Z,nsh-whisper,0.1.0,0,0,https://github.com/honsunrise/nsh-llm,Offline speech transcription via whisper-rs and pure-Rust audio decoding/resampling for nsh-llm
+2026-12-30T03:24:48.693012Z,nsh-llm,0.1.0,0,0,https://github.com/honsunrise/nsh-llm,"Offline, privacy-preserving on-device AI inference (ONNX Runtime, local embeddings, and Whisper) for Rust and Native Shell"
+2026-12-30T03:25:29.85103Z,cassia-cli,0.1.0,0,0,https://github.com/phr4nky/cassia,Checks HTTP APIs against the HTTP RFCs and their OpenAPI description
+2026-12-30T03:25:39.84729Z,orditela-defense,0.1.0,0,0,https://github.com/Sublica/Orditela,"Host-side binary-immutable defense bridge, hook CLI, and protected 0555 PATH shim executor built on aor-defense-core."
+2026-12-30T03:26:17.656603Z,foliarch-odf,0.4.0,0,0,https://github.com/hakistack/foliarch,Reads OpenDocument files for Foliarch
+2026-12-30T03:26:18.202573Z,rightkit-pdf-core,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"The platform-neutral half of rightkit-pdf: object model, inspect, fonts, compose, staged save, merge, organize, forms and optimize on lopdf"
+2026-12-30T03:26:55.846214Z,braggfit-project,0.1.0,0,0,https://github.com/physwkim/braggfit,"Projects of BraggFit: the state of a refinement, its commands and its history"
+2026-12-30T03:27:05.038699Z,oxpage-math,0.1.2,0,0,https://github.com/oxpage/oxpage,OOXML Office Math (OMML) parser and mathematical typesetting engine for oxpage
+2026-12-30T03:27:05.444263Z,oxpage-render,0.1.2,0,0,https://github.com/oxpage/oxpage,"Unified SVG, tiny-skia PNG, pure-Rust vector PDF 1.7, Gaussian effects, and EMF/WMF renderer for oxpage"
+2026-12-30T03:27:05.9367Z,oxpage-shaping,0.1.2,0,0,https://github.com/oxpage/oxpage,"OpenType text shaping (rustybuzz), BiDi, East Asian vertical metrics, and CJK auto-spacing for oxpage"
+2026-12-30T03:27:07.174323Z,oxpage-layout,0.1.2,0,0,https://github.com/oxpage/oxpage,"UAX #14 + CJK kinsoku line breaking, justification, and inline/floating layout for oxpage"
+2026-12-30T03:27:07.780818Z,oxpage-pptx,0.1.2,0,0,https://github.com/oxpage/oxpage,"Pure-Rust OOXML PresentationML (.pptx) parser, 187 preset shapes, and slide compiler for oxpage"
+2026-12-30T03:27:35.030886Z,vzalloc-core,0.1.0,0,0,https://github.com/SadisticNight/vzalloc,"Formally verified (Verus + Z3) no_std, forbid(unsafe_code) core math and state machines for vzalloc"
+2026-12-30T03:27:40.558987Z,vzalloc-sys,0.1.0,0,0,https://github.com/SadisticNight/vzalloc,Minimal OS virtual memory syscall frontier (VirtualAlloc/mmap/madvise/NUMA/THP) for vzalloc
+2026-12-30T03:27:46.384549Z,vzalloc,0.1.0,0,0,https://github.com/SadisticNight/vzalloc,"High-performance pure-Rust memory allocator inspired by mimalloc (v3.7.3), formally verified with Verus + Z3 and audited with Miri"
+2026-12-30T03:28:19.760588Z,qq-ai,0.1.0,0,0,https://github.com/Kamil-Suhak/qq,"fast, minimal & terminal-native llm harness"
+2026-12-30T03:29:07.270727Z,overtrue-filesystem-qiniu,0.1.0,0,0,https://github.com/overtrue/laravel-rust-filesystem-qiniu,Async Qiniu Kodo storage with S3-compatible file operations and native Qiniu upload and download signatures.
+2026-12-30T03:32:44.09701Z,laravel-rust-pki-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-pki,"Rust port of spomky-labs/pki-framework: framework-free ASN.1 DER, PEM, X.509 certificates, CSRs, attribute certificates, and path validation. Community package, not affiliated with Laravel."
+2026-12-30T03:32:45.808245Z,laravel-rust-pki,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-pki,"Rust port of spomky-labs/pki-framework: ASN.1 DER, PEM, X.509 certificates, CSRs, attribute certificates, and certification-path validation. Community package, not affiliated with Laravel."
+2026-12-30T03:34:21.650995Z,lazyid,3.0.0,0,0,https://github.com/niefdev/lazyid,Minimal 16-character URL-safe unique ID generator based on a millisecond timestamp and cryptographically secure random bits.
+2026-12-30T03:34:50.155085Z,reforge-aa-worker-replay,0.1.0,0,0,,"Replay Debian AppArmor worker limits, queue waits, abort handling and job diagnostics offline from recorded process outcomes."
+2026-12-30T03:36:18.650131Z,rightkit-chat-bridge-core,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"The lower half of rightkit-chat-bridge: brand, envelopes, the chat store, links, receipts, the roster and native delivery into a chat. Apps depend on rightkit-chat-bridge."
+2026-12-30T03:36:27.318508Z,orditela-policy-eval,0.1.0,0,0,https://github.com/Sublica/Orditela,Deterministic bounded evaluator for admitted Orditela policy graphs.
+2026-12-30T03:36:27.894504Z,foliarch-doc,0.4.0,0,0,https://github.com/hakistack/foliarch,Reads the binary documents of Word 97 to 2003 for Foliarch
+2026-12-30T03:36:58.922331Z,braggfit-mcp,0.1.0,0,0,https://github.com/physwkim/braggfit,MCP server that lets an AI client work in a BraggFit refinement
+2026-12-30T03:37:56.095819Z,kira-reference,0.1.0,0,0,https://github.com/ARyaskov/kira-reference,Immutable genomic reference and annotation queries
+2026-12-30T03:39:10.321205Z,overtrue-laravel-filesystem-qiniu,0.1.0,0,0,https://github.com/overtrue/laravel-rust-filesystem-qiniu,Qiniu Kodo storage disk and service provider for Laravel Rust.
+2026-12-30T03:41:49.148016Z,cygnus-chain,0.1.0,0,0,https://github.com/vonmusl/cygnus,"The maker of cygnus's chains: Ed25519 key pairs, COSE links and revocation lists, each checked by cygnus-core before it is given"
+2026-12-30T03:41:52.983116Z,dateinfer,1.0.0,0,0,https://github.com/fernandodilland/dateinfer,"Finds the format of a column of dates from all its values, and says when there is more than one"
+2026-12-30T03:41:58.263674Z,neff,1.0.0,0,0,https://github.com/fernandodilland/neff,"How many independent samples a sequence of measurements is worth, and the limits of its percentiles and mean"
+2026-12-30T03:44:28.468594Z,foliarch-pdf,0.4.0,0,0,https://github.com/hakistack/foliarch,"PDF output of Foliarch, and PDF documents described in code"
+2026-12-30T03:44:52.596909Z,orditela-shell,0.1.0,0,0,https://github.com/Sublica/Orditela,"Session shell, W3C trace, memory governor, and ADP inspection server for Orditela."
+2026-12-30T03:46:20.961105Z,rightkit-chat-bridge-adapters,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"The middle layer of rightkit-chat-bridge: routing and sends, the hub, the skill and hook installer, transcript reads and calls. Apps depend on rightkit-chat-bridge."
+2026-12-30T03:46:32.068326Z,openrgb-session,0.1.0,0,0,https://github.com/nokken65/openrgb-session,"Async Rust client for the OpenRGB SDK, protocol v6 only"
+2026-12-30T03:46:52.228922Z,braggfit,0.1.0,0,0,https://github.com/physwkim/braggfit,Rietveld and Le Bail refinement of powder diffraction patterns: the command line
+2026-12-30T03:47:01.247321Z,reforge-aa-file-merge,0.1.0,0,0,,"Preview Debian AppArmor file rule ordering, permission merging and execution conflicts with partial results and diagnostics."
+2026-12-30T03:47:40.066092Z,godray-uninstall,0.3.2,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-30T03:48:48.819803Z,smoulder,0.1.0,0,0,https://github.com/NTRanch/smoulder,Smoulder — NTRanch's MCP app for composing frozen storyboard documents into NSFW videos and animations over the torogao engine seam.
+2026-12-30T03:49:07.130121Z,overtrue-favorite,0.1.0,0,0,https://github.com/overtrue/laravel-rust-favorite,"Persistent polymorphic favorites, counts and batch status queries for Rust and SQLite."
+2026-12-30T03:50:37.972823Z,hexzone,1.0.0,0,0,https://github.com/ehmjayy/hexzone,Hierarchical base-16 spherical zoning system (Hexzone)
+2026-12-30T03:51:00.619901Z,rscord_macros,0.1.0,0,0,https://github.com/voctal/rscord,Rust crate to interact with the Discord API
+2026-12-30T03:51:08.627161Z,rscord_snowflake,0.1.0,0,0,https://github.com/voctal/rscord,Rust crate to interact with the Discord API
+2026-12-30T03:51:16.352554Z,rscord_cdn,0.1.0,0,0,https://github.com/voctal/rscord,Rust crate to interact with the Discord API
+2026-12-30T03:51:24.001526Z,rscord_formatters,0.1.0,0,0,https://github.com/voctal/rscord,Rust crate to interact with the Discord API
+2026-12-30T03:51:31.939346Z,rscord_interactions,0.1.0,0,0,https://github.com/voctal/rscord,Rust crate to interact with the Discord API
+2026-12-30T03:54:37.16858Z,foliarch-ppt,0.4.0,0,0,https://github.com/hakistack/foliarch,Reads the binary presentations of PowerPoint 97 to 2003 for Foliarch
+2026-12-30T03:54:59.162512Z,orditela-evolution,0.1.0,0,0,https://github.com/Sublica/Orditela,"Deterministic policy graph, bounded Wasm policy, and three-tier self-evolution gates for Orditela."
+2026-12-30T03:56:17.819518Z,wavegraph-djfm,0.3.0-rc.0,0,0,https://github.com/wavegraph-audio/wavegraph,Two-deck DJ firmware for the M-VAVE FM-1 with a host mixer and display preview
+2026-12-30T03:56:17.992715Z,rightkit-sync-core,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Engine, ledger, adapter traits and helper-process backend of rightkit-sync."
+2026-12-30T03:56:57.589198Z,braggfit-gui,0.1.0,0,0,https://github.com/physwkim/braggfit,Rietveld and Le Bail refinement of powder diffraction patterns in a window
+2026-12-30T03:57:48.44929Z,reforge-aa-keywords,0.1.0,0,0,,"Resolve Debian AppArmor policy keywords to parser symbols and token numbers, and resource limit names to amd64 indices."
+2026-12-30T03:59:09.075631Z,overtrue-laravel-favorite,0.1.0,0,0,https://github.com/overtrue/laravel-rust-favorite,Laravel for Rust service provider for SQLite-backed favorites and batch status queries.
+2026-12-30T03:59:19.744804Z,csfl-sync,0.1.0,0,0,,"Causal Semantic Fountain & Lattice Sync — zero-dependency, no_std, extreme-range radio state convergence"
+2026-12-30T04:02:32.010045Z,laravel-rust-imap-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-imap,"Rust port of webklex/laravel-imap: framework-free RFC 3501 IMAP4rev1 client, search builder, MIME attachments, and IDLE support. Community package, not affiliated with Laravel."
+2026-12-30T04:02:34.817885Z,laravel-rust-imap,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-imap,"Rust port of webklex/laravel-imap: RFC 3501 IMAP4rev1 mailbox client, search builder, MIME attachments, and IDLE support. Community package, not affiliated with Laravel."
+2026-12-30T04:04:54.881186Z,foliarch-scan,0.4.0,0,0,https://github.com/hakistack/foliarch,Reads pages that are pictures or PDF files for Foliarch
+2026-12-30T04:05:10.22111Z,orditela-sdk,0.1.0,0,0,https://github.com/Sublica/Orditela,"Embeddable Agent OS kernel SDK with compile-time core-runner and terminal-full profiles, LayerFS workspaces, and binary-immutable defense."
+2026-12-30T04:06:22.819887Z,rightkit-remote-gateway-tools,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"The settings, local approvals, per-chat unlock, activity trail and computer-acting tools (files, terminals, processes, screen, app launch, media, clipboard) of rightkit-remote-gateway."
+2026-12-30T04:08:26.152694Z,codewhale-tui-persistence,0.10.6,0,0,https://github.com/codewhale-hq/Codewhale,"Dedicated persistence actor for session save and checkpoint I/O, split out of the Codewhale terminal UI"
+2026-12-30T04:09:07.388672Z,overtrue-subscribe,0.1.0,0,0,https://github.com/overtrue/laravel-rust-subscribe,"Persistent polymorphic subscriptions, counts and batch status queries for Rust and SQLite."
+2026-12-30T04:09:50.368907Z,perspective-ui-macro,5.13.1,0,0,https://github.com/perspective-dev/perspective,Procedural macros for the `perspective-ui` framework.
+2026-12-30T04:09:58.194202Z,perspective-ui,5.13.1,0,0,https://github.com/perspective-dev/perspective,A tiny UI framework
+2026-12-30T04:11:45.447305Z,reforge-aa-capability-table,0.1.0,0,0,,"Inspect Debian AppArmor capability masks, name and number mappings, fallback capabilities and mismatch warnings offline."
+2026-12-30T04:15:03.644148Z,oxpage-xlsx,0.1.2,0,0,https://github.com/oxpage/oxpage,"Pure-Rust OOXML SpreadsheetML (.xlsx) parser, 120+ formula evaluator, and 1M-row SoA layout engine"
+2026-12-30T04:15:06.979401Z,foliarch-xls,0.4.0,0,0,https://github.com/hakistack/foliarch,Reads the binary workbooks of Excel 97 to 2003 for Foliarch
+2026-12-30T04:15:15.912938Z,oxpage-legacy,0.1.2,0,0,https://github.com/oxpage/oxpage,"Pure-Rust OLE2/CFBF legacy binary decoders (.doc/.xls/.ppt), CSV/TSV loader, and OOXML decryption"
+2026-12-30T04:15:21.746362Z,oxpage-table,0.1.2,0,0,https://github.com/oxpage/oxpage,"Cross-page table autofit width solver, layout, and border conflict engine for oxpage"
+2026-12-30T04:15:24.59664Z,goichi-mongo,0.0.1,0,0,https://github.com/goichi-dev/goichi-rs,Writes the request log of goichi to MongoDB
+2026-12-30T04:15:28.367076Z,oxpage-pagination,0.1.2,0,0,https://github.com/oxpage/oxpage,"WordprocessingML section, header/footer, footnote, and cross-page pagination engine for oxpage"
+2026-12-30T04:15:44.203408Z,oxpage,0.1.2,0,0,https://github.com/oxpage/oxpage,"Ergonomic pure-Rust facade for parsing, laying out, and rendering Office documents (DOCX, PPTX, XLSX, CSV, legacy Office) to SVG, PNG, and vector PDF"
+2026-12-30T04:16:14.752561Z,rightkit-sync-transcripts,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Transcript records, migration, recovery and the transcript sync host of rightkit-sync."
+2026-12-30T04:17:20.857287Z,dandelion,0.1.1,0,0,https://github.com/cowlicks/hyperdrive,Peer to Peer file system built on Hypercore
+2026-12-30T04:17:47.45249Z,psys-contract,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,Reads and checks the product declaration of an agent built on Psyche
+2026-12-30T04:18:00.598958Z,psys-method,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,"Larnax, the Psyche method engine: selects reviewed skills and workflows and pins their versions"
+2026-12-30T04:18:05.022472Z,mise-hooks,0.0.0,0,0,https://github.com/noirbizarre/mise-hooks,A lightweight version-control hooks adapter for Mise tasks
+2026-12-30T04:18:08.631642Z,codewhale-tui-clipboard,0.10.6,0,0,https://github.com/codewhale-hq/Codewhale,"Clipboard text, rich-paste and image handling split out of the Codewhale terminal UI"
+2026-12-30T04:18:15.764415Z,psys-storage,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,"Mnemosyne, the Psyche storage engine: PostgreSQL schemas, backup, restore, withdrawal and large files"
+2026-12-30T04:18:24.742693Z,psys-types,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,"Shared identities, calls, journal entries and model data of the Psyche agent engines"
+2026-12-30T04:18:29.14267Z,mail_model,0.1.0,0,0,https://github.com/ldclabs/mailmodel,"Compact statistical and heuristic email spam, phishing, BEC lookalike, and HTML sanitization model"
