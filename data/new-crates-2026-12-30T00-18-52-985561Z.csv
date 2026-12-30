@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-29T23:18:56.418871Z,vp9rs,0.2.3,0,0,https://github.com/sharriffajar/vp9rs,"Safe pure-Rust VP9 bitstream, entropy, superframe, and IVF API"
+2026-12-29T23:20:32.770023Z,tyrade-forks-arborium-highlight,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,Unified syntax highlighting for arborium - works with both static Rust grammars and WASM plugins (patched for tyrade)
+2026-12-29T23:20:40.388421Z,tyrade-forks-arborium,0.1.0,0,0,https://github.com/tyrade/tyrade-forks-arborium,Tree-sitter syntax highlighting with HTML rendering and WASM support (patched for tyrade)
+2026-12-29T23:21:16.874566Z,aether-shell,0.1.0,0,0,https://github.com/ahcm/aether,"Multi-workspace master-stack and monocle tiling WM, HiDPI status bar, and PNG screenshot encoder for Aether"
+2026-12-29T23:23:45.189536Z,jian-ui-test,0.4.0,0,0,https://github.com/zseven-w/jian,"Headless testing, inspection and visual regression for native Jian UI and .op documents"
+2026-12-29T23:24:37.963945Z,ternary-current,0.1.0,0,0,https://github.com/SuperInstance/ternary-current,Information flow and momentum through ternary fleet topologies
+2026-12-29T23:24:41.955422Z,akort-design,1.2.0,0,0,https://github.com/akort-org/akort-design,"Standalone pure-Rust headless UI design engine, compiler, linter, VCS toolkit, and read-only Figma MCP server"
+2026-12-29T23:25:28.653267Z,reforge-aa-include-trim,0.1.0,0,0,,Locate the pre-decoding filename span and angle flag in Debian AppArmor include and ABI tokens.
+2026-12-29T23:26:03.496707Z,redup-bootstrap-testkit,0.6.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,Инструменты проверки служб: тестовый инстанс и подмены.
+2026-12-29T23:26:39.840569Z,valint,0.4.0,0,0,https://github.com/ruivalente99/valint,"Fast, configurable multi-category Swift & Xcode linter"
+2026-12-29T23:36:02.823943Z,laravel-rust-faker-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-faker,"Rust port of fakerphp/faker: framework-free deterministic MT19937 fake-data generator, core providers, and locales. Community package, not affiliated with Laravel."
+2026-12-29T23:36:05.388598Z,laravel-rust-faker,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-faker,"Rust port of fakerphp/faker: seeded, deterministic fake-data generator with core providers, locales, and Laravel factory helpers. Community package, not affiliated with Laravel."
+2026-12-29T23:37:20.86881Z,win_custom_gui,0.1.0,0,0,,A custom GUI framework for Windows desktop applications.
+2026-12-29T23:39:02.962479Z,reforge-aa-cache-locations,0.1.0,0,0,,"Inspect Debian AppArmor --cache-loc directory order, literal backslashes and four-entry overflow before compiling policy."
+2026-12-29T23:43:58.363559Z,dlna-ctl-protocol,0.5.0,0,0,https://github.com/stuartnelson3/dlna-ctl,The messages between the player of dlna-ctl and its clients
+2026-12-29T23:44:03.287834Z,dlna-ctl-server,0.5.0,0,0,https://github.com/stuartnelson3/dlna-ctl,"dlna-ctld, the player of dlna-ctl as a service, and what each program with a player needs"
+2026-12-29T23:44:06.565364Z,dlna-ctl-web,0.5.0,0,0,https://github.com/stuartnelson3/dlna-ctl,"A web page for dlna-ctld, to control the music from a phone"
+2026-12-29T23:44:15.77682Z,aether-wayland-bridge,0.1.0,0,0,https://github.com/ahcm/aether,Isolated rootless Wayland compatibility bridge and Xwayland EWMH window manager for Aether
+2026-12-29T23:45:00.884738Z,three-math,0.6.0,0,0,https://github.com/Yashhh999/three-rs,"Three.js r188 math parity: vectors, matrices, quaternions, euler, frustums, rays, boxes, colors"
+2026-12-29T23:46:01.444362Z,three-core,0.6.0,0,0,https://github.com/Yashhh999/three-rs,"Generational-arena scene graph: Object3D, Scene, Cameras, Layers, Raycaster, Clock"
+2026-12-29T23:46:10.178821Z,three-geometries,0.6.0,0,0,https://github.com/Yashhh999/three-rs,"BufferGeometry, BufferAttribute, InstancedBufferGeometry and all primitive generators"
+2026-12-29T23:46:24.19748Z,three-materials,0.6.0,0,0,https://github.com/Yashhh999/three-rs,"Three.js materials (Standard, Physical, Basic, Lambert, Phong, Toon, Shader, Points, Line) and textures"
+2026-12-29T23:46:45.434563Z,laravel-rust-embed-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-embed,"Rust port of embed/embed: framework-free link-preview and metadata extraction with SSRF-safe fetching, oEmbed, OpenGraph, Twitter Cards, JSON-LD, and provider adapters. Community package, not affilia…"
+2026-12-29T23:46:48.256283Z,laravel-rust-embed,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-embed,"Rust port of embed/embed: link-preview and metadata extraction from OpenGraph, Twitter Cards, oEmbed, JSON-LD, HTML meta, and provider adapters. Community package, not affiliated with Laravel."
+2026-12-29T23:47:49.633847Z,gel-lang,0.0.0,0,0,,Reserved for the GEL (Graph Expression Language) project. This release holds the name only; it contains no code.
+2026-12-29T23:48:07.751157Z,gel-exec,0.0.0,0,0,,Reserved for the GEL (Graph Expression Language) project. This release holds the name only; it contains no code.
+2026-12-29T23:48:27.083934Z,gel-expr,0.0.0,0,0,,Reserved for the GEL (Graph Expression Language) project. This release holds the name only; it contains no code.
+2026-12-29T23:48:42.825868Z,aether-display,0.1.0,0,0,https://github.com/ahcm/aether,"Capability-based Linux display server, DRM/KMS + Vulkan compositor, Wayland/Xwayland bridge, tiling shell, and native terminal"
+2026-12-29T23:48:55.951484Z,gel-conformance,0.0.0,0,0,,Reserved for the GEL (Graph Expression Language) project. This release holds the name only; it contains no code.
+2026-12-29T23:49:14.987005Z,gel-cli,0.0.0,0,0,,Reserved for the GEL (Graph Expression Language) project. This release holds the name only; it contains no code.
+2026-12-29T23:49:38.334692Z,reforge-aa-parser-conf,0.1.0,0,0,,"Read Debian AppArmor parser.conf options with alias indices, missing values, unknown names and 255-byte input boundaries."
+2026-12-29T23:49:40.929581Z,egui_propertytree_derive,0.1.0-alpha.1,0,0,https://github.com/tstolarski/egui_propertytree,Derive macro implementation for egui_propertytree
+2026-12-29T23:49:42.819751Z,egui_propertytree,0.1.0-alpha.1,0,0,https://github.com/tstolarski/egui_propertytree,A library for creating interactive property trees from structs.
+2026-12-29T23:50:04.33853Z,gel-memory-host,0.0.0,0,0,,Reserved for the GEL (Graph Expression Language) project. This release holds the name only; it contains no code.
+2026-12-29T23:51:56.640285Z,tensa-dist,0.18.0,0,0,https://github.com/tyrchen/tensa,"Multi-GPU distributed training primitives (dynamic libnccl.so.2 NCCL FFI, InProcessMockProcessGroup, Bucketed DDP, and ZeRO Stage 1/2) for tensa"
+2026-12-29T23:52:19.370944Z,tensa-studio,0.18.0,0,0,https://github.com/tyrchen/tensa,Embeddable Tensa Studio web UI asset router for tensa-server and custom TensaHost binaries
+2026-12-29T23:54:34.662932Z,three-lights,0.6.0,0,0,https://github.com/Yashhh999/three-rs,"Three.js lights: Directional, Point, Spot, Hemisphere, RectArea, Ambient, LightProbes, shadow cascades"
+2026-12-29T23:55:45.123749Z,root-proofs,0.2.0,0,0,https://github.com/encodeous/root,"Proofs about networks of routers of the crate root: no loops, and routes that recover"
+2026-12-29T23:57:48.143625Z,tensa-f5-tts,0.18.0,0,0,https://github.com/tyrchen/tensa,Pure-Rust GPU F5-TTS v1 Diffusion Transformer (OT-CFM + Vocos24k) inference and LoRA fine-tuning on tensa
+2026-12-30T00:00:06.104178Z,gel-ide,0.0.0,0,0,,Reserved for the GEL (Graph Expression Language) project. This release holds the name only; it contains no code.
+2026-12-30T00:00:28.282635Z,reforge-aa-jobs,0.1.0,0,0,,"Preview Debian AppArmor jobs and max-jobs argument parsing, CPU multipliers, range diagnostics and implicit cap changes."
+2026-12-30T00:00:58.910423Z,fuhenalloc,0.1.1,0,0,https://github.com/fuhenlabs/fuhenalloc,"A `no_std` TLSF heap over a private per-binary region, allocating in O(1) and, by default, never asking the system for memory — the opt-in `grow` feature adds OS-backed regions — plus a bounded FIFO…"
+2026-12-30T00:01:07.872674Z,fuhenalloc-stats,0.1.1,0,0,https://github.com/fuhenlabs/fuhenalloc,"Allocation accounting for any `GlobalAlloc`: totals, counts, peaks, live bytes and allocation-failure counters as a decorator around the allocator of your choice, with no `std`, no OS and no allocato…"
+2026-12-30T00:01:14.892076Z,fuhenalloc-global,0.1.1,0,0,https://github.com/fuhenlabs/fuhenalloc,"A macro-only preset that installs the process-wide allocator in one line, picking the right pool size and environment features per target. Adds no allocation logic and no `unsafe` — both stay in the…"
+2026-12-30T00:01:20.948751Z,fuhenalloc-c-abi,0.1.1,0,0,https://github.com/fuhenlabs/fuhenalloc,"A stable C ABI over a static TLSF heap: prefixed `malloc`/`calloc`/`realloc`/`free` symbols that coexist with any other allocator in the same process. No libc interposition and no `std` in the graph,…"
+2026-12-30T00:01:50.811484Z,ruFsm,1.0.0,0,0,https://github.com/BWeng20/ruFSM,"Embeddable SCXML (Harel statechart) interpreter for native programs and the browser (WebAssembly), with ECMAScript, custom actions and a trace server."
+2026-12-30T00:02:48.584952Z,tensa-server-builtins,0.18.0,0,0,https://github.com/tyrchen/tensa,Opt-in built-in model family adapters and offline checkpoint detectors for tensa-server
+2026-12-30T00:04:32.920091Z,three-animation,0.6.0,0,0,https://github.com/Yashhh999/three-rs,"AnimationClip, KeyframeTrack, AnimationMixer/Action, Skeleton, Bone, SkinnedMesh, morph targets"
+2026-12-30T00:10:32.666624Z,gel-wire,0.0.0,0,0,,Reserved for the GEL (Graph Expression Language) project. This release holds the name only; it contains no code.
+2026-12-30T00:11:24.191278Z,reforge-aa-compile-size,0.1.0,0,0,,"Check Debian AppArmor estimated compile size arguments with base-zero numbers, binary units and signed overflow handling."
+2026-12-30T00:12:17.158816Z,sorane-gov,0.1.0,0,0,https://github.com/sorane-dev/xml,"Clean-room, #![forbid(unsafe_code)], Sans-IO Japanese public-sector electronic filing (e-Gov API v2, DataRoot ZIP, XML-DSig signing, dynamic skeleton forms, CALS/JPO/MOJ/PMDA), NTA e-Tax (.xtx) / eLT…"
+2026-12-30T00:12:20.444048Z,sorane-trust-artifacts,0.1.0,0,0,https://github.com/sorane-dev/trust,"Clean-room, Sans-IO pure-Rust cryptographic artifact inspection and encryption (JWK/JWKS, OpenSSH keys/certs, Sigstore/in-toto attestations, RFC 9580 OpenPGP v6 AEAD, and age v1 / ML-KEM-768 hybrid)"
+2026-12-30T00:14:34.773529Z,three-tsl,0.6.0,0,0,https://github.com/Yashhh999/three-rs,Three.js Shading Language (TSL) typed AST -> WGSL compiler with naga validation
+2026-12-30T00:15:09.175968Z,finnet-core,0.1.0-rc.1,0,0,https://github.com/chozco/finnet-core,"Deterministic systemic risk, interbank network reconstruction, and contagion stress-testing engine over directed weighted financial graphs."
+2026-12-30T00:16:39.61937Z,hdlen,1.0.0,0,0,https://github.com/fernandodilland/hdlen,"How many flipped bits a CRC polynomial is certain to detect, up to which message length, and an example of what it misses"
+2026-12-30T00:16:41.920375Z,outtree,1.0.0,0,0,https://github.com/fernandodilland/outtree,The cheapest way to connect everything from a root when edges have a direction: minimum spanning arborescence in O(m log n)
+2026-12-30T00:16:44.563337Z,roundtrip,1.0.0,0,0,https://github.com/fernandodilland/roundtrip,"Tests that a serde type survives JSON, CBOR, MessagePack, bincode and postcard, and says which field does not"
+2026-12-30T00:16:47.464884Z,readycheck,1.0.0,0,0,https://github.com/fernandodilland/readycheck,"Finds the tower middleware that calls a service that is not ready, and says in which line"
+2026-12-30T00:17:54.456383Z,ruxtui,0.1.0,0,0,https://github.com/RuxtUI/ruxtui-core,Native interface components for GPUI
