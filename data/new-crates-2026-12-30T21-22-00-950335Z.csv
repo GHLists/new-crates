@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T20:19:41.014309Z,testificate-lexicon,0.0.0,0,0,,Reserved for Testificate
+2026-12-30T20:20:44.281683Z,pipit-ui-macros,0.1.0,0,0,https://github.com/pipitry/pipit-engine,Stable-Rust compile-time HTML/CSS template and inline UI macros for Pipit UI v2
+2026-12-30T20:22:11.682453Z,mulciber-reflections,0.1.0,0,0,https://github.com/fairhill1/mulciber,"Reflections of rooms for Mulciber games: a cubemap of each room drawn again when something in it changes, blurred on the GPU for rough surfaces, and lined up with the room's walls"
+2026-12-30T20:23:08.156113Z,acteon-opsgenie,0.1.0,0,0,https://github.com/penserai/acteon,OpsGenie provider for Acteon — sends alerts via the OpsGenie Alert API v2
+2026-12-30T20:23:12.546976Z,elmee-web-tools-core,0.1.0,0,0,https://github.com/elmyx-labs/elmee-web-tools,"Provider-neutral microkernel for elmee-web-tools: traits, SSRF guard, cache, ranking, and search/fetch engines"
+2026-12-30T20:23:15.216283Z,elmee-web-tools-fetch-adapters,0.1.0,0,0,https://github.com/elmyx-labs/elmee-web-tools,"Structured fetch adapters (GitHub, StackExchange, arXiv HTML5, PDF) plugin for elmee-web-tools"
+2026-12-30T20:23:15.869268Z,elmee-web-tools-fetch-html,0.1.0,0,0,https://github.com/elmyx-labs/elmee-web-tools,Forgiving HTML-to-Markdown converter plugin for elmee-web-tools
+2026-12-30T20:23:16.223258Z,elmee-web-tools-search-apis,0.1.0,0,0,https://github.com/elmyx-labs/elmee-web-tools,Keyed official and AI-native search API providers plugin for elmee-web-tools
+2026-12-30T20:23:16.888394Z,elmee-web-tools-search-public,0.1.0,0,0,https://github.com/elmyx-labs/elmee-web-tools,Built-in zero-key official REST/RSS search APIs plugin for elmee-web-tools
+2026-12-30T20:28:00.064768Z,strigine,0.1.0,0,0,,"Generate checked, standalone Rust functions from Owl's type-checked scalar expressions."
+2026-12-30T20:29:00.84877Z,parallax-picked-files,0.12.0,0,0,https://github.com/xuckless/parallax,"Files and folders the person picks, kept: read, write and list them now and after a restart."
+2026-12-30T20:30:44.933937Z,pipit-2d,0.1.0,0,0,https://github.com/pipitry/pipit-engine,Backend-independent 2D cameras and sprite batching with an optional SDL3 renderer
+2026-12-30T20:31:12.598157Z,litemcp-x,3.0.0,0,0,https://github.com/DeamonDev888/x-mcp,"Serveur MCP natif en Rust pour X (Twitter), propulsé par LiteMCP et le navigateur Obscura : lecture, fils de commentaires, listes, publications et interactions."
+2026-12-30T20:33:08.734158Z,acteon-pagerduty,0.1.0,0,0,https://github.com/penserai/acteon,PagerDuty provider for Acteon — sends events via the PagerDuty Events API v2
+2026-12-30T20:33:23.711616Z,elmee-web-tools-search-searxng,0.1.0,0,0,https://github.com/elmyx-labs/elmee-web-tools,SearXNG-compatible JSON search provider plugin for elmee-web-tools
+2026-12-30T20:35:12.000448Z,robo65xx,1.0.0,0,0,https://github.com/edmccard/robo65xx,A cycle-accurate 6502 emulator
+2026-12-30T20:36:22.22483Z,oteltap-core,0.1.0,0,0,https://github.com/OtelTap/OtelTap-Rust,"Core engine and C FFI of OtelTap, an embeddable OTLP/HTTP receiver that lets tests and AI coding agents await, assert on and see real telemetry"
+2026-12-30T20:38:45.271198Z,exlibris,0.1.1,0,0,https://github.com/jaredforth/exlibris,"Your reading library as a plain CSV: a CLI to edit it, a static-site generator to share it, Open Library for book data"
+2026-12-30T20:39:15.906076Z,oteltap,0.1.0,0,0,https://github.com/OtelTap/OtelTap-Rust,"Embeddable OTLP/HTTP receiver that lets end-to-end tests and AI coding agents await, assert on and see real traces, logs and metrics"
+2026-12-30T20:39:35.70645Z,diptest,1.0.0,0,0,https://github.com/fernandodilland/diptest,"Hartigan's dip test: do these numbers have one peak, or more? For benchmarks, sensors and any other measurement"
+2026-12-30T20:39:40.507033Z,recede,1.0.0,0,0,https://github.com/fernandodilland/recede,"Gives back the memory that a reused buffer no longer needs, without asking for it again and again"
+2026-12-30T20:39:45.198262Z,samename,1.0.0,0,0,https://github.com/fernandodilland/samename,"Says if two file names are the same file on Windows, macOS or Linux, before one is written over the other"
+2026-12-30T20:40:00.367074Z,parallax-audio-playback,0.12.0,0,0,https://github.com/xuckless/parallax,"Sound in a Parallax app: short clicks and alerts, and long files and streams."
+2026-12-30T20:40:44.276087Z,pipit-audio,0.1.0,0,0,https://github.com/pipitry/pipit-engine,Bounded PCM mixing and demand-driven audio playback for Pipit
+2026-12-30T20:40:54.425995Z,scs-certify,0.2.0,0,0,https://github.com/ACNoonan/scs-certify,"Shortest Common Superstring 2-approximation, linear-memory bounds (W_sam, LB_Rauzy), M_0 Multi-Cut, and exact ATSP BnB with per-instance optimality certificates"
+2026-12-30T20:43:07.468028Z,acteon-pushover,0.1.0,0,0,https://github.com/penserai/acteon,Pushover provider for Acteon — sends push notifications via the Pushover Messages API
+2026-12-30T20:43:22.417003Z,elmee-web-tools,0.1.0,0,0,https://github.com/elmyx-labs/elmee-web-tools,"Fast, token-economical web_search and web_fetch CLIs for coding agents"
+2026-12-30T20:45:57.114734Z,xar-tui,0.1.1,0,0,https://github.com/xar-tui/xar,HTTP delivery CLI with environment management and interactive terminal workflows
+2026-12-30T20:50:27.209966Z,primebrick-decimal,3.0.0,0,0,https://github.com/michaelsogos/primebrick-decimal-rs,exact base-10 decimal arithmetic for the Primebrick fabric — PG numeric parity
+2026-12-30T20:50:35.871715Z,primebrick-dal-macros,3.0.0,0,0,https://github.com/michaelsogos/primebrick-v3-dal-rs,"Entity authoring proc-macros of the Primebrick fabric — compile-time only, re-exported through primebrick-dal-pg"
+2026-12-30T20:50:44.403547Z,pipit-full,0.1.0,0,0,https://github.com/pipitry/pipit-engine,"Pipit simulation, ECS and SDL3 device facade"
+2026-12-30T20:50:50.090209Z,primebrick-core,3.0.0,0,0,https://github.com/michaelsogos/primebrick-v3-core-rs,"value model, ext-json codec and crypto primitives of the Primebrick fabric"
+2026-12-30T20:51:20.041081Z,primebrick-dal-pg,3.0.0,0,0,https://github.com/michaelsogos/primebrick-v3-dal-rs,"PostgreSQL data-access layer of the Primebrick fabric — metadata, SQL generation, migrations"
+2026-12-30T20:52:13.73569Z,primebrick-sdk,3.0.0,0,0,https://github.com/michaelsogos/primebrick-v3-sdk-rs,"microservice shell of the Primebrick fabric — boot, HTTP, NATS, config, lifecycle"
+2026-12-30T20:52:43.434818Z,typst-editor-fonts,0.0.0,0,0,https://github.com/sagikazarmark/typst-editor,Optional font assets for Typst Editor applications (in development).
+2026-12-30T20:53:07.602523Z,acteon-slack,0.1.0,0,0,https://github.com/penserai/acteon,Slack provider for Acteon — posts messages via the Slack Web API
+2026-12-30T20:53:22.858917Z,linepipe,0.1.0,0,0,,"DSL for pipelining data processing, with explicit control over paralellism and batching at each stage."
+2026-12-30T20:54:01.041759Z,parallax-microphone,0.12.0,0,0,https://github.com/xuckless/parallax,"The microphone in a Parallax app: sound as it comes, or a recording into a WAV file."
+2026-12-30T20:58:32.374975Z,micropython-sys,0.1.0+micropython.1.29.0,0,0,https://github.com/AlixANNERAUD/micropython_rust,"MicroPython sources, build script and a narrow C interface"
+2026-12-30T20:58:37.782769Z,micropython,0.1.0,0,0,https://github.com/AlixANNERAUD/micropython_rust,Safe Rust API to embed MicroPython
+2026-12-30T21:00:44.048687Z,pipit-particles,0.1.0,0,0,https://github.com/pipitry/pipit-engine,"Deterministic 2D particle simulation, typed assets and optional GPU rendering for Pipit"
+2026-12-30T21:03:08.160011Z,acteon-state,0.1.0,0,0,https://github.com/penserai/acteon,State store and distributed lock trait abstractions for Acteon
+2026-12-30T21:04:18.221014Z,flieder-web,0.10.0,0,0,https://github.com/greluc/flieder,Flieder browser input binding for Rust and WebAssembly hosts
+2026-12-30T21:07:23.41998Z,anabasis-core,6.2.0,0,0,https://github.com/IsraelAraujo70/anabasis,"The specs, the project config, redaction and the matching that anabasis is built on: no process, container or network is started here"
+2026-12-30T21:07:34.884707Z,anabasis-flow,6.2.0,0,0,https://github.com/IsraelAraujo70/anabasis,"Reads a TypeScript flow file or file of tests with oxc, and writes its TLA+ model; nothing is run"
+2026-12-30T21:07:51.944271Z,anabasis-formal,6.2.0,0,0,https://github.com/IsraelAraujo70/anabasis,Checks a TLA+ model with the everystate engine and holds a trace of the service to it
+2026-12-30T21:07:56.417241Z,anabasis-interleave,6.2.0,0,0,https://github.com/IsraelAraujo70/anabasis,"The proxy that controls the order of the database commands of concurrent requests, for Postgres and MySQL"
+2026-12-30T21:08:09.698922Z,anabasis-env,6.2.0,0,0,https://github.com/IsraelAraujo70/anabasis,"The environment of a run: slots, worktrees, databases, containers, fake providers, Redis, AWS and chaos proxies"
+2026-12-30T21:08:29.405803Z,temp-sl-pq-hqc,0.1.0-rc.3-shielded,0,0,https://github.com/ShieldedLabs/KEMs,Pure Rust implementation of HQC-KEM as described in FIPS 207
+2026-12-30T21:10:46.611319Z,pipit-ui,0.1.0,0,0,https://github.com/pipitry/pipit-engine,"Retained UI runtime, clipped 2D instances and incremental R8 text uploads"
+2026-12-30T21:13:08.605201Z,acteon-state-dynamodb,0.1.0,0,0,https://github.com/penserai/acteon,DynamoDB state store and distributed lock backend for Acteon
+2026-12-30T21:13:51.974313Z,anabasis-runner,6.2.0,0,0,https://github.com/IsraelAraujo70/anabasis,"Runs the specs and flows of anabasis against the service: runs, suites, pairs, mutants, exploration, synthesis and replays"
+2026-12-30T21:20:43.137169Z,pipit-window,0.1.0,0,0,https://github.com/pipitry/pipit-engine,Cross-platform thin window and lifecycle integration for Pipit
+2026-12-30T21:21:24.97637Z,fftplan,0.1.0,0,0,https://github.com/hirosassa/fftplan,Pure Rust FFT library with an FFTW-style planner and codelets
