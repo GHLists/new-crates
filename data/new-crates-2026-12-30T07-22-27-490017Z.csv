@@ -1,0 +1,80 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T06:24:56.841948Z,rosier-media,0.27.0,0,0,https://github.com/nao1215/rosier,"Reads pictures, videos and comics for the viewer Rosier"
+2026-12-30T06:26:19.556116Z,rightkit-agent-driver-host,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Lower layer of rightkit-agents: agent event model, Claude Code and Codex protocol clients, CLI discovery and the driver host core. Use it through rightkit-agents."
+2026-12-30T06:27:56.726661Z,psys-tools,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,Run recorded tools in isolated session workers.
+2026-12-30T06:28:05.882286Z,laravel-rust-email-reply-parser,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-email-reply-parser,"Rust port of willdurand/email-reply-parser: extract the visible reply from a plain text email. Community package, not affiliated with Laravel."
+2026-12-30T06:28:59.875472Z,reforge-aa-policy-merge,0.1.0,0,0,,"Preview Debian AppArmor conditional policy block merges, capability unions and partial state on conflicting modes or duplicate hats."
+2026-12-30T06:29:08.302149Z,nitori_crypto_ring,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/nitori,Implementation of the nitori_crypto traits using ring
+2026-12-30T06:29:08.796354Z,rsauthnz-http,0.1.0,0,0,https://github.com/loadingalias/rsauthnz,"The HTTP binding of rsauthnz on `http` 1.x values: origin and CSRF checks, cookies, JSON bodies, redirects, and safe error responses."
+2026-12-30T06:29:35.337079Z,decontam-core,0.1.0,0,0,https://github.com/dentiny/decontam-rs,"Shared error types, container traits, binary mmap helpers, label interning, and L2 vector index for decontam-rs."
+2026-12-30T06:29:36.073042Z,decontam-norm,0.1.0,0,0,https://github.com/dentiny/decontam-rs,"Unicode text, URL, and repository normalization plus zero-copy TokenizedText and XXH3-64 hashing."
+2026-12-30T06:29:36.715579Z,decontam-vision,0.1.0,0,0,https://github.com/dentiny/decontam-rs,"3-layer image decontamination (Exact SHA-256, pure-Rust 2D-DCT pHash-64, L2 cosine vectors) with .vdecn mmap."
+2026-12-30T06:29:37.492613Z,decontam-text,0.1.0,0,0,https://github.com/dentiny/decontam-rs,"Fast, read-only mmap (.decn) text benchmark decontamination with 16-bit prefix buckets."
+2026-12-30T06:29:39.289445Z,decontam-audio,0.1.0,0,0,https://github.com/dentiny/decontam-rs,"4-layer audio decontamination (Exact SHA-256, pure-Rust FFT acoustic fingerprints, L2 vectors, ASR text bridge) with .adecn mmap."
+2026-12-30T06:31:02.734061Z,crushml,0.1.1,0,0,https://github.com/yashmehla/crushml-rs,"Fast, zero-Python ML model quantizer, safetensors compressor, and edge/browser bundler in Rust."
+2026-12-30T06:31:11.972446Z,decontam-video,0.1.0,0,0,https://github.com/dentiny/decontam-rs,"Video benchmark decontamination combining exact SHA-256, temporal sliding-window keyframe consensus (decontam-vision), and audio/ASR track screening (decontam-audio)."
+2026-12-30T06:33:30.709844Z,tensa-pocketpy-sys,0.19.0,0,0,https://github.com/tyrchen/tensa,Thin C11 FFI and safe single-thread VM wrapper for PocketPy v2.2.1 (isolated unsafe boundary for tensa-script)
+2026-12-30T06:34:56.507882Z,tensa-script,0.19.0,0,0,https://github.com/tyrchen/tensa,"Zero-compile embedded Python 3 scripting & training orchestration runtime (PocketPy v2.2.1) over Tensa autograd, nn, optim, graph JIT, and 7-primitive LLM Session"
+2026-12-30T06:35:38.854646Z,corfs-core,0.3.0,0,0,https://github.com/jumboly/corfs,"The format of CORFS archives (many small files in one, each readable by its path), without I/O"
+2026-12-30T06:35:41.774163Z,corfs,0.3.0,0,0,https://github.com/jumboly/corfs,"Pack many small, unchanging files into one archive, and read each by its path without extracting: memory-mapped, over HTTP or from S3"
+2026-12-30T06:35:44.612901Z,corfs-cli,0.3.0,0,0,https://github.com/jumboly/corfs,"The `corfs` command: pack many small, unchanging files into one archive; list, read, verify and extract it"
+2026-12-30T06:36:22.683701Z,rightkit-agent-compaction,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Transcript compaction for the RightKit agent engine: summaries, archives, image eviction, and the transcript and model-client types under them"
+2026-12-30T06:36:47.915499Z,cf-unwrapper-mcp,0.1.0,0,0,https://github.com/JohanSWE24/cf-unwrapper-mcp,"Local MCP server for unpacking and rebuilding 1C CF, CFE and EPF files, inspecting Designer XML and editing BSL over stdio"
+2026-12-30T06:37:41.2647Z,rustashapi,0.1.0,0,0,,Async client library for Stash and stash-box (Rust rewrite of the Python stashapi package)
+2026-12-30T06:37:41.640019Z,conformance-profiles,0.0.1,0,0,https://github.com/EKGF/conformance-profiles,Names for the parts and versions of graph standards that a product can be tested against
+2026-12-30T06:37:50.906633Z,nitori_runtime,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/nitori,"Async task spawning, blocking work and task tracking"
+2026-12-30T06:37:56.775148Z,psys-mind-cli,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,The psyche-mind command for working with a local Psyche memory ledger
+2026-12-30T06:40:13.703499Z,banc-relay,0.0.1,0,0,https://github.com/lthiery/banc,Lease-bound UDP forwarding for remote Banc rigs
+2026-12-30T06:40:16.911742Z,reforge-aa-policy-postprocess,0.1.0,0,0,,"Replay Debian AppArmor profile post-processing from recorded stage results, including nested failures and prompt compatibility changes."
+2026-12-30T06:41:25.69786Z,compio-sql-macros,0.1.0,0,0,,Derives and the migrate! macro of compio-sql
+2026-12-30T06:41:29.29743Z,compio-sql,0.1.0,0,0,,"An SQL toolkit for the Compio runtime: a pool, transactions, typed rows and migrations for PostgreSQL"
+2026-12-30T06:41:30.889784Z,decontam-arrow,0.1.0,0,0,https://github.com/dentiny/decontam-rs,"Zero-copy Apache Arrow RecordBatch decontamination adapters for all 4 modalities (text, vision, audio, video) with zero Parquet dependencies."
+2026-12-30T06:45:08.17077Z,langgraph-rs-agents,0.2.1,0,0,,Agents for langgraph-rs: an unofficial Rust port of LangChain's create_agent.
+2026-12-30T06:46:18.165826Z,rightkit-agent-turn-recovery,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Turn recovery and verification for the RightKit agent engine: overflow recovery, review and completion gates, verifiers, tool policy and admission"
+2026-12-30T06:46:31.521429Z,scribbly-md,0.6.0,0,0,https://github.com/gtfostudios/scribbly-md,"SIMD-accelerated Rust CommonMark + GFM Markdown engine with zero-JS syntax highlighting, frontmatter, math, TOC, OCR normalizer, and RAG chunker (rlib + C-ABI + PHP FFI + WASM + CLI)"
+2026-12-30T06:47:21.901928Z,r8n-core,0.1.0,0,0,https://github.com/r8n-labs/r8n,"Benchmark result model, validation and regression analysis for r8n"
+2026-12-30T06:47:24.488241Z,r8n,0.1.0,0,0,https://github.com/r8n-labs/r8n,Detect performance regressions by comparing benchmark results
+2026-12-30T06:47:56.796662Z,nitori_crypto_aws_lc,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/nitori,AWS-LC implementation of the nitori_crypto traits using aws-lc-rs
+2026-12-30T06:47:57.932699Z,psys-kit,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,"Privacy exclusions, background supervision and assembly policy for any core"
+2026-12-30T06:48:04.328055Z,eventcore-check,3.0.0,0,0,https://github.com/jwilger/eventcore,"Experimental, offline EventCore application inspection and optional TEML checks"
+2026-12-30T06:49:35.154785Z,ark-harmony-core,0.1.4,0,0,https://atomgit.com/nutpi/ark-cli,ark-cli 核心库：鸿蒙开发脚手架共享逻辑（构建、模拟器、hdc、签名、配置）
+2026-12-30T06:50:52.809807Z,decontam-rs,0.1.0,0,0,https://github.com/dentiny/decontam-rs,"Fast, mmap-backed multimodal (text, vision, audio, video) benchmark decontamination library and CLI in Rust."
+2026-12-30T06:51:35.155532Z,ark-harmony-cli,0.1.4,0,0,https://atomgit.com/nutpi/ark-cli,鸿蒙开发脚手架命令行工具（命令行名 ark-cli）
+2026-12-30T06:51:51.382437Z,reforge-aa-path-slashes,0.1.0,0,0,,"Filter repeated slashes in Debian AppArmor path bytes in place, preserving double-leading namespaces and a trailing slash."
+2026-12-30T06:53:16.995981Z,typelith-macros,0.0.0,0,0,,"The macros of typelith, for native modules of Typelith programs in Rust. Placeholder until the first release."
+2026-12-30T06:53:18.673752Z,lith,0.0.0,0,0,,"The library name of typelith, a compiler from strict TypeScript to native code. Use the crate typelith. Placeholder until the first release."
+2026-12-30T06:56:15.062264Z,rightkit-code-audit-review-runtime,0.1.0,0,0,https://github.com/bogusyogi/rightkit,Audit workflow ports used by the RightKit code audit engine
+2026-12-30T06:56:36.334747Z,ccsrv-stop,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Graceful shutdown request handling for Code Chi servers
+2026-12-30T06:56:38.055254Z,ccsrv-identity,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,"Tool identity for Code Chi servers: per-tool environment names, client keys, headers and log prefixes"
+2026-12-30T06:56:39.623868Z,ccsrv-owner-only,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Owner-only filesystem permissions for Code Chi server data
+2026-12-30T06:56:41.033787Z,ccsrv-ready,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Cross-platform I/O readiness checks for Code Chi servers
+2026-12-30T06:56:42.730162Z,ccsrv-process,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Cross-platform process liveness checks for Code Chi servers
+2026-12-30T06:57:51.395499Z,nitori_driver,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/nitori,Drive asynchronous calls and coordinate access to shared state within a connection
+2026-12-30T06:57:57.992076Z,psyche-system,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,"Psyche, a system of agent engines: the core slot and all seven engines in one dependency"
+2026-12-30T06:58:33.106272Z,ccsrv-http,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,"Minimal HTTP request and response reading, writing and port selection for Code Chi tool servers"
+2026-12-30T06:59:21.161041Z,conformance-core,0.0.1,0,0,https://github.com/EKGF/conformance-core,"Shared part of the conformance suites for RDF, OWL, SHACL, SPARQL and rules: cases, runner, judge and reports"
+2026-12-30T07:04:31.760814Z,passbolt-mcp,0.1.1,0,0,https://github.com/scadra/passbolt-mcp,Passbolt MCP server — an AI agent works with Passbolt through a user of its own
+2026-12-30T07:04:49.912152Z,reforge-aa-file-dfa,0.1.0,0,0,,"Trace Debian AppArmor file, link and change_profile DFA submissions from recorded pattern conversions, with partial failures and diagnostics."
+2026-12-30T07:06:15.121617Z,rightkit-tauri-daemon-bridge,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"The Tauri side of a loopback daemon or resident engine: command policy, typed daemon calls, event forwarding, attach and companion tie."
+2026-12-30T07:07:51.261064Z,nitori_io,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/nitori,"Asynchronous I/O capabilities, operations and adapters for bytes and discrete items"
+2026-12-30T07:08:00.480257Z,ccsrv-install,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Detection of a replaced or changed executable for running Code Chi tool servers
+2026-12-30T07:08:01.340937Z,psys,0.0.1-alpha.1,0,0,https://github.com/thisisjun786/psyche,"Psyche Core, the built-in agent of the Psyche engines: the psyche command and its terminal app"
+2026-12-30T07:08:26.514975Z,feldera-datetime,0.0.1,0,0,https://github.com/feldera/feldera,"Dates, times, time zones and the format language of Feldera SQL"
+2026-12-30T07:11:37.349704Z,shacl-conformance,0.0.1,0,0,https://github.com/EKGF/shacl-conformance,"Conformance suites for SHACL: the tests of the W3C for 1.0, the drafts of 1.2 and the compact syntax, those of TopQuadrant, and our own"
+2026-12-30T07:11:43.218974Z,pid-event-policy,0.1.1,0,0,https://github.com/nixpt/pid-event-policy-rs,Per-PID stats accumulator + threshold-based one-shot decision policy
+2026-12-30T07:11:45.670067Z,sparql-conformance,0.0.1,0,0,https://github.com/EKGF/sparql-conformance,"Conformance suites for SPARQL: the tests of the W3C for 1.0, 1.1, and the drafts of 1.2 and of SPARQL 1.2 RL"
+2026-12-30T07:11:57.091848Z,earcon,0.1.0,0,0,https://github.com/eleatools/earcon,"Short notification and UI sounds, synthesized from code, in swappable themes"
+2026-12-30T07:12:10.342085Z,rdfs-conformance,0.0.1,0,0,https://github.com/EKGF/rdfs-conformance,"Conformance suites for RDF and RDFS entailment: the tests of the W3C for RDF 1.1 and 1.2, and a case for each rule"
+2026-12-30T07:12:16.691347Z,datalog-conformance,0.0.1,0,0,https://github.com/EKGF/datalog-conformance,"Conformance suite for Datalog: which facts follow, asked in several ways of writing rules over RDF"
+2026-12-30T07:13:07.514699Z,bpf-ringbuf-drain,0.2.1,0,0,https://github.com/nixpt/bpf-ringbuf-drain-rs,Async wrapper around aya's BPF ring buffer for use with tokio
+2026-12-30T07:15:13.02293Z,ltvox-rs,0.1.0,0,0,,ltvox-esp32c3 的纯 Rust 离线 TTS 引擎（定点声学模型 + 声码器 + 中英文本前端）
+2026-12-30T07:15:34.239494Z,dirsketch,0.1.0,0,0,https://github.com/ltoddy/rust-projects,Display files and directories as a tree with colors and icons
+2026-12-30T07:16:14.333723Z,rightkit-repo-graph-types,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Shared types of the repository code graph: model, identity, API envelopes, contracts, analysis scope and evidence authority."
+2026-12-30T07:17:12.515581Z,sqwsh-hw,0.1.0,0,0,https://github.com/gtfostudios/sqwsh,"Zero-dependency quarantined CPU SIMD leaf kernels (AVX2/FMA/SSE4.2/SSE2, ARMv8 NEON/CRC32, SWAR) with zero-SIGILL runtime dispatch"
+2026-12-30T07:17:14.400246Z,sqwsh,0.9.7,0,0,https://github.com/gtfostudios/sqwsh,"Unified cross-platform Rust compression, hardened archive, HTTP streaming codec, and post-quantum secure container engine (CLI + rlib)"
+2026-12-30T07:17:23.752964Z,reforge-aa-attachment-trace,0.1.0,0,0,,"Replay Debian AppArmor executable attachment matching requests with aliases, extended attributes, warning state and recorded compiler outcomes."
+2026-12-30T07:17:49.962423Z,nitori_runtime_tokio,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/nitori,Tokio implementation of the nitori_runtime traits
+2026-12-30T07:17:57.174638Z,ccsrv-supervise,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Process supervision for Code Chi servers
+2026-12-30T07:19:12.294606Z,ogmara-sdk,0.23.0,0,0,https://github.com/Ogmara/sdk-rust,Rust SDK for the Ogmara decentralized chat and news platform
+2026-12-30T07:19:38.343592Z,laravel-rust-period,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-period,"Rust port of league/period: calendar intervals, booking conflicts and text timelines for Laravel. Community package, not affiliated with Laravel."
+2026-12-30T07:22:02.108367Z,entropa-winsec,0.2.0,0,0,https://github.com/aimozart/entropa-gate,"Reads a file's owner and access list on Windows as plain data. The only crate of the workspace with unsafe code, compiled on Windows only."
