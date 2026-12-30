@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T21:23:07.707799Z,acteon-state-postgres,0.1.0,0,0,https://github.com/penserai/acteon,PostgreSQL state store backend for Acteon
+2026-12-30T21:24:06.411882Z,aheno,0.4.5,0,0,https://github.com/farilyaz/ahenobarbus,"A load balancer for AI agents, for Mac and Windows"
+2026-12-30T21:25:12.533145Z,derive-err,0.1.0,0,0,https://github.com/jamesgober/derive-err,"#[derive(Error)] with thiserror's attributes, generating define-err's code: Display, source, From, plus optional stable error codes, severity, categories, kinds, and a code catalog. No syn, no depend…"
+2026-12-30T21:29:23.192729Z,pqprobe,0.1.0,0,0,,Post-quantum cryptography readiness probe from pqprobe.com
+2026-12-30T21:29:32.083164Z,cogsbeacon,0.2.0,0,0,https://github.com/dalecabra/cogsbeacon,"Cost per correct answer, measured waste and gross-margin impact on every pull request. Offline."
+2026-12-30T21:31:01.920072Z,pipit-engine,0.1.0,0,0,https://github.com/pipitry/pipit-engine,"An ergonomic, extensible 2D game engine facade built on Pipit"
+2026-12-30T21:32:00.248546Z,d-persona,0.1.1,0,0,https://github.com/Syavne/d-Persona,A minimal terminal chat UI for OpenAI-compatible AI agents
+2026-12-30T21:33:07.628593Z,acteon-state-redis,0.1.0,0,0,https://github.com/penserai/acteon,Redis state store and distributed lock backend for Acteon
+2026-12-30T21:33:08.833322Z,w3c-ebnf,0.1.0,0,0,https://github.com/johnwright/w3c-ebnf,A parser library for the W3C variant of Extended Backus-Naur Form (EBNF)
+2026-12-30T21:34:59.171516Z,velella-ebb,0.4.0-alpha.0,0,0,https://github.com/velella-sh/ebb,The open almanac of software end-of-life.
+2026-12-30T21:36:00.32904Z,wireduct,0.0.1,0,0,,Zero-I/O SSE wire framer and RFC 8259 duplicate-key JSON scanner.
+2026-12-30T21:38:23.607764Z,janiform,0.1.0,0,0,https://github.com/butterflyskies/janiform,"Janiform — embedded identity, sessions, policy and audit for Rust MCP apps."
+2026-12-30T21:38:42.786127Z,engross,0.0.0,0,0,https://github.com/artob/engross,Convert Markdown into legal PDFs (akin to Stripe Atlas paperwork).
+2026-12-30T21:41:38.361944Z,parquetrotaryengine-pages,0.2.0,0,0,https://git.gunnar.rs/nordisk/znippy-zoomies,"Decodes and encodes the footer and the pages of a Parquet file, as plain functions over bytes: the values go straight into the place that the caller gives. A part of parquetrotaryengine"
+2026-12-30T21:41:39.281023Z,parquetrotaryengine-tables,0.2.0,0,0,https://git.gunnar.rs/nordisk/znippy-zoomies,"Makes Arrow record batches of the memory that parquetrotaryengine has decoded into: a batch points into that memory, and keeps it for as long as it lives"
+2026-12-30T21:41:44.021477Z,parquetrotaryengine-engine,0.2.0,0,0,https://git.gunnar.rs/nordisk/znippy-zoomies,"The engine of parquetrotaryengine: it reads and writes many files on all cores of a machine with Linux, by io_uring. One thread orders the reads into chunks that are made once, a worker on each core…"
+2026-12-30T21:41:48.511881Z,parquetrotaryengine-lines,0.2.0,0,0,https://git.gunnar.rs/nordisk/znippy-zoomies,"Reads and writes CSV files and JSON files, a row a line, on all cores of a machine with Linux: a read gives Arrow record batches in the order of the files, with the types that the caller says, and a…"
+2026-12-30T21:43:07.327641Z,acteon-teams,0.1.0,0,0,https://github.com/penserai/acteon,Microsoft Teams provider for Acteon — posts messages via incoming webhooks
+2026-12-30T21:50:51.084531Z,rightkit-device-link-protocol,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Device link pairing, membership, transport contracts and replay state"
+2026-12-30T21:51:00.639789Z,rightkit-agent-tools-search,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Workspace file listing, text search and indexed symbol lookup for agent tools"
+2026-12-30T21:51:09.554327Z,rightkit-daemon-client,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Local service discovery client, connection pool and retry policy"
+2026-12-30T21:51:18.25Z,rightkit-agent-inbox,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Durable attention inbox, quiet hours and delivery decisions for agents"
+2026-12-30T21:51:28.074754Z,rightkit-daemon-ui,0.0.1,0,0,https://github.com/bogusyogi/rightkit,Owner pipe records and Windows desktop process supervision
+2026-12-30T21:53:07.797846Z,acteon-telegram,0.1.0,0,0,https://github.com/penserai/acteon,Telegram Bot provider for Acteon — sends messages via the Bot API sendMessage endpoint
+2026-12-30T21:56:13.855789Z,rightkit-tauri-window,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Tauri window visibility policy, presentation, geometry persistence and restore"
+2026-12-30T21:56:58.212573Z,cmdag,0.1.1,0,0,https://github.com/roboslone/cmdag,Run tasks from a predefined graph described in tasks.toml
+2026-12-30T21:59:44.387568Z,av-opus,0.1.0,0,0,https://github.com/rust-av/opus,Pure-Rust Opus decoder implemented from the Opus specifications
+2026-12-30T22:00:15.662246Z,peerdrop-localsend,0.1.0,0,0,https://github.com/Today20092/peerdrop,PeerDrop adapter: exchange files with the LocalSend app (protocol v2.1)
+2026-12-30T22:02:19.799217Z,evapod-core,0.0.1,0,0,https://github.com/cloudhal-dev/evapod,A part of evapod that promises nothing to others: anything in it can change with every version
+2026-12-30T22:02:21.30961Z,evapod,0.0.1,0,0,https://github.com/cloudhal-dev/evapod,"Puts your own web server on a public host name without opening a port, through a gateway of yours or Cloudflare"
+2026-12-30T22:03:07.465472Z,acteon-time,0.1.0,0,0,https://github.com/penserai/acteon,Shared clocks and explicit virtual time for Acteon
+2026-12-30T22:03:20.874625Z,asankov_my_crate,0.1.1,0,0,,A learning project
+2026-12-30T22:05:20.57496Z,otf-treeframe-nodes,0.1.0,0,0,https://github.com/Open-Tech-Foundation/TreeFrame,"The input tree for TreeFrame: node types, node paths, limits, errors and a strict JSON reader. Pure Rust, no unsafe."
+2026-12-30T22:06:07.202657Z,cyclotomic-exact,0.1.0,0,0,https://github.com/SuperInstance/cyclotomic-exact,"Exact arithmetic in cyclotomic fields Q(zeta_n): Phi_n reduction, conjugation, norm, interval-certified unit-distance decisions. Checked i128, no_std+alloc, zero deps, forbid(unsafe_code)."
+2026-12-30T22:06:58.496038Z,otf-treeframe-style,0.1.0,0,0,https://github.com/Open-Tech-Foundation/TreeFrame,"TreeFrame styling: base styles, CSS style objects and computed styles, with Tailwind v4 classes as an optional layer."
+2026-12-30T22:07:34.304177Z,otf-treeframe-layout,0.1.0,0,0,https://github.com/Open-Tech-Foundation/TreeFrame,"TreeFrame layout: the box tree, and block, inline, flex, grid and table layout of styled trees with real text shaping, and cutting it into pieces for pages."
+2026-12-30T22:07:54.294096Z,otf-treeframe-paint,0.1.0,0,0,https://github.com/Open-Tech-Foundation/TreeFrame,"TreeFrame painting: a laid-out page into a 2D-Engine scene, in CSS's painting order, and the element at a point."
+2026-12-30T22:08:33.916916Z,otf-treeframe,0.1.0,0,0,https://github.com/Open-Tech-Foundation/TreeFrame,"Lay out and paint a tree of HTML-like tags, styled with CSS properties or Tailwind classes, into a 2D scene, an image or SVG. Pure Rust, no unsafe, built for untrusted input."
+2026-12-30T22:09:50.516305Z,little_weirdo_gui,0.2.0,0,0,https://github.com/littleweirdo-studio/little-weirdo-gui,A no_std GUI library for 128x64 monochrome embedded displays
+2026-12-30T22:10:17.558741Z,abstracttui-iso,0.1.0,0,0,https://github.com/lpalbou/abstracttui,"Isometric tile scenes for AbstractTUI: diamond-grid maps with elevation, sprite atlas blitting with painter's-order depth, screen-to-tile picking, a fixed-timestep ticker and a terminal widget — the…"
+2026-12-30T22:13:07.348527Z,acteon-audit-memory,0.1.0,0,0,https://github.com/penserai/acteon,In-memory audit store backend for Acteon (dev/test)
