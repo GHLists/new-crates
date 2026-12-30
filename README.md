@@ -8,82 +8,51 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 17:19 UTC
+## Latest list — 2026-12-30 18:18 UTC
 
-New crates published between 2026-12-30 16:22 UTC and 2026-12-30 17:19 UTC.
+New crates published between 2026-12-30 17:19 UTC and 2026-12-30 18:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-30T17-19-06-50022Z.csv)
+[Full CSV](data/new-crates-2026-12-30T18-18-48-159347Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-30 16:23:37 | [framebind-widgets](https://crates.io/crates/framebind-widgets) | 0.1.0 | 0 | The theme tokens and basic widgets of Framebind: text, buttons, fields, scroll… |
-| 2026-12-30 16:25:29 | [tsplash-sys](https://crates.io/crates/tsplash-sys) | 0.2.1 | 0 | Bindings to tsplash, a speech recognition engine for Apple silicon that runs Co… |
-| 2026-12-30 16:25:47 | [gigantic](https://crates.io/crates/gigantic) | 0.1.0 | 0 | The installer for gigantic's tools, in progress; for now, the error kit they sh… |
-| 2026-12-30 16:28:48 | [reforge-aa-logparse](https://crates.io/crates/reforge-aa-logparse) | 0.1.0 | 0 | Parse individual AppArmor audit, kernel and syslog records offline with byte-pr… |
-| 2026-12-30 16:29:34 | [mil_ane_bridge](https://crates.io/crates/mil_ane_bridge) | 0.1.0 | 0 | Drop-in libBadAppleBridge replacement: the bad_apple_ane_* C ABI backed by mil_… |
-| 2026-12-30 16:31:31 | [musashi](https://crates.io/crates/musashi) | 0.1.0 | 0 | Musashi — clean-room Rust search TUI, docs service, and MCP server with a skill… |
-| 2026-12-30 16:32:15 | [mprisence-desktop](https://crates.io/crates/mprisence-desktop) | 1.12.0 | 0 | Desktop window and system tray for mprisence |
-| 2026-12-30 16:32:30 | [tenskit](https://crates.io/crates/tenskit) | 0.5.0 | 0 | Command-line tools for looking into tensor files: GGUF, safetensors and Hugging… |
-| 2026-12-30 16:33:33 | [framebind-look-glass](https://crates.io/crates/framebind-look-glass) | 0.1.0 | 0 | The Glass look for Framebind: the colours, type scale and control sizes of Appl… |
-| 2026-12-30 16:37:20 | [cpf-val](https://crates.io/crates/cpf-val) | 0.0.1 | 0 | Utility to validate CPF (Brazilian Individual Taxpayer ID) |
-| 2026-12-30 16:38:01 | [linocut](https://crates.io/crates/linocut) | 0.1.0 | 0 | Single-binary Open Graph share card generator for static site generators |
-| 2026-12-30 16:40:53 | [libmpv-rs](https://crates.io/crates/libmpv-rs) | 0.1.0 | 0 | Dynamic libmpv playback bridge, pure-Rust lofty media metadata/cover inspector,… |
-| 2026-12-30 16:40:55 | [nsh-mpv](https://crates.io/crates/nsh-mpv) | 0.1.0 | 0 | Dynamic libmpv playback engine, pure-Rust media metadata/cover inspector, and S… |
-| 2026-12-30 16:41:31 | [entailkit-theories](https://crates.io/crates/entailkit-theories) | 0.0.0 | 0 | Datatype values and the evaluation of sentences in finite structures for the En… |
-| 2026-12-30 16:43:36 | [framebind-windows](https://crates.io/crates/framebind-windows) | 0.1.0 | 0 | The Windows host of Framebind: runs a Framebind app in a Win32 window. |
-| 2026-12-30 16:44:24 | [cnpj-fmt](https://crates.io/crates/cnpj-fmt) | 0.0.1 | 0 | Utility to format CNPJ (Brazilian Business Tax ID) |
-| 2026-12-30 16:44:59 | [cnpj-val](https://crates.io/crates/cnpj-val) | 0.0.1 | 0 | Utility to validate CNPJ (Brazilian Business Tax ID) |
-| 2026-12-30 16:45:25 | [mathscribe](https://crates.io/crates/mathscribe) | 0.1.0 | 0 | Evaluate calculations once and publish worked equations, tables and chart data… |
-| 2026-12-30 16:46:26 | [cnpj-gen](https://crates.io/crates/cnpj-gen) | 0.0.1 | 0 | Utility to generate valid CNPJ (Brazilian Business Tax ID) |
-| 2026-12-30 16:47:31 | [cpf-utils](https://crates.io/crates/cpf-utils) | 0.0.1 | 0 | Utilities to deal with CPF (Brazilian Individual Taxpayer ID) |
-| 2026-12-30 16:48:40 | [cnpj-utils](https://crates.io/crates/cnpj-utils) | 0.0.1 | 0 | Utilities to deal with CNPJ (Brazilian Business Tax ID) |
-| 2026-12-30 16:48:57 | [vk-evolve](https://crates.io/crates/vk-evolve) | 0.3.0 | 0 | Diagnose slow Vulkan inference in llama.cpp and whisper.cpp, profile ggml-vulka… |
-| 2026-12-30 16:50:08 | [gtk4-tree-table](https://crates.io/crates/gtk4-tree-table) | 0.1.0 | 0 | Reusable GTK 4 ColumnView wrapper supporting Flat and Tree modes, mementos, and… |
-| 2026-12-30 16:50:13 | [reforge-aa-policy-lexer](https://crates.io/crates/reforge-aa-policy-lexer) | 0.1.0 | 0 | Scan AppArmor 4.1 policy bytes offline into tokens, source spans and diagnostic… |
-| 2026-12-30 16:50:52 | [papiro-core](https://crates.io/crates/papiro-core) | 0.2.0 | 0 | Gera PDF a partir de template HTML/CSS com ${placeholders} e dados JSON, sem na… |
-| 2026-12-30 16:50:55 | [papiro](https://crates.io/crates/papiro) | 0.2.0 | 0 | Linha de comando que gera PDF a partir de template HTML/CSS e dados JSON, sem n… |
-| 2026-12-30 16:51:41 | [br-utils](https://crates.io/crates/br-utils) | 0.0.1 | 0 | Utilities to deal with Brazilian documents (CPF and CNPJ) |
-| 2026-12-30 16:53:39 | [framebind-desktop](https://crates.io/crates/framebind-desktop) | 0.1.0 | 0 | The desktop facade of Framebind: a one-line app! macro makes an app for Windows… |
-| 2026-12-30 16:59:10 | [hid-device](https://crates.io/crates/hid-device) | 0.1.0 | 0 | Pure-Rust USB HID 1.11 Report Descriptor parser, bit-exact report codec, cross-… |
-| 2026-12-30 16:59:12 | [nsh-hid](https://crates.io/crates/nsh-hid) | 0.1.0 | 0 | Cross-platform USB HID Report Descriptor parser, HID device I/O, hotplug watche… |
-| 2026-12-30 17:00:57 | [lucena](https://crates.io/crates/lucena) | 0.1.0 | 0 | Chess rules for standard chess: bitboards, legal move generation, FEN, SAN, UCI… |
-| 2026-12-30 17:01:00 | [lucena-edwards](https://crates.io/crates/lucena-edwards) | 0.1.0 | 0 | Streaming PGN reader with a visitor interface, built on lucena. |
-| 2026-12-30 17:01:03 | [lucena-luigi](https://crates.io/crates/lucena-luigi) | 0.1.0 | 0 | Tools around PGN files, built on edwards: files opened as UTF-8 whatever their… |
-| 2026-12-30 17:02:51 | [swarmed-protocol](https://crates.io/crates/swarmed-protocol) | 0.4.41 | 0 | What a Swarmed host and its phone app say to each other; its API is not stable |
-| 2026-12-30 17:03:28 | [framebind-cli](https://crates.io/crates/framebind-cli) | 0.1.0 | 0 | The framebind tool: creates, checks, builds and runs a Framebind app by running… |
-| 2026-12-30 17:04:29 | [qwell](https://crates.io/crates/qwell) | 0.0.3 | 0 | The one-dimensional Schrödinger equation in an infinite well: eigenstates, pote… |
-| 2026-12-30 17:06:07 | [roka-builder](https://crates.io/crates/roka-builder) | 0.1.0 | 0 | Build OCI images on Linux from Dockerfiles, local files and byte buffers withou… |
-| 2026-12-30 17:06:07 | [roka-oci](https://crates.io/crates/roka-oci) | 0.1.0 | 0 | Rootless OCI runtime and client for Roka |
-| 2026-12-30 17:06:08 | [roka](https://crates.io/crates/roka) | 0.1.0 | 0 | A rootless container engine for Linux |
-| 2026-12-30 17:06:09 | [roka-run](https://crates.io/crates/roka-run) | 0.1.0 | 0 | Native Linux container launcher for Roka |
-| 2026-12-30 17:06:29 | [winelib-bindgen](https://crates.io/crates/winelib-bindgen) | 0.2.0 | 0 | Generate raw Windows imports for Linux x86 and x86-64 Winelib |
-| 2026-12-30 17:06:30 | [winelib-macros](https://crates.io/crates/winelib-macros) | 0.2.0 | 0 | Windows callback entry points for Linux x86 and x86-64 Winelib |
-| 2026-12-30 17:06:33 | [cargo-winelib](https://crates.io/crates/cargo-winelib) | 0.2.0 | 0 | Build native Winelib and WoW64 applications from Rust on Linux |
-| 2026-12-30 17:06:34 | [winelib](https://crates.io/crates/winelib) | 0.2.0 | 0 | Native Winelib callbacks and an optional Linux x86-64 WoW64 runtime |
-| 2026-12-30 17:08:31 | [nibkeep-tls](https://crates.io/crates/nibkeep-tls) | 0.5.0 | 0 | TLS's post-quantum key exchange for NibKeep: ring's crypto provider with X25519… |
-| 2026-12-30 17:08:39 | [nibkeep-versions](https://crates.io/crates/nibkeep-versions) | 0.5.0 | 0 | How the contents of a file's versions are put together, for NibKeep: recipes, a… |
-| 2026-12-30 17:08:50 | [nibkeep-files](https://crates.io/crates/nibkeep-files) | 0.5.0 | 0 | Where the files and folders of a NibKeep space are, what a deletion takes, and… |
-| 2026-12-30 17:08:53 | [nibkeep-relay](https://crates.io/crates/nibkeep-relay) | 0.5.0 | 0 | nibrelay's server for NibKeep: forwards connections between replicas on iroh's… |
-| 2026-12-30 17:09:01 | [nibkeep-relay-cli](https://crates.io/crates/nibkeep-relay-cli) | 0.5.0 | 0 | nibrelay, NibKeep's relay: forwards connections between devices that cannot rea… |
-| 2026-12-30 17:09:01 | [narthex-tools](https://crates.io/crates/narthex-tools) | 0.0.0 | 0 | Placeholder Rust crate |
-| 2026-12-30 17:09:06 | [niri-dash-board](https://crates.io/crates/niri-dash-board) | 1.0.0-rc.2 | 0 | The dashboard without its tiles: the grid, placement, autolayout and keyboard n… |
-| 2026-12-30 17:09:08 | [niri-dash-system](https://crates.io/crates/niri-dash-system) | 1.0.0-rc.2 | 0 | The system niri-dash runs on: one actor per applet, behind command and event en… |
-| 2026-12-30 17:09:12 | [niri-dash](https://crates.io/crates/niri-dash) | 1.0.0-rc.2 | 0 | A fullscreen widget dashboard for niri: clock, calendar, windows, wifi, bluetoo… |
-| 2026-12-30 17:09:28 | [reelback-driver-tokio](https://crates.io/crates/reelback-driver-tokio) | 0.2.0 | 0 | Bounded Tokio transport driver primitives for Reelback. |
-| 2026-12-30 17:10:33 | [camel-guard](https://crates.io/crates/camel-guard) | 0.1.0 | 0 | camel/guard@0: tear-free guard state (single packed 64-bit word with a computed… |
-| 2026-12-30 17:11:28 | [ralvah-pdf](https://crates.io/crates/ralvah-pdf) | 0.1.0 | 0 | Native Rust PDF toolkit (20+ operations) and 4-stage geometric PDF layout recon… |
-| 2026-12-30 17:11:43 | [ralvah-ocr](https://crates.io/crates/ralvah-ocr) | 0.1.0 | 0 | Cross-platform Rust multilingual PP-OCRv5 engine with optional GPU acceleration… |
-| 2026-12-30 17:12:00 | [ralvah-office](https://crates.io/crates/ralvah-office) | 0.1.0 | 0 | Pure-Rust DOCX, XLSX, PPTX, ODT, ODP, RTF, CSV, HTML, Markdown, and TXT engine… |
-| 2026-12-30 17:12:01 | [cavy-core](https://crates.io/crates/cavy-core) | 0.1.0 | 0 | CV data model, Typst generator, share links and zip export |
-| 2026-12-30 17:12:04 | [cavy-render](https://crates.io/crates/cavy-render) | 0.1.0 | 0 | Compiles generated Typst files to SVG pages and PDF, in memory |
-| 2026-12-30 17:12:07 | [cavy](https://crates.io/crates/cavy) | 0.1.0 | 0 | Build CVs and cover letters as PDF or Word from Cavy files |
-| 2026-12-30 17:14:16 | [laravel-rust-jalali](https://crates.io/crates/laravel-rust-jalali) | 0.1.0 | 0 | Jalali (Solar Hijri) calendar package for Laravel Rust |
-| 2026-12-30 17:15:51 | [newt-mcp-config](https://crates.io/crates/newt-mcp-config) | 0.9.0 | 0 | Newt-Agent MCP configuration — server discovery, admission, and the secret-by-r… |
-| 2026-12-30 17:16:38 | [newt-policy](https://crates.io/crates/newt-policy) | 0.9.0 | 0 | Newt-Agent policy layer: caveats, permission requests and decisions, danger tie… |
-| 2026-12-30 17:16:39 | [vc_core](https://crates.io/crates/vc_core) | 0.8.0 | 0 | Shared connection and session handling for the vim_rs and vc_auto vSphere clien… |
-| 2026-12-30 17:17:32 | [vc_auto](https://crates.io/crates/vc_auto) | 0.8.0 | 0 | Rust client for the VMware vSphere Automation API, async and blocking |
-| 2026-12-30 17:18:04 | [newt-router](https://crates.io/crates/newt-router) | 0.9.0 | 0 | Newt-Agent tier router: the Tier vocabulary and the heuristic that classifies a… |
-| 2026-12-30 17:18:34 | [cadmustera](https://crates.io/crates/cadmustera) | 0.1.0 | 0 | Local-first document extraction by Novastera (https://novastera.com): PDF, Offi… |
+| 2026-12-30 17:19:55 | [renhdrum](https://crates.io/crates/renhdrum) | 0.9.1 | 0 | Real-time Nintendo Switch HD Rumble & Sony DualSense audio haptics engine in Ru… |
+| 2026-12-30 17:21:39 | [kevred](https://crates.io/crates/kevred) | 0.1.0 | 0 | Solana-native CLI for signing and verifying OCI images |
+| 2026-12-30 17:22:02 | [libnfc](https://crates.io/crates/libnfc) | 0.1.0 | 0 | Pure-Rust NFC Forum NDEF codec, Type 2/4 Tag framing, ISO/IEC 7816-4 APDU & ATR… |
+| 2026-12-30 17:22:04 | [nsh-nfc](https://crates.io/crates/nsh-nfc) | 0.1.0 | 0 | Pure-Rust NFC Forum NDEF codec, ISO/IEC 7816-4 APDU & Type 4 Tag engine, and dy… |
+| 2026-12-30 17:24:20 | [puzzle-encoder](https://crates.io/crates/puzzle-encoder) | 0.1.0 | 0 | encoding puzzles in binary format for `mat-in-1` |
+| 2026-12-30 17:26:28 | [hephaestus-ir](https://crates.io/crates/hephaestus-ir) | 0.1.0 | 0 | Compute-only typed SSA IR over mnemosyne-arena and DialectScalar emitting SPIR-… |
+| 2026-12-30 17:28:49 | [derivecheck](https://crates.io/crates/derivecheck) | 1.0.0 | 0 | Test a derive macro against structs and enums that are valid Rust but hard to h… |
+| 2026-12-30 17:30:44 | [jsonpathz](https://crates.io/crates/jsonpathz) | 1.0.0 | 0 | Pure-safe-Rust, trait-generic RFC 9535 JSONPath and RFC 9485 I-Regexp engine wi… |
+| 2026-12-30 17:33:22 | [esp8266-sys](https://crates.io/crates/esp8266-sys) | 0.1.0 | 0 | Hand-written bindings to the parts of the ESP8266 NONOS SDK this project uses |
+| 2026-12-30 17:35:05 | [esp8266-bootloader](https://crates.io/crates/esp8266-bootloader) | 0.1.0 | 0 | rBoot compatible boot config, image checks, trial boot and updater |
+| 2026-12-30 17:35:06 | [laravel-rust-saloon](https://crates.io/crates/laravel-rust-saloon) | 0.1.0 | 0 | Build API integrations and SDKs for Laravel Rust with connectors and requests,… |
+| 2026-12-30 17:35:21 | [esp8266-tiny-sdk](https://crates.io/crates/esp8266-tiny-sdk) | 0.1.0 | 0 | Reusable no_std Rust components for ESP8266: GPIO, logging, runtime, Wi-Fi, and… |
+| 2026-12-30 17:35:37 | [uni-llm-client](https://crates.io/crates/uni-llm-client) | 0.1.0 | 0 | Universal async client for OpenAI, Anthropic, Gemini, Ollama and DeepSeek LLM A… |
+| 2026-12-30 17:37:43 | [esp8266-tiny-sdk-build](https://crates.io/crates/esp8266-tiny-sdk-build) | 0.1.0 | 0 | Host-side build helpers for ESP8266 firmware crates. |
+| 2026-12-30 17:38:53 | [solitary-json](https://crates.io/crates/solitary-json) | 0.1.0 | 0 | SIMD-accelerated JSON parser and serializer with serde support |
+| 2026-12-30 17:40:25 | [strapdown-geonav](https://crates.io/crates/strapdown-geonav) | 0.1.0 | 0 | Experimental geophysical anomaly navigation (gravity and magnetic map aiding) f… |
+| 2026-12-30 17:40:27 | [strapdown-sim](https://crates.io/crates/strapdown-sim) | 1.0.0 | 0 | Command-line simulator for strapdown inertial navigation: dead reckoning, GNSS-… |
+| 2026-12-30 17:42:58 | [agent-question](https://crates.io/crates/agent-question) | 0.1.0 | 0 | Asynchronous human-in-the-loop question queue, TUI, and agent extension |
+| 2026-12-30 17:50:02 | [rtci-webidl](https://crates.io/crates/rtci-webidl) | 0.1.0 | 0 | W3C WebRTC 1.0 JavaScript WebIDL layer and TypeScript declarations for rtci-hos… |
+| 2026-12-30 17:53:06 | [retro_codec](https://crates.io/crates/retro_codec) | 0.1.0 | 0 | Lossless, zero latency video codec for the RGB555 and RGB565 frames of retro ga… |
+| 2026-12-30 17:53:10 | [retro_codec_cli](https://crates.io/crates/retro_codec_cli) | 0.1.0 | 0 | Command line tool that stores retro game recordings losslessly with the video c… |
+| 2026-12-30 17:53:11 | [milly-macros](https://crates.io/crates/milly-macros) | 0.1.0 | 0 | Attribute and derive macros for Discord.rs |
+| 2026-12-30 17:53:14 | [milly](https://crates.io/crates/milly) | 0.1.0 | 0 | A Rust library for writing Discord bots that feels like discord.py |
+| 2026-12-30 17:58:39 | [un-fleet](https://crates.io/crates/un-fleet) | 0.1.0 | 0 | Inspect, synchronize and check independent Git repositories from a TOML invento… |
+| 2026-12-30 18:02:50 | [weight-audit-kit](https://crates.io/crates/weight-audit-kit) | 0.1.0 | 0 | End-to-end weight-edit audit pipeline: journal concurrent editor lanes, merge t… |
+| 2026-12-30 18:09:11 | [fop-context](https://crates.io/crates/fop-context) | 0.2.0 | 0 | Limits, cancellation, deadlines and events of a job of the fop XSL-FO processor |
+| 2026-12-30 18:09:44 | [moqi](https://crates.io/crates/moqi) | 0.0.0 | 0 | Media over QUIC - Integration |
+| 2026-12-30 18:10:01 | [fop-resources](https://crates.io/crates/fop-resources) | 0.2.0 | 0 | URIs, access policy, resource loading and image decoding for the fop XSL-FO pro… |
+| 2026-12-30 18:10:34 | [auv-video](https://crates.io/crates/auv-video) | 0.0.46 | 0 | Application Use Via... script-able OS automation library |
+| 2026-12-30 18:10:49 | [fop-fonts](https://crates.io/crates/fop-fonts) | 0.2.0 | 0 | Font selection, fallback, shaping, metrics and subsetting for the fop XSL-FO pr… |
+| 2026-12-30 18:11:11 | [test-data-kit](https://crates.io/crates/test-data-kit) | 0.4.1 | 0 | A generator for test data requiring checksums and specific formats. |
+| 2026-12-30 18:12:47 | [fop-xslt](https://crates.io/crates/fop-xslt) | 0.2.0 | 0 | XSLT transformation to XSL-FO inside the program, for the fop XSL-FO processor |
+| 2026-12-30 18:12:57 | [moqh](https://crates.io/crates/moqh) | 0.0.0 | 0 | Media over QUIC - High Profile |
+| 2026-12-30 18:14:30 | [moqj](https://crates.io/crates/moqj) | 0.0.0 | 0 | Media over QUIC - Javascript |
+| 2026-12-30 18:15:53 | [moqk](https://crates.io/crates/moqk) | 0.0.0 | 0 | Media over QUIC - Kia |
+| 2026-12-30 18:16:30 | [xtop-addon-api](https://crates.io/crates/xtop-addon-api) | 0.0.1 | 0 | Protocol-only addon contract for xtop: data model, manifests and wire formats |
+| 2026-12-30 18:16:37 | [xtop-layer-api](https://crates.io/crates/xtop-layer-api) | 0.0.1 | 0 | Protocol-only layer contract for xtop: manifests, scenes, requests and runtime… |
 
 ## Data source
 

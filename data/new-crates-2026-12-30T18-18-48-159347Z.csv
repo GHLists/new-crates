@@ -1,0 +1,38 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T17:19:55.13372Z,renhdrum,0.9.1,0,0,https://github.com/trzz1214/RenHDrum,Real-time Nintendo Switch HD Rumble & Sony DualSense audio haptics engine in Rust with an allocation-free per-sample/tick C ABI
+2026-12-30T17:21:39.303819Z,kevred,0.1.0,0,0,https://github.com/kevredlabs/kevred,Solana-native CLI for signing and verifying OCI images
+2026-12-30T17:22:02.719116Z,libnfc,0.1.0,0,0,https://github.com/honsunrise/libnfc,"Pure-Rust NFC Forum NDEF codec, Type 2/4 Tag framing, ISO/IEC 7816-4 APDU & ATR parser, and dynamic PC/SC smart-card reader bridge"
+2026-12-30T17:22:04.563129Z,nsh-nfc,0.1.0,0,0,https://github.com/honsunrise/libnfc,"Pure-Rust NFC Forum NDEF codec, ISO/IEC 7816-4 APDU & Type 4 Tag engine, and dynamic PC/SC reader bridge for Native Shell"
+2026-12-30T17:24:20.957149Z,puzzle-encoder,0.1.0,0,0,https://git.sr.ht/~asibahi/mat,encoding puzzles in binary format for `mat-in-1`
+2026-12-30T17:26:28.261433Z,hephaestus-ir,0.1.0,0,0,https://github.com/ryancinsight/hephaestus.git,"Compute-only typed SSA IR over mnemosyne-arena and DialectScalar emitting SPIR-V 1.3, Metal MSL 2.3, DX12 HLSL SM 6.0, NVIDIA PTX 7.8, and WGSL directly with zero naga or GPU driver dependencies."
+2026-12-30T17:28:49.053705Z,derivecheck,1.0.0,0,0,https://github.com/fernandodilland/derivecheck,"Test a derive macro against structs and enums that are valid Rust but hard to handle: shadowed prelude, raw names, packed, no_implicit_prelude..."
+2026-12-30T17:30:44.839644Z,jsonpathz,1.0.0,0,0,https://git.zeropier.com/zeropier/jsonpathz,"Pure-safe-Rust, trait-generic RFC 9535 JSONPath and RFC 9485 I-Regexp engine with iterative bounded execution."
+2026-12-30T17:33:22.609443Z,esp8266-sys,0.1.0,0,0,https://github.com/sanjeevprasad/esp8266-tiny-sdk,Hand-written bindings to the parts of the ESP8266 NONOS SDK this project uses
+2026-12-30T17:35:05.629093Z,esp8266-bootloader,0.1.0,0,0,https://github.com/sanjeevprasad/esp8266-tiny-sdk,"rBoot compatible boot config, image checks, trial boot and updater"
+2026-12-30T17:35:06.821925Z,laravel-rust-saloon,0.1.0,0,0,https://github.com/deinte/laravel-rust-saloon,"Build API integrations and SDKs for Laravel Rust with connectors and requests, in the style of Saloon PHP"
+2026-12-30T17:35:21.045513Z,esp8266-tiny-sdk,0.1.0,0,0,https://github.com/sanjeevprasad/esp8266-tiny-sdk,"Reusable no_std Rust components for ESP8266: GPIO, logging, runtime, Wi-Fi, and OTA updates."
+2026-12-30T17:35:37.454499Z,uni-llm-client,0.1.0,0,0,https://github.com/bingo347/uni-llm-client,"Universal async client for OpenAI, Anthropic, Gemini, Ollama and DeepSeek LLM APIs behind a single unified interface"
+2026-12-30T17:37:43.06453Z,esp8266-tiny-sdk-build,0.1.0,0,0,https://github.com/sanjeevprasad/esp8266-tiny-sdk,Host-side build helpers for ESP8266 firmware crates.
+2026-12-30T17:38:53.804415Z,solitary-json,0.1.0,0,0,https://github.com/lxl66566/solitary-json,SIMD-accelerated JSON parser and serializer with serde support
+2026-12-30T17:40:25.949681Z,strapdown-geonav,0.1.0,0,0,https://github.com/jbrodovsky/strapdown-rs,Experimental geophysical anomaly navigation (gravity and magnetic map aiding) for strapdown inertial navigation systems.
+2026-12-30T17:40:27.880857Z,strapdown-sim,1.0.0,0,0,https://github.com/jbrodovsky/strapdown-rs,"Command-line simulator for strapdown inertial navigation: dead reckoning, GNSS-aided filtering (EKF/UKF/ESKF/particle), and GNSS degradation scenarios."
+2026-12-30T17:42:58.169607Z,agent-question,0.1.0,0,0,https://github.com/DerekStride/agent-question,"Asynchronous human-in-the-loop question queue, TUI, and agent extension"
+2026-12-30T17:50:02.45215Z,rtci-webidl,0.1.0,0,0,https://github.com/rtci-dev/rtci-host,W3C WebRTC 1.0 JavaScript WebIDL layer and TypeScript declarations for rtci-host embedders
+2026-12-30T17:53:06.86513Z,retro_codec,0.1.0,0,0,https://github.com/LimoDerEchte/retro_codec,"Lossless, zero latency video codec for the RGB555 and RGB565 frames of retro game consoles"
+2026-12-30T17:53:10.80498Z,retro_codec_cli,0.1.0,0,0,https://github.com/LimoDerEchte/retro_codec,Command line tool that stores retro game recordings losslessly with the video codec retro_codec
+2026-12-30T17:53:11.436628Z,milly-macros,0.1.0,0,0,https://github.com/Ecl4ts/Milly,Attribute and derive macros for Discord.rs
+2026-12-30T17:53:14.124863Z,milly,0.1.0,0,0,https://github.com/Ecl4ts/Milly,A Rust library for writing Discord bots that feels like discord.py
+2026-12-30T17:58:39.807379Z,un-fleet,0.1.0,0,0,https://github.com/usagi/un-fleet,"Inspect, synchronize and check independent Git repositories from a TOML inventory"
+2026-12-30T18:02:50.364491Z,weight-audit-kit,0.1.0,0,0,https://github.com/SuperInstance/weight-audit-kit,"End-to-end weight-edit audit pipeline: journal concurrent editor lanes, merge their regions with provenance, certify quantization fidelity, emit a verdict-log/run/v1 record and seal the artifacts in…"
+2026-12-30T18:09:11.758989Z,fop-context,0.2.0,0,0,https://github.com/cool-japan/fop,"Limits, cancellation, deadlines and events of a job of the fop XSL-FO processor"
+2026-12-30T18:09:44.915826Z,moqi,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - Integration
+2026-12-30T18:10:01.527982Z,fop-resources,0.2.0,0,0,https://github.com/cool-japan/fop,"URIs, access policy, resource loading and image decoding for the fop XSL-FO processor"
+2026-12-30T18:10:34.797522Z,auv-video,0.0.46,0,0,https://github.com/moeru-ai/auv,Application Use Via... script-able OS automation library
+2026-12-30T18:10:49.556209Z,fop-fonts,0.2.0,0,0,https://github.com/cool-japan/fop,"Font selection, fallback, shaping, metrics and subsetting for the fop XSL-FO processor"
+2026-12-30T18:11:11.22136Z,test-data-kit,0.4.1,0,0,https://github.com/luth1um/test-data-kit,A generator for test data requiring checksums and specific formats.
+2026-12-30T18:12:47.982717Z,fop-xslt,0.2.0,0,0,https://github.com/cool-japan/fop,"XSLT transformation to XSL-FO inside the program, for the fop XSL-FO processor"
+2026-12-30T18:12:57.496129Z,moqh,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - High Profile
+2026-12-30T18:14:30.228468Z,moqj,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - Javascript
+2026-12-30T18:15:53.433726Z,moqk,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - Kia
+2026-12-30T18:16:30.152655Z,xtop-addon-api,0.0.1,0,0,https://github.com/xtop-cli/api,"Protocol-only addon contract for xtop: data model, manifests and wire formats"
+2026-12-30T18:16:37.511415Z,xtop-layer-api,0.0.1,0,0,https://github.com/xtop-cli/api,"Protocol-only layer contract for xtop: manifests, scenes, requests and runtime providers"
