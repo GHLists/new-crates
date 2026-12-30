@@ -1,0 +1,43 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T00:20:56.145543Z,gel-archive,0.0.0,0,0,,Reserved for the GEL (Graph Expression Language) project. This release holds the name only; it contains no code.
+2026-12-30T00:22:22.739716Z,reforge-aa-supported-features,0.1.0,0,0,,"Replay Debian AppArmor compiler feature decisions from recorded kernel and policy support answers, including ABI fallback."
+2026-12-30T00:24:38.005143Z,three-cuda,0.6.0,0,0,https://github.com/Yashhh999/three-rs,"Optional NVIDIA CUDA compute accelerator for three-rs: zero-copy Vulkan-CUDA interop, batched skinning, morph blending, 100k-instance transforms"
+2026-12-30T00:31:57.484787Z,bevaring,0.0.0,0,0,,Customer touchpoint intelligence and execution for B2B software companies.
+2026-12-30T00:34:43.643442Z,three-wgpu,0.6.0,0,0,https://github.com/Yashhh999/three-rs,"WebGPU renderer: pipeline/bind-group caches, render lists, shadows, MSAA, render targets, headless"
+2026-12-30T00:38:07.821081Z,plydex,0.1.0,0,0,https://github.com/MatWunder/plydex,Finds the opening positions where a chess player loses points
+2026-12-30T00:38:08.697396Z,plydex-fetch,0.1.0,0,0,https://github.com/MatWunder/plydex,Downloads the games of a player from Lichess and Chess.com
+2026-12-30T00:38:10.837145Z,plydex-cli,0.1.0,0,0,https://github.com/MatWunder/plydex,Finds the opening positions where a chess player loses points
+2026-12-30T00:38:15.968951Z,degu-gfx,0.1.0,0,0,https://github.com/sebastianolmos/degu,Cross-platform Rust and wgpu rendering library
+2026-12-30T00:40:38.642901Z,vllm-cpp-triton-aot,0.0.3-pre.2,0,0,https://github.com/querymt/vllm-cpp-rs,Pre-generated Triton AOT kernel build inputs for vllm-cpp-sys
+2026-12-30T00:44:42.537864Z,three-loaders,0.6.0,0,0,https://github.com/Yashhh999/three-rs,"Asset loaders: GLTF (built-in Meshopt/Draco decoders, KTX2 hook), OBJ, FBX, STL, PLY, HDR, EXR"
+2026-12-30T00:46:02.742456Z,fy-std,0.4.0,0,0,https://github.com/terror/fy,Standard library for the fy language
+2026-12-30T00:46:39.246561Z,jmapsync-rs,0.3.0,0,0,https://sr.ht/~nwgh/jmapsync-rs,JMAP integration for notmuch mail
+2026-12-30T00:46:41.278258Z,t3wire,0.1.1,0,0,https://github.com/conao3/rust-t3wire,Stream T3 Code state as NDJSON and dispatch commands from headless frontends
+2026-12-30T00:47:06.124263Z,sloptrap,0.1.0,0,0,https://github.com/MuhammadSadiyev/sloptrap,Deterministic Rust + tree-sitter diff gate that traps AI coding slop in milliseconds with 0 LLM tokens.
+2026-12-30T00:49:57.99987Z,rig-vector-stores,0.48.0-rc.4,0,0,https://github.com/0xPlaygrounds/rig,Feature-gated vector stores for Rig
+2026-12-30T00:54:13.801564Z,solana-bls,0.0.0,0,0,https://github.com/blueshift-gg/solana-bls,"BLS12-381 signature verification for Solana programs: RFC 9380 hash-to-G2 checked from client hints, plus the SIMD-0388 syscalls."
+2026-12-30T00:54:46.076451Z,three-addons,0.6.0,0,0,https://github.com/Yashhh999/three-rs,"Controls, post-processing, helpers, RoomEnvironment and the headless visual-parity harness"
+2026-12-30T00:55:03.95167Z,yoagent-plugins,0.1.0-dev.1,0,0,https://github.com/yologdev/yoagent,"Run yoagent extensions outside the agent's process, in any language: one yoagent Extension per plugin, speaking a small request/reply protocol"
+2026-12-30T00:55:29.738211Z,wishbone,0.0.0-reserved,0,0,,"Name reservation for Wishbone, a numerical computing project in development. This prerelease has no API."
+2026-12-30T00:56:30.966134Z,flambeau,0.0.1,0,0,https://github.com/menezis-ai/flambeau,Document-owned graph and hybrid retrieval primitives for Flambeau (Tantivy query compiler and diacritic folding)
+2026-12-30T00:58:05.266724Z,bevy_blended_tilemap,0.1.0,0,0,https://github.com/FreddyWordingham/bevy_blended_tilemap,A Bevy plugin for GPU-accelerated 2D terrain blending across tilemap chunks
+2026-12-30T00:58:56.269127Z,ride-kernel,0.1.2-rc.2,0,0,https://github.com/sheason2019/Ride,Pure WASIp3 microkernel host and Zenoh/OCI module runtime for Ride.
+2026-12-30T00:58:58.331545Z,ride-ratatui,0.1.2-rc.2,0,0,https://github.com/sheason2019/Ride,Declarative Terminal DOM engine and two-tier Ratatui/taffy host shell for Ride (ride:ratatui@0.1.2).
+2026-12-30T00:59:00.426229Z,ride-cli,0.1.2-rc.2,0,0,https://github.com/sheason2019/Ride,CLI and terminal UI client/central host for Ride workspaces.
+2026-12-30T01:05:53.246899Z,wavegraph-vocoder,0.3.0,0,0,https://github.com/wavegraph-audio/wavegraph,Allocation-free stereo time stretching and pitch shifting with identity phase locking
+2026-12-30T01:06:33.630883Z,rig-computer-use,0.48.0-rc.4,0,0,https://github.com/0xPlaygrounds/rig,"Optional rig-harness plugins: the user's own computer in an agent's hands, and a fox in the corner to write to the orchestrator through, on Linux and macOS, and on Linux a virtual desktop for each ag…"
+2026-12-30T01:06:43.454868Z,lldp-wire,0.2.1,0,0,https://github.com/jkmassel/lldp,"LLDP (IEEE 802.1AB) frame parser and builder: no_std, no allocation, no dependencies"
+2026-12-30T01:06:46.783683Z,lldp-agent,0.2.1,0,0,https://github.com/jkmassel/lldp,"LLDP (IEEE 802.1AB) neighbour table and transmit timing for one port: no_std, no allocation"
+2026-12-30T01:09:08.256125Z,rig-plugins,0.48.0-rc.4,0,0,https://github.com/0xPlaygrounds/rig,"Optional Rig plugins for folded tool output, world inspection, HTTP recording and waits."
+2026-12-30T01:09:16.578223Z,three-rs-engine,0.6.0,0,0,https://github.com/Yashhh999/three-rs,"A high-performance 1:1 Rust + wgpu rewrite of Three.js — math, scene graph, geometries, materials, lights, animation, TSL compiler, WebGPU renderer, loaders, and addons."
+2026-12-30T01:10:05.177185Z,tknz,0.1.0,0,0,https://github.com/kryptic-sh/tknz,Pure-Rust tokenizer for LLMs (GGUF & HuggingFace tokenizer.json)
+2026-12-30T01:19:21.686194Z,sessiontower-core,0.1.0,0,0,https://github.com/CHOOSLA/sessiontower,"Session discovery, parsing, search and relay logic shared by every front-end"
+2026-12-30T01:19:38.332215Z,sessiontower,0.1.0,0,0,https://github.com/CHOOSLA/sessiontower,"Find, resume and relay AI coding-agent sessions from one terminal list"
+2026-12-30T01:21:51.462744Z,antimeridian,1.0.0,0,0,https://github.com/fernandodilland/antimeridian,"Cut lines and polygons that cross the 180° meridian into pieces that do not, as RFC 7946 asks, and give their bounding box"
+2026-12-30T01:21:54.225524Z,arcfit,1.0.0,0,0,https://github.com/fernandodilland/arcfit,"Turns a path of many short lines into a few arcs and lines, and never goes further than the tolerance"
+2026-12-30T01:21:56.727041Z,circstat,1.0.1,0,0,https://github.com/fernandodilland/circstat,"Statistics of angles, hours of the day and everything that starts again: mean, deviation, and if they really concentrate"
+2026-12-30T01:21:58.916484Z,randfixedsum,1.0.0,0,0,https://github.com/fernandodilland/randfixedsum,"Random numbers that add up to a total, each one between two limits, with all the combinations equally likely"
+2026-12-30T01:22:01.507268Z,waterfill,1.0.0,0,0,https://github.com/fernandodilland/waterfill,"Divides a limited resource fairly: nobody gets more than what they want, and what is left goes to the others"
+2026-12-30T01:22:21.85516Z,openmdp-messages,0.1.0,0,0,https://github.com/OpenMDP/openmdp,"Whole messages over MDP: split, confirmed, sent again and kept through a restart (spec 08)."
+2026-12-30T01:22:29.067426Z,calametra-sdk,0.3.2,0,0,,Zero-dependency native VMCALL/MMIO/WASM SDK for the Calametra System Runtime
+2026-12-30T01:22:30.753057Z,calametra-wasm,0.3.2,0,0,,Zero-dependency WASM peripheral model SDK for the Calametra System Runtime
