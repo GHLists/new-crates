@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T07:22:54.858705Z,laravel-rust-state-machine,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-state-machine,"Rust port of symfony/workflow: weighted workflows and single-state transitions for Laravel. Community package, not affiliated with Laravel."
+2026-12-30T07:22:58.833586Z,bhote-agent-audit,0.1.0,0,0,https://github.com/nixpt/bhote,"Capability-based sentinel that audits and repairs AI-agent permission/settings config across ~/.claude, ~/.cece, and ~/.config/opencode"
+2026-12-30T07:23:34.825413Z,entropa-egress,0.2.0,0,0,https://github.com/aimozart/entropa-gate,"Egress Guard engine (EG1): a deterministic, offline check of every outbound model or tool request: detectors, redaction, tier policy, fail closed, hash-only records."
+2026-12-30T07:23:39.419454Z,entropa-witness,0.2.0,0,0,https://github.com/aimozart/entropa-gate,"Checkpoint witness core: checks that a log's signed checkpoint extends the last one accepted, then signs a statement."
+2026-12-30T07:23:42.560362Z,entropa-approvals,0.2.0,0,0,https://github.com/aimozart/entropa-gate,"Signed approval records (request, approve, deny, consume) and a human gate over the Entropa log."
+2026-12-30T07:24:04.380716Z,ws2tcp-netstack,0.2.6,0,0,https://github.com/uglykitty/netstack-smoltcp,"TUN userspace network stack for ws2tcp, forked from netstack-smoltcp with resilient UDP reception."
+2026-12-30T07:24:13.938788Z,bhote-secrets,0.1.0,0,0,https://github.com/nixpt/bhote,Zero-network regex secrets scanner and VCS .gitignore hygiene auditor
+2026-12-30T07:24:31.25733Z,klinegp-tui,0.5.0,0,0,https://github.com/pengwow/KLineGP,Terminal (ratatui) rasterizer and optional application state for KLineGP renderer-independent scenes.
+2026-12-30T07:25:01.435577Z,bhote-posture,0.1.0,0,0,https://github.com/nixpt/bhote,"Zero-network declarative host-posture policy engine (process allow/deny, child-guard, port-listen guard)"
+2026-12-30T07:26:16.709959Z,rightkit-repo-graph-parse,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Parsing layer of the repository code graph: tree-sitter extraction, module resolution, language providers and skeletonization."
+2026-12-30T07:27:50.586461Z,nitori_codec,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/nitori,Encode and decode values on Nitori I/O sinks and sources
+2026-12-30T07:27:52.13674Z,ccsrv-pipes,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Windows named pipe transport for Code Chi servers
+2026-12-30T07:27:55.699633Z,shardis,0.1.1,0,0,https://github.com/atashmandal/shardis,"An in-memory key-value server that speaks the Redis protocol, with sharded locks and crash recovery"
+2026-12-30T07:28:31.578045Z,laravel-rust-xml-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-xml,"Rust port of sabre/xml: read and write XML with Clark names, ordered attributes and typed element mappings. Community package, not affiliated with Laravel."
+2026-12-30T07:28:34.097903Z,laravel-rust-xml,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-xml,"Rust port of sabre/xml: read and write XML with Clark names, ordered attributes and typed element mappings. Community package, not affiliated with Laravel."
+2026-12-30T07:28:39.483642Z,reforge-aa-policydb-build,0.1.0,0,0,,"Trace Debian AppArmor policydb assembly from recorded rule outcomes, including mediation markers, priorities and welded file tables."
+2026-12-30T07:30:14.108845Z,hane,0.0.1,0,0,,Minimal Linux virtual machine monitor
+2026-12-30T07:31:19.549683Z,pdfc-brotli,0.1.1,0,0,https://github.com/megabyte0x/pdf-common,"Brotli compression and decompression (RFC 7932, with the large window of RFC 9841), written from scratch"
+2026-12-30T07:31:22.593985Z,axutils-image,4.0.3,0,0,https://github.com/crx-96/axutils-rust,Bounded anti-bomb multi-format image content validator for axutils
+2026-12-30T07:31:33.336867Z,pdfc-check,0.1.1,0,0,https://github.com/megabyte0x/pdf-common,"Checks a PDF against the object model of PDF 2.0 (the Arlington PDF Model): required keys, types, allowed values, versions"
+2026-12-30T07:31:36.208279Z,pdfc-sign,0.1.1,0,0,https://github.com/megabyte0x/pdf-common,"Checks digital signatures in PDFs: certificates (X.509), signature containers (CMS, CAdES) and timestamps, written from scratch"
+2026-12-30T07:31:37.228319Z,pdfc-view,0.1.1,0,0,https://github.com/megabyte0x/pdf-common,"Draws any PDF page the way a viewer does: tolerant parsing, display lists and parallel bands"
+2026-12-30T07:31:43.233417Z,pdfc-ua,0.1.1,0,0,https://github.com/megabyte0x/pdf-common,"PDF/UA checks, a structure tree reader, and tags for PDFs without them"
+2026-12-30T07:36:16.24356Z,rightkit-repo-graph-store,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Persistence layer of the repository code graph: SQLite store, migrations, deltas, freshness and graph directories."
+2026-12-30T07:36:24.554737Z,bhote-host,0.30.0,0,0,https://github.com/nixpt/bhote,Fail-closed zandbox (>=0.2.0) launcher and PATH-shim wrapper for bhote
+2026-12-30T07:37:50.133359Z,nitori_driver_timer,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/nitori,Schedule component wakeups in a Nitori connection driver
+2026-12-30T07:37:56.857552Z,ccsrv-sessions,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Client session management for Code Chi servers
+2026-12-30T07:39:38.922367Z,reforge-aa-file-pass,0.1.0,0,0,,"Drive the Debian AppArmor file rule pass with custom converters, preserving entry visits, build decisions and file table handoff."
+2026-12-30T07:44:33.115235Z,product-os-pathway,0.0.1,0,0,https://github.com/eremyjay/product-os,Asynchronous service and middleware primitives for Product OS
+2026-12-30T07:44:54.448612Z,comfort-protocol,1.3.0,0,0,https://github.com/YanIanZ/Comfort,Versioned transport-independent binary gameplay protocol and transport capability descriptions for Comfort Framework
+2026-12-30T07:45:24.907895Z,solis,0.0.1,0,0,,hello world
+2026-12-30T07:45:37.151951Z,bare-lattice,0.1.0,0,0,,"no_std, zero-heap CRDT join cells, 64-byte CAN-FD frame codec and tear-free atomic snapshot for MCU/MPU hybrid boards"
+2026-12-30T07:46:20.717409Z,rightkit-repo-graph-analysis,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Read side of the repository code graph: queries, traversal, ranking, architecture views and findings."
+2026-12-30T07:47:08.761341Z,fraktor-config-domain,0.1.0,0,0,https://github.com/fraktor-io/config-rs,"Pure no_std, zero-allocation value objects and judgments for HOCON configuration"
+2026-12-30T07:47:31.216434Z,fraktor-config-port,0.1.0,0,0,https://github.com/fraktor-io/config-rs,Sans-IO no_std (alloc) port traits for HOCON configuration: includes and environment variables
+2026-12-30T07:47:45.876452Z,egui-skin,0.1.1,0,0,https://github.com/jnchen/egui-skin,"A pure-Rust design system and UI component library for egui, modeled after QSkin: one style contract, four design languages, light and dark."
+2026-12-30T07:47:50.663247Z,nitori_tlv,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/nitori,Protocol-independent type-length-value envelopes
+2026-12-30T07:47:54.859391Z,ccsrv-lockfile,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,"Exclusive lock file creation, snapshot and guarded removal of stale locks for Code Chi tools"
+2026-12-30T07:47:54.941932Z,fraktor-config-kernel,0.1.0,0,0,https://github.com/fraktor-io/config-rs,"Sans-IO no_std (alloc) HOCON and JSON configuration parser, resolver, and query API"
+2026-12-30T07:48:17.594237Z,fraktor-config-adaptor-std,0.1.0,0,0,https://github.com/fraktor-io/config-rs,Standard library file includes and environment variables for HOCON configuration
+2026-12-30T07:48:37.954546Z,openoppai,0.1.0,0,0,https://github.com/honsunrise/openoppai,"Pure-Rust OpenOPPAI 2D dual-dome soft-body physics, hand gesture recognizers, tiny-skia renderer, and NatuPy 3D reduced-order FEM breast surface motion engine"
+2026-12-30T07:48:42.510652Z,fraktor-config,0.1.0,0,0,https://github.com/fraktor-io/config-rs,Loads HOCON application configuration over registered reference configuration
+2026-12-30T07:50:40.606876Z,reforge-aa-aare,0.1.0,0,0,,"Translate ASCII Debian AppArmor globs and value lists into parser regex bytes with pattern classification, offsets and diagnostics."
+2026-12-30T07:52:35.937736Z,lang-api-agent,0.2.0,0,0,https://github.com/jmishra01/lang-api,A tool loop with limits for any LLM provider (early release)
+2026-12-30T07:52:37.042613Z,lang-api-gateway,0.2.0,0,0,https://github.com/jmishra01/lang-api,"HTTP gateway that serves many LLM providers in OpenAI, Anthropic and Gemini formats (early release)"
+2026-12-30T07:54:06.749225Z,tarpi-tract-wgpu,0.23.12,0,0,https://github.com/qxb3/tract,tarpi's temporary tract-wgpu fork (Vulkan-only wgpu on Android/Termux)
+2026-12-30T07:54:55.731869Z,calamo-macros,0.0.1,0,0,https://github.com/aaaristo/calamo,The templates! macro of calamo
+2026-12-30T07:55:02.151031Z,calamo,0.0.1,0,0,https://github.com/aaaristo/calamo,"PDF documents from templates and JSON, on any cloud"
+2026-12-30T07:55:07.432927Z,calamo-fonts,0.0.1,0,0,https://github.com/aaaristo/calamo,Lists fonts for Calamo that are loaded when a document needs them
+2026-12-30T07:57:54.391012Z,ccsrv-parent,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Parent process monitoring for Code Chi servers
+2026-12-30T08:01:45.830107Z,reforge-aa-symbols,0.1.0,0,0,,"Track raw Debian AppArmor boolean and set declarations, temporary variables, diagnostics and sorted unexpanded symbol dumps."
+2026-12-30T08:04:01.937262Z,xml-sec-xslt,0.1.1,0,0,https://github.com/structured-world/xml-sec,Safe Rust XSLT 1.0 compiler and runtime
+2026-12-30T08:06:31.215463Z,dxlink-rs,0.4.0-alpha.1,0,0,https://github.com/Cujuju/dxlink-rs,Unofficial Rust client for the dxLink WebSocket protocol: real-time market data from dxFeed and tastytrade
+2026-12-30T08:07:56.837993Z,ccsrv-http-server,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Local HTTP listener that serves MCP requests with host and origin checks for Code Chi tool servers
+2026-12-30T08:09:43.933278Z,kartta-legend,0.0.0,0,0,https://github.com/GaijinEntertainment/kartta,"The legend of a kartta code graph: the description of each symbol, and a search that finds code by it"
+2026-12-30T08:10:48.802839Z,cupeler,0.1.0,0,0,https://github.com/cupeler/cupeler,Zero-dependency std-only verification library: MIP-0003 bounded Eventually Stable Reconciliation (ESR) verifier and state-space explorer for finite state machines.
+2026-12-30T08:13:25.928653Z,reforge-aa-set-expand,0.1.0,0,0,,"Resolve nested Debian AppArmor set variables, inspect ordered expansions and reproduce diagnostics and expanded symbol dumps within fixed limits."
+2026-12-30T08:14:31.049797Z,seiza-science,0.2.0,0,0,https://github.com/theatrus/seiza,Time-domain astronomy on plate-solved Seiza exposures
+2026-12-30T08:14:48.51102Z,megumi-macros,0.1.0,0,0,https://gitlab.com/miruchigawa/megumi,Command attributes and choice parameter derives for the Megumi WhatsApp bot framework
+2026-12-30T08:14:51.06709Z,megumi,0.1.0,0,0,https://gitlab.com/miruchigawa/megumi,A prefix command framework for WhatsApp bots using whatsapp-rust
+2026-12-30T08:18:05.842849Z,ccsrv-local,1.1.2,0,0,https://github.com/codedaptive/ccsrvlib,Local listener and stream types for Code Chi tool servers across Unix sockets and Windows pipes
+2026-12-30T08:18:58.777587Z,kokoro-tts-rs,0.1.0,0,0,https://github.com/Servus-Altissimi/kokoro-tts-rs,Kokoro text to speech in Rust through ONNX Runtime
+2026-12-30T08:18:59.204141Z,deterministic-transcendental,0.1.0,0,0,,"Interval-bounded, pinned-rounding fixed-point replacements for sin/cos/exp/log/pow plus exact Pythagorean-triple rotation. 0 external deps, no_std, forbid(unsafe). NOT exact transcendentals."
+2026-12-30T08:19:06.324798Z,mdx-split-rs,0.1.0,0,0,https://github.com/Servus-Altissimi/mdx-split-rs,"Splits a song into vocals and instrumental with MDX-Net, through ONNX Runtime"
+2026-12-30T08:19:28.147383Z,dxlink-rs-build,0.1.0-alpha.1,0,0,https://github.com/Cujuju/dxlink-rs,prost-build service generator for typed dxlink-rs protobuf RPC clients
+2026-12-30T08:19:55.474517Z,helium_identifier,1.0.0,0,0,,helium path format
