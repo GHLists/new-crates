@@ -8,80 +8,94 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 11:18 UTC
+## Latest list — 2026-12-30 12:22 UTC
 
-New crates published between 2026-12-30 10:20 UTC and 2026-12-30 11:18 UTC.
+New crates published between 2026-12-30 11:18 UTC and 2026-12-30 12:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-30T11-18-39-59269Z.csv)
+[Full CSV](data/new-crates-2026-12-30T12-22-42-282684Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-30 10:21:42 | [exact-units](https://crates.io/crates/exact-units) | 0.1.1 | 0 | Exact rational unit conversion and dimensional checks with typed errors. Zero d… |
-| 2026-12-30 10:22:35 | [rmdv-iced-selection](https://crates.io/crates/rmdv-iced-selection) | 0.5.0 | 0 | rmdv's fork of iced_selection 0.5 (text selection for `iced`) with cross-widget… |
-| 2026-12-30 10:22:54 | [qrace-control-spirack](https://crates.io/crates/qrace-control-spirack) | 2027.1.0-rc.3 | 0 | Qblox SPI rack support for qrace-control |
-| 2026-12-30 10:23:10 | [vokril-vkex](https://crates.io/crates/vokril-vkex) | 0.1.0 | 0 | Verify Vokril .vkex v1 plugin archives, signatures and manifests with optional… |
-| 2026-12-30 10:23:18 | [peerdrop-wormhole](https://crates.io/crates/peerdrop-wormhole) | 0.1.0 | 0 | Send to and receive from Magic Wormhole programs with the sources and destinati… |
-| 2026-12-30 10:24:07 | [neargpu](https://crates.io/crates/neargpu) | 0.1.0 | 0 | Scale-to-zero multi-provider GPU inference SDK re-exporting nearGPU wire protoc… |
-| 2026-12-30 10:25:06 | [rmdv](https://crates.io/crates/rmdv) | 0.14.1 | 0 | Lightweight beautiful markdown viewer |
-| 2026-12-30 10:27:48 | [camel](https://crates.io/crates/camel) | 0.1.1 | 0 | Exact CAM pair verification in one crate: checked i128 rational geometry kernel… |
-| 2026-12-30 10:28:43 | [minecraft-rust-core](https://crates.io/crates/minecraft-rust-core) | 27.1.0 | 0 | Async Rust core library for launching Minecraft: Java Edition (Vanilla & Modded… |
-| 2026-12-30 10:29:06 | [reforge-aa-conditional-chain](https://crates.io/crates/reforge-aa-conditional-chain) | 0.1.0 | 0 | Trace Debian AppArmor if and else-if chains, eager variable lookups, retained p… |
-| 2026-12-30 10:31:39 | [interval-core](https://crates.io/crates/interval-core) | 0.1.1 | 0 | Checked i128 interval arithmetic with outward rounding, typed status errors, an… |
-| 2026-12-30 10:32:54 | [qrace-twin](https://crates.io/crates/qrace-twin) | 2027.1.0-rc.3 | 0 | A twin of a chip behind the emulated instruments of qrace-control, for tests |
-| 2026-12-30 10:35:52 | [openfiliate](https://crates.io/crates/openfiliate) | 1.1.1 | 0 | Official Rust Server SDK for OpenFiliate attribution, creator promo codes & HMA… |
-| 2026-12-30 10:38:20 | [tsugi](https://crates.io/crates/tsugi) | 0.2.1 | 0 | Deterministic, AST-aware multi-language code inspector and batch patching engine |
-| 2026-12-30 10:38:27 | [rustsentry](https://crates.io/crates/rustsentry) | 0.1.0 | 0 | Windows-first endpoint security research preview |
-| 2026-12-30 10:39:49 | [reforge-aa-file-rule](https://crates.io/crates/reforge-aa-file-rule) | 0.1.0 | 0 | Build decoded Debian AppArmor file and hard link entries, checking subset, name… |
-| 2026-12-30 10:40:16 | [kelson-auth](https://crates.io/crates/kelson-auth) | 0.1.0 | 0 | Check loopback requests, browser origins and Unix socket peer credentials. |
-| 2026-12-30 10:40:21 | [kelson-secret](https://crates.io/crates/kelson-secret) | 0.1.0 | 0 | A nonempty string that hides its value in Debug output. |
-| 2026-12-30 10:40:29 | [kelson-macros](https://crates.io/crates/kelson-macros) | 0.1.0 | 0 | Procedural macros for kelson errors, translations and messages. |
-| 2026-12-30 10:40:37 | [kelson-format](https://crates.io/crates/kelson-format) | 0.1.0 | 0 | Read and write JSON, TOML and YAML with Serde. Choose the format by file extens… |
-| 2026-12-30 10:40:44 | [kelson-fs](https://crates.io/crates/kelson-fs) | 0.1.0 | 0 | Atomic writes, private files, and file locks for services. |
-| 2026-12-30 10:42:53 | [qrace-control](https://crates.io/crates/qrace-control) | 2027.1.0-rc.3 | 0 | Turns OpenQASM 3 programs into instructions for radio frequency controllers, an… |
-| 2026-12-30 10:43:32 | [box-state](https://crates.io/crates/box-state) | 0.1.0 | 0 | Honest machine-state telemetry for benchmarks: SoC power rails, thermals with t… |
-| 2026-12-30 10:43:57 | [weight-journal](https://crates.io/crates/weight-journal) | 0.1.0 | 0 | Append-only, hash-chained journal for live weight edits: tamper-evident records… |
-| 2026-12-30 10:50:24 | [fiduswriter-cli-rs](https://crates.io/crates/fiduswriter-cli-rs) | 0.1.31 | 0 | Standalone Fidus Writer command-line converter (Rust + embedded QuickJS, no Nod… |
-| 2026-12-30 10:50:29 | [reforge-aa-network-grammar](https://crates.io/crates/reforge-aa-network-grammar) | 0.1.0 | 0 | Preview Debian AppArmor network rule arguments, selector slots and ordered loca… |
-| 2026-12-30 10:50:53 | [kelson-time](https://crates.io/crates/kelson-time) | 0.1.0 | 0 | A clock for deadlines and wall time in async Rust services. |
-| 2026-12-30 10:50:54 | [smeltc](https://crates.io/crates/smeltc) | 0.0.1 | 0 | Smelt, a Rust compiler that runs on the GPU. In development; not released yet. |
-| 2026-12-30 10:51:17 | [workrs-macro](https://crates.io/crates/workrs-macro) | 0.4.1 | 0 | The #[event] attribute macro of workrs-sdk, the Rust SDK for writing Workrs edg… |
-| 2026-12-30 10:51:21 | [workrs-sdk](https://crates.io/crates/workrs-sdk) | 0.4.1 | 0 | Rust SDK for writing Workrs edge workers: HTTP and scheduled handlers with KV,… |
-| 2026-12-30 10:52:54 | [qrace-tuner-fit](https://crates.io/crates/qrace-tuner-fit) | 2027.1.0-rc.3 | 0 | Datasets, models and least squares for calibrating a quantum chip |
-| 2026-12-30 10:52:55 | [uringo](https://crates.io/crates/uringo) | 0.1.0 | 0 | io_uring ring of one thread with tagged operations, a task pool and provided bu… |
-| 2026-12-30 10:53:37 | [draki-contract](https://crates.io/crates/draki-contract) | 0.1.0 | 0 | Zero-dependency proc-macros (#[draki_model], #[draki_actions], #[draki_enum]) f… |
-| 2026-12-30 10:53:46 | [draki-ops](https://crates.io/crates/draki-ops) | 0.1.0 | 0 | Zero-dependency borrow-friendly Rust view derivation operators mapped 1-to-1 fr… |
-| 2026-12-30 10:53:56 | [draki-runtime](https://crates.io/crates/draki-runtime) | 0.1.0 | 0 | Target-agnostic Rust core runtime (router, theme, lifecycle, plugins, shortcuts… |
-| 2026-12-30 10:54:08 | [draki](https://crates.io/crates/draki) | 0.1.0 | 0 | Compile-time TSX-to-Native declarative routing and view framework facade for Ru… |
-| 2026-12-30 10:54:21 | [draki-bundler](https://crates.io/crates/draki-bundler) | 0.1.0 | 0 | Cross-platform desktop application bundler and updater manifest generator for D… |
-| 2026-12-30 10:59:19 | [draki-cli](https://crates.io/crates/draki-cli) | 0.1.0 | 0 | Pure-Rust CLI (`draki` and `cargo-draki`) for scaffolding, compiling, running,… |
-| 2026-12-30 11:01:08 | [kelson-ipc](https://crates.io/crates/kelson-ipc) | 0.1.0 | 0 | Exchange bytes over standard I/O, supervised child processes and same-user Unix… |
-| 2026-12-30 11:01:15 | [diffle-rs](https://crates.io/crates/diffle-rs) | 0.2.0 | 0 | Code diffing with word-level changes, cross-file move detection and annotation… |
-| 2026-12-30 11:02:55 | [qrace-tuner](https://crates.io/crates/qrace-tuner) | 2027.1.0-rc.3 | 0 | Tunes up a chip of transmons and tunable couplers through qrace-control |
-| 2026-12-30 11:03:01 | [reforge-aa-mount-grammar](https://crates.io/crates/reforge-aa-mount-grammar) | 0.1.0 | 0 | Check decoded AppArmor mount and pivot_root grammar, source diagnostics, path r… |
-| 2026-12-30 11:03:31 | [spreat-core](https://crates.io/crates/spreat-core) | 0.1.0 | 0 | Pure Rust rules and exact move evaluation for the Spreat hexagonal board game |
-| 2026-12-30 11:03:53 | [spreat-engine](https://crates.io/crates/spreat-engine) | 0.1.0 | 0 | Deterministic, budgeted computer player for the Spreat hexagonal game |
-| 2026-12-30 11:04:23 | [spreat-cli](https://crates.io/crates/spreat-cli) | 0.1.0 | 0 | Play Spreat in the terminal with human and computer players |
-| 2026-12-30 11:05:27 | [claimlock](https://crates.io/crates/claimlock) | 0.3.0 | 0 | Deterministic offline CLI linter and typed AST lockfile for non-compiler-checke… |
-| 2026-12-30 11:07:22 | [potpie-core](https://crates.io/crates/potpie-core) | 2.2.0 | 0 | Types, wire protocol and rules of the Potpie context graph |
-| 2026-12-30 11:07:23 | [potpie-parsing](https://crates.io/crates/potpie-parsing) | 2.2.0 | 0 | Parses code and documents for the Potpie context graph |
-| 2026-12-30 11:07:24 | [potpie-store](https://crates.io/crates/potpie-store) | 2.2.0 | 0 | The storage interface of the Potpie context graph |
-| 2026-12-30 11:07:25 | [potpie-store-local](https://crates.io/crates/potpie-store-local) | 2.2.0 | 0 | The local LMDB and SQLite store of the Potpie context graph |
-| 2026-12-30 11:07:26 | [potpie-engine](https://crates.io/crates/potpie-engine) | 2.2.0 | 0 | The engine that reads and writes the Potpie context graph |
-| 2026-12-30 11:08:52 | [continued-fractions](https://crates.io/crates/continued-fractions) | 0.1.0 | 0 | Exact continued fractions for rationals: canonical expansion, convergents, semi… |
-| 2026-12-30 11:09:20 | [draki-motion](https://crates.io/crates/draki-motion) | 0.1.0 | 0 | Engine-agnostic spring physics, decay, FLIP layout tracking, and keyframe anima… |
-| 2026-12-30 11:09:26 | [gitwt](https://crates.io/crates/gitwt) | 0.1.0 | 0 | Initialize or clone a Git repository into the bare + worktrees layout |
-| 2026-12-30 11:10:34 | [pmd-parser](https://crates.io/crates/pmd-parser) | 0.1.0 | 0 | Parser for the Portable Markdown |
-| 2026-12-30 11:10:36 | [pmd-font](https://crates.io/crates/pmd-font) | 0.1.0 | 0 | Font files of the Portable Markdown: their tables, and smaller files |
-| 2026-12-30 11:10:37 | [pmd-style](https://crates.io/crates/pmd-style) | 0.1.0 | 0 | Style language of the Portable Markdown |
-| 2026-12-30 11:10:40 | [pmd-layout](https://crates.io/crates/pmd-layout) | 0.1.0 | 0 | Layout engine of the Portable Markdown |
-| 2026-12-30 11:10:44 | [pmd-compile](https://crates.io/crates/pmd-compile) | 0.1.0 | 0 | Compiler from Markdown to the Portable Markdown |
-| 2026-12-30 11:11:28 | [kelson-websocket](https://crates.io/crates/kelson-websocket) | 0.1.0 | 0 | Exchange WebSocket text and JSON messages on Tokio and in browsers. |
-| 2026-12-30 11:12:16 | [potpie](https://crates.io/crates/potpie) | 2.2.0 | 0 | The Potpie CLI and local daemon for a context graph of your engineering work |
-| 2026-12-30 11:13:07 | [qrace-sdk-evaluator](https://crates.io/crates/qrace-sdk-evaluator) | 2027.1.0-rc.3 | 0 | What an OpenQASM 3 program comes to: its gates and measurements on numbered qub… |
-| 2026-12-30 11:13:55 | [fidelity-cert](https://crates.io/crates/fidelity-cert) | 0.1.0 | 0 | Certified bounds for quantized-weight error: rigorous per-element enclosures of… |
-| 2026-12-30 11:14:35 | [reforge-aa-permission-grammar](https://crates.io/crates/reforge-aa-permission-grammar) | 0.1.0 | 0 | Preview decoded permission lists across seven Debian AppArmor grammars, includi… |
-| 2026-12-30 11:15:02 | [relega-otel](https://crates.io/crates/relega-otel) | 0.2.0 | 0 | Isolated OpenTelemetry OTLP exporter, W3C traceparent propagation across TurnSc… |
-| 2026-12-30 11:18:35 | [weight-diff](https://crates.io/crates/weight-diff) | 0.1.0 | 0 | Tensor-by-tensor diff of two GGUF model files: streaming SHA-256, exact numeric… |
+| 2026-12-30 11:19:18 | [draki-chart](https://crates.io/crates/draki-chart) | 0.1.0 | 0 | Engine-agnostic pure-Rust chart scene graph, scales, hit-testing, and SVG expor… |
+| 2026-12-30 11:20:32 | [relega-inspect-wire](https://crates.io/crates/relega-inspect-wire) | 0.2.0 | 0 | Pure transport-agnostic JSON wire DTOs, cluster topology views, and reproducer… |
+| 2026-12-30 11:20:46 | [laravel-rust-jose-core](https://crates.io/crates/laravel-rust-jose-core) | 0.1.0 | 0 | Rust port of web-token/jwt-library: sign and encrypt messages, manage JSON Web… |
+| 2026-12-30 11:20:48 | [laravel-rust-jose](https://crates.io/crates/laravel-rust-jose) | 0.1.0 | 0 | Rust port of web-token/jwt-library: sign and encrypt messages, manage JSON Web… |
+| 2026-12-30 11:21:53 | [kelson-config](https://crates.io/crates/kelson-config) | 0.1.0 | 0 | Load and validate application settings from environment variables and layered T… |
+| 2026-12-30 11:23:02 | [qrace-sdk-circuit](https://crates.io/crates/qrace-sdk-circuit) | 2027.1.0-rc.3 | 0 | A quantum circuit as an OpenQASM 3 program, and the methods that build it |
+| 2026-12-30 11:23:39 | [verdict-weight](https://crates.io/crates/verdict-weight) | 0.1.0 | 0 | Turn a live weight-edit window into a reviewable verdict-log/run/v1 record: fie… |
+| 2026-12-30 11:25:17 | [reforge-aa-parser-error](https://crates.io/crates/reforge-aa-parser-error) | 0.1.0 | 0 | Render Debian AppArmor parser errors as bytes with profile and include location… |
+| 2026-12-30 11:25:21 | [tensor-region-merge](https://crates.io/crates/tensor-region-merge) | 0.1.0 | 0 | Three-way merge of concurrent region edits over a quantized tensor's byte space… |
+| 2026-12-30 11:25:52 | [fit-vcs](https://crates.io/crates/fit-vcs) | 0.17.2 | 0 | Version control for coding agents, on top of git |
+| 2026-12-30 11:28:25 | [bomsmith-vex](https://crates.io/crates/bomsmith-vex) | 0.2.0 | 0 | Reads, writes, extracts, merges, and compares VEX documents with the SPDX 3.0.1… |
+| 2026-12-30 11:29:19 | [draki-devtools](https://crates.io/crates/draki-devtools) | 0.1.0 | 0 | Runtime inspector, animation debugger, chart override registry, and screenshot… |
+| 2026-12-30 11:32:08 | [kelson-i18n](https://crates.io/crates/kelson-i18n) | 0.1.0 | 0 | Choose one of an application's languages and translate its texts. |
+| 2026-12-30 11:32:58 | [laravel-rust-ptah-br](https://crates.io/crates/laravel-rust-ptah-br) | 0.1.0 | 0 | Brazilian field types for laravel-rust-ptah: CEP and CNPJ that fill the address… |
+| 2026-12-30 11:33:04 | [qrace-sdk-algorithms](https://crates.io/crates/qrace-sdk-algorithms) | 2027.1.0-rc.3 | 0 | Ready-made quantum circuits, such as the Fourier transform, Grover's search and… |
+| 2026-12-30 11:33:13 | [laravel-rust-ptah-webhooks](https://crates.io/crates/laravel-rust-ptah-webhooks) | 0.1.0 | 0 | Webhooks for laravel-rust-ptah: sends the records that change to other systems,… |
+| 2026-12-30 11:33:25 | [laravel-rust-ptah-health](https://crates.io/crates/laravel-rust-ptah-health) | 0.1.0 | 0 | Health checks for laravel-rust-ptah: database, queue, schedule, disk, certifica… |
+| 2026-12-30 11:36:06 | [reforge-aa-perms-dump](https://crates.io/crates/reforge-aa-perms-dump) | 0.1.0 | 0 | Format Debian AppArmor extended permission table rows and headers, including ex… |
+| 2026-12-30 11:37:13 | [relega-agent](https://crates.io/crates/relega-agent) | 0.2.0 | 0 | Durable AI Agent ReAct loop, Human-in-the-Loop (HITL) tool approval with !Sync… |
+| 2026-12-30 11:38:48 | [relega-a2a](https://crates.io/crates/relega-a2a) | 0.2.0 | 0 | Agent2Agent (A2A) protocol server and client for Relega durable agents: Agent C… |
+| 2026-12-30 11:39:20 | [draki-plugin-screenshot](https://crates.io/crates/draki-plugin-screenshot) | 0.1.0 | 0 | Cross-platform display and window screenshot capture plugin for Draki |
+| 2026-12-30 11:40:19 | [kelson-lifecycle](https://crates.io/crates/kelson-lifecycle) | 0.1.0 | 0 | Control when a service accepts work and how long it waits for tasks to finish. |
+| 2026-12-30 11:40:37 | [sezit](https://crates.io/crates/sezit) | 0.2.0 | 0 | Give Claude Code a voice: reads its replies aloud, skips the code, lives in you… |
+| 2026-12-30 11:41:19 | [relega-mcp](https://crates.io/crates/relega-mcp) | 0.2.0 | 0 | Bidirectional Model Context Protocol (MCP) client and server for Relega durable… |
+| 2026-12-30 11:43:04 | [qrace-sdk-diagram](https://crates.io/crates/qrace-sdk-diagram) | 2027.1.0-rc.3 | 0 | Draws what an OpenQASM 3 program comes to as a circuit diagram in text and SVG,… |
+| 2026-12-30 11:44:05 | [relega-voice](https://crates.io/crates/relega-voice) | 0.2.0 | 0 | Pure-Rust Voice AI audio pipeline for Relega agents: PCM16/Opus audio, VAD + ba… |
+| 2026-12-30 11:45:12 | [portable-markdown](https://crates.io/crates/portable-markdown) | 0.1.0 | 0 | The pmd command of the Portable Markdown: check, lay out, export to PDF and SVG… |
+| 2026-12-30 11:46:27 | [ohmic-parasitics](https://crates.io/crates/ohmic-parasitics) | 0.2.0 | 0 | Reads the resistors and capacitors of a layout from DSPF and SPEF files, and re… |
+| 2026-12-30 11:46:40 | [ohmic-hisim](https://crates.io/crates/ohmic-hisim) | 0.2.0 | 0 | HiSIM transistor models, derived from the code of Hiroshima University and STARC |
+| 2026-12-30 11:46:41 | [ohmic-ibis](https://crates.io/crates/ohmic-ibis) | 0.2.0 | 0 | Reads IBIS files, which describe the pins of digital chips, and simulates their… |
+| 2026-12-30 11:46:54 | [cosys-penlog](https://crates.io/crates/cosys-penlog) | 0.1.0 | 0 | An append-only database of signed, encrypted records that can be redacted and m… |
+| 2026-12-30 11:47:08 | [ohmic-liberty](https://crates.io/crates/ohmic-liberty) | 0.2.0 | 0 | Characterise logic cells, and read, write and compare Liberty files |
+| 2026-12-30 11:47:59 | [lamflow](https://crates.io/crates/lamflow) | 0.12.0-rc.1 | 0 | Dataflow-graph compute engine: a pure-Rust scheduler behind a stable C ABI |
+| 2026-12-30 11:48:03 | [reductq](https://crates.io/crates/reductq) | 0.0.1 | 0 | Embedded query engine for robot and physical AI data. Early release: time align… |
+| 2026-12-30 11:48:12 | [relega-observer-wasm](https://crates.io/crates/relega-observer-wasm) | 0.2.0 | 0 | Browser WebAssembly bridge and deterministic simulation workbench running the r… |
+| 2026-12-30 11:48:40 | [relega-cli](https://crates.io/crates/relega-cli) | 0.2.0 | 0 | Project scaffolding and environment diagnostics CLI (`relega new`, `relega doct… |
+| 2026-12-30 11:48:58 | [quiet-guard-laravel](https://crates.io/crates/quiet-guard-laravel) | 0.1.2 | 0 | Quiet Guard for Laravel Rust: exceptions, logs and heartbeats of a Laravel Rust… |
+| 2026-12-30 11:50:38 | [kelson-error](https://crates.io/crates/kelson-error) | 0.1.0 | 0 | Errors with stable codes, translated messages and HTTP Problem Details. |
+| 2026-12-30 11:51:29 | [reforge-aa-cache-install](https://crates.io/crates/reforge-aa-cache-install) | 0.1.0 | 0 | Replay Debian AppArmor cache naming, temporary file setup, timestamp and replac… |
+| 2026-12-30 11:52:28 | [armadakv](https://crates.io/crates/armadakv) | 0.4.0-dev | 0 | Rust client for the Armada key-value store |
+| 2026-12-30 11:52:35 | [primat-contractus](https://crates.io/crates/primat-contractus) | 0.1.0 | 0 | Typed static composition, parameter, UI panel, geometry, and persistence contra… |
+| 2026-12-30 11:52:54 | [qrace-sdk-observables](https://crates.io/crates/qrace-sdk-observables) | 2027.1.0-rc.3 | 0 | Pauli operators, and what a state or the counts of a circuit are expected to me… |
+| 2026-12-30 11:53:31 | [determinism-harness](https://crates.io/crates/determinism-harness) | 0.1.0 | 0 | Replay harness for event-driven systems: a canonical event log, per-step state… |
+| 2026-12-30 11:53:41 | [pixl-cli](https://crates.io/crates/pixl-cli) | 0.1.0 | 0 | Rust CLI for converting images into pixel art |
+| 2026-12-30 11:54:13 | [dolang-ext-core](https://crates.io/crates/dolang-ext-core) | 0.1.0 | 0 | Core non-shell extensions (compile, load, time, uuid) for the Do language. |
+| 2026-12-30 11:54:14 | [dolang-vfs-ext](https://crates.io/crates/dolang-vfs-ext) | 0.1.0 | 0 | Optional VFS extensions (Windows registry, SCM, NetAPI) for dolang-vfs. |
+| 2026-12-30 11:54:15 | [dolang-ext-extra](https://crates.io/crates/dolang-ext-extra) | 0.1.0 | 0 | Optional extensions for the Do language. |
+| 2026-12-30 11:59:16 | [shrinkee](https://crates.io/crates/shrinkee) | 1.0.0 | 0 | Official Rust SDK for the Shrinkee image API. Compress, convert, and resize ima… |
+| 2026-12-30 11:59:47 | [draki-gpui-core](https://crates.io/crates/draki-gpui-core) | 0.1.0 | 0 | GPUI 0.3 and gpui-component companion runtime, glass window host, and adapters… |
+| 2026-12-30 12:00:18 | [draki-iced-core](https://crates.io/crates/draki-iced-core) | 0.1.0 | 0 | Iced 0.14 companion runtime, custom widgets, motion, chart, and devtools adapte… |
+| 2026-12-30 12:00:24 | [odds-api-io](https://crates.io/crates/odds-api-io) | 0.1.0 | 0 | Rust client for the Odds-API.io sports odds API |
+| 2026-12-30 12:01:12 | [kelson-http-client](https://crates.io/crates/kelson-http-client) | 0.1.0 | 0 | A Tokio HTTP client with token renewal, OAuth 2.0, retries, rate limits and ser… |
+| 2026-12-30 12:02:54 | [reforge-aa-rule-merge](https://crates.io/crates/reforge-aa-rule-merge) | 0.1.0 | 0 | Preview Debian AppArmor nonfile rule deduplication and permission unions from d… |
+| 2026-12-30 12:02:58 | [qrace-sdk-simulator](https://crates.io/crates/qrace-sdk-simulator) | 2027.1.0-rc.3 | 0 | Runs what an OpenQASM 3 program comes to on a state vector, and counts what it… |
+| 2026-12-30 12:08:11 | [rightkit-agent-engine-storage-workflow](https://crates.io/crates/rightkit-agent-engine-storage-workflow) | 0.0.1 | 0 | Durable storage for the agent workflow control plane (journal writer, repositor… |
+| 2026-12-30 12:08:22 | [rightkit-child-process-core](https://crates.io/crates/rightkit-child-process-core) | 0.0.1 | 0 | Process-ownership core of rightkit-child-process: spawn, identity, containment,… |
+| 2026-12-30 12:08:33 | [rightkit-agent-syntax](https://crates.io/crates/rightkit-agent-syntax) | 0.0.1 | 0 | Language selection and tree-sitter parsing shared by the agent coding tools. |
+| 2026-12-30 12:08:44 | [rightkit-agent-tools-fs](https://crates.io/crates/rightkit-agent-tools-fs) | 0.0.1 | 0 | The coding tools for reading, editing and patching files: reads, writes, patche… |
+| 2026-12-30 12:09:18 | [draki-web-core](https://crates.io/crates/draki-web-core) | 0.1.0 | 0 | Web/DOM and WebAssembly rendering engine runtime for Draki |
+| 2026-12-30 12:11:37 | [kelson-jsonrpc](https://crates.io/crates/kelson-jsonrpc) | 0.1.0 | 0 | Exchange JSON-RPC 2.0 messages and make concurrent calls over byte streams and… |
+| 2026-12-30 12:11:43 | [rix-core](https://crates.io/crates/rix-core) | 0.1.0 | 0 | RIX core: nginx-compatible configuration parser, model, variables and utilities |
+| 2026-12-30 12:12:05 | [framebind-accesskit-android](https://crates.io/crates/framebind-accesskit-android) | 0.1.0-rc.1 | 0 | A fork of AccessKit's Android adapter (accesskit_android 0.10.0) with the fixes… |
+| 2026-12-30 12:12:11 | [framebind-layout](https://crates.io/crates/framebind-layout) | 0.1.0-rc.1 | 0 | A flexbox-subset layout engine for Framebind: flex layout in logical pixels, fo… |
+| 2026-12-30 12:12:17 | [framebind-portal](https://crates.io/crates/framebind-portal) | 0.1.0-rc.1 | 0 | The session-bus connection to the Linux desktop portal that Framebind's plugin… |
+| 2026-12-30 12:12:18 | [weight-lattice](https://crates.io/crates/weight-lattice) | 0.1.0 | 0 | Convergent state lattice for live-edited weight artifacts: per-tensor digests,… |
+| 2026-12-30 12:12:27 | [framebind-render](https://crates.io/crates/framebind-render) | 0.1.0-rc.1 | 0 | The renderer of Framebind: the scene display list, the GPU instance types, the… |
+| 2026-12-30 12:12:37 | [framebind-text](https://crates.io/crates/framebind-text) | 0.1.0-rc.1 | 0 | Text for Framebind: font loading, shaping, line breaking, rasterising and the g… |
+| 2026-12-30 12:13:00 | [qrace-sdk-transpiler](https://crates.io/crates/qrace-sdk-transpiler) | 2027.1.0-rc.3 | 0 | Fits a quantum circuit to a device: its gates, and which of its qubits are coup… |
+| 2026-12-30 12:13:15 | [rix-plugin-api](https://crates.io/crates/rix-plugin-api) | 0.1.0 | 0 | RIX third-party module ABI (C) and Rust SDK |
+| 2026-12-30 12:13:17 | [rightkit-agent-server-tui](https://crates.io/crates/rightkit-agent-server-tui) | 0.0.1 | 0 | Terminal UI host of the RightKit agent server: the event loop, panes, pickers,… |
+| 2026-12-30 12:14:48 | [rix-log](https://crates.io/crates/rix-log) | 0.1.0 | 0 | RIX logging: non-blocking access log sinks with rotation |
+| 2026-12-30 12:14:53 | [reforge-aa-named-transition](https://crates.io/crates/reforge-aa-named-transition) | 0.1.0 | 0 | Preview Debian AppArmor named file execution transitions, local targets, table… |
+| 2026-12-30 12:16:41 | [rasp-markdown](https://crates.io/crates/rasp-markdown) | 0.1.8 | 0 | The parser of Markdown and MDX behind rasp, vendored from markdown-rs for rasp |
+| 2026-12-30 12:16:50 | [rix-server](https://crates.io/crates/rix-server) | 0.1.0 | 0 | RIX runtime: HTTP/1.1, HTTP/2, HTTP/3, proxy, load balancing, stream |
+| 2026-12-30 12:16:59 | [spool-wm-core](https://crates.io/crates/spool-wm-core) | 0.2.0 | 0 | The layout engine of the Spool window manager (spool-wm); internal, its API may… |
+| 2026-12-30 12:17:03 | [spool-wm](https://crates.io/crates/spool-wm) | 0.2.0 | 0 | A scrolling tiling window manager for macOS, Windows and Linux (X11), in the st… |
+| 2026-12-30 12:18:29 | [xrix](https://crates.io/crates/xrix) | 0.1.0 | 0 | nginx-compatible web server and reverse proxy in Rust: run your existing nginx.… |
+| 2026-12-30 12:19:31 | [draki-plugin-dnd](https://crates.io/crates/draki-plugin-dnd) | 0.1.0 | 0 | Cross-engine drag-and-drop sensors, collision detection, and sortable runtime p… |
+| 2026-12-30 12:22:01 | [kelson-message](https://crates.io/crates/kelson-message) | 0.1.0 | 0 | Typed commands, events and requests with in-memory, SQLite and PostgreSQL queue… |
+| 2026-12-30 12:22:03 | [rasp-handlebars](https://crates.io/crates/rasp-handlebars) | 0.1.8 | 0 | The Handlebars formatter of rasp, a port of the glimmer printer of prettier |
 
 ## Data source
 

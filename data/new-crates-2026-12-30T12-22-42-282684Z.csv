@@ -1,0 +1,81 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T11:19:18.91831Z,draki-chart,0.1.0,0,0,https://github.com/draki-apps/draki,"Engine-agnostic pure-Rust chart scene graph, scales, hit-testing, and SVG export for Draki"
+2026-12-30T11:20:32.545793Z,relega-inspect-wire,0.2.0,0,0,https://github.com/bondiano/relega,"Pure transport-agnostic JSON wire DTOs, cluster topology views, and reproducer formatters for relega-inspect and relega-observer"
+2026-12-30T11:20:46.347434Z,laravel-rust-jose-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-jose,"Rust port of web-token/jwt-library: sign and encrypt messages, manage JSON Web Keys and check JWT claims. Community package, not affiliated with Laravel."
+2026-12-30T11:20:48.837941Z,laravel-rust-jose,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-jose,"Rust port of web-token/jwt-library: sign and encrypt messages, manage JSON Web Keys and check JWT claims. Community package, not affiliated with Laravel."
+2026-12-30T11:21:53.060161Z,kelson-config,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,"Load and validate application settings from environment variables and layered TOML, YAML or JSON files."
+2026-12-30T11:23:02.692131Z,qrace-sdk-circuit,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"A quantum circuit as an OpenQASM 3 program, and the methods that build it"
+2026-12-30T11:23:39.236972Z,verdict-weight,0.1.0,0,0,https://github.com/SuperInstance/verdict-weight,"Turn a live weight-edit window into a reviewable verdict-log/run/v1 record: field-contract emitter, deterministic JSONL writer and a weight-journal adapter."
+2026-12-30T11:25:17.329822Z,reforge-aa-parser-error,0.1.0,0,0,,"Render Debian AppArmor parser errors as bytes with profile and include locations, message truncation and an exit request."
+2026-12-30T11:25:21.562884Z,tensor-region-merge,0.1.0,0,0,https://github.com/SuperInstance/tensor-region-merge,"Three-way merge of concurrent region edits over a quantized tensor's byte space: non-overlapping edits combine, identical edits dedup, divergent overlaps are reported as conflicts with full provenanc…"
+2026-12-30T11:25:52.994465Z,fit-vcs,0.17.2,0,0,https://github.com/akacolf/fit,"Version control for coding agents, on top of git"
+2026-12-30T11:28:25.821832Z,bomsmith-vex,0.2.0,0,0,https://github.com/KazuyoshiAkiyama/bomsmith,"Reads, writes, extracts, merges, and compares VEX documents with the SPDX 3.0.1 model. The interface can change in any version."
+2026-12-30T11:29:19.302769Z,draki-devtools,0.1.0,0,0,https://github.com/draki-apps/draki,"Runtime inspector, animation debugger, chart override registry, and screenshot capture server for Draki"
+2026-12-30T11:32:08.748579Z,kelson-i18n,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,Choose one of an application's languages and translate its texts.
+2026-12-30T11:32:58.544865Z,laravel-rust-ptah-br,0.1.0,0,0,https://github.com/jonytonet/laravel-rust-ptah,"Brazilian field types for laravel-rust-ptah: CEP and CNPJ that fill the address and the company, CPF, phone, and Pix key."
+2026-12-30T11:33:04.781582Z,qrace-sdk-algorithms,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"Ready-made quantum circuits, such as the Fourier transform, Grover's search and the ansatzes of VQE and QAOA"
+2026-12-30T11:33:13.154292Z,laravel-rust-ptah-webhooks,0.1.0,0,0,https://github.com/jonytonet/laravel-rust-ptah,"Webhooks for laravel-rust-ptah: sends the records that change to other systems, signed, with new attempts and a screen of deliveries."
+2026-12-30T11:33:25.567869Z,laravel-rust-ptah-health,0.1.0,0,0,https://github.com/jonytonet/laravel-rust-ptah,"Health checks for laravel-rust-ptah: database, queue, schedule, disk, certificate and more, on a screen, on the dashboard and in a command."
+2026-12-30T11:36:06.305327Z,reforge-aa-perms-dump,0.1.0,0,0,,"Format Debian AppArmor extended permission table rows and headers, including execution flags and decimal target indices."
+2026-12-30T11:37:13.407079Z,relega-agent,0.2.0,0,0,https://github.com/bondiano/relega,"Durable AI Agent ReAct loop, Human-in-the-Loop (HITL) tool approval with !Sync Grant<ToolApproved>, Rasa CALM deterministic-first bridge, provider-agnostic LLM trait, budgets, and durable memory"
+2026-12-30T11:38:48.325491Z,relega-a2a,0.2.0,0,0,https://github.com/bondiano/relega,"Agent2Agent (A2A) protocol server and client for Relega durable agents: Agent Card discovery (/.well-known/agent.json), JSON-RPC 2.0 + SSE streaming task bridge, and remote A2A agent tool adapter"
+2026-12-30T11:39:20.398265Z,draki-plugin-screenshot,0.1.0,0,0,https://github.com/draki-apps/draki,Cross-platform display and window screenshot capture plugin for Draki
+2026-12-30T11:40:19.232725Z,kelson-lifecycle,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,Control when a service accepts work and how long it waits for tasks to finish.
+2026-12-30T11:40:37.920946Z,sezit,0.2.0,0,0,https://github.com/Athreyas/sezit,"Give Claude Code a voice: reads its replies aloud, skips the code, lives in your menu bar."
+2026-12-30T11:41:19.354107Z,relega-mcp,0.2.0,0,0,https://github.com/bondiano/relega,"Bidirectional Model Context Protocol (MCP) client and server for Relega durable agents over rmcp (Streamable HTTP + stdio, fail-closed HITL tool policies, per-user non-persisted credentials, read-onl…"
+2026-12-30T11:43:04.992207Z,qrace-sdk-diagram,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"Draws what an OpenQASM 3 program comes to as a circuit diagram in text and SVG, and counts as an SVG chart"
+2026-12-30T11:44:05.706548Z,relega-voice,0.2.0,0,0,https://github.com/bondiano/relega,"Pure-Rust Voice AI audio pipeline for Relega agents: PCM16/Opus audio, VAD + barge-in, Discord Voice + WebRTC bridges, STT/TTS pipeline, and OpenAI Realtime / Gemini Live clients"
+2026-12-30T11:45:12.323285Z,portable-markdown,0.1.0,0,0,https://github.com/portable-markdown/pmd-rs,"The pmd command of the Portable Markdown: check, lay out, export to PDF and SVG, and compile from Markdown"
+2026-12-30T11:46:27.063865Z,ohmic-parasitics,0.2.0,0,0,https://github.com/CyberdyneCorp/ohmic,"Reads the resistors and capacitors of a layout from DSPF and SPEF files, and reduces them"
+2026-12-30T11:46:40.603468Z,ohmic-hisim,0.2.0,0,0,https://github.com/CyberdyneCorp/ohmic,"HiSIM transistor models, derived from the code of Hiroshima University and STARC"
+2026-12-30T11:46:41.619383Z,ohmic-ibis,0.2.0,0,0,https://github.com/CyberdyneCorp/ohmic,"Reads IBIS files, which describe the pins of digital chips, and simulates their buffers"
+2026-12-30T11:46:54.096714Z,cosys-penlog,0.1.0,0,0,https://github.com/cosys-work/cosys,"An append-only database of signed, encrypted records that can be redacted and merged in any order, on SQLite, RocksDB or Postgres."
+2026-12-30T11:47:08.829524Z,ohmic-liberty,0.2.0,0,0,https://github.com/CyberdyneCorp/ohmic,"Characterise logic cells, and read, write and compare Liberty files"
+2026-12-30T11:47:59.999852Z,lamflow,0.12.0-rc.1,0,0,https://github.com/lamflow/lamflow,Dataflow-graph compute engine: a pure-Rust scheduler behind a stable C ABI
+2026-12-30T11:48:03.820651Z,reductq,0.0.1,0,0,,Embedded query engine for robot and physical AI data. Early release: time alignment only.
+2026-12-30T11:48:12.692172Z,relega-observer-wasm,0.2.0,0,0,https://github.com/bondiano/relega,Browser WebAssembly bridge and deterministic simulation workbench running the real relega-observer ratatui TUI over relega-cluster and relega-storage
+2026-12-30T11:48:40.315447Z,relega-cli,0.2.0,0,0,https://github.com/bondiano/relega,"Project scaffolding and environment diagnostics CLI (`relega new`, `relega doctor`) for Relega agents and bots"
+2026-12-30T11:48:58.696768Z,quiet-guard-laravel,0.1.2,0,0,https://github.com/Quiet-Guard/laravel-rust-monitor,"Quiet Guard for Laravel Rust: exceptions, logs and heartbeats of a Laravel Rust application, sent to Quiet Guard."
+2026-12-30T11:50:38.965864Z,kelson-error,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,"Errors with stable codes, translated messages and HTTP Problem Details."
+2026-12-30T11:51:29.230142Z,reforge-aa-cache-install,0.1.0,0,0,,"Replay Debian AppArmor cache naming, temporary file setup, timestamp and replacement decisions offline from recorded outcomes."
+2026-12-30T11:52:28.419188Z,armadakv,0.4.0-dev,0,0,https://github.com/armadakv/client,Rust client for the Armada key-value store
+2026-12-30T11:52:35.937103Z,primat-contractus,0.1.0,0,0,https://github.com/primat-studio/primat-contractus,"Typed static composition, parameter, UI panel, geometry, and persistence contracts between PRI'MAT Studio and domain libraries."
+2026-12-30T11:52:54.747063Z,qrace-sdk-observables,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"Pauli operators, and what a state or the counts of a circuit are expected to measure of one"
+2026-12-30T11:53:31.734648Z,determinism-harness,0.1.0,0,0,https://github.com/SuperInstance/determinism-harness,"Replay harness for event-driven systems: a canonical event log, per-step state fingerprints, and first-divergence comparison between two replays."
+2026-12-30T11:53:41.614971Z,pixl-cli,0.1.0,0,0,https://github.com/first-uninteresting-username/pixl,Rust CLI for converting images into pixel art
+2026-12-30T11:54:13.829732Z,dolang-ext-core,0.1.0,0,0,https://github.com/dolang-org/dolang,"Core non-shell extensions (compile, load, time, uuid) for the Do language."
+2026-12-30T11:54:14.208701Z,dolang-vfs-ext,0.1.0,0,0,https://github.com/dolang-org/dolang,"Optional VFS extensions (Windows registry, SCM, NetAPI) for dolang-vfs."
+2026-12-30T11:54:15.38988Z,dolang-ext-extra,0.1.0,0,0,https://github.com/dolang-org/dolang,Optional extensions for the Do language.
+2026-12-30T11:59:16.243933Z,shrinkee,1.0.0,0,0,https://github.com/kodee-systems/shrinkee-rust,"Official Rust SDK for the Shrinkee image API. Compress, convert, and resize images."
+2026-12-30T11:59:47.936249Z,draki-gpui-core,0.1.0,0,0,https://github.com/draki-apps/draki,"GPUI 0.3 and gpui-component companion runtime, glass window host, and adapters for Draki"
+2026-12-30T12:00:18.434302Z,draki-iced-core,0.1.0,0,0,https://github.com/draki-apps/draki,"Iced 0.14 companion runtime, custom widgets, motion, chart, and devtools adapters for Draki"
+2026-12-30T12:00:24.259554Z,odds-api-io,0.1.0,0,0,https://github.com/odds-api-io/odds-api-rust,Rust client for the Odds-API.io sports odds API
+2026-12-30T12:01:12.993337Z,kelson-http-client,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,"A Tokio HTTP client with token renewal, OAuth 2.0, retries, rate limits and server-sent events."
+2026-12-30T12:02:54.420559Z,reforge-aa-rule-merge,0.1.0,0,0,,Preview Debian AppArmor nonfile rule deduplication and permission unions from decoded equivalence classes.
+2026-12-30T12:02:58.87086Z,qrace-sdk-simulator,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"Runs what an OpenQASM 3 program comes to on a state vector, and counts what it measures"
+2026-12-30T12:08:11.362113Z,rightkit-agent-engine-storage-workflow,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Durable storage for the agent workflow control plane (journal writer, repository, triggers) and the storage error type, over a borrowed SQLite connection"
+2026-12-30T12:08:22.601395Z,rightkit-child-process-core,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Process-ownership core of rightkit-child-process: spawn, identity, containment, cancellation, wait, capture, reaping and the process table"
+2026-12-30T12:08:33.74263Z,rightkit-agent-syntax,0.0.1,0,0,https://github.com/bogusyogi/rightkit,Language selection and tree-sitter parsing shared by the agent coding tools.
+2026-12-30T12:08:44.632229Z,rightkit-agent-tools-fs,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"The coding tools for reading, editing and patching files: reads, writes, patches, line edits, undo, rich-file parsing and the format check."
+2026-12-30T12:09:18.681588Z,draki-web-core,0.1.0,0,0,https://github.com/draki-apps/draki,Web/DOM and WebAssembly rendering engine runtime for Draki
+2026-12-30T12:11:37.440518Z,kelson-jsonrpc,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,Exchange JSON-RPC 2.0 messages and make concurrent calls over byte streams and WebSockets.
+2026-12-30T12:11:43.33086Z,rix-core,0.1.0,0,0,https://github.com/kingecg/rix,"RIX core: nginx-compatible configuration parser, model, variables and utilities"
+2026-12-30T12:12:05.613624Z,framebind-accesskit-android,0.1.0-rc.1,0,0,https://github.com/Framebind/Framebind,"A fork of AccessKit's Android adapter (accesskit_android 0.10.0) with the fixes Framebind needs: list positions, hints, values, errors, states and data-sensitive nodes for TalkBack."
+2026-12-30T12:12:11.388965Z,framebind-layout,0.1.0-rc.1,0,0,https://github.com/Framebind/Framebind,"A flexbox-subset layout engine for Framebind: flex layout in logical pixels, following the CSS Flexible Box Layout length-resolution order."
+2026-12-30T12:12:17.410525Z,framebind-portal,0.1.0-rc.1,0,0,https://github.com/Framebind/Framebind,The session-bus connection to the Linux desktop portal that Framebind's plugin halves and its Linux host share.
+2026-12-30T12:12:18.226681Z,weight-lattice,0.1.0,0,0,https://github.com/SuperInstance/weight-lattice,"Convergent state lattice for live-edited weight artifacts: per-tensor digests, presence flags, edit counters and actor presence join without a coordinator."
+2026-12-30T12:12:27.109946Z,framebind-render,0.1.0-rc.1,0,0,https://github.com/Framebind/Framebind,"The renderer of Framebind: the scene display list, the GPU instance types, the Vulkan backend, on Apple targets the Metal backend and on Windows the Direct3D 11 backend."
+2026-12-30T12:12:37.285204Z,framebind-text,0.1.0-rc.1,0,0,https://github.com/Framebind/Framebind,"Text for Framebind: font loading, shaping, line breaking, rasterising and the glyph atlas."
+2026-12-30T12:13:00.256945Z,qrace-sdk-transpiler,2027.1.0-rc.3,0,0,https://github.com/qrace-org/qrace,"Fits a quantum circuit to a device: its gates, and which of its qubits are coupled"
+2026-12-30T12:13:15.131139Z,rix-plugin-api,0.1.0,0,0,https://github.com/kingecg/rix,RIX third-party module ABI (C) and Rust SDK
+2026-12-30T12:13:17.366574Z,rightkit-agent-server-tui,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Terminal UI host of the RightKit agent server: the event loop, panes, pickers, project screens and image input of an interactive session"
+2026-12-30T12:14:48.299455Z,rix-log,0.1.0,0,0,https://github.com/kingecg/rix,RIX logging: non-blocking access log sinks with rotation
+2026-12-30T12:14:53.761534Z,reforge-aa-named-transition,0.1.0,0,0,,"Preview Debian AppArmor named file execution transitions, local targets, table exhaustion and permission updates offline."
+2026-12-30T12:16:41.420841Z,rasp-markdown,0.1.8,0,0,https://github.com/pulkitxm/rasp,"The parser of Markdown and MDX behind rasp, vendored from markdown-rs for rasp"
+2026-12-30T12:16:50.715553Z,rix-server,0.1.0,0,0,https://github.com/kingecg/rix,"RIX runtime: HTTP/1.1, HTTP/2, HTTP/3, proxy, load balancing, stream"
+2026-12-30T12:16:59.029738Z,spool-wm-core,0.2.0,0,0,https://github.com/abhinavy08/spool,"The layout engine of the Spool window manager (spool-wm); internal, its API may change in any release"
+2026-12-30T12:17:03.046415Z,spool-wm,0.2.0,0,0,https://github.com/abhinavy08/spool,"A scrolling tiling window manager for macOS, Windows and Linux (X11), in the style of PaperWM and niri"
+2026-12-30T12:18:29.153333Z,xrix,0.1.0,0,0,https://github.com/kingecg/rix,"nginx-compatible web server and reverse proxy in Rust: run your existing nginx.conf, with HTTP/3 and built-in ACME"
+2026-12-30T12:19:31.738507Z,draki-plugin-dnd,0.1.0,0,0,https://github.com/draki-apps/draki,"Cross-engine drag-and-drop sensors, collision detection, and sortable runtime plugin for Draki"
+2026-12-30T12:22:01.900502Z,kelson-message,0.1.0,0,0,https://github.com/Yon-Fandorin/kelson,"Typed commands, events and requests with in-memory, SQLite and PostgreSQL queues."
+2026-12-30T12:22:03.315793Z,rasp-handlebars,0.1.8,0,0,https://github.com/pulkitxm/rasp,"The Handlebars formatter of rasp, a port of the glimmer printer of prettier"
