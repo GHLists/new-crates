@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T16:23:37.181631Z,framebind-widgets,0.1.0,0,0,https://github.com/Framebind/Framebind,"The theme tokens and basic widgets of Framebind: text, buttons, fields, scroll view, virtual list, dialogs and the bundled icons."
+2026-12-30T16:25:29.055788Z,tsplash-sys,0.2.1,0,0,https://github.com/pycxxx/tsplash,"Bindings to tsplash, a speech recognition engine for Apple silicon that runs Cohere Transcribe 2"
+2026-12-30T16:25:47.325742Z,gigantic,0.1.0,0,0,,"The installer for gigantic's tools, in progress; for now, the error kit they share: one enum per failure, each named at its call with its input"
+2026-12-30T16:28:48.158123Z,reforge-aa-logparse,0.1.0,0,0,,"Parse individual AppArmor audit, kernel and syslog records offline with byte-preserving fields and optional lexer tracing."
+2026-12-30T16:29:34.627671Z,mil_ane_bridge,0.1.0,0,0,https://github.com/savageAZfck/mil_spec,Drop-in libBadAppleBridge replacement: the bad_apple_ane_* C ABI backed by mil_infer's direct e5rt path — no CoreML.
+2026-12-30T16:31:31.636258Z,musashi,0.1.0,0,0,https://github.com/qompassai/musashi,"Musashi — clean-room Rust search TUI, docs service, and MCP server with a skillscan-gated skills CLI (Qompass AI)"
+2026-12-30T16:32:15.663434Z,mprisence-desktop,1.12.0,0,0,,Desktop window and system tray for mprisence
+2026-12-30T16:32:30.903633Z,tenskit,0.5.0,0,0,https://github.com/goldnode/tenskit,"Command-line tools for looking into tensor files: GGUF, safetensors and Hugging Face model directories."
+2026-12-30T16:33:33.333754Z,framebind-look-glass,0.1.0,0,0,https://github.com/Framebind/Framebind,"The Glass look for Framebind: the colours, type scale and control sizes of Apple's design language, as a theme an app installs."
+2026-12-30T16:37:20.922649Z,cpf-val,0.0.1,0,0,https://github.com/LacusSolutions/br-utils-rust,Utility to validate CPF (Brazilian Individual Taxpayer ID)
+2026-12-30T16:38:01.294413Z,linocut,0.1.0,0,0,https://github.com/k5602/linocut,Single-binary Open Graph share card generator for static site generators
+2026-12-30T16:40:53.336831Z,libmpv-rs,0.1.0,0,0,https://github.com/honsunrise/libmpv-rs,"Dynamic libmpv playback bridge, pure-Rust lofty media metadata/cover inspector, and SRT/WebVTT/ASS subtitle engine"
+2026-12-30T16:40:55.116937Z,nsh-mpv,0.1.0,0,0,https://github.com/honsunrise/libmpv-rs,"Dynamic libmpv playback engine, pure-Rust media metadata/cover inspector, and SRT/WebVTT/ASS subtitle toolkit for Native Shell"
+2026-12-30T16:41:31.649377Z,entailkit-theories,0.0.0,0,0,https://github.com/Blackcat-Informatics/entailkit,Datatype values and the evaluation of sentences in finite structures for the EntailKit logic engine
+2026-12-30T16:43:36.379899Z,framebind-windows,0.1.0,0,0,https://github.com/Framebind/Framebind,The Windows host of Framebind: runs a Framebind app in a Win32 window.
+2026-12-30T16:44:24.569637Z,cnpj-fmt,0.0.1,0,0,https://github.com/LacusSolutions/br-utils-rust,Utility to format CNPJ (Brazilian Business Tax ID)
+2026-12-30T16:44:59.019149Z,cnpj-val,0.0.1,0,0,https://github.com/LacusSolutions/br-utils-rust,Utility to validate CNPJ (Brazilian Business Tax ID)
+2026-12-30T16:45:25.928639Z,mathscribe,0.1.0,0,0,https://github.com/calyau/mathscribe,"Evaluate calculations once and publish worked equations, tables and chart data with LaTeX and MathML"
+2026-12-30T16:46:26.176272Z,cnpj-gen,0.0.1,0,0,https://github.com/LacusSolutions/br-utils-rust,Utility to generate valid CNPJ (Brazilian Business Tax ID)
+2026-12-30T16:47:31.350793Z,cpf-utils,0.0.1,0,0,https://github.com/LacusSolutions/br-utils-rust,Utilities to deal with CPF (Brazilian Individual Taxpayer ID)
+2026-12-30T16:48:40.776095Z,cnpj-utils,0.0.1,0,0,https://github.com/LacusSolutions/br-utils-rust,Utilities to deal with CNPJ (Brazilian Business Tax ID)
+2026-12-30T16:48:57.916796Z,vk-evolve,0.3.0,0,0,https://github.com/AccursedGalaxy/vk-evolve,"Diagnose slow Vulkan inference in llama.cpp and whisper.cpp, profile ggml-vulkan operations and check GPU patch compatibility."
+2026-12-30T16:50:08.509815Z,gtk4-tree-table,0.1.0,0,0,https://github.com/tsichevski/tree-table,"Reusable GTK 4 ColumnView wrapper supporting Flat and Tree modes, mementos, and column customization"
+2026-12-30T16:50:13.767533Z,reforge-aa-policy-lexer,0.1.0,0,0,,"Scan AppArmor 4.1 policy bytes offline into tokens, source spans and diagnostics with in-memory includes."
+2026-12-30T16:50:52.127907Z,papiro-core,0.2.0,0,0,https://github.com/pablorobert/papiro-rs,"Gera PDF a partir de template HTML/CSS com ${placeholders} e dados JSON, sem navegador"
+2026-12-30T16:50:55.494078Z,papiro,0.2.0,0,0,https://github.com/pablorobert/papiro-rs,"Linha de comando que gera PDF a partir de template HTML/CSS e dados JSON, sem navegador"
+2026-12-30T16:51:41.798029Z,br-utils,0.0.1,0,0,https://github.com/LacusSolutions/br-utils-rust,Utilities to deal with Brazilian documents (CPF and CNPJ)
+2026-12-30T16:53:39.055196Z,framebind-desktop,0.1.0,0,0,https://github.com/Framebind/Framebind,"The desktop facade of Framebind: a one-line app! macro makes an app for Windows and Linux, over the two host crates."
+2026-12-30T16:59:10.530243Z,hid-device,0.1.0,0,0,https://github.com/honsunrise/hid-device,"Pure-Rust USB HID 1.11 Report Descriptor parser, bit-exact report codec, cross-platform HID device I/O, hotplug engine, and Gamepad abstraction"
+2026-12-30T16:59:12.219897Z,nsh-hid,0.1.0,0,0,https://github.com/honsunrise/hid-device,"Cross-platform USB HID Report Descriptor parser, HID device I/O, hotplug watcher, and Gamepad module for Native Shell"
+2026-12-30T17:00:57.937447Z,lucena,0.1.0,0,0,https://github.com/obazin/lucena-project,"Chess rules for standard chess: bitboards, legal move generation, FEN, SAN, UCI and Zobrist hashing."
+2026-12-30T17:01:00.694683Z,lucena-edwards,0.1.0,0,0,https://github.com/obazin/lucena-project,"Streaming PGN reader with a visitor interface, built on lucena."
+2026-12-30T17:01:03.268727Z,lucena-luigi,0.1.0,0,0,https://github.com/obazin/lucena-project,"Tools around PGN files, built on edwards: files opened as UTF-8 whatever their encoding, a slicer into games, a dispatcher across threads, the tags of each game and a simplified import in batches."
+2026-12-30T17:02:51.707546Z,swarmed-protocol,0.4.41,0,0,https://github.com/ryckakas/swarmed,What a Swarmed host and its phone app say to each other; its API is not stable
+2026-12-30T17:03:28.383021Z,framebind-cli,0.1.0,0,0,https://github.com/Framebind/Framebind,"The framebind tool: creates, checks, builds and runs a Framebind app by running the developer's own tools."
+2026-12-30T17:04:29.992109Z,qwell,0.0.3,0,0,https://github.com/bayramkotan/quantum,"The one-dimensional Schrödinger equation in an infinite well: eigenstates, potential barriers, tunnelling and energy bands (solver and CLI)"
+2026-12-30T17:06:07.454438Z,roka-builder,0.1.0,0,0,https://github.com/tako-sh/roka,"Build OCI images on Linux from Dockerfiles, local files and byte buffers without a daemon"
+2026-12-30T17:06:07.692526Z,roka-oci,0.1.0,0,0,https://github.com/tako-sh/roka,Rootless OCI runtime and client for Roka
+2026-12-30T17:06:08.884371Z,roka,0.1.0,0,0,https://github.com/tako-sh/roka,A rootless container engine for Linux
+2026-12-30T17:06:09.271775Z,roka-run,0.1.0,0,0,https://github.com/tako-sh/roka,Native Linux container launcher for Roka
+2026-12-30T17:06:29.359662Z,winelib-bindgen,0.2.0,0,0,https://github.com/xdqi/winelib-rs,Generate raw Windows imports for Linux x86 and x86-64 Winelib
+2026-12-30T17:06:30.51454Z,winelib-macros,0.2.0,0,0,https://github.com/xdqi/winelib-rs,Windows callback entry points for Linux x86 and x86-64 Winelib
+2026-12-30T17:06:33.697871Z,cargo-winelib,0.2.0,0,0,https://github.com/xdqi/winelib-rs,Build native Winelib and WoW64 applications from Rust on Linux
+2026-12-30T17:06:34.990529Z,winelib,0.2.0,0,0,https://github.com/xdqi/winelib-rs,Native Winelib callbacks and an optional Linux x86-64 WoW64 runtime
+2026-12-30T17:08:31.918483Z,nibkeep-tls,0.5.0,0,0,https://github.com/nibkeep/nibkeep,TLS's post-quantum key exchange for NibKeep: ring's crypto provider with X25519MLKEM768
+2026-12-30T17:08:39.380058Z,nibkeep-versions,0.5.0,0,0,https://github.com/nibkeep/nibkeep,"How the contents of a file's versions are put together, for NibKeep: recipes, and what changed between two contents"
+2026-12-30T17:08:50.086743Z,nibkeep-files,0.5.0,0,0,https://github.com/nibkeep/nibkeep,"Where the files and folders of a NibKeep space are, what a deletion takes, and what a commit names"
+2026-12-30T17:08:53.623182Z,nibkeep-relay,0.5.0,0,0,https://github.com/nibkeep/nibkeep,"nibrelay's server for NibKeep: forwards connections between replicas on iroh's relay protocol, and keeps mailboxes, with no keys of a space"
+2026-12-30T17:09:01.177456Z,nibkeep-relay-cli,0.5.0,0,0,https://github.com/nibkeep/nibkeep,"nibrelay, NibKeep's relay: forwards connections between devices that cannot reach each other, with no keys"
+2026-12-30T17:09:01.975793Z,narthex-tools,0.0.0,0,0,,Placeholder Rust crate
+2026-12-30T17:09:06.356409Z,niri-dash-board,1.0.0-rc.2,0,0,https://github.com/barafael/niri-dash,"The dashboard without its tiles: the grid, placement, autolayout and keyboard navigation, for any closed set of tile kinds"
+2026-12-30T17:09:08.458203Z,niri-dash-system,1.0.0-rc.2,0,0,https://github.com/barafael/niri-dash,"The system niri-dash runs on: one actor per applet, behind command and event enums"
+2026-12-30T17:09:12.486364Z,niri-dash,1.0.0-rc.2,0,0,https://github.com/barafael/niri-dash,"A fullscreen widget dashboard for niri: clock, calendar, windows, wifi, bluetooth, power, tray and more, with a Plasma-style edit mode"
+2026-12-30T17:09:28.990909Z,reelback-driver-tokio,0.2.0,0,0,https://github.com/Latias94/reelback,Bounded Tokio transport driver primitives for Reelback.
+2026-12-30T17:10:33.402421Z,camel-guard,0.1.0,0,0,https://github.com/SuperInstance/camel-guard,"camel/guard@0: tear-free guard state (single packed 64-bit word with a computed receipt tag, plus a seqlock snapshot for wider guard state) and an explicit T-minus trigger table that retains every (m…"
+2026-12-30T17:11:28.345394Z,ralvah-pdf,0.1.0,0,0,https://github.com/Deiva170/ralvah-lib,Native Rust PDF toolkit (20+ operations) and 4-stage geometric PDF layout reconstructor.
+2026-12-30T17:11:43.284677Z,ralvah-ocr,0.1.0,0,0,https://github.com/Deiva170/ralvah-lib,"Cross-platform Rust multilingual PP-OCRv5 engine with optional GPU acceleration (DirectML, CUDA, OpenVINO, CoreML), preprocessing, multi-image PDF separation, and searchable PDF output."
+2026-12-30T17:12:00.010227Z,ralvah-office,0.1.0,0,0,https://github.com/Deiva170/ralvah-lib,"Pure-Rust DOCX, XLSX, PPTX, ODT, ODP, RTF, CSV, HTML, Markdown, and TXT engine with optional PDF-to-Office reconstruction (pdf-import) and native Office/HTML-to-PDF & PDF/A-2b rendering (pdf-export)."
+2026-12-30T17:12:01.280629Z,cavy-core,0.1.0,0,0,https://github.com/craftwork4498/cavy,"CV data model, Typst generator, share links and zip export"
+2026-12-30T17:12:04.350988Z,cavy-render,0.1.0,0,0,https://github.com/craftwork4498/cavy,"Compiles generated Typst files to SVG pages and PDF, in memory"
+2026-12-30T17:12:07.034468Z,cavy,0.1.0,0,0,https://github.com/craftwork4498/cavy,Build CVs and cover letters as PDF or Word from Cavy files
+2026-12-30T17:14:16.505978Z,laravel-rust-jalali,0.1.0,0,0,https://github.com/fallahalireza/laravel-rust-jalali,Jalali (Solar Hijri) calendar package for Laravel Rust
+2026-12-30T17:15:51.824317Z,newt-mcp-config,0.9.0,0,0,https://github.com/Gilamonster-Foundation/newt-agent,"Newt-Agent MCP configuration — server discovery, admission, and the secret-by-reference config types, extracted from newt-core."
+2026-12-30T17:16:38.157871Z,newt-policy,0.9.0,0,0,https://github.com/Gilamonster-Foundation/newt-agent,"Newt-Agent policy layer: caveats, permission requests and decisions, danger tiers, postures and the path rules behind them"
+2026-12-30T17:16:39.460867Z,vc_core,0.8.0,0,0,https://github.com/noclue/vim_rs,Shared connection and session handling for the vim_rs and vc_auto vSphere clients
+2026-12-30T17:17:32.980401Z,vc_auto,0.8.0,0,0,https://github.com/noclue/vim_rs,"Rust client for the VMware vSphere Automation API, async and blocking"
+2026-12-30T17:18:04.397789Z,newt-router,0.9.0,0,0,https://github.com/Gilamonster-Foundation/newt-agent,Newt-Agent tier router: the Tier vocabulary and the heuristic that classifies a prompt into one
+2026-12-30T17:18:34.113929Z,cadmustera,0.1.0,0,0,https://github.com/novastera/cadmustera,"Local-first document extraction by Novastera (https://novastera.com): PDF, Office, HTML, and OpenDocument to a structured AST, streamed with embedded images"
