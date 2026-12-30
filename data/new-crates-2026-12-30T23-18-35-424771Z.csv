@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T22:20:04.183989Z,megumi-storage,0.1.0,0,0,https://gitlab.com/miruchigawa/megumi,"Typed, scoped storage and backend contracts for Megumi bots"
+2026-12-30T22:20:06.988177Z,megumi-redis,0.1.0,0,0,https://gitlab.com/miruchigawa/megumi,Redis storage and atomic cooldowns for Megumi bots
+2026-12-30T22:20:07.559774Z,megumi-sqlite,0.1.0,0,0,https://gitlab.com/miruchigawa/megumi,SQLite storage for Megumi bots
+2026-12-30T22:23:07.653317Z,acteon-state-memory,0.1.0,0,0,https://github.com/penserai/acteon,In-memory state store and lock backend for Acteon
+2026-12-30T22:25:24.868162Z,zato,0.9.0,0,0,https://github.com/animamechanica/zato,"Self-hosted AI gateway for routing local LLMs, speech and embeddings through one OpenAI-compatible API"
+2026-12-30T22:25:45.572622Z,rightkit-agent-server-config,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Agent server model selection, provider authentication and governed process launch"
+2026-12-30T22:25:54.989272Z,rightkit-agent-server-context,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Agent memory host, binding decisions, context receipts and status projection"
+2026-12-30T22:26:13.810496Z,rightkit-agent-server-host,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Agent server host identity, startup, licensing, logging and launch integrations"
+2026-12-30T22:30:06.29609Z,acd,0.0.1,0,0,https://github.com/philippkosarev/acd-rs,Library for reading and writing Assetto Corsa Data (.acd) files.
+2026-12-30T22:30:13.830401Z,octroi,0.0.0,0,0,https://github.com/jdx/proxy-trial,Placeholder. The first real version will be published from github.com/jdx/proxy-trial.
+2026-12-30T22:33:09.344088Z,acteon-bus,0.1.0,0,0,https://github.com/penserai/acteon,"Message bus transport, stream windows, and durable checkpoints for Acteon"
+2026-12-30T22:36:13.467544Z,rightkit-agent-server-log,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Agent server event storage, audit trail, observations and transcript export"
+2026-12-30T22:37:14.709115Z,zavik-shared,0.1.4,0,0,https://github.com/Jhongamers/zavik,Tipos de domínio universais do Zavik (sem lógica de negócio).
+2026-12-30T22:37:17.266843Z,zavik-events,0.1.4,0,0,https://github.com/Jhongamers/zavik,Barramento de eventos de domínio (EventBus).
+2026-12-30T22:37:19.447856Z,zavik-sdk,0.1.4,0,0,https://github.com/Jhongamers/zavik,Contratos (Capabilities) que os plugins do Zavik implementam.
+2026-12-30T22:37:21.825289Z,zavik-core,0.1.4,0,0,https://github.com/Jhongamers/zavik,Casos de uso: Workflow Engine (Workflow -> Step -> Action).
+2026-12-30T22:37:22.471396Z,zavik-kernel,0.1.4,0,0,https://github.com/Jhongamers/zavik,Orquestrador (Microkernel): ciclo de vida de plugins e registry de capabilities.
+2026-12-30T22:42:56.613687Z,peebee,0.1.0,0,0,https://github.com/omni-tools/peebee,A command-line companion for working with the clipboard
+2026-12-30T22:43:08.815722Z,acteon-client,0.1.0,0,0,https://github.com/penserai/acteon,Rust HTTP client for the Acteon action gateway
+2026-12-30T22:46:14.162073Z,rightkit-agent-server-supervision,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Agent daemon discovery, process ownership, lifecycle and client presence"
+2026-12-30T22:48:19.694243Z,zavik-plugins,0.1.4,0,0,https://github.com/Jhongamers/zavik,Plugins V1 estáticos: acesso a arquivos e detecção de stack do projeto.
+2026-12-30T22:48:51.30024Z,antinet,0.1.0,0,0,https://github.com/antinet-ai/anet,"The Rust SDK of the local anet service: chat, embeddings, the decision loop and typed decisions over its socket or pipe"
+2026-12-30T22:49:16.215974Z,udg-verifier,0.1.1,0,0,https://github.com/SuperInstance/udg-verifier,"Drift-free unit-distance graph verifier: exact Q(zeta_n) decisions via cyclotomic-exact, byte-exact certificate comparison, MAV2-pinned reports. Verification, not discovery."
+2026-12-30T22:49:47.974808Z,graphlink-audio,0.4.2,0,0,https://github.com/chedim/graphlink,"graphlink-audio: an audio/mic router as a graph; devices, virtual speakers and microphones and routes between them, through the sound server"
+2026-12-30T22:49:48.792706Z,graphlink-browser,0.4.2,0,0,https://github.com/chedim/graphlink,"graphlink-browser: a real headless Chrome as a graph over shared memory; a Page entity is a tab, its text and its elements are read from its props, acts click, type, press and scroll"
+2026-12-30T22:49:59.199478Z,graphlink-meet,0.4.2,0,0,https://github.com/chedim/graphlink,"graphlink-meet: a Google Meet participant as a graph over shared memory; a Meeting entity joins by its url in the host's Chrome, live captions and chat are read from its props, acts say and leave"
+2026-12-30T22:50:00.075502Z,graphlink-meet-api,0.4.2,0,0,https://github.com/chedim/graphlink,"graphlink-meet-api: the Google Meet REST API (v2) as a graph over shared memory: Space, Search, Conference and Transcript entities"
+2026-12-30T22:52:41.191841Z,fulgur-pdf,0.0.0,0,0,https://github.com/fulgur-rs/fulgur,PDF output shared by fulgur layout backends
+2026-12-30T22:53:08.9654Z,acteon-governance,0.1.0,0,0,https://github.com/penserai/acteon,Durable governance coordination primitives for Acteon
+2026-12-30T22:56:14.073156Z,rightkit-agent-server-cli,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Agent CLI declarations, input options, command metadata and dry-run contract"
+2026-12-30T22:56:14.777394Z,dianoia-core,0.1.0,0,0,https://github.com/SuperInstance/dianoia,"The domain-blind mind: anonymous observation bits, actions and outcomes; bit evidence and discovered conjunction concepts grown by integer counting; a deterministic grid-argmax policy; a closed reaso…"
+2026-12-30T22:56:38.511435Z,dianoia-worlds,0.1.0,0,0,https://github.com/SuperInstance/dianoia,"Example worlds for the domain-blind dianoia mind: a sparse grid, a dense bandit, an order-2 Markov sequence that needs conjunction concepts, self-play tic-tac-toe, and real chess via chess-core."
+2026-12-30T22:56:43.755834Z,dianoia-host,0.1.0,0,0,https://github.com/SuperInstance/dianoia,"Host binaries for the dianoia mind: run one session, write JSONL datasets of a developing mind, report the census of what a mind file understands, and measure the learning curve and the decision budg…"
+2026-12-30T22:57:34.139054Z,zavik,0.1.4,0,0,https://github.com/Jhongamers/zavik,Ponto de entrada (CLI) do agente Zavik.
+2026-12-30T23:01:01.885372Z,uma-guard,0.1.0,0,0,https://github.com/SuperInstance/uma-guard,"Unified-memory allocation guard for Jetson-class SoCs: measured write-cliff budget (ok/throttle/refuse verdicts), zram-aware swap view, guarded MAP_NORESERVE mmap-pressure probe. Zero dependencies, s…"
+2026-12-30T23:03:09.850582Z,acteon-executor,0.1.0,0,0,https://github.com/penserai/acteon,"Action executor with retry logic, backoff, and concurrency limits for Acteon"
+2026-12-30T23:04:31.881385Z,kiwiui,0.1.0,0,0,https://github.com/Pivxel/Pivxel,"Immediate-mode pixel UI with bitmap fonts, themed widgets and an optional wgpu renderer"
+2026-12-30T23:06:02.662737Z,kumbukumbu-rag-core,0.1.0,0,0,https://github.com/kionowo/kumbukumbu-rag,High-performance Retrieval-Augmented Generation (RAG) core library with semantic chunking and vector search
+2026-12-30T23:06:14.188428Z,rightkit-agent-server-provider,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Provider requests, inference routing, credential broker and background completions"
+2026-12-30T23:08:05.016735Z,ahi-pdf,0.2.0,0,0,https://github.com/ahi-sh/ahi-pdf,"Agent-friendly standalone pure-Rust PDF viewer CLI (inspect, read, search) implementing ahi-tool Interface v1"
+2026-12-30T23:08:41.209126Z,kantha-core,1.0.0,0,0,https://github.com/fahara02/symlab-kantha,"Kantha's pure core: speaker turns, the merging of diarization from recognisers, voiceprints and host labels onto a dictation's parts with fixed precedence, stable speaker numbers, and the diarization…"
+2026-12-30T23:08:44.346916Z,kantha-proto,1.0.0,0,0,https://github.com/fahara02/symlab-kantha,"The versioned, length-prefixed binary protocol between a Kantha hub and its sidecar over stdio: health and ready, request ids, budgets and load shedding, with a checksum on every message."
+2026-12-30T23:08:47.365015Z,kantha-client,1.0.0,0,0,https://github.com/fahara02/symlab-kantha,"The Diarizer trait and a supervised Kantha sidecar behind it: spawned, health-checked, restarted with backoff, crash-isolated, with a bounded queue and a deadline on every call, so a caller never blo…"
+2026-12-30T23:08:50.358074Z,kantha-sidecar,1.0.0,0,0,https://github.com/fahara02/symlab-kantha,"Kantha's sidecar: speaks kantha-proto on stdio and hosts a diarization backend behind a trait. The reference backend is deterministic whole-number signal work at 8 to 48 kHz: energy voice detection,…"
+2026-12-30T23:12:28.837711Z,ferricons,1.0.0,0,0,https://github.com/juliuspleunes4/Ferricons,"303 tiny, crisp stroke icons for egui. No images, fonts or textures: 68 bytes per icon, drawn by egui itself."
+2026-12-30T23:13:08.874826Z,acteon-ops,0.1.0,0,0,https://github.com/penserai/acteon,Common operations layer for the Acteon CLI and MCP server
+2026-12-30T23:15:18.339726Z,fleet-evidence,0.1.0,0,0,https://github.com/SuperInstance/fleet-evidence,"Anytime-valid inference with a witnessed decision tape: e-values, betting e-processes, confidence sequences, and fleet-evidence/v1 JSON reports. Zero deps. Lineage: SuperInstance/e-process."
+2026-12-30T23:16:14.111824Z,rightkit-agent-server-driver,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Vendor driver process lifecycle, approval correlation and live CLI recovery"
+2026-12-30T23:18:28.442462Z,anonsession,0.3.2,0,0,https://github.com/bytewaveco/anonsession-sdk,"Provider-agnostic anonymous sessions and progressive account upgrades for WorkOS, Clerk, OIDC, Twitch, and more."

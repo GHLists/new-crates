@@ -8,55 +8,63 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 22:19 UTC
+## Latest list — 2026-12-30 23:18 UTC
 
-New crates published between 2026-12-30 21:22 UTC and 2026-12-30 22:19 UTC.
+New crates published between 2026-12-30 22:19 UTC and 2026-12-30 23:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-30T22-19-50-000147Z.csv)
+[Full CSV](data/new-crates-2026-12-30T23-18-35-424771Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-30 21:23:07 | [acteon-state-postgres](https://crates.io/crates/acteon-state-postgres) | 0.1.0 | 0 | PostgreSQL state store backend for Acteon |
-| 2026-12-30 21:24:06 | [aheno](https://crates.io/crates/aheno) | 0.4.5 | 0 | A load balancer for AI agents, for Mac and Windows |
-| 2026-12-30 21:25:12 | [derive-err](https://crates.io/crates/derive-err) | 0.1.0 | 0 | #[derive(Error)] with thiserror's attributes, generating define-err's code: Dis… |
-| 2026-12-30 21:29:23 | [pqprobe](https://crates.io/crates/pqprobe) | 0.1.0 | 0 | Post-quantum cryptography readiness probe from pqprobe.com |
-| 2026-12-30 21:29:32 | [cogsbeacon](https://crates.io/crates/cogsbeacon) | 0.2.0 | 0 | Cost per correct answer, measured waste and gross-margin impact on every pull r… |
-| 2026-12-30 21:31:01 | [pipit-engine](https://crates.io/crates/pipit-engine) | 0.1.0 | 0 | An ergonomic, extensible 2D game engine facade built on Pipit |
-| 2026-12-30 21:32:00 | [d-persona](https://crates.io/crates/d-persona) | 0.1.1 | 0 | A minimal terminal chat UI for OpenAI-compatible AI agents |
-| 2026-12-30 21:33:07 | [acteon-state-redis](https://crates.io/crates/acteon-state-redis) | 0.1.0 | 0 | Redis state store and distributed lock backend for Acteon |
-| 2026-12-30 21:33:08 | [w3c-ebnf](https://crates.io/crates/w3c-ebnf) | 0.1.0 | 0 | A parser library for the W3C variant of Extended Backus-Naur Form (EBNF) |
-| 2026-12-30 21:34:59 | [velella-ebb](https://crates.io/crates/velella-ebb) | 0.4.0-alpha.0 | 0 | The open almanac of software end-of-life. |
-| 2026-12-30 21:36:00 | [wireduct](https://crates.io/crates/wireduct) | 0.0.1 | 0 | Zero-I/O SSE wire framer and RFC 8259 duplicate-key JSON scanner. |
-| 2026-12-30 21:38:23 | [janiform](https://crates.io/crates/janiform) | 0.1.0 | 0 | Janiform — embedded identity, sessions, policy and audit for Rust MCP apps. |
-| 2026-12-30 21:38:42 | [engross](https://crates.io/crates/engross) | 0.0.0 | 0 | Convert Markdown into legal PDFs (akin to Stripe Atlas paperwork). |
-| 2026-12-30 21:41:38 | [parquetrotaryengine-pages](https://crates.io/crates/parquetrotaryengine-pages) | 0.2.0 | 0 | Decodes and encodes the footer and the pages of a Parquet file, as plain functi… |
-| 2026-12-30 21:41:39 | [parquetrotaryengine-tables](https://crates.io/crates/parquetrotaryengine-tables) | 0.2.0 | 0 | Makes Arrow record batches of the memory that parquetrotaryengine has decoded i… |
-| 2026-12-30 21:41:44 | [parquetrotaryengine-engine](https://crates.io/crates/parquetrotaryengine-engine) | 0.2.0 | 0 | The engine of parquetrotaryengine: it reads and writes many files on all cores… |
-| 2026-12-30 21:41:48 | [parquetrotaryengine-lines](https://crates.io/crates/parquetrotaryengine-lines) | 0.2.0 | 0 | Reads and writes CSV files and JSON files, a row a line, on all cores of a mach… |
-| 2026-12-30 21:43:07 | [acteon-teams](https://crates.io/crates/acteon-teams) | 0.1.0 | 0 | Microsoft Teams provider for Acteon — posts messages via incoming webhooks |
-| 2026-12-30 21:50:51 | [rightkit-device-link-protocol](https://crates.io/crates/rightkit-device-link-protocol) | 0.0.1 | 0 | Device link pairing, membership, transport contracts and replay state |
-| 2026-12-30 21:51:00 | [rightkit-agent-tools-search](https://crates.io/crates/rightkit-agent-tools-search) | 0.0.1 | 0 | Workspace file listing, text search and indexed symbol lookup for agent tools |
-| 2026-12-30 21:51:09 | [rightkit-daemon-client](https://crates.io/crates/rightkit-daemon-client) | 0.0.1 | 0 | Local service discovery client, connection pool and retry policy |
-| 2026-12-30 21:51:18 | [rightkit-agent-inbox](https://crates.io/crates/rightkit-agent-inbox) | 0.0.1 | 0 | Durable attention inbox, quiet hours and delivery decisions for agents |
-| 2026-12-30 21:51:28 | [rightkit-daemon-ui](https://crates.io/crates/rightkit-daemon-ui) | 0.0.1 | 0 | Owner pipe records and Windows desktop process supervision |
-| 2026-12-30 21:53:07 | [acteon-telegram](https://crates.io/crates/acteon-telegram) | 0.1.0 | 0 | Telegram Bot provider for Acteon — sends messages via the Bot API sendMessage e… |
-| 2026-12-30 21:56:13 | [rightkit-tauri-window](https://crates.io/crates/rightkit-tauri-window) | 0.0.1 | 0 | Tauri window visibility policy, presentation, geometry persistence and restore |
-| 2026-12-30 21:56:58 | [cmdag](https://crates.io/crates/cmdag) | 0.1.1 | 0 | Run tasks from a predefined graph described in tasks.toml |
-| 2026-12-30 21:59:44 | [av-opus](https://crates.io/crates/av-opus) | 0.1.0 | 0 | Pure-Rust Opus decoder implemented from the Opus specifications |
-| 2026-12-30 22:00:15 | [peerdrop-localsend](https://crates.io/crates/peerdrop-localsend) | 0.1.0 | 0 | PeerDrop adapter: exchange files with the LocalSend app (protocol v2.1) |
-| 2026-12-30 22:02:19 | [evapod-core](https://crates.io/crates/evapod-core) | 0.0.1 | 0 | A part of evapod that promises nothing to others: anything in it can change wit… |
-| 2026-12-30 22:02:21 | [evapod](https://crates.io/crates/evapod) | 0.0.1 | 0 | Puts your own web server on a public host name without opening a port, through… |
-| 2026-12-30 22:03:07 | [acteon-time](https://crates.io/crates/acteon-time) | 0.1.0 | 0 | Shared clocks and explicit virtual time for Acteon |
-| 2026-12-30 22:03:20 | [asankov_my_crate](https://crates.io/crates/asankov_my_crate) | 0.1.1 | 0 | A learning project |
-| 2026-12-30 22:05:20 | [otf-treeframe-nodes](https://crates.io/crates/otf-treeframe-nodes) | 0.1.0 | 0 | The input tree for TreeFrame: node types, node paths, limits, errors and a stri… |
-| 2026-12-30 22:06:07 | [cyclotomic-exact](https://crates.io/crates/cyclotomic-exact) | 0.1.0 | 0 | Exact arithmetic in cyclotomic fields Q(zeta_n): Phi_n reduction, conjugation,… |
-| 2026-12-30 22:06:58 | [otf-treeframe-style](https://crates.io/crates/otf-treeframe-style) | 0.1.0 | 0 | TreeFrame styling: base styles, CSS style objects and computed styles, with Tai… |
-| 2026-12-30 22:07:34 | [otf-treeframe-layout](https://crates.io/crates/otf-treeframe-layout) | 0.1.0 | 0 | TreeFrame layout: the box tree, and block, inline, flex, grid and table layout… |
-| 2026-12-30 22:07:54 | [otf-treeframe-paint](https://crates.io/crates/otf-treeframe-paint) | 0.1.0 | 0 | TreeFrame painting: a laid-out page into a 2D-Engine scene, in CSS's painting o… |
-| 2026-12-30 22:08:33 | [otf-treeframe](https://crates.io/crates/otf-treeframe) | 0.1.0 | 0 | Lay out and paint a tree of HTML-like tags, styled with CSS properties or Tailw… |
-| 2026-12-30 22:09:50 | [little_weirdo_gui](https://crates.io/crates/little_weirdo_gui) | 0.2.0 | 0 | A no_std GUI library for 128x64 monochrome embedded displays |
-| 2026-12-30 22:10:17 | [abstracttui-iso](https://crates.io/crates/abstracttui-iso) | 0.1.0 | 0 | Isometric tile scenes for AbstractTUI: diamond-grid maps with elevation, sprite… |
-| 2026-12-30 22:13:07 | [acteon-audit-memory](https://crates.io/crates/acteon-audit-memory) | 0.1.0 | 0 | In-memory audit store backend for Acteon (dev/test) |
+| 2026-12-30 22:20:04 | [megumi-storage](https://crates.io/crates/megumi-storage) | 0.1.0 | 0 | Typed, scoped storage and backend contracts for Megumi bots |
+| 2026-12-30 22:20:06 | [megumi-redis](https://crates.io/crates/megumi-redis) | 0.1.0 | 0 | Redis storage and atomic cooldowns for Megumi bots |
+| 2026-12-30 22:20:07 | [megumi-sqlite](https://crates.io/crates/megumi-sqlite) | 0.1.0 | 0 | SQLite storage for Megumi bots |
+| 2026-12-30 22:23:07 | [acteon-state-memory](https://crates.io/crates/acteon-state-memory) | 0.1.0 | 0 | In-memory state store and lock backend for Acteon |
+| 2026-12-30 22:25:24 | [zato](https://crates.io/crates/zato) | 0.9.0 | 0 | Self-hosted AI gateway for routing local LLMs, speech and embeddings through on… |
+| 2026-12-30 22:25:45 | [rightkit-agent-server-config](https://crates.io/crates/rightkit-agent-server-config) | 0.0.1 | 0 | Agent server model selection, provider authentication and governed process laun… |
+| 2026-12-30 22:25:54 | [rightkit-agent-server-context](https://crates.io/crates/rightkit-agent-server-context) | 0.0.1 | 0 | Agent memory host, binding decisions, context receipts and status projection |
+| 2026-12-30 22:26:13 | [rightkit-agent-server-host](https://crates.io/crates/rightkit-agent-server-host) | 0.0.1 | 0 | Agent server host identity, startup, licensing, logging and launch integrations |
+| 2026-12-30 22:30:06 | [acd](https://crates.io/crates/acd) | 0.0.1 | 0 | Library for reading and writing Assetto Corsa Data (.acd) files. |
+| 2026-12-30 22:30:13 | [octroi](https://crates.io/crates/octroi) | 0.0.0 | 0 | Placeholder. The first real version will be published from github.com/jdx/proxy… |
+| 2026-12-30 22:33:09 | [acteon-bus](https://crates.io/crates/acteon-bus) | 0.1.0 | 0 | Message bus transport, stream windows, and durable checkpoints for Acteon |
+| 2026-12-30 22:36:13 | [rightkit-agent-server-log](https://crates.io/crates/rightkit-agent-server-log) | 0.0.1 | 0 | Agent server event storage, audit trail, observations and transcript export |
+| 2026-12-30 22:37:14 | [zavik-shared](https://crates.io/crates/zavik-shared) | 0.1.4 | 0 | Tipos de domínio universais do Zavik (sem lógica de negócio). |
+| 2026-12-30 22:37:17 | [zavik-events](https://crates.io/crates/zavik-events) | 0.1.4 | 0 | Barramento de eventos de domínio (EventBus). |
+| 2026-12-30 22:37:19 | [zavik-sdk](https://crates.io/crates/zavik-sdk) | 0.1.4 | 0 | Contratos (Capabilities) que os plugins do Zavik implementam. |
+| 2026-12-30 22:37:21 | [zavik-core](https://crates.io/crates/zavik-core) | 0.1.4 | 0 | Casos de uso: Workflow Engine (Workflow -> Step -> Action). |
+| 2026-12-30 22:37:22 | [zavik-kernel](https://crates.io/crates/zavik-kernel) | 0.1.4 | 0 | Orquestrador (Microkernel): ciclo de vida de plugins e registry de capabilities. |
+| 2026-12-30 22:42:56 | [peebee](https://crates.io/crates/peebee) | 0.1.0 | 0 | A command-line companion for working with the clipboard |
+| 2026-12-30 22:43:08 | [acteon-client](https://crates.io/crates/acteon-client) | 0.1.0 | 0 | Rust HTTP client for the Acteon action gateway |
+| 2026-12-30 22:46:14 | [rightkit-agent-server-supervision](https://crates.io/crates/rightkit-agent-server-supervision) | 0.0.1 | 0 | Agent daemon discovery, process ownership, lifecycle and client presence |
+| 2026-12-30 22:48:19 | [zavik-plugins](https://crates.io/crates/zavik-plugins) | 0.1.4 | 0 | Plugins V1 estáticos: acesso a arquivos e detecção de stack do projeto. |
+| 2026-12-30 22:48:51 | [antinet](https://crates.io/crates/antinet) | 0.1.0 | 0 | The Rust SDK of the local anet service: chat, embeddings, the decision loop and… |
+| 2026-12-30 22:49:16 | [udg-verifier](https://crates.io/crates/udg-verifier) | 0.1.1 | 0 | Drift-free unit-distance graph verifier: exact Q(zeta_n) decisions via cyclotom… |
+| 2026-12-30 22:49:47 | [graphlink-audio](https://crates.io/crates/graphlink-audio) | 0.4.2 | 0 | graphlink-audio: an audio/mic router as a graph; devices, virtual speakers and… |
+| 2026-12-30 22:49:48 | [graphlink-browser](https://crates.io/crates/graphlink-browser) | 0.4.2 | 0 | graphlink-browser: a real headless Chrome as a graph over shared memory; a Page… |
+| 2026-12-30 22:49:59 | [graphlink-meet](https://crates.io/crates/graphlink-meet) | 0.4.2 | 0 | graphlink-meet: a Google Meet participant as a graph over shared memory; a Meet… |
+| 2026-12-30 22:50:00 | [graphlink-meet-api](https://crates.io/crates/graphlink-meet-api) | 0.4.2 | 0 | graphlink-meet-api: the Google Meet REST API (v2) as a graph over shared memory… |
+| 2026-12-30 22:52:41 | [fulgur-pdf](https://crates.io/crates/fulgur-pdf) | 0.0.0 | 0 | PDF output shared by fulgur layout backends |
+| 2026-12-30 22:53:08 | [acteon-governance](https://crates.io/crates/acteon-governance) | 0.1.0 | 0 | Durable governance coordination primitives for Acteon |
+| 2026-12-30 22:56:14 | [rightkit-agent-server-cli](https://crates.io/crates/rightkit-agent-server-cli) | 0.0.1 | 0 | Agent CLI declarations, input options, command metadata and dry-run contract |
+| 2026-12-30 22:56:14 | [dianoia-core](https://crates.io/crates/dianoia-core) | 0.1.0 | 0 | The domain-blind mind: anonymous observation bits, actions and outcomes; bit ev… |
+| 2026-12-30 22:56:38 | [dianoia-worlds](https://crates.io/crates/dianoia-worlds) | 0.1.0 | 0 | Example worlds for the domain-blind dianoia mind: a sparse grid, a dense bandit… |
+| 2026-12-30 22:56:43 | [dianoia-host](https://crates.io/crates/dianoia-host) | 0.1.0 | 0 | Host binaries for the dianoia mind: run one session, write JSONL datasets of a… |
+| 2026-12-30 22:57:34 | [zavik](https://crates.io/crates/zavik) | 0.1.4 | 0 | Ponto de entrada (CLI) do agente Zavik. |
+| 2026-12-30 23:01:01 | [uma-guard](https://crates.io/crates/uma-guard) | 0.1.0 | 0 | Unified-memory allocation guard for Jetson-class SoCs: measured write-cliff bud… |
+| 2026-12-30 23:03:09 | [acteon-executor](https://crates.io/crates/acteon-executor) | 0.1.0 | 0 | Action executor with retry logic, backoff, and concurrency limits for Acteon |
+| 2026-12-30 23:04:31 | [kiwiui](https://crates.io/crates/kiwiui) | 0.1.0 | 0 | Immediate-mode pixel UI with bitmap fonts, themed widgets and an optional wgpu… |
+| 2026-12-30 23:06:02 | [kumbukumbu-rag-core](https://crates.io/crates/kumbukumbu-rag-core) | 0.1.0 | 0 | High-performance Retrieval-Augmented Generation (RAG) core library with semanti… |
+| 2026-12-30 23:06:14 | [rightkit-agent-server-provider](https://crates.io/crates/rightkit-agent-server-provider) | 0.0.1 | 0 | Provider requests, inference routing, credential broker and background completi… |
+| 2026-12-30 23:08:05 | [ahi-pdf](https://crates.io/crates/ahi-pdf) | 0.2.0 | 0 | Agent-friendly standalone pure-Rust PDF viewer CLI (inspect, read, search) impl… |
+| 2026-12-30 23:08:41 | [kantha-core](https://crates.io/crates/kantha-core) | 1.0.0 | 0 | Kantha's pure core: speaker turns, the merging of diarization from recognisers,… |
+| 2026-12-30 23:08:44 | [kantha-proto](https://crates.io/crates/kantha-proto) | 1.0.0 | 0 | The versioned, length-prefixed binary protocol between a Kantha hub and its sid… |
+| 2026-12-30 23:08:47 | [kantha-client](https://crates.io/crates/kantha-client) | 1.0.0 | 0 | The Diarizer trait and a supervised Kantha sidecar behind it: spawned, health-c… |
+| 2026-12-30 23:08:50 | [kantha-sidecar](https://crates.io/crates/kantha-sidecar) | 1.0.0 | 0 | Kantha's sidecar: speaks kantha-proto on stdio and hosts a diarization backend… |
+| 2026-12-30 23:12:28 | [ferricons](https://crates.io/crates/ferricons) | 1.0.0 | 0 | 303 tiny, crisp stroke icons for egui. No images, fonts or textures: 68 bytes p… |
+| 2026-12-30 23:13:08 | [acteon-ops](https://crates.io/crates/acteon-ops) | 0.1.0 | 0 | Common operations layer for the Acteon CLI and MCP server |
+| 2026-12-30 23:15:18 | [fleet-evidence](https://crates.io/crates/fleet-evidence) | 0.1.0 | 0 | Anytime-valid inference with a witnessed decision tape: e-values, betting e-pro… |
+| 2026-12-30 23:16:14 | [rightkit-agent-server-driver](https://crates.io/crates/rightkit-agent-server-driver) | 0.0.1 | 0 | Vendor driver process lifecycle, approval correlation and live CLI recovery |
+| 2026-12-30 23:18:28 | [anonsession](https://crates.io/crates/anonsession) | 0.3.2 | 0 | Provider-agnostic anonymous sessions and progressive account upgrades for WorkO… |
 
 ## Data source
 
