@@ -1,0 +1,86 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T13:23:33.337736Z,framebind-notice-center,0.1.0-rc.1,0,0,https://github.com/Framebind/Framebind,"The one place that talks to an Apple app's notification center and owns its delegate, for the platform halves of Framebind's plugins."
+2026-12-30T13:24:14.427947Z,wintop,0.1.1,0,0,https://github.com/theboringguy07/wintop,An interactive Windows process monitor for the terminal
+2026-12-30T13:26:39.661875Z,irsync-web-api,0.1.0-beta.12,0,0,https://github.com/irsync-dev/irsync,The JSON calls between irsync's panel and its page: shared by the server and the app
+2026-12-30T13:27:09.788184Z,subscriptionflow-entitlements,0.1.0,0,0,,SubscriptionFlow entitlements SDK: cached access checks and signed lifecycle webhooks.
+2026-12-30T13:27:56.669863Z,minimancer-conic,0.2.2,0,0,https://github.com/witchcraft-eda/minimancer,"Warm-started sparse ADMM quadratic programming and Clarabel-class homogeneous self-dual conic interior-point solvers (LP, QP, SOCP, SDP with chordal decomposition, and exponential cones)"
+2026-12-30T13:29:18.159407Z,draki-plugin-menu,0.1.0,0,0,https://github.com/draki-apps/draki,Native OS application menu bar and context menu plugin for Draki
+2026-12-30T13:30:52.733117Z,freewill,0.1.0-beta.1,0,0,https://github.com/nokalabs/freewill,"A local-first personal AI Monitor, voice orb, macOS automation, and encrypted mobile remote built in Rust."
+2026-12-30T13:31:32.163073Z,tinta,0.1.0,0,0,,"Turns TrueType fonts into sharp subpixel glyph images, hinted by the font's own instructions. No dependencies, no unsafe."
+2026-12-30T13:32:12.733704Z,libpasskey,0.1.1,0,0,https://github.com/honsunrise/libpasskey,"Pure-Rust FIDO2 / WebAuthn Passkey ceremony engine, CBOR/COSE/P-256/Ed25519 verifier, and software authenticator backend"
+2026-12-30T13:32:27.435029Z,dualys,0.1.0,0,0,,facade for dualys os dependencies
+2026-12-30T13:33:30.469774Z,framebind-plugin-connectivity,0.1.0-rc.1,0,0,https://github.com/Framebind/Framebind,"Network state for Framebind apps: whether the device is online, whether the network is metered, and its kind."
+2026-12-30T13:33:52.940411Z,reforge-aa-implied-access,0.1.0,0,0,,"Preview implicit proc and sysfs file rules added for change_profile and hats by Debian AppArmor, including partial failures."
+2026-12-30T13:35:16.9598Z,qrace-cloud-db,2027.1.0-rc.5,0,0,https://github.com/qrace-org/qrace,"The database of a cloud: SQLite or PostgreSQL, with the same statements"
+2026-12-30T13:35:18.494633Z,qrace-cloud-accounts,2027.1.0-rc.5,0,0,https://github.com/qrace-org/qrace,"Who may use a cloud, and for what: users, logins, projects and tokens"
+2026-12-30T13:35:19.280292Z,qrace-cloud-devices,2027.1.0-rc.5,0,0,https://github.com/qrace-org/qrace,"The devices of a cloud: what they are, and the links that their backends open"
+2026-12-30T13:35:21.546825Z,qrace-cloud-jobs,2027.1.0-rc.5,0,0,https://github.com/qrace-org/qrace,"The jobs of a cloud: their files, their way to a device and back, and the time they take"
+2026-12-30T13:35:22.388364Z,qrace-cloud-notices,2027.1.0-rc.5,0,0,https://github.com/qrace-org/qrace,"What a cloud tells its users, in its pages and by mail"
+2026-12-30T13:36:03.607819Z,plausible-derive,0.1.0,0,0,https://github.com/freshtonic/plausible,The derive macro of the `plausible` crate
+2026-12-30T13:36:06.046097Z,plausible,0.1.0,0,0,https://github.com/freshtonic/plausible,"Generate random values that make sense in a runtime context: `arbitrary`, with a context"
+2026-12-30T13:36:13.000983Z,ripht-composer,0.4.0-beta.15,0,0,https://github.com/riphtstack/ripht,"The composer.phar that Ripht carries, checked and written to a directory on demand"
+2026-12-30T13:38:51.357356Z,intact-snes,0.1.0,0,0,https://github.com/famio/intact-snes,A Super Nintendo (Super Famicom) emulator core
+2026-12-30T13:39:19.476312Z,draki-plugin-global-hotkey,0.1.0,0,0,https://github.com/draki-apps/draki,Global OS keyboard shortcut registration and event dispatch plugin for Draki
+2026-12-30T13:39:45.680803Z,laravel-rust-graphql-server-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-graphql-server,"Rust port of rebing/graphql-laravel: build a GraphQL schema and serve queries and mutations in Laravel. Community package, not affiliated with Laravel."
+2026-12-30T13:39:48.365673Z,laravel-rust-graphql-server,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-graphql-server,"Rust port of rebing/graphql-laravel: build a GraphQL schema and serve queries and mutations in Laravel. Community package, not affiliated with Laravel."
+2026-12-30T13:40:54.336517Z,libwebrtc-rs,0.1.1,0,0,https://github.com/honsunrise/libwebrtc-rs,"Pure-Rust peer-to-peer WebRTC (SDP, ICE, DTLS-SRTP, SCTP DataChannels) engine powered by str0m and Tokio"
+2026-12-30T13:41:17.538545Z,dragonbones-core,0.1.0,0,0,https://github.com/HaroldLoui/DragonBonesRust,Pure-Rust DragonBones 2D skeletal animation runtime core (JSON & dbbin)
+2026-12-30T13:42:59.442145Z,qrace-cloud,2027.1.0-rc.5,0,0,https://github.com/qrace-org/qrace,Shares quantum devices over the internet: an API for the people who use them and the backends that run them
+2026-12-30T13:43:26.175279Z,mds-runtime,0.15.0,0,0,https://github.com/dean0x/markdown-script,MDS (Markdown Script) compiler — live pages and safe file writes of the mds command (no public API)
+2026-12-30T13:43:35.776087Z,framebind-plugin-connectivity-apple,0.1.0-rc.1,0,0,https://github.com/Framebind/Framebind,"The connectivity plugin's platform half for Apple systems, for Framebind apps."
+2026-12-30T13:44:20.596053Z,rubash-history-expand,1.5.9,0,0,https://github.com/unixwin/rubash,"GNU Bash history expansion (!-designators, word designators, modifiers) for the rubash shell"
+2026-12-30T13:44:23.193046Z,rubash-jobs,1.5.9,0,0,https://github.com/unixwin/rubash,POSIX job-table semantics and lifecycle state machine for the rubash shell
+2026-12-30T13:44:26.09008Z,rubash-posix-errors,1.5.9,0,0,https://github.com/unixwin/rubash,GNU strerror-style host io::Error formatting for the rubash shell
+2026-12-30T13:45:50.089558Z,dragonbones-bevy,0.1.0,0,0,https://github.com/HaroldLoui/DragonBonesRust,Bevy 0.20 2D skeletal animation adapter for dragonbones-core
+2026-12-30T13:48:40.545905Z,thin-rust-markdown,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Reserved package for the thin-rust CommonMark parser
+2026-12-30T13:49:20.589385Z,draki-plugin-notification,0.1.0,0,0,https://github.com/draki-apps/draki,Native desktop and browser system notification plugin for Draki
+2026-12-30T13:50:00.102032Z,mdxgate,0.2.1,0,0,https://github.com/toutpt/mdxgate,Deterministic Markdown and Mermaid checks for CI and coding agents
+2026-12-30T13:52:51.747869Z,qrace-cloud-client,2027.1.0-rc.5,0,0,https://github.com/qrace-org/qrace,Asks a qrace-cloud for all that its API does
+2026-12-30T13:53:09.750179Z,laravel-rust-zugferd,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-zugferd,"Rust port of horstoeko/zugferd: build, read and validate ZUGFeRD and Factur-X invoices in Cross Industry Invoice XML. Community package, not affiliated with Laravel."
+2026-12-30T13:53:35.342927Z,framebind-plugin-connectivity-desktop,0.1.0-rc.1,0,0,https://github.com/Framebind/Framebind,"The connectivity plugin's platform half for desktop systems, for Framebind apps."
+2026-12-30T13:55:07.94898Z,sorez,0.0.0,0,0,https://github.com/vemox/sorez,"Local-first sysadmin platform for managing hosts, services, and backups — no cloud, no telemetry, no noise."
+2026-12-30T13:56:15.578743Z,sany-core,0.1.2,0,0,https://github.com/iqmalr/scaffold-anything,"Generator core for sany: config, validation and rendering"
+2026-12-30T13:56:17.211753Z,sany-write,0.1.2,0,0,https://github.com/iqmalr/scaffold-anything,Safe project writing shared by the sany CLI and MCP server
+2026-12-30T13:56:19.880342Z,sany,0.1.2,0,0,https://github.com/iqmalr/scaffold-anything,Command line generator for project scaffolds
+2026-12-30T13:56:20.539407Z,sany-mcp,0.1.2,0,0,https://github.com/iqmalr/scaffold-anything,"MCP server for sany: list options, validate a configuration and generate a project"
+2026-12-30T13:57:08.109609Z,libclipboard,0.1.0,0,0,https://github.com/honsunrise/libclipboard,"Cross-platform pure-Rust multi-format clipboard, change watcher, history store, and desktop idle library"
+2026-12-30T13:57:09.801089Z,nsh-clipboard,0.1.0,0,0,https://github.com/honsunrise/libclipboard,"Multi-format clipboard, change watcher, history manager, and desktop idle module for Native Shell"
+2026-12-30T13:57:49.094037Z,uefi-extras,0.1.1,0,0,https://github.com/115dkk/uefi-extras,"What the `uefi` crate leaves raw: owned pool containers without a global allocator, reentrancy-safe statics, closure events, PCI I/O, GCD, the S3 boot script and protocol hooks."
+2026-12-30T13:59:20.212156Z,draki-plugin-updater,0.1.0,0,0,https://github.com/draki-apps/draki,Signed application update verification and installation plugin for Draki
+2026-12-30T14:00:35.616673Z,xxl-job-executor,0.1.0,0,0,https://github.com/suzhengit/xxl-job-executor-rust,XXL-JOB executor for Rust: run async job handlers scheduled by xxl-job-admin 3.x
+2026-12-30T14:02:34.841807Z,teigdeig,0.0.0,0,0,,Cloud-native CMS supporting multi-tenancy.
+2026-12-30T14:03:36.417525Z,framebind-plugin-file-picker,0.1.0-rc.1,0,0,https://github.com/Framebind/Framebind,"A file picker for Framebind apps: the user chooses one file and the app gets its bytes, name and type."
+2026-12-30T14:03:43.406306Z,active_support_rs,0.1.1,0,0,https://github.com/damarkuncoro/active_support,A Rust port of Ruby on Rails ActiveSupport core extensions
+2026-12-30T14:04:53.692182Z,thin-rust-ecdsa,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Reserved name for the ECDSA crate of thin-rust; the first usable version follows
+2026-12-30T14:05:07.048717Z,deed-macros,0.1.2,0,0,https://github.com/MneeuQ/Deed,Deed 的契约属性宏：把 requires/ensures 变成 debug_assert（release 零成本）
+2026-12-30T14:05:53.084877Z,deed-cli,0.1.3,0,0,https://github.com/MneeuQ/Deed,Deed 命令行：扫描契约、生成模糊测试、跑信任门禁
+2026-12-30T14:07:34.131844Z,shm-pi-derive,0.0.1,0,0,https://github.com/velortechnologies/shm-pi-channel,Derive ShmData for fixed-layout message types used by shm-pi-channel
+2026-12-30T14:07:51.688959Z,laravel-rust-pdf-parser-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-pdf-parser,"Independent Rust implementation of the behaviour of smalot/pdfparser: framework-free PDF parsing, text extraction, font decoding and metadata reading. Community package, not affiliated with Laravel."
+2026-12-30T14:07:54.482755Z,laravel-rust-pdf-parser,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-pdf-parser,"Independent Rust implementation of the behaviour of smalot/pdfparser: PDF parsing, text extraction, font decoding and metadata reading for Laravel for Rust. Community package, not affiliated with Lar…"
+2026-12-30T14:08:05.53483Z,shm-pi-channel,0.0.3,0,0,https://github.com/velortechnologies/shm-pi-channel,"Bounded shared-memory MPMC channels for Linux with priority inheritance, zero-copy slots and Tokio support"
+2026-12-30T14:08:21.345624Z,bitfieldx,0.1.0,0,0,https://github.com/xiaowine/bitfieldx,Define packed unsigned bitfields with const accessors and checked writes
+2026-12-30T14:09:02.100834Z,irsync-web,0.1.0-beta.12,0,0,https://github.com/irsync-dev/irsync,"irsync's panel: the HTTPS server, its certificate, the setup code and the login"
+2026-12-30T14:09:19.2026Z,draki-plugin-single-instance,0.1.0,0,0,https://github.com/draki-apps/draki,Single-instance lock and argument forwarding plugin for Draki applications
+2026-12-30T14:09:54.128646Z,yomichanrs_audio,0.1.0,0,0,,"Synchronous, stateless term audio resolution and downloading matching Yomitan's audio sources"
+2026-12-30T14:10:23.259439Z,yomichan_ipc,0.1.0,0,0,https://github.com/aramrw/ycdrs,Cross-platform loopback TCP NDJSON IPC protocol for yomichan_rs extensions
+2026-12-30T14:11:01.067113Z,yomichan_gpui,0.1.0,0,0,https://github.com/aramrw/ycdrs,"Reusable pure-Rust GPUI components and extensible host shell for yomichan_rs (zero JS, zero WebView)"
+2026-12-30T14:11:19.265238Z,yomichan_app,0.1.0,0,0,https://github.com/aramrw/ycdrs,"Lean core pure-Rust GPUI dictionary host with Anki drafts, dictionary management, and TCP IPC extension server"
+2026-12-30T14:11:25.428681Z,yomichan_mpv,0.1.0,0,0,https://github.com/aramrw/ycdrs_mpv,Always-on-top GPUI mpv subtitle lookup overlay and Anki miner (IPC extension for yomichan-app)
+2026-12-30T14:12:09.884683Z,liquidwar7i18n,0.4.2,0,0,https://gitlab.com/liberecofr/liquidwar7/tree/main/rust/liquidwar7i18n,Liquid War 7 translations: the game's texts in every language (Project Fluent).
+2026-12-30T14:12:12.355101Z,liquidwar7load,0.4.2,0,0,https://gitlab.com/liberecofr/liquidwar7/tree/main/rust/liquidwar7load,"Liquid War 7 map loader and saver (images to maps and back), for experiments and debugging."
+2026-12-30T14:12:12.965061Z,liquidwar7meta,0.4.2,0,0,https://gitlab.com/liberecofr/liquidwar7/tree/main/rust/liquidwar7meta,"Liquid War metaserver: Liquid War 7 and Liquid War 5 game servers register, it checks they answer and lists them as plain XHTML pages (and the Liquid War 5 text list)."
+2026-12-30T14:12:13.859578Z,liquidwar7tune,0.4.2,0,0,https://gitlab.com/liberecofr/liquidwar7/tree/main/rust/liquidwar7tune,Liquid War 7 tuner: plays many bot games at once (liquidwar7core::battle) to balance armies and campaign levels.
+2026-12-30T14:12:21.561413Z,hokuchi-runtime,0.1.0,0,0,https://github.com/hatai/hokuchi,The async runtime of the hokuchi web framework
+2026-12-30T14:12:25.042803Z,hokuchi,0.1.0,0,0,https://github.com/hatai/hokuchi,A zero-dependency web framework for Rust and Blood
+2026-12-30T14:12:51.263102Z,nsh-xlsx,0.1.0,0,0,https://github.com/phk-mvn/nsh-xlsx,"Complete XLSX/XLS/ODS toolkit for Native Shell (Rust & TSX) — fast reading, rich generation, workbook merging, and template editing"
+2026-12-30T14:13:38.219443Z,framebind-plugin-file-picker-apple,0.1.0-rc.1,0,0,https://github.com/Framebind/Framebind,"The file picker plugin's platform half for Apple systems, for Framebind apps."
+2026-12-30T14:14:17.670505Z,difficulty,1.0.0,0,0,https://github.com/fernandodilland/difficulty,"The proof-of-work difficulty that the next block must have in Bitcoin, Bitcoin Cash (ASERT) and Zcash, exact to the bit"
+2026-12-30T14:16:04.707382Z,skill-stash,1.0.0,0,0,https://github.com/Harisathwik/skill-stash,"Personal skill library for AI agents — collect, discover, and load skills on demand via MCP"
+2026-12-30T14:16:30.207719Z,acerola,0.1.0,0,0,,WIP
+2026-12-30T14:16:38.381656Z,persimmon,0.1.0,0,0,,WIP
+2026-12-30T14:16:44.865166Z,satsuma,0.1.0,0,0,,WIP
+2026-12-30T14:17:41.430616Z,pwlf,1.0.0,0,0,https://github.com/fernandodilland/pwlf,"Fit a continuous piecewise linear function to data: the best breakpoints for a given number of lines, found by dynamic programming, not by a random search"
+2026-12-30T14:17:46.258348Z,tzdiff,1.0.0,0,0,https://github.com/fernandodilland/tzdiff,"Finds what changes between two versions of a time zone, and corrects the instants that were stored with the old one"
+2026-12-30T14:17:50.595785Z,rsyncable,1.0.0,0,0,https://github.com/fernandodilland/rsyncable,"Compressed files that change little when their content changes little, for rsync and backups, with any compressor"
+2026-12-30T14:17:54.42505Z,libmcp-rs,0.1.0,0,0,https://github.com/honsunrise/libmcp-rs,"Pure-Rust Model Context Protocol (MCP) client, embedded stdio and Streamable HTTP/SSE server, and human-in-the-loop tool approval guard"
+2026-12-30T14:17:56.080358Z,nsh-mcp,0.1.0,0,0,https://github.com/honsunrise/libmcp-rs,"Pure-Rust Model Context Protocol (MCP) client, embedded server, and human-in-the-loop approval guard for Native Shell"
