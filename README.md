@@ -8,83 +8,79 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 05:18 UTC
+## Latest list — 2026-12-30 06:18 UTC
 
-New crates published between 2026-12-30 04:18 UTC and 2026-12-30 05:18 UTC.
+New crates published between 2026-12-30 05:18 UTC and 2026-12-30 06:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-30T05-18-43-774206Z.csv)
+[Full CSV](data/new-crates-2026-12-30T06-18-51-063109Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-30 04:18:37 | [psys-masking](https://crates.io/crates/psys-masking) | 0.0.1-alpha.1 | 0 | Masks secrets in text before it is shown, stored or sent to a model. Unstable. |
-| 2026-12-30 04:19:08 | [overtrue-laravel-subscribe](https://crates.io/crates/overtrue-laravel-subscribe) | 0.1.0 | 0 | Laravel for Rust service provider for SQLite-backed subscriptions and batch sta… |
-| 2026-12-30 04:22:44 | [gpui-intelligent-ui](https://crates.io/crates/gpui-intelligent-ui) | 0.1.0 | 0 | OpenUI Lang programs, state and interactive native GPUI views |
-| 2026-12-30 04:23:18 | [bodycheck](https://crates.io/crates/bodycheck) | 1.0.0 | 0 | Check that an http-body Body keeps its contract (size_hint, is_end_stream, trai… |
-| 2026-12-30 04:23:43 | [oxpage-cli](https://crates.io/crates/oxpage-cli) | 0.1.2 | 0 | Command-line renderer and document inspection tool for oxpage |
-| 2026-12-30 04:25:24 | [reforge-aa-variable-values](https://crates.io/crates/reforge-aa-variable-values) | 0.1.0 | 0 | Decode Debian AppArmor variable names and preview boolean assignment attempts,… |
-| 2026-12-30 04:26:01 | [foliarch-html](https://crates.io/crates/foliarch-html) | 0.4.0 | 0 | Lays out HTML with CSS on pages and writes them as PDF, without a browser |
-| 2026-12-30 04:26:22 | [rightkit-media-gen-core](https://crates.io/crates/rightkit-media-gen-core) | 0.1.0 | 0 | Shared core of rightkit-media-gen: provider contract, model catalogue, credenti… |
-| 2026-12-30 04:27:55 | [psys-loop](https://crates.io/crates/psys-loop) | 0.0.1-alpha.1 | 0 | The agent loop as pure state transitions over run events and host effects |
-| 2026-12-30 04:29:07 | [overtrue-emoji](https://crates.io/crates/overtrue-emoji) | 0.1.0 | 0 | Unicode emoji and shortcode conversion with escaped HTML image output. |
-| 2026-12-30 04:36:12 | [reforge-aa-identifier](https://crates.io/crates/reforge-aa-identifier) | 0.1.0 | 0 | Decode Debian AppArmor lexer identifiers, quoted strings and pattern escapes wi… |
-| 2026-12-30 04:36:18 | [rightkit-media-gen-local](https://crates.io/crates/rightkit-media-gen-local) | 0.1.0 | 0 | On-device provider adapters of rightkit-media-gen (sd.cpp, Blender, lip-sync, W… |
-| 2026-12-30 04:36:32 | [foliarch-ooxml](https://crates.io/crates/foliarch-ooxml) | 0.4.0 | 0 | Bounded OPC package reader and importer of DOCX, XLSX and PPTX for Foliarch |
-| 2026-12-30 04:37:56 | [psys-outlets](https://crates.io/crates/psys-outlets) | 0.0.1-alpha.1 | 0 | Outlet and Plug interfaces for extending an agent run, with session storage and… |
-| 2026-12-30 04:39:10 | [overtrue-laravel-emoji](https://crates.io/crates/overtrue-laravel-emoji) | 0.1.0 | 0 | Configurable emoji service provider for Laravel Rust. |
-| 2026-12-30 04:39:57 | [codewhale-tui-support](https://crates.io/crates/codewhale-tui-support) | 0.10.6 | 0 | Terminal-independent support utilities split out of the Codewhale terminal UI |
-| 2026-12-30 04:40:02 | [codewhale-integrations](https://crates.io/crates/codewhale-integrations) | 0.10.6 | 0 | Third-party harness integrations (DeepSeek Harness) split out of the terminal UI |
-| 2026-12-30 04:42:18 | [mokashot](https://crates.io/crates/mokashot) | 0.3.1 | 0 | A quick screenshot and video recording utility for Windows, with static and scr… |
-| 2026-12-30 04:44:13 | [foliarch-rtf](https://crates.io/crates/foliarch-rtf) | 0.4.0 | 0 | Reads documents in the Rich Text Format for Foliarch |
-| 2026-12-30 04:46:20 | [rightkit-media-gen-providers](https://crates.io/crates/rightkit-media-gen-providers) | 0.1.0 | 0 | Cloud provider adapters of rightkit-media-gen (fal, WaveSpeed, Veo/Gemini, Open… |
-| 2026-12-30 04:47:55 | [psys-permission](https://crates.io/crates/psys-permission) | 0.0.1-alpha.1 | 0 | Checks an agent's exact outward acts and the user's decisions against host poli… |
-| 2026-12-30 04:48:07 | [abp-realtime](https://crates.io/crates/abp-realtime) | 0.1.0 | 0 | Native Rust client for ABP realtime game sessions over a local gateway |
-| 2026-12-30 04:48:08 | [abp-game-client](https://crates.io/crates/abp-game-client) | 0.1.0 | 0 | ABP multiplayer lobby and room API for client-side Bevy WASM guests |
-| 2026-12-30 04:48:08 | [abp-game-server](https://crates.io/crates/abp-game-server) | 0.1.0 | 0 | Supervised ABP multiplayer game server with isolated WASM rooms |
-| 2026-12-30 04:48:23 | [rscord_patterns](https://crates.io/crates/rscord_patterns) | 0.1.0 | 0 | Rust crate to interact with the Discord API |
-| 2026-12-30 04:48:32 | [rscord_utils](https://crates.io/crates/rscord_utils) | 0.1.0 | 0 | Rust crate to interact with the Discord API |
-| 2026-12-30 04:48:47 | [rscord_api_types](https://crates.io/crates/rscord_api_types) | 0.1.0 | 0 | Rust crate to interact with the Discord API |
-| 2026-12-30 04:49:08 | [overtrue-opencc](https://crates.io/crates/overtrue-opencc) | 0.1.0 | 0 | OpenCC phrase-based conversion for Simplified, Traditional, Taiwanese, Hong Kon… |
-| 2026-12-30 04:49:44 | [poly-contract](https://crates.io/crates/poly-contract) | 0.0.2 | 0 | The contract between a poly-core cargo crate and every target: manifest, Type L… |
-| 2026-12-30 04:49:46 | [poly-codegen](https://crates.io/crates/poly-codegen) | 0.0.2 | 0 | Runs registered poly-core targets over a manifest and lays out their output. Kn… |
-| 2026-12-30 04:49:46 | [poly-face-wasm](https://crates.io/crates/poly-face-wasm) | 0.0.2 | 0 | In-process WASM face for poly-core: generates wasm-bindgen glue inside the carg… |
-| 2026-12-30 04:49:46 | [poly-lang-csharp](https://crates.io/crates/poly-lang-csharp) | 0.0.2 | 0 | C# (.NET) target for poly-core: generates the exe-lane shim, types, and parity… |
-| 2026-12-30 04:49:47 | [poly-lang-go](https://crates.io/crates/poly-lang-go) | 0.0.2 | 0 | Go target for poly-core: generates the exe-lane shim, types, and parity harness. |
-| 2026-12-30 04:49:52 | [reforge-aa-compact-perms](https://crates.io/crates/reforge-aa-compact-perms) | 0.1.0 | 0 | Parse compact Debian AppArmor read and write permissions across six rule classe… |
-| 2026-12-30 04:54:41 | [foliarch-template](https://crates.io/crates/foliarch-template) | 0.4.0 | 0 | HTML and Word templates with data, filled by Scribra |
-| 2026-12-30 04:56:20 | [rightkit-tui-terminal](https://crates.io/crates/rightkit-tui-terminal) | 0.1.0 | 0 | Terminal host control, components, navigation pickers and text wrapping for rig… |
-| 2026-12-30 04:56:43 | [nitori_snafu_derive](https://crates.io/crates/nitori_snafu_derive) | 0.1.0-alpha.1 | 0 | Procedural macros for nitori_snafu (Open Gensokyo Network fork of snafu 0.9.2 p… |
-| 2026-12-30 04:56:50 | [bevy_html_ui](https://crates.io/crates/bevy_html_ui) | 0.1.0 | 0 | HTML and CSS UI for Bevy games |
-| 2026-12-30 04:56:56 | [nitori_snafu](https://crates.io/crates/nitori_snafu) | 0.1.0-alpha.1 | 0 | Open Gensokyo Network fork of snafu 0.9.2 (pending upstream PR #565); drop-in l… |
-| 2026-12-30 04:57:27 | [poly-lang-typescript](https://crates.io/crates/poly-lang-typescript) | 0.0.2 | 0 | TypeScript target for poly-core: generates the exe-lane shim, types, and parity… |
-| 2026-12-30 04:57:56 | [psys-behavior](https://crates.io/crates/psys-behavior) | 0.0.1-alpha.1 | 0 | Pieria, the Psyche behavior engine: compiles an agent definition into instructi… |
-| 2026-12-30 04:59:09 | [overtrue-laravel-opencc](https://crates.io/crates/overtrue-laravel-opencc) | 0.1.0 | 0 | OpenCC conversion service provider for Laravel Rust. |
-| 2026-12-30 05:00:42 | [reforge-aa-file-perms](https://crates.io/crates/reforge-aa-file-perms) | 0.1.0 | 0 | Decode a complete Debian AppArmor file mode into user and other permission mask… |
-| 2026-12-30 05:02:53 | [k9rs-core](https://crates.io/crates/k9rs-core) | 0.1.0 | 0 | Core domain types for k9rs: ids, rows, values, actions. No cluster I/O, no UI. |
-| 2026-12-30 05:02:53 | [k9rs-filter](https://crates.io/crates/k9rs-filter) | 0.1.0 | 0 | Filter language for k9rs: regex (smart-case), inverse, fuzzy. |
-| 2026-12-30 05:02:54 | [k9rs-config](https://crates.io/crates/k9rs-config) | 0.1.0 | 0 | k9rs configuration types, paths and loaders. |
-| 2026-12-30 05:02:55 | [k9rs-helm](https://crates.io/crates/k9rs-helm) | 0.1.0 | 0 | Helm release browsing for k9rs: metadata-only index, lazy decode, rows, values,… |
-| 2026-12-30 05:02:55 | [k9rs-kube](https://crates.io/crates/k9rs-kube) | 0.1.0 | 0 | Kubernetes data plane for k9rs: sessions, watches, logs, exec. |
-| 2026-12-30 05:04:52 | [rscord_gateway](https://crates.io/crates/rscord_gateway) | 0.1.0 | 0 | Rust crate to interact with the Discord API |
-| 2026-12-30 05:05:00 | [rscord_rest](https://crates.io/crates/rscord_rest) | 0.1.0 | 0 | Rust crate to interact with the Discord API |
-| 2026-12-30 05:05:10 | [rscord_collectors](https://crates.io/crates/rscord_collectors) | 0.1.0 | 0 | Rust crate to interact with the Discord API |
-| 2026-12-30 05:05:10 | [foliarch](https://crates.io/crates/foliarch) | 0.4.0 | 0 | Native document conversion to PDF and plain text: DOCX, DOC, XLSX, XLSB, XLS, P… |
-| 2026-12-30 05:05:25 | [rscord_builders](https://crates.io/crates/rscord_builders) | 0.1.0 | 0 | Rust crate to interact with the Discord API |
-| 2026-12-30 05:06:19 | [rightkit-tui-composer](https://crates.io/crates/rightkit-tui-composer) | 0.1.0 | 0 | Multi-line prompt composer for terminal UIs: textarea, Vim keymap, history, dra… |
-| 2026-12-30 05:06:19 | [ScrubRS](https://crates.io/crates/ScrubRS) | 0.5.1 | 0 | A fast, lightweight Windows file and folder shredder with GUI and CLI modes. |
-| 2026-12-30 05:07:57 | [psys-cognition](https://crates.io/crates/psys-cognition) | 0.0.1-alpha.1 | 0 | Moirai, the Psyche cognition engine: records memories, tracks their sources and… |
-| 2026-12-30 05:09:07 | [overtrue-filesystem-cos](https://crates.io/crates/overtrue-filesystem-cos) | 0.1.0 | 0 | Async Tencent Cloud COS storage with prefixed keys, paginated listings and sign… |
-| 2026-12-30 05:09:15 | [nitori_bytes](https://crates.io/crates/nitori_bytes) | 0.1.0-alpha.1 | 0 | Independent read cursors, concatenation and splitting for byte sequences |
-| 2026-12-30 05:09:30 | [nitori_call_macros](https://crates.io/crates/nitori_call_macros) | 0.1.0-alpha.1 | 0 | Procedural macros for Nitori calls, capabilities and I/O mapping |
-| 2026-12-30 05:09:41 | [nitori_clock](https://crates.io/crates/nitori_clock) | 0.1.0-alpha.1 | 0 | A monotonic clock trait with asynchronous timers |
-| 2026-12-30 05:09:52 | [nitori_crypto](https://crates.io/crates/nitori_crypto) | 0.1.0-alpha.1 | 0 | Cryptographic capability traits and TLS algorithm identifiers |
-| 2026-12-30 05:10:13 | [nitori_driver_macros](https://crates.io/crates/nitori_driver_macros) | 0.1.0-alpha.1 | 0 | Procedural macros for component identifiers and resource requirements in nitori… |
-| 2026-12-30 05:10:42 | [explained](https://crates.io/crates/explained) | 1.0.0 | 0 | Check in a test that a SQL query uses an index, from its EXPLAIN in PostgreSQL,… |
-| 2026-12-30 05:10:47 | [anysplit](https://crates.io/crates/anysplit) | 1.0.0 | 0 | Check in a test that a streaming parser gives the same result wherever its inpu… |
-| 2026-12-30 05:11:36 | [reforge-aa-label](https://crates.io/crates/reforge-aa-label) | 0.1.0 | 0 | Split Debian AppArmor policy labels into borrowed namespace and profile bytes w… |
-| 2026-12-30 05:14:30 | [poly-macros](https://crates.io/crates/poly-macros) | 0.0.2 | 0 | Procedural macros for poly-core: #[port], #[derive(Wire)], and ports!. |
-| 2026-12-30 05:15:53 | [foliarch-cli](https://crates.io/crates/foliarch-cli) | 0.4.0 | 0 | Command-line document converter |
-| 2026-12-30 05:16:23 | [rightkit-tui-markdown](https://crates.io/crates/rightkit-tui-markdown) | 0.1.0 | 0 | Markdown, syntax highlighting, math and Mermaid rendering for terminal transcri… |
-| 2026-12-30 05:17:57 | [psys-model](https://crates.io/crates/psys-model) | 0.0.1-alpha.1 | 0 | RIYA, the Psyche model gateway: provider calls, subscriptions, streaming and a… |
+| 2026-12-30 05:19:09 | [overtrue-laravel-filesystem-cos](https://crates.io/crates/overtrue-laravel-filesystem-cos) | 0.1.0 | 0 | Tencent Cloud COS storage disk and service provider for Laravel Rust. |
+| 2026-12-30 05:19:29 | [poly-runtime](https://crates.io/crates/poly-runtime) | 0.0.2 | 0 | The poly-core executable protocol: port registry, JSON envelope, and the call/i… |
+| 2026-12-30 05:20:15 | [nitori_hetero](https://crates.io/crates/nitori_hetero) | 0.1.0-alpha.2 | 0 | Canonical heterogeneous lists and sums |
+| 2026-12-30 05:22:57 | [reforge-aa-file-dump](https://crates.io/crates/reforge-aa-file-dump) | 0.1.0 | 0 | Render Debian AppArmor file entry debug listings from permission masks, priorit… |
+| 2026-12-30 05:24:30 | [piano-sysex](https://crates.io/crates/piano-sysex) | 0.1.0 | 0 | Unofficial Rust library for Roland piano control over MIDI SysEx. Hardware-test… |
+| 2026-12-30 05:26:26 | [rightkit-agent-tool-spi](https://crates.io/crates/rightkit-agent-tool-spi) | 0.1.0 | 0 | The `Tool` trait, `ToolContext` and the state the coding tools share (workspace… |
+| 2026-12-30 05:27:49 | [nitori_id](https://crates.io/crates/nitori_id) | 0.1.0-alpha.2 | 0 | Process-local identifiers that are never reused |
+| 2026-12-30 05:27:55 | [pyzest](https://crates.io/crates/pyzest) | 0.1.1 | 0 | Run Python tests through Rustest with automatic or explicit worker counts |
+| 2026-12-30 05:27:55 | [psys-seat-pg](https://crates.io/crates/psys-seat-pg) | 0.0.1-alpha.1 | 0 | PostgreSQL session storage and commit Outlets for Psyche agents |
+| 2026-12-30 05:29:07 | [overtrue-mail-aliyun](https://crates.io/crates/overtrue-mail-aliyun) | 0.1.0 | 0 | Async Rust client for sending email with Alibaba Cloud DirectMail. |
+| 2026-12-30 05:29:29 | [klsoft-actix-web-auth](https://crates.io/crates/klsoft-actix-web-auth) | 1.0.0 | 0 | The package provides Actix Web authentication middleware and a set of traits th… |
+| 2026-12-30 05:30:38 | [lastfm-api](https://crates.io/crates/lastfm-api) | 0.1.0 | 0 | Typed, rate-limited Rust client for the Last.fm API v2 (async & blocking) with… |
+| 2026-12-30 05:30:41 | [listenbrainz-api](https://crates.io/crates/listenbrainz-api) | 0.1.0 | 0 | Typed, rate-limit-aware Rust client for the ListenBrainz API (and compatible se… |
+| 2026-12-30 05:30:45 | [listenlog-core](https://crates.io/crates/listenlog-core) | 0.2.1 | 0 | Pure, IO-free domain models, BLAKE3 hashing, v1 text normalization, determinist… |
+| 2026-12-30 05:31:07 | [listenlog-store-sqlite](https://crates.io/crates/listenlog-store-sqlite) | 0.2.1 | 0 | SQLite WAL persistence, forward-only schema migrations, and canonical deduplica… |
+| 2026-12-30 05:31:42 | [rivet-ir](https://crates.io/crates/rivet-ir) | 0.1.1 | 0 | A compiler backend for any language, with a typed, low-level IR |
+| 2026-12-30 05:31:50 | [listenlog-io](https://crates.io/crates/listenlog-io) | 0.2.1 | 0 | Multi-ZIP discovery, source auto-detection, atomic archive writers, and resumab… |
+| 2026-12-30 05:33:44 | [reforge-aa-file-prefix](https://crates.io/crates/reforge-aa-file-prefix) | 0.1.0 | 0 | Apply Debian AppArmor file rule prefixes and check execution qualifiers, preser… |
+| 2026-12-30 05:35:06 | [mysql-cdc-memory](https://crates.io/crates/mysql-cdc-memory) | 0.0.3 | 0 | Memory buffer utilities for mysql-cdc-rs |
+| 2026-12-30 05:35:23 | [mysql-cdc-common](https://crates.io/crates/mysql-cdc-common) | 0.0.3 | 0 | Shared configuration, error, logging and schema types for mysql-cdc-rs |
+| 2026-12-30 05:35:45 | [mysql-cdc-binlog](https://crates.io/crates/mysql-cdc-binlog) | 0.0.3 | 0 | MySQL binlog event parser and decoder |
+| 2026-12-30 05:36:10 | [mysql-cdc-connection](https://crates.io/crates/mysql-cdc-connection) | 0.0.3 | 0 | MySQL protocol client and binlog replication connection |
+| 2026-12-30 05:36:23 | [rightkit-agent-tools-fs-exec](https://crates.io/crates/rightkit-agent-tools-fs-exec) | 0.1.0 | 0 | The coding tools for reading, editing and patching files and for running proces… |
+| 2026-12-30 05:36:29 | [mysql-cdc-relay-log](https://crates.io/crates/mysql-cdc-relay-log) | 0.0.3 | 0 | Relay log storage, pipeline, checkpoint and sinks for mysql-cdc-rs |
+| 2026-12-30 05:37:48 | [nitori_iter](https://crates.io/crates/nitori_iter) | 0.1.0-alpha.2 | 0 | Iteration with items that can borrow from the iterator |
+| 2026-12-30 05:38:16 | [poly-lang-python](https://crates.io/crates/poly-lang-python) | 0.0.2 | 0 | Python target for poly-core: generates the exe-lane shim, types, and parity har… |
+| 2026-12-30 05:38:25 | [poly-lang-kotlin](https://crates.io/crates/poly-lang-kotlin) | 0.0.2 | 0 | Kotlin target for poly-core: generates the exe-lane shim, types, and parity har… |
+| 2026-12-30 05:39:08 | [overtrue-laravel-mail-aliyun](https://crates.io/crates/overtrue-laravel-mail-aliyun) | 0.1.0 | 0 | Laravel for Rust mail transport for Alibaba Cloud DirectMail. |
+| 2026-12-30 05:40:21 | [dcp-rust](https://crates.io/crates/dcp-rust) | 0.1.0 | 0 | Data Compression Primitives for Rust: streaming bit I/O, variable-length intege… |
+| 2026-12-30 05:40:41 | [psys-world](https://crates.io/crates/psys-world) | 0.0.1-alpha.1 | 0 | Cradle, the Psyche world engine: simulates the daily life and meetings of agents |
+| 2026-12-30 05:41:09 | [listenlog-cli](https://crates.io/crates/listenlog-cli) | 0.2.1 | 0 | Canonical listening history hub, normalizer, and converter CLI backed by SQLite. |
+| 2026-12-30 05:41:12 | [mysql-cdc-web](https://crates.io/crates/mysql-cdc-web) | 0.0.3 | 0 | Web console service for mysql-cdc-rs |
+| 2026-12-30 05:43:59 | [rscord_cache](https://crates.io/crates/rscord_cache) | 0.1.0 | 0 | Rust crate to interact with the Discord API |
+| 2026-12-30 05:44:19 | [reforge-aa-condition-values](https://crates.io/crates/reforge-aa-condition-values) | 0.1.0 | 0 | Compare, display and move Debian AppArmor condition values with nullable slots… |
+| 2026-12-30 05:44:20 | [rscord](https://crates.io/crates/rscord) | 0.1.0 | 0 | Rust crate to interact with the Discord API |
+| 2026-12-30 05:45:05 | [klsoft-actix-web-auth-jwt](https://crates.io/crates/klsoft-actix-web-auth-jwt) | 1.0.0 | 0 | The package provides an authentication method based on a JWT token for Actix Web |
+| 2026-12-30 05:46:21 | [rightkit-agent-tools-vcs](https://crates.io/crates/rightkit-agent-tools-vcs) | 0.1.0 | 0 | The coding tools for git, GitHub, worktrees, workspace checkpoints and workspac… |
+| 2026-12-30 05:47:27 | [hodox-grid](https://crates.io/crates/hodox-grid) | 0.3.0 | 0 | Deterministic 2D discrete grid navigation (Square/Hex A*, JPS, Dijkstra/FlowFie… |
+| 2026-12-30 05:47:49 | [nitori_sync](https://crates.io/crates/nitori_sync) | 0.1.0-alpha.2 | 0 | Shared state and synchronization traits with host-selected locking |
+| 2026-12-30 05:47:55 | [psys-record](https://crates.io/crates/psys-record) | 0.0.1-alpha.1 | 0 | File-backed session journals for agents, with crash recovery and durable approv… |
+| 2026-12-30 05:50:48 | [mysql-cdc-cli](https://crates.io/crates/mysql-cdc-cli) | 0.0.3 | 0 | Command-line MySQL CDC client built on mysql-cdc-rs |
+| 2026-12-30 05:50:59 | [rsauthnz-conformance](https://crates.io/crates/rsauthnz-conformance) | 0.1.0 | 0 | The storage conformance of rsauthnz: the memory binding of the storage contract… |
+| 2026-12-30 05:51:24 | [futae](https://crates.io/crates/futae) | 0.1.0 | 0 | Keyboard-driven two-pane file manager with vim keys |
+| 2026-12-30 05:53:07 | [rsauthnz-policy](https://crates.io/crates/rsauthnz-policy) | 0.1.0 | 0 | Policy as data for rsauthnz: relation tuples and rules in the store of the appl… |
+| 2026-12-30 05:55:28 | [reforge-aa-time-units](https://crates.io/crates/reforge-aa-time-units) | 0.1.0 | 0 | Convert Debian AppArmor CPU and real-time limits using parser unit spellings, m… |
+| 2026-12-30 05:56:21 | [rightkit-agent-tools-web-cloud](https://crates.io/crates/rightkit-agent-tools-web-cloud) | 0.1.0 | 0 | The coding tools for the browser, web fetch and search, cloud providers and tun… |
+| 2026-12-30 05:57:06 | [poly-core-cli](https://crates.io/crates/poly-core-cli) | 0.0.2 | 0 | The poly-core developer tool: export the manifest, generate every target, and r… |
+| 2026-12-30 05:57:57 | [psys-embed](https://crates.io/crates/psys-embed) | 0.0.1-alpha.1 | 0 | Local embedding and judgment models for Psyche memory search |
+| 2026-12-30 06:04:10 | [mysql-cdc-rs-all](https://crates.io/crates/mysql-cdc-rs-all) | 0.0.0 | 0 | Umbrella crate re-exporting the core mysql-cdc-rs libraries |
+| 2026-12-30 06:04:50 | [nitori_buffer](https://crates.io/crates/nitori_buffer) | 0.1.0-alpha.2 | 0 | Byte-bounded record queues, out-of-order reassembly, reusable receive buffers a… |
+| 2026-12-30 06:04:52 | [laravel-rust-ip-lib-core](https://crates.io/crates/laravel-rust-ip-lib-core) | 0.1.0 | 0 | Rust port of mlocati/ip-lib: IPv4 and IPv6 addresses and networks without frame… |
+| 2026-12-30 06:04:54 | [laravel-rust-ip-lib](https://crates.io/crates/laravel-rust-ip-lib) | 0.1.0 | 0 | Rust port of mlocati/ip-lib: IPv4 and IPv6 addresses, ranges and Laravel allowl… |
+| 2026-12-30 06:06:23 | [rightkit-agent-tools-runtime-ext](https://crates.io/crates/rightkit-agent-tools-runtime-ext) | 0.1.0 | 0 | The coding tools for MCP, LSP, notebooks, media, tasks, sub-agents and the othe… |
+| 2026-12-30 06:07:20 | [reforge-aa-policy-names](https://crates.io/crates/reforge-aa-policy-names) | 0.1.0 | 0 | Reproduce Debian AppArmor parser names output and duplicate diagnostics from de… |
+| 2026-12-30 06:07:23 | [tritan-sql](https://crates.io/crates/tritan-sql) | 0.0.0 | 0 | Placeholder for TritanDB's SQL and InfluxQL crate; the first real release is 0.… |
+| 2026-12-30 06:07:51 | [nitori_call](https://crates.io/crates/nitori_call) | 0.1.0-alpha.2 | 0 | Async operations that borrow a resource one poll at a time |
+| 2026-12-30 06:07:55 | [psys-recall-pg](https://crates.io/crates/psys-recall-pg) | 0.0.1-alpha.1 | 0 | PostgreSQL and pgvector recall store for Psyche memories |
+| 2026-12-30 06:09:31 | [meganz-api-rs](https://crates.io/crates/meganz-api-rs) | 0.1.0 | 0 | Unofficial async Rust client library for the MEGA cloud storage API |
+| 2026-12-30 06:11:27 | [mysql-cdc-all](https://crates.io/crates/mysql-cdc-all) | 0.0.3 | 0 | Umbrella crate re-exporting the core mysql-cdc-rs libraries |
+| 2026-12-30 06:13:54 | [laravel-rust-html-to-text-core](https://crates.io/crates/laravel-rust-html-to-text-core) | 0.1.0 | 0 | Rust port of soundasleep/html2text: convert HTML email to plain text with links… |
+| 2026-12-30 06:13:56 | [laravel-rust-html-to-text](https://crates.io/crates/laravel-rust-html-to-text) | 0.1.0 | 0 | Rust port of soundasleep/html2text: convert HTML email to plain text with links… |
+| 2026-12-30 06:16:15 | [rightkit-code-audit-providers-security](https://crates.io/crates/rightkit-code-audit-providers-security) | 0.1.0 | 0 | Security scanner normalization and attack path analysis for the RightKit code a… |
+| 2026-12-30 06:17:50 | [nitori_clock_tokio](https://crates.io/crates/nitori_clock_tokio) | 0.1.0-alpha.2 | 0 | Monotonic clock and timer implementation for Tokio runtimes |
+| 2026-12-30 06:17:58 | [psys-runtime](https://crates.io/crates/psys-runtime) | 0.0.1-alpha.1 | 0 | Icarus, the Psyche agent runtime: sessions, model calls, tools, compaction and… |
+| 2026-12-30 06:18:22 | [reforge-aa-policy-load-order](https://crates.io/crates/reforge-aa-policy-load-order) | 0.1.0 | 0 | Replay Debian AppArmor profile load order, skipped siblings and nested return c… |
 
 ## Data source
 
