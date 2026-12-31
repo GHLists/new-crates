@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T01:20:52.608602Z,lqpm,0.2.0,0,0,https://github.com/byaku22222/lqpm,"Resolve, verify, install and export Linux QQ packages in a user-owned store"
+2026-12-31T01:20:55.922838Z,prolog-hdl,0.1.1,0,0,https://github.com/SuperInstance/prolog-hdl,"Derive a Verilog-2005 netlist from a bounded Prolog query, keep the proof of each gate, and lift the netlist back into facts."
+2026-12-31T01:23:08.424968Z,acteon-swarm-provider,0.1.0,0,0,https://github.com/penserai/acteon,Acteon provider that dispatches long-running swarm runs as fire-and-forget actions
+2026-12-31T01:24:39.135198Z,gpx-climbs,1.0.0,0,0,https://github.com/bikingnetwork/gpx-climbs-rs,"Find the climbs in a GPX or TCX file: length, gain, average and steepest gradient, category. No dependencies."
+2026-12-31T01:26:14.332417Z,rightkit-agent-server-projects,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Workspace files, specifications, worktrees, environments and delivery routes"
+2026-12-31T01:29:55.617602Z,zunder,0.1.0,0,0,https://github.com/kirchDev/zunder,"Build Rust command-line tools with clap, consistent output and shared configuration"
+2026-12-31T01:30:28.121814Z,coral-graph-rewrites,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral graph rewrites: the optimized graph computed from the reference graph and a rewrite certificate, proved to be the graph that the core derives."
+2026-12-31T01:31:08.23556Z,xepa-core,0.1.0,0,0,https://github.com/amptimal/xepa,"Xepa core — problem representation, MPS parser, certificates, and concurrent orchestration"
+2026-12-31T01:31:12.144338Z,zstdr-cli,0.2.0,0,0,https://github.com/jafreck/zstdr,Native Rust Zstandard 1.5.7 CLI and file streaming utility with zero FFI
+2026-12-31T01:31:15.161698Z,xepa-gpu,0.1.0,0,0,https://github.com/amptimal/xepa,Xepa first-order PDLP/PDHG solver and Apple Metal GPU acceleration
+2026-12-31T01:31:20.237112Z,xepa-ipm,0.1.0,0,0,https://github.com/amptimal/xepa,"Xepa IPM — pure-Rust interior-point solver for LP, convex QP, and SOCP"
+2026-12-31T01:31:25.776816Z,xepa-presolve,0.1.0,0,0,https://github.com/amptimal/xepa,Xepa Presolve — LP/MILP problem reduction and postsolve recovery engine
+2026-12-31T01:31:31.306178Z,xepa-simplex,0.1.0,0,0,https://github.com/amptimal/xepa,"Xepa Simplex — sparse dual/primal simplex, quotient folding, crossover, and warm-start LP sessions"
+2026-12-31T01:33:10.244468Z,acteon-timeline,0.1.0,0,0,https://github.com/penserai/acteon,Tenant event projections and durable CDC ledger
+2026-12-31T01:35:11.247495Z,libarchive-pure,0.1.0,0,0,https://github.com/jafreck/libarchive-rs,100% safe-Rust streaming archive library compatible with libarchive 3.8.12.
+2026-12-31T01:35:12.424774Z,libarchive-cli,0.1.0,0,0,https://github.com/jafreck/libarchive-rs,"Drop-in safe-Rust BSD archive CLI utilities (bsdtar, bsdcpio, bsdcat, bsdunzip)."
+2026-12-31T01:36:14.36004Z,rightkit-agent-server-automation,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Workflow scheduling, triggers, recipes, toolsets and notifications"
+2026-12-31T01:37:25.349063Z,perfecthash-sys,0.1.0-rc.0,0,0,https://github.com/tpn/perfecthash,Native PerfectHash OnlineJit bindings and bundled RawDog JIT
+2026-12-31T01:37:32.456304Z,perfecthash,0.1.0-rc.0,0,0,https://github.com/tpn/perfecthash,Runtime perfect hash tables with SIMD batch indexing and exact membership
+2026-12-31T01:39:10.798398Z,xepa-mip,0.1.0,0,0,https://github.com/amptimal/xepa,"Xepa MIP — pure-Rust MILP branch-and-cut solver, cutting planes, conflict learning, and heuristics"
+2026-12-31T01:39:54.769761Z,zunder-mcp,0.1.0,0,0,https://github.com/kirchDev/zunder,Serve CLI commands as MCP tools over standard input and output
+2026-12-31T01:40:37.771211Z,coral-plan-analysis,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral plan verifier, part forms: the geometry, order and integer passes that the plan checks share."
+2026-12-31T01:42:29.581453Z,lynkit-sprig-model,0.0.1,0,0,https://github.com/Saplyn/sprig,"Shared validated identifiers, claims, statuses, events, and permissions for Sprig."
+2026-12-31T01:42:32.459735Z,lynkit-sprig-database,0.0.1,0,0,https://github.com/Saplyn/sprig,"SurrealDB schema, row models, and typed queries for Sprig."
+2026-12-31T01:42:34.087908Z,lynkit-sprig-docker,0.0.1,0,0,https://github.com/Saplyn/sprig,"Docker container, image, network, and volume operations for Sprig."
+2026-12-31T01:42:35.680887Z,lynkit-sprig-protocol,0.0.1,0,0,https://github.com/Saplyn/sprig,"HTTP API protocol, request signing, HPKE secrets, and key codecs for Sprig."
+2026-12-31T01:42:39.913698Z,lynkit-sprig-caddy,0.0.1,0,0,https://github.com/Saplyn/sprig,"Caddy container lifecycle, admin API client, and configuration subset for Sprig."
+2026-12-31T01:42:56.305987Z,kivo,0.1.0,0,0,https://github.com/kitechsoftware/kivo-lib-rust,Native Rust implementation of the Kivo 1.0 language standard
+2026-12-31T01:43:08.710422Z,acteon-webhook,0.1.0,0,0,https://github.com/penserai/acteon,Generic HTTP webhook provider for Acteon — dispatches actions to any HTTP endpoint
+2026-12-31T01:45:25.82764Z,polyparse-ast,0.1.0,0,0,https://github.com/aandrewduong/polyparse,"Hand-written, dependency-free parsers for JavaScript, TypeScript, Python, Java, Rust, Ruby and Go"
+2026-12-31T01:46:14.221848Z,rightkit-agent-server-extensions,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Agent settings, providers, plugins, model and execution routes"
+2026-12-31T01:46:44.248204Z,seikika-scaffold,0.0.0,0,0,https://github.com/seikika/seikika,Reserved name for seikika-scaffold. No API.
+2026-12-31T01:46:49.396877Z,seikika-serve,0.0.0,0,0,https://github.com/seikika/seikika,Reserved name for seikika-serve. No API.
+2026-12-31T01:46:54.09251Z,seikika-templates,0.0.0,0,0,https://github.com/seikika/seikika,Reserved name for seikika-templates. No API.
+2026-12-31T01:48:34.756915Z,limpid,0.1.0,0,0,https://github.com/Zabee52/limpid,A Liquid template engine in Rust targeting byte-for-byte compatibility with Ruby Liquid
+2026-12-31T01:49:10.207465Z,xepa-uc,0.1.0,0,0,https://github.com/amptimal/xepa,"Xepa UC — temporal unit-commitment domain plugin (primal guides, Lagrangian path pricing, and schedule memory)"
+2026-12-31T01:49:21.446457Z,gaffke,1.0.0,0,0,https://github.com/fernandodilland/gaffke,"Confidence interval for the mean of ratings, with guaranteed coverage for any number of independent ratings"
+2026-12-31T01:49:26.717617Z,permtest,1.0.0,0,0,https://github.com/fernandodilland/permtest,"Exact p-values for two small groups, with ties counted right: no shuffling, no seed, no normal approximation"
+2026-12-31T01:49:31.03857Z,driftlock,1.0.0,0,0,https://github.com/fernandodilland/driftlock,Keeps two audio devices together when their clocks do not run the same: gives the exact ratio for a resampler such as rubato
+2026-12-31T01:49:35.695357Z,thermistor,1.0.0,0,0,https://github.com/fernandodilland/thermistor,"From the reading of a converter to degrees with an NTC thermistor: the table is made when compiling, and the device only uses integers"
+2026-12-31T01:49:40.324537Z,linger,1.0.0,0,0,https://github.com/fernandodilland/linger,"Closes a TCP connection so that the client gets the last reply, such as a 413, even if it is still sending. For axum, hyper, tokio and std"
+2026-12-31T01:50:21.526379Z,coral-frontend-traits,0.1.0,0,0,https://github.com/coral-sys/coral,Coral frontend API: the plain traits between a frontend and what serves its requests.
+2026-12-31T01:53:08.035836Z,acteon-wechat,0.1.0,0,0,https://github.com/penserai/acteon,WeChat Work (Enterprise WeChat) provider for Acteon — sends messages via the cgi-bin/message/send endpoint
+2026-12-31T01:53:48.019564Z,maxline,1.0.0,0,0,https://github.com/fernandodilland/maxline,"Read lines with a length limit: keep a line up to the limit, skip the rest of a longer one without storing it, say so, and go on with the next"
+2026-12-31T01:56:14.272634Z,rightkit-agent-server-runtime,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Daemon health, diagnostics, skills and optional evaluation routes"
+2026-12-31T01:58:54.734463Z,perspect,0.1.0,0,0,https://github.com/SuperInstance/perspect,Perspectives as measurable values: grade an observation encoding before you train on it — the E5 legibility battery as a library.
+2026-12-31T01:59:11.184675Z,xepa-bindings,0.1.0,0,0,https://github.com/amptimal/xepa,"Xepa Bindings — xepa-solve CLI, C ABI, and high-level Rust API for LP/MILP/QP/MIQP/SOCP"
+2026-12-31T01:59:34.030541Z,perspect-lab,0.1.0,0,0,https://github.com/SuperInstance/perspect,"The perspect experiment lab: real spasim fields, noise sweeps, geometry sweeps, contact sheets."
+2026-12-31T01:59:42.742035Z,livery-os,0.1.0,0,0,https://github.com/liveryhq/livery,Cross-platform OS and filesystem foundation primitives for the Livery ecosystem.
+2026-12-31T02:00:21.840781Z,coral-graph-verifier,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral graph verifier: a reference graph is well formed and a rewrite certificate may be applied to it, checked with proofs and without a plan."
+2026-12-31T02:01:09.526683Z,cmdline,1.0.0,0,0,https://github.com/fernandodilland/cmdline,"Writes a command into a systemd unit, a .desktop file, a crontab or a shell script, with the quotes and escapes of each one"
+2026-12-31T02:03:16.678747Z,acteon-server,0.1.0,0,0,https://github.com/penserai/acteon,Standalone HTTP server for the Acteon action gateway
+2026-12-31T02:04:03.39252Z,lynkit-sprig-client,0.0.1,0,0,https://github.com/Saplyn/sprig,Signed command-line client for deploying and inspecting Sprig applications.
+2026-12-31T02:04:33.000164Z,lynkit-sprig-server,0.0.1,0,0,https://github.com/Saplyn/sprig,Self-hosted deployment daemon for Sprig with Docker/Caddy orchestration.
+2026-12-31T02:05:56.131497Z,ramsey-cert,0.1.0,0,0,https://github.com/SuperInstance/ramsey-cert,"Deterministic, dependency-free re-verifier for small Ramsey numbers: canonical witness parsing, exhaustive clique-free checks with journals, FNV-1a-128 fingerprints. Verification, not discovery."
+2026-12-31T02:06:15.318478Z,rightkit-agent-server-collaboration,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Session handoff, teams, peer coordination and workspace collaboration routes"
+2026-12-31T02:10:21.889175Z,coral-memory-pools,0.1.0,0,0,https://github.com/coral-sys/coral,"Verified pools for KV cache pages and recurrent state, with request slots and GPU page tables."
+2026-12-31T02:10:44.633954Z,brokkr-provider-io,0.22.1,0,0,https://github.com/feedback-loop-ai/brokkr,Private provider seat state for Brokkr's built-in drivers.
+2026-12-31T02:11:19.311321Z,ftsquery,1.0.0,0,0,https://github.com/fernandodilland/ftsquery,"Turns what a person types in a search box into a query for FTS5 of SQLite that never fails, with the rules of websearch_to_tsquery"
+2026-12-31T02:13:09.257819Z,acteon-simulation,0.1.0,0,0,https://github.com/penserai/acteon,Simulation and testing framework for Acteon
+2026-12-31T02:16:15.530518Z,rightkit-agent-server-session-routes,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Session lifecycle, messages, approvals and driver routes"
+2026-12-31T02:18:13.897303Z,tetra-fem,0.1.0,0,0,,"Pure-Rust 10-node tetrahedral (Tet10) solid finite elements: meshes a face-tagged tessellation, solves linear statics, returns displacements and von Mises stress."
+2026-12-31T02:19:39.842104Z,tern-executor,4.0.0-rc1,0,0,https://github.com/quasi-coherent/tern,Database integrations for `tern` migration tooling.
+2026-12-31T02:20:21.729696Z,coral-op-quant,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral quantization operators: the exact meaning of FP8's activation quantizer (E4M3, one scale a group)."
+2026-12-31T02:20:59.948502Z,mdescape,1.0.0,0,0,https://github.com/fernandodilland/mdescape,"Puts any text in Markdown without changing it: in a paragraph, a table, code, a code block or a link"
+2026-12-31T02:21:08.79225Z,moonpie-de,0.0.2-alpha.1,0,0,https://github.com/jupitermission/moonpie,MoonPie Desktop Environment
