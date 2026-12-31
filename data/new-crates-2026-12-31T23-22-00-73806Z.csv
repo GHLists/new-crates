@@ -1,0 +1,43 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T22:20:45.994979Z,prove-macros,0.4.0,0,0,https://github.com/flouffy0/rust-prove,Procedural contract attributes for rust-prove
+2026-12-31T22:20:51.239489Z,falsim-sdk,0.9.0,0,0,https://github.com/semistrict/falsim,Assertions and test marks for Falsim's falsim check
+2026-12-31T22:20:53.420579Z,falsim-test-macros,0.9.0,0,0,https://github.com/semistrict/falsim,Test attributes for falsim-test
+2026-12-31T22:20:53.974865Z,rust-prove,0.4.0,0,0,https://github.com/flouffy0/rust-prove,Design-by-contract attributes and runtime checks for Rust
+2026-12-31T22:21:00.301162Z,nmea-void,0.1.0,0,0,https://github.com/SuperInstance/nmea-void,Name VOID when a lifted NMEA measurement is marked invalid.
+2026-12-31T22:21:02.586621Z,falsim-test,0.9.0,0,0,https://github.com/semistrict/falsim,Rust tests in Falsim guests for cargo test and cargo nextest
+2026-12-31T22:21:13.699664Z,cargo-prove,0.4.0,0,0,https://github.com/flouffy0/rust-prove,"Cargo subcommand for contract manifests, adapter orchestration, cache, and proof gates"
+2026-12-31T22:23:19.274828Z,lately,0.1.0,0,0,https://github.com/dobsontom/lately,"Update your tools, and see what changed and whether it matters to you"
+2026-12-31T22:31:00.005702Z,tip-receipt,0.1.0,0,0,https://github.com/SuperInstance/tip-receipt,Pack a derivation tip into a size-capped receipt that carries the tip itself.
+2026-12-31T22:32:20.576698Z,id_vnixfetch,0.1.0,0,0,https://github.com/Industrial/id_vnixfetch,"vnixfetch: fixed-output fetchers (hash, verify, fetch-url, fetch-git, store-path) checked against Nix hashes, on id_effect"
+2026-12-31T22:33:00.531637Z,zng-wgt-windows-icons,0.1.1,0,0,https://github.com/zng-ui/zng,Part of the zng project.
+2026-12-31T22:38:18.058881Z,reforge-aa-exec-qual,0.1.1,0,0,,Reconstruct ordered Debian AppArmor exec_qual regression records and expected confinement labels for offline log review.
+2026-12-31T22:40:22.472529Z,foxfire-review,0.1.0,0,0,https://github.com/jcarver989/foxfire,Portable repository review state shared by Foxfire blocks and views
+2026-12-31T22:40:22.920804Z,foxfire-review-ui,0.1.0,0,0,https://github.com/jcarver989/foxfire,"Renderer-neutral themes, palettes and picker behavior for Foxfire reviews"
+2026-12-31T22:40:24.532609Z,foxfire-review-ratatui,0.1.0,0,0,https://github.com/jcarver989/foxfire,Embeddable Ratatui Markdown rendering and read-only diff previews
+2026-12-31T22:41:00.804406Z,vcd-time,0.1.0,0,0,https://github.com/SuperInstance/vcd-time,"Turn a VCD timescale magnitude, unit, and integer stamp into an exact duration."
+2026-12-31T22:50:59.962729Z,request-cap,0.1.0,0,0,https://github.com/SuperInstance/request-cap,Refuse an already-encoded request whose byte length exceeds a caller-named cap.
+2026-12-31T22:53:09.761247Z,tensa-model-kit,0.20.0,0,0,https://github.com/tyrchen/tensa,"Backend-generic model-building toolkit (sampler, weight loader, unified KV cache, transformer decode session, and hub helpers) for Tensa"
+2026-12-31T22:54:15.350737Z,tensa-llada3-live,0.20.0,0,0,https://github.com/tyrchen/tensa,"Native Metal / CUDA full-duplex speech-to-speech inference engine for LLaDA3.0-Live (AuT Left-8 encoder, hybrid KDA/MLA MoE Thinker with AR & BiKDA self-spec, 19L Temporal MTP Talker, and 12 Hz Code2…"
+2026-12-31T22:54:41.335139Z,tensa-groova,0.20.0,0,0,https://github.com/tyrchen/tensa,"GroovaMusic Producer native Metal/CUDA 48 kHz stereo music generation engine (Qwen2.5 Base+Residual LM, ABC CoT, zero-sync FlowHead CFM/APG DiT, Q8/Q4 QuantCache, and BigVGAN v2 MSVAE)"
+2026-12-31T22:55:47.155878Z,tensa-movieroll,0.20.0,0,0,https://github.com/tyrchen/tensa,"MovieRoll streaming long-form video generation engine for tensa (54-layer MMDiT, HieraKV, Compact 3D RoPE, AdaLN-128 + INT8 W8A8, Streaming Causal 3D VAE, and T2V/I2V/multi-event rollout)"
+2026-12-31T22:58:01.862566Z,fusion-neutron-utils,0.5.0,0,0,https://github.com/fusion-energy/fusion_neutron_utils,"Neutron energies, spectra, reactivities and emission rates for D+T, D+D and T+T fusion"
+2026-12-31T23:00:42.159936Z,claim-sufficiency-cert,0.1.0,0,0,https://github.com/SuperInstance/claim-sufficiency-cert,Issue and verify a certificate that a declared claim class is recomputable from retained evidence and that the retained evidence covers a committed manifest. The verifier re-derives every claim verdi…
+2026-12-31T23:03:16.342094Z,reforge-aa-exec-stack,0.1.0,0,0,,Reconstruct indexed setup calls and expected checks from Debian AppArmor stacked execution tests for offline CI log review.
+2026-12-31T23:05:52.600988Z,brago-core,0.1.0,0,0,https://github.com/LiXuanqi/brago,"Markdown storage, evidence, and report generation for the Brago career journal"
+2026-12-31T23:05:54.34177Z,brago-mcp,0.1.0,0,0,https://github.com/LiXuanqi/brago,Model Context Protocol server for the Brago career journal
+2026-12-31T23:05:55.202245Z,brago-server,0.1.0,0,0,https://github.com/LiXuanqi/brago,Local HTTP server and embedded web UI for the Brago career journal
+2026-12-31T23:05:55.915821Z,brago,0.1.0,0,0,https://github.com/LiXuanqi/brago,A local Markdown career journal with a web UI for self-reviews and peer feedback
+2026-12-31T23:10:42.770746Z,proof-verification-receipt,0.1.0,0,0,https://github.com/SuperInstance/proof-verification-receipt,"Bounded receipt certificate for a mock Lean fixture: hazard-scan, ingested axiom-audit, MAV pins, and a byte-exact mock-export rebuild a stranger re-walks."
+2026-12-31T23:11:19.367449Z,keydex,0.1.0,0,0,https://github.com/LiXuanqi/keydex,Compile keyboard shortcuts into a searchable catalog
+2026-12-31T23:12:27.798855Z,sonicgit,0.1.0,0,0,https://github.com/0x10sanju/sonicgit,"A Git-compatible CLI, being rewritten in Rust"
+2026-12-31T23:13:44.914536Z,reforge-aa-fchdir,0.1.0,0,0,,"Replay Debian AppArmor fchdir regression diagnostics from recorded directory outcomes, preserving both streams and exit status."
+2026-12-31T23:16:15.0389Z,lucash-wasm,0.11.0,0,0,https://github.com/lucash-org/lucash,Bounded execution of numeric WebAssembly extensions for lucash
+2026-12-31T23:16:24.598076Z,gitctl-core,0.1.0,0,0,https://github.com/brunoribeiro127/gitctl,"Internal library of gitctl, without a stable API"
+2026-12-31T23:16:33.212401Z,gitctl,0.1.0,0,0,https://github.com/brunoribeiro127/gitctl,"Clone, update and manage all your repositories from a Git provider"
+2026-12-31T23:16:39.432415Z,lucash-lv,0.11.0,0,0,https://github.com/lucash-org/lucash,"The lucash package manager: import specifiers, the cache, and lucash.lock"
+2026-12-31T23:17:06.041101Z,lucash-brush-parser,0.5.0,0,0,https://github.com/reubeno/brush,POSIX/bash shell tokenizer and parsers (used by brush-shell)
+2026-12-31T23:17:31.38849Z,lucash-syntax,0.11.0,0,0,https://github.com/lucash-org/lucash,Translates lucash syntax into bash for the lucash shell
+2026-12-31T23:17:58.230711Z,lucash-brush-core,0.6.0,0,0,https://github.com/reubeno/brush,Reusable core of a POSIX/bash shell (used by brush-shell)
+2026-12-31T23:19:08.495855Z,receipt-check,0.1.0,0,0,https://github.com/cloudlabworks/clw-api,Deterministic checks of a completion claim against its evidence. No model calls.
+2026-12-31T23:19:25.943291Z,receipt-pack,0.1.0,0,0,https://github.com/cloudlabworks/clw-api,"Token-capped context packs with provenance, kinds and score breakdowns. No model calls."
+2026-12-31T23:20:50.124586Z,float-rounding-cert,0.1.0,0,0,https://github.com/SuperInstance/float-rounding-cert,"A bounded certificate for one float reduction: the named spec and the pinned-schedule bits are determined by construction, the rounding residual is enclosed in a named scaled integer domain, and the…"

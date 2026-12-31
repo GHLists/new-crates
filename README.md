@@ -8,46 +8,56 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 22:18 UTC
+## Latest list — 2026-12-31 23:22 UTC
 
-New crates published between 2026-12-31 21:20 UTC and 2026-12-31 22:18 UTC.
+New crates published between 2026-12-31 22:18 UTC and 2026-12-31 23:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-31T22-18-53-316468Z.csv)
+[Full CSV](data/new-crates-2026-12-31T23-22-00-73806Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-31 21:21:01 | [e2m1-gate](https://crates.io/crates/e2m1-gate) | 0.1.0 | 0 | Refuse an NVFP4 identity or pack claim unless block scale, codec, and MidpointU… |
-| 2026-12-31 21:22:30 | [fuhenbus-shm](https://crates.io/crates/fuhenbus-shm) | 0.2.1 | 0 | The shared-memory transport backend: a mapped region carries a duplex connectio… |
-| 2026-12-31 21:22:41 | [fuhenbus-std](https://crates.io/crates/fuhenbus-std) | 0.3.0 | 0 | The std side of the bus: a stdio transport over any `Read`/`Write` pair, host a… |
-| 2026-12-31 21:22:47 | [fuhenbus-runtime](https://crates.io/crates/fuhenbus-runtime) | 0.1.1 | 0 | Typed dispatch and middleware for the bus protocol: a worker embeds it to serve… |
-| 2026-12-31 21:22:52 | [reforge-aa-env-check](https://crates.io/crates/reforge-aa-env-check) | 0.1.3 | 0 | Compare recorded Debian AppArmor regression environment values using the C and… |
-| 2026-12-31 21:22:53 | [fuhenbus-rustcrypto](https://crates.io/crates/fuhenbus-rustcrypto) | 0.1.1 | 0 | fuhenbus crypto engine — RustCryptoProvider, the default fuhenbus-core CryptoPr… |
-| 2026-12-31 21:22:54 | [arcopolis](https://crates.io/crates/arcopolis) | 0.1.0 | 0 | Scholarly repository & deposit metadata crosswalk for Rust: OAI-PMH v2.0 XML (o… |
-| 2026-12-31 21:22:59 | [fuhenbus-builder](https://crates.io/crates/fuhenbus-builder) | 0.2.2 | 0 | Static topology orchestrator: turns a declarative manifest of protection domain… |
-| 2026-12-31 21:23:18 | [watchgoose](https://crates.io/crates/watchgoose) | 0.0.0 | 0 | A placeholder that reserves this name for a future project |
-| 2026-12-31 21:23:40 | [landstrip-apple](https://crates.io/crates/landstrip-apple) | 0.28.4 | 0 | Seatbelt sandbox backend for Landstrip |
-| 2026-12-31 21:27:13 | [fuhenbus](https://crates.io/crates/fuhenbus) | 0.3.0 | 0 | The single public entry point of the fuhenbus data bus: the protocol contract a… |
-| 2026-12-31 21:30:59 | [nibble-layout](https://crates.io/crates/nibble-layout) | 0.1.0 | 0 | Name the NVFP4 nibble order of a packed buffer before unpack. Refuse a silent u… |
-| 2026-12-31 21:32:21 | [reflood](https://crates.io/crates/reflood) | 0.1.0 | 0 | An open-loop load tester for HTTP and LLM APIs: each request leaves on schedule… |
-| 2026-12-31 21:34:14 | [foxfire-runtime-macros](https://crates.io/crates/foxfire-runtime-macros) | 0.1.0 | 0 | Block authoring macros for foxfire-runtime |
-| 2026-12-31 21:34:20 | [foxfire-runtime](https://crates.io/crates/foxfire-runtime) | 0.2.1 | 0 | Portable block contracts and local and remote actor runtime for Foxfire |
-| 2026-12-31 21:38:38 | [fuhenexec](https://crates.io/crates/fuhenexec) | 0.3.0 | 0 | The single entry point of the async runtime: the cooperative executor plus opt-… |
-| 2026-12-31 21:38:40 | [sorane-ooxml](https://crates.io/crates/sorane-ooxml) | 0.1.0 | 0 | Clean-room, #![forbid(unsafe_code)] OOXML (.docx/.xlsx/.pptx) security auditor,… |
-| 2026-12-31 21:38:49 | [cortadis-daemon-protocol](https://crates.io/crates/cortadis-daemon-protocol) | 0.10.0 | 0 | Local API types for the Cortadis daemon (JSON-RPC 2.0 over a Unix socket) |
-| 2026-12-31 21:41:00 | [ais-lines](https://crates.io/crates/ais-lines) | 0.1.0 | 0 | Frame successive byte chunks into candidate AIS lines that start with !. |
-| 2026-12-31 21:45:10 | [meridian-iceberg-cli](https://crates.io/crates/meridian-iceberg-cli) | 0.7.0 | 0 | The ikb command and MCP server: a continuity checker for stories kept as plain… |
-| 2026-12-31 21:46:29 | [rgsafemath-algo](https://crates.io/crates/rgsafemath-algo) | 0.26.0 | 0 | Dense bipartite assignment for square and rectangular costs. |
-| 2026-12-31 21:47:08 | [fuhenring-async](https://crates.io/crates/fuhenring-async) | 0.1.1 | 0 | Async bridge for the SPSC ring: implements the core's watermark `Notify` seam o… |
-| 2026-12-31 21:50:56 | [linaria-jellyfin](https://crates.io/crates/linaria-jellyfin) | 0.0.1 | 0 | Jellyfin API library |
-| 2026-12-31 21:50:58 | [linaria](https://crates.io/crates/linaria) | 0.0.1 | 0 | Media client library |
-| 2026-12-31 21:51:00 | [dpt-surface](https://crates.io/crates/dpt-surface) | 0.1.0 | 0 | Checked surface depth from transducer depth and an optional DPT offset. |
-| 2026-12-31 22:01:00 | [nmea-quantity](https://crates.io/crates/nmea-quantity) | 0.1.0 | 0 | Map one lifted NMEA integer onto an exact quantity record without changing the… |
-| 2026-12-31 22:01:19 | [neutronics-material-maker](https://crates.io/crates/neutronics-material-maker) | 2.0.0-rc.1 | 0 | Materials for neutronics simulations, with densities that follow the temperatur… |
-| 2026-12-31 22:02:23 | [rig-gmicloud](https://crates.io/crates/rig-gmicloud) | 0.1.0 | 0 | GMI Cloud LLM Inference and GMI Router (/autoroute) provider for Rig (rig-core). |
-| 2026-12-31 22:11:00 | [agents-lint](https://crates.io/crates/agents-lint) | 0.1.0 | 0 | Lint a crate directory for agent-contract docs without compiling the crate. |
-| 2026-12-31 22:13:42 | [mesher-intake-sdk](https://crates.io/crates/mesher-intake-sdk) | 0.9.1 | 0 | Write webhook intakes in Rust: WASI preview1 commands that mesher.sh runs. |
-| 2026-12-31 22:15:43 | [holoubek](https://crates.io/crates/holoubek) | 0.1.0 | 0 | holub ("dove") — unofficial command-line client for the Czech ISDS data boxes (… |
-| 2026-12-31 22:16:47 | [reforge-aa-exec-wait](https://crates.io/crates/reforge-aa-exec-wait) | 0.1.0 | 0 | Reconstruct Debian AppArmor exec regression diagnostics from a recorded Linux w… |
+| 2026-12-31 22:20:45 | [prove-macros](https://crates.io/crates/prove-macros) | 0.4.0 | 0 | Procedural contract attributes for rust-prove |
+| 2026-12-31 22:20:51 | [falsim-sdk](https://crates.io/crates/falsim-sdk) | 0.9.0 | 0 | Assertions and test marks for Falsim's falsim check |
+| 2026-12-31 22:20:53 | [falsim-test-macros](https://crates.io/crates/falsim-test-macros) | 0.9.0 | 0 | Test attributes for falsim-test |
+| 2026-12-31 22:20:53 | [rust-prove](https://crates.io/crates/rust-prove) | 0.4.0 | 0 | Design-by-contract attributes and runtime checks for Rust |
+| 2026-12-31 22:21:00 | [nmea-void](https://crates.io/crates/nmea-void) | 0.1.0 | 0 | Name VOID when a lifted NMEA measurement is marked invalid. |
+| 2026-12-31 22:21:02 | [falsim-test](https://crates.io/crates/falsim-test) | 0.9.0 | 0 | Rust tests in Falsim guests for cargo test and cargo nextest |
+| 2026-12-31 22:21:13 | [cargo-prove](https://crates.io/crates/cargo-prove) | 0.4.0 | 0 | Cargo subcommand for contract manifests, adapter orchestration, cache, and proo… |
+| 2026-12-31 22:23:19 | [lately](https://crates.io/crates/lately) | 0.1.0 | 0 | Update your tools, and see what changed and whether it matters to you |
+| 2026-12-31 22:31:00 | [tip-receipt](https://crates.io/crates/tip-receipt) | 0.1.0 | 0 | Pack a derivation tip into a size-capped receipt that carries the tip itself. |
+| 2026-12-31 22:32:20 | [id_vnixfetch](https://crates.io/crates/id_vnixfetch) | 0.1.0 | 0 | vnixfetch: fixed-output fetchers (hash, verify, fetch-url, fetch-git, store-pat… |
+| 2026-12-31 22:33:00 | [zng-wgt-windows-icons](https://crates.io/crates/zng-wgt-windows-icons) | 0.1.1 | 0 | Part of the zng project. |
+| 2026-12-31 22:38:18 | [reforge-aa-exec-qual](https://crates.io/crates/reforge-aa-exec-qual) | 0.1.1 | 0 | Reconstruct ordered Debian AppArmor exec_qual regression records and expected c… |
+| 2026-12-31 22:40:22 | [foxfire-review](https://crates.io/crates/foxfire-review) | 0.1.0 | 0 | Portable repository review state shared by Foxfire blocks and views |
+| 2026-12-31 22:40:22 | [foxfire-review-ui](https://crates.io/crates/foxfire-review-ui) | 0.1.0 | 0 | Renderer-neutral themes, palettes and picker behavior for Foxfire reviews |
+| 2026-12-31 22:40:24 | [foxfire-review-ratatui](https://crates.io/crates/foxfire-review-ratatui) | 0.1.0 | 0 | Embeddable Ratatui Markdown rendering and read-only diff previews |
+| 2026-12-31 22:41:00 | [vcd-time](https://crates.io/crates/vcd-time) | 0.1.0 | 0 | Turn a VCD timescale magnitude, unit, and integer stamp into an exact duration. |
+| 2026-12-31 22:50:59 | [request-cap](https://crates.io/crates/request-cap) | 0.1.0 | 0 | Refuse an already-encoded request whose byte length exceeds a caller-named cap. |
+| 2026-12-31 22:53:09 | [tensa-model-kit](https://crates.io/crates/tensa-model-kit) | 0.20.0 | 0 | Backend-generic model-building toolkit (sampler, weight loader, unified KV cach… |
+| 2026-12-31 22:54:15 | [tensa-llada3-live](https://crates.io/crates/tensa-llada3-live) | 0.20.0 | 0 | Native Metal / CUDA full-duplex speech-to-speech inference engine for LLaDA3.0-… |
+| 2026-12-31 22:54:41 | [tensa-groova](https://crates.io/crates/tensa-groova) | 0.20.0 | 0 | GroovaMusic Producer native Metal/CUDA 48 kHz stereo music generation engine (Q… |
+| 2026-12-31 22:55:47 | [tensa-movieroll](https://crates.io/crates/tensa-movieroll) | 0.20.0 | 0 | MovieRoll streaming long-form video generation engine for tensa (54-layer MMDiT… |
+| 2026-12-31 22:58:01 | [fusion-neutron-utils](https://crates.io/crates/fusion-neutron-utils) | 0.5.0 | 0 | Neutron energies, spectra, reactivities and emission rates for D+T, D+D and T+T… |
+| 2026-12-31 23:00:42 | [claim-sufficiency-cert](https://crates.io/crates/claim-sufficiency-cert) | 0.1.0 | 0 | Issue and verify a certificate that a declared claim class is recomputable from… |
+| 2026-12-31 23:03:16 | [reforge-aa-exec-stack](https://crates.io/crates/reforge-aa-exec-stack) | 0.1.0 | 0 | Reconstruct indexed setup calls and expected checks from Debian AppArmor stacke… |
+| 2026-12-31 23:05:52 | [brago-core](https://crates.io/crates/brago-core) | 0.1.0 | 0 | Markdown storage, evidence, and report generation for the Brago career journal |
+| 2026-12-31 23:05:54 | [brago-mcp](https://crates.io/crates/brago-mcp) | 0.1.0 | 0 | Model Context Protocol server for the Brago career journal |
+| 2026-12-31 23:05:55 | [brago-server](https://crates.io/crates/brago-server) | 0.1.0 | 0 | Local HTTP server and embedded web UI for the Brago career journal |
+| 2026-12-31 23:05:55 | [brago](https://crates.io/crates/brago) | 0.1.0 | 0 | A local Markdown career journal with a web UI for self-reviews and peer feedback |
+| 2026-12-31 23:10:42 | [proof-verification-receipt](https://crates.io/crates/proof-verification-receipt) | 0.1.0 | 0 | Bounded receipt certificate for a mock Lean fixture: hazard-scan, ingested axio… |
+| 2026-12-31 23:11:19 | [keydex](https://crates.io/crates/keydex) | 0.1.0 | 0 | Compile keyboard shortcuts into a searchable catalog |
+| 2026-12-31 23:12:27 | [sonicgit](https://crates.io/crates/sonicgit) | 0.1.0 | 0 | A Git-compatible CLI, being rewritten in Rust |
+| 2026-12-31 23:13:44 | [reforge-aa-fchdir](https://crates.io/crates/reforge-aa-fchdir) | 0.1.0 | 0 | Replay Debian AppArmor fchdir regression diagnostics from recorded directory ou… |
+| 2026-12-31 23:16:15 | [lucash-wasm](https://crates.io/crates/lucash-wasm) | 0.11.0 | 0 | Bounded execution of numeric WebAssembly extensions for lucash |
+| 2026-12-31 23:16:24 | [gitctl-core](https://crates.io/crates/gitctl-core) | 0.1.0 | 0 | Internal library of gitctl, without a stable API |
+| 2026-12-31 23:16:33 | [gitctl](https://crates.io/crates/gitctl) | 0.1.0 | 0 | Clone, update and manage all your repositories from a Git provider |
+| 2026-12-31 23:16:39 | [lucash-lv](https://crates.io/crates/lucash-lv) | 0.11.0 | 0 | The lucash package manager: import specifiers, the cache, and lucash.lock |
+| 2026-12-31 23:17:06 | [lucash-brush-parser](https://crates.io/crates/lucash-brush-parser) | 0.5.0 | 0 | POSIX/bash shell tokenizer and parsers (used by brush-shell) |
+| 2026-12-31 23:17:31 | [lucash-syntax](https://crates.io/crates/lucash-syntax) | 0.11.0 | 0 | Translates lucash syntax into bash for the lucash shell |
+| 2026-12-31 23:17:58 | [lucash-brush-core](https://crates.io/crates/lucash-brush-core) | 0.6.0 | 0 | Reusable core of a POSIX/bash shell (used by brush-shell) |
+| 2026-12-31 23:19:08 | [receipt-check](https://crates.io/crates/receipt-check) | 0.1.0 | 0 | Deterministic checks of a completion claim against its evidence. No model calls. |
+| 2026-12-31 23:19:25 | [receipt-pack](https://crates.io/crates/receipt-pack) | 0.1.0 | 0 | Token-capped context packs with provenance, kinds and score breakdowns. No mode… |
+| 2026-12-31 23:20:50 | [float-rounding-cert](https://crates.io/crates/float-rounding-cert) | 0.1.0 | 0 | A bounded certificate for one float reduction: the named spec and the pinned-sc… |
 
 ## Data source
 
