@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T06:20:16.80384Z,agentuplink-catalog,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Tenant-scoped durable identity, credential, ownership, and grant catalog"
+2026-12-31T06:20:21.109633Z,coral-sdk,0.1.0,0,0,https://github.com/coral-sys/coral,"Build a model for Coral, plan it, and run it in a verified session."
+2026-12-31T06:21:16.42883Z,constraint-vacuity-lint,0.1.0,0,0,https://github.com/SuperInstance/constraint-vacuity-lint,"A lint for vacuous prohibitions: detects and names the five ways a constraint can forbid nothing (no constructible failure mode, a right derived from its own subject, an undefined predicate under neg…"
+2026-12-31T06:21:31.471248Z,core68k,0.1.0,0,0,https://github.com/mst68k/core68k,no_std Motorola 68000 to 68040 + MC68881 emulation core
+2026-12-31T06:22:37.294129Z,receipt-explorer,0.1.0,0,0,https://github.com/SuperInstance/receipt-explorer,"Forensic time-travel debugger over receipt chains: reconstruct fleet state at any tick, diff two runs to their first divergence."
+2026-12-31T06:23:42.857887Z,fraktor-actor-domain,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Pure no_std domain models and decision logic for the fraktor-rs actor kernel
+2026-12-31T06:23:46.39197Z,fraktor-actor-typed-domain,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Pure no_std domain models and decision logic for fraktor-rs typed actors
+2026-12-31T06:23:50.537447Z,fraktor-actor-port,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,no_std port traits defining the environment boundary for the fraktor-rs actor kernel
+2026-12-31T06:23:57.294028Z,fraktor-actor-adaptor-std,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Standard library execution host and port adaptors for fraktor-rs actors
+2026-12-31T06:24:01.562696Z,fraktor-actor-adaptor-tokio,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Tokio runtime execution host and port adaptors for fraktor-rs actors
+2026-12-31T06:24:51.938371Z,morandi-schema,0.0.0,0,0,https://github.com/graphrpc/morandi,The model of a GraphQL schema
+2026-12-31T06:25:25.099774Z,dittokeys-gmmk-pro-rev1,0.1.0,0,0,https://github.com/isycat/dittoKEYS,"Glorious GMMK Pro rev1 ANSI and ISO matrix, layout and lighting"
+2026-12-31T06:25:26.888025Z,usb2422,0.1.0,0,0,https://github.com/isycat/dittoKEYS,USB2422 USB hub configuration over embedded-hal I2C
+2026-12-31T06:28:45.158883Z,localats,2.0.0,0,0,https://github.com/cognical-si/localats,"Offline, evidence-grounded resume-to-JD audit engine and ONNX reader for LocalATS"
+2026-12-31T06:29:46.5245Z,aseprite-mcp-rs,0.10.0,0,0,https://github.com/wjqburning/aseprite-mcp-rs,"Aseprite MCP RS is a Rust MCP server for AI agents to edit pixel art in headless or live mode, check animations and export Unreal Paper2D sprite sheets."
+2026-12-31T06:30:19.781926Z,fraktor-actor-kernel,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,no_std actor execution kernel for fraktor-rs
+2026-12-31T06:30:21.76948Z,coral-drafter-eagle1,0.1.0,0,0,https://github.com/coral-sys/coral,EAGLE's first form of a trained draft head for Coral: its graphs as data.
+2026-12-31T06:30:27.001734Z,agentuplink-cluster,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Signed relay membership, peer records and cluster routing contracts"
+2026-12-31T06:31:04.635994Z,lang-check-str-match,0.1.0,0,0,https://github.com/KaiErikNiermann/LangCheck,The match_str! macro of lang-check: a match on strings by prefix and suffix
+2026-12-31T06:31:57.138047Z,hf-hub-multi,0.1.0,0,0,https://github.com/yexiyue/hf-hub-multi,"Hugging Face Hub client with verified multi-source downloads, resumable HTTP and Xet transfers"
+2026-12-31T06:35:08.542395Z,morandi-lexer,0.0.0,0,0,https://github.com/graphrpc/morandi,Tokens of GraphQL documents
+2026-12-31T06:35:45.253499Z,dittokeys-drop-ctrl-v1,0.1.0,0,0,https://github.com/isycat/dittoKEYS,"Drop CTRL v1 board: matrix, layout, lighting and USB hub"
+2026-12-31T06:36:07.52715Z,beige,0.1.1,0,0,https://github.com/mst68k/beige,"Run or port classic Mac OS programs without a ROM: 68k code, resource forks, QuickDraw, windows, menus, sound and HyperCard stacks"
+2026-12-31T06:37:51.381179Z,safehaven,0.1.1,0,0,https://github.com/viardex/safehaven-rust,Hardened async Rust SDK for the SafeHaven MFB API with optional Laravel Rust and offline mock adapters
+2026-12-31T06:40:22.010034Z,coral-driver-ffi,0.1.0,0,0,https://github.com/coral-sys/coral,"Trusted FFI core shared by the CUDA and HIP runtime bindings: dlopen/dlsym loading, the stream/kernel/event/graph runtime both vendors expose with the same C signatures, device buffers and kernel arg…"
+2026-12-31T06:40:35.570353Z,agentuplink-cua,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"The computer.v1 http-forward/1 profile: schema, pre-dispatch validation, read-only operation allowlist, loopback endpoint policy, capability intersection and backend outcome classification"
+2026-12-31T06:45:24.564236Z,morandi-reactor,0.0.0,0,0,https://github.com/graphrpc/morandi,A GraphQL server over HTTP and WebSockets
+2026-12-31T06:46:02.417352Z,wb32f3g71,0.1.0,0,0,https://github.com/isycat/dittoKEYS,"WestBerry WB32F3G71 GPIO and QSPI for keyboard matrices, rotary inputs and LEDs"
+2026-12-31T06:50:21.615881Z,coral-driver-cuda,0.1.0,0,0,https://github.com/coral-sys/coral,"Plugin: live FFI runtime bindings for the CUDA backend. Loads libcudart.so and libcuda.so at run time (dlopen/dlsym) and wraps the vendor functions a stream backend's `StreamFfi` calls; thin leaf, no…"
+2026-12-31T06:50:44.21377Z,agentuplink-fs-ninep,0.1.0,0,0,https://github.com/andymac4182/agentuplink,Pure 9P2000.L codec and session state machine for the filesystem export profile
+2026-12-31T06:55:42.456889Z,morandi-cli,0.0.0,0,0,https://github.com/graphrpc/morandi,The command of morandi: Rust code from GraphQL schemas
+2026-12-31T06:56:19.651428Z,dittokeys-gmmk-pro-rev2,0.1.0,0,0,https://github.com/isycat/dittoKEYS,"Glorious GMMK Pro rev2 ANSI and ISO matrix, layout and lighting"
+2026-12-31T06:58:21.859401Z,fraktor-actor-adaptor-embassy,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,no_std Embassy runtime host adapter for fraktor-rs actors
+2026-12-31T07:00:14.336344Z,fraktor-actor-adaptor-wasm,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Single-threaded browser WebAssembly host adapter for fraktor-rs actors
+2026-12-31T07:00:22.310068Z,coral-driver-hip,0.1.0,0,0,https://github.com/coral-sys/coral,"Plugin: live FFI runtime bindings for the HIP backend. Loads libamdhip64.so at run time (dlopen/dlsym) and wraps the vendor functions a stream backend's `StreamFfi` calls; thin leaf, no vendor header…"
+2026-12-31T07:00:54.231763Z,agentuplink-http-bridge,0.1.0,0,0,https://github.com/andymac4182/agentuplink,In-process streaming HTTP bridge over the http-forward/1 codec (implementation gate 2)
+2026-12-31T07:05:56.520741Z,spanvisor,0.2.0-beta.1,0,0,https://github.com/sysv86/Spanvisor,"Bounded, passive byte-range sharing for host-owned decoded streams"
+2026-12-31T07:10:16.891558Z,fraktor-actor-typed-kernel,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Typed actor layer for fraktor-rs with compile-time message protocols
+2026-12-31T07:10:21.232695Z,coral-model-deepseek2,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral DeepSeek-V2: the configuration and the reference graph of one token step, built in memory."
+2026-12-31T07:10:26.076063Z,ai-commit-summarizer,0.12.0,0,0,https://github.com/tranthethang/ai-commit-summarizer,CLI that generates commit messages from staged changes using AI
+2026-12-31T07:11:04.75219Z,agentuplink-masque,0.1.0,0,0,https://github.com/andymac4182/agentuplink,Bounded HTTP/3 and HTTP/2 CONNECT-UDP transport for Agent Uplink device sockets
+2026-12-31T07:15:41.640898Z,milestone-escrow,0.1.0,0,0,https://github.com/Dapperdavidd/escrow-rust-sdk,"Instruction builders, PDAs, account and event decoding for the Solana milestone escrow program"
+2026-12-31T07:15:53.491638Z,ionepal-nepali-date,1.0.0,0,0,https://github.com/ionepal/nepali-date,"Bikram Sambat (Nepali) dates BS 1000-5001 by Jyotis Patro, following the Surya-Dhruva 1.0 calendar standard: conversion, date arithmetic, Nepal fiscal year, month grids and formatting in English, Nep…"
+2026-12-31T07:16:54.801727Z,milestone-escrow-cli,0.1.0,0,0,https://github.com/Dapperdavidd/escrow-rust-sdk,Command line interface for the Solana milestone escrow program
