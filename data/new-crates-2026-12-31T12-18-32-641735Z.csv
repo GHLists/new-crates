@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T11:25:53.385879Z,fswtch-rs-turn,0.19.0,0,0,https://github.com/gqf2008/fswtch-rs,"Streaming turn-taking inference — isocue-turn-adapt (16 kHz, 10 ms steps, pure Rust, ONNX weights parsed directly, no ML runtime); standalone, no FreeSWITCH symbols"
+2026-12-31T11:26:13.510516Z,first-life,0.1.1,0,0,https://github.com/SuperInstance/first-life,"One verifiable life of a developing integer mind: a dianoia mind grows in a niche, every session is a receipt on a hash chain, recognition is measured against a frozen control, and the whole life rep…"
+2026-12-31T11:26:51.321349Z,mimop-pico,0.1.0,0,0,https://github.com/sksat/mimop,Raspberry Pi Pico board profile for the mimop RP2040 emulator
+2026-12-31T11:27:25.928653Z,vpflux,0.1.1,0,0,https://github.com/alwinw/vpflux,A variable-precision CFD solver
+2026-12-31T11:27:42.996167Z,canto-compositor,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Canto retained compositing graph with damage tracking and visible pass scheduling
+2026-12-31T11:29:01.906716Z,chyabrung-services,0.4.0,0,0,https://github.com/Chyabrung/chyabrung,"Messages between services (Redis, NATS, MQTT, RabbitMQ, Kafka, gRPC) for the Chyabrung web framework"
+2026-12-31T11:30:15.99249Z,fraktor-persistence-typed-kernel,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Typed event sourcing for fraktor-rs actors with move-only state and events
+2026-12-31T11:32:02.957921Z,niche-lineage,0.1.0,0,0,https://github.com/SuperInstance/niche-lineage,"Rooms v2 N3/N4 spine: niche as receipt-chain context, recognition density as a fold, sedimentation gated on a pre-registered density threshold."
+2026-12-31T11:33:57.660932Z,scraper-check,0.1.0,0,0,https://github.com/JDODER260/scraper-check-rust,"An ""Are you human?"" page for the visitors who look like scrapers and AI crawlers, and only for them."
+2026-12-31T11:34:33.621296Z,axum-scraper-check,0.1.0,0,0,https://github.com/JDODER260/axum-scraper-check,"An ""Are you human?"" page for the visitors of your Axum site who look like scrapers and AI crawlers, and only for them."
+2026-12-31T11:34:47.893467Z,nemagfx-sys-stm32,4.27.0,0,0,https://codeberg.org/netthier/nemagfx-rs,NemaGFX firmware blobs for STM32 (unofficial)
+2026-12-31T11:35:40.875381Z,localtop-core,0.1.0,0,0,https://github.com/jaimecab/localtop,Cross-platform local AI stack resource monitor and safe orphan MCP reaper
+2026-12-31T11:35:51.012113Z,localtop-cli,0.1.0,0,0,https://github.com/jaimecab/localtop,Cross-platform local AI stack resource monitor and safe orphan MCP reaper
+2026-12-31T11:37:19.627169Z,mimop-pico2,0.1.0,0,0,https://github.com/sksat/mimop,Raspberry Pi Pico 2 board profile for the mimop RP2350 emulator
+2026-12-31T11:37:23.024653Z,bareapk-control,0.1.0,0,0,https://github.com/loruorg/bareapk,"Messages between a BareAPK session and the program that controls it: requests, events and screen frames."
+2026-12-31T11:37:29.041557Z,bareapk-dex,0.1.0,0,0,https://github.com/loruorg/bareapk,Parser and disassembler for Android DEX files.
+2026-12-31T11:37:38.345772Z,bareapk-media,0.1.0,0,0,https://github.com/loruorg/bareapk,"Audio and video decoding for BareAPK, in pure Rust."
+2026-12-31T11:37:48.78798Z,canto-behavior,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Keyboard focus navigation and hit testing for native controls
+2026-12-31T11:37:51.720808Z,bareapk-sql,0.1.0,0,0,https://github.com/loruorg/bareapk,"A SQL database that reads and writes SQLite 3 files, in pure Rust without unsafe code."
+2026-12-31T11:38:24.226524Z,tracksy,0.1.10,0,0,https://github.com/haverfalat/tracksy,"All-in-one music downloader, metadata engine, and synced lyrics toolkit for CLI, Python, Node.js, and Rust."
+2026-12-31T11:40:15.285758Z,fraktor-persistence,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Persistence bundle for fraktor-rs wiring std and Tokio adaptors into the Persistence extension
+2026-12-31T11:42:52.435497Z,agentuplink-deadman,0.2.0,0,0,https://github.com/andymac4182/agentuplink,"A parent-death sentinel: a sibling process that kills a supervised process group when the supervisor's write end of a pipe closes, including on SIGKILL"
+2026-12-31T11:43:00.230724Z,agentuplink-child-process,0.2.0,0,0,https://github.com/andymac4182/agentuplink,"Shared supervised child-process lifecycle, process-group teardown, parent-death sentinel wiring, and bounded stdio pipe drivers"
+2026-12-31T11:43:12.693067Z,agentuplink-acp-export,0.2.0,0,0,https://github.com/andymac4182/agentuplink,"Device-side ACP supervisor: one stdio child, bounded channels, the pure lifecycle, and process-group cleanup"
+2026-12-31T11:43:19.252141Z,agentuplink-cua-export,0.2.0,0,0,https://github.com/andymac4182/agentuplink,"Device-side CUA supervision: the backend's lifecycle with a parent-death sentinel, a health probe that must exercise an OS-gated capability, and a restart that invalidates the input lease and every c…"
+2026-12-31T11:43:24.037422Z,blvm-ffi,1.0.0,0,0,https://github.com/BTCDecoded/blvm-ffi,Thin C-ABI shim over BTCDecoded blvm-consensus and blvm-protocol
+2026-12-31T11:43:27.13363Z,agentuplink-cua-device,0.2.0,0,0,https://github.com/andymac4182/agentuplink,"Reusable device-side CUA dispatcher, session facade and registries"
+2026-12-31T11:43:57.173417Z,dizge-contracts-lib,0.0.1,0,0,https://github.com/DizgeLabs/dizge-contracts,"The JSON that all services of dizge have in common, such as the report of their health."
+2026-12-31T11:44:09.613289Z,qrpcore,0.1.0,0,0,https://github.com/StanimirTenev/qrp-mcp,"The rule-free core of qrpscan: walks a source tree, accounts for every file, and reads text and DER. Offline, built for embedding."
+2026-12-31T11:46:10.127385Z,gitwt,0.1.0,0,0,https://github.com/markuslevonyak/gitwt,Initialize or clone a Git repository into the bare + worktrees layout
+2026-12-31T11:46:23.730407Z,coa_purity_verifier,1.0.0,0,0,https://github.com/nbkdevs/coa-purity-verifier,"Laboratory Certificate of Analysis (COA) HPLC purity, Mass Spectrometry molecular weight tolerance, and net-mass variance verifier."
+2026-12-31T11:47:22.771178Z,scx-forms-clearance,0.8.0,0,0,https://github.com/tangency-labs/scx,"Proves that the smooth surface of a Forms control cage stays clear of a body, or how far to raise its control points until it does"
+2026-12-31T11:47:47.213456Z,mimop-stm32f103,0.1.0,0,0,https://github.com/sksat/mimop,STM32F103 SoC emulator (Cortex-M3) for the mimop microcontroller emulator
+2026-12-31T11:47:54.970213Z,canto-primitives,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Panel colors and interaction primitives shared by Canto canvas controls
+2026-12-31T11:50:07.303205Z,scarlett-tui,0.1.2,0,0,https://github.com/kinggs/scarlett-tui,"Terminal UI mixer for Focusrite Scarlett, Clarett and Vocaster USB audio interfaces on Linux: routing, mix matrix, live meters and a JSON interface."
+2026-12-31T11:50:17.249199Z,fraktor-persistence-tck,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,"Reusable conformance suites (TCK) for third-party journal, snapshot store, and durable state store plugins of fraktor-rs"
+2026-12-31T11:51:06.230699Z,nemagfx-sys,0.1.0,0,0,https://codeberg.org/netthier/nemagfx-rs,Unofficial bindings to the Think Silicon NemaGFX library and firmware blobs
+2026-12-31T11:53:36.893331Z,agentuplink-device-key,0.2.0,0,0,https://github.com/andymac4182/agentuplink,Device-bound hardware-backed signing key adapters
+2026-12-31T11:54:01.405788Z,pepin,0.0.0,0,0,https://github.com/brick-agent/brick,"A coding agent in which a runbook, and not the model, decides what happens next. This version only keeps the name."
+2026-12-31T11:55:46.179091Z,integer-island-cert,0.1.0,0,0,https://github.com/SuperInstance/integer-island-cert,"A device determinism certificate for one GPU: it names the device, states the claim class its integer path earned (bit-identical) and the class its float control earned (bounded-agreement), and re-de…"
+2026-12-31T11:56:18.704792Z,dna-snap,0.1.0,0,0,https://github.com/SuperInstance/dna-snap,"Snap DNA backbone torsions onto the Svozil 2008 rotamer-basin centroids with an exact integer deviation certificate, and compose a helical screw from a pinned, replayable rotation."
+2026-12-31T11:57:19.290254Z,flatty-containers,0.1.0-rc.9,0,0,https://gitlab.com/agerasev/flatty.git,Flat collections and wrappers
+2026-12-31T11:57:20.83314Z,flatty-wire,0.1.0-rc.9,0,0,https://gitlab.com/agerasev/flatty.git,Fixed-endian numbers and boolean types for Flatty wire formats
+2026-12-31T11:57:24.363151Z,flatty-repr,0.1.0-rc.9,0,0,https://gitlab.com/agerasev/flatty.git,Generate Flatty wire representations for Rust structs and enums
+2026-12-31T11:58:01.299301Z,canto-color-picker,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Gradient stop model and interactive RGBA controls
+2026-12-31T11:58:07.64198Z,base-http-websocket-conformance,0.9.0,0,0,https://github.com/base-rs/base-http,"A WebSocket conformance suite: RFC 6455 cases and Autobahn|Testsuite's, run by a test peer with its own reference model"
+2026-12-31T11:58:13.96045Z,base-http2,0.9.0,0,0,https://github.com/base-rs/base-http,"Native HTTP/2 framing, connection state and flow control for Base, with a sans-I/O core"
+2026-12-31T11:58:15.150669Z,mimop-stm32f4,0.1.0,0,0,https://github.com/sksat/mimop,Emulator for the STM32F411 and STM32F446 microcontrollers
+2026-12-31T11:58:25.888589Z,base-http-websocket,0.9.0,0,0,https://github.com/base-rs/base-http,"WebSocket over Base HTTP bodies, with a sans-IO frame codec"
+2026-12-31T11:58:37.973922Z,claude-agent-sdk-stdio,0.1.0,0,0,,Unofficial async Rust SDK for the local Claude Code CLI
+2026-12-31T12:00:14.737812Z,fraktor-persistence-typed,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Typed persistence bundle for fraktor-rs wiring storage plugins into event sourced behaviors
+2026-12-31T12:01:46.573399Z,mmhm-trnascan,0.1.0,0,0,https://github.com/ARU-life-sciences/mmhm,tRNAscan-SE 2.0 in Rust on mmhm's Infernal: the same tRNA predictions and output files
+2026-12-31T12:02:08.170256Z,taskrs,1.0.0,0,0,https://github.com/Treetscom/taskrs,Taskiq-like RPC task execution for rust
+2026-12-31T12:03:47.620191Z,agentuplink-exit-core,0.2.0,0,0,https://github.com/andymac4182/agentuplink,"Core M2 device session runtime, carrier transport, and bounded exporter traits"
+2026-12-31T12:05:44.167307Z,scylla-migrate-macros,0.2.1,0,0,https://github.com/jimmielovell/scylla-migrate,Compile-time migration embedding macro for scylla-migrate
+2026-12-31T12:08:06.807832Z,canto-commands,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Ranked command search and keyboard navigation
+2026-12-31T12:08:15.814351Z,before-launch,0.1.0,0,0,https://github.com/LaunchYay/before-launch-rs,"Names what visitors, chat apps and search engines would trip over in the pages of a built site: default titles, forgotten noindex, localhost links, missing files."
+2026-12-31T12:08:41.980349Z,mimop-stm32g071,0.1.0,0,0,https://github.com/sksat/mimop,STM32G071RB SoC emulator (Cortex-M0+) for mimop
+2026-12-31T12:09:31.190312Z,satz-wit,0.1.0,0,0,https://github.com/satz-rs/satz-wit,Rust bindings for the Satz WIT world
+2026-12-31T12:13:55.789602Z,agentuplink-fs-host,0.2.0,0,0,https://github.com/andymac4182/agentuplink,"OS-confined filesystem resolver: anchored traversal, symlink and hard-link policy, file identity and special-file refusal"
+2026-12-31T12:15:42.841494Z,laravel-rust-db-doctor,0.1.0,0,0,https://github.com/bernadev91/laravel-rust-db-doctor,"Check an existing database for data and tables that break in Laravel Rust, before you move an app from Laravel PHP."
+2026-12-31T12:18:13.536749Z,canto-curve-editor,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Scalar keyframe and synchronized multi-channel editors
