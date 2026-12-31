@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T04:18:40.845227Z,buicl,0.1.0,0,0,https://github.com/nazozokc/buicl,"Zero-dependency, type-safe CLI toolkit: parse, route, validate and render help from one declaration"
+2026-12-31T04:18:42.612396Z,designopt-mdo,0.2.0,0,0,https://github.com/EduardoDellaNoce/designopt,Multidisciplinary design optimization with shared engineering models
+2026-12-31T04:18:50.468227Z,designopt-capi,0.2.0,0,0,https://github.com/EduardoDellaNoce/designopt,Stable C ABI for the safe DesignOptRs operation bridge
+2026-12-31T04:19:50.168661Z,kvslate,0.1.0,0,0,https://github.com/kumarUjjawal/kvslate,A durable key-value server for Redis clients that stores data with SlateDB on S3 or on a local disk
+2026-12-31T04:20:21.941431Z,coral-decode-rules,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral's decode rules: the token rules (SampleOne) and block refinement (BlockRefine), how their requests advance and what their clients were promised."
+2026-12-31T04:23:36.43862Z,nyscope,0.1.3,0,0,https://github.com/nyverune/nyscope,"Lightweight, configurable source code analyzer with Nyverune TUI & AI/CI-friendly CLI, built with Nyrui."
+2026-12-31T04:25:54.245953Z,penname,0.1.0,0,0,https://github.com/duanckham/penname,"Deterministically generate short, cute Chinese or English pen names from any string"
+2026-12-31T04:27:50.44676Z,iku_semantics,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/iku,"The value types of HTTP semantics (RFC 9110) that HTTP/1.1, HTTP/2 and HTTP/3 share, checked at construction"
+2026-12-31T04:29:45.508716Z,meshmallow-cache-distributed,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Pluggable layered cache, peer lookup, placement, and optional Redis backing"
+2026-12-31T04:30:21.874273Z,coral-format-tensor,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral tensor format plugin: the plain number formats, and the safetensors checkpoint header, read with proved code."
+2026-12-31T04:31:45.544425Z,incpp,0.1.0,0,0,,"Shows the C++ for each line of Rust, as a comment beside it. For people learning Rust who know C++."
+2026-12-31T04:32:01.130178Z,openflp,0.1.1,0,0,https://github.com/kiammota/openflp,"Independent Rust library for reading, inspecting, editing, and creating FL Studio (.flp) project files"
+2026-12-31T04:33:37.236922Z,perspect-runtime,0.1.1,0,0,https://github.com/SuperInstance/perspect,"The perspect runtime: tail ground-truth streams, append united ticks to a hash-chained tape, serve shaped taps, and render frames only for present observers."
+2026-12-31T04:37:18.37604Z,reforge-aa-userns-rule,0.1.0,0,0,,Check decoded Debian AppArmor user namespace rules and preview the two ordered policy requests without installing policy.
+2026-12-31T04:37:50.192151Z,iku_pseudo_headers,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/iku,Typed pseudo-header fields shared by HTTP/2 and HTTP/3
+2026-12-31T04:37:53.067208Z,fig-config-cli,7.1.1,0,0,https://github.com/diaryx-org/fig,"The `fig` command-line tool: read, edit in place, format, convert and check JSON, YAML, TOML, ZON, figl, INI, dotenv, properties, plist and NestedText."
+2026-12-31T04:40:21.969027Z,coral-kernel-host,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral host kernels: units whose device is the host, proved to meet their contracts, so they need no receipt."
+2026-12-31T04:42:19.159896Z,gobo,0.0.0,0,0,https://github.com/graphrpc/gobo,"A binary format for GraphQL: whole messages, or the shape that you select"
+2026-12-31T04:42:23.242777Z,gobo-proto,0.0.0,0,0,https://github.com/graphrpc/gobo,The wire format of gobo
+2026-12-31T04:42:27.552335Z,cribble,0.0.0,0,0,https://github.com/graphrpc/cribble,"Typed filters, orders and pages over your own structs"
+2026-12-31T04:42:32.201863Z,cribble-model,0.0.0,0,0,https://github.com/graphrpc/cribble,The model behind cribble's derives
+2026-12-31T04:42:35.997026Z,cribble-codegen,0.0.0,0,0,https://github.com/graphrpc/cribble,Rust code for cribble's entities
+2026-12-31T04:45:08.870724Z,gatedock,0.0.1,0,0,https://github.com/gatedock/gatedock,Rust SDK for building GateDock Docked Apps (pre-release placeholder)
+2026-12-31T04:47:51.038154Z,iku_semantics_extended_connect,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/iku,Extended CONNECT request control data for HTTP/2 and HTTP/3
+2026-12-31T04:48:22.760901Z,reforge-aa-rule-exprs,0.2.0,0,0,,Reconstruct Debian AppArmor rule-exprs diagnostics and classify fresh accept flags from recorded expression nodes.
+2026-12-31T04:48:34.165308Z,policy-chain,0.1.0,0,0,https://github.com/SuperInstance/policy-chain,"Sequence-aware governance over receipt chains: rules over action sequences, dissent preservation, governance receipts. A violating SEQUENCE is caught even when every individual step is admissible."
+2026-12-31T04:50:21.925813Z,coral-runtime-output-streams,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral engine, part delivery: the stream of each request: what is pushed to it, in which order, and its end."
+2026-12-31T04:52:23.36883Z,rblake3,0.0.1,0,0,https://github.com/gregordinary/rblake3,"BLAKE3 in safe Rust, built from the reference implementation, with no dependencies and no build script."
+2026-12-31T04:52:37.043074Z,soapbox,0.3.0,0,0,https://github.com/mcaveniathor/soapbox,"Menus, saved settings, graphics, audio, multiplayer and dedicated servers for Bevy games"
+2026-12-31T04:52:37.78117Z,soapbox-build,0.3.0,0,0,https://github.com/mcaveniathor/soapbox,"Build script helper for Soapbox games that copies assets, licenses and the Steam runtime next to the executable"
+2026-12-31T04:52:51.937618Z,cribble-derive,0.0.0,0,0,https://github.com/graphrpc/cribble,Derive macros for cribble
+2026-12-31T04:57:27.880229Z,rompatcher-dx,0.1.0,0,0,https://github.com/jtrrll/rompatcher-dx,A ROM patching library
+2026-12-31T04:57:50.981849Z,iku_structured_fields,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/iku,"Structured field values for HTTP (RFC 9651), parsed and serialized with checked types"
+2026-12-31T05:00:21.720068Z,coral-runtime-runner,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral engine, part runner: the runner that submits a plan's events and proves their order, and the loader of checkpoint files."
+2026-12-31T05:03:01.529626Z,aw20216s,0.1.0,0,0,https://github.com/isycat/dittoKEYS,AW20216S LED channel addressing and PWM frames
+2026-12-31T05:03:03.146042Z,is31fl3733-leds,0.1.0,0,0,https://github.com/isycat/dittoKEYS,IS31FL3733 LED matrix frames over embedded-hal I2C
+2026-12-31T05:03:04.808571Z,dittokeys-config,0.1.0,0,0,https://github.com/isycat/dittoKEYS,"Build-time checks and code generation from a keyboard's YAML layout, keymap and features"
+2026-12-31T05:03:06.390737Z,dittokeys-core,0.1.0,0,0,https://github.com/isycat/dittoKEYS,"Keyboard firmware core: layers, key actions and the device protocol, without allocation"
+2026-12-31T05:03:07.756657Z,cribble-sql,0.0.0,0,0,https://github.com/graphrpc/cribble,"SQL for cribble's queries, without a driver"
+2026-12-31T05:03:07.907077Z,dittokeys-gmmk-pro,0.1.0,0,0,https://github.com/isycat/dittoKEYS,Glorious GMMK Pro shared ANSI and ISO plate layouts and runtime
+2026-12-31T05:03:18.383103Z,jbytecode,0.1.0,0,0,https://github.com/burningtnt/jbytecode,"Read, edit, generate and write Java class files and JVM bytecode"
+2026-12-31T05:08:27.284218Z,iku_pseudo_headers_extended_connect,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/iku,The extended CONNECT pseudo-header field for HTTP/2 and HTTP/3
+2026-12-31T05:09:49.118763Z,reforge-aa-dfa-passes,0.1.0,0,0,,"Preview Debian AppArmor DFA compiler pass order, diagnostic calls and early failures from recorded build options."
+2026-12-31T05:10:21.671338Z,coral-runtime-session-tables,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral engine, part state: the tables a session keeps: which record wrote each cell, the step graph of each request, the rows it took in and the names of its inbox blocks."
+2026-12-31T05:13:24.621273Z,rp2-matrix,0.1.0,0,0,https://github.com/isycat/dittoKEYS,Shared active-low keyboard matrix scanning for Raspberry Pi microcontrollers
+2026-12-31T05:14:41.1081Z,mdbook-plotters,0.1.0,0,0,https://github.com/calyau/mdbook-plotters,An mdBook preprocessor for plotting JSON data and Mathscribe calculations in HTML and EPUB
+2026-12-31T05:17:50.141028Z,iku_capsule,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/iku,The Capsule Protocol (RFC 9297 §3) with bounded and whole-value codecs
+2026-12-31T05:18:24.64803Z,budget-meter,0.1.0,0,0,https://github.com/SuperInstance/budget-meter,"Receipt-backed metering with a hierarchical budget: worker <= crew <= orchestrator, over-budget dispatches refused with a receipt, every receipt a line item."

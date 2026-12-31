@@ -8,96 +8,62 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 04:18 UTC
+## Latest list — 2026-12-31 05:19 UTC
 
-New crates published between 2026-12-31 03:19 UTC and 2026-12-31 04:18 UTC.
+New crates published between 2026-12-31 04:18 UTC and 2026-12-31 05:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-31T04-18-36-959372Z.csv)
+[Full CSV](data/new-crates-2026-12-31T05-19-41-946264Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-31 03:19:51 | [consortium-ipc-can](https://crates.io/crates/consortium-ipc-can) | 0.9.0 | 0 | Segmenting CAN IPC transport for Consortium |
-| 2026-12-31 03:20:22 | [coral-plan-verifier](https://crates.io/crates/coral-plan-verifier) | 0.1.0 | 0 | Coral plan verifier: the plan data types, the static checks with their proofs,… |
-| 2026-12-31 03:20:38 | [kubai-icons-freya](https://crates.io/crates/kubai-icons-freya) | 0.1.1 | 0 | Kubai Icons for Freya. |
-| 2026-12-31 03:22:29 | [meshmallow-cache](https://crates.io/crates/meshmallow-cache) | 0.1.0 | 0 | Bounded cache tables, byte admission, miss sharing and a byte store interface |
-| 2026-12-31 03:22:29 | [ninep-wire](https://crates.io/crates/ninep-wire) | 0.1.0 | 0 | Allocation-bounded raw 9P2000.L wire primitives |
-| 2026-12-31 03:22:52 | [forget-cert](https://crates.io/crates/forget-cert) | 0.1.0 | 0 | Verifiable deletion receipts for persistent records, with logical and cryptogra… |
-| 2026-12-31 03:23:55 | [text-splitters-exact](https://crates.io/crates/text-splitters-exact) | 0.1.0 | 0 | LangChain-style Character/RecursiveCharacter text splitter semantics in Rust (i… |
-| 2026-12-31 03:24:04 | [critx-vendor-duroxide-pg](https://crates.io/crates/critx-vendor-duroxide-pg) | 0.1.35-critx.1 | 0 | PostgreSQL provider for Duroxide with PostgreSQL-only SQLx chrono support for C… |
-| 2026-12-31 03:24:32 | [critx-state](https://crates.io/crates/critx-state) | 0.2.0 | 0 | Lifecycle records, knowledge stores and execution ledgers for CritX Workflow |
-| 2026-12-31 03:24:36 | [lotype-client](https://crates.io/crates/lotype-client) | 0.1.0-alpha.2 | 0 | Realtime WebSocket sync client for lotype-server with capability-negotiated sch… |
-| 2026-12-31 03:24:40 | [critx-context](https://crates.io/crates/critx-context) | 0.2.0 | 0 | Lossless conversation archives and context folding for CritX Workflow |
-| 2026-12-31 03:24:43 | [critx-review](https://crates.io/crates/critx-review) | 0.1.0 | 0 | Immutable review revisions, local Review Studio and review assistance for CritX… |
-| 2026-12-31 03:24:50 | [ident-accounts](https://crates.io/crates/ident-accounts) | 0.1.0 | 0 | Accounts, sessions, enrolment, the two login methods, recovery, admin operation… |
-| 2026-12-31 03:25:43 | [critx-runners](https://crates.io/crates/critx-runners) | 0.2.0 | 0 | Run verification suites and examine recorded evidence for CritX Workflow |
-| 2026-12-31 03:25:58 | [hanzo-steward](https://crates.io/crates/hanzo-steward) | 0.1.0 | 0 | Opt-in custody of hanzo-chain for hanzod: fetch, verify, run, stop |
-| 2026-12-31 03:26:06 | [louver-model](https://crates.io/crates/louver-model) | 0.0.0 | 0 | The model behind louver's derives |
-| 2026-12-31 03:28:49 | [rolloutflow-sdk](https://crates.io/crates/rolloutflow-sdk) | 0.1.0 | 0 | Native local-evaluation Rust server SDK and OpenFeature provider for RolloutFlo… |
-| 2026-12-31 03:28:54 | [nativane-appkit](https://crates.io/crates/nativane-appkit) | 0.1.0 | 0 | The AppKit backend of Nativane |
-| 2026-12-31 03:29:08 | [mummu-format](https://crates.io/crates/mummu-format) | 0.11.0 | 0 | Burn-free reader, writer, buddy layout allocator, and portable capsule format f… |
-| 2026-12-31 03:29:59 | [recorders-core](https://crates.io/crates/recorders-core) | 0.1.0 | 0 | Device-independent types and traits for AI voice recorder drivers |
-| 2026-12-31 03:30:04 | [recorders-genspark](https://crates.io/crates/recorders-genspark) | 0.1.0 | 0 | Driver for the Genspark SecondBrain Note voice recorder |
-| 2026-12-31 03:30:21 | [coral-plan-contract-builders](https://crates.io/crates/coral-plan-contract-builders) | 0.1.0 | 0 | The words a kernel's contract is written with: proved functions that make the c… |
-| 2026-12-31 03:30:39 | [expert-forge](https://crates.io/crates/expert-forge) | 0.1.0 | 0 | Witnessed MoE expert-surgery CLI over GGUF: inventory, extract, prune and glue… |
-| 2026-12-31 03:30:42 | [recorders-plaud](https://crates.io/crates/recorders-plaud) | 0.1.0 | 0 | Driver for the Plaud Note Pro voice recorder: Bluetooth sessions, verified down… |
-| 2026-12-31 03:31:04 | [recorders-desktop](https://crates.io/crates/recorders-desktop) | 0.1.0 | 0 | Bluetooth and Wi-Fi for the recorders crates on macOS, Linux, and Windows |
-| 2026-12-31 03:31:08 | [recorders](https://crates.io/crates/recorders) | 0.1.0 | 0 | Connect to AI voice recorders such as the Plaud Note Pro and the Genspark Secon… |
-| 2026-12-31 03:34:04 | [constraint-gate](https://crates.io/crates/constraint-gate) | 0.1.0 | 0 | Hard-constraint admission gate for proposed agent actions: a three-valued verdi… |
-| 2026-12-31 03:34:20 | [sakuya_var_int](https://crates.io/crates/sakuya_var_int) | 0.1.0-alpha.1 | 0 | QUIC variable-length integers (RFC 9000 §16), read and written in memory and on… |
-| 2026-12-31 03:35:01 | [ident-host](https://crates.io/crates/ident-host) | 0.1.0 | 0 | The shell-neutral host of an ident deployment: the routing table, the request l… |
-| 2026-12-31 03:35:04 | [kasen_handshake](https://crates.io/crates/kasen_handshake) | 0.1.0-alpha.1 | 0 | TLS 1.3 handshake messages, extensions, key schedule and handshakes for QUIC an… |
-| 2026-12-31 03:35:21 | [kasen_platform_verifier](https://crates.io/crates/kasen_platform_verifier) | 0.1.0-alpha.1 | 0 | OS-native X.509 certificate chain verification for kasen_handshake |
-| 2026-12-31 03:35:35 | [kasen_record](https://crates.io/crates/kasen_record) | 0.1.0-alpha.1 | 0 | TLS 1.3 records and authenticated streams over nitori_io |
-| 2026-12-31 03:35:59 | [limen-gateway](https://crates.io/crates/limen-gateway) | 0.1.0 | 0 | Official Rust SDK for the Limen Gateway Protocol v4 |
-| 2026-12-31 03:36:03 | [mystia_wire](https://crates.io/crates/mystia_wire) | 0.1.0-alpha.1 | 0 | Wire format for Media over QUIC Transport (draft-ietf-moq-transport-23) |
-| 2026-12-31 03:36:09 | [mscalc](https://crates.io/crates/mscalc) | 0.1.0 | 0 | Windows Calculator experience for Linux in Rust |
-| 2026-12-31 03:36:24 | [louver-codegen](https://crates.io/crates/louver-codegen) | 0.0.0 | 0 | Rust code for louver's entities |
-| 2026-12-31 03:37:17 | [critx-duroxide](https://crates.io/crates/critx-duroxide) | 0.2.0 | 0 | Durable engineering missions and release rounds for CritX Workflow on PostgreSQ… |
-| 2026-12-31 03:37:49 | [mystia_transport](https://crates.io/crates/mystia_transport) | 0.1.0-alpha.1 | 0 | Protocol-neutral stream and datagram session transport traits |
-| 2026-12-31 03:39:18 | [nativane](https://crates.io/crates/nativane) | 0.1.0 | 0 | Native applications written as code: one API that drives the controls of GTK4,… |
-| 2026-12-31 03:40:15 | [pintaildb-database](https://crates.io/crates/pintaildb-database) | 0.4.0 | 0 | Databases, connections and settings of PintailDB, a Rust port of DuckDB |
-| 2026-12-31 03:40:21 | [coral-planner-lm](https://crates.io/crates/coral-planner-lm) | 0.1.0 | 0 | Coral's planner of language models: the plans of any model with one token a ste… |
-| 2026-12-31 03:40:43 | [mmap-io-commit](https://crates.io/crates/mmap-io-commit) | 0.1.0 | 0 | All-or-nothing changes to memory-mapped files: after a crash or power cut, each… |
-| 2026-12-31 03:41:17 | [memory-lattice](https://crates.io/crates/memory-lattice) | 0.1.0 | 0 | Offline-first CRDT agent memory: named memory cells that auto-resolve conflicts… |
-| 2026-12-31 03:46:11 | [bestowen](https://crates.io/crates/bestowen) | 0.1.0 | 0 | IDE-grade incremental semantic engine for Elixir |
-| 2026-12-31 03:46:16 | [continuity-cert](https://crates.io/crates/continuity-cert) | 0.1.0 | 0 | Provable identity continuity across instantiations (the Ship of Theseus): conti… |
-| 2026-12-31 03:46:41 | [louver-derive](https://crates.io/crates/louver-derive) | 0.0.0 | 0 | Derive macros for louver |
-| 2026-12-31 03:47:50 | [mystia_transport_memory](https://crates.io/crates/mystia_transport_memory) | 0.1.0-alpha.1 | 0 | Deterministic in-memory implementation of mystia_transport |
-| 2026-12-31 03:49:02 | [unless](https://crates.io/crates/unless) | 0.1.1 | 0 | Ruby's unless, as a Rust macro: let x = unless!(done { 1 }); |
-| 2026-12-31 03:49:16 | [rubyisms-macros](https://crates.io/crates/rubyisms-macros) | 0.1.1 | 0 | The ruby! macro behind rubyisms: Ruby idioms in Rust. |
-| 2026-12-31 03:49:19 | [rubyisms](https://crates.io/crates/rubyisms) | 0.1.1 | 0 | Use Ruby idioms in Rust. Minimal performance impact, maximum pleasure: unless,… |
-| 2026-12-31 03:49:42 | [nativane-cli](https://crates.io/crates/nativane-cli) | 0.1.0 | 0 | The `nativane` command: inspects and operates a running Nativane application, a… |
-| 2026-12-31 03:49:46 | [downpour](https://crates.io/crates/downpour) | 0.1.0 | 0 | A general-purpose concurrent download engine for Rust. |
-| 2026-12-31 03:50:20 | [coral-runtime-executor](https://crates.io/crates/coral-runtime-executor) | 0.1.0 | 0 | What a server asks of an engine, and what an engine asks of the one that decide… |
-| 2026-12-31 03:52:29 | [pimitly](https://crates.io/crates/pimitly) | 0.0.1 | 0 | pimitly — name reservation. The real Rust SDK ships as 0.1.0; this placeholder… |
-| 2026-12-31 03:54:47 | [reforge-aa-signal-rule](https://crates.io/crates/reforge-aa-signal-rule) | 0.3.0 | 0 | Build, preview and merge decoded Debian AppArmor signal rules with permission d… |
-| 2026-12-31 03:56:58 | [louver-sql](https://crates.io/crates/louver-sql) | 0.0.0 | 0 | SQL for louver's queries, without a driver |
-| 2026-12-31 03:57:50 | [mystia_session](https://crates.io/crates/mystia_session) | 0.1.0-alpha.1 | 0 | Endpoint session layer for Media over QUIC Transport (draft-ietf-moq-transport-… |
-| 2026-12-31 03:59:41 | [ironside-debug](https://crates.io/crates/ironside-debug) | 0.6.0 | 0 | Zero-dependency Layer 1 debug event model, bounded ring buffer, and zero-residu… |
-| 2026-12-31 03:59:44 | [patex-succinct](https://crates.io/crates/patex-succinct) | 0.1.0 | 0 | Implementation detail for patex crate. Contains succinct data-structures implem… |
-| 2026-12-31 03:59:51 | [patex](https://crates.io/crates/patex) | 0.1.0 | 0 | Lossless syntax trees optimized for size overhead with guaranteed worst-case pe… |
-| 2026-12-31 04:00:21 | [coral-runtime-submission](https://crates.io/crates/coral-runtime-submission) | 0.1.0 | 0 | The submission records: the functions that make a device log entry, a ticket's… |
-| 2026-12-31 04:01:18 | [ironside-render-embedded](https://crates.io/crates/ironside-render-embedded) | 0.6.0 | 0 | Pure-Rust #![no_std] embedded display renderer, MIPI DBI/SSD1306 pixel encoder,… |
-| 2026-12-31 04:01:20 | [critx-dash](https://crates.io/crates/critx-dash) | 0.2.0 | 0 | Read-only dashboard for CritX Workflow plans, execution attempts and release ro… |
-| 2026-12-31 04:01:29 | [ironside-render-pdf](https://crates.io/crates/ironside-render-pdf) | 0.6.0 | 0 | Optional Layer-4 pure-Rust searchable vector PDF 1.4 renderer and native OS pri… |
-| 2026-12-31 04:01:53 | [critx-regen](https://crates.io/crates/critx-regen) | 0.2.0 | 0 | ReGen mappings and documentation renderer for CritX Workflow |
-| 2026-12-31 04:02:12 | [ironside-render-software](https://crates.io/crates/ironside-render-software) | 0.6.0 | 0 | Pure-Rust CPU software rendering backend for Ironside powered by tiny-skia and… |
-| 2026-12-31 04:03:18 | [meshmallow-http](https://crates.io/crates/meshmallow-http) | 0.2.0 | 0 | Bounded HTTP body buffers, byte admission, and header helpers |
-| 2026-12-31 04:03:20 | [redis-transport](https://crates.io/crates/redis-transport) | 0.2.0 | 0 | Bounded RESP2 transport for Redis and Valkey: batched shared connections and le… |
-| 2026-12-31 04:03:22 | [ironside-devtools](https://crates.io/crates/ironside-devtools) | 0.6.0 | 0 | Publishable debug sinks, Perfetto/Chrome trace exporters, time-travel kernel re… |
-| 2026-12-31 04:03:43 | [ironside-cli](https://crates.io/crates/ironside-cli) | 0.6.0 | 0 | Unified human- and AI-Agent-first CLI (`is`) and MCP 2026-07-28 developer serve… |
-| 2026-12-31 04:04:26 | [critx-workflow](https://crates.io/crates/critx-workflow) | 0.2.0 | 0 | Plan work, run verification suites and review delivery evidence with CritX Work… |
-| 2026-12-31 04:05:04 | [wefto-site-builder](https://crates.io/crates/wefto-site-builder) | 0.3.2 | 0 | A static site generator built on the principal that a website doesn't need be a… |
-| 2026-12-31 04:06:33 | [doh3](https://crates.io/crates/doh3) | 0.1.0 | 0 | Signed DDNS lookup and publication over HTTP/3 |
-| 2026-12-31 04:06:40 | [meshmallow-coordination](https://crates.io/crates/meshmallow-coordination) | 0.1.0 | 0 | Fenced leases, singleflight and expiring holder advertisements |
-| 2026-12-31 04:07:24 | [tauri-plugin-titlebar](https://crates.io/crates/tauri-plugin-titlebar) | 0.1.0 | 0 | Declarative dynamic titlebar plugin for Tauri v2 |
-| 2026-12-31 04:07:49 | [iku_field_coding](https://crates.io/crates/iku_field_coding) | 0.1.0-alpha.1 | 0 | Prefixed integers and Huffman coding shared by HPACK and QPACK |
-| 2026-12-31 04:08:20 | [origin-receipt](https://crates.io/crates/origin-receipt) | 0.1.0 | 0 | Honestly-timestamped action and justification receipts: origin/ownership/justif… |
-| 2026-12-31 04:08:43 | [witness-receipt](https://crates.io/crates/witness-receipt) | 0.1.0 | 0 | Recognition primitive: an act is not complete until another agent receives it.… |
-| 2026-12-31 04:10:58 | [coral-runtime-plugin](https://crates.io/crates/coral-runtime-plugin) | 0.1.0 | 0 | Coral startup: the plugin traits every plugin implements, the engine's own form… |
-| 2026-12-31 04:11:28 | [relay-receipt](https://crates.io/crates/relay-receipt) | 0.1.1 | 0 | Provenance chains for relayed statements: records how a fact drifted across tel… |
-| 2026-12-31 04:17:07 | [meshmallow-transport](https://crates.io/crates/meshmallow-transport) | 0.2.0 | 0 | Bounded peer transport primitives and authenticated HTTP/2 |
-| 2026-12-31 04:17:49 | [iku_uri](https://crates.io/crates/iku_uri) | 0.1.0-alpha.1 | 0 | The parts of a target URI that HTTP uses (RFC 3986), checked at construction |
+| 2026-12-31 04:18:40 | [buicl](https://crates.io/crates/buicl) | 0.1.0 | 0 | Zero-dependency, type-safe CLI toolkit: parse, route, validate and render help… |
+| 2026-12-31 04:18:42 | [designopt-mdo](https://crates.io/crates/designopt-mdo) | 0.2.0 | 0 | Multidisciplinary design optimization with shared engineering models |
+| 2026-12-31 04:18:50 | [designopt-capi](https://crates.io/crates/designopt-capi) | 0.2.0 | 0 | Stable C ABI for the safe DesignOptRs operation bridge |
+| 2026-12-31 04:19:50 | [kvslate](https://crates.io/crates/kvslate) | 0.1.0 | 0 | A durable key-value server for Redis clients that stores data with SlateDB on S… |
+| 2026-12-31 04:20:21 | [coral-decode-rules](https://crates.io/crates/coral-decode-rules) | 0.1.0 | 0 | Coral's decode rules: the token rules (SampleOne) and block refinement (BlockRe… |
+| 2026-12-31 04:23:36 | [nyscope](https://crates.io/crates/nyscope) | 0.1.3 | 0 | Lightweight, configurable source code analyzer with Nyverune TUI & AI/CI-friend… |
+| 2026-12-31 04:25:54 | [penname](https://crates.io/crates/penname) | 0.1.0 | 0 | Deterministically generate short, cute Chinese or English pen names from any st… |
+| 2026-12-31 04:27:50 | [iku_semantics](https://crates.io/crates/iku_semantics) | 0.1.0-alpha.1 | 0 | The value types of HTTP semantics (RFC 9110) that HTTP/1.1, HTTP/2 and HTTP/3 s… |
+| 2026-12-31 04:29:45 | [meshmallow-cache-distributed](https://crates.io/crates/meshmallow-cache-distributed) | 0.1.0 | 0 | Pluggable layered cache, peer lookup, placement, and optional Redis backing |
+| 2026-12-31 04:30:21 | [coral-format-tensor](https://crates.io/crates/coral-format-tensor) | 0.1.0 | 0 | Coral tensor format plugin: the plain number formats, and the safetensors check… |
+| 2026-12-31 04:31:45 | [incpp](https://crates.io/crates/incpp) | 0.1.0 | 0 | Shows the C++ for each line of Rust, as a comment beside it. For people learnin… |
+| 2026-12-31 04:32:01 | [openflp](https://crates.io/crates/openflp) | 0.1.1 | 0 | Independent Rust library for reading, inspecting, editing, and creating FL Stud… |
+| 2026-12-31 04:33:37 | [perspect-runtime](https://crates.io/crates/perspect-runtime) | 0.1.1 | 0 | The perspect runtime: tail ground-truth streams, append united ticks to a hash-… |
+| 2026-12-31 04:37:18 | [reforge-aa-userns-rule](https://crates.io/crates/reforge-aa-userns-rule) | 0.1.0 | 0 | Check decoded Debian AppArmor user namespace rules and preview the two ordered… |
+| 2026-12-31 04:37:50 | [iku_pseudo_headers](https://crates.io/crates/iku_pseudo_headers) | 0.1.0-alpha.1 | 0 | Typed pseudo-header fields shared by HTTP/2 and HTTP/3 |
+| 2026-12-31 04:37:53 | [fig-config-cli](https://crates.io/crates/fig-config-cli) | 7.1.1 | 0 | The `fig` command-line tool: read, edit in place, format, convert and check JSO… |
+| 2026-12-31 04:40:21 | [coral-kernel-host](https://crates.io/crates/coral-kernel-host) | 0.1.0 | 0 | Coral host kernels: units whose device is the host, proved to meet their contra… |
+| 2026-12-31 04:42:19 | [gobo](https://crates.io/crates/gobo) | 0.0.0 | 0 | A binary format for GraphQL: whole messages, or the shape that you select |
+| 2026-12-31 04:42:23 | [gobo-proto](https://crates.io/crates/gobo-proto) | 0.0.0 | 0 | The wire format of gobo |
+| 2026-12-31 04:42:27 | [cribble](https://crates.io/crates/cribble) | 0.0.0 | 0 | Typed filters, orders and pages over your own structs |
+| 2026-12-31 04:42:32 | [cribble-model](https://crates.io/crates/cribble-model) | 0.0.0 | 0 | The model behind cribble's derives |
+| 2026-12-31 04:42:35 | [cribble-codegen](https://crates.io/crates/cribble-codegen) | 0.0.0 | 0 | Rust code for cribble's entities |
+| 2026-12-31 04:45:08 | [gatedock](https://crates.io/crates/gatedock) | 0.0.1 | 0 | Rust SDK for building GateDock Docked Apps (pre-release placeholder) |
+| 2026-12-31 04:47:51 | [iku_semantics_extended_connect](https://crates.io/crates/iku_semantics_extended_connect) | 0.1.0-alpha.1 | 0 | Extended CONNECT request control data for HTTP/2 and HTTP/3 |
+| 2026-12-31 04:48:22 | [reforge-aa-rule-exprs](https://crates.io/crates/reforge-aa-rule-exprs) | 0.2.0 | 0 | Reconstruct Debian AppArmor rule-exprs diagnostics and classify fresh accept fl… |
+| 2026-12-31 04:48:34 | [policy-chain](https://crates.io/crates/policy-chain) | 0.1.0 | 0 | Sequence-aware governance over receipt chains: rules over action sequences, dis… |
+| 2026-12-31 04:50:21 | [coral-runtime-output-streams](https://crates.io/crates/coral-runtime-output-streams) | 0.1.0 | 0 | Coral engine, part delivery: the stream of each request: what is pushed to it,… |
+| 2026-12-31 04:52:23 | [rblake3](https://crates.io/crates/rblake3) | 0.0.1 | 0 | BLAKE3 in safe Rust, built from the reference implementation, with no dependenc… |
+| 2026-12-31 04:52:37 | [soapbox](https://crates.io/crates/soapbox) | 0.3.0 | 0 | Menus, saved settings, graphics, audio, multiplayer and dedicated servers for B… |
+| 2026-12-31 04:52:37 | [soapbox-build](https://crates.io/crates/soapbox-build) | 0.3.0 | 0 | Build script helper for Soapbox games that copies assets, licenses and the Stea… |
+| 2026-12-31 04:52:51 | [cribble-derive](https://crates.io/crates/cribble-derive) | 0.0.0 | 0 | Derive macros for cribble |
+| 2026-12-31 04:57:27 | [rompatcher-dx](https://crates.io/crates/rompatcher-dx) | 0.1.0 | 0 | A ROM patching library |
+| 2026-12-31 04:57:50 | [iku_structured_fields](https://crates.io/crates/iku_structured_fields) | 0.1.0-alpha.1 | 0 | Structured field values for HTTP (RFC 9651), parsed and serialized with checked… |
+| 2026-12-31 05:00:21 | [coral-runtime-runner](https://crates.io/crates/coral-runtime-runner) | 0.1.0 | 0 | Coral engine, part runner: the runner that submits a plan's events and proves t… |
+| 2026-12-31 05:03:01 | [aw20216s](https://crates.io/crates/aw20216s) | 0.1.0 | 0 | AW20216S LED channel addressing and PWM frames |
+| 2026-12-31 05:03:03 | [is31fl3733-leds](https://crates.io/crates/is31fl3733-leds) | 0.1.0 | 0 | IS31FL3733 LED matrix frames over embedded-hal I2C |
+| 2026-12-31 05:03:04 | [dittokeys-config](https://crates.io/crates/dittokeys-config) | 0.1.0 | 0 | Build-time checks and code generation from a keyboard's YAML layout, keymap and… |
+| 2026-12-31 05:03:06 | [dittokeys-core](https://crates.io/crates/dittokeys-core) | 0.1.0 | 0 | Keyboard firmware core: layers, key actions and the device protocol, without al… |
+| 2026-12-31 05:03:07 | [cribble-sql](https://crates.io/crates/cribble-sql) | 0.0.0 | 0 | SQL for cribble's queries, without a driver |
+| 2026-12-31 05:03:07 | [dittokeys-gmmk-pro](https://crates.io/crates/dittokeys-gmmk-pro) | 0.1.0 | 0 | Glorious GMMK Pro shared ANSI and ISO plate layouts and runtime |
+| 2026-12-31 05:03:18 | [jbytecode](https://crates.io/crates/jbytecode) | 0.1.0 | 0 | Read, edit, generate and write Java class files and JVM bytecode |
+| 2026-12-31 05:08:27 | [iku_pseudo_headers_extended_connect](https://crates.io/crates/iku_pseudo_headers_extended_connect) | 0.1.0-alpha.1 | 0 | The extended CONNECT pseudo-header field for HTTP/2 and HTTP/3 |
+| 2026-12-31 05:09:49 | [reforge-aa-dfa-passes](https://crates.io/crates/reforge-aa-dfa-passes) | 0.1.0 | 0 | Preview Debian AppArmor DFA compiler pass order, diagnostic calls and early fai… |
+| 2026-12-31 05:10:21 | [coral-runtime-session-tables](https://crates.io/crates/coral-runtime-session-tables) | 0.1.0 | 0 | Coral engine, part state: the tables a session keeps: which record wrote each c… |
+| 2026-12-31 05:13:24 | [rp2-matrix](https://crates.io/crates/rp2-matrix) | 0.1.0 | 0 | Shared active-low keyboard matrix scanning for Raspberry Pi microcontrollers |
+| 2026-12-31 05:14:41 | [mdbook-plotters](https://crates.io/crates/mdbook-plotters) | 0.1.0 | 0 | An mdBook preprocessor for plotting JSON data and Mathscribe calculations in HT… |
+| 2026-12-31 05:17:50 | [iku_capsule](https://crates.io/crates/iku_capsule) | 0.1.0-alpha.1 | 0 | The Capsule Protocol (RFC 9297 §3) with bounded and whole-value codecs |
+| 2026-12-31 05:18:24 | [budget-meter](https://crates.io/crates/budget-meter) | 0.1.0 | 0 | Receipt-backed metering with a hierarchical budget: worker <= crew <= orchestra… |
 
 ## Data source
 
