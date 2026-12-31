@@ -8,63 +8,74 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 09:22 UTC
+## Latest list — 2026-12-31 10:18 UTC
 
-New crates published between 2026-12-31 08:22 UTC and 2026-12-31 09:22 UTC.
+New crates published between 2026-12-31 09:22 UTC and 2026-12-31 10:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-31T09-22-08-249104Z.csv)
+[Full CSV](data/new-crates-2026-12-31T10-18-45-290649Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-31 08:22:23 | [penshape](https://crates.io/crates/penshape) | 0.1.0 | 0 | Shapes for pen plotters and how they combine: union, difference, intersection,… |
-| 2026-12-31 08:22:24 | [agentuplink-relay-engine](https://crates.io/crates/agentuplink-relay-engine) | 0.1.0 | 0 | Reusable relay engine: device session actor, HTTP, WebSocket, MASQUE and 9P ing… |
-| 2026-12-31 08:25:41 | [pi-actor-host](https://crates.io/crates/pi-actor-host) | 0.1.1 | 0 | Compile-time host Actor contracts for pi-wasm |
-| 2026-12-31 08:26:02 | [kivo-debugger](https://crates.io/crates/kivo-debugger) | 0.1.0 | 0 | Read-only Kivo source and resolution debugger |
-| 2026-12-31 08:27:02 | [nondum](https://crates.io/crates/nondum) | 0.0.0 | 0 | Placeholder for nondum, a CLI that will check and list TODO comments. Not relea… |
-| 2026-12-31 08:27:03 | [wormhole-rs](https://crates.io/crates/wormhole-rs) | 0.1.0 | 0 | A Rust implementation of Wormhole, an ordered in-memory key-value index |
-| 2026-12-31 08:27:13 | [kivo-cli](https://crates.io/crates/kivo-cli) | 0.1.0 | 0 | Official Kivo command-line interface |
-| 2026-12-31 08:30:14 | [fraktor-stream-adaptor-zstd](https://crates.io/crates/fraktor-stream-adaptor-zstd) | 0.4.0 | 0 | Zstandard (zstd) codec adaptor for fraktor-rs streams |
-| 2026-12-31 08:30:21 | [coral-op-sparse-attention](https://crates.io/crates/coral-op-sparse-attention) | 0.1.0 | 0 | The operators of attention over the last tokens and over entries, where an entr… |
-| 2026-12-31 08:32:41 | [agentuplink-t3-connect](https://crates.io/crates/agentuplink-t3-connect) | 0.1.0 | 0 | T3 Code's Connect contract as an adapter over an Agent Uplink relay's public ad… |
-| 2026-12-31 08:34:55 | [polis-tick1](https://crates.io/crates/polis-tick1) | 0.1.0 | 0 | Deterministic tick-1 simulation of an accountable-emergence polis: recurring co… |
-| 2026-12-31 08:38:55 | [dm-rs](https://crates.io/crates/dm-rs) | 0.1.0 | 0 | 达梦 DM8 的异步驱动，不用安装客户端 |
-| 2026-12-31 08:39:03 | [video-delta-reader](https://crates.io/crates/video-delta-reader) | 0.7.0 | 0 | Temporal Delta Compression + Zoom-On-Demand video reader for LLM agents |
-| 2026-12-31 08:40:19 | [fraktor-stream-kernel](https://crates.io/crates/fraktor-stream-kernel) | 0.4.0 | 0 | no_std reactive stream execution kernel for fraktor-rs |
-| 2026-12-31 08:40:21 | [coral-policy-prefix-cache](https://crates.io/crates/coral-policy-prefix-cache) | 0.1.0 | 0 | Coral radix policy: a verified tree of read pages that reuses computed steps ac… |
-| 2026-12-31 08:42:56 | [agentuplink-relay](https://crates.io/crates/agentuplink-relay) | 0.1.0 | 0 | The tunnel-relay program: configuration, startup, provisioning and public addre… |
-| 2026-12-31 08:43:41 | [msrv-floor-table](https://crates.io/crates/msrv-floor-table) | 0.1.0+rust.1.101.0 | 0 | Rust feature and API stabilization versions used by cargo-msrv-floor. |
-| 2026-12-31 08:43:47 | [cargo-msrv-floor](https://crates.io/crates/cargo-msrv-floor) | 0.1.0 | 0 | Find a lower bound on your Rust project's MSRV without compiling it. |
-| 2026-12-31 08:45:52 | [canto-math](https://crates.io/crates/canto-math) | 1.0.0-rc.3 | 0 | Shared rectangle geometry for Canto |
-| 2026-12-31 08:45:57 | [canto-reactive](https://crates.io/crates/canto-reactive) | 1.0.0-rc.3 | 0 | Window-independent signals, computed values and effects |
-| 2026-12-31 08:46:01 | [canto-virtual-list](https://crates.io/crates/canto-virtual-list) | 1.0.0-rc.3 | 0 | Variable-height list layout and scroll physics |
-| 2026-12-31 08:46:05 | [canto-core](https://crates.io/crates/canto-core) | 1.0.0-rc.3 | 0 | Window-independent geometry, reactive state and virtual scrolling for Canto Can… |
-| 2026-12-31 08:46:09 | [canto-docking](https://crates.io/crates/canto-docking) | 1.0.0-rc.3 | 0 | Serializable workspace, split geometry and multi-window dock transfers |
-| 2026-12-31 08:50:15 | [fraktor-stream](https://crates.io/crates/fraktor-stream) | 0.4.0 | 0 | Reactive stream bundle for fraktor-rs wiring std and codec adaptors into the st… |
-| 2026-12-31 08:50:22 | [coral-rewrite-dense](https://crates.io/crates/coral-rewrite-dense) | 0.1.0 | 0 | Coral rewrite laws: checked rewrites of a graph node, each proved to compute ex… |
-| 2026-12-31 08:53:40 | [reflex-telemetry](https://crates.io/crates/reflex-telemetry) | 0.1.0 | 0 | Tells Reflex what goes wrong in a Rust program, in known words only, and never… |
-| 2026-12-31 08:56:14 | [canto-vector](https://crates.io/crates/canto-vector) | 1.0.0-rc.3 | 0 | SVG rasterization and optional glyph outlines for Canto |
-| 2026-12-31 08:57:55 | [rondine-jobs](https://crates.io/crates/rondine-jobs) | 0.0.12 | 0 | Long jobs for Rondine apps: Rust functions that run in a container of their own… |
-| 2026-12-31 09:00:17 | [fraktor-stream-typed-kernel](https://crates.io/crates/fraktor-stream-typed-kernel) | 0.4.0 | 0 | no_std typed stream materializer and actor interop for fraktor-rs |
-| 2026-12-31 09:00:21 | [coral-rewrite-experts](https://crates.io/crates/coral-rewrite-experts) | 0.1.0 | 0 | Coral split law for a mixture of experts: GPUs that hold whole experts, some ea… |
-| 2026-12-31 09:05:23 | [sillyscript](https://crates.io/crates/sillyscript) | 2.0.0 | 0 | A compiler for SillyScript. |
-| 2026-12-31 09:05:39 | [jobloom](https://crates.io/crates/jobloom) | 0.1.0 | 0 | Lightweight polyglot job queue, batch runs, cron scheduler, and federated ops U… |
-| 2026-12-31 09:06:09 | [coseva_macros_impl](https://crates.io/crates/coseva_macros_impl) | 0.1.0 | 0 | Implementation of the derive macros for coseva typed row decoding and encoding. |
-| 2026-12-31 09:06:20 | [canto-image](https://crates.io/crates/canto-image) | 1.0.0-rc.3 | 0 | Bounded raster, SVG and animated image decoding for Canto |
-| 2026-12-31 09:07:01 | [centarisone](https://crates.io/crates/centarisone) | 0.1.0 | 0 | CentarisOne SDK: sign-in for web and desktop applications, token checks and per… |
-| 2026-12-31 09:10:17 | [fraktor-stream-typed](https://crates.io/crates/fraktor-stream-typed) | 0.4.0 | 0 | Typed stream bundle for fraktor-rs wiring the stream bundle into the typed stre… |
-| 2026-12-31 09:10:22 | [coral-rewrite-quant](https://crates.io/crates/coral-rewrite-quant) | 0.1.0 | 0 | Coral split law for quantized operators: rows of whole blocks, rounded on sever… |
-| 2026-12-31 09:13:36 | [coseva_unsafe](https://crates.io/crates/coseva_unsafe) | 0.1.0 | 0 | Internal SIMD and raw-memory building blocks of coseva. Not for direct use. |
-| 2026-12-31 09:16:26 | [canto-atlas](https://crates.io/crates/canto-atlas) | 1.0.0-rc.3 | 0 | CPU sprite atlas preparation with raster and SVG decoding |
-| 2026-12-31 09:17:48 | [wavemu](https://crates.io/crates/wavemu) | 0.1.0 | 0 | WaveVM Emulator and Development Environment |
-| 2026-12-31 09:19:48 | [aprender-physics](https://crates.io/crates/aprender-physics) | 0.83.2 | 0 | Pure-Rust articulated rigid-body physics engine with Featherstone spatial algeb… |
-| 2026-12-31 09:20:19 | [fraktor-stream-testkit](https://crates.io/crates/fraktor-stream-testkit) | 0.4.0 | 0 | Stream test probes and testkit utilities for fraktor-rs streams |
-| 2026-12-31 09:20:21 | [coral-rewrite-deepseek4](https://crates.io/crates/coral-rewrite-deepseek4) | 0.1.0 | 0 | Coral split law for DeepSeek-V4: attention by heads, the output by groups, the… |
-| 2026-12-31 09:21:47 | [no-mistakes-config](https://crates.io/crates/no-mistakes-config) | 0.120.0 | 0 | Configuration schema, discovery, fragment merging, and resolution for no-mistak… |
-| 2026-12-31 09:22:01 | [coseva_macros](https://crates.io/crates/coseva_macros) | 0.1.0 | 0 | Derive macros for coseva typed row decoding and encoding. |
-| 2026-12-31 09:22:05 | [no-mistakes-register-ops](https://crates.io/crates/no-mistakes-register-ops) | 0.120.0 | 0 | Actions, DynamoDB, queues, and tsconfig-gate rule registration adapters above n… |
-| 2026-12-31 09:22:05 | [no-mistakes-register-postgres](https://crates.io/crates/no-mistakes-register-postgres) | 0.120.0 | 0 | PostgreSQL rule registration and orchestration above no-mistakes-core |
-| 2026-12-31 09:22:05 | [no-mistakes-register-quality](https://crates.io/crates/no-mistakes-register-quality) | 0.120.0 | 0 | Quality rule registration adapters above no-mistakes-core |
-| 2026-12-31 09:22:06 | [no-mistakes-register-testing](https://crates.io/crates/no-mistakes-register-testing) | 0.120.0 | 0 | Testing rule registration adapters above no-mistakes-core |
+| 2026-12-31 09:22:43 | [sous-function-macros](https://crates.io/crates/sous-function-macros) | 1.0.0 | 0 | The #[handler] attribute of sous-function: a Rust function as the handle export… |
+| 2026-12-31 09:22:46 | [sous-function](https://crates.io/crates/sous-function) | 1.0.0 | 0 | Functions in Rust for cs-wasm, the WebAssembly runtime of Sous: the host calls,… |
+| 2026-12-31 09:23:31 | [sous-client](https://crates.io/crates/sous-client) | 1.0.0 | 0 | Client for the HTTP API v1 of Sous, an open-source FaaS |
+| 2026-12-31 09:26:31 | [canto-rhi](https://crates.io/crates/canto-rhi) | 1.0.0-rc.3 | 0 | Canto device bootstrap and render target compatibility for wgpu |
+| 2026-12-31 09:30:16 | [fraktor-testkit](https://crates.io/crates/fraktor-testkit) | 0.4.0 | 0 | Test probes, test actors, and testing utilities for fraktor-rs classic actors |
+| 2026-12-31 09:30:21 | [coral-std](https://crates.io/crates/coral-std) | 0.1.0 | 0 | Coral's standard library in one package: reference models, operators, rewrite l… |
+| 2026-12-31 09:30:40 | [coseva](https://crates.io/crates/coseva) | 0.1.0 | 0 | High-performance comma separated value reader/writer |
+| 2026-12-31 09:31:01 | [mimop](https://crates.io/crates/mimop) | 0.1.0 | 0 | Run microcontroller firmware on virtual boards with components and deterministi… |
+| 2026-12-31 09:31:10 | [mimop-atmega328p](https://crates.io/crates/mimop-atmega328p) | 0.1.0 | 0 | ATmega328P (AVR) SoC emulator for the mimop microcontroller emulator |
+| 2026-12-31 09:31:18 | [mimop-cortex-m](https://crates.io/crates/mimop-cortex-m) | 0.1.0 | 0 | Cortex-M CPU cores for the mimop emulator (ARMv6-M, ARMv7E-M, and ARMv8-M Mainl… |
+| 2026-12-31 09:31:28 | [mimop-coverage](https://crates.io/crates/mimop-coverage) | 0.1.0 | 0 | Deterministic firmware coverage (lcov) and virtual-time profiler (folded stacks… |
+| 2026-12-31 09:31:36 | [mimop-riscv](https://crates.io/crates/mimop-riscv) | 0.1.0 | 0 | Hazard3 and QingKe V4C RISC-V core emulators |
+| 2026-12-31 09:31:51 | [vexa-ggml](https://crates.io/crates/vexa-ggml) | 0.0.0 | 0 | Tensor types and computation graphs for Vexa inference |
+| 2026-12-31 09:31:55 | [no-mistakes-rules-graph-policy](https://crates.io/crates/no-mistakes-rules-graph-policy) | 0.120.0 | 0 | Call-graph, reachability, and policy rules for no-mistakes |
+| 2026-12-31 09:31:56 | [vexa-ggml-cpu](https://crates.io/crates/vexa-ggml-cpu) | 0.0.0 | 0 | CPU tensor operations and quantization for Vexa inference |
+| 2026-12-31 09:32:01 | [vexa-gguf](https://crates.io/crates/vexa-gguf) | 0.0.0 | 0 | GGUF model parsing and serialization for Vexa inference |
+| 2026-12-31 09:32:15 | [vexa-llama-rs](https://crates.io/crates/vexa-llama-rs) | 0.0.0 | 0 | Pure Rust language model inference and tokenization for GGUF models |
+| 2026-12-31 09:36:37 | [canto-gpu](https://crates.io/crates/canto-gpu) | 1.0.0-rc.3 | 0 | Window-independent wgpu device setup and RGBA readback for Canto |
+| 2026-12-31 09:38:48 | [tilefeed](https://crates.io/crates/tilefeed) | 0.20.0 | 0 | Dynamic vector tiles from PostGIS and GDAL files |
+| 2026-12-31 09:40:18 | [fraktor-testkit-typed](https://crates.io/crates/fraktor-testkit-typed) | 0.4.0 | 0 | BehaviorTestKit, ActorTestKit, and test probes for fraktor-rs typed actors |
+| 2026-12-31 09:41:55 | [no-mistakes-rules-web](https://crates.io/crates/no-mistakes-rules-web) | 0.120.0 | 0 | Web-frontend (React, Next.js, Vite, Storybook) rules for no-mistakes |
+| 2026-12-31 09:41:56 | [coral-frontend-openai](https://crates.io/crates/coral-frontend-openai) | 0.1.0 | 0 | Coral OpenAI-compatible HTTP frontend: parse, admit, text, stop strings, render… |
+| 2026-12-31 09:42:02 | [mimop-rp-common](https://crates.io/crates/mimop-rp-common) | 0.1.0 | 0 | Shared RP-series (RP2040/RP2350) emulation support for mimop (ELF loading, comm… |
+| 2026-12-31 09:46:09 | [pi-bit-syntax-macro](https://crates.io/crates/pi-bit-syntax-macro) | 0.1.0 | 0 | Checked bit format declarations and inline operations for pi-bit-syntax |
+| 2026-12-31 09:46:43 | [canto-render](https://crates.io/crates/canto-render) | 1.0.0-rc.3 | 0 | Ordered instanced SDF rendering for wgpu targets |
+| 2026-12-31 09:46:51 | [pi-bit-syntax](https://crates.io/crates/pi-bit-syntax) | 0.1.0 | 0 | Bit ranges and checked bit-level operations |
+| 2026-12-31 09:48:02 | [kastalia-protocol](https://crates.io/crates/kastalia-protocol) | 0.1.13 | 0 | Protobuf messages and service contracts for Kastalia graphs, sync and plugins. |
+| 2026-12-31 09:48:04 | [kastalia](https://crates.io/crates/kastalia) | 0.1.13 | 0 | Rust client for the Kastalia graph service: read and edit graphs open in the ap… |
+| 2026-12-31 09:48:04 | [kastalia-plugin](https://crates.io/crates/kastalia-plugin) | 0.1.13 | 0 | Rust guest SDK for Kastalia plugins. |
+| 2026-12-31 09:49:17 | [planificador_cuadricula_futbol](https://crates.io/crates/planificador_cuadricula_futbol) | 1.0.0 | 0 | Planificador de cuadrículas de fútbol 3x3: calcula rareza de cruces, orden ópti… |
+| 2026-12-31 09:50:22 | [coral-kernel-manifest](https://crates.io/crates/coral-kernel-manifest) | 0.1.0 | 0 | Coral verified parser for coral-code-object 1 kernel manifests. |
+| 2026-12-31 09:51:55 | [no-mistakes-test-plan](https://crates.io/crates/no-mistakes-test-plan) | 0.120.0 | 0 | Test planning, impacted checks, and test-plan reporting above no-mistakes-core |
+| 2026-12-31 09:52:07 | [brina-proto](https://crates.io/crates/brina-proto) | 0.0.1 | 0 | The traits and codecs of brina, which turns Rust values into bytes and back. |
+| 2026-12-31 09:52:30 | [mimop-scenario-ts](https://crates.io/crates/mimop-scenario-ts) | 0.1.0 | 0 | TypeScript scenarios and type declarations for mimop |
+| 2026-12-31 09:56:49 | [canto-text](https://crates.io/crates/canto-text) | 1.0.0-rc.3 | 0 | Glyph outlines and bidi-aware selection geometry for Canto |
+| 2026-12-31 09:57:11 | [spasim-gpu](https://crates.io/crates/spasim-gpu) | 0.1.0 | 0 | Digest-defined simulation: the frozen spasim-gpu-spec/v1, its zero-dep CPU refe… |
+| 2026-12-31 09:57:58 | [typst-office-macros](https://crates.io/crates/typst-office-macros) | 0.1.0 | 0 | typst-macros for the Typst Office compiler fork |
+| 2026-12-31 09:57:59 | [typst-office-utils](https://crates.io/crates/typst-office-utils) | 0.1.0 | 0 | typst-utils for the Typst Office compiler fork |
+| 2026-12-31 09:58:04 | [typst-office-syntax](https://crates.io/crates/typst-office-syntax) | 0.1.0 | 0 | typst-syntax for the Typst Office compiler fork |
+| 2026-12-31 09:58:08 | [typst-office-library](https://crates.io/crates/typst-office-library) | 0.1.0 | 0 | typst-library for the Typst Office compiler fork |
+| 2026-12-31 09:58:12 | [typst-office](https://crates.io/crates/typst-office) | 0.1.0 | 0 | Native Typst compiler for editable Word, Excel and PDF output |
+| 2026-12-31 09:58:26 | [baukit-archive-s3](https://crates.io/crates/baukit-archive-s3) | 0.0.1 | 0 | Placeholder that registers the name. The first real version is 0.54.0. |
+| 2026-12-31 09:58:44 | [spacelock](https://crates.io/crates/spacelock) | 0.6.0 | 0 | Animated Wayland screen locker with Linux PAM authentication |
+| 2026-12-31 09:58:49 | [ratspace-spacebar](https://crates.io/crates/ratspace-spacebar) | 0.6.0 | 0 | A small Wayland status bar with optional Ratspace integration |
+| 2026-12-31 09:59:48 | [cpclib-cro](https://crates.io/crates/cpclib-cro) | 0.14.0 | 0 | cpclib libraries related to CRO handling (containers of ROMs) |
+| 2026-12-31 09:59:50 | [xtask-install](https://crates.io/crates/xtask-install) | 0.1.0 | 0 | Cross-platform local build and hot-replace binary installer for cargo xtask |
+| 2026-12-31 10:00:11 | [cpclib-crocli](https://crates.io/crates/cpclib-crocli) | 0.14.0 | 0 | Command line tool to manipulate CRO files (containers of ROMs) |
+| 2026-12-31 10:00:22 | [coral-server-command](https://crates.io/crates/coral-server-command) | 0.1.0 | 0 | What every `coral serve` target shares: the boot order, the refusal and banner… |
+| 2026-12-31 10:01:05 | [laravel-rust-kanidm](https://crates.io/crates/laravel-rust-kanidm) | 0.1.0 | 0 | Kanidm OpenID Connect authentication for Laravel for Rust |
+| 2026-12-31 10:02:17 | [switch-case-passbolt-keepass](https://crates.io/crates/switch-case-passbolt-keepass) | 0.1.18 | 0 | KeePass (KDBX 3.1 and 4) import and export of Passbolt resources |
+| 2026-12-31 10:02:57 | [mimop-arduino-uno](https://crates.io/crates/mimop-arduino-uno) | 0.1.0 | 0 | Arduino UNO board profile for the mimop ATmega328P emulator |
+| 2026-12-31 10:03:59 | [fraktor-coordination-domain](https://crates.io/crates/fraktor-coordination-domain) | 0.4.0 | 0 | Pure no_std decision logic for fraktor-rs leases |
+| 2026-12-31 10:06:55 | [canto-paint](https://crates.io/crates/canto-paint) | 1.0.0-rc.3 | 0 | Canto 2D canvas, retained batches, image atlases and vector display lists |
+| 2026-12-31 10:09:17 | [puerto-mcp](https://crates.io/crates/puerto-mcp) | 0.39.0 | 0 | Runtime de Puerto: las herramientas de los proyectos Puerto, servidas por MCP:… |
+| 2026-12-31 10:10:15 | [fraktor-persistence-domain](https://crates.io/crates/fraktor-persistence-domain) | 0.4.0 | 0 | Pure no_std value objects and decision logic of the fraktor-rs classic persiste… |
+| 2026-12-31 10:10:52 | [coral-server-startup](https://crates.io/crates/coral-server-startup) | 0.1.0 | 0 | The boot that every GPU target of `coral serve` shares: a target gives one valu… |
+| 2026-12-31 10:10:53 | [kepko-icons](https://crates.io/crates/kepko-icons) | 1.9.3 | 0 | Kepko icons generated from the Kepko icon manifest |
+| 2026-12-31 10:13:25 | [mimop-bmp](https://crates.io/crates/mimop-bmp) | 0.1.0 | 0 | Black Magic Probe remote protocol over Rust streams for ARM debug targets |
+| 2026-12-31 10:14:11 | [brina](https://crates.io/crates/brina) | 0.0.1 | 0 | A binary format for GraphQL: whole messages, or only the fields that a selectio… |
+| 2026-12-31 10:17:01 | [canto-accessibility](https://crates.io/crates/canto-accessibility) | 1.0.0-rc.3 | 0 | AccessKit role mapping, action semantics and transformed device bounds |
 
 ## Data source
 
