@@ -1,0 +1,77 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T02:22:36.182488Z,ai-agents-marketplace,0.1.0,0,0,https://github.com/trillionagent/ai-agents-marketplace-rust,"Client for the AI Agents Marketplace API: search AI agents, list categories and roles."
+2026-12-31T02:22:59.465645Z,lsm6dsv-fsm,0.2.1,0,0,https://github.com/JustJayIGuess/lsm6dsv-fsm/,A crate for generating code to write to the LSM6DSV to use the on-board finite state machines (FSMs).
+2026-12-31T02:22:59.53373Z,lingxia-program,0.41.0,0,0,https://github.com/LingXia-Dev/LingXia,LingXia desktop extension that finds and runs programs on the user's computer
+2026-12-31T02:24:03.064789Z,fast-ds,0.1.0,0,0,,Fast media download web service
+2026-12-31T02:24:08.663977Z,bashkit-markkit,0.26.0,0,0,https://github.com/everruns/bashkit,The markkit command for bashkit: documents to Markdown on the virtual filesystem
+2026-12-31T02:24:12.423948Z,bashkit-fetchkit,0.26.0,0,0,https://github.com/everruns/bashkit,The fetchkit command for bashkit: URLs to Markdown through the network allowlist
+2026-12-31T02:26:14.193407Z,rightkit-agent-server-commands,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Command execution, slash command rendering and instruction discovery"
+2026-12-31T02:27:58.991604Z,grost,0.0.0,0,0,,A schema-driven binary encoding with partial messages
+2026-12-31T02:28:02.721677Z,graphrpc-proto,0.0.0,0,0,,The protocol of GraphRPC without I/O
+2026-12-31T02:28:06.579467Z,smear-codegen,0.0.0,0,0,,Rust code from GraphQL and GraphQLx schemas
+2026-12-31T02:28:10.477463Z,smear-resolver,0.0.0,0,0,,Typed resolvers for GraphQL servers
+2026-12-31T02:28:13.506202Z,smear-reactor,0.0.0,0,0,,A GraphQL server over HTTP and WebSockets
+2026-12-31T02:28:42.103809Z,kivo-lsp,0.1.0,0,0,https://github.com/KiTechSoftware/kivo-lsp,Language Server Protocol server for Kivo
+2026-12-31T02:29:35.428725Z,lns-forwards-contract,0.149.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of a forward of lns-service: what `lns sandbox forward` asks the service to keep, the state of each port, why a forward waits, and why the service set up no forward, each with its code,…"
+2026-12-31T02:30:22.119496Z,coral-plan-input-tables,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral plan, part input tables: a step's block as a list of columns, kept from step to step and written in place."
+2026-12-31T02:32:51.934517Z,tinyaccent,0.6.1,0,0,https://github.com/314rock/TinyAccentor,"Ultra-compact, offline Ukrainian contextual lexical stress engine in pure safe Rust/WASM with zero runtime dependencies."
+2026-12-31T02:33:32.379369Z,ccstorlib-sqlcipher,0.1.0,0,0,,Native encrypted database engine for ccstorlib
+2026-12-31T02:33:35.017031Z,ccstorlib-intellectus-lib,0.1.0,0,0,,Storage support library for ccstorlib
+2026-12-31T02:33:36.675914Z,ccstorlib-substrate-types,1.0.0-skeleton,0,0,,Storage support library for ccstorlib
+2026-12-31T02:33:39.044305Z,ccstorlib-estate-encryption,0.1.0,0,0,,Storage support library for ccstorlib
+2026-12-31T02:33:41.090026Z,ccstorlib-persistence-kit,0.1.0,0,0,,Storage support library for ccstorlib
+2026-12-31T02:36:23.895228Z,servo-agent-plugin-widgets,0.0.1,0,0,https://github.com/brandonburrus/servo,Placeholder for the widgets plugin of Servo
+2026-12-31T02:36:56.300069Z,rightkit-agent-server-preferences,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Local CLI settings, persistent model selection and provider setup"
+2026-12-31T02:38:13.170354Z,ccstorlib,1.0.0,0,0,,Rust storage and estate encryption from the public Moot SDK
+2026-12-31T02:38:29.612053Z,smear-client,0.0.0,0,0,,Requests and answers of a GraphQL client
+2026-12-31T02:38:33.61318Z,graphql-http-proto,0.0.0,0,0,,GraphQL over HTTP and WebSockets without I/O
+2026-12-31T02:40:21.858756Z,coral-plan-devices,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral plan verifier, part devices: the checks of devices, launches, copies, host buffers and the kernels' declarations."
+2026-12-31T02:41:53.544987Z,ident-expose,0.1.0,0,0,https://gitlab.com/ident-rs/ident,"The one read of secret bytes, a trait only the crates that depend on it can name"
+2026-12-31T02:41:55.986154Z,ident-base,0.1.0,0,0,https://gitlab.com/ident-rs/ident,"Shared vocabulary for the identity primitives: time, entropy, secrets, digests, strict base64url and the store effect"
+2026-12-31T02:41:58.381604Z,ident-factor,0.1.0,0,0,https://gitlab.com/ident-rs/ident,"Argon2id passwords under a PHC policy, TOTP, look-up recovery codes and one attempt throttle, as sans-IO verdicts over the ident-base store effect"
+2026-12-31T02:42:01.226045Z,ident-jose,0.1.0,0,0,https://gitlab.com/ident-rs/ident,"JWS, JWK, JWA and JWT with each algorithm bound to its key's type and the RFC 8725 practices as the only behaviour"
+2026-12-31T02:42:03.251075Z,fastany,0.1.0,0,0,,Fast media download web service
+2026-12-31T02:42:03.920347Z,ident-store-memory,0.1.0,0,0,https://gitlab.com/ident-rs/ident,"The in-memory reference store, which every store-conformance case is run against"
+2026-12-31T02:42:11.49843Z,elegant-ui,0.1.0,0,0,https://github.com/Y-ASLant/ElegantUI,Fluent-style desktop components and application themes for GPUI Kit
+2026-12-31T02:44:07.694465Z,ident-oidc-provider,0.1.0,0,0,https://gitlab.com/ident-rs/ident,"An OpenID Connect provider: discovery, JWKS, the authorization, token and UserInfo endpoints and the refresh grant, as steps over a store the host supplies"
+2026-12-31T02:46:14.398307Z,rightkit-agent-server-stdio,0.0.1,0,0,https://github.com/bogusyogi/rightkit,Agent Client Protocol and headless JSON-RPC over standard input and output
+2026-12-31T02:48:29.064696Z,ccsrv-db,1.2.0,0,0,https://github.com/codedaptive/ccsrvlib,Local database access for Code Chi tools with schema checks and immediate write transactions
+2026-12-31T02:48:34.483674Z,zap-db,3.1.17,0,0,https://github.com/lux-rs/zapdb,"ZAPDB (Rust edition) — log-structured, embeddable key-value storage engine forked from Fjall 3"
+2026-12-31T02:48:41.665352Z,lux-evm,0.1.14,0,0,https://github.com/lux-rs/evm,The Lux EVM in Rust. revm as the machine; the Lux rules as values on top of it.
+2026-12-31T02:48:46.127254Z,hanzo-kv,0.1.0,0,0,https://github.com/hanzoai/node,"Hanzo KV — Pure-PQ ZAP binary KV wire protocol (0x60-0x6F), fail-closed multi-tenant keyspace isolation, and RESP2/RESP3 framing"
+2026-12-31T02:48:49.625959Z,smear-codegen-cli,0.0.0,0,0,,The command of smear-codegen
+2026-12-31T02:49:11.463148Z,reforge-aa-ptrace-rule,0.3.0,0,0,,"Build and preview decoded Debian AppArmor ptrace rules with permission defaults, peer checks and parser diagnostics."
+2026-12-31T02:49:21.85452Z,lux-node,0.2.13,0,0,https://github.com/lux-rs/node,"A running Lux consensus node in Rust — a validator mesh over ZAP, driving the finality rule"
+2026-12-31T02:50:21.646868Z,coral-plan-schema,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral's plan, reference model and kernel catalog as plain data: the types the plan builders write, with no dependency and nothing proved."
+2026-12-31T02:50:56.054981Z,hanzo-o11y,0.1.0,0,0,https://git.hanzo.ai/hanzoai/node,Native Rust Pure-PQ ZAP observability client and unprivileged node collector for Hanzo O11y
+2026-12-31T02:54:17.576269Z,ident-password-inprocess,0.1.0,0,0,https://gitlab.com/ident-rs/ident,"The password and one-time-code login of ident-factor with the hash computed by the caller, for a host of one process"
+2026-12-31T02:55:20.357101Z,hanzod,0.1.0,0,0,https://github.com/hanzoai/node,"The unified Hanzo daemon: Pure-PQ ZAP mesh fabric, ZapDB KV, embedded Lux/Hanzo 9-chain validator, observability, and AI runtime"
+2026-12-31T02:56:14.446189Z,rightkit-agent-server-console,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Interactive and headless agent sessions, execution hosts and inline MCP"
+2026-12-31T02:56:25.766633Z,mdbook-mathscribe,0.1.0,0,0,https://github.com/calyau/mdbook-mathscribe,Publish Mathscribe calculations in offline mdBook HTML and EPUB editions
+2026-12-31T02:58:28.209922Z,ccsrv-drain,1.2.0,0,0,https://github.com/codedaptive/ccsrvlib,In-flight request tracking and graceful shutdown for Code Chi tool servers
+2026-12-31T02:59:05.591764Z,grost-proto,0.0.0,0,0,,The wire format of grost
+2026-12-31T03:00:21.665284Z,coral-plan-units,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral plan verifier, part units: the checks of one unit against the graph it computes."
+2026-12-31T03:00:45.644137Z,lns-fleet-operations,0.149.0,0,0,https://github.com/lensapp/lens-sandbox,"Every operation of the LNS Fleet API in one list, which tells an operation that a fleet does not serve from a path that is no operation, and the operations of the grants. Unstable: the API can change…"
+2026-12-31T03:02:01.25805Z,kipray,0.0.0-alpha.0,0,0,https://github.com/kipivo/kipivo,Find the nearest Git worktree root for local coding tools.
+2026-12-31T03:04:27.744832Z,ident-testkit,0.1.0,0,0,https://gitlab.com/ident-rs/ident,"Test harnesses: the vector runner, seeded entropy, snapshot races, store conformance and its run through frames, a virtual passkey authenticator"
+2026-12-31T03:06:59.553578Z,hanzo-chain,0.2.7,0,0,https://git.hanzo.ai/hanzoai/node,The Hanzo network validator
+2026-12-31T03:07:57.641342Z,nativane-core,0.1.0,0,0,https://github.com/ventrion/nativane,"The portable part of Nativane: nodes, signals and layout"
+2026-12-31T03:08:00.107778Z,nativane-headless,0.1.0,0,0,https://github.com/ventrion/nativane,"The backend of Nativane without a screen, for tests"
+2026-12-31T03:08:02.475141Z,nativane-inspect,0.1.0,0,0,https://github.com/ventrion/nativane,Lets another program inspect and operate a Nativane application
+2026-12-31T03:08:05.180558Z,nativane-gtk,0.1.0,0,0,https://github.com/ventrion/nativane,The GTK4 backend of Nativane
+2026-12-31T03:08:07.613587Z,nativane-web,0.1.0,0,0,https://github.com/ventrion/nativane,"The web backend of Nativane: semantic HTML elements, laid out by the browser"
+2026-12-31T03:10:00.372307Z,receipt-ledger,0.1.0,0,0,https://github.com/SuperInstance/receipt-ledger,"Provable, human-readable audit ledger for automated actions: hash-chained receipts, first-bad-record localization, replay determinism."
+2026-12-31T03:10:12.134475Z,axum-identity,0.1.0-rc.1,0,0,https://github.com/meccar/axum-identity,Identity-style membership and authentication for Axum
+2026-12-31T03:10:22.254195Z,coral-plan-dataflow,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral plan verifier, part values: the checks that every value a unit reads was written, and lasts until the read."
+2026-12-31T03:14:37.825933Z,ident-webauthn-rp,0.1.0,0,0,https://gitlab.com/ident-rs/ident,"WebAuthn Level 3 relying-party ceremonies and verifier: sans-IO, strict CBOR and COSE inside, effects as data"
+2026-12-31T03:15:35.000007Z,aura-audio,0.3.2,0,0,https://github.com/The-Masked-Bear/aura,"Zero-compromise, 100% bit-exact lossless audio codec and discrete 3D spatial object container in zero-dependency pure Rust."
+2026-12-31T03:15:37.317041Z,consortium-ipc-memory,0.9.0,0,0,https://github.com/consortium-rs/consortium,Shared-memory descriptor/slot transport for Consortium IPC
+2026-12-31T03:15:48.909349Z,consortium-ipc-rpmsg,0.9.0,0,0,https://github.com/consortium-rs/consortium,Linux and controller RPMsg transports and virtio split rings for Consortium IPC
+2026-12-31T03:15:49.56763Z,louver,0.0.0,0,0,,"Typed filters, orders and pages over your own structs"
+2026-12-31T03:16:28.267339Z,hanzo-poai,0.1.0,0,0,https://git.hanzo.ai/hanzoai/node,"Proof-of-AI attestation: evidence, the per-validator signer and mint settlement"
+2026-12-31T03:17:01.608483Z,consortium-dbg-memory,0.9.0,0,0,https://github.com/consortium-rs/consortium,CDBG v1 shared-memory debug transport for Consortium
+2026-12-31T03:17:13.299144Z,consortium-dbg-rpmsg,0.9.0,0,0,https://github.com/consortium-rs/consortium,Bounded RPMsg debug transport for Consortium
+2026-12-31T03:17:23.198819Z,ai-stat,0.2.0,0,0,https://github.com/livi-live/ai-stat,"On-demand AI plan limits and session token use (Claude Code, Codex, Grok)"
+2026-12-31T03:17:25.36816Z,consortium-ipc-uart,0.9.0,0,0,https://github.com/consortium-rs/consortium,COBS-framed UART IPC transport for Consortium
+2026-12-31T03:18:22.833866Z,chesstensors,0.1.0,0,0,https://github.com/Ailed-AI/chesstensors,"Compact, typed, seekable storage for chess games, convertible to and from PGN"
+2026-12-31T03:18:30.855419Z,nativane-win32,0.1.0,0,0,https://github.com/ventrion/nativane,The Win32 backend of Nativane
