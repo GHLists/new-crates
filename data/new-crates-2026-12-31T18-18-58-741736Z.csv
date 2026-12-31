@@ -1,0 +1,64 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T17:20:42.604945Z,docula-ocr,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,"OCR engine trait, native Rust PP-OCRv6 text detection and recognition, and spatial layout clustering for docula"
+2026-12-31T17:23:26.910233Z,lrs-update,0.2.0,0,0,https://github.com/LilConsul/lil-rusty-screen,Finds and installs new versions of lil-rusty-screen
+2026-12-31T17:24:14.915973Z,bitcoin2050-primitives,1.0.0,0,0,https://github.com/bitcoin-2050/primitives,"Decodes and encodes Bitcoin blocks, transactions and addresses."
+2026-12-31T17:25:20.675287Z,falsim-init,0.7.0,0,0,https://github.com/semistrict/falsim,"The Falsim guest's init, and the job it runs"
+2026-12-31T17:26:20.765944Z,astli-ir,0.11.0,0,0,https://github.com/fischeti/astli,The word-level IR of the hardware a SystemVerilog design describes
+2026-12-31T17:26:47.541116Z,falsim-store,0.7.0,0,0,https://github.com/semistrict/falsim,A content-addressed store for the pages of Falsim keyframes
+2026-12-31T17:26:48.01113Z,falsim-trace,0.7.0,0,0,https://github.com/semistrict/falsim,Reading and querying the event traces of Falsim runs
+2026-12-31T17:26:49.121991Z,falsim-vmm,0.7.0,0,0,https://github.com/semistrict/falsim,A deterministic virtual machine monitor on Linux KVM and macOS Hypervisor.framework
+2026-12-31T17:26:51.267557Z,falsim-core,0.7.0,0,0,https://github.com/semistrict/falsim,"Building inputs for, executing, exploring, and finding Falsim VM runs and clusters"
+2026-12-31T17:29:22.942579Z,open-audioctl-soundcore,1.0.0,0,0,https://github.com/open-audioctl/driver-soundcore,OS-agnostic Soundcore audio device protocol and ATT-over-BR/EDR diagnostics library for open-audioctl
+2026-12-31T17:29:52.077331Z,zenuro-nn,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T17:31:18.453153Z,docula-exemplar,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,Few-shot exemplar management and dual-stage layout retrieval for docula
+2026-12-31T17:32:29.858288Z,reforge-aa-dirperm-check,0.1.0,0,0,,Find the first directory that fails the Debian AppArmor regression suite preflight using recorded symbolic modes.
+2026-12-31T17:33:42.360337Z,idiomatic-sh-ryo-binding-starlark,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Placeholder release to enable crates.io OIDC Trusted Publishing for idiomatic-sh-ryo-binding-starlark.
+2026-12-31T17:34:52.053449Z,bitcoin2050-miniscript,1.0.0,0,0,https://github.com/bitcoin-2050/miniscript,"Reads, checks, compiles and satisfies miniscript, the spending conditions of a Bitcoin output, whoever wrote them."
+2026-12-31T17:35:01.8663Z,pentrace,0.1.0,0,0,https://github.com/piLeoni/pentrace,"Pictures to pen strokes: squiggles, spirals, hatching, stipples, one line and contours, for pen plotters."
+2026-12-31T17:35:32.047239Z,falsim,0.7.0,0,0,https://github.com/semistrict/falsim,"Deterministic Linux VMs and multi-node clusters you can replay, branch, and test"
+2026-12-31T17:36:11.106701Z,netidx-tpm,1.0.0,0,0,https://github.com/estokes/netidx,"netidx hardware sealing — bind small secrets (key passwords, credentials) to the host TPM 2.0 or macOS Secure Enclave"
+2026-12-31T17:37:40.295229Z,netidx-activation,1.0.0,0,0,https://github.com/estokes/netidx,netidx activation unit schema and runtime
+2026-12-31T17:37:51.52998Z,netidx-id-map,1.0.0,0,0,https://github.com/estokes/netidx,netidx id-mapper schema and daemon — answers the resolver's IdMapType::Socket queries
+2026-12-31T17:38:18.223893Z,netidx-admin-proto,1.0.0,0,0,https://github.com/estokes/netidx,netidx administrative protocol and data model
+2026-12-31T17:38:43.004036Z,netidx-admin,1.0.0,0,0,https://github.com/estokes/netidx,"netidx administration: configuration tooling, remote administration, and the unix admin daemon and certificate authority"
+2026-12-31T17:38:49.163143Z,agentskit,0.1.0,0,0,https://github.com/everruns/agentskit,"Small, provider-neutral building blocks for bounded agent execution."
+2026-12-31T17:40:01.971335Z,zenuro-optim,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T17:41:41.386058Z,docula-rag,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,"Layout-aware table chunking, in-memory vector store, and hybrid BM25 retrieval for docula"
+2026-12-31T17:42:51.211364Z,emu198x-machine-nintendo-nes-dendy,0.1.0,0,0,https://github.com/emu198x/nintendo-nes,Fixed Dendy (PAL Famicom clone) board over shared NES wiring
+2026-12-31T17:43:14.316705Z,reforge-aa-mode-test,0.1.0,0,0,,Replay Debian AppArmor chmod and fchmod regression diagnostics from bounded octal arguments and recorded outcomes.
+2026-12-31T17:44:58.785113Z,xentry,0.1.0,0,0,https://github.com/mahdirra/xentry,"A lightweight CLI tool to manage desktop application visibility on Linux, using the XDG Desktop Entry standard."
+2026-12-31T17:45:28.212874Z,bitcoin2050-zstd,1.0.0,0,0,https://github.com/bitcoin-2050/zstd,"Compress and decompress zstd in plain Rust: every level, streams, dictionaries, no C library and no dependency."
+2026-12-31T17:47:32.831225Z,confium-bp384,0.10.42,0,0,https://github.com/confium/confium,brainpoolP384r1 (RFC 5639) prime-order elliptic curve for Confium
+2026-12-31T17:48:39.908759Z,unvite,0.1.0,0,0,https://github.com/ducan-ne/unvite,"Launcher for unvite, a native dev server and build tool for React and Solid 2. Downloads and verifies the matching GitHub release on first use."
+2026-12-31T17:49:45.469575Z,cat386-tvision,0.5.0,0,0,https://github.com/cat386/tvision-rs,Порт библиотеки Turbo Vision (magiblot/tvision) с C++ на Rust
+2026-12-31T17:50:14.043967Z,zenuro-dist,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T17:52:06.934715Z,docula-hitl,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,"Human-in-the-loop triage gates, correction triads, and active learning flywheel for docula"
+2026-12-31T17:52:23.9952Z,graphix-types,1.0.0,0,0,https://github.com/graphix-lang/graphix,"A dataflow language for UIs and network programming, syntax, types and environment"
+2026-12-31T17:53:56.013179Z,reforge-aa-core-verdict,0.1.0,0,0,,"Replay Debian AppArmor core file regression verdicts, known failures and debug exits from recorded observations."
+2026-12-31T17:54:50.249047Z,rustzap,0.2.0,0,0,https://github.com/leonavas/rustzap,"WhatsApp multi-device client in Rust, translated from whatsmeow, with a JSON lines bridge for desktop apps"
+2026-12-31T17:55:56.447392Z,bitcoin2050-shrincs,1.0.0,0,0,https://github.com/bitcoin-2050/shrincs-rs,"SHRINCS, the post-quantum signatures of BIP 363: keys, stateful and stateless signatures, verification."
+2026-12-31T17:58:51.462872Z,fcs-raw-gpu,0.2.0,0,0,https://github.com/gregorycarnegie/fcs-raw,"Renders fcs-raw's previews on a graphics card, and on the processor where there is none."
+2026-12-31T17:58:51.552216Z,fcs-raw-codecs,0.2.0,0,0,https://github.com/gregorycarnegie/fcs-raw,"Saves fcs-raw's pictures as AVIF, lossy JPEG XL and WebP, with their colours and metadata."
+2026-12-31T17:59:19.757225Z,ride-ide,0.5.0,0,0,https://github.com/cat386/ride,RIDE — a terminal-based Rust IDE / консольная среда разработки на Rust (tvision-rs)
+2026-12-31T18:00:25.779826Z,zenuro-io,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T18:01:33.377723Z,graphix-ast-pack,1.0.0,0,0,https://github.com/graphix-lang/graphix,Build-time helper that packs a package's graphix source into a pre-parsed AST blob
+2026-12-31T18:02:45.857251Z,continuum-admin,0.1.0,0,0,https://github.com/bigwalkdoe/continuum,"Admin entity models for organizations, workspaces, devices, and agent credentials in Continuum"
+2026-12-31T18:03:15.614972Z,native-crypto,0.1.0,0,0,https://github.com/transact-rs/native-crypto,"Platform-native cryptography on Windows, macOS and Linux"
+2026-12-31T18:03:23.343994Z,continuum-ingest,0.1.0,0,0,https://github.com/bigwalkdoe/continuum,Idempotent data ingestion with sync outbox and per-workspace cursors for Continuum
+2026-12-31T18:03:32.777007Z,continuum-graph,0.1.0,0,0,https://github.com/bigwalkdoe/continuum,Graph contradiction detection and dependency cycle analysis for memory relations in Continuum
+2026-12-31T18:03:40.874031Z,continuum-premium,0.1.0,0,0,https://github.com/bigwalkdoe/continuum,Premium extension with weighted evidence scoring and task-aware relevance compilation for Continuum
+2026-12-31T18:05:20.03421Z,continuum-continuity,0.1.0,0,0,https://github.com/bigwalkdoe/continuum,Task-aware context compilation and multi-agent handoff state management for Continuum
+2026-12-31T18:05:25.792466Z,continuum-retrieval,0.1.0,0,0,https://github.com/bigwalkdoe/continuum,Ranked retrieval and relevance scoring for agent context packages in Continuum
+2026-12-31T18:06:11.68859Z,reforge-aa-dbus-fixture,0.1.0,0,0,,Preview the exact generator arguments and input bytes of Debian AppArmor D-Bus regression fixtures offline.
+2026-12-31T18:06:33.330215Z,bitcoin2050-private-line,1.0.0,0,0,https://github.com/bitcoin-2050/private-line,"An encrypted call between two programs that know each other's keys, made to resist quantum computers."
+2026-12-31T18:08:20.047607Z,kat-coverage,0.1.0,0,0,https://github.com/SuperInstance/kat-coverage,"Zero-dep golden-suite shape-class auditor: given a KAT manifest, report which input shape classes (congruence mod k, size edges, magnitude, alignment, enum values, RNG-stream pins) the goldens cover…"
+2026-12-31T18:08:20.501534Z,hecker-rs,0.10.2,0,0,https://github.com/Zukioralian/hecker-rs,"hollywood in one Rust binary: no tmux, no external widgets"
+2026-12-31T18:08:41.812489Z,rustpipes,0.2.1,0,0,https://github.com/Zukioralian/rustpipes,"Pipes crawl across your terminal, in Rust"
+2026-12-31T18:09:05.391972Z,zenbonsai,0.2.1,0,0,https://github.com/Zukioralian/zenbonsai,"A bonsai tree that grows in your terminal, in Rust"
+2026-12-31T18:10:36.756553Z,zenuro-quant,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T18:10:56.071327Z,rlie,0.0.2,0,0,https://github.com/lasdasdas/rlie,Rust factor-graph / nonlinear least-squares library for Lie-group SLAM
+2026-12-31T18:15:37.135928Z,instant-coffee-preheat,0.1.0,0,0,https://github.com/Cafekery/Coffee,"Says which target is likely to be clicked next, early enough to load it first"
+2026-12-31T18:15:39.049837Z,instant-coffee,0.1.0,0,0,https://github.com/Cafekery/Coffee,"A Rust UI framework for macOS, iOS and the web"
+2026-12-31T18:15:40.92627Z,instant-coffee-settings,0.1.0,0,0,https://github.com/Cafekery/Coffee,A modular settings window for Coffee apps that looks and behaves like macOS System Settings
+2026-12-31T18:15:41.176468Z,instant-coffee-update,0.1.0,0,0,https://github.com/Cafekery/Coffee,"Signed checks, downloads and installs for a Coffee app"
+2026-12-31T18:16:57.655319Z,bitcoin2050-p521-schnorr,1.0.0,0,0,https://github.com/bitcoin-2050/p521-schnorr-rs,"Schnorr signatures on the curve P-521, draft 6 of libp521."
