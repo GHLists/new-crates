@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T07:20:17.668064Z,fraktor-actor,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Actor runtime bundle for fraktor-rs with optional std and Tokio adaptors
+2026-12-31T07:20:21.95752Z,coral-model-deepseek4,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral DeepSeek-V4: the configuration and the reference graph of one token step, built in memory."
+2026-12-31T07:21:12.733509Z,agentuplink-mcp,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Pinned MCP Streamable HTTP profiles, per-profile http-forward/1 allowlists and buffered message validation"
+2026-12-31T07:24:56.529266Z,cpui-documents,0.5.0,0,0,https://github.com/DEEIX-AI/cpui,"System document pickers for CPUI apps, with direct access to the chosen files."
+2026-12-31T07:25:00.314658Z,cosmolkit-resonance,0.6.7-rc.2,0,0,https://github.com/cosmol-studio/COSMolKit,Resonance enumeration on detached molecular topologies
+2026-12-31T07:29:39.350491Z,rsconnect_floem,0.5.3,0,0,https://github.com/guitarino/rsconnect,Floem bindings for rsconnect: signals-based reactive state in Floem apps
+2026-12-31T07:30:05.047049Z,dc-lang-core,0.3.0,0,0,https://github.com/Discord-Components-Lang/dc-lang-rust,In-memory DC Lang compiler and Discord Components V2 renderer
+2026-12-31T07:30:06.721468Z,dc-lang-runtime,0.3.0,0,0,https://github.com/Discord-Components-Lang/dc-lang-rust,"Async template loading, caching and reload for DC Lang"
+2026-12-31T07:30:08.17826Z,dc-lang,0.3.0,0,0,https://github.com/Discord-Components-Lang/dc-lang-rust,Compile and render Discord Components V2 messages and modals from .dc templates.
+2026-12-31T07:30:14.667569Z,fraktor-actor-typed,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Typed actor bundle for fraktor-rs that links the runtimes typed actor systems run on
+2026-12-31T07:30:21.707815Z,coral-model-diffusion,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral discrete block diffusion: the model graph, as data."
+2026-12-31T07:31:22.664124Z,agentuplink-transport,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"TLS, HTTP/1-2 and bounded HTTP/3 transport foundations for Agent Tunnel"
+2026-12-31T07:33:13.751774Z,next-web-easy-excel-macro,0.1.0,0,0,https://github.com/yuenxillar/next-web,Derive macro for next-web-easy-excel: EasyExcel/Fesod-style #[excel_property] row mapping
+2026-12-31T07:33:31.432489Z,next-web-easy-excel,0.1.0,0,0,https://github.com/yuenxillar/next-web,"EasyExcel/Fesod-style Excel toolkit for Rust: streaming xlsx read/write, template fill, CSV, styles, dates"
+2026-12-31T07:34:04.004351Z,next-web-document-excel,0.1.0,0,0,https://github.com/yuenxillar/next-web,Excel reader/writer for Next Web: facade over next-web-easy-excel (library name easy_excel)
+2026-12-31T07:38:12.824876Z,waverc,0.1.0,0,0,,Waver Compiler
+2026-12-31T07:40:15.010882Z,fraktor-stream-domain,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Pure no_std domain models and decision logic for the fraktor-rs stream kernel
+2026-12-31T07:40:21.725438Z,coral-model-gemma3,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral's Gemma 3: the reference graphs of one token step and of the picture part, read from a checkpoint's configuration."
+2026-12-31T07:41:10.326637Z,amount-wrangler,0.5.0-beta.1,0,0,https://github.com/steephanselvaradjou/amount-wrangler,"Turn messy business amounts into exact values, and refuse to combine amounts that don't mean the same thing."
+2026-12-31T07:41:34.687554Z,agentuplink-cluster-runtime,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Cluster control plane, membership, peer routing, and recovery runtime for Agent Tunnel relays"
+2026-12-31T07:50:13.925352Z,fraktor-stream-port,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,no_std sans-IO port traits for the fraktor-rs stream kernel
+2026-12-31T07:50:21.975543Z,coral-model-llama31,0.1.0,0,0,https://github.com/coral-sys/coral,"Llama 3.1 for Coral: its reference graph as data, and what a serving target asks of the model."
+2026-12-31T07:51:43.164Z,agentuplink-connector,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Connector tokens, joining and byte streams between a relay and a device"
+2026-12-31T07:52:36.65285Z,markloom,0.1.0,0,0,https://github.com/pratiktank2002/markloom,Fast local document-to-Markdown CLI and Rust library
+2026-12-31T07:53:20.421063Z,kiwoom-core,0.1.0,0,0,https://github.com/Yon-Fandorin/kiwoom-rest-rs,Shared values and errors for the unofficial Kiwoom REST and WebSocket SDK.
+2026-12-31T07:54:00.450954Z,kiwoom-domain,0.1.0,0,0,https://github.com/Yon-Fandorin/kiwoom-rest-rs,"Typed request, response and realtime contracts for the public Kiwoom APIs."
+2026-12-31T07:54:50.156372Z,kiwoom-client,0.1.0,0,0,https://github.com/Yon-Fandorin/kiwoom-rest-rs,Unofficial Rust client for the public Kiwoom REST and WebSocket APIs.
+2026-12-31T07:55:12.37082Z,ketu,0.1.0,0,0,,A tiny CLI that prints ketu followed by a newline to standard output.
+2026-12-31T07:57:38.282513Z,garuda,0.1.0,0,0,,A tiny CLI that prints garuda followed by a newline to standard output.
+2026-12-31T07:59:34.03708Z,rahu,0.1.0,0,0,,A tiny CLI that prints rahu followed by a newline to standard output.
+2026-12-31T08:00:14.870909Z,fraktor-stream-adaptor-deflate,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Pure-Rust deflate and gzip codec adaptor for fraktor-rs streams
+2026-12-31T08:00:22.113298Z,coral-model-qwen36,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral Qwen3.6: the reference graph of one token step, read from the checkpoint's configuration."
+2026-12-31T08:01:53.351589Z,agentuplink-connect,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"The relay's end of HTTP CONNECT, in every form a client can ask in"
+2026-12-31T08:03:47.35866Z,nodus-compute,2.0.0,0,0,https://github.com/nodus-compute/sdk,"Nodus Compute SDK: sandboxes, GPUs and more from one catalog"
+2026-12-31T08:03:54.92439Z,nodus-cli,2.0.0,0,0,https://github.com/nodus-compute/sdk,"Nodus Compute CLI, generated from the Nodus catalog"
+2026-12-31T08:09:24.795242Z,aria2l,0.1.0,0,0,https://github.com/lutianyu2001/aria2l,"Downloads many files at once over HTTP and HTTPS, each from several servers and in several parts"
+2026-12-31T08:10:13.747577Z,fraktor-stream-adaptor-std,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Standard library IO port adaptors for fraktor-rs streams
+2026-12-31T08:10:22.060477Z,coral-op-shaped,0.1.0,0,0,https://github.com/coral-sys/coral,"What Coral asks of an operator that computes, proved once for all that say the length of each input and one number of the result, and two such operators that no family owns."
+2026-12-31T08:12:06.252564Z,agentuplink-public,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Public addresses, sign-in and joining for the tenants of an Agent Uplink relay"
+2026-12-31T08:13:48.252811Z,boxui,0.0.1,0,0,,A simple Declarative GUI framework.
+2026-12-31T08:17:36.795953Z,nautilus-extension3-sys,0.9.2,0,0,https://github.com/talklittle/nautilus-extension3-rs,FFI bindings to the GTK 3 libnautilus-extension
+2026-12-31T08:20:08.517891Z,nautilus-extension3,0.9.2,0,0,https://github.com/talklittle/nautilus-extension3-rs,"Safe Rust wrapper for the GTK 3 libnautilus-extension, to extend GNOME Nautilus file browser (aka Files in Ubuntu)"
+2026-12-31T08:20:14.60768Z,fraktor-stream-adaptor-tokio,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Tokio IO port adaptors for fraktor-rs streams
+2026-12-31T08:20:21.948649Z,coral-op-hyper-connections,0.1.0,0,0,https://github.com/coral-sys/coral,"The operators of hyper-connections: a layer works on a weighted sum of several copies of the hidden row, and its result goes back into every copy."
+2026-12-31T08:20:57.630336Z,nautilus-extension4-sys,0.1.0,0,0,https://github.com/talklittle/nautilus-extension4-rs,FFI bindings to libnautilus-extension-4 (GTK 4)
+2026-12-31T08:20:59.204647Z,nautilus-extension4,0.1.0,0,0,https://github.com/talklittle/nautilus-extension4-rs,Write extensions for the GNOME Nautilus file browser (Files) in safe Rust. For Nautilus 43 and later (GTK 4)
+2026-12-31T08:21:29.105794Z,primaris,0.0.1,0,0,https://github.com/rayanmorel381-beep/primaris,"Core numerical, tensor, activation, initializer, and scratch primitives"

@@ -8,58 +8,61 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 07:18 UTC
+## Latest list — 2026-12-31 08:22 UTC
 
-New crates published between 2026-12-31 06:20 UTC and 2026-12-31 07:18 UTC.
+New crates published between 2026-12-31 07:18 UTC and 2026-12-31 08:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-31T07-18-31-31105Z.csv)
+[Full CSV](data/new-crates-2026-12-31T08-22-13-503315Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-31 06:20:16 | [agentuplink-catalog](https://crates.io/crates/agentuplink-catalog) | 0.1.0 | 0 | Tenant-scoped durable identity, credential, ownership, and grant catalog |
-| 2026-12-31 06:20:21 | [coral-sdk](https://crates.io/crates/coral-sdk) | 0.1.0 | 0 | Build a model for Coral, plan it, and run it in a verified session. |
-| 2026-12-31 06:21:16 | [constraint-vacuity-lint](https://crates.io/crates/constraint-vacuity-lint) | 0.1.0 | 0 | A lint for vacuous prohibitions: detects and names the five ways a constraint c… |
-| 2026-12-31 06:21:31 | [core68k](https://crates.io/crates/core68k) | 0.1.0 | 0 | no_std Motorola 68000 to 68040 + MC68881 emulation core |
-| 2026-12-31 06:22:37 | [receipt-explorer](https://crates.io/crates/receipt-explorer) | 0.1.0 | 0 | Forensic time-travel debugger over receipt chains: reconstruct fleet state at a… |
-| 2026-12-31 06:23:42 | [fraktor-actor-domain](https://crates.io/crates/fraktor-actor-domain) | 0.4.0 | 0 | Pure no_std domain models and decision logic for the fraktor-rs actor kernel |
-| 2026-12-31 06:23:46 | [fraktor-actor-typed-domain](https://crates.io/crates/fraktor-actor-typed-domain) | 0.4.0 | 0 | Pure no_std domain models and decision logic for fraktor-rs typed actors |
-| 2026-12-31 06:23:50 | [fraktor-actor-port](https://crates.io/crates/fraktor-actor-port) | 0.4.0 | 0 | no_std port traits defining the environment boundary for the fraktor-rs actor k… |
-| 2026-12-31 06:23:57 | [fraktor-actor-adaptor-std](https://crates.io/crates/fraktor-actor-adaptor-std) | 0.4.0 | 0 | Standard library execution host and port adaptors for fraktor-rs actors |
-| 2026-12-31 06:24:01 | [fraktor-actor-adaptor-tokio](https://crates.io/crates/fraktor-actor-adaptor-tokio) | 0.4.0 | 0 | Tokio runtime execution host and port adaptors for fraktor-rs actors |
-| 2026-12-31 06:24:51 | [morandi-schema](https://crates.io/crates/morandi-schema) | 0.0.0 | 0 | The model of a GraphQL schema |
-| 2026-12-31 06:25:25 | [dittokeys-gmmk-pro-rev1](https://crates.io/crates/dittokeys-gmmk-pro-rev1) | 0.1.0 | 0 | Glorious GMMK Pro rev1 ANSI and ISO matrix, layout and lighting |
-| 2026-12-31 06:25:26 | [usb2422](https://crates.io/crates/usb2422) | 0.1.0 | 0 | USB2422 USB hub configuration over embedded-hal I2C |
-| 2026-12-31 06:28:45 | [localats](https://crates.io/crates/localats) | 2.0.0 | 0 | Offline, evidence-grounded resume-to-JD audit engine and ONNX reader for LocalA… |
-| 2026-12-31 06:29:46 | [aseprite-mcp-rs](https://crates.io/crates/aseprite-mcp-rs) | 0.10.0 | 0 | Aseprite MCP RS is a Rust MCP server for AI agents to edit pixel art in headles… |
-| 2026-12-31 06:30:19 | [fraktor-actor-kernel](https://crates.io/crates/fraktor-actor-kernel) | 0.4.0 | 0 | no_std actor execution kernel for fraktor-rs |
-| 2026-12-31 06:30:21 | [coral-drafter-eagle1](https://crates.io/crates/coral-drafter-eagle1) | 0.1.0 | 0 | EAGLE's first form of a trained draft head for Coral: its graphs as data. |
-| 2026-12-31 06:30:27 | [agentuplink-cluster](https://crates.io/crates/agentuplink-cluster) | 0.1.0 | 0 | Signed relay membership, peer records and cluster routing contracts |
-| 2026-12-31 06:31:04 | [lang-check-str-match](https://crates.io/crates/lang-check-str-match) | 0.1.0 | 0 | The match_str! macro of lang-check: a match on strings by prefix and suffix |
-| 2026-12-31 06:31:57 | [hf-hub-multi](https://crates.io/crates/hf-hub-multi) | 0.1.0 | 0 | Hugging Face Hub client with verified multi-source downloads, resumable HTTP an… |
-| 2026-12-31 06:35:08 | [morandi-lexer](https://crates.io/crates/morandi-lexer) | 0.0.0 | 0 | Tokens of GraphQL documents |
-| 2026-12-31 06:35:45 | [dittokeys-drop-ctrl-v1](https://crates.io/crates/dittokeys-drop-ctrl-v1) | 0.1.0 | 0 | Drop CTRL v1 board: matrix, layout, lighting and USB hub |
-| 2026-12-31 06:36:07 | [beige](https://crates.io/crates/beige) | 0.1.1 | 0 | Run or port classic Mac OS programs without a ROM: 68k code, resource forks, Qu… |
-| 2026-12-31 06:37:51 | [safehaven](https://crates.io/crates/safehaven) | 0.1.1 | 0 | Hardened async Rust SDK for the SafeHaven MFB API with optional Laravel Rust an… |
-| 2026-12-31 06:40:22 | [coral-driver-ffi](https://crates.io/crates/coral-driver-ffi) | 0.1.0 | 0 | Trusted FFI core shared by the CUDA and HIP runtime bindings: dlopen/dlsym load… |
-| 2026-12-31 06:40:35 | [agentuplink-cua](https://crates.io/crates/agentuplink-cua) | 0.1.0 | 0 | The computer.v1 http-forward/1 profile: schema, pre-dispatch validation, read-o… |
-| 2026-12-31 06:45:24 | [morandi-reactor](https://crates.io/crates/morandi-reactor) | 0.0.0 | 0 | A GraphQL server over HTTP and WebSockets |
-| 2026-12-31 06:46:02 | [wb32f3g71](https://crates.io/crates/wb32f3g71) | 0.1.0 | 0 | WestBerry WB32F3G71 GPIO and QSPI for keyboard matrices, rotary inputs and LEDs |
-| 2026-12-31 06:50:21 | [coral-driver-cuda](https://crates.io/crates/coral-driver-cuda) | 0.1.0 | 0 | Plugin: live FFI runtime bindings for the CUDA backend. Loads libcudart.so and… |
-| 2026-12-31 06:50:44 | [agentuplink-fs-ninep](https://crates.io/crates/agentuplink-fs-ninep) | 0.1.0 | 0 | Pure 9P2000.L codec and session state machine for the filesystem export profile |
-| 2026-12-31 06:55:42 | [morandi-cli](https://crates.io/crates/morandi-cli) | 0.0.0 | 0 | The command of morandi: Rust code from GraphQL schemas |
-| 2026-12-31 06:56:19 | [dittokeys-gmmk-pro-rev2](https://crates.io/crates/dittokeys-gmmk-pro-rev2) | 0.1.0 | 0 | Glorious GMMK Pro rev2 ANSI and ISO matrix, layout and lighting |
-| 2026-12-31 06:58:21 | [fraktor-actor-adaptor-embassy](https://crates.io/crates/fraktor-actor-adaptor-embassy) | 0.4.0 | 0 | no_std Embassy runtime host adapter for fraktor-rs actors |
-| 2026-12-31 07:00:14 | [fraktor-actor-adaptor-wasm](https://crates.io/crates/fraktor-actor-adaptor-wasm) | 0.4.0 | 0 | Single-threaded browser WebAssembly host adapter for fraktor-rs actors |
-| 2026-12-31 07:00:22 | [coral-driver-hip](https://crates.io/crates/coral-driver-hip) | 0.1.0 | 0 | Plugin: live FFI runtime bindings for the HIP backend. Loads libamdhip64.so at… |
-| 2026-12-31 07:00:54 | [agentuplink-http-bridge](https://crates.io/crates/agentuplink-http-bridge) | 0.1.0 | 0 | In-process streaming HTTP bridge over the http-forward/1 codec (implementation… |
-| 2026-12-31 07:05:56 | [spanvisor](https://crates.io/crates/spanvisor) | 0.2.0-beta.1 | 0 | Bounded, passive byte-range sharing for host-owned decoded streams |
-| 2026-12-31 07:10:16 | [fraktor-actor-typed-kernel](https://crates.io/crates/fraktor-actor-typed-kernel) | 0.4.0 | 0 | Typed actor layer for fraktor-rs with compile-time message protocols |
-| 2026-12-31 07:10:21 | [coral-model-deepseek2](https://crates.io/crates/coral-model-deepseek2) | 0.1.0 | 0 | Coral DeepSeek-V2: the configuration and the reference graph of one token step,… |
-| 2026-12-31 07:10:26 | [ai-commit-summarizer](https://crates.io/crates/ai-commit-summarizer) | 0.12.0 | 0 | CLI that generates commit messages from staged changes using AI |
-| 2026-12-31 07:11:04 | [agentuplink-masque](https://crates.io/crates/agentuplink-masque) | 0.1.0 | 0 | Bounded HTTP/3 and HTTP/2 CONNECT-UDP transport for Agent Uplink device sockets |
-| 2026-12-31 07:15:41 | [milestone-escrow](https://crates.io/crates/milestone-escrow) | 0.1.0 | 0 | Instruction builders, PDAs, account and event decoding for the Solana milestone… |
-| 2026-12-31 07:15:53 | [ionepal-nepali-date](https://crates.io/crates/ionepal-nepali-date) | 1.0.0 | 0 | Bikram Sambat (Nepali) dates BS 1000-5001 by Jyotis Patro, following the Surya-… |
-| 2026-12-31 07:16:54 | [milestone-escrow-cli](https://crates.io/crates/milestone-escrow-cli) | 0.1.0 | 0 | Command line interface for the Solana milestone escrow program |
+| 2026-12-31 07:20:17 | [fraktor-actor](https://crates.io/crates/fraktor-actor) | 0.4.0 | 0 | Actor runtime bundle for fraktor-rs with optional std and Tokio adaptors |
+| 2026-12-31 07:20:21 | [coral-model-deepseek4](https://crates.io/crates/coral-model-deepseek4) | 0.1.0 | 0 | Coral DeepSeek-V4: the configuration and the reference graph of one token step,… |
+| 2026-12-31 07:21:12 | [agentuplink-mcp](https://crates.io/crates/agentuplink-mcp) | 0.1.0 | 0 | Pinned MCP Streamable HTTP profiles, per-profile http-forward/1 allowlists and… |
+| 2026-12-31 07:24:56 | [cpui-documents](https://crates.io/crates/cpui-documents) | 0.5.0 | 0 | System document pickers for CPUI apps, with direct access to the chosen files. |
+| 2026-12-31 07:25:00 | [cosmolkit-resonance](https://crates.io/crates/cosmolkit-resonance) | 0.6.7-rc.2 | 0 | Resonance enumeration on detached molecular topologies |
+| 2026-12-31 07:29:39 | [rsconnect_floem](https://crates.io/crates/rsconnect_floem) | 0.5.3 | 0 | Floem bindings for rsconnect: signals-based reactive state in Floem apps |
+| 2026-12-31 07:30:05 | [dc-lang-core](https://crates.io/crates/dc-lang-core) | 0.3.0 | 0 | In-memory DC Lang compiler and Discord Components V2 renderer |
+| 2026-12-31 07:30:06 | [dc-lang-runtime](https://crates.io/crates/dc-lang-runtime) | 0.3.0 | 0 | Async template loading, caching and reload for DC Lang |
+| 2026-12-31 07:30:08 | [dc-lang](https://crates.io/crates/dc-lang) | 0.3.0 | 0 | Compile and render Discord Components V2 messages and modals from .dc templates. |
+| 2026-12-31 07:30:14 | [fraktor-actor-typed](https://crates.io/crates/fraktor-actor-typed) | 0.4.0 | 0 | Typed actor bundle for fraktor-rs that links the runtimes typed actor systems r… |
+| 2026-12-31 07:30:21 | [coral-model-diffusion](https://crates.io/crates/coral-model-diffusion) | 0.1.0 | 0 | Coral discrete block diffusion: the model graph, as data. |
+| 2026-12-31 07:31:22 | [agentuplink-transport](https://crates.io/crates/agentuplink-transport) | 0.1.0 | 0 | TLS, HTTP/1-2 and bounded HTTP/3 transport foundations for Agent Tunnel |
+| 2026-12-31 07:33:13 | [next-web-easy-excel-macro](https://crates.io/crates/next-web-easy-excel-macro) | 0.1.0 | 0 | Derive macro for next-web-easy-excel: EasyExcel/Fesod-style #[excel_property] r… |
+| 2026-12-31 07:33:31 | [next-web-easy-excel](https://crates.io/crates/next-web-easy-excel) | 0.1.0 | 0 | EasyExcel/Fesod-style Excel toolkit for Rust: streaming xlsx read/write, templa… |
+| 2026-12-31 07:34:04 | [next-web-document-excel](https://crates.io/crates/next-web-document-excel) | 0.1.0 | 0 | Excel reader/writer for Next Web: facade over next-web-easy-excel (library name… |
+| 2026-12-31 07:38:12 | [waverc](https://crates.io/crates/waverc) | 0.1.0 | 0 | Waver Compiler |
+| 2026-12-31 07:40:15 | [fraktor-stream-domain](https://crates.io/crates/fraktor-stream-domain) | 0.4.0 | 0 | Pure no_std domain models and decision logic for the fraktor-rs stream kernel |
+| 2026-12-31 07:40:21 | [coral-model-gemma3](https://crates.io/crates/coral-model-gemma3) | 0.1.0 | 0 | Coral's Gemma 3: the reference graphs of one token step and of the picture part… |
+| 2026-12-31 07:41:10 | [amount-wrangler](https://crates.io/crates/amount-wrangler) | 0.5.0-beta.1 | 0 | Turn messy business amounts into exact values, and refuse to combine amounts th… |
+| 2026-12-31 07:41:34 | [agentuplink-cluster-runtime](https://crates.io/crates/agentuplink-cluster-runtime) | 0.1.0 | 0 | Cluster control plane, membership, peer routing, and recovery runtime for Agent… |
+| 2026-12-31 07:50:13 | [fraktor-stream-port](https://crates.io/crates/fraktor-stream-port) | 0.4.0 | 0 | no_std sans-IO port traits for the fraktor-rs stream kernel |
+| 2026-12-31 07:50:21 | [coral-model-llama31](https://crates.io/crates/coral-model-llama31) | 0.1.0 | 0 | Llama 3.1 for Coral: its reference graph as data, and what a serving target ask… |
+| 2026-12-31 07:51:43 | [agentuplink-connector](https://crates.io/crates/agentuplink-connector) | 0.1.0 | 0 | Connector tokens, joining and byte streams between a relay and a device |
+| 2026-12-31 07:52:36 | [markloom](https://crates.io/crates/markloom) | 0.1.0 | 0 | Fast local document-to-Markdown CLI and Rust library |
+| 2026-12-31 07:53:20 | [kiwoom-core](https://crates.io/crates/kiwoom-core) | 0.1.0 | 0 | Shared values and errors for the unofficial Kiwoom REST and WebSocket SDK. |
+| 2026-12-31 07:54:00 | [kiwoom-domain](https://crates.io/crates/kiwoom-domain) | 0.1.0 | 0 | Typed request, response and realtime contracts for the public Kiwoom APIs. |
+| 2026-12-31 07:54:50 | [kiwoom-client](https://crates.io/crates/kiwoom-client) | 0.1.0 | 0 | Unofficial Rust client for the public Kiwoom REST and WebSocket APIs. |
+| 2026-12-31 07:55:12 | [ketu](https://crates.io/crates/ketu) | 0.1.0 | 0 | A tiny CLI that prints ketu followed by a newline to standard output. |
+| 2026-12-31 07:57:38 | [garuda](https://crates.io/crates/garuda) | 0.1.0 | 0 | A tiny CLI that prints garuda followed by a newline to standard output. |
+| 2026-12-31 07:59:34 | [rahu](https://crates.io/crates/rahu) | 0.1.0 | 0 | A tiny CLI that prints rahu followed by a newline to standard output. |
+| 2026-12-31 08:00:14 | [fraktor-stream-adaptor-deflate](https://crates.io/crates/fraktor-stream-adaptor-deflate) | 0.4.0 | 0 | Pure-Rust deflate and gzip codec adaptor for fraktor-rs streams |
+| 2026-12-31 08:00:22 | [coral-model-qwen36](https://crates.io/crates/coral-model-qwen36) | 0.1.0 | 0 | Coral Qwen3.6: the reference graph of one token step, read from the checkpoint'… |
+| 2026-12-31 08:01:53 | [agentuplink-connect](https://crates.io/crates/agentuplink-connect) | 0.1.0 | 0 | The relay's end of HTTP CONNECT, in every form a client can ask in |
+| 2026-12-31 08:03:47 | [nodus-compute](https://crates.io/crates/nodus-compute) | 2.0.0 | 0 | Nodus Compute SDK: sandboxes, GPUs and more from one catalog |
+| 2026-12-31 08:03:54 | [nodus-cli](https://crates.io/crates/nodus-cli) | 2.0.0 | 0 | Nodus Compute CLI, generated from the Nodus catalog |
+| 2026-12-31 08:09:24 | [aria2l](https://crates.io/crates/aria2l) | 0.1.0 | 0 | Downloads many files at once over HTTP and HTTPS, each from several servers and… |
+| 2026-12-31 08:10:13 | [fraktor-stream-adaptor-std](https://crates.io/crates/fraktor-stream-adaptor-std) | 0.4.0 | 0 | Standard library IO port adaptors for fraktor-rs streams |
+| 2026-12-31 08:10:22 | [coral-op-shaped](https://crates.io/crates/coral-op-shaped) | 0.1.0 | 0 | What Coral asks of an operator that computes, proved once for all that say the… |
+| 2026-12-31 08:12:06 | [agentuplink-public](https://crates.io/crates/agentuplink-public) | 0.1.0 | 0 | Public addresses, sign-in and joining for the tenants of an Agent Uplink relay |
+| 2026-12-31 08:13:48 | [boxui](https://crates.io/crates/boxui) | 0.0.1 | 0 | A simple Declarative GUI framework. |
+| 2026-12-31 08:17:36 | [nautilus-extension3-sys](https://crates.io/crates/nautilus-extension3-sys) | 0.9.2 | 0 | FFI bindings to the GTK 3 libnautilus-extension |
+| 2026-12-31 08:20:08 | [nautilus-extension3](https://crates.io/crates/nautilus-extension3) | 0.9.2 | 0 | Safe Rust wrapper for the GTK 3 libnautilus-extension, to extend GNOME Nautilus… |
+| 2026-12-31 08:20:14 | [fraktor-stream-adaptor-tokio](https://crates.io/crates/fraktor-stream-adaptor-tokio) | 0.4.0 | 0 | Tokio IO port adaptors for fraktor-rs streams |
+| 2026-12-31 08:20:21 | [coral-op-hyper-connections](https://crates.io/crates/coral-op-hyper-connections) | 0.1.0 | 0 | The operators of hyper-connections: a layer works on a weighted sum of several… |
+| 2026-12-31 08:20:57 | [nautilus-extension4-sys](https://crates.io/crates/nautilus-extension4-sys) | 0.1.0 | 0 | FFI bindings to libnautilus-extension-4 (GTK 4) |
+| 2026-12-31 08:20:59 | [nautilus-extension4](https://crates.io/crates/nautilus-extension4) | 0.1.0 | 0 | Write extensions for the GNOME Nautilus file browser (Files) in safe Rust. For… |
+| 2026-12-31 08:21:29 | [primaris](https://crates.io/crates/primaris) | 0.0.1 | 0 | Core numerical, tensor, activation, initializer, and scratch primitives |
 
 ## Data source
 
