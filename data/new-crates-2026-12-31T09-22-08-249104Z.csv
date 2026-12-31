@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T08:22:23.568061Z,penshape,0.1.0,0,0,https://github.com/piLeoni/penshape,"Shapes for pen plotters and how they combine: union, difference, intersection, lines cut to a shape, outlines at a distance, joined strokes."
+2026-12-31T08:22:24.658666Z,agentuplink-relay-engine,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Reusable relay engine: device session actor, HTTP, WebSocket, MASQUE and 9P ingress, and the embedded relay"
+2026-12-31T08:25:41.361118Z,pi-actor-host,0.1.1,0,0,https://github.com/GaiaWorld/pi-wasm,Compile-time host Actor contracts for pi-wasm
+2026-12-31T08:26:02.273561Z,kivo-debugger,0.1.0,0,0,https://github.com/KiTechSoftware/kivo-debugger,Read-only Kivo source and resolution debugger
+2026-12-31T08:27:02.021935Z,nondum,0.0.0,0,0,,"Placeholder for nondum, a CLI that will check and list TODO comments. Not released yet."
+2026-12-31T08:27:03.146131Z,wormhole-rs,0.1.0,0,0,https://tangled.org/isubasinghe.tngl.sh/wormhole-rs,"A Rust implementation of Wormhole, an ordered in-memory key-value index"
+2026-12-31T08:27:13.652267Z,kivo-cli,0.1.0,0,0,https://github.com/KiTechSoftware/kivo-cli,Official Kivo command-line interface
+2026-12-31T08:30:14.610174Z,fraktor-stream-adaptor-zstd,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Zstandard (zstd) codec adaptor for fraktor-rs streams
+2026-12-31T08:30:21.385157Z,coral-op-sparse-attention,0.1.0,0,0,https://github.com/coral-sys/coral,"The operators of attention over the last tokens and over entries, where an entry stands for a block of tokens."
+2026-12-31T08:32:41.08116Z,agentuplink-t3-connect,0.1.0,0,0,https://github.com/andymac4182/agentuplink,T3 Code's Connect contract as an adapter over an Agent Uplink relay's public addresses
+2026-12-31T08:34:55.168093Z,polis-tick1,0.1.0,0,0,https://github.com/SuperInstance/polis-tick1,"Deterministic tick-1 simulation of an accountable-emergence polis: recurring conflict under law, a stack of co-signed quota rules, and a pre-registered sedimentation test."
+2026-12-31T08:38:55.214058Z,dm-rs,0.1.0,0,0,https://github.com/jamie778899/dm-rs,达梦 DM8 的异步驱动，不用安装客户端
+2026-12-31T08:39:03.126533Z,video-delta-reader,0.7.0,0,0,https://github.com/akeb-ter/video-delta-reader,Temporal Delta Compression + Zoom-On-Demand video reader for LLM agents
+2026-12-31T08:40:19.58306Z,fraktor-stream-kernel,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,no_std reactive stream execution kernel for fraktor-rs
+2026-12-31T08:40:21.379193Z,coral-policy-prefix-cache,0.1.0,0,0,https://github.com/coral-sys/coral,Coral radix policy: a verified tree of read pages that reuses computed steps across requests.
+2026-12-31T08:42:56.727795Z,agentuplink-relay,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"The tunnel-relay program: configuration, startup, provisioning and public addresses around tunnel-relay-engine"
+2026-12-31T08:43:41.121205Z,msrv-floor-table,0.1.0+rust.1.101.0,0,0,https://github.com/Imagination12357/msrv-floor,Rust feature and API stabilization versions used by cargo-msrv-floor.
+2026-12-31T08:43:47.555868Z,cargo-msrv-floor,0.1.0,0,0,https://github.com/Imagination12357/msrv-floor,Find a lower bound on your Rust project's MSRV without compiling it.
+2026-12-31T08:45:52.968587Z,canto-math,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Shared rectangle geometry for Canto
+2026-12-31T08:45:57.226461Z,canto-reactive,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Window-independent signals, computed values and effects"
+2026-12-31T08:46:01.300101Z,canto-virtual-list,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Variable-height list layout and scroll physics
+2026-12-31T08:46:05.370192Z,canto-core,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Window-independent geometry, reactive state and virtual scrolling for Canto Canvas"
+2026-12-31T08:46:09.457959Z,canto-docking,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Serializable workspace, split geometry and multi-window dock transfers"
+2026-12-31T08:50:15.3113Z,fraktor-stream,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Reactive stream bundle for fraktor-rs wiring std and codec adaptors into the stream kernel
+2026-12-31T08:50:22.210405Z,coral-rewrite-dense,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral rewrite laws: checked rewrites of a graph node, each proved to compute exactly what the node computes."
+2026-12-31T08:53:40.865924Z,reflex-telemetry,0.1.0,0,0,https://github.com/webbertakken/reflex,"Tells Reflex what goes wrong in a Rust program, in known words only, and never who uses it."
+2026-12-31T08:56:14.995147Z,canto-vector,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,SVG rasterization and optional glyph outlines for Canto
+2026-12-31T08:57:55.442645Z,rondine-jobs,0.0.12,0,0,https://github.com/aaaristo/rondine,"Long jobs for Rondine apps: Rust functions that run in a container of their own for hours, with files in and files out"
+2026-12-31T09:00:17.275113Z,fraktor-stream-typed-kernel,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,no_std typed stream materializer and actor interop for fraktor-rs
+2026-12-31T09:00:21.900342Z,coral-rewrite-experts,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral split law for a mixture of experts: GPUs that hold whole experts, some each, add up to the product with all of them."
+2026-12-31T09:05:23.367024Z,sillyscript,2.0.0,0,0,https://codeberg.org/SomeRanDev/SillyScript,A compiler for SillyScript.
+2026-12-31T09:05:39.239923Z,jobloom,0.1.0,0,0,https://github.com/mudssky/jobloom,"Lightweight polyglot job queue, batch runs, cron scheduler, and federated ops UI (Spec v1)"
+2026-12-31T09:06:09.434579Z,coseva_macros_impl,0.1.0,0,0,https://github.com/microsoft/oxidizer/tree/main/crates/coseva_macros_impl,Implementation of the derive macros for coseva typed row decoding and encoding.
+2026-12-31T09:06:20.503783Z,canto-image,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Bounded raster, SVG and animated image decoding for Canto"
+2026-12-31T09:07:01.68737Z,centarisone,0.1.0,0,0,https://github.com/centarisone/centarisone-rust,"CentarisOne SDK: sign-in for web and desktop applications, token checks and permission checks."
+2026-12-31T09:10:17.965863Z,fraktor-stream-typed,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Typed stream bundle for fraktor-rs wiring the stream bundle into the typed stream materializer
+2026-12-31T09:10:22.174397Z,coral-rewrite-quant,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral split law for quantized operators: rows of whole blocks, rounded on several GPUs, are the row rounded whole."
+2026-12-31T09:13:36.647883Z,coseva_unsafe,0.1.0,0,0,https://github.com/microsoft/oxidizer/tree/main/crates/coseva_unsafe,Internal SIMD and raw-memory building blocks of coseva. Not for direct use.
+2026-12-31T09:16:26.296752Z,canto-atlas,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,CPU sprite atlas preparation with raster and SVG decoding
+2026-12-31T09:17:48.47797Z,wavemu,0.1.0,0,0,,WaveVM Emulator and Development Environment
+2026-12-31T09:19:48.794709Z,aprender-physics,0.83.2,0,0,https://github.com/paiml/aprender,Pure-Rust articulated rigid-body physics engine with Featherstone spatial algebra and dynamics.
+2026-12-31T09:20:19.501373Z,fraktor-stream-testkit,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Stream test probes and testkit utilities for fraktor-rs streams
+2026-12-31T09:20:21.621892Z,coral-rewrite-deepseek4,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral split law for DeepSeek-V4: attention by heads, the output by groups, the shared expert by columns."
+2026-12-31T09:21:47.143903Z,no-mistakes-config,0.120.0,0,0,https://github.com/jongleberry/no-mistakes,"Configuration schema, discovery, fragment merging, and resolution for no-mistakes"
+2026-12-31T09:22:01.182516Z,coseva_macros,0.1.0,0,0,https://github.com/microsoft/oxidizer/tree/main/crates/coseva_macros,Derive macros for coseva typed row decoding and encoding.
+2026-12-31T09:22:05.004396Z,no-mistakes-register-ops,0.120.0,0,0,https://github.com/jongleberry/no-mistakes,"Actions, DynamoDB, queues, and tsconfig-gate rule registration adapters above no-mistakes-core"
+2026-12-31T09:22:05.394185Z,no-mistakes-register-postgres,0.120.0,0,0,https://github.com/jongleberry/no-mistakes,PostgreSQL rule registration and orchestration above no-mistakes-core
+2026-12-31T09:22:05.780601Z,no-mistakes-register-quality,0.120.0,0,0,https://github.com/jongleberry/no-mistakes,Quality rule registration adapters above no-mistakes-core
+2026-12-31T09:22:06.11245Z,no-mistakes-register-testing,0.120.0,0,0,https://github.com/jongleberry/no-mistakes,Testing rule registration adapters above no-mistakes-core
