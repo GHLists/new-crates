@@ -1,0 +1,82 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T16:23:28.486507Z,basamento,0.1.0-beta.1,0,0,,"A declarative RAG engine whose recipes you compare with your own questions, from the terminal or from an agent."
+2026-12-31T16:23:53.221882Z,wiretool,0.0.0,0,0,,Placeholder.
+2026-12-31T16:25:13.166018Z,scheat,1.0.0,0,0,https://github.com/Taiizor/Scheat,"Lossless compression that looks inside your files: PDF, ZIP/Office, PNG, JPEG, GIF, audio, tables and text"
+2026-12-31T16:26:02.018816Z,bashkit-git,0.0.0,0,0,https://github.com/everruns/bashkit,Placeholder. The git command for bashkit: real repositories on the virtual filesystem
+2026-12-31T16:27:37.357116Z,actions-tui,0.1.0,0,0,https://github.com/MacHatter1/actions-tui,Blazing-fast pure-Rust TUI for tracking GitHub Actions builds and logs
+2026-12-31T16:27:53.448197Z,open-audioctl-contract,1.0.0,0,0,https://github.com/open-audioctl/contract,"Versioned domain, UI primitive, localization, manifest, and DriverRpc v1 contracts for open-audioctl"
+2026-12-31T16:27:55.930923Z,open-audioctl-transport,1.0.0,0,0,https://github.com/open-audioctl/contract,"OS- and runtime-agnostic transport traits (RFCOMM, BLE GATT, USB HID, USB control, HTTP) for open-audioctl drivers"
+2026-12-31T16:27:59.373914Z,docula-core,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,"Core primitives, geometry, and abstractions for the docula document intelligence engine"
+2026-12-31T16:28:02.117553Z,open-audioctl-conformance,1.0.0,0,0,https://github.com/open-audioctl/contract,"Automated v1 Draft 2020-12 schema, localization, stdio RPC, and safety conformance verifier for open-audioctl drivers"
+2026-12-31T16:28:02.804257Z,docula-schema,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,"JSON Schema to DFA compiler, autoregressive logits masking, and validation for docula"
+2026-12-31T16:28:10.565698Z,docula-compliance,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,"Compliance action tags, spatial blackout, and PII sanitization for docula"
+2026-12-31T16:28:18.153839Z,docula-ingest,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,"PDF hierarchy inspection, font ToUnicode validation, and intelligent document routing heuristics"
+2026-12-31T16:28:25.160863Z,docula-llm,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,LLM backend trait and schema-constrained generation for docula; backends with real inference are not included yet
+2026-12-31T16:28:35.834023Z,git-flow-ai,0.1.1,0,0,https://github.com/AlextheYounga/git-flow-ai,"An AI-first reimplementation of git-flow in Rust that streamlines agent coordination, authorship, and engineering intent, while maintaining the original spirit of git-flow."
+2026-12-31T16:28:43.648301Z,open-audioctl-airoha,1.0.0,0,0,https://github.com/open-audioctl/driver-common,OS- and runtime-agnostic Airoha RACE framing and FOTA protocol library
+2026-12-31T16:28:44.050386Z,zenuro-autograd,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T16:28:50.079788Z,open-audioctl-driver-runtime,1.0.0,0,0,https://github.com/open-audioctl/driver-common,"Shared DriverRpc v1 stdio runtime, Tokio stream adapters, and firmware job helpers for open-audioctl drivers"
+2026-12-31T16:28:52.803863Z,reforge-aa-exec-test-result,0.1.0,0,0,,Replay the Debian AppArmor aa-exec test verdict and diagnostics using captured output and exit status.
+2026-12-31T16:29:01.576838Z,open-audioctl-transport-linux,1.0.0,0,0,https://github.com/open-audioctl/driver-common,Linux platform transport adapters for open-audioctl drivers
+2026-12-31T16:30:42.623703Z,canto-theme,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Canto semantic color tokens and layered component stylesheets
+2026-12-31T16:38:48.255104Z,docula-preprocess,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,"Pure-Rust document rasterization, computer vision filters, and preprocessing for docula"
+2026-12-31T16:38:56.043245Z,zenuro-data,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T16:39:55.696286Z,reforge-aa-cache-test-args,0.1.0,0,0,,Decode recorded Debian AppArmor aa_policy_cache regression arguments and reproduce dispatcher diagnostics offline.
+2026-12-31T16:40:48.522938Z,canto-tree,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Ordered child bounds and hit testing for retained Canto trees
+2026-12-31T16:41:43.923362Z,gish-agent,0.1.0,0,0,https://github.com/Expien1/gish,A Unix-philosophy terminal agent harness backed by an editable JSONL context file
+2026-12-31T16:43:31.445346Z,open-audioctl-daemon,1.0.0,0,0,https://github.com/open-audioctl/daemon,Vendor-agnostic session daemon and built-in system.audio provider for open-audioctl
+2026-12-31T16:44:14.026991Z,coyote-vault-browser-wasm,0.2.8,0,0,https://github.com/mashariqk/coyote,Zero-knowledge pure-Rust WebAssembly form classifier and honeypot detector for Coyote browser extensions
+2026-12-31T16:44:30.408638Z,fswtch-rs-tinyasr-src,0.20.0,0,0,https://github.com/dkaraush/tinyasr,"Vendored tinyasr source (Apache-2.0, upstream dkaraush/tinyasr at c2e03f26): lightweight Zipformer2 INT4 speech recognition and language identification, pure Rust, no dependencies"
+2026-12-31T16:44:33.037125Z,coyote-vault-nm-host,0.2.8,0,0,https://github.com/mashariqk/coyote,Zero-knowledge WebExtension Native Messaging stdio proxy for Coyote Vault
+2026-12-31T16:44:35.754772Z,fswtch-rs-tinyasr,0.20.0,0,0,https://github.com/gqf2008/fswtch-rs,"Standalone streaming speech recognition for FreeSWITCH Rust modules: tinyasr (Zipformer2 INT4, 75 languages, pure Rust); no FreeSWITCH symbols"
+2026-12-31T16:44:42.622878Z,coyote-vault-uniffi,0.2.8,0,0,https://github.com/mashariqk/coyote,Zero-knowledge UniFFI Rust mobile controller for Coyote Vault on iOS and Android
+2026-12-31T16:46:10.173082Z,claricle-ffi,0.1.0,0,0,https://github.com/eikogram/eikogram-svg-ruby,"The one C ABI over the claricle hub models: the eikogram-svg SVG model (vectory_v1_* symbols), the EMF -> drawing conversion (eikogram_v1_* symbols) and the claricle hub convert (claricle_v1_* symbol…"
+2026-12-31T16:49:07.504861Z,zenuro-metrics,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T16:49:13.8003Z,docula-vision-codes,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,"Pure-Rust optical code detection, 1D/2D barcode mapping, and financial QR parsing for docula"
+2026-12-31T16:50:54.742275Z,canto-window,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Canto window services
+2026-12-31T16:50:58.102572Z,reforge-aa-access-test,0.1.0,0,0,,"Replay Debian AppArmor access regression arguments, Linux rwx masks and recorded failure diagnostics offline."
+2026-12-31T16:51:01.560169Z,bevel-fonts,0.1.0,0,0,https://github.com/sorokya/bevel,Free pre-drawn bitmap font strikes for bevel apps
+2026-12-31T16:54:44.67305Z,syzygy-pq-sidecar,1.0.0,0,0,https://github.com/arrowv14342492abdoul-ship-it/syzygy-pq-sidecar-rs,"Post-Quantum CNSA 2.0 Sidecar SDK & CLI implementing FIPS 203 ML-KEM-1024, FIPS 204 ML-DSA-87, SHA-512||SHA3-512 dual-hash combiner, HKDF-SHA-512 + AES-256-GCM envelopes, and fail-closed classical-do…"
+2026-12-31T16:55:16.208186Z,syzygy-cbom-scan,1.0.0,0,0,https://github.com/arrowv14342492abdoul-ship-it/syzygy-cbom-scan-rs,"CycloneDX 1.6 Cryptography Bill of Materials (CBOM) Scanner, CNSA 2.0 / NIST SP 800-131A / EU CRA Fail-Closed Auditor, Real FIPS 204 ML-DSA-87 CBOM Sealer, and OASIS SARIF 2.1.0 CLI."
+2026-12-31T16:55:56.956287Z,syzygy-fips-acvp-harness,1.0.0,0,0,https://github.com/arrowv14342492abdoul-ship-it/syzygy-fips-acvp-harness-rs,"Apache-2.0 offline NIST FIPS 203 (ML-KEM-1024), FIPS 204 (ML-DSA-87) & FIPS 205 (SLH-DSA-SHAKE-256s) ACVP/KAT pre-assessment harness with negative 1-bit tamper rejection and OASIS SARIF 2.1.0 output."
+2026-12-31T16:56:24.049009Z,syzygy-airs-mcp-firewall,1.0.0,0,0,https://github.com/arrowv14342492abdoul-ship-it/syzygy-airs-mcp-firewall-rs,"Apache-2.0 fail-closed MCP & Agentic AI tool-call firewall: prompt-injection (Unicode/Base64 normalized), SSRF/loopback exfiltration veto, canonical JSON tool-shadowing pin registry, 6-class secret/P…"
+2026-12-31T16:57:13.416329Z,turncoat-core,0.2.0,0,0,https://github.com/abdulwaarith0/turncoat,Behavior diff engine for dependency updates
+2026-12-31T16:58:02.838099Z,retour-macros,0.4.0-beta.1,0,0,https://github.com/ggielly/retour-rs,Procedural macros for retour
+2026-12-31T16:58:16.137063Z,retour-ng,0.4.0-beta.1,0,0,https://github.com/ggielly/retour-rs,A cross-platform detour/retour library written in Rust
+2026-12-31T16:59:06.967824Z,open-audioctl-cli,1.0.0,0,0,https://github.com/open-audioctl/daemon,Command-line client for open-audioctl
+2026-12-31T16:59:15.414855Z,open-audioctl-sony,1.0.0,0,0,https://github.com/open-audioctl/driver-sony,OS-agnostic Sony MDR v2 and Airoha FOTA protocol library for open-audioctl
+2026-12-31T16:59:17.79382Z,zenuro-preprocess,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T16:59:47.839401Z,docula-composer,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,Multi-shot document reconstruction and single-shot multi-document instance segmentation for docula
+2026-12-31T17:01:01.892859Z,canto-ui,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Native Canto tree, layout, style, application and drawing adapters"
+2026-12-31T17:01:43.688245Z,reforge-aa-at-secure,0.1.0,0,0,,Replay Debian AppArmor AT_SECURE transition test verdicts and LP64 diagnostics from recorded auxiliary vector results.
+2026-12-31T17:04:25.798347Z,rust-dleq,0.1.0,0,0,https://github.com/macgyver13/rust-dleq,BIP-374 DLEQ (Discrete Log Equality) proof generation and verification
+2026-12-31T17:04:52.323603Z,turncoat,0.2.0,0,0,https://github.com/abdulwaarith0/turncoat,A behavior changelog for every dependency update
+2026-12-31T17:05:43.287033Z,aemacs-index,0.2.0,0,0,https://github.com/Kintsugi-Core/aemacs-index,"Deterministic 4-layer code-intelligence, graph-ranking (PPR/Leiden), SCIP/LSP causal slicing, and structural AST refactoring engine."
+2026-12-31T17:05:46.113716Z,ax-cli,0.2.0,0,0,https://github.com/Kintsugi-Core/aemacs-index,Standalone CLI and stdio JSON-RPC MCP server (`ax`) for the aemacs-index engine.
+2026-12-31T17:06:45.430324Z,leno,0.1.0,0,0,https://github.com/arc1hq/leno,"Headless UI behaviors and patterns for Rust, with no framework dependency"
+2026-12-31T17:06:50.159046Z,leno-theme,0.1.0,0,0,https://github.com/arc1hq/leno,"Framework-independent colors, type, dimensions and motion for Leno controls"
+2026-12-31T17:06:54.762567Z,leno-gpui,0.1.0,0,0,https://github.com/arc1hq/leno,GPUI bindings for Leno behaviors
+2026-12-31T17:06:59.184443Z,leno-cli,0.1.0,0,0,https://github.com/arc1hq/leno,Adds Leno components to a Rust app and keeps them up to date
+2026-12-31T17:09:23.733198Z,open-audioctl-technics,1.0.0,0,0,https://github.com/open-audioctl/driver-technics,"OS-agnostic Airoha/Panasonic RACE protocol, PEQ, keymap, and SDM FOTA library for Technics earbuds"
+2026-12-31T17:09:29.779612Z,zenuro-classic,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T17:09:49.480777Z,wt-engine-core,0.2.0,0,0,https://github.com/MacHatter1/wt,"Core configuration, state types, and token budgets for wt"
+2026-12-31T17:09:51.376648Z,wt-engine-exec,0.2.0,0,0,https://github.com/MacHatter1/wt,"Command execution, secret redaction, output reduction, and service supervision for wt"
+2026-12-31T17:09:51.939669Z,wt-engine-store,0.2.0,0,0,https://github.com/MacHatter1/wt,"SQLite workspace store, port leases, and trust ledger for wt"
+2026-12-31T17:09:52.463677Z,wt-engine-sys,0.2.0,0,0,https://github.com/MacHatter1/wt,"macOS APFS cloning, Git worktree plumbing, dependency caches, and Docker Compose integration for wt"
+2026-12-31T17:09:54.762409Z,wt-engine,0.2.0,0,0,https://github.com/MacHatter1/wt,Git worktree workspace management and MCP tools for macOS
+2026-12-31T17:10:14.807058Z,docula-domains,0.1.0-beta.1,0,0,https://github.com/yasuomaidana/docula,"Standard domain vertical schemas, DocuValidate rules, extensible macros, and optical code adapters for docula"
+2026-12-31T17:11:09.094074Z,canto-canvas,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Native Rust UI with declarative views, CSS layout, animation and wgpu rendering"
+2026-12-31T17:12:09.976073Z,spacy-resf-community-pipeline,1.0.0,0,0,https://github.com/luxiant/spacy,"Community multilingual pipeline metadata registry, SHA-256 integrity verifier, and optional morpheme_segmentation adapter for spacy-resf"
+2026-12-31T17:13:24.627824Z,bitcoin2050-obfuscation,1.0.0,0,0,https://github.com/bitcoin-2050/obfuscation,"Masks files as Bitcoin nodes mask theirs, so that no antivirus takes them for a virus."
+2026-12-31T17:13:34.886211Z,bitcoin2050-timed-stream,1.0.0,0,0,https://github.com/bitcoin-2050/timed-stream,"TCP reads and writes that give up in time and lose no byte, on Windows too."
+2026-12-31T17:13:42.556714Z,bitcoin2050-zmtp,1.0.0,0,0,https://github.com/bitcoin-2050/zmtp,Publish and receive ZeroMQ messages without libzmq: ZMTP 3.1 in plain Rust.
+2026-12-31T17:13:49.470564Z,bitcoin2050-ipc,1.0.0,0,0,https://github.com/bitcoin-2050/ipc,"Talk to a Bitcoin node through its Unix socket: block templates, tips, RPC."
+2026-12-31T17:13:55.287389Z,bitcoin2050-mempool-cluster,1.0.0,0,0,https://github.com/bitcoin-2050/mempool-cluster,Finds the order of dependent transactions that earns a miner the most.
+2026-12-31T17:14:36.457865Z,metamath-pest-parser,0.1.2,0,0,https://codeberg.org/inpefess/metamath-pest-parser,"A parser for the Metamath language, implemented using pest"
+2026-12-31T17:14:39.942784Z,latex-to-unicode-c-api,0.1.1,0,0,https://github.com/kpihx-labs/latex-to-unicode,C ABI shared library for latex-to-unicode (for LuaJIT FFI in Neovim).
+2026-12-31T17:14:47.636815Z,latex-to-unicode-wasm,0.1.1,0,0,https://github.com/kpihx-labs/latex-to-unicode,WebAssembly bindings for latex-to-unicode.
+2026-12-31T17:15:44.641524Z,jsonz-cli,0.0.0,0,0,https://git.zeropier.com/zeropier/jsonz,"Safe, DoS-bounded JSON, JSONC, JSON5, and JSONL command-line tool backed by jsonz and jsonz-edit."
+2026-12-31T17:15:46.594511Z,velvetmp3,0.1.0,0,0,https://github.com/marcoarment/velvet-mp3,"Velvet MP3, an MPEG-1 Layer III encoder"
+2026-12-31T17:15:48.403881Z,reforge-aa-capability-cases,0.1.0,0,0,,Reconstruct ordered case labels and expected outcomes for archived Debian AppArmor capabilities regression logs.
+2026-12-31T17:19:22.215857Z,open-audioctl-razer,1.0.0,0,0,https://github.com/open-audioctl/driver-razer,OS-agnostic Razer V4 HID/BLE and Airoha FOTA protocol library for open-audioctl
+2026-12-31T17:19:41.114632Z,zenuro-loss,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."

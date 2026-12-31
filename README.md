@@ -8,65 +8,95 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 16:23 UTC
+## Latest list — 2026-12-31 17:20 UTC
 
-New crates published between 2026-12-31 15:18 UTC and 2026-12-31 16:23 UTC.
+New crates published between 2026-12-31 16:23 UTC and 2026-12-31 17:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-31T16-23-25-885519Z.csv)
+[Full CSV](data/new-crates-2026-12-31T17-20-41-40418Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-31 15:20:02 | [canto-layout](https://crates.io/crates/canto-layout) | 1.0.0-rc.3 | 0 | CSS layout properties, columns, table and subgrid layout on Taffy |
-| 2026-12-31 15:21:42 | [fetan](https://crates.io/crates/fetan) | 0.2.1 | 0 | Deploy and operate Fetan applications, databases, storage, and edge services fr… |
-| 2026-12-31 15:26:31 | [material3-render](https://crates.io/crates/material3-render) | 0.1.1 | 0 | Draws user interfaces with OpenGL ES, wgpu or the processor alone |
-| 2026-12-31 15:27:07 | [zenuro-core](https://crates.io/crates/zenuro-core) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 15:27:08 | [zenuro-monitor](https://crates.io/crates/zenuro-monitor) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 15:27:09 | [zenuro-registry](https://crates.io/crates/zenuro-registry) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 15:27:11 | [zenuro-track](https://crates.io/crates/zenuro-track) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 15:27:18 | [zenuro-gpu](https://crates.io/crates/zenuro-gpu) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 15:30:08 | [canto-rjx](https://crates.io/crates/canto-rjx) | 1.0.0-rc.3 | 0 | Typed single-component RJX markup lowering for Canto |
-| 2026-12-31 15:32:32 | [reforge-aa-spread-variants](https://crates.io/crates/reforge-aa-spread-variants) | 0.1.0 | 0 | Check a Debian AppArmor test name against Spread task declarations and report m… |
-| 2026-12-31 15:36:33 | [material3-ui](https://crates.io/crates/material3-ui) | 0.1.1 | 0 | Declarative user interfaces: composition, layout, input, text and animation |
-| 2026-12-31 15:39:27 | [sour-vm](https://crates.io/crates/sour-vm) | 0.1.0 | 0 | Secure, disposable macOS VMs with a security policy over network access. |
-| 2026-12-31 15:39:56 | [mmte](https://crates.io/crates/mmte) | 0.1.0 | 0 | A batteries loaded terminal IDE |
-| 2026-12-31 15:40:13 | [canto-forms](https://crates.io/crates/canto-forms) | 1.0.0-rc.3 | 0 | Unicode-aware field constraints and form validation |
-| 2026-12-31 15:40:37 | [zenuro-math](https://crates.io/crates/zenuro-math) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 15:43:28 | [licit-sdk](https://crates.io/crates/licit-sdk) | 0.0.0 | 0 | licit |
-| 2026-12-31 15:43:30 | [reforge-aa-shellcheck-filter](https://crates.io/crates/reforge-aa-shellcheck-filter) | 0.1.0 | 0 | Classify Debian AppArmor source paths using the upstream ShellCheck exclusions… |
-| 2026-12-31 15:44:56 | [adaptif-gatotkaca-timers](https://crates.io/crates/adaptif-gatotkaca-timers) | 0.1.0 | 0 | Timers shared by the Gatotkaca runtimes |
-| 2026-12-31 15:46:41 | [material3-components](https://crates.io/crates/material3-components) | 0.1.1 | 0 | All components of Material 3 Expressive |
-| 2026-12-31 15:48:02 | [zenuro-plot](https://crates.io/crates/zenuro-plot) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 15:50:09 | [hanafubuki-agent-plugin-composer-prediction](https://crates.io/crates/hanafubuki-agent-plugin-composer-prediction) | 0.27.12 | 0 | Predict the next user message after an interactive Agent turn |
-| 2026-12-31 15:50:19 | [canto-runtime](https://crates.io/crates/canto-runtime) | 1.0.0-rc.3 | 0 | Reactive application services, navigation, history, keyed lists and resources |
-| 2026-12-31 15:51:57 | [cert-manager-webhook](https://crates.io/crates/cert-manager-webhook) | 0.1.0-pre.1 | 0 | Library for cert-manager ACME DNS01 webhook solvers |
-| 2026-12-31 15:52:02 | [a2ac](https://crates.io/crates/a2ac) | 0.1.1 | 0 | Official Rust SDK for the A2AC Skills Marketplace and JobEscrow APIs. |
-| 2026-12-31 15:52:21 | [lumivy-axum](https://crates.io/crates/lumivy-axum) | 0.5.0 | 0 | Serve Lumivy apps with axum: streaming SSR, server functions and static files. |
-| 2026-12-31 15:53:59 | [licit-proto](https://crates.io/crates/licit-proto) | 0.0.0 | 0 | licit |
-| 2026-12-31 15:54:10 | [reforge-aa-checkstyle-junit](https://crates.io/crates/reforge-aa-checkstyle-junit) | 0.1.0 | 0 | Render decoded ShellCheck findings as JUnit XML using Debian AppArmor CI conven… |
-| 2026-12-31 15:56:30 | [cargo-material](https://crates.io/crates/cargo-material) | 0.1.1 | 0 | Creates applications with material3 and packs them for Android, without Gradle |
-| 2026-12-31 15:56:46 | [rust-dbc-macros](https://crates.io/crates/rust-dbc-macros) | 0.1.0 | 0 | Procedural contract attributes for rust-dbc |
-| 2026-12-31 15:56:55 | [rust-dbc](https://crates.io/crates/rust-dbc) | 0.1.0 | 0 | Design-by-contract attributes and runtime checks for Rust |
-| 2026-12-31 15:57:10 | [cargo-dbc](https://crates.io/crates/cargo-dbc) | 0.1.0 | 0 | Cargo subcommand for contract manifests, adapter orchestration, cache, and proo… |
-| 2026-12-31 15:58:17 | [zenuro-stats](https://crates.io/crates/zenuro-stats) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 15:59:40 | [fontist](https://crates.io/crates/fontist) | 0.1.0 | 0 | Rust core for Fontist: formulas, manifests, weights |
-| 2026-12-31 16:00:25 | [canto-shadcn](https://crates.io/crates/canto-shadcn) | 1.0.0-rc.3 | 0 | Optional shadcn/ui theme and component styles for Canto |
-| 2026-12-31 16:01:09 | [innervate-rs](https://crates.io/crates/innervate-rs) | 0.1.1 | 0 | A Rust agent harness for native agentic applications: a provider-neutral model/… |
-| 2026-12-31 16:04:18 | [licit-mcp](https://crates.io/crates/licit-mcp) | 0.0.0 | 0 | licit |
-| 2026-12-31 16:06:11 | [reforge-aa-regression-manifest](https://crates.io/crates/reforge-aa-regression-manifest) | 0.2.0 | 0 | Preview Debian AppArmor regression build lists and summarize recorded test resu… |
-| 2026-12-31 16:07:23 | [beamfold](https://crates.io/crates/beamfold) | 0.2.0 | 0 | Deterministic beam search on parallel CPUs, CUDA, Metal, Vulkan and WebGPU |
-| 2026-12-31 16:08:26 | [zenuro-tokenizer](https://crates.io/crates/zenuro-tokenizer) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 16:10:31 | [canto-style](https://crates.io/crates/canto-style) | 1.0.0-rc.3 | 0 | CSS-wide keywords, function expansion and color interpolation |
-| 2026-12-31 16:13:53 | [evilversionwizard](https://crates.io/crates/evilversionwizard) | 0.1.0 | 0 | Embed just a tiny bit of version information |
-| 2026-12-31 16:14:19 | [r3l1nk-client](https://crates.io/crates/r3l1nk-client) | 0.1.0 | 0 | A peer-to-peer communication library for robots in direct range of each other |
-| 2026-12-31 16:14:38 | [licit-client](https://crates.io/crates/licit-client) | 0.0.0 | 0 | licit |
-| 2026-12-31 16:15:59 | [atome-pwr](https://crates.io/crates/atome-pwr) | 0.2.0 | 0 | Pressurized Water Reactor (PWR) family models, water EOS/DNBR closures, and bor… |
-| 2026-12-31 16:16:04 | [atome-htgr](https://crates.io/crates/atome-htgr) | 0.2.0 | 0 | High-Temperature Gas-cooled Reactor (HTGR) family models, TRISO/helium closures… |
-| 2026-12-31 16:16:08 | [atome-msr](https://crates.io/crates/atome-msr) | 0.2.0 | 0 | Molten Salt Reactor (MSR) family models, salt EOS/margin closures, precursor dr… |
-| 2026-12-31 16:18:32 | [zenuro-tensor](https://crates.io/crates/zenuro-tensor) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 16:19:58 | [chronowatch](https://crates.io/crates/chronowatch) | 0.1.0 | 0 | Desktop world clock, alarms, stopwatch, and timers with octagonal ana-digi and… |
-| 2026-12-31 16:20:36 | [canto-tokens](https://crates.io/crates/canto-tokens) | 1.0.0-rc.3 | 0 | Semantic palette roles with host-defined color values |
-| 2026-12-31 16:22:01 | [wavla](https://crates.io/crates/wavla) | 0.0.1 | 0 | Wavla — a minimal, readable full-stack language and deployment platform. Name r… |
-| 2026-12-31 16:22:16 | [basamento-core](https://crates.io/crates/basamento-core) | 0.1.0-beta.1 | 0 | The Basamento engine: a declarative RAG engine whose recipes you compare with y… |
+| 2026-12-31 16:23:28 | [basamento](https://crates.io/crates/basamento) | 0.1.0-beta.1 | 0 | A declarative RAG engine whose recipes you compare with your own questions, fro… |
+| 2026-12-31 16:23:53 | [wiretool](https://crates.io/crates/wiretool) | 0.0.0 | 0 | Placeholder. |
+| 2026-12-31 16:25:13 | [scheat](https://crates.io/crates/scheat) | 1.0.0 | 0 | Lossless compression that looks inside your files: PDF, ZIP/Office, PNG, JPEG,… |
+| 2026-12-31 16:26:02 | [bashkit-git](https://crates.io/crates/bashkit-git) | 0.0.0 | 0 | Placeholder. The git command for bashkit: real repositories on the virtual file… |
+| 2026-12-31 16:27:37 | [actions-tui](https://crates.io/crates/actions-tui) | 0.1.0 | 0 | Blazing-fast pure-Rust TUI for tracking GitHub Actions builds and logs |
+| 2026-12-31 16:27:53 | [open-audioctl-contract](https://crates.io/crates/open-audioctl-contract) | 1.0.0 | 0 | Versioned domain, UI primitive, localization, manifest, and DriverRpc v1 contra… |
+| 2026-12-31 16:27:55 | [open-audioctl-transport](https://crates.io/crates/open-audioctl-transport) | 1.0.0 | 0 | OS- and runtime-agnostic transport traits (RFCOMM, BLE GATT, USB HID, USB contr… |
+| 2026-12-31 16:27:59 | [docula-core](https://crates.io/crates/docula-core) | 0.1.0-beta.1 | 0 | Core primitives, geometry, and abstractions for the docula document intelligenc… |
+| 2026-12-31 16:28:02 | [open-audioctl-conformance](https://crates.io/crates/open-audioctl-conformance) | 1.0.0 | 0 | Automated v1 Draft 2020-12 schema, localization, stdio RPC, and safety conforma… |
+| 2026-12-31 16:28:02 | [docula-schema](https://crates.io/crates/docula-schema) | 0.1.0-beta.1 | 0 | JSON Schema to DFA compiler, autoregressive logits masking, and validation for… |
+| 2026-12-31 16:28:10 | [docula-compliance](https://crates.io/crates/docula-compliance) | 0.1.0-beta.1 | 0 | Compliance action tags, spatial blackout, and PII sanitization for docula |
+| 2026-12-31 16:28:18 | [docula-ingest](https://crates.io/crates/docula-ingest) | 0.1.0-beta.1 | 0 | PDF hierarchy inspection, font ToUnicode validation, and intelligent document r… |
+| 2026-12-31 16:28:25 | [docula-llm](https://crates.io/crates/docula-llm) | 0.1.0-beta.1 | 0 | LLM backend trait and schema-constrained generation for docula; backends with r… |
+| 2026-12-31 16:28:35 | [git-flow-ai](https://crates.io/crates/git-flow-ai) | 0.1.1 | 0 | An AI-first reimplementation of git-flow in Rust that streamlines agent coordin… |
+| 2026-12-31 16:28:43 | [open-audioctl-airoha](https://crates.io/crates/open-audioctl-airoha) | 1.0.0 | 0 | OS- and runtime-agnostic Airoha RACE framing and FOTA protocol library |
+| 2026-12-31 16:28:44 | [zenuro-autograd](https://crates.io/crates/zenuro-autograd) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
+| 2026-12-31 16:28:50 | [open-audioctl-driver-runtime](https://crates.io/crates/open-audioctl-driver-runtime) | 1.0.0 | 0 | Shared DriverRpc v1 stdio runtime, Tokio stream adapters, and firmware job help… |
+| 2026-12-31 16:28:52 | [reforge-aa-exec-test-result](https://crates.io/crates/reforge-aa-exec-test-result) | 0.1.0 | 0 | Replay the Debian AppArmor aa-exec test verdict and diagnostics using captured… |
+| 2026-12-31 16:29:01 | [open-audioctl-transport-linux](https://crates.io/crates/open-audioctl-transport-linux) | 1.0.0 | 0 | Linux platform transport adapters for open-audioctl drivers |
+| 2026-12-31 16:30:42 | [canto-theme](https://crates.io/crates/canto-theme) | 1.0.0-rc.3 | 0 | Canto semantic color tokens and layered component stylesheets |
+| 2026-12-31 16:38:48 | [docula-preprocess](https://crates.io/crates/docula-preprocess) | 0.1.0-beta.1 | 0 | Pure-Rust document rasterization, computer vision filters, and preprocessing fo… |
+| 2026-12-31 16:38:56 | [zenuro-data](https://crates.io/crates/zenuro-data) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
+| 2026-12-31 16:39:55 | [reforge-aa-cache-test-args](https://crates.io/crates/reforge-aa-cache-test-args) | 0.1.0 | 0 | Decode recorded Debian AppArmor aa_policy_cache regression arguments and reprod… |
+| 2026-12-31 16:40:48 | [canto-tree](https://crates.io/crates/canto-tree) | 1.0.0-rc.3 | 0 | Ordered child bounds and hit testing for retained Canto trees |
+| 2026-12-31 16:41:43 | [gish-agent](https://crates.io/crates/gish-agent) | 0.1.0 | 0 | A Unix-philosophy terminal agent harness backed by an editable JSONL context fi… |
+| 2026-12-31 16:43:31 | [open-audioctl-daemon](https://crates.io/crates/open-audioctl-daemon) | 1.0.0 | 0 | Vendor-agnostic session daemon and built-in system.audio provider for open-audi… |
+| 2026-12-31 16:44:14 | [coyote-vault-browser-wasm](https://crates.io/crates/coyote-vault-browser-wasm) | 0.2.8 | 0 | Zero-knowledge pure-Rust WebAssembly form classifier and honeypot detector for… |
+| 2026-12-31 16:44:30 | [fswtch-rs-tinyasr-src](https://crates.io/crates/fswtch-rs-tinyasr-src) | 0.20.0 | 0 | Vendored tinyasr source (Apache-2.0, upstream dkaraush/tinyasr at c2e03f26): li… |
+| 2026-12-31 16:44:33 | [coyote-vault-nm-host](https://crates.io/crates/coyote-vault-nm-host) | 0.2.8 | 0 | Zero-knowledge WebExtension Native Messaging stdio proxy for Coyote Vault |
+| 2026-12-31 16:44:35 | [fswtch-rs-tinyasr](https://crates.io/crates/fswtch-rs-tinyasr) | 0.20.0 | 0 | Standalone streaming speech recognition for FreeSWITCH Rust modules: tinyasr (Z… |
+| 2026-12-31 16:44:42 | [coyote-vault-uniffi](https://crates.io/crates/coyote-vault-uniffi) | 0.2.8 | 0 | Zero-knowledge UniFFI Rust mobile controller for Coyote Vault on iOS and Android |
+| 2026-12-31 16:46:10 | [claricle-ffi](https://crates.io/crates/claricle-ffi) | 0.1.0 | 0 | The one C ABI over the claricle hub models: the eikogram-svg SVG model (vectory… |
+| 2026-12-31 16:49:07 | [zenuro-metrics](https://crates.io/crates/zenuro-metrics) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
+| 2026-12-31 16:49:13 | [docula-vision-codes](https://crates.io/crates/docula-vision-codes) | 0.1.0-beta.1 | 0 | Pure-Rust optical code detection, 1D/2D barcode mapping, and financial QR parsi… |
+| 2026-12-31 16:50:54 | [canto-window](https://crates.io/crates/canto-window) | 1.0.0-rc.3 | 0 | Canto window services |
+| 2026-12-31 16:50:58 | [reforge-aa-access-test](https://crates.io/crates/reforge-aa-access-test) | 0.1.0 | 0 | Replay Debian AppArmor access regression arguments, Linux rwx masks and recorde… |
+| 2026-12-31 16:51:01 | [bevel-fonts](https://crates.io/crates/bevel-fonts) | 0.1.0 | 0 | Free pre-drawn bitmap font strikes for bevel apps |
+| 2026-12-31 16:54:44 | [syzygy-pq-sidecar](https://crates.io/crates/syzygy-pq-sidecar) | 1.0.0 | 0 | Post-Quantum CNSA 2.0 Sidecar SDK & CLI implementing FIPS 203 ML-KEM-1024, FIPS… |
+| 2026-12-31 16:55:16 | [syzygy-cbom-scan](https://crates.io/crates/syzygy-cbom-scan) | 1.0.0 | 0 | CycloneDX 1.6 Cryptography Bill of Materials (CBOM) Scanner, CNSA 2.0 / NIST SP… |
+| 2026-12-31 16:55:56 | [syzygy-fips-acvp-harness](https://crates.io/crates/syzygy-fips-acvp-harness) | 1.0.0 | 0 | Apache-2.0 offline NIST FIPS 203 (ML-KEM-1024), FIPS 204 (ML-DSA-87) & FIPS 205… |
+| 2026-12-31 16:56:24 | [syzygy-airs-mcp-firewall](https://crates.io/crates/syzygy-airs-mcp-firewall) | 1.0.0 | 0 | Apache-2.0 fail-closed MCP & Agentic AI tool-call firewall: prompt-injection (U… |
+| 2026-12-31 16:57:13 | [turncoat-core](https://crates.io/crates/turncoat-core) | 0.2.0 | 0 | Behavior diff engine for dependency updates |
+| 2026-12-31 16:58:02 | [retour-macros](https://crates.io/crates/retour-macros) | 0.4.0-beta.1 | 0 | Procedural macros for retour |
+| 2026-12-31 16:58:16 | [retour-ng](https://crates.io/crates/retour-ng) | 0.4.0-beta.1 | 0 | A cross-platform detour/retour library written in Rust |
+| 2026-12-31 16:59:06 | [open-audioctl-cli](https://crates.io/crates/open-audioctl-cli) | 1.0.0 | 0 | Command-line client for open-audioctl |
+| 2026-12-31 16:59:15 | [open-audioctl-sony](https://crates.io/crates/open-audioctl-sony) | 1.0.0 | 0 | OS-agnostic Sony MDR v2 and Airoha FOTA protocol library for open-audioctl |
+| 2026-12-31 16:59:17 | [zenuro-preprocess](https://crates.io/crates/zenuro-preprocess) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
+| 2026-12-31 16:59:47 | [docula-composer](https://crates.io/crates/docula-composer) | 0.1.0-beta.1 | 0 | Multi-shot document reconstruction and single-shot multi-document instance segm… |
+| 2026-12-31 17:01:01 | [canto-ui](https://crates.io/crates/canto-ui) | 1.0.0-rc.3 | 0 | Native Canto tree, layout, style, application and drawing adapters |
+| 2026-12-31 17:01:43 | [reforge-aa-at-secure](https://crates.io/crates/reforge-aa-at-secure) | 0.1.0 | 0 | Replay Debian AppArmor AT_SECURE transition test verdicts and LP64 diagnostics… |
+| 2026-12-31 17:04:25 | [rust-dleq](https://crates.io/crates/rust-dleq) | 0.1.0 | 0 | BIP-374 DLEQ (Discrete Log Equality) proof generation and verification |
+| 2026-12-31 17:04:52 | [turncoat](https://crates.io/crates/turncoat) | 0.2.0 | 0 | A behavior changelog for every dependency update |
+| 2026-12-31 17:05:43 | [aemacs-index](https://crates.io/crates/aemacs-index) | 0.2.0 | 0 | Deterministic 4-layer code-intelligence, graph-ranking (PPR/Leiden), SCIP/LSP c… |
+| 2026-12-31 17:05:46 | [ax-cli](https://crates.io/crates/ax-cli) | 0.2.0 | 0 | Standalone CLI and stdio JSON-RPC MCP server (`ax`) for the aemacs-index engine. |
+| 2026-12-31 17:06:45 | [leno](https://crates.io/crates/leno) | 0.1.0 | 0 | Headless UI behaviors and patterns for Rust, with no framework dependency |
+| 2026-12-31 17:06:50 | [leno-theme](https://crates.io/crates/leno-theme) | 0.1.0 | 0 | Framework-independent colors, type, dimensions and motion for Leno controls |
+| 2026-12-31 17:06:54 | [leno-gpui](https://crates.io/crates/leno-gpui) | 0.1.0 | 0 | GPUI bindings for Leno behaviors |
+| 2026-12-31 17:06:59 | [leno-cli](https://crates.io/crates/leno-cli) | 0.1.0 | 0 | Adds Leno components to a Rust app and keeps them up to date |
+| 2026-12-31 17:09:23 | [open-audioctl-technics](https://crates.io/crates/open-audioctl-technics) | 1.0.0 | 0 | OS-agnostic Airoha/Panasonic RACE protocol, PEQ, keymap, and SDM FOTA library f… |
+| 2026-12-31 17:09:29 | [zenuro-classic](https://crates.io/crates/zenuro-classic) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
+| 2026-12-31 17:09:49 | [wt-engine-core](https://crates.io/crates/wt-engine-core) | 0.2.0 | 0 | Core configuration, state types, and token budgets for wt |
+| 2026-12-31 17:09:51 | [wt-engine-exec](https://crates.io/crates/wt-engine-exec) | 0.2.0 | 0 | Command execution, secret redaction, output reduction, and service supervision… |
+| 2026-12-31 17:09:51 | [wt-engine-store](https://crates.io/crates/wt-engine-store) | 0.2.0 | 0 | SQLite workspace store, port leases, and trust ledger for wt |
+| 2026-12-31 17:09:52 | [wt-engine-sys](https://crates.io/crates/wt-engine-sys) | 0.2.0 | 0 | macOS APFS cloning, Git worktree plumbing, dependency caches, and Docker Compos… |
+| 2026-12-31 17:09:54 | [wt-engine](https://crates.io/crates/wt-engine) | 0.2.0 | 0 | Git worktree workspace management and MCP tools for macOS |
+| 2026-12-31 17:10:14 | [docula-domains](https://crates.io/crates/docula-domains) | 0.1.0-beta.1 | 0 | Standard domain vertical schemas, DocuValidate rules, extensible macros, and op… |
+| 2026-12-31 17:11:09 | [canto-canvas](https://crates.io/crates/canto-canvas) | 1.0.0-rc.3 | 0 | Native Rust UI with declarative views, CSS layout, animation and wgpu rendering |
+| 2026-12-31 17:12:09 | [spacy-resf-community-pipeline](https://crates.io/crates/spacy-resf-community-pipeline) | 1.0.0 | 0 | Community multilingual pipeline metadata registry, SHA-256 integrity verifier,… |
+| 2026-12-31 17:13:24 | [bitcoin2050-obfuscation](https://crates.io/crates/bitcoin2050-obfuscation) | 1.0.0 | 0 | Masks files as Bitcoin nodes mask theirs, so that no antivirus takes them for a… |
+| 2026-12-31 17:13:34 | [bitcoin2050-timed-stream](https://crates.io/crates/bitcoin2050-timed-stream) | 1.0.0 | 0 | TCP reads and writes that give up in time and lose no byte, on Windows too. |
+| 2026-12-31 17:13:42 | [bitcoin2050-zmtp](https://crates.io/crates/bitcoin2050-zmtp) | 1.0.0 | 0 | Publish and receive ZeroMQ messages without libzmq: ZMTP 3.1 in plain Rust. |
+| 2026-12-31 17:13:49 | [bitcoin2050-ipc](https://crates.io/crates/bitcoin2050-ipc) | 1.0.0 | 0 | Talk to a Bitcoin node through its Unix socket: block templates, tips, RPC. |
+| 2026-12-31 17:13:55 | [bitcoin2050-mempool-cluster](https://crates.io/crates/bitcoin2050-mempool-cluster) | 1.0.0 | 0 | Finds the order of dependent transactions that earns a miner the most. |
+| 2026-12-31 17:14:36 | [metamath-pest-parser](https://crates.io/crates/metamath-pest-parser) | 0.1.2 | 0 | A parser for the Metamath language, implemented using pest |
+| 2026-12-31 17:14:39 | [latex-to-unicode-c-api](https://crates.io/crates/latex-to-unicode-c-api) | 0.1.1 | 0 | C ABI shared library for latex-to-unicode (for LuaJIT FFI in Neovim). |
+| 2026-12-31 17:14:47 | [latex-to-unicode-wasm](https://crates.io/crates/latex-to-unicode-wasm) | 0.1.1 | 0 | WebAssembly bindings for latex-to-unicode. |
+| 2026-12-31 17:15:44 | [jsonz-cli](https://crates.io/crates/jsonz-cli) | 0.0.0 | 0 | Safe, DoS-bounded JSON, JSONC, JSON5, and JSONL command-line tool backed by jso… |
+| 2026-12-31 17:15:46 | [velvetmp3](https://crates.io/crates/velvetmp3) | 0.1.0 | 0 | Velvet MP3, an MPEG-1 Layer III encoder |
+| 2026-12-31 17:15:48 | [reforge-aa-capability-cases](https://crates.io/crates/reforge-aa-capability-cases) | 0.1.0 | 0 | Reconstruct ordered case labels and expected outcomes for archived Debian AppAr… |
+| 2026-12-31 17:19:22 | [open-audioctl-razer](https://crates.io/crates/open-audioctl-razer) | 1.0.0 | 0 | OS-agnostic Razer V4 HID/BLE and Airoha FOTA protocol library for open-audioctl |
+| 2026-12-31 17:19:41 | [zenuro-loss](https://crates.io/crates/zenuro-loss) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
 
 ## Data source
 
