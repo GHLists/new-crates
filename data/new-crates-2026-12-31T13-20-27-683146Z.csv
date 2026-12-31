@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T12:19:10.55763Z,mimop-stm32h743,0.1.0,0,0,https://github.com/sksat/mimop,STM32H743 and STM32H753 SoC emulator (Cortex-M7) for the mimop microcontroller emulator
+2026-12-31T12:19:45.1759Z,bareapk-mem,0.1.0,0,0,https://github.com/loruorg/bareapk,"Memory of a BareAPK session: an allocator that gives pages back, names for what is in use, and work for idle times."
+2026-12-31T12:19:55.20241Z,bareapk-apk,0.1.0,0,0,https://github.com/loruorg/bareapk,"Reader for Android APK files: ZIP, binary XML, resources.arsc, manifest, signatures and split archives."
+2026-12-31T12:20:06.431466Z,bareapk-gfx,0.1.0,0,0,https://github.com/loruorg/bareapk,"2D drawing, text layout and picture files for BareAPK, in pure Rust."
+2026-12-31T12:20:16.806749Z,fraktor-persistence-testkit,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,In-memory persistence plugins and fault-injection hooks for fraktor-rs
+2026-12-31T12:20:17.424408Z,bareapk-gl,0.1.0,0,0,https://github.com/loruorg/bareapk,"EGL and OpenGL ES for Android apps in BareAPK, on graphics cards with wgpu or on the processor."
+2026-12-31T12:20:26.413223Z,bareapk-pdf,0.1.0,0,0,https://github.com/loruorg/bareapk,"Writes drawing calls of Android canvases as PDF files, and draws PDF pages into bitmaps, in pure Rust."
+2026-12-31T12:21:55.7679Z,jz,0.1.0,0,0,https://github.com/TravBuildsSick/jz,"cat with semantic syntax highlighting, via LSP or tree-sitter"
+2026-12-31T12:21:57.442758Z,thin-rust-x509,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Strict DER reader for X.509 certificates; the first usable version follows
+2026-12-31T12:24:04.380706Z,agentuplink-fs-provider,0.2.0,0,0,https://github.com/andymac4182/agentuplink,Confined read-only 9P2000.L provider: the gate-4 dispatcher between the session state machine and the OS-confined resolver
+2026-12-31T12:25:35.834341Z,mulciber-visibility,0.1.0,0,0,https://github.com/fairhill1/mulciber,"What's in sight in a place made of rooms: the rooms seen through the openings between them, the part of the view each is seen through, and what's in them"
+2026-12-31T12:28:01.247538Z,life-replay-cert,0.1.1,0,0,https://github.com/SuperInstance/life-replay-cert,"A device certificate for one whole life replayed across devices: it names the GPU, re-derives the first-life bandit chain on the CPU, and certifies that the GPU's 100 launches reproduced that chain b…"
+2026-12-31T12:28:19.89248Z,canto-data-grid,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Virtual grids, column paging, sorting and stable cell selection"
+2026-12-31T12:28:23.24189Z,shukla-panchang,0.1.1,0,0,https://github.com/sandeep-miriyala/shukla-panchang,"A Hindu luni-solar calendar (panchangam) engine — tithi, nakshatra, yoga, karana, rashi, sunrise/sunset, Rahu-kalam and more, from first-principles astronomical formulae. Also known as పంచాంగం in Tel…"
+2026-12-31T12:29:38.566219Z,mimop-stm32l476,0.1.0,0,0,https://github.com/sksat/mimop,STM32L476 SoC emulator (Cortex-M4F) for the mimop microcontroller emulator
+2026-12-31T12:30:14.893942Z,fraktor-remote-domain,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Pure no_std domain models and decision logic for the fraktor-rs Artery remote kernel
+2026-12-31T12:31:20.996357Z,isotrip-events,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,"Placeholder: the name is held for the isotrip-events crate, which the isotrip 0.3.0 release publishes."
+2026-12-31T12:31:26.750455Z,gatel-cgi,0.4.0,0,0,,Supervised process CGI exchange primitives for Gatel
+2026-12-31T12:31:28.74013Z,gatel-scgi,0.4.0,0,0,,Optional SCGI transport for Gatel
+2026-12-31T12:31:55.92855Z,gatel-tls,0.4.0,0,0,https://github.com/salvo-rs/gatel,"Gatel's TLS transport, certificate store and development certificate authority"
+2026-12-31T12:32:12.927853Z,padwarp,0.2.0,0,0,https://github.com/TheBrunoRM/padwarp,"Lightweight, low-latency single-binary UDP gamepad forwarder for LAN (Windows ViGEmBus & Linux uinput)"
+2026-12-31T12:32:13.461726Z,gatel-state,0.4.0,0,0,https://github.com/salvo-rs/gatel,"Gatel's mutable runtime state: endpoints, health, balancing and connection pools"
+2026-12-31T12:32:29.094004Z,gatel-http,0.4.0,0,0,https://github.com/salvo-rs/gatel,"Gatel's HTTP data plane: listeners, routing, and the reverse proxy terminal"
+2026-12-31T12:34:14.028039Z,agentuplink-mcp-export,0.2.0,0,0,https://github.com/andymac4182/agentuplink,Device-side MCP exports (fixed local Streamable HTTP server or supervised stdio child) over http-forward/1
+2026-12-31T12:35:47.172794Z,wispcore,0.1.0-alpha.1,0,0,https://github.com/wispcore/wisp,Wisp Engine: a display-list renderer for small screens
+2026-12-31T12:36:20.872878Z,bitnum_core,0.1.0,0,0,https://github.com/don-gik/bitnum,"A core library for bitnum, a const evaluation crate."
+2026-12-31T12:36:22.60008Z,bitnum,0.1.0,0,0,https://github.com/don-gik/bitnum,"bitnum, a const evaluation crate."
+2026-12-31T12:37:24.688365Z,nightbarn-bot,0.2.6,0,0,https://github.com/awais-amjed/rift-bot-sdk-rust,"Write a bot for Nightbarn in Rust: commands, replies, live panels, DMs, and voice"
+2026-12-31T12:38:25.425201Z,canto-editor,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Unicode document editing, multi-caret selections, formatting and undo"
+2026-12-31T12:38:57.23751Z,llama-swap-top,0.1.1,0,0,https://github.com/h0ru5/llama-swap-top,"Terminal view of llama-swap servers: loaded models, running requests with live tok/s, ComfyUI progress"
+2026-12-31T12:39:39.55376Z,recognition-cert,0.1.1,0,0,https://github.com/SuperInstance/recognition-cert,"A recognition certificate: it classifies a within-architecture recognition event into a closed vocabulary, re-derives that verdict instead of trusting it, and refuses a certificate whose frozen contr…"
+2026-12-31T12:40:06.01331Z,mimop-xiao-ch32x035,0.1.0,0,0,https://github.com/sksat/mimop,XIAO CH32X035 board profile for the mimop CH32X035 emulator
+2026-12-31T12:40:16.343836Z,gatel-wal,0.4.0,0,0,https://github.com/salvo-rs/gatel,"Gatel journal, durable checkpoints and offline recovery"
+2026-12-31T12:42:49.127778Z,physiqz,0.0.1,0,0,https://github.com/bayramkotan/physiqz,"Physics simulation engine: validated models, unit-checked scenarios, sweeps and uncertainty analysis"
+2026-12-31T12:43:37.238625Z,roka-dns,0.1.1,0,0,https://github.com/tako-sh/roka,Bounded waiting for temporary resolver failures while the guest network starts
+2026-12-31T12:44:24.142762Z,eval-seal,0.1.0,0,0,https://github.com/SuperInstance/eval-seal,"Zero-dep attempt sealing + workdir-currency receipts: seal a workdir at attempt-end, verify later, attribute drift (straggler/flush/second-writer) with a straggler-heuristic report"
+2026-12-31T12:44:25.488654Z,agentuplink-sealed,0.2.0,0,0,https://github.com/andymac4182/agentuplink,"An encrypted connection between an app and a machine, inside the one a relay carries"
+2026-12-31T12:45:48.682094Z,rust-model-inference,0.1.0,0,0,https://github.com/Liyulingyue/rust-model-inference,"Zero-allocation, mmap zero-copy LLM inference engine in pure Rust"
+2026-12-31T12:48:31.23499Z,canto-clipboard,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Text clipboard adapter for Canto documents
+2026-12-31T12:50:13.755534Z,stylot-atoms,0.26.0,0,0,https://github.com/glory-rs/stylot,Interned strings for the Stylot CSS engine
+2026-12-31T12:50:14.529146Z,fraktor-remote-port,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,no_std sans-IO port traits for the fraktor-rs Artery remote kernel
+2026-12-31T12:50:34.537488Z,mimop-xiao-nrf52840,0.1.0,0,0,https://github.com/sksat/mimop,Board profile for the Seeed Studio XIAO nRF52840 board
+2026-12-31T12:52:23.033568Z,clogd,0.1.0,0,0,https://github.com/clogd/clogd-rust,CLOGD (Compact Log Directives): logging configuration from LOG_* environment variables.
+2026-12-31T12:52:28.128528Z,clogd-log,0.1.0,0,0,https://github.com/clogd/clogd-rust,CLOGD (Compact Log Directives) for the log crate.
+2026-12-31T12:54:09.121746Z,rafna,26.12.31001,0,0,https://github.com/Pengeszikra/afenestra,Afenestra's Rust terminal workspace with split panes and an optional afna graphics bridge
+2026-12-31T12:54:31.84382Z,cstm,0.6.0,0,0,https://github.com/the-fabri/cstm,Local direct messaging between agent sessions
+2026-12-31T12:54:42.563674Z,agentuplink-exit-node,0.2.0,0,0,https://github.com/andymac4182/agentuplink,Mutually authenticated outbound agent tunnel CLI and client runtime
+2026-12-31T12:56:43.587499Z,remote-control,0.1.1,0,0,https://github.com/nilsmartel/remote-control,"Use phones as remotes for your game, over the local network, with no app to install."
+2026-12-31T12:58:36.7957Z,canto-ime,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Grapheme-safe preedit text and IME cursor ranges
+2026-12-31T13:00:14.024767Z,stylot-static-refs,0.26.0,0,0,https://github.com/glory-rs/stylot,Runtime preferences for the Stylot CSS engine
+2026-12-31T13:00:14.26279Z,fraktor-remote-adaptor-std,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,"Standard library TCP, timer, clock, and flight recorder adaptors for fraktor-rs remote"
+2026-12-31T13:01:02.674114Z,mimop-xiao-rp2040,0.1.0,0,0,https://github.com/sksat/mimop,Seeed Studio XIAO RP2040 board profile for the mimop RP2040 emulator
+2026-12-31T13:01:39.920482Z,afenestra,26.12.31002,0,0,https://github.com/Pengeszikra/afenestra,Afenestra's Rust terminal workspace with split panes and an optional afna graphics bridge
+2026-12-31T13:05:26.935726Z,bareapk-os,0.1.0,0,0,https://github.com/loruorg/bareapk,"The Linux that Android apps see in BareAPK: files, descriptors, pipes, sockets, epoll and shared memory on every host."
+2026-12-31T13:05:38.820661Z,bareapk-image,0.1.0,0,0,https://github.com/loruorg/bareapk,Makes the platform files that BareAPK needs from an official Android system image package.
+2026-12-31T13:05:54.004083Z,bareapk-shell,0.1.0,0,0,https://github.com/loruorg/bareapk,"The shell of a BareAPK device: sh, file and text commands, and Android's am, pm, input, dumpsys, logcat and others."
+2026-12-31T13:06:06.462078Z,deltalake-kernel-executor,2.0.0,0,0,https://github.com/delta-io/delta.rs,DataFusion-backed executor for delta-kernel declarative plans
+2026-12-31T13:06:12.712304Z,bareapk-vm,0.1.0,0,0,https://github.com/loruorg/bareapk,"Runtime for Android DEX bytecode: heap, class linker, interpreter and threads."
+2026-12-31T13:08:43.316221Z,canto-syntax,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Line highlighting and optional incremental Rust and Markdown analysis
+2026-12-31T13:10:13.322096Z,stylot-malloc-size-of,0.26.0,0,0,https://github.com/glory-rs/stylot,Heap memory measurement for the Stylot CSS engine
+2026-12-31T13:10:15.046784Z,fraktor-remote-adaptor-tokio,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,"Tokio async TCP, timer, and clock adaptors for fraktor-rs remote"
+2026-12-31T13:10:47.697023Z,bareapk-web,0.1.0,0,0,https://github.com/loruorg/bareapk,"Web pages for BareAPK: a browser of the computer without a window, or a small engine in pure Rust."
+2026-12-31T13:11:30.760149Z,mimop-xiao-rp2350,0.1.0,0,0,https://github.com/sksat/mimop,Seeed Studio XIAO RP2350 board profile for the mimop RP2350 emulator
+2026-12-31T13:18:50.169814Z,canto-editor-view,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Window events and retained native rendering for Canto documents
+2026-12-31T13:19:32.02185Z,kira-enrichment,0.2.0,0,0,https://github.com/ARyaskov/kira-enrichment,Offline functional enrichment for gene lists and complete ranked gene profiles
+2026-12-31T13:20:10.651816Z,fogline-flows,0.3.0,0,0,https://github.com/fogline-dev/fogline,"Pull request briefings, merge gates and self-checks, shared by the fogline CLI and servers."
+2026-12-31T13:20:19.707911Z,gatel-engine,0.4.0,0,0,https://github.com/salvo-rs/gatel,"Embeddable Gatel host, generation transactions and resource lifecycle"
+2026-12-31T13:20:21.099146Z,fraktor-remote-kernel,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Sans-IO Artery remoting kernel for fraktor-rs
