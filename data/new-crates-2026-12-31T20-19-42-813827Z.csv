@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T19:19:58.509878Z,zenuro,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T19:20:40.388944Z,cargo-headway,0.2.0-beta.1,0,0,https://github.com/BoringInfraCo/headway,"Measure Rust builds, compare configurations, and review verified optimizations for your workspace."
+2026-12-31T19:21:00.176539Z,vcd-facts,0.1.0,0,0,https://github.com/SuperInstance/vcd-facts,Read an Icarus Verilog VCD and emit timed scalar signal facts.
+2026-12-31T19:22:05.330836Z,kred,0.1.0,0,0,https://github.com/reece/kred,Resolve kred:// URIs to credentials in Keeper and other vaults
+2026-12-31T19:22:44.031929Z,bitcoin2050-utxo-store,1.0.0,0,0,https://github.com/bitcoin-2050/utxo-store,"Keeps the unspent coins of Bitcoin on disk: apply a block, undo it, find a coin."
+2026-12-31T19:23:16.339612Z,vrc-keyscan,1.0.0,0,0,https://github.com/pycoda/vrc-keyscan,Decrypt Unity 6 VRChat avatar bundles (__data) on Linux by scanning Proton memory for AES-256-GCM keys.
+2026-12-31T19:23:21.424925Z,lumora-iced-tiny-skia,0.14.0,0,0,https://github.com/Almanakh/lumora-iced,"A software renderer for iced on top of tiny-skia (a part of lumora-iced, a fork of iced)"
+2026-12-31T19:31:00.853536Z,nmea-zda,0.1.0,0,0,https://github.com/SuperInstance/nmea-zda,Lift NMEA 0183 ZDA date-time sentences into integer ground facts with source identity.
+2026-12-31T19:31:51.11777Z,solarix-cli,0.2.0,0,0,https://github.com/JudahAragao/solarix,"Solarix host development workflow, scaffold, supervisor and dev protocol."
+2026-12-31T19:33:13.25742Z,bitcoin2050-block-codec,1.0.0,0,0,https://github.com/bitcoin-2050/block-codec,"Packs a Bitcoin block into fewer bytes, and gives the exact same block back."
+2026-12-31T19:33:21.144473Z,lumora-iced-wgpu,0.14.0,0,0,https://github.com/Almanakh/lumora-iced,"A renderer for iced on top of wgpu (a part of lumora-iced, a fork of iced)"
+2026-12-31T19:34:03.799934Z,reed-solomon-mlir,0.1.0,0,0,https://github.com/HJLebbink/reed-solomon-mlir,"Fast Reed-Solomon erasure coding, with SIMD kernels for x86-64 and arm64"
+2026-12-31T19:34:45.029589Z,reforge-aa-dbus-service,0.1.2,0,0,,"Preview Debian AppArmor D-Bus regression service startup arguments, replies and shutdown diagnostics without connecting."
+2026-12-31T19:35:37.638905Z,hasard-rfid-rc522,0.1.0,0,0,https://github.com/jorgeandrecastro/hasard-rfid-rc522,"Async no_std SPI driver for MFRC522 (RFID-RC522) readers: ISO 14443A, MIFARE Classic and NTAG, for RISC-V (Hasard) or Embassy on ARM."
+2026-12-31T19:37:24.334139Z,picrg,0.1.1,0,0,https://github.com/MohibShaikh/picrg,ripgrep for the text inside your images
+2026-12-31T19:40:54.244252Z,id_vnixq,0.1.0,0,0,https://github.com/Industrial/id_vnixq,"vnixq: JSON/attrpath queries (get, has-attrs, subset, force-path, normalize, diff) and Nix store path-info, on id_effect"
+2026-12-31T19:40:59.873057Z,nmea-mtw,0.1.0,0,0,https://github.com/SuperInstance/nmea-mtw,Lift NMEA 0183 MTW water-temperature sentences into ground facts with source identity.
+2026-12-31T19:43:20.559542Z,lumora-iced-renderer,0.14.0,0,0,https://github.com/Almanakh/lumora-iced,"The official renderer for iced (a part of lumora-iced, a fork of iced)"
+2026-12-31T19:43:40.128695Z,bitcoin2050-snapshot,1.0.0,0,0,https://github.com/bitcoin-2050/snapshot,"Reads, checks and writes the snapshots of unspent coins that Bitcoin nodes make (dumptxoutset)."
+2026-12-31T19:43:49.508042Z,bokeh-contour,0.1.0,0,0,https://github.com/bokeh/contour,Isolines and filled bands on structured grids and unstructured triangles
+2026-12-31T19:45:03.419739Z,template-press-core,6.0.1,0,0,https://github.com/smorinlabs/template-press-rs,"Core domain models, ports, services, and error catalog for Template Press."
+2026-12-31T19:45:05.448572Z,template-press,6.0.1,0,0,https://github.com/smorinlabs/template-press-rs,"Standalone Rust library for Template Press: domain models, ports, services, and optional HTTP, config, and keychain adapters."
+2026-12-31T19:45:07.495252Z,template-press-cli,6.0.1,0,0,https://github.com/smorinlabs/template-press-rs,CLI binary (`press`) and terminal front end for Template Press.
+2026-12-31T19:51:00.209404Z,nmea-gsa,0.1.0,0,0,https://github.com/SuperInstance/nmea-gsa,Lift NMEA 0183 GSA GNSS DOP and active-satellite sentences into ground facts with source identity.
+2026-12-31T19:53:22.132978Z,lumora-iced-winit,0.14.0,0,0,https://github.com/Almanakh/lumora-iced,"A runtime for iced on top of winit (a part of lumora-iced, a fork of iced)"
+2026-12-31T19:53:35.856949Z,continuum-verification,0.1.0,0,0,https://github.com/bigwalkdoe/continuum,Evidence-gated verification lifecycle with seven-state memory state machine for Continuum
+2026-12-31T19:53:59.504509Z,continuum-mcp,0.1.0,0,0,https://github.com/bigwalkdoe/continuum,MCP JSON-RPC stdio server with 24 tools for memory lifecycle and sync replication in Continuum
+2026-12-31T19:54:02.111861Z,bitcoin2050-swiftsync,1.0.0,0,0,https://github.com/bitcoin-2050/swiftsync,"SwiftSync for Bitcoin: validate blocks in any order, without a set of coins (BIP455, BIP456, BIP457)."
+2026-12-31T19:55:26.68227Z,continuum-admin-api,0.1.0,0,0,https://github.com/bigwalkdoe/continuum,"Axum-based admin API for workspace, device, and memory management with PostgreSQL persistence in Continuum"
+2026-12-31T19:55:48.233874Z,eikopixel-webp,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram WebP codec: pure-Rust static-image decode and encode over the eikopixel raster super-model
+2026-12-31T19:58:07.007922Z,shallguard-ts,0.1.0,0,0,https://github.com/shallguard/shallguard-rs,TypeScript and JavaScript syntax walks and type checks for ShallGuard
+2026-12-31T19:59:34.637899Z,ralsei,0.0.1,0,0,https://github.com/semismash/Ralsei,Cycle-level microarchitecture modeling framework in Rust (early development)
+2026-12-31T19:59:57.490918Z,landmark-frontend,0.1.1,0,0,https://github.com/landmark-lang/compiler.git,"The Landmark compiler, package manager and SDK installer"
+2026-12-31T20:01:00.647062Z,nmea-vhw,0.1.0,0,0,https://github.com/SuperInstance/nmea-vhw,Lift NMEA 0183 VHW water-speed and heading sentences into ground facts with source identity.
+2026-12-31T20:02:37.907544Z,cygnus-rustcrypto,0.1.0,0,0,https://github.com/vonmusl/cygnus,"A cryptographic backend for cygnus in Rust alone, on RustCrypto: X25519MLKEM768 and X25519, ChaCha20-Poly1305 and AES-GCM, every secret from the application's generator"
+2026-12-31T20:02:53.142029Z,id_vdrv,0.1.0,0,0,https://github.com/Industrial/id_vdrv,"vdrv: Nix derivations (ATerm and JSON) parsed and projected, and content-addressed store paths, on id_effect and id_vstore"
+2026-12-31T20:03:06.275255Z,eikopixel-tiff,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram TIFF codec: pure-Rust baseline decode and encode over the eikopixel raster super-model
+2026-12-31T20:03:19.99087Z,lumora-iced-test,0.14.0,0,0,https://github.com/Almanakh/lumora-iced,"A library for testing iced applications in headless mode (a part of lumora-iced, a fork of iced)"
+2026-12-31T20:04:27.834787Z,bitcoin2050-validation,1.0.0,0,0,https://github.com/bitcoin-2050/validation,"Is this block valid? The rules of Bitcoin on whole blocks and whole chains, on all the cores of the machine."
+2026-12-31T20:05:56.116858Z,eikopixel-gif,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram GIF codec: pure-Rust first-frame decode and single-frame indexed encode over the eikopixel raster super-model
+2026-12-31T20:06:24.305479Z,trainformer,0.1.0,0,0,https://github.com/fntune/trainformer,Rust companion crate for trainformer — experiment config provenance (xp_sig) and core training types
+2026-12-31T20:07:46.410039Z,eikopixel-bmp,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram BMP codec: pure-Rust 24/32-bit BMP decode and encode over the eikopixel raster super-model
+2026-12-31T20:11:00.093864Z,nmea-gsv,0.1.0,0,0,https://github.com/SuperInstance/nmea-gsv,Lift one NMEA 0183 GSV satellites-in-view sentence into integer ground facts.
+2026-12-31T20:11:33.74779Z,eikopixel-jpeg,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram JPEG codec: pure-Rust decode and encode over the eikopixel raster super-model
+2026-12-31T20:13:21.060975Z,lumora-iced-widget,0.14.0,0,0,https://github.com/Almanakh/lumora-iced,"The built-in widgets for iced (a part of lumora-iced, a fork of iced)"
+2026-12-31T20:14:49.925293Z,bitcoin2050-block-template,1.0.0,0,0,https://github.com/bitcoin-2050/block-template,"The next Bitcoin block to mine: the transactions that pay the most, in a block nodes will accept."
+2026-12-31T20:15:35.264288Z,fft-sharp,0.1.0,0,0,https://github.com/danalec/fft,Exact rational linear circuits and #![no_std] zero-alloc SIMD/SWAR kernels for Theta(n sqrt(log n)) Fourier and Walsh-Hadamard transforms
+2026-12-31T20:17:03.078066Z,open-npu-client,0.8.0,0,0,https://github.com/kindlingai/open-npu,"The C functions of the maix2027 vendor runtime, for kernels that run in an npu-sim server"
+2026-12-31T20:17:03.670134Z,open-npu-tinyc,0.8.0,0,0,https://github.com/kindlingai/open-npu,"Kernel compiler, assembler and disassembler for maix2027 .axmodel files"
+2026-12-31T20:17:04.543369Z,open-npu-bench,0.8.0,0,0,https://github.com/kindlingai/open-npu,Benchmark and correctness test for .axmodel kernels on maix2027 devices
+2026-12-31T20:17:04.984481Z,open-npu-prof,0.8.0,0,0,https://github.com/kindlingai/open-npu,"NPU use reports, timelines and .axmodel instruction counts for maix2027"
+2026-12-31T20:17:05.351981Z,open-npu-sim,0.8.0,0,0,https://github.com/kindlingai/open-npu,"Functional and latency simulator for maix2027 kernels, with a server for programs that use the vendor runtime"

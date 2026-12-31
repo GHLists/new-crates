@@ -8,77 +8,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 19:18 UTC
+## Latest list — 2026-12-31 20:19 UTC
 
-New crates published between 2026-12-31 18:18 UTC and 2026-12-31 19:18 UTC.
+New crates published between 2026-12-31 19:18 UTC and 2026-12-31 20:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-31T19-18-36-552176Z.csv)
+[Full CSV](data/new-crates-2026-12-31T20-19-42-813827Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-31 18:19:07 | [reforge-aa-dbus-verdict](https://crates.io/crates/reforge-aa-dbus-verdict) | 0.1.0 | 0 | Replay Debian AppArmor D-Bus log comparison diagnostics and test outcomes from… |
-| 2026-12-31 18:19:07 | [kumbukumbu-rag-sdk-rust](https://crates.io/crates/kumbukumbu-rag-sdk-rust) | 0.1.0 | 0 | Async Rust client for the Kumbukumbu RAG server |
-| 2026-12-31 18:20:48 | [zenuro-transformer](https://crates.io/crates/zenuro-transformer) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 18:21:15 | [band-core](https://crates.io/crates/band-core) | 0.1.0-alpha.1 | 0 | Protocol core for band: state machines with no I/O |
-| 2026-12-31 18:21:18 | [band](https://crates.io/crates/band) | 0.1.0-alpha.1 | 0 | Self-organizing hosts over a gossip mesh, with claims in place of a control pla… |
-| 2026-12-31 18:23:11 | [iuse](https://crates.io/crates/iuse) | 0.2.1 | 0 | I USE <DISTRO> BTW: ASCII-art banners for 454 distros and 109 DEs/WMs |
-| 2026-12-31 18:25:23 | [cava-rs](https://crates.io/crates/cava-rs) | 0.2.1 | 0 | Audio visualizer bars in your terminal, in Rust |
-| 2026-12-31 18:27:23 | [graphix-package-netidx-admin](https://crates.io/crates/graphix-package-netidx-admin) | 1.0.0 | 0 | netidx administration from Graphix: the admin-plane query/action API and intera… |
-| 2026-12-31 18:28:17 | [docula](https://crates.io/crates/docula) | 0.1.0-beta.1 | 0 | Document reading toolkit: PDF and office files, optional native OCR, receipt pa… |
-| 2026-12-31 18:28:23 | [docula-cli](https://crates.io/crates/docula-cli) | 0.1.0-beta.1 | 0 | Terminal command-line utility for the docula document intelligence engine |
-| 2026-12-31 18:28:32 | [idiomatic-sh-ryo-binding-starlark-runtime](https://crates.io/crates/idiomatic-sh-ryo-binding-starlark-runtime) | 0.0.0 | 0 | Placeholder release to enable crates.io OIDC Trusted Publishing for idiomatic-s… |
-| 2026-12-31 18:30:25 | [bitcoin2050-consensus](https://crates.io/crates/bitcoin2050-consensus) | 1.0.0 | 0 | Is this Bitcoin block header valid? Every header rule, the difficulty, the subs… |
-| 2026-12-31 18:30:33 | [bitcoin2050-compact-encoding](https://crates.io/crates/bitcoin2050-compact-encoding) | 1.0.0 | 0 | Writes the numbers, amounts and scripts of Bitcoin in few bytes, and reads them… |
-| 2026-12-31 18:31:00 | [zenuro-vision](https://crates.io/crates/zenuro-vision) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 18:31:10 | [lumora-iced-core](https://crates.io/crates/lumora-iced-core) | 0.14.0 | 0 | The essential ideas of iced (a part of lumora-iced, a fork of iced) |
-| 2026-12-31 18:31:15 | [lumora-iced-cryoglyph](https://crates.io/crates/lumora-iced-cryoglyph) | 0.14.0 | 0 | Fast, simple 2D text rendering for wgpu. A fork of glyphon for iced (a part of… |
-| 2026-12-31 18:31:18 | [lumora-iced-beacon](https://crates.io/crates/lumora-iced-beacon) | 0.14.0 | 0 | A client/server protocol to monitor and supervise iced applications (a part of… |
-| 2026-12-31 18:31:22 | [lumora-iced-futures](https://crates.io/crates/lumora-iced-futures) | 0.14.0 | 0 | Commands, subscriptions, and future executors for iced (a part of lumora-iced,… |
-| 2026-12-31 18:31:25 | [lumora-iced-highlighter](https://crates.io/crates/lumora-iced-highlighter) | 0.14.0 | 0 | A syntax highlighter for iced (a part of lumora-iced, a fork of iced) |
-| 2026-12-31 18:33:18 | [reforge-aa-dbus-log](https://crates.io/crates/reforge-aa-dbus-log) | 0.1.0 | 0 | Format comparable AppArmor D-Bus regression log lines from captured message fie… |
-| 2026-12-31 18:33:19 | [lumora-iced-selector](https://crates.io/crates/lumora-iced-selector) | 0.14.0 | 0 | A set of abstractions for selecting data from the widget tree (a part of lumora… |
-| 2026-12-31 18:33:57 | [prereg](https://crates.io/crates/prereg) | 0.1.2 | 0 | Zero-dep commit-before-reveal ledger: hash-chained pre-registrations, reveal-ga… |
-| 2026-12-31 18:37:12 | [oxishark-mcp](https://crates.io/crates/oxishark-mcp) | 0.3.0 | 0 | Read-only MCP server for packet captures: connections, protocol logs, packets a… |
-| 2026-12-31 18:39:19 | [coeus-accelerator](https://crates.io/crates/coeus-accelerator) | 0.45.1 | 0 | Generic Coeus integration layer for Hephaestus device providers. |
-| 2026-12-31 18:41:03 | [bitcoin2050-p2p](https://crates.io/crates/bitcoin2050-p2p) | 1.0.0 | 0 | Bitcoin's peer-to-peer protocol: v1 and v2 (BIP324) transports, messages, heade… |
-| 2026-12-31 18:41:08 | [zenuro-infer](https://crates.io/crates/zenuro-infer) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 18:43:20 | [lumora-iced-debug](https://crates.io/crates/lumora-iced-debug) | 0.14.0 | 0 | A pluggable API for debugging iced applications (a part of lumora-iced, a fork… |
-| 2026-12-31 18:43:41 | [zakura-recovery-tree](https://crates.io/crates/zakura-recovery-tree) | 0.0.0 | 0 | Reserved |
-| 2026-12-31 18:45:16 | [reforge-aa-dbus-args](https://crates.io/crates/reforge-aa-dbus-args) | 0.1.2 | 0 | Locate and inspect typed contents operands of the Debian AppArmor dbus_message… |
-| 2026-12-31 18:46:45 | [odox-fonts](https://crates.io/crates/odox-fonts) | 0.21.0 | 0 | Which of the machine's fonts an OpenDocument font family resolves to |
-| 2026-12-31 18:47:09 | [odox-pdf](https://crates.io/crates/odox-pdf) | 0.21.0 | 0 | Lay out an OpenDocument text, spreadsheet or presentation onto pages and write… |
-| 2026-12-31 18:48:05 | [zenuro-nlp](https://crates.io/crates/zenuro-nlp) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 18:48:34 | [orr_anr](https://crates.io/crates/orr_anr) | 0.0.2 | 0 | Apex Neural Rendering's ray reconstruction, super resolution and frame generati… |
-| 2026-12-31 18:48:35 | [orr_jolt](https://crates.io/crates/orr_jolt) | 0.0.2 | 0 | Physics on orr with Jolt: loads cooked physics, steps it, moves orr's models, a… |
-| 2026-12-31 18:48:35 | [orr_oidn](https://crates.io/crates/orr_oidn) | 0.0.2 | 0 | Open Image Denoise's temporal denoiser and upscaler on orr's GPU interface, for… |
-| 2026-12-31 18:48:36 | [orr_terrain](https://crates.io/crates/orr_terrain) | 0.0.2 | 0 | Terrain for orr: ground and cliffs under an application's own materials, fields… |
-| 2026-12-31 18:51:22 | [desireeia-server](https://crates.io/crates/desireeia-server) | 0.6.0 | 0 | DesireeIA server: OpenAI-compatible API, chat, users and keys, and administrati… |
-| 2026-12-31 18:51:26 | [bitcoin2050-block-files](https://crates.io/crates/bitcoin2050-block-files) | 1.0.0 | 0 | Reads the blocks a Bitcoin node keeps on disk, in chain order. |
-| 2026-12-31 18:53:21 | [lumora-iced-graphics](https://crates.io/crates/lumora-iced-graphics) | 0.14.0 | 0 | A bunch of backend-agnostic types that can be leveraged to build a renderer for… |
-| 2026-12-31 18:54:25 | [aether-egui](https://crates.io/crates/aether-egui) | 0.1.0 | 0 | Native egui backend for the Aether display server (Vulkan DMA-BUF + ShmMemfd fa… |
-| 2026-12-31 18:59:17 | [zenuro-train](https://crates.io/crates/zenuro-train) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 18:59:46 | [j2k-c](https://crates.io/crates/j2k-c) | 0.15.1 | 0 | C ABI and C++17 wrapper for the j2k JPEG 2000 / HTJ2K codec |
-| 2026-12-31 18:59:57 | [j2k-python](https://crates.io/crates/j2k-python) | 0.15.1 | 0 | Rust native extension for JPEG 2000 pixels and wavelets in PyTorch and NumPy |
-| 2026-12-31 19:01:22 | [pmetal-native-models](https://crates.io/crates/pmetal-native-models) | 0.12.0 | 0 | Compiled fast-path native LLM inference engines (Qwen3/3.5, Gemma 4, DeepSeek,… |
-| 2026-12-31 19:01:46 | [bitcoin2050-partial-archives](https://crates.io/crates/bitcoin2050-partial-archives) | 1.0.0 | 0 | How Bitcoin nodes can share the old blocks: each keeps a part, and sees which p… |
-| 2026-12-31 19:02:04 | [solast](https://crates.io/crates/solast) | 0.1.0 | 0 | SQL parser for MySQL, MariaDB, PostgreSQL, SQLite, DuckDB and ClickHouse, versi… |
-| 2026-12-31 19:03:19 | [lumora-iced-runtime](https://crates.io/crates/lumora-iced-runtime) | 0.14.0 | 0 | A renderer-agnostic runtime for iced (a part of lumora-iced, a fork of iced) |
-| 2026-12-31 19:05:58 | [j2k-js](https://crates.io/crates/j2k-js) | 0.1.0-alpha.1 | 0 | JavaScript bindings for JPEG 2000 and HTJ2K header inspection |
-| 2026-12-31 19:06:37 | [rojson](https://crates.io/crates/rojson) | 0.5.0 | 0 | Stores and transports data in .rojson files. Each field name is written once, a… |
-| 2026-12-31 19:09:37 | [zenuro-serve](https://crates.io/crates/zenuro-serve) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 19:11:53 | [carrot](https://crates.io/crates/carrot) | 0.0.1 | 0 | Interface and dataset format library for robotics and AI applications |
-| 2026-12-31 19:12:14 | [bitcoin2050-script](https://crates.io/crates/bitcoin2050-script) | 1.0.0 | 0 | May this input spend that coin? Every Bitcoin script, from P2PK to tapscript, j… |
-| 2026-12-31 19:13:19 | [lumora-iced-program](https://crates.io/crates/lumora-iced-program) | 0.14.0 | 0 | The definition of an iced program (a part of lumora-iced, a fork of iced) |
-| 2026-12-31 19:13:40 | [gpowl](https://crates.io/crates/gpowl) | 0.1.3 | 0 | htop for GPUs: cross-platform terminal UI and web dashboard for NVIDIA, AMD, In… |
-| 2026-12-31 19:15:42 | [syzygy-cra-pqc-action](https://crates.io/crates/syzygy-cra-pqc-action) | 1.0.0 | 0 | Apache-2.0 EU Cyber Resilience Act (EU) 2024/2847 PQC CI/CD scanner SDK & CLI i… |
-| 2026-12-31 19:16:24 | [nmea-hdg](https://crates.io/crates/nmea-hdg) | 0.1.0 | 0 | Lift NMEA 0183 HDG magnetic-heading sentences into ground facts with source ide… |
-| 2026-12-31 19:16:25 | [syzygy-oracle-hardening](https://crates.io/crates/syzygy-oracle-hardening) | 1.0.0 | 0 | Apache-2.0 Post-Quantum Oracle Database (11g R2–26ai × 20 Topologies) hardening… |
-| 2026-12-31 19:16:27 | [nmea-lines](https://crates.io/crates/nmea-lines) | 0.1.0 | 0 | Frame successive byte chunks into candidate NMEA 0183 sentences. |
-| 2026-12-31 19:16:30 | [hdg-true](https://crates.io/crates/hdg-true) | 0.1.0 | 0 | True heading from lifted magnetic heading and a present variation pair. |
-| 2026-12-31 19:16:32 | [syzygy-aegis-sigil](https://crates.io/crates/syzygy-aegis-sigil) | 1.0.0 | 0 | Apache-2.0 SYZYGY AEGIS-SIGIL v1 zero-password PQC authentication SDK & CLI: FI… |
-| 2026-12-31 19:16:33 | [byte-source](https://crates.io/crates/byte-source) | 0.1.0 | 0 | Read a file path or an already-open byte stream and yield successive byte chunk… |
-| 2026-12-31 19:16:37 | [guard-verilog](https://crates.io/crates/guard-verilog) | 0.1.0 | 0 | Lower a checked frozen-guard Boolean expression to scalar Verilog-2005. |
-| 2026-12-31 19:17:06 | [syzygy-eudi-zk-verify](https://crates.io/crates/syzygy-eudi-zk-verify) | 1.0.0 | 0 | Apache-2.0 EU eIDAS 2.0 EUDI Wallet STARK verifier SDK & CLI: native u64 Goldil… |
+| 2026-12-31 19:19:58 | [zenuro](https://crates.io/crates/zenuro) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
+| 2026-12-31 19:20:40 | [cargo-headway](https://crates.io/crates/cargo-headway) | 0.2.0-beta.1 | 0 | Measure Rust builds, compare configurations, and review verified optimizations… |
+| 2026-12-31 19:21:00 | [vcd-facts](https://crates.io/crates/vcd-facts) | 0.1.0 | 0 | Read an Icarus Verilog VCD and emit timed scalar signal facts. |
+| 2026-12-31 19:22:05 | [kred](https://crates.io/crates/kred) | 0.1.0 | 0 | Resolve kred:// URIs to credentials in Keeper and other vaults |
+| 2026-12-31 19:22:44 | [bitcoin2050-utxo-store](https://crates.io/crates/bitcoin2050-utxo-store) | 1.0.0 | 0 | Keeps the unspent coins of Bitcoin on disk: apply a block, undo it, find a coin. |
+| 2026-12-31 19:23:16 | [vrc-keyscan](https://crates.io/crates/vrc-keyscan) | 1.0.0 | 0 | Decrypt Unity 6 VRChat avatar bundles (__data) on Linux by scanning Proton memo… |
+| 2026-12-31 19:23:21 | [lumora-iced-tiny-skia](https://crates.io/crates/lumora-iced-tiny-skia) | 0.14.0 | 0 | A software renderer for iced on top of tiny-skia (a part of lumora-iced, a fork… |
+| 2026-12-31 19:31:00 | [nmea-zda](https://crates.io/crates/nmea-zda) | 0.1.0 | 0 | Lift NMEA 0183 ZDA date-time sentences into integer ground facts with source id… |
+| 2026-12-31 19:31:51 | [solarix-cli](https://crates.io/crates/solarix-cli) | 0.2.0 | 0 | Solarix host development workflow, scaffold, supervisor and dev protocol. |
+| 2026-12-31 19:33:13 | [bitcoin2050-block-codec](https://crates.io/crates/bitcoin2050-block-codec) | 1.0.0 | 0 | Packs a Bitcoin block into fewer bytes, and gives the exact same block back. |
+| 2026-12-31 19:33:21 | [lumora-iced-wgpu](https://crates.io/crates/lumora-iced-wgpu) | 0.14.0 | 0 | A renderer for iced on top of wgpu (a part of lumora-iced, a fork of iced) |
+| 2026-12-31 19:34:03 | [reed-solomon-mlir](https://crates.io/crates/reed-solomon-mlir) | 0.1.0 | 0 | Fast Reed-Solomon erasure coding, with SIMD kernels for x86-64 and arm64 |
+| 2026-12-31 19:34:45 | [reforge-aa-dbus-service](https://crates.io/crates/reforge-aa-dbus-service) | 0.1.2 | 0 | Preview Debian AppArmor D-Bus regression service startup arguments, replies and… |
+| 2026-12-31 19:35:37 | [hasard-rfid-rc522](https://crates.io/crates/hasard-rfid-rc522) | 0.1.0 | 0 | Async no_std SPI driver for MFRC522 (RFID-RC522) readers: ISO 14443A, MIFARE Cl… |
+| 2026-12-31 19:37:24 | [picrg](https://crates.io/crates/picrg) | 0.1.1 | 0 | ripgrep for the text inside your images |
+| 2026-12-31 19:40:54 | [id_vnixq](https://crates.io/crates/id_vnixq) | 0.1.0 | 0 | vnixq: JSON/attrpath queries (get, has-attrs, subset, force-path, normalize, di… |
+| 2026-12-31 19:40:59 | [nmea-mtw](https://crates.io/crates/nmea-mtw) | 0.1.0 | 0 | Lift NMEA 0183 MTW water-temperature sentences into ground facts with source id… |
+| 2026-12-31 19:43:20 | [lumora-iced-renderer](https://crates.io/crates/lumora-iced-renderer) | 0.14.0 | 0 | The official renderer for iced (a part of lumora-iced, a fork of iced) |
+| 2026-12-31 19:43:40 | [bitcoin2050-snapshot](https://crates.io/crates/bitcoin2050-snapshot) | 1.0.0 | 0 | Reads, checks and writes the snapshots of unspent coins that Bitcoin nodes make… |
+| 2026-12-31 19:43:49 | [bokeh-contour](https://crates.io/crates/bokeh-contour) | 0.1.0 | 0 | Isolines and filled bands on structured grids and unstructured triangles |
+| 2026-12-31 19:45:03 | [template-press-core](https://crates.io/crates/template-press-core) | 6.0.1 | 0 | Core domain models, ports, services, and error catalog for Template Press. |
+| 2026-12-31 19:45:05 | [template-press](https://crates.io/crates/template-press) | 6.0.1 | 0 | Standalone Rust library for Template Press: domain models, ports, services, and… |
+| 2026-12-31 19:45:07 | [template-press-cli](https://crates.io/crates/template-press-cli) | 6.0.1 | 0 | CLI binary (`press`) and terminal front end for Template Press. |
+| 2026-12-31 19:51:00 | [nmea-gsa](https://crates.io/crates/nmea-gsa) | 0.1.0 | 0 | Lift NMEA 0183 GSA GNSS DOP and active-satellite sentences into ground facts wi… |
+| 2026-12-31 19:53:22 | [lumora-iced-winit](https://crates.io/crates/lumora-iced-winit) | 0.14.0 | 0 | A runtime for iced on top of winit (a part of lumora-iced, a fork of iced) |
+| 2026-12-31 19:53:35 | [continuum-verification](https://crates.io/crates/continuum-verification) | 0.1.0 | 0 | Evidence-gated verification lifecycle with seven-state memory state machine for… |
+| 2026-12-31 19:53:59 | [continuum-mcp](https://crates.io/crates/continuum-mcp) | 0.1.0 | 0 | MCP JSON-RPC stdio server with 24 tools for memory lifecycle and sync replicati… |
+| 2026-12-31 19:54:02 | [bitcoin2050-swiftsync](https://crates.io/crates/bitcoin2050-swiftsync) | 1.0.0 | 0 | SwiftSync for Bitcoin: validate blocks in any order, without a set of coins (BI… |
+| 2026-12-31 19:55:26 | [continuum-admin-api](https://crates.io/crates/continuum-admin-api) | 0.1.0 | 0 | Axum-based admin API for workspace, device, and memory management with PostgreS… |
+| 2026-12-31 19:55:48 | [eikopixel-webp](https://crates.io/crates/eikopixel-webp) | 0.1.0 | 0 | Eikogram WebP codec: pure-Rust static-image decode and encode over the eikopixe… |
+| 2026-12-31 19:58:07 | [shallguard-ts](https://crates.io/crates/shallguard-ts) | 0.1.0 | 0 | TypeScript and JavaScript syntax walks and type checks for ShallGuard |
+| 2026-12-31 19:59:34 | [ralsei](https://crates.io/crates/ralsei) | 0.0.1 | 0 | Cycle-level microarchitecture modeling framework in Rust (early development) |
+| 2026-12-31 19:59:57 | [landmark-frontend](https://crates.io/crates/landmark-frontend) | 0.1.1 | 0 | The Landmark compiler, package manager and SDK installer |
+| 2026-12-31 20:01:00 | [nmea-vhw](https://crates.io/crates/nmea-vhw) | 0.1.0 | 0 | Lift NMEA 0183 VHW water-speed and heading sentences into ground facts with sou… |
+| 2026-12-31 20:02:37 | [cygnus-rustcrypto](https://crates.io/crates/cygnus-rustcrypto) | 0.1.0 | 0 | A cryptographic backend for cygnus in Rust alone, on RustCrypto: X25519MLKEM768… |
+| 2026-12-31 20:02:53 | [id_vdrv](https://crates.io/crates/id_vdrv) | 0.1.0 | 0 | vdrv: Nix derivations (ATerm and JSON) parsed and projected, and content-addres… |
+| 2026-12-31 20:03:06 | [eikopixel-tiff](https://crates.io/crates/eikopixel-tiff) | 0.1.0 | 0 | Eikogram TIFF codec: pure-Rust baseline decode and encode over the eikopixel ra… |
+| 2026-12-31 20:03:19 | [lumora-iced-test](https://crates.io/crates/lumora-iced-test) | 0.14.0 | 0 | A library for testing iced applications in headless mode (a part of lumora-iced… |
+| 2026-12-31 20:04:27 | [bitcoin2050-validation](https://crates.io/crates/bitcoin2050-validation) | 1.0.0 | 0 | Is this block valid? The rules of Bitcoin on whole blocks and whole chains, on… |
+| 2026-12-31 20:05:56 | [eikopixel-gif](https://crates.io/crates/eikopixel-gif) | 0.1.0 | 0 | Eikogram GIF codec: pure-Rust first-frame decode and single-frame indexed encod… |
+| 2026-12-31 20:06:24 | [trainformer](https://crates.io/crates/trainformer) | 0.1.0 | 0 | Rust companion crate for trainformer — experiment config provenance (xp_sig) an… |
+| 2026-12-31 20:07:46 | [eikopixel-bmp](https://crates.io/crates/eikopixel-bmp) | 0.1.0 | 0 | Eikogram BMP codec: pure-Rust 24/32-bit BMP decode and encode over the eikopixe… |
+| 2026-12-31 20:11:00 | [nmea-gsv](https://crates.io/crates/nmea-gsv) | 0.1.0 | 0 | Lift one NMEA 0183 GSV satellites-in-view sentence into integer ground facts. |
+| 2026-12-31 20:11:33 | [eikopixel-jpeg](https://crates.io/crates/eikopixel-jpeg) | 0.1.0 | 0 | Eikogram JPEG codec: pure-Rust decode and encode over the eikopixel raster supe… |
+| 2026-12-31 20:13:21 | [lumora-iced-widget](https://crates.io/crates/lumora-iced-widget) | 0.14.0 | 0 | The built-in widgets for iced (a part of lumora-iced, a fork of iced) |
+| 2026-12-31 20:14:49 | [bitcoin2050-block-template](https://crates.io/crates/bitcoin2050-block-template) | 1.0.0 | 0 | The next Bitcoin block to mine: the transactions that pay the most, in a block… |
+| 2026-12-31 20:15:35 | [fft-sharp](https://crates.io/crates/fft-sharp) | 0.1.0 | 0 | Exact rational linear circuits and #![no_std] zero-alloc SIMD/SWAR kernels for… |
+| 2026-12-31 20:17:03 | [open-npu-client](https://crates.io/crates/open-npu-client) | 0.8.0 | 0 | The C functions of the maix2027 vendor runtime, for kernels that run in an npu-… |
+| 2026-12-31 20:17:03 | [open-npu-tinyc](https://crates.io/crates/open-npu-tinyc) | 0.8.0 | 0 | Kernel compiler, assembler and disassembler for maix2027 .axmodel files |
+| 2026-12-31 20:17:04 | [open-npu-bench](https://crates.io/crates/open-npu-bench) | 0.8.0 | 0 | Benchmark and correctness test for .axmodel kernels on maix2027 devices |
+| 2026-12-31 20:17:04 | [open-npu-prof](https://crates.io/crates/open-npu-prof) | 0.8.0 | 0 | NPU use reports, timelines and .axmodel instruction counts for maix2027 |
+| 2026-12-31 20:17:05 | [open-npu-sim](https://crates.io/crates/open-npu-sim) | 0.8.0 | 0 | Functional and latency simulator for maix2027 kernels, with a server for progra… |
 
 ## Data source
 
