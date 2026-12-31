@@ -1,0 +1,46 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T20:20:11.24672Z,pgwire-core,0.1.0,0,0,https://github.com/binkynz/pgsim,Sans-IO PostgreSQL v3.0/v3.2 wire-protocol envelope codec and session state types
+2026-12-31T20:20:19.269715Z,pgsim-core,0.1.0,0,0,https://github.com/binkynz/pgsim,"Sans-IO scheduler, choice trees, DPOR, coverage, fault specs, trace codec, and ddmin shrinker for pgsim"
+2026-12-31T20:20:32.789371Z,pgsim-proxy,0.1.0,0,0,https://github.com/binkynz/pgsim,"Tokio wire-protocol proxy, lock-wait observer, and teardown shell for pgsim"
+2026-12-31T20:20:41.685163Z,pgsim-testdb,0.1.0,0,0,https://github.com/binkynz/pgsim,Zero-zombie ephemeral PostgreSQL test database harness and proxy fixtures
+2026-12-31T20:20:47.488963Z,pgsim,0.1.0,0,0,https://github.com/binkynz/pgsim,Deterministic simulation testing and bounded model checking for real PostgreSQL
+2026-12-31T20:21:00.46269Z,nmea-gst,0.1.0,0,0,https://github.com/SuperInstance/nmea-gst,Lift NMEA 0183 GST pseudorange-error sentences into ground facts with source identity.
+2026-12-31T20:23:20.278028Z,lumora-iced-devtools,0.14.0,0,0,https://github.com/Almanakh/lumora-iced,"Attachable developer tools for any iced program (a part of lumora-iced, a fork of iced)"
+2026-12-31T20:23:55.366383Z,fuhencrypto-core,0.1.0,0,0,https://github.com/fuhenlabs/fuhencrypto,"An engine-agnostic crypto seam: `Crypto`/`Digest`/`IncrementalDigest`/`Signer`/`Kem`/`HeaderProtection` traits over byte slices plus the entropy boundary, all `no_std`. Engines are sibling crates, so…"
+2026-12-31T20:24:02.104009Z,fuhencrypto-x509,0.1.0,0,0,https://github.com/fuhenlabs/fuhencrypto,"Web PKI certificate-chain verification for no_std consumers: a curated root store, chain building over the rustls webpki crate, and pluggable signature engines (p256, p384, p521, ed448-goldilocks, ed…"
+2026-12-31T20:24:11.398897Z,fuhencrypto-rustcrypto,0.1.0,0,0,https://github.com/fuhenlabs/fuhencrypto,"The default crypto engine: RustCrypto implementing the core seams, with the symmetric path (AEAD, header protection, HKDF, HMAC, SHA-2/SHA-3) always present and the asymmetric engines opt-in. Re-expo…"
+2026-12-31T20:24:17.857152Z,fuhencrypto,0.1.0,0,0,https://github.com/fuhenlabs/fuhencrypto,"The crypto facade: an engine-agnostic seam plus one module per provider, with every capability named after the algorithm and forwarded to the active provider. Providers are additive, so two can coexi…"
+2026-12-31T20:26:13.829152Z,tenuis,0.1.1,0,0,https://github.com/UBGarza/tenuis,"A minimal, inference-only Rust interface to Microsoft ONNX Runtime"
+2026-12-31T20:28:31.459603Z,orct,0.2.11,0,0,https://github.com/QingyunArch/ORCT,"Open Rust CAD Toolkits: solid modeling, NURBS geometry and streaming STEP assembly import"
+2026-12-31T20:28:57.994893Z,pgsim-cli,0.1.0,0,0,https://github.com/binkynz/pgsim,"CLI for pgsim proxy, replay, inspect, diff, sweep, shrink, explore, and fuzz"
+2026-12-31T20:31:00.177315Z,nmea-scale,0.1.0,0,0,https://github.com/SuperInstance/nmea-scale,Name closed integer latitude and longitude dialects and refuse a mix.
+2026-12-31T20:32:44.31197Z,reforge-aa-deleted-test,0.1.3,0,0,,Reconstruct Debian AppArmor deleted-file test arguments and replay recorded operation results without accessing files.
+2026-12-31T20:32:49.905134Z,onedp,0.1.0,0,0,https://github.com/data-and-agents/onedp,"Local ETL pipeline snapshots, restore, and lineage"
+2026-12-31T20:33:22.169443Z,lumora-iced-tester,0.14.0,0,0,https://github.com/Almanakh/lumora-iced,"A test recorder, editor, and runner for your iced applications (a part of lumora-iced, a fork of iced)"
+2026-12-31T20:34:34.973519Z,oxidereel,0.2.0,0,0,https://github.com/Lin830326/oxidereel,Code-first headless Rust + wgpu GPU video & motion-graphics engine for AI agents. A 100x faster native alternative to Remotion and MoviePy.
+2026-12-31T20:37:56.819267Z,tailpack,0.1.0,0,0,https://github.com/crosswind-labs/tailpack,"Generate portable, export-aware build-time className catalogs from JavaScript and TypeScript entry points"
+2026-12-31T20:39:21.176855Z,moqz,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - Zoo
+2026-12-31T20:40:04.543918Z,moqe,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - Extension
+2026-12-31T20:40:32.196567Z,moqf,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - Format
+2026-12-31T20:40:44.06083Z,tillroll-usb,0.1.0,0,0,https://github.com/CompleteGlory/tillroll,"Find USB receipt printers and write to them on Windows, macOS and Linux"
+2026-12-31T20:40:58.641025Z,moqg,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - Geocode
+2026-12-31T20:41:00.728003Z,scale-swizzle,0.1.0,0,0,https://github.com/SuperInstance/scale-swizzle,Name the linear or blocked scale layout and refuse a silent mix. nvfp4-codec owns the swizzle math.
+2026-12-31T20:41:22.010783Z,tillroll,0.1.0,0,0,https://github.com/CompleteGlory/tillroll,Draw receipts with correct Arabic and turn them into ESC/POS or Star print jobs
+2026-12-31T20:43:03.848299Z,mri-core,0.1.0,0,0,https://github.com/mri-rust/mri-rust,Three-dimensional MRI volumes and spatial metadata
+2026-12-31T20:43:04.900377Z,mri-fake,0.1.0,0,0,https://github.com/mri-rust/mri-rust,Reproducible synthetic MRI phantoms
+2026-12-31T20:43:05.602016Z,mri-nifti,0.1.0,0,0,https://github.com/mri-rust/mri-rust,Read and write single-file NIfTI-1 MRI volumes
+2026-12-31T20:43:06.175611Z,mri-process,0.1.0,0,0,https://github.com/mri-rust/mri-rust,"Intensity statistics, normalization and masking for MRI volumes"
+2026-12-31T20:43:08.172962Z,mri-cli,0.1.0,0,0,https://github.com/mri-rust/mri-rust,Command-line tools for MRI volumes
+2026-12-31T20:43:11.95173Z,eikopixel-avif,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram AVIF codec: pure-Rust decode and encode over the eikopixel raster super-model
+2026-12-31T20:43:23.820905Z,lumora-iced,0.14.0,0,0,https://github.com/Almanakh/lumora-iced,"A fork of iced 0.14 that can blur, frost, fade and turn whole parts of a window, as CSS does"
+2026-12-31T20:44:20.90077Z,plumber-in-yorba-linda,1.0.0,0,0,,"Plumber in Yorba Linda — 24/7 emergency plumbing, drain cleaning, water heater repair and leak detection in Yorba Linda, CA. Licensed #1116332, 20+ years. Call (877) 862-1755."
+2026-12-31T20:44:22.925227Z,mri,0.1.0,0,0,https://github.com/mri-rust/mri-rust,"MRI volume tools with optional NIfTI, processing, synthetic data and CLI features"
+2026-12-31T20:47:46.170004Z,eikopixel-jxl,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram JPEG XL codec: pure-Rust decode and encode over the eikopixel raster super-model
+2026-12-31T20:49:19.909491Z,eikopixel-heic,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram HEIC codec: pure-Rust decode and encode over the eikopixel raster super-model
+2026-12-31T20:50:59.794878Z,pack-layout,0.1.0,0,0,https://github.com/SuperInstance/pack-layout,"Name the NVFP4 field and record layout of an f32 stream, pad it, and refuse a silent mixed pack."
+2026-12-31T20:54:43.214938Z,toketoke-bitcoin,0.1.0,0,0,https://github.com/salazarsebas/toketoke,"Bitcoin headers, Merkle proofs, signet signatures, vault scripts and payouts for smart contracts: no std, no allocation"
+2026-12-31T20:54:50.407017Z,toketoke-attestation,0.1.0,0,0,https://github.com/salazarsebas/toketoke,"The typed messages that the guardians of a bridge sign, hashed as EIP-712 so that any chain can check them"
+2026-12-31T20:58:07.117327Z,ohlcv-kit,0.1.1,0,0,https://github.com/WyattAu/bar-store-kit,"Validated bridge between the estate's fixed-point (i64 @ 1e8) and measurement (f64) OHLCV lanes: exact-scaling conversion, cadence mapping, and the bar-to-tape gate"
+2026-12-31T21:01:01.624395Z,dyadic-residual,0.1.0,0,0,https://github.com/SuperInstance/dyadic-residual,"Emit an i32 dyadic residual, rebuild source bits, and refuse a compression claim when the split is larger than the source."
+2026-12-31T21:02:13.517295Z,roxyd,0.1.0,0,0,https://github.com,A fast reverse proxy daemon written in Rust
+2026-12-31T21:11:01.51253Z,occupancy-snap,0.1.0,0,0,https://github.com/SuperInstance/occupancy-snap,Snapshot GPU compute holders and refuse exclusive or rate claims while they remain.
