@@ -8,77 +8,77 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 18:18 UTC
+## Latest list — 2026-12-31 19:18 UTC
 
-New crates published between 2026-12-31 17:20 UTC and 2026-12-31 18:18 UTC.
+New crates published between 2026-12-31 18:18 UTC and 2026-12-31 19:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-31T18-18-58-741736Z.csv)
+[Full CSV](data/new-crates-2026-12-31T19-18-36-552176Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-31 17:20:42 | [docula-ocr](https://crates.io/crates/docula-ocr) | 0.1.0-beta.1 | 0 | OCR engine trait, native Rust PP-OCRv6 text detection and recognition, and spat… |
-| 2026-12-31 17:23:26 | [lrs-update](https://crates.io/crates/lrs-update) | 0.2.0 | 0 | Finds and installs new versions of lil-rusty-screen |
-| 2026-12-31 17:24:14 | [bitcoin2050-primitives](https://crates.io/crates/bitcoin2050-primitives) | 1.0.0 | 0 | Decodes and encodes Bitcoin blocks, transactions and addresses. |
-| 2026-12-31 17:25:20 | [falsim-init](https://crates.io/crates/falsim-init) | 0.7.0 | 0 | The Falsim guest's init, and the job it runs |
-| 2026-12-31 17:26:20 | [astli-ir](https://crates.io/crates/astli-ir) | 0.11.0 | 0 | The word-level IR of the hardware a SystemVerilog design describes |
-| 2026-12-31 17:26:47 | [falsim-store](https://crates.io/crates/falsim-store) | 0.7.0 | 0 | A content-addressed store for the pages of Falsim keyframes |
-| 2026-12-31 17:26:48 | [falsim-trace](https://crates.io/crates/falsim-trace) | 0.7.0 | 0 | Reading and querying the event traces of Falsim runs |
-| 2026-12-31 17:26:49 | [falsim-vmm](https://crates.io/crates/falsim-vmm) | 0.7.0 | 0 | A deterministic virtual machine monitor on Linux KVM and macOS Hypervisor.frame… |
-| 2026-12-31 17:26:51 | [falsim-core](https://crates.io/crates/falsim-core) | 0.7.0 | 0 | Building inputs for, executing, exploring, and finding Falsim VM runs and clust… |
-| 2026-12-31 17:29:22 | [open-audioctl-soundcore](https://crates.io/crates/open-audioctl-soundcore) | 1.0.0 | 0 | OS-agnostic Soundcore audio device protocol and ATT-over-BR/EDR diagnostics lib… |
-| 2026-12-31 17:29:52 | [zenuro-nn](https://crates.io/crates/zenuro-nn) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 17:31:18 | [docula-exemplar](https://crates.io/crates/docula-exemplar) | 0.1.0-beta.1 | 0 | Few-shot exemplar management and dual-stage layout retrieval for docula |
-| 2026-12-31 17:32:29 | [reforge-aa-dirperm-check](https://crates.io/crates/reforge-aa-dirperm-check) | 0.1.0 | 0 | Find the first directory that fails the Debian AppArmor regression suite prefli… |
-| 2026-12-31 17:33:42 | [idiomatic-sh-ryo-binding-starlark](https://crates.io/crates/idiomatic-sh-ryo-binding-starlark) | 0.0.0 | 0 | Placeholder release to enable crates.io OIDC Trusted Publishing for idiomatic-s… |
-| 2026-12-31 17:34:52 | [bitcoin2050-miniscript](https://crates.io/crates/bitcoin2050-miniscript) | 1.0.0 | 0 | Reads, checks, compiles and satisfies miniscript, the spending conditions of a… |
-| 2026-12-31 17:35:01 | [pentrace](https://crates.io/crates/pentrace) | 0.1.0 | 0 | Pictures to pen strokes: squiggles, spirals, hatching, stipples, one line and c… |
-| 2026-12-31 17:35:32 | [falsim](https://crates.io/crates/falsim) | 0.7.0 | 0 | Deterministic Linux VMs and multi-node clusters you can replay, branch, and test |
-| 2026-12-31 17:36:11 | [netidx-tpm](https://crates.io/crates/netidx-tpm) | 1.0.0 | 0 | netidx hardware sealing — bind small secrets (key passwords, credentials) to th… |
-| 2026-12-31 17:37:40 | [netidx-activation](https://crates.io/crates/netidx-activation) | 1.0.0 | 0 | netidx activation unit schema and runtime |
-| 2026-12-31 17:37:51 | [netidx-id-map](https://crates.io/crates/netidx-id-map) | 1.0.0 | 0 | netidx id-mapper schema and daemon — answers the resolver's IdMapType::Socket q… |
-| 2026-12-31 17:38:18 | [netidx-admin-proto](https://crates.io/crates/netidx-admin-proto) | 1.0.0 | 0 | netidx administrative protocol and data model |
-| 2026-12-31 17:38:43 | [netidx-admin](https://crates.io/crates/netidx-admin) | 1.0.0 | 0 | netidx administration: configuration tooling, remote administration, and the un… |
-| 2026-12-31 17:38:49 | [agentskit](https://crates.io/crates/agentskit) | 0.1.0 | 0 | Small, provider-neutral building blocks for bounded agent execution. |
-| 2026-12-31 17:40:01 | [zenuro-optim](https://crates.io/crates/zenuro-optim) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 17:41:41 | [docula-rag](https://crates.io/crates/docula-rag) | 0.1.0-beta.1 | 0 | Layout-aware table chunking, in-memory vector store, and hybrid BM25 retrieval… |
-| 2026-12-31 17:42:51 | [emu198x-machine-nintendo-nes-dendy](https://crates.io/crates/emu198x-machine-nintendo-nes-dendy) | 0.1.0 | 0 | Fixed Dendy (PAL Famicom clone) board over shared NES wiring |
-| 2026-12-31 17:43:14 | [reforge-aa-mode-test](https://crates.io/crates/reforge-aa-mode-test) | 0.1.0 | 0 | Replay Debian AppArmor chmod and fchmod regression diagnostics from bounded oct… |
-| 2026-12-31 17:44:58 | [xentry](https://crates.io/crates/xentry) | 0.1.0 | 0 | A lightweight CLI tool to manage desktop application visibility on Linux, using… |
-| 2026-12-31 17:45:28 | [bitcoin2050-zstd](https://crates.io/crates/bitcoin2050-zstd) | 1.0.0 | 0 | Compress and decompress zstd in plain Rust: every level, streams, dictionaries,… |
-| 2026-12-31 17:47:32 | [confium-bp384](https://crates.io/crates/confium-bp384) | 0.10.42 | 0 | brainpoolP384r1 (RFC 5639) prime-order elliptic curve for Confium |
-| 2026-12-31 17:48:39 | [unvite](https://crates.io/crates/unvite) | 0.1.0 | 0 | Launcher for unvite, a native dev server and build tool for React and Solid 2.… |
-| 2026-12-31 17:49:45 | [cat386-tvision](https://crates.io/crates/cat386-tvision) | 0.5.0 | 0 | Порт библиотеки Turbo Vision (magiblot/tvision) с C++ на Rust |
-| 2026-12-31 17:50:14 | [zenuro-dist](https://crates.io/crates/zenuro-dist) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 17:52:06 | [docula-hitl](https://crates.io/crates/docula-hitl) | 0.1.0-beta.1 | 0 | Human-in-the-loop triage gates, correction triads, and active learning flywheel… |
-| 2026-12-31 17:52:23 | [graphix-types](https://crates.io/crates/graphix-types) | 1.0.0 | 0 | A dataflow language for UIs and network programming, syntax, types and environm… |
-| 2026-12-31 17:53:56 | [reforge-aa-core-verdict](https://crates.io/crates/reforge-aa-core-verdict) | 0.1.0 | 0 | Replay Debian AppArmor core file regression verdicts, known failures and debug… |
-| 2026-12-31 17:54:50 | [rustzap](https://crates.io/crates/rustzap) | 0.2.0 | 0 | WhatsApp multi-device client in Rust, translated from whatsmeow, with a JSON li… |
-| 2026-12-31 17:55:56 | [bitcoin2050-shrincs](https://crates.io/crates/bitcoin2050-shrincs) | 1.0.0 | 0 | SHRINCS, the post-quantum signatures of BIP 363: keys, stateful and stateless s… |
-| 2026-12-31 17:58:51 | [fcs-raw-gpu](https://crates.io/crates/fcs-raw-gpu) | 0.2.0 | 0 | Renders fcs-raw's previews on a graphics card, and on the processor where there… |
-| 2026-12-31 17:58:51 | [fcs-raw-codecs](https://crates.io/crates/fcs-raw-codecs) | 0.2.0 | 0 | Saves fcs-raw's pictures as AVIF, lossy JPEG XL and WebP, with their colours an… |
-| 2026-12-31 17:59:19 | [ride-ide](https://crates.io/crates/ride-ide) | 0.5.0 | 0 | RIDE — a terminal-based Rust IDE / консольная среда разработки на Rust (tvision… |
-| 2026-12-31 18:00:25 | [zenuro-io](https://crates.io/crates/zenuro-io) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 18:01:33 | [graphix-ast-pack](https://crates.io/crates/graphix-ast-pack) | 1.0.0 | 0 | Build-time helper that packs a package's graphix source into a pre-parsed AST b… |
-| 2026-12-31 18:02:45 | [continuum-admin](https://crates.io/crates/continuum-admin) | 0.1.0 | 0 | Admin entity models for organizations, workspaces, devices, and agent credentia… |
-| 2026-12-31 18:03:15 | [native-crypto](https://crates.io/crates/native-crypto) | 0.1.0 | 0 | Platform-native cryptography on Windows, macOS and Linux |
-| 2026-12-31 18:03:23 | [continuum-ingest](https://crates.io/crates/continuum-ingest) | 0.1.0 | 0 | Idempotent data ingestion with sync outbox and per-workspace cursors for Contin… |
-| 2026-12-31 18:03:32 | [continuum-graph](https://crates.io/crates/continuum-graph) | 0.1.0 | 0 | Graph contradiction detection and dependency cycle analysis for memory relation… |
-| 2026-12-31 18:03:40 | [continuum-premium](https://crates.io/crates/continuum-premium) | 0.1.0 | 0 | Premium extension with weighted evidence scoring and task-aware relevance compi… |
-| 2026-12-31 18:05:20 | [continuum-continuity](https://crates.io/crates/continuum-continuity) | 0.1.0 | 0 | Task-aware context compilation and multi-agent handoff state management for Con… |
-| 2026-12-31 18:05:25 | [continuum-retrieval](https://crates.io/crates/continuum-retrieval) | 0.1.0 | 0 | Ranked retrieval and relevance scoring for agent context packages in Continuum |
-| 2026-12-31 18:06:11 | [reforge-aa-dbus-fixture](https://crates.io/crates/reforge-aa-dbus-fixture) | 0.1.0 | 0 | Preview the exact generator arguments and input bytes of Debian AppArmor D-Bus… |
-| 2026-12-31 18:06:33 | [bitcoin2050-private-line](https://crates.io/crates/bitcoin2050-private-line) | 1.0.0 | 0 | An encrypted call between two programs that know each other's keys, made to res… |
-| 2026-12-31 18:08:20 | [kat-coverage](https://crates.io/crates/kat-coverage) | 0.1.0 | 0 | Zero-dep golden-suite shape-class auditor: given a KAT manifest, report which i… |
-| 2026-12-31 18:08:20 | [hecker-rs](https://crates.io/crates/hecker-rs) | 0.10.2 | 0 | hollywood in one Rust binary: no tmux, no external widgets |
-| 2026-12-31 18:08:41 | [rustpipes](https://crates.io/crates/rustpipes) | 0.2.1 | 0 | Pipes crawl across your terminal, in Rust |
-| 2026-12-31 18:09:05 | [zenbonsai](https://crates.io/crates/zenbonsai) | 0.2.1 | 0 | A bonsai tree that grows in your terminal, in Rust |
-| 2026-12-31 18:10:36 | [zenuro-quant](https://crates.io/crates/zenuro-quant) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
-| 2026-12-31 18:10:56 | [rlie](https://crates.io/crates/rlie) | 0.0.2 | 0 | Rust factor-graph / nonlinear least-squares library for Lie-group SLAM |
-| 2026-12-31 18:15:37 | [instant-coffee-preheat](https://crates.io/crates/instant-coffee-preheat) | 0.1.0 | 0 | Says which target is likely to be clicked next, early enough to load it first |
-| 2026-12-31 18:15:39 | [instant-coffee](https://crates.io/crates/instant-coffee) | 0.1.0 | 0 | A Rust UI framework for macOS, iOS and the web |
-| 2026-12-31 18:15:40 | [instant-coffee-settings](https://crates.io/crates/instant-coffee-settings) | 0.1.0 | 0 | A modular settings window for Coffee apps that looks and behaves like macOS Sys… |
-| 2026-12-31 18:15:41 | [instant-coffee-update](https://crates.io/crates/instant-coffee-update) | 0.1.0 | 0 | Signed checks, downloads and installs for a Coffee app |
-| 2026-12-31 18:16:57 | [bitcoin2050-p521-schnorr](https://crates.io/crates/bitcoin2050-p521-schnorr) | 1.0.0 | 0 | Schnorr signatures on the curve P-521, draft 6 of libp521. |
+| 2026-12-31 18:19:07 | [reforge-aa-dbus-verdict](https://crates.io/crates/reforge-aa-dbus-verdict) | 0.1.0 | 0 | Replay Debian AppArmor D-Bus log comparison diagnostics and test outcomes from… |
+| 2026-12-31 18:19:07 | [kumbukumbu-rag-sdk-rust](https://crates.io/crates/kumbukumbu-rag-sdk-rust) | 0.1.0 | 0 | Async Rust client for the Kumbukumbu RAG server |
+| 2026-12-31 18:20:48 | [zenuro-transformer](https://crates.io/crates/zenuro-transformer) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
+| 2026-12-31 18:21:15 | [band-core](https://crates.io/crates/band-core) | 0.1.0-alpha.1 | 0 | Protocol core for band: state machines with no I/O |
+| 2026-12-31 18:21:18 | [band](https://crates.io/crates/band) | 0.1.0-alpha.1 | 0 | Self-organizing hosts over a gossip mesh, with claims in place of a control pla… |
+| 2026-12-31 18:23:11 | [iuse](https://crates.io/crates/iuse) | 0.2.1 | 0 | I USE <DISTRO> BTW: ASCII-art banners for 454 distros and 109 DEs/WMs |
+| 2026-12-31 18:25:23 | [cava-rs](https://crates.io/crates/cava-rs) | 0.2.1 | 0 | Audio visualizer bars in your terminal, in Rust |
+| 2026-12-31 18:27:23 | [graphix-package-netidx-admin](https://crates.io/crates/graphix-package-netidx-admin) | 1.0.0 | 0 | netidx administration from Graphix: the admin-plane query/action API and intera… |
+| 2026-12-31 18:28:17 | [docula](https://crates.io/crates/docula) | 0.1.0-beta.1 | 0 | Document reading toolkit: PDF and office files, optional native OCR, receipt pa… |
+| 2026-12-31 18:28:23 | [docula-cli](https://crates.io/crates/docula-cli) | 0.1.0-beta.1 | 0 | Terminal command-line utility for the docula document intelligence engine |
+| 2026-12-31 18:28:32 | [idiomatic-sh-ryo-binding-starlark-runtime](https://crates.io/crates/idiomatic-sh-ryo-binding-starlark-runtime) | 0.0.0 | 0 | Placeholder release to enable crates.io OIDC Trusted Publishing for idiomatic-s… |
+| 2026-12-31 18:30:25 | [bitcoin2050-consensus](https://crates.io/crates/bitcoin2050-consensus) | 1.0.0 | 0 | Is this Bitcoin block header valid? Every header rule, the difficulty, the subs… |
+| 2026-12-31 18:30:33 | [bitcoin2050-compact-encoding](https://crates.io/crates/bitcoin2050-compact-encoding) | 1.0.0 | 0 | Writes the numbers, amounts and scripts of Bitcoin in few bytes, and reads them… |
+| 2026-12-31 18:31:00 | [zenuro-vision](https://crates.io/crates/zenuro-vision) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
+| 2026-12-31 18:31:10 | [lumora-iced-core](https://crates.io/crates/lumora-iced-core) | 0.14.0 | 0 | The essential ideas of iced (a part of lumora-iced, a fork of iced) |
+| 2026-12-31 18:31:15 | [lumora-iced-cryoglyph](https://crates.io/crates/lumora-iced-cryoglyph) | 0.14.0 | 0 | Fast, simple 2D text rendering for wgpu. A fork of glyphon for iced (a part of… |
+| 2026-12-31 18:31:18 | [lumora-iced-beacon](https://crates.io/crates/lumora-iced-beacon) | 0.14.0 | 0 | A client/server protocol to monitor and supervise iced applications (a part of… |
+| 2026-12-31 18:31:22 | [lumora-iced-futures](https://crates.io/crates/lumora-iced-futures) | 0.14.0 | 0 | Commands, subscriptions, and future executors for iced (a part of lumora-iced,… |
+| 2026-12-31 18:31:25 | [lumora-iced-highlighter](https://crates.io/crates/lumora-iced-highlighter) | 0.14.0 | 0 | A syntax highlighter for iced (a part of lumora-iced, a fork of iced) |
+| 2026-12-31 18:33:18 | [reforge-aa-dbus-log](https://crates.io/crates/reforge-aa-dbus-log) | 0.1.0 | 0 | Format comparable AppArmor D-Bus regression log lines from captured message fie… |
+| 2026-12-31 18:33:19 | [lumora-iced-selector](https://crates.io/crates/lumora-iced-selector) | 0.14.0 | 0 | A set of abstractions for selecting data from the widget tree (a part of lumora… |
+| 2026-12-31 18:33:57 | [prereg](https://crates.io/crates/prereg) | 0.1.2 | 0 | Zero-dep commit-before-reveal ledger: hash-chained pre-registrations, reveal-ga… |
+| 2026-12-31 18:37:12 | [oxishark-mcp](https://crates.io/crates/oxishark-mcp) | 0.3.0 | 0 | Read-only MCP server for packet captures: connections, protocol logs, packets a… |
+| 2026-12-31 18:39:19 | [coeus-accelerator](https://crates.io/crates/coeus-accelerator) | 0.45.1 | 0 | Generic Coeus integration layer for Hephaestus device providers. |
+| 2026-12-31 18:41:03 | [bitcoin2050-p2p](https://crates.io/crates/bitcoin2050-p2p) | 1.0.0 | 0 | Bitcoin's peer-to-peer protocol: v1 and v2 (BIP324) transports, messages, heade… |
+| 2026-12-31 18:41:08 | [zenuro-infer](https://crates.io/crates/zenuro-infer) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
+| 2026-12-31 18:43:20 | [lumora-iced-debug](https://crates.io/crates/lumora-iced-debug) | 0.14.0 | 0 | A pluggable API for debugging iced applications (a part of lumora-iced, a fork… |
+| 2026-12-31 18:43:41 | [zakura-recovery-tree](https://crates.io/crates/zakura-recovery-tree) | 0.0.0 | 0 | Reserved |
+| 2026-12-31 18:45:16 | [reforge-aa-dbus-args](https://crates.io/crates/reforge-aa-dbus-args) | 0.1.2 | 0 | Locate and inspect typed contents operands of the Debian AppArmor dbus_message… |
+| 2026-12-31 18:46:45 | [odox-fonts](https://crates.io/crates/odox-fonts) | 0.21.0 | 0 | Which of the machine's fonts an OpenDocument font family resolves to |
+| 2026-12-31 18:47:09 | [odox-pdf](https://crates.io/crates/odox-pdf) | 0.21.0 | 0 | Lay out an OpenDocument text, spreadsheet or presentation onto pages and write… |
+| 2026-12-31 18:48:05 | [zenuro-nlp](https://crates.io/crates/zenuro-nlp) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
+| 2026-12-31 18:48:34 | [orr_anr](https://crates.io/crates/orr_anr) | 0.0.2 | 0 | Apex Neural Rendering's ray reconstruction, super resolution and frame generati… |
+| 2026-12-31 18:48:35 | [orr_jolt](https://crates.io/crates/orr_jolt) | 0.0.2 | 0 | Physics on orr with Jolt: loads cooked physics, steps it, moves orr's models, a… |
+| 2026-12-31 18:48:35 | [orr_oidn](https://crates.io/crates/orr_oidn) | 0.0.2 | 0 | Open Image Denoise's temporal denoiser and upscaler on orr's GPU interface, for… |
+| 2026-12-31 18:48:36 | [orr_terrain](https://crates.io/crates/orr_terrain) | 0.0.2 | 0 | Terrain for orr: ground and cliffs under an application's own materials, fields… |
+| 2026-12-31 18:51:22 | [desireeia-server](https://crates.io/crates/desireeia-server) | 0.6.0 | 0 | DesireeIA server: OpenAI-compatible API, chat, users and keys, and administrati… |
+| 2026-12-31 18:51:26 | [bitcoin2050-block-files](https://crates.io/crates/bitcoin2050-block-files) | 1.0.0 | 0 | Reads the blocks a Bitcoin node keeps on disk, in chain order. |
+| 2026-12-31 18:53:21 | [lumora-iced-graphics](https://crates.io/crates/lumora-iced-graphics) | 0.14.0 | 0 | A bunch of backend-agnostic types that can be leveraged to build a renderer for… |
+| 2026-12-31 18:54:25 | [aether-egui](https://crates.io/crates/aether-egui) | 0.1.0 | 0 | Native egui backend for the Aether display server (Vulkan DMA-BUF + ShmMemfd fa… |
+| 2026-12-31 18:59:17 | [zenuro-train](https://crates.io/crates/zenuro-train) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
+| 2026-12-31 18:59:46 | [j2k-c](https://crates.io/crates/j2k-c) | 0.15.1 | 0 | C ABI and C++17 wrapper for the j2k JPEG 2000 / HTJ2K codec |
+| 2026-12-31 18:59:57 | [j2k-python](https://crates.io/crates/j2k-python) | 0.15.1 | 0 | Rust native extension for JPEG 2000 pixels and wavelets in PyTorch and NumPy |
+| 2026-12-31 19:01:22 | [pmetal-native-models](https://crates.io/crates/pmetal-native-models) | 0.12.0 | 0 | Compiled fast-path native LLM inference engines (Qwen3/3.5, Gemma 4, DeepSeek,… |
+| 2026-12-31 19:01:46 | [bitcoin2050-partial-archives](https://crates.io/crates/bitcoin2050-partial-archives) | 1.0.0 | 0 | How Bitcoin nodes can share the old blocks: each keeps a part, and sees which p… |
+| 2026-12-31 19:02:04 | [solast](https://crates.io/crates/solast) | 0.1.0 | 0 | SQL parser for MySQL, MariaDB, PostgreSQL, SQLite, DuckDB and ClickHouse, versi… |
+| 2026-12-31 19:03:19 | [lumora-iced-runtime](https://crates.io/crates/lumora-iced-runtime) | 0.14.0 | 0 | A renderer-agnostic runtime for iced (a part of lumora-iced, a fork of iced) |
+| 2026-12-31 19:05:58 | [j2k-js](https://crates.io/crates/j2k-js) | 0.1.0-alpha.1 | 0 | JavaScript bindings for JPEG 2000 and HTJ2K header inspection |
+| 2026-12-31 19:06:37 | [rojson](https://crates.io/crates/rojson) | 0.5.0 | 0 | Stores and transports data in .rojson files. Each field name is written once, a… |
+| 2026-12-31 19:09:37 | [zenuro-serve](https://crates.io/crates/zenuro-serve) | 1.0.0 | 0 | Zenuro: a modular, Rust-first machine learning framework. |
+| 2026-12-31 19:11:53 | [carrot](https://crates.io/crates/carrot) | 0.0.1 | 0 | Interface and dataset format library for robotics and AI applications |
+| 2026-12-31 19:12:14 | [bitcoin2050-script](https://crates.io/crates/bitcoin2050-script) | 1.0.0 | 0 | May this input spend that coin? Every Bitcoin script, from P2PK to tapscript, j… |
+| 2026-12-31 19:13:19 | [lumora-iced-program](https://crates.io/crates/lumora-iced-program) | 0.14.0 | 0 | The definition of an iced program (a part of lumora-iced, a fork of iced) |
+| 2026-12-31 19:13:40 | [gpowl](https://crates.io/crates/gpowl) | 0.1.3 | 0 | htop for GPUs: cross-platform terminal UI and web dashboard for NVIDIA, AMD, In… |
+| 2026-12-31 19:15:42 | [syzygy-cra-pqc-action](https://crates.io/crates/syzygy-cra-pqc-action) | 1.0.0 | 0 | Apache-2.0 EU Cyber Resilience Act (EU) 2024/2847 PQC CI/CD scanner SDK & CLI i… |
+| 2026-12-31 19:16:24 | [nmea-hdg](https://crates.io/crates/nmea-hdg) | 0.1.0 | 0 | Lift NMEA 0183 HDG magnetic-heading sentences into ground facts with source ide… |
+| 2026-12-31 19:16:25 | [syzygy-oracle-hardening](https://crates.io/crates/syzygy-oracle-hardening) | 1.0.0 | 0 | Apache-2.0 Post-Quantum Oracle Database (11g R2–26ai × 20 Topologies) hardening… |
+| 2026-12-31 19:16:27 | [nmea-lines](https://crates.io/crates/nmea-lines) | 0.1.0 | 0 | Frame successive byte chunks into candidate NMEA 0183 sentences. |
+| 2026-12-31 19:16:30 | [hdg-true](https://crates.io/crates/hdg-true) | 0.1.0 | 0 | True heading from lifted magnetic heading and a present variation pair. |
+| 2026-12-31 19:16:32 | [syzygy-aegis-sigil](https://crates.io/crates/syzygy-aegis-sigil) | 1.0.0 | 0 | Apache-2.0 SYZYGY AEGIS-SIGIL v1 zero-password PQC authentication SDK & CLI: FI… |
+| 2026-12-31 19:16:33 | [byte-source](https://crates.io/crates/byte-source) | 0.1.0 | 0 | Read a file path or an already-open byte stream and yield successive byte chunk… |
+| 2026-12-31 19:16:37 | [guard-verilog](https://crates.io/crates/guard-verilog) | 0.1.0 | 0 | Lower a checked frozen-guard Boolean expression to scalar Verilog-2005. |
+| 2026-12-31 19:17:06 | [syzygy-eudi-zk-verify](https://crates.io/crates/syzygy-eudi-zk-verify) | 1.0.0 | 0 | Apache-2.0 EU eIDAS 2.0 EUDI Wallet STARK verifier SDK & CLI: native u64 Goldil… |
 
 ## Data source
 
