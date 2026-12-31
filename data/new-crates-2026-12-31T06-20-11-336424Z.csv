@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T05:20:06.731312Z,polis-tick0,0.1.0,0,0,https://github.com/SuperInstance/polis-tick0,"Deterministic tick-0 simulation of an accountable-emergence polis: a receipted agent society whose world-state is a fold over a hash-chained journal, testing three pre-registered predictions (law sed…"
+2026-12-31T05:20:22.27044Z,coral-runtime-table-checks,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral engine, part facts: a record's batch and names, and the check that its staged tables meet the facts its plan states."
+2026-12-31T05:23:14.825921Z,morandi,0.0.0,0,0,https://github.com/graphrpc/morandi,Paint on the graph: a GraphQL toolkit
+2026-12-31T05:23:17.415766Z,morandi-parser,0.0.0,0,0,https://github.com/graphrpc/morandi,A parser for GraphQL documents and schemas
+2026-12-31T05:23:41.809493Z,rp2040-matrix,0.1.0,0,0,https://github.com/isycat/dittoKEYS,RP2040 SIO keyboard matrix driver
+2026-12-31T05:27:50.980059Z,iku_web_transport,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/iku,The WebTransport capsules and application protocol negotiation fields that HTTP/2 and HTTP/3 share
+2026-12-31T05:28:40.772393Z,btmeister,0.9.0,0,0,https://github.com/tamada/btmeister,An API for detecting build tools/task runners in use of the projects
+2026-12-31T05:28:43.679573Z,btmeister-cli,0.9.0,0,0,https://github.com/tamada/btmeister,Detecting build tools/task runners in use of the projects
+2026-12-31T05:30:05.094218Z,corpus-dedup-core,0.1.0,0,0,https://github.com/dentiny/corpus-dedup-rs,"Core types, policies, traits, and out-of-core primitives for corpus-dedup-rs"
+2026-12-31T05:30:06.914542Z,corpus-dedup-exact,0.1.0,0,0,https://github.com/dentiny/corpus-dedup-rs,Tier 1 exact 128-bit deduplication (XXH3-128 / BLAKE3) for corpus-dedup-rs
+2026-12-31T05:30:07.31804Z,corpus-dedup-fuzzy,0.1.0,0,0,https://github.com/dentiny/corpus-dedup-rs,"Tier 2 fuzzy deduplication (Mersenne 2^61-1 MinHash, OPH, LSH, and parallel DSU) for corpus-dedup-rs"
+2026-12-31T05:30:07.742206Z,corpus-dedup-semantic,0.1.0,0,0,https://github.com/dentiny/corpus-dedup-rs,"Tier 3 semantic deduplication (SIMD spherical K-Means, intra-cluster cosine dedup, and D4 weights) for corpus-dedup-rs"
+2026-12-31T05:30:08.617477Z,corpus-dedup-arrow,0.1.0,0,0,https://github.com/dentiny/corpus-dedup-rs,Standalone Apache Arrow v59 zero-copy RecordBatch deduplication operator for corpus-dedup-rs (zero Parquet deps)
+2026-12-31T05:30:22.034188Z,coral-runtime-execution,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral engine: the blocks from which a serving session is made, and the end-to-end theorem over them. The session that runs is coral-runtime-session, one crate above."
+2026-12-31T05:30:45.032737Z,scil-core,0.5.0,0,0,https://github.com/dwhoban/scil,"Discovery, installation and lock files for scil agent skills"
+2026-12-31T05:30:48.733032Z,scil-tui,0.5.0,0,0,https://github.com/dwhoban/scil,Terminal interface for the scil agent skill manager
+2026-12-31T05:30:52.063884Z,scil,0.5.0,0,0,https://github.com/dwhoban/scil,"Find, install and manage agent skills from the terminal"
+2026-12-31T05:31:53.734063Z,agentuplink-authority-core,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Owner and authenticated consumer values, cluster clock bounds and signed recovery approvals"
+2026-12-31T05:32:01.555364Z,agentuplink-core,0.1.0,0,0,https://github.com/andymac4182/agentuplink,Validated configuration for an agent tunnel; transport is not implemented yet
+2026-12-31T05:32:08.035677Z,agentuplink-fs-core,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Pure filesystem-export core: virtual paths, capabilities, limits, error vocabulary and the agent-tunnel.fs.v1 descriptor"
+2026-12-31T05:32:15.290827Z,agentuplink-http-forward,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Pure bounded http-forward/1 record codec, strict heads, and directional state"
+2026-12-31T05:32:22.488134Z,agentuplink-identity,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"TLS identity, key proof and PEM support without a network listener"
+2026-12-31T05:32:23.14766Z,reforge-aa-chfa,0.4.0,0,0,,Pack decoded AppArmor DFA states into compressed transition tables to compare policy compiler layouts.
+2026-12-31T05:33:10.03739Z,corpus-dedup-rs,0.1.0,0,0,https://github.com/dentiny/corpus-dedup-rs,High-performance CPU MinHash and multi-tier deduplication for LLM pretraining corpora
+2026-12-31T05:33:32.182553Z,morandi-codegen,0.0.0,0,0,https://github.com/graphrpc/morandi,Rust code from GraphQL schemas
+2026-12-31T05:33:58.989141Z,rp2350-matrix,0.1.0,0,0,https://github.com/isycat/dittoKEYS,RP2350 SIO keyboard matrix driver
+2026-12-31T05:37:55.911022Z,kyouko_wire,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/kyouko,"Incremental HTTP/1 message syntax, framing and chunked coding for no_std"
+2026-12-31T05:39:41.745215Z,agentuplink-protocol,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Bounded Agent Tunnel wire frames, control messages, and stream state"
+2026-12-31T05:40:22.241312Z,coral-runtime-session,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral's checked execution: the one owner of everything between the clients and the GPUs, and the end-to-end theorem of itself."
+2026-12-31T05:41:13.529942Z,polyglot-conformance,0.1.0,0,0,https://github.com/SuperInstance/polyglot-conformance,"Substrate-independent identity: a canonical, byte-exact encoding of an agent's state and a cross-language state hash, plus a conformance corpus every other-language implementation must reproduce byte…"
+2026-12-31T05:42:39.100125Z,ostrich-case,1.0.0,0,0,https://github.com/OsmanMuQud/ostrich-case,"Convert strings to oSTRICHcASE, oSTRICH-kEBAB-cASE, and oSTRICH_sNAKE_cASE (head in the sand, body sticking up)."
+2026-12-31T05:43:43.333416Z,rix-mod-autossl,0.1.3,0,0,https://github.com/kingecg/rix,RIX module: `autossl` directive for automatic ACME certificates
+2026-12-31T05:43:43.84911Z,rix-mod-hello,0.1.3,0,0,https://github.com/kingecg/rix,Example RIX third-party module built as a dynamic library
+2026-12-31T05:43:47.483727Z,morandi-resolver,0.0.0,0,0,https://github.com/graphrpc/morandi,Typed resolvers for GraphQL servers
+2026-12-31T05:44:16.5982Z,samd51j18a,0.1.0,0,0,https://github.com/isycat/dittoKEYS,"SAMD51J18A clocks, USB, I2C, matrix scanning and settings storage for keyboards"
+2026-12-31T05:47:59.436528Z,kyouko_connection,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/kyouko,HTTP/1 client and server state machines over a single asynchronous stream
+2026-12-31T05:49:49.88861Z,agentuplink-rush,0.1.0,0,0,https://github.com/andymac4182/agentuplink,When a relay may start one more TLS handshake
+2026-12-31T05:50:21.850033Z,coral-runtime-serving,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral serving: startup and the session of any target and any plugin library, for a checked root crate to make concrete."
+2026-12-31T05:53:12.774222Z,nshs-macros,0.0.1,0,0,https://github.com/longbridge/nshs,Procedural macros for nshs host modules
+2026-12-31T05:53:17.438988Z,nshs,0.0.1,0,0,https://github.com/longbridge/nshs,A TypeScript compiler and virtual machine to embed
+2026-12-31T05:54:03.665547Z,morandi-client,0.0.0,0,0,https://github.com/graphrpc/morandi,Requests and answers of a GraphQL client
+2026-12-31T05:54:33.253453Z,sn32f290,0.1.0,0,0,https://github.com/isycat/dittoKEYS,"Polling UART2, SPI0, SPI1 and GPIO for SONiX SN32F290-family microcontrollers"
+2026-12-31T05:57:07.235607Z,criminalip-cli,1.0.1,0,0,https://github.com/criminalip/criminalip-cli,"Criminal IP CLI, the command-line client for Criminal IP"
+2026-12-31T05:57:50.230185Z,kosuzu_wire,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/kosuzu,"HTTP/2 frame, settings and connection preface codecs for no_std"
+2026-12-31T05:59:56.285999Z,agentuplink-tcp-start,0.1.0,0,0,https://github.com/andymac4182/agentuplink,Opt-in TCP slow start without HyStart for long device links on Linux
+2026-12-31T06:00:21.80274Z,coral-server-scheduling-policy,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral batching decisions: which requests go in the next record, which bucket, when to evict; pure plain Rust."
+2026-12-31T06:02:10.954627Z,moqo,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - Operation
+2026-12-31T06:02:43.430471Z,moqq,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - Q
+2026-12-31T06:03:15.202224Z,moqu,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - Universal
+2026-12-31T06:03:44.674768Z,moqv,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - Via
+2026-12-31T06:04:20.022361Z,morandi-proto,0.0.0,0,0,https://github.com/graphrpc/morandi,"GraphQL execution as a state machine, without I/O"
+2026-12-31T06:04:20.140433Z,moqy,0.0.0,0,0,https://github.com/moq-rs/moq,Media over QUIC - Yet
+2026-12-31T06:04:50.569095Z,dittokeys-ak820-pro,0.1.0,0,0,https://github.com/isycat/dittoKEYS,"AJAZZ AK820 Pro board wiring, CH582F radio transport and GC9107 display"
+2026-12-31T06:07:45.051746Z,stata-syntax,0.1.0,0,0,https://github.com/aidea-labs/stata-linter,Lexer and command structure analysis for Stata source code.
+2026-12-31T06:07:47.544724Z,stata-lint,0.1.0,0,0,https://github.com/aidea-labs/stata-linter,"Library for checking Stata source code for syntax errors, style issues, and common mistakes."
+2026-12-31T06:07:49.596995Z,kosuzu_hpack,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/kosuzu,HPACK header block compression for HTTP/2 in no_std
+2026-12-31T06:07:49.981533Z,stata-fmt,0.1.0,0,0,https://github.com/aidea-labs/stata-linter,Formatter for Stata source code with whitespace normalization and configurable line wrapping.
+2026-12-31T06:07:51.749015Z,stata-lint-cli,0.1.0,0,0,https://github.com/aidea-labs/stata-linter,Command-line tool for linting and formatting Stata do-files.
+2026-12-31T06:10:04.663296Z,agentuplink-acp,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Pinned ACP v1 HTTP profile, http-forward/1 allowlists and buffered JSON-RPC message validation"
+2026-12-31T06:10:21.981642Z,coral-server-worker,0.1.0,0,0,https://github.com/coral-sys/coral,"The serving loop: one thread that runs a coral-runtime-serving session under a batching controller, and the engine a frontend asks."
+2026-12-31T06:14:37.063203Z,morandi-compiler,0.0.0,0,0,https://github.com/graphrpc/morandi,Checks and compiles GraphQL schemas and queries
+2026-12-31T06:15:00.324384Z,thin-rust-binary,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name reservation for the thin-rust binary layout reader
+2026-12-31T06:15:07.566418Z,stm32f303,0.1.0,0,0,https://github.com/isycat/dittoKEYS,STM32F303 GPIO support for keyboard matrices and rotary inputs
+2026-12-31T06:15:21.444606Z,reforge-aa-expr-tree,0.1.0,0,0,,Render AppArmor expression trees and labeled syntax diagnostics from decoded postfix nodes and position sets.
+2026-12-31T06:17:50.781234Z,kosuzu_connection,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/kosuzu,HTTP/2 connection driver and independent request stream ends
