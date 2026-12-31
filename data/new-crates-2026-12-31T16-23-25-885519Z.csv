@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T15:20:02.139534Z,canto-layout,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"CSS layout properties, columns, table and subgrid layout on Taffy"
+2026-12-31T15:21:42.959635Z,fetan,0.2.1,0,0,https://github.com/fetancloud/cli,"Deploy and operate Fetan applications, databases, storage, and edge services from your terminal."
+2026-12-31T15:26:31.051511Z,material3-render,0.1.1,0,0,https://github.com/CluvexStudio/material3-rs,"Draws user interfaces with OpenGL ES, wgpu or the processor alone"
+2026-12-31T15:27:07.384204Z,zenuro-core,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T15:27:08.586815Z,zenuro-monitor,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T15:27:09.968145Z,zenuro-registry,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T15:27:11.811009Z,zenuro-track,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T15:27:18.072248Z,zenuro-gpu,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T15:30:08.225456Z,canto-rjx,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Typed single-component RJX markup lowering for Canto
+2026-12-31T15:32:32.297428Z,reforge-aa-spread-variants,0.1.0,0,0,,Check a Debian AppArmor test name against Spread task declarations and report missing or repeated variant lines.
+2026-12-31T15:36:33.886337Z,material3-ui,0.1.1,0,0,https://github.com/CluvexStudio/material3-rs,"Declarative user interfaces: composition, layout, input, text and animation"
+2026-12-31T15:39:27.614555Z,sour-vm,0.1.0,0,0,https://github.com/ncipollo/sour,"Secure, disposable macOS VMs with a security policy over network access."
+2026-12-31T15:39:56.058807Z,mmte,0.1.0,0,0,https://github.com/Alexander-Brandon/bvm,A batteries loaded terminal IDE
+2026-12-31T15:40:13.825042Z,canto-forms,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Unicode-aware field constraints and form validation
+2026-12-31T15:40:37.087876Z,zenuro-math,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T15:43:28.629264Z,licit-sdk,0.0.0,0,0,,licit
+2026-12-31T15:43:30.543562Z,reforge-aa-shellcheck-filter,0.1.0,0,0,,Classify Debian AppArmor source paths using the upstream ShellCheck exclusions and a lazy directory check.
+2026-12-31T15:44:56.525215Z,adaptif-gatotkaca-timers,0.1.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-timers,Timers shared by the Gatotkaca runtimes
+2026-12-31T15:46:41.400938Z,material3-components,0.1.1,0,0,https://github.com/CluvexStudio/material3-rs,All components of Material 3 Expressive
+2026-12-31T15:48:02.242596Z,zenuro-plot,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T15:50:09.503304Z,hanafubuki-agent-plugin-composer-prediction,0.27.12,0,0,https://github.com/licyk/hanafubuki-agent,Predict the next user message after an interactive Agent turn
+2026-12-31T15:50:19.914178Z,canto-runtime,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Reactive application services, navigation, history, keyed lists and resources"
+2026-12-31T15:51:57.254539Z,cert-manager-webhook,0.1.0-pre.1,0,0,https://github.com/aellwein/cert-manager-webhook,Library for cert-manager ACME DNS01 webhook solvers
+2026-12-31T15:52:02.495281Z,a2ac,0.1.1,0,0,https://github.com/a2ac-pro/sdk-rust,Official Rust SDK for the A2AC Skills Marketplace and JobEscrow APIs.
+2026-12-31T15:52:21.193079Z,lumivy-axum,0.5.0,0,0,https://github.com/Nino4you/lumivy,"Serve Lumivy apps with axum: streaming SSR, server functions and static files."
+2026-12-31T15:53:59.300708Z,licit-proto,0.0.0,0,0,,licit
+2026-12-31T15:54:10.76926Z,reforge-aa-checkstyle-junit,0.1.0,0,0,,Render decoded ShellCheck findings as JUnit XML using Debian AppArmor CI conventions.
+2026-12-31T15:56:30.926064Z,cargo-material,0.1.1,0,0,https://github.com/CluvexStudio/material3-rs,"Creates applications with material3 and packs them for Android, without Gradle"
+2026-12-31T15:56:46.659081Z,rust-dbc-macros,0.1.0,0,0,https://github.com/flouffy0/rust-dbc,Procedural contract attributes for rust-dbc
+2026-12-31T15:56:55.829623Z,rust-dbc,0.1.0,0,0,https://github.com/flouffy0/rust-dbc,Design-by-contract attributes and runtime checks for Rust
+2026-12-31T15:57:10.567395Z,cargo-dbc,0.1.0,0,0,https://github.com/flouffy0/rust-dbc,"Cargo subcommand for contract manifests, adapter orchestration, cache, and proof gates"
+2026-12-31T15:58:17.307562Z,zenuro-stats,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T15:59:40.248794Z,fontist,0.1.0,0,0,https://github.com/fontist/fontist-rs,"Rust core for Fontist: formulas, manifests, weights"
+2026-12-31T16:00:25.512292Z,canto-shadcn,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Optional shadcn/ui theme and component styles for Canto
+2026-12-31T16:01:09.995369Z,innervate-rs,0.1.1,0,0,https://github.com/delfin-flow/innervate-rs,A Rust agent harness for native agentic applications: a provider-neutral model/tool run loop over the host's own typed capability registry.
+2026-12-31T16:04:18.196008Z,licit-mcp,0.0.0,0,0,,licit
+2026-12-31T16:06:11.800094Z,reforge-aa-regression-manifest,0.2.0,0,0,,Preview Debian AppArmor regression build lists and summarize recorded test results without running the suite.
+2026-12-31T16:07:23.930112Z,beamfold,0.2.0,0,0,,"Deterministic beam search on parallel CPUs, CUDA, Metal, Vulkan and WebGPU"
+2026-12-31T16:08:26.245784Z,zenuro-tokenizer,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T16:10:31.355403Z,canto-style,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"CSS-wide keywords, function expansion and color interpolation"
+2026-12-31T16:13:53.021245Z,evilversionwizard,0.1.0,0,0,https://codeberg.org/pricklythorn/evilversionwizard,Embed just a tiny bit of version information
+2026-12-31T16:14:19.308889Z,r3l1nk-client,0.1.0,0,0,https://github.com/Jungblut/r3l1nk-client,A peer-to-peer communication library for robots in direct range of each other
+2026-12-31T16:14:38.774954Z,licit-client,0.0.0,0,0,,licit
+2026-12-31T16:15:59.432755Z,atome-pwr,0.2.0,0,0,https://github.com/atome-project/atome-nuclear,"Pressurized Water Reactor (PWR) family models, water EOS/DNBR closures, and boron-search pipelines for Atome"
+2026-12-31T16:16:04.810458Z,atome-htgr,0.2.0,0,0,https://github.com/atome-project/atome-nuclear,"High-Temperature Gas-cooled Reactor (HTGR) family models, TRISO/helium closures, and pipelines for Atome"
+2026-12-31T16:16:08.377833Z,atome-msr,0.2.0,0,0,https://github.com/atome-project/atome-nuclear,"Molten Salt Reactor (MSR) family models, salt EOS/margin closures, precursor drift, and pipelines for Atome"
+2026-12-31T16:18:32.451167Z,zenuro-tensor,1.0.0,0,0,https://github.com/prasunghimire404/Zenuro,"Zenuro: a modular, Rust-first machine learning framework."
+2026-12-31T16:19:58.903532Z,chronowatch,0.1.0,0,0,https://github.com/WAYTECHG/chronowatch,"Desktop world clock, alarms, stopwatch, and timers with octagonal ana-digi and dress watch faces"
+2026-12-31T16:20:36.818397Z,canto-tokens,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Semantic palette roles with host-defined color values
+2026-12-31T16:22:01.439628Z,wavla,0.0.1,0,0,,"Wavla — a minimal, readable full-stack language and deployment platform. Name reservation; real release to follow."
+2026-12-31T16:22:16.504095Z,basamento-core,0.1.0-beta.1,0,0,,"The Basamento engine: a declarative RAG engine whose recipes you compare with your own questions, for any program that links it."
