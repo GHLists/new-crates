@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-30T23:21:37.379162Z,fleet-cert,0.1.0,0,0,https://github.com/SuperInstance/fleet-cert,"Quantization-fidelity certificates for GGUF files: certified per-element error enclosures for Q4_0/Q4_1/Q5_0/Q5_1/Q8_0 blocks (interval core from fidelity-cert), the fleet-cert/v1 JSON certificate sc…"
+2026-12-30T23:23:10.607326Z,homonym,1.0.0,0,0,https://github.com/fernandodilland/homonym,"Tells apart files with the same name, with the shortest label that can only be of one of them, such as app/…/main.rs and web/…/main.rs"
+2026-12-30T23:23:15.085869Z,numinfer,1.0.0,0,0,https://github.com/fernandodilland/numinfer,"Finds the decimal sign and the thousands separator of a column of numbers, and says when there are two ways to read it"
+2026-12-30T23:23:19.733716Z,sameproc,1.0.0,0,0,https://github.com/fernandodilland/sameproc,"Saves which process it was, and not only its number, to know later if that same process is still running, and to end it without ending another one"
+2026-12-30T23:23:24.281569Z,pgnum,1.0.0,0,0,https://github.com/fernandodilland/pgnum,"Writes and reads numbers with the templates of to_char and to_number of PostgreSQL, such as 9,999.99, FM999.00, S99, 99PR, RN and 9.99EEEE"
+2026-12-30T23:23:29.080084Z,nextpage,1.0.0,0,0,https://github.com/fernandodilland/nextpage,"Writes the SQL condition for the next page without skipping or repeating rows: several columns, mixed orders and nulls, for PostgreSQL, SQLite, MySQL and MariaDB"
+2026-12-30T23:23:57.47999Z,rusty-gym,0.1.0,0,0,https://github.com/aW1ckman/rusty-gym,"Reinforcement learning environments, stepped in large batches in-process or on a server"
+2026-12-30T23:26:15.016016Z,rightkit-agent-server-stores,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Shared JSON stores for daemon permissions, workspace trust, teams, messages and specs"
+2026-12-30T23:31:07.662918Z,dianoia,0.2.0,0,0,https://github.com/SuperInstance/dianoia,"Plug-and-play dianoia: one library and one command that show a deterministic mind developing understanding, with the component crates underneath for tighter builds."
+2026-12-30T23:36:11.647577Z,sqlcut,1.0.0,0,0,https://github.com/fernandodilland/sqlcut,"Splits a SQL file into its statements like the official client of each database, without cutting a function, a trigger or a text: for PostgreSQL, SQLite, MySQL and MariaDB"
+2026-12-30T23:36:13.956684Z,rightkit-agent-server-tools,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Session tool catalogs, role profiles, local approval bindings and inline shell policy"
+2026-12-30T23:37:27.759499Z,courlis_engine,0.1.0,0,0,https://gitlab.com/dev.basics/courlis,"A flexible, library-agnostic framework for building database migration CLIs and management systems"
+2026-12-30T23:37:38.671611Z,courlis_derive,0.1.0,0,0,https://gitlab.com/dev.basics/courlis,"A flexible, library-agnostic framework for building database migration CLIs and management systems"
+2026-12-30T23:38:22.64818Z,chyron,0.1.0,0,0,https://github.com/claydugo/chyron,A TOML-configured status line for coding agent CLIs
+2026-12-30T23:41:50.079496Z,findfold,1.0.0,0,0,https://github.com/fernandodilland/findfold,"Find text without regard to case or accents (cafe finds CAFÉ, strasse finds Straße), with the range of the match in the original text, never inside a character"
+2026-12-30T23:42:40.060883Z,fleet-cell,0.1.0,0,0,https://github.com/SuperInstance/fleet-cell,"Zero-dep adapter turning fleet /v1 JSON outputs (box-state, weight-diff, gguf-inspect, nvfp4-codec, uma-guard, fleet-evidence, fleet-cert) into quilt-cell/v1 cell records with hash-chained witness-ta…"
+2026-12-30T23:42:49.763533Z,idiomatic-sh-ryo-bindings,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Host-language binding interface translating authored query scripts into typed Ryo SDK specifications.
+2026-12-30T23:42:52.391464Z,idiomatic-sh-ryo-starlark,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Starlark host-language binding adapter translating .star query scripts into typed Ryo SDK specifications.
+2026-12-30T23:43:27.288861Z,nix-bin,0.1.0,0,0,https://github.com/ksevelyar/nix-bin,A lightweight Nix binary cache for resource-constrained servers
+2026-12-30T23:46:20.250636Z,rightkit-agent-server-run,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Headless run arguments, permission receipts, streaming input and output, schemas and exit codes"
+2026-12-30T23:47:03.621694Z,mcbtodo-agent-omp,0.12.4,0,0,https://github.com/MCB-SMART-BOY/mcbtodo,Oh My Pi RPC adapter for mcbtodo.
+2026-12-30T23:47:16.049133Z,mcbtodo-agent-opencode,0.12.4,0,0,https://github.com/MCB-SMART-BOY/mcbtodo,OpenCode ACP adapter for mcbtodo.
+2026-12-30T23:47:34.41133Z,mcbtodo-agent-pi,0.12.4,0,0,https://github.com/MCB-SMART-BOY/mcbtodo,Pi coding agent RPC adapter for mcbtodo.
+2026-12-30T23:48:17.889674Z,osmium-oxide,0.1.0,0,0,https://github.com/BrineStorm/osmium-rs,"Read, write and process OpenStreetMap data"
+2026-12-30T23:48:20.991772Z,osmium-rs,0.1.0,0,0,https://github.com/BrineStorm/osmium-rs,Command line tool for OpenStreetMap data
+2026-12-30T23:49:23.782731Z,stateless-openpgp,0.0.1,0,0,https://codeberg.org/heiko/stateless-openpgp,A Stateless OpenPGP (SOP) framework
+2026-12-30T23:49:53.914028Z,bmtw,0.1.0,0,0,https://github.com/juanperias/bmtw,Simple battery manager tool
+2026-12-30T23:50:44.47632Z,mdbook-fermata,0.1.0,0,0,https://github.com/music-comp/mdbook-fermata,"An mdBook preprocessor for engraving Fermata scores in HTML and EPUB, with MusicXML, MIDI and optional audio for HTML"
+2026-12-30T23:51:55.313628Z,htoo,0.0.3,0,0,https://github.com/phothinmg/htoo,A Markdown parser and HTML renderer written in Rust.
+2026-12-30T23:53:25.367318Z,nxfs,1.0.0-alpha,0,0,https://github.com/nxfs-org/nxfs,"NXFS: a copy-on-write B-tree filesystem engine with snapshots, checksums and multi-device pools (no_std core)"
+2026-12-30T23:53:58.413019Z,asobu-ia-port,1.0.0,0,0,https://github.com/AAsobu/asobu-ia-port,"Let a person's AI assistant use your app, under rules your app enforces."
+2026-12-30T23:55:14.48521Z,cf-gears-toolkit-data-classification,0.1.0,0,0,https://github.com/constructorfabric/gears-rust,"Marks personal and secret fields of Rust and JSON Schema types, and hides their values"
+2026-12-30T23:55:42.232197Z,khar,1.0.0,0,0,https://github.com/khar-tui/khar,Open-source terminal HTTP client and API testing tool built with Ratatui
+2026-12-30T23:55:52.775705Z,hyperfly-derive,1.1.0-alpha.0,0,0,https://github.com/eliahilse/hyperfly,Derive macro of hyperfly-core: typed hyperfly schemas from serde attributes
+2026-12-30T23:56:04.62158Z,apollo-agents,0.0.1,0,0,https://github.com/apollo-dev-tools/apollo-core,What Apollo TUI and the Apollo app know about coding agents
+2026-12-30T23:56:05.244699Z,apollo-hooks,0.0.1,0,0,https://github.com/apollo-dev-tools/apollo-core,How Apollo TUI and the Apollo app run the hooks of plugins
+2026-12-30T23:56:05.680728Z,apollo-layout,0.0.1,0,0,https://github.com/apollo-dev-tools/apollo-core,The layout that Apollo TUI and the Apollo app share in apollo-core
+2026-12-30T23:56:13.997979Z,rightkit-agent-server-client,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Agent daemon HTTP client, session replay, terminal streams, exports and remote actions"
+2026-12-30T23:56:48.293716Z,determinism-cert,0.1.1,0,0,https://github.com/SuperInstance/determinism-cert,Zero-dependency Rust issuer/verifier for cert-envelope v2 determinism certificates (in-toto Statement v1 + DSSE): claim-classed cross-device consistency with re-derived verdicts
+2026-12-30T23:59:46.504089Z,acteon-cli,0.1.0,0,0,https://github.com/penserai/acteon,Command-line interface for the Acteon action gateway
+2026-12-30T23:59:56.386604Z,glacier-media,0.1.0,0,0,https://github.com/antoniofernandodj/glacier-ui,"Sessões de vídeo e áudio sobre a libmpv, carregada em execução: comandos, estado, faixas, legendas e o quadro em memória. Sem interface."
+2026-12-31T00:01:02.15041Z,moe-scan,0.1.0,0,0,https://github.com/SuperInstance/moe-scan,"Zero-dependency static analyzer for mixture-of-experts GGUF models: expert inventory, sampled per-expert weight statistics, and hot/cold structure ranking"
+2026-12-31T00:01:47.370302Z,acteon-mcp-server,0.1.0,0,0,https://github.com/penserai/acteon,Model Context Protocol (MCP) server for Acteon
+2026-12-31T00:02:00.175072Z,acteon-twilio,0.1.0,0,0,https://github.com/penserai/acteon,Twilio SMS provider for Acteon — sends messages via the Twilio REST API
+2026-12-31T00:02:08.991112Z,acteon-victorops,0.1.0,0,0,https://github.com/penserai/acteon,VictorOps / Splunk On-Call provider for Acteon — posts alerts to the REST endpoint integration
+2026-12-31T00:03:07.610629Z,acteon-wasm-runtime,0.1.0,0,0,https://github.com/penserai/acteon,WASM plugin runtime for Acteon rule evaluation
+2026-12-31T00:06:14.018513Z,rightkit-agent-server-workflow,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Workflow supervision, queue processing, recovery, trigger admission and execution contracts"
+2026-12-31T00:06:59.339467Z,rehearsal,0.1.0,0,0,https://github.com/udoprog/rehearsal,"Browser tests for web applications, and the runner that drives them."
+2026-12-31T00:07:21.651924Z,gdi-capture,0.1.0,0,0,https://github.com/naviapps/gdi-capture,Capture your own windows or desktop regions into a reusable pixel buffer for Windows UI tests
+2026-12-31T00:08:08.288329Z,unitsdb-locale,0.1.6,0,0,https://github.com/unitsml/unitsdb-locale,"Units localization model: localized forms, composition, fallback"
+2026-12-31T00:09:29.412544Z,celeborn-worker-rs,0.1.0,0,0,https://github.com/jafreck/celeborn-worker-rs,100% safe-Rust drop-in replacement for the Apache Celeborn 0.7.0 Worker
+2026-12-31T00:13:07.681867Z,acteon-rules,0.1.0,0,0,https://github.com/penserai/acteon,Expression IR and async rule evaluation engine for Acteon
+2026-12-31T00:13:14.333962Z,eikogram-ps,0.1.4,0,0,https://github.com/eikogram/eikogram-ps,"The eikogram PostScript crate: the tokenizer/parser, DSC header parser, operator vocabulary, canonical literal serializer, page model and Eikogram Drawing Model projection"
+2026-12-31T00:16:14.29727Z,rightkit-agent-server-session,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Session transcript recovery, interrupted tool effects, prompt reminders and live turn commands"
+2026-12-31T00:19:41.052205Z,firo-rs,0.1.0,0,0,https://github.com/jzbz/firo-rs,"Pure-Rust library for the Firo cryptocurrency: consensus primitives, FiroPoW, Spark privacy protocol, air-gapped hardware signing, Evolution/LLMQ, P2P, RPC, and HD wallet"
+2026-12-31T00:19:45.075514Z,knotrail-learn,0.1.0,0,0,https://github.com/chrishayuk/knotrail,Controlled discovery experiments and matched behavioural qualification for Knotrail
