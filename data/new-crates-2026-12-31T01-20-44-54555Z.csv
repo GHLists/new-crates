@@ -1,0 +1,74 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T00:21:12.031299Z,oauth2-ureq,0.1.0-alpha.1,0,0,https://github.com/ramosbugs/oauth2-rs,ureq HTTP client for oauth2
+2026-12-31T00:23:09.706748Z,acteon-embedding,0.1.0,0,0,https://github.com/penserai/acteon,Embedding provider for semantic routing in Acteon
+2026-12-31T00:26:15.030051Z,rightkit-agent-server-workspace,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Run-scoped change inventory, sandboxed workspace operations, Git and completion checks"
+2026-12-31T00:28:57.603176Z,dyadic-exact,0.1.0,0,0,https://github.com/SuperInstance/dyadic-exact,Zero-dependency exact dyadic-rational arithmetic (integer fixed-point over powers of two) for bit-exact recomputation of low-precision neural-net math: FP16/BF16/FP8-E4M3/E5M2/NVFP4-E2M1/E2M3/E3M2 co…
+2026-12-31T00:29:02.677598Z,pal-core,0.1.0,0,0,https://github.com/portable-audio-library/pal-core,A Rust library crate for reading and writing .pal audio archive files.
+2026-12-31T00:30:06.319682Z,rehearsal-yew023,0.1.0,0,0,https://github.com/udoprog/rehearsal,Reset a Yew application in place between the browser tests of rehearsal.
+2026-12-31T00:30:10.597441Z,jellygas,0.1.0,0,0,https://github.com/Jabberwocky238/jellygas,"A speculative JIT engine for managed languages: a graph with frame states, its optimizer, machine code through mliruno, and the way back to the interpreter"
+2026-12-31T00:30:21.504953Z,hephaestus-logic,0.1.0,0,0,https://github.com/rosltech/hephaestus,"Level logic of Hephaestus: the graph, its checks and the pure evaluator (no IO), shared by the platform and edge nodes"
+2026-12-31T00:30:41.406795Z,hephaestus-mqtt-broker,0.1.0,0,0,https://github.com/rosltech/hephaestus,"MQTT 5 broker of the Hephaestus IoT platform (mTLS, ACL and forward hooks), derived from rumqttd 0.19"
+2026-12-31T00:34:44.7025Z,nmea-lift,0.1.1,0,0,https://github.com/SuperInstance/nmea-lift,Lift a closed set of NMEA 0183 sentences into ground facts with source identity.
+2026-12-31T00:34:54.325236Z,closed-kb,0.1.1,0,0,https://github.com/SuperInstance/closed-kb,Closed-world fact and rule queries with backtracking and a named gap.
+2026-12-31T00:35:22.517694Z,universal-themes-core,0.1.0,0,0,https://github.com/Senior-Toasty/UniversalUpdater,Independent cross-platform theme catalogue and WCAG contrast resolution SDK (84 base themes + No Way Home Light/Dark/Third/System variants)
+2026-12-31T00:35:51.449081Z,universal-updater-core,0.1.0,0,0,https://github.com/Senior-Toasty/UniversalUpdater,Cross-platform shared update engine core for UniversalUpdater
+2026-12-31T00:36:14.02102Z,rightkit-agent-server-live,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Live session ownership, run budgets and engine-side rewind commands"
+2026-12-31T00:36:54.693937Z,universal-updater-desktop,0.1.0,0,0,https://github.com/Senior-Toasty/UniversalUpdater,"Native desktop integration SDK (Windows, Linux, and macOS Phase 6 compatibility) built on universal-updater-core"
+2026-12-31T00:37:02.337331Z,universal-updater-jni,0.1.0,0,0,https://github.com/Senior-Toasty/UniversalUpdater,JNI bridge exposing universal-updater-core to the native Android SDK
+2026-12-31T00:37:15.65466Z,universal-updater-flutter,0.1.0,0,0,https://github.com/Senior-Toasty/UniversalUpdater,flutter_rust_bridge-ready Rust bridge exposing universal-updater-core to the Flutter SDK
+2026-12-31T00:37:57.575234Z,gpui-kit-ai,0.1.0,0,0,https://github.com/jkwok678/gpui-kit-ai,"Unofficial AI interface components for GPUI Kit: reasoning, tool calls, approvals, plans and a prompt input."
+2026-12-31T00:39:17.329882Z,rdma-io-rsocket,0.0.3,0,0,https://github.com/youyuanwu/rust-rdma-io,Experimental RDMA byte streams over librdmacm rsockets
+2026-12-31T00:39:53.893024Z,dpdk-net-quinn,0.3.0,0,0,https://github.com/youyuanwu/rust-dpdk-net,Quinn QUIC integration over DPDK UDP sockets
+2026-12-31T00:40:19.767737Z,coral-collections,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral verified flat containers: Grid, Ragged and NestedLists, the replacements for nested Vec<Vec<T>>."
+2026-12-31T00:40:22.759643Z,libfabric-io-sys,0.0.1,0,0,https://github.com/youyuanwu/rust-libfabric-io,Raw Rust bindings to the OpenFabrics Interfaces (libfabric)
+2026-12-31T00:40:24.541366Z,libfabric-io,0.0.1,0,0,https://github.com/youyuanwu/rust-libfabric-io,Safe synchronous and async libfabric endpoints and byte streams
+2026-12-31T00:40:26.097011Z,libfabric-io-tonic,0.0.1,0,0,https://github.com/youyuanwu/rust-libfabric-io,Tonic gRPC over caller-driven libfabric byte streams
+2026-12-31T00:40:50.369967Z,coral-runtime-requests,0.1.0,0,0,https://github.com/coral-sys/coral,Coral wire: the plain data that passes between the server's plain crates and the checked engine.
+2026-12-31T00:40:54.361393Z,coral-real-axioms,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral's trusted real functions: the exponential, sine, cosine and pi that operator meanings name, uninterpreted, with the three facts assumed of them."
+2026-12-31T00:40:58.480942Z,coral-kernel-contract-forms,0.1.0,0,0,https://github.com/coral-sys/coral,The contract attributes as a rewriting of syntax alone: each form of a contract's text becomes one call of a proved builder.
+2026-12-31T00:41:13.929118Z,telecine-x264-sys,0.1.0,0,0,https://github.com/xacnio/telecine,"Vendored x264 (H.264 encoder) behind a small C surface, for telecine"
+2026-12-31T00:41:14.213565Z,frozen-guard,0.1.1,0,0,https://github.com/SuperInstance/frozen-guard,Evaluate a frozen Boolean predicate and check every encoded input against an oracle.
+2026-12-31T00:41:16.019075Z,telecine-x265-sys,0.1.0,0,0,https://github.com/xacnio/telecine,"Vendored x265 (HEVC encoder) behind a small C surface, for telecine"
+2026-12-31T00:41:24.045029Z,telecine-cli,0.1.0,0,0,https://github.com/xacnio/telecine,"The telecine command: probe, convert, join, repair, record and play media files"
+2026-12-31T00:42:39.87755Z,coral-math,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral math base: exact sums, flat-matrix linear algebra, index facts and partitions, as Verus definitions and proofs."
+2026-12-31T00:42:59.314543Z,hep-combine-gpu,2.4.0,0,0,https://gitlab.cern.ch/dgrove/hep-combine,"Batched profile fits of toy datasets on a GPU (Metal or CUDA), for hep-combine"
+2026-12-31T00:43:08.638852Z,acteon-rules-cel,0.1.0,0,0,https://github.com/penserai/acteon,CEL expression frontend for Acteon rules
+2026-12-31T00:44:29.780515Z,courlis_admin,0.1.1,0,0,https://gitlab.com/dev.basics/courlis,"A flexible, library-agnostic framework for building database migration CLIs and management systems"
+2026-12-31T00:44:33.92555Z,courlis,0.1.1,0,0,https://gitlab.com/dev.basics/courlis,"A flexible, library-agnostic framework for building database migration CLIs and management systems"
+2026-12-31T00:45:36.756531Z,ytty,0.1.0,0,0,https://github.com/landonpoch/ytty,"Browse and watch YouTube in the terminal: thumbnails, search, subscriptions, a queue, and a built-in player"
+2026-12-31T00:46:22.124141Z,rightkit-agent-server-services,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Daemon resource adapters for compaction, learning, notifications and workspace state"
+2026-12-31T00:47:38.853718Z,universal-updater-apple,0.1.0,0,0,https://github.com/Senior-Toasty/UniversalUpdater,"UniFFI-ready Rust bridge and XCFramework target exposing universal-updater-core to Apple platforms (iOS, iPadOS, macOS)"
+2026-12-31T00:50:23.725874Z,coral-graph-ir,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral graph IR: a model graph, the certificate of its rewrites and the interfaces of operators and laws, with their meaning in the core's types and no plan."
+2026-12-31T00:50:50.335835Z,consensus-watch,0.1.0,0,0,https://github.com/SuperInstance/consensus-watch,"Cross-respondent consensus fragility detector: majority consensus is NOT truth. Ports experiment #7 (5,063 claims, 100% flip detection, 0/3,899 false alarms, AUC 0.990) into a zero-dependency library…"
+2026-12-31T00:53:07.206154Z,acteon-rules-yaml,0.1.0,0,0,https://github.com/penserai/acteon,YAML rule parser compiling to Acteon expression IR
+2026-12-31T00:53:47.637968Z,spent-pay,0.1.0,0,0,https://github.com/tomismeta/spent-pay,"At-most-once x402 and MPP payments for agents. Local key isolation, pinned recipients, finite allowances, approvals, and 2-RPC finality reconciliation."
+2026-12-31T00:56:14.051379Z,rightkit-agent-server-launch,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Session preparation, skill discovery, execution defaults and system prompts"
+2026-12-31T00:58:55.098067Z,zunder-diagnostic,0.1.0,0,0,https://github.com/kirchDev/zunder,Structured diagnostics for zunder command-line tools
+2026-12-31T00:59:21.555234Z,zunder-config,0.1.0,0,0,https://github.com/kirchDev/zunder,Load and validate configuration files for zunder command-line tools
+2026-12-31T00:59:21.921456Z,zunder-platform,0.1.0,0,0,https://github.com/kirchDev/zunder,Unix and Windows process ownership and installation access for zunder
+2026-12-31T00:59:22.753692Z,zunder-version,0.1.0,0,0,https://github.com/kirchDev/zunder,Parse release versions and validate build identities for zunder command-line tools
+2026-12-31T00:59:25.076231Z,zunder-term,0.1.0,0,0,https://github.com/kirchDev/zunder,Terminal output and interruption handling for zunder command-line tools
+2026-12-31T01:00:01.62592Z,zunder-update,0.1.0,0,0,https://github.com/kirchDev/zunder,Check releases and verify standalone updates for zunder command-line tools
+2026-12-31T01:00:24.256484Z,coral-op-dense,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral dense operators: the exact meaning and the accepted results of lookup, matrix multiply, add, slice, concatenation, normalization, gated activation, rotary position embedding and attention."
+2026-12-31T01:01:32.347484Z,clock-step,0.1.0,0,0,https://github.com/SuperInstance/clock-step,A clocked hold reflex and an independent check that actuation stays off after a fault.
+2026-12-31T01:03:10.219286Z,acteon-gateway,0.1.0,0,0,https://github.com/penserai/acteon,Action gateway pipeline orchestration for Acteon
+2026-12-31T01:03:54.48434Z,async,0.1.0,0,0,https://github.com/yingkitw/async,"A lean, zero-dependency async runtime for Rust: tasks, timers, channels, and synchronization primitives."
+2026-12-31T01:04:52.313866Z,tamagoapi,0.1.0-rc.1,0,0,https://github.com/tamagoapi/tamago-sdk,"The Tamago SDK: get a payload from the Tamago API with one call, or walk a whole visit"
+2026-12-31T01:05:09.941133Z,intact-n64,0.1.0,0,0,https://github.com/famio/intact-n64,A Nintendo 64 emulator core
+2026-12-31T01:06:14.718592Z,rightkit-agent-server-state,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Concrete agent daemon state, session lifecycle, routing and orchestration"
+2026-12-31T01:09:55.648971Z,zunder-output,0.1.0,0,0,https://github.com/kirchDev/zunder,Select and write human-readable or machine-readable command output with zunder
+2026-12-31T01:10:27.169057Z,coral-theorems,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral core: the proofs over the definitions of coral-spec, and the definitions that only they name."
+2026-12-31T01:11:23.187172Z,const-export,0.1.0,0,0,https://github.com/SuperInstance/const-export,Pack a checked Boolean table and emit a small Rust or C evaluator.
+2026-12-31T01:12:52.415251Z,model-raster,1.0.0,0,0,https://github.com/ducflair/duc/tree/main/packages/model-raster,"Draws CAD model geometry to pixels on the CPU, without a browser or a GPU."
+2026-12-31T01:13:10.386207Z,acteon-swarm,0.1.0,0,0,https://github.com/penserai/acteon,Generic multi-agent swarm orchestrator for Acteon
+2026-12-31T01:13:29.032459Z,baekji-protocol,0.0.2,0,0,https://github.com/10o0o/baekji,"Protocol types, config schemas, and JSONL session tree for baekji"
+2026-12-31T01:13:31.751283Z,baekji-providers,0.0.2,0,0,https://github.com/10o0o/baekji,"Native LLM wire providers (OpenAI Responses, Chat Completions, Anthropic Messages) and auth for baekji"
+2026-12-31T01:13:32.810661Z,baekji-tools,0.0.2,0,0,https://github.com/10o0o/baekji,"Core 4 coding agent tools (read, grep, bash, apply_patch), safety guards, and output slicer for baekji"
+2026-12-31T01:13:35.214326Z,baekji-core,0.0.2,0,0,https://github.com/10o0o/baekji,"Core agent loop, async bash, approval gates, checkpoints, and hooks for baekji"
+2026-12-31T01:13:38.065095Z,baekji,0.0.2,0,0,https://github.com/10o0o/baekji,"Blank-sheet, ultra-lean multi-provider Rust coding agent"
+2026-12-31T01:14:22.713352Z,mel-suite,0.1.0,0,0,https://github.com/Julian/Melpomene,Zero-dependency Melpomene Worker Protocol v1 benchmark suite adapter for Rust
+2026-12-31T01:14:31.979122Z,fractia,0.0.1,0,0,,"The Fractia programming language: functional, with ownership and effects, compiled to native code. First release in preparation."
+2026-12-31T01:16:15.065623Z,rightkit-agent-server-access,0.0.1,0,0,https://github.com/bogusyogi/rightkit,"Agent server authentication, permission checks and client leases"
+2026-12-31T01:19:54.963692Z,zunder-process,0.1.0,0,0,https://github.com/kirchDev/zunder,Manage subprocesses and scheduled runs in zunder command-line tools
+2026-12-31T01:20:15.741707Z,cargo-holds,0.0.3,0,0,https://github.com/sourcemaps/holds,"Checks short comments in your code, and says where they aren't true"
+2026-12-31T01:20:27.857367Z,coral-plan-ir,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral plan verifier, part data: the plan data types a builder writes, their meaning in the core's types, the traits of number formats and decode rules, and refusals."
