@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T14:25:40.484775Z,mimop-nucleo-l476rg,0.1.0,0,0,https://github.com/sksat/mimop,ST Nucleo-L476RG board profile for the mimop STM32L476 emulator
+2026-12-31T14:26:02.268831Z,stripnest,0.1.0,0,0,https://github.com/yasuomaidana/stripnest,"Deterministic strip packing: places rectangles on a strip of fixed width, with clearances and integer coordinates"
+2026-12-31T14:29:33.192084Z,canto-controls,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Native panels, control painting and input dispatch"
+2026-12-31T14:30:14.525271Z,fraktor-edge,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,no_std edge actor bundle wiring client bridge and gateway proxy entry points
+2026-12-31T14:31:57.215886Z,ohmic-kicad,0.3.0,0,0,https://github.com/CyberdyneCorp/ohmic,Reads the schematics of KiCad and writes their netlists for a circuit simulator
+2026-12-31T14:33:16.600507Z,broomstick-compress,0.6.0,0,0,https://github.com/witchcraft-eda/broomstick,Pure-Rust no_std error-bounded (ZFP) and bit-for-bit lossless floating-point compression
+2026-12-31T14:33:20.805654Z,stilbon-protocol,0.1.0,0,0,https://github.com/carthage-software/stilbon,"The Mercure protocol without any I/O: requests, topics, matchers, access tokens and events"
+2026-12-31T14:33:20.918544Z,broomstick-exact,0.6.0,0,0,https://github.com/witchcraft-eda/broomstick,"Exact Shewchuk adaptive geometric predicates, 256-bit integer arithmetic, and 212-bit quad-double arithmetic"
+2026-12-31T14:33:22.77717Z,stilbon-transport,0.1.0,0,0,https://github.com/carthage-software/stilbon,"The trait that every Stilbon transport implements, and the code they share to send events to subscribers"
+2026-12-31T14:33:24.668527Z,stilbon-memory,0.1.0,0,0,https://github.com/carthage-software/stilbon,An in-memory transport for Stilbon
+2026-12-31T14:33:25.738029Z,stilbon-postgres,0.1.0,0,0,https://github.com/carthage-software/stilbon,A transport for Stilbon that lets several nodes share a PostgreSQL database
+2026-12-31T14:33:26.629123Z,stilbon-redb,0.1.0,0,0,https://github.com/carthage-software/stilbon,A transport for Stilbon that keeps its history in a redb database
+2026-12-31T14:36:13.132336Z,mimop-cli,0.1.0,0,0,https://github.com/sksat/mimop,Microcontroller emulator and command-line runner for testing firmware on virtual boards
+2026-12-31T14:36:50.844561Z,bareapk-native,0.1.0,0,0,https://github.com/loruorg/bareapk,"Loads and runs the native libraries of Android apps: ELF, guest processors, Linux system calls and JNI."
+2026-12-31T14:37:19.209911Z,bareapk-framework,0.1.0,0,0,https://github.com/loruorg/bareapk,"Native methods and system services of the Android framework, written in Rust for BareAPK."
+2026-12-31T14:37:39.160255Z,bareapk,0.1.0,0,0,https://github.com/loruorg/bareapk,"Runs Android apps on macOS, Windows and Linux without an emulator or a virtual machine."
+2026-12-31T14:38:00.071078Z,bareapk-ffi,0.1.0,0,0,https://github.com/loruorg/bareapk,"C interface of BareAPK: start Android apps, control them and read their screens."
+2026-12-31T14:38:41.709709Z,ferrimock-ops,0.16.0,0,0,https://github.com/ferri-land/ferrimock,"The operations of the ferrimock command line as a library, for tools with a command line of their own"
+2026-12-31T14:39:38.72396Z,canto-css,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"CSS tokenization, declarations and selector matching for Canto Canvas"
+2026-12-31T14:41:10.023005Z,stilbon-redis,0.1.0,0,0,https://github.com/carthage-software/stilbon,A Redis transport for Stilbon
+2026-12-31T14:43:53.918813Z,moon-phase-render,0.6.0,0,0,https://github.com/desertplant/moon-phase-render,Render transparent Moon phases and customizable star-chart wallpapers from NASA lunar maps
+2026-12-31T14:46:53.689819Z,dynsys,0.1.0,0,0,https://github.com/tamaskis/dynsys,"Modeling, control, and estimation of dynamic systems."
+2026-12-31T14:48:57.002441Z,flora-gp,0.7.0,0,0,https://github.com/Narden91/flora-gp,"FLORA: A fast, low-memory Rust library for genetic programming and search analysis (GP, GSGP, and SLIM-GSGP)"
+2026-12-31T14:49:44.365829Z,canto-desktop,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Canto desktop services
+2026-12-31T14:50:33.000583Z,typscope,0.1.0,0,0,https://github.com/flukxr/typscope,"Prints where Typst put everything on the page, as JSON"
+2026-12-31T14:51:39.069283Z,stilbon-tower,0.1.0,0,0,https://github.com/carthage-software/stilbon,A Mercure hub as Tower middleware
+2026-12-31T14:52:16.092128Z,tauri-plugin-tauros2,0.1.0,0,0,https://github.com/LegitYew0108/TauROS2,Multi-transport ROS 2 communication plugin for Tauri v2
+2026-12-31T14:53:07.116432Z,ledvar-ingest,0.1.0,0,0,https://github.com/ledvar/ledvar-ingest,"The Ledvar collector→gateway ingest wire contract: the gRPC Submit service and its messages. Transport, not protocol."
+2026-12-31T14:53:59.149928Z,zizzupay,0.1.0,0,0,,Zizzupay API v3 SDK for Rust
+2026-12-31T14:55:32.804462Z,gpui-lamina-pretendard,0.1.0,0,0,https://github.com/elementarystream/gpui-lamina-fonts,"The font Pretendard, for Latin, Greek, Cyrillic and Korean, as gpui-lamina uses it."
+2026-12-31T14:55:35.762014Z,gpui-lamina-pretendard-std,0.1.0,0,0,https://github.com/elementarystream/gpui-lamina-fonts,"The font Pretendard Std, which has no Korean and is small, as gpui-lamina uses it."
+2026-12-31T14:56:23.032479Z,material3-color,0.1.0,0,0,https://github.com/CluvexStudio/material3-rs,"HCT colour science and Material dynamic colour schemes, without dependencies"
+2026-12-31T14:56:28.343322Z,material3-shapes,0.1.0,0,0,https://github.com/CluvexStudio/material3-rs,"Rounded polygons, shape morphing and the 35 shapes of Material 3 Expressive"
+2026-12-31T14:56:33.254732Z,material3-tokens,0.1.0,0,0,https://github.com/CluvexStudio/material3-rs,The design tokens of Material 3 Expressive as constants
+2026-12-31T14:56:39.870222Z,nsh-lottie-android,0.1.0,0,0,https://github.com/naylour/nsh-lottie,Airbnb Lottie Android adapter for nsh-lottie.
+2026-12-31T14:56:42.453996Z,nsh-lottie-apple,0.1.0,0,0,https://github.com/naylour/nsh-lottie,Internal Apple adapter scaffold for nsh-lottie.
+2026-12-31T14:56:44.578346Z,material3-icons,0.1.0,0,0,https://github.com/CluvexStudio/material3-rs,"All Material Symbols, rounded, outlined and sharp, with any weight and fill"
+2026-12-31T14:56:44.778383Z,nsh-lottie-portable,0.1.0,0,0,https://github.com/naylour/nsh-lottie,Internal portable renderer adapter scaffold for nsh-lottie.
+2026-12-31T14:56:54.916324Z,material3-locale,0.1.0,0,0,https://github.com/CluvexStudio/material3-rs,"Labels, dates and digits of user interface components in 84 languages"
+2026-12-31T14:58:12.132569Z,nsh-lottie,0.1.0,0,0,https://github.com/naylour/nsh-lottie,Lottie animation playback for Native Shell through platform-specific renderers.
+2026-12-31T14:59:51.003413Z,canto-icons,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Scalable native Canto icon paths
+2026-12-31T15:02:00.51292Z,stilbon,0.1.0,0,0,https://github.com/carthage-software/stilbon,"An alternative Mercure hub, with Redis and PostgreSQL transports"
+2026-12-31T15:02:52.291618Z,licit,0.0.0,0,0,,licit
+2026-12-31T15:02:54.354193Z,licitd,0.0.0,0,0,,licit
+2026-12-31T15:02:56.436392Z,licit-core,0.0.0,0,0,,licit
+2026-12-31T15:02:58.302148Z,licit-server,0.0.0,0,0,,licit
+2026-12-31T15:03:00.147464Z,licit-relay,0.0.0,0,0,,licit
+2026-12-31T15:03:00.849392Z,cutver-macros,0.1.0,0,0,https://github.com/cutver/cutver,Compile-time proc-macros for the Cutver release platform
+2026-12-31T15:04:49.261054Z,patterned-format,1.0.0,0,0,https://github.com/antaidepressant/patterned,"The file formats of patterned: item files, patterned.toml and patterned.lock"
+2026-12-31T15:04:51.875537Z,patterned,1.0.0,0,0,https://github.com/antaidepressant/patterned,"Applies patterned items, the conventions of a project, to the skill and the rules of Claude Code"
+2026-12-31T15:06:31.837792Z,material3,0.0.1,0,0,https://github.com/CluvexStudio/material3-rs,"Material 3 Expressive for Android and the desktop, written in Rust"
+2026-12-31T15:06:36.782543Z,reforge-aa-profile-includes,0.1.0,0,0,,"Check optional include lines in Debian AppArmor profiles, abstractions and tunables against the upstream build rules."
+2026-12-31T15:07:16.155085Z,fileboxer,1.0.0,0,0,https://github.com/emilio-simoes/file-boxer-rust,"A virtual file system stored in a single file, with optional compression and authenticated encryption."
+2026-12-31T15:09:56.651933Z,canto-input,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Canto input services
+2026-12-31T15:13:19.297073Z,licit-cli,0.0.0,0,0,,licit
+2026-12-31T15:14:45.293104Z,hcl-checker,1.0.0,0,0,https://github.com/mfcastellani/hcl-checker-rs,"HashiCorp Configuration Language (HCL) syntax checker and parser, with serde support, formatting and expression evaluation"
+2026-12-31T15:16:19.977885Z,fortnite-replay,0.1.0,0,0,https://github.com/linustg/fortnite-replay-rs,"Parser for Fortnite .replay files: header, events, and the replicated network stream"
+2026-12-31T15:17:44.79021Z,rustgp,1.0.0,0,0,https://github.com/MaLeLab/rustgp,"Fast tree-based genetic programming for symbolic regression, with a CLI and Python bindings"

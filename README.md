@@ -8,95 +8,72 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 14:21 UTC
+## Latest list — 2026-12-31 15:18 UTC
 
-New crates published between 2026-12-31 13:20 UTC and 2026-12-31 14:21 UTC.
+New crates published between 2026-12-31 14:21 UTC and 2026-12-31 15:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-31T14-21-09-288331Z.csv)
+[Full CSV](data/new-crates-2026-12-31T15-18-35-894951Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-31 13:20:48 | [viewr-ops](https://crates.io/crates/viewr-ops) | 0.1.0 | 0 | egui views for monitoring and investigation tools: timelines, metrics, live log… |
-| 2026-12-31 13:21:00 | [bareapk-adb](https://crates.io/crates/bareapk-adb) | 0.1.0 | 0 | The device side of the Android Debug Bridge: adb connect, shell, push, pull, fo… |
-| 2026-12-31 13:22:23 | [console-colors](https://crates.io/crates/console-colors) | 0.0.0 | 0 | Universal terminal color detection for Rust. |
-| 2026-12-31 13:22:58 | [mimop-blue-pill](https://crates.io/crates/mimop-blue-pill) | 0.1.0 | 0 | Blue Pill board profile for the mimop STM32F103 emulator |
-| 2026-12-31 13:25:49 | [agy-observer-core](https://crates.io/crates/agy-observer-core) | 0.2.5 | 0 | Core domain types, model normalizer, pricing, redactor, and atomic I/O for AGY… |
-| 2026-12-31 13:26:08 | [agy-proto](https://crates.io/crates/agy-proto) | 0.2.5 | 0 | Zero-alloc protobuf wire decoder and Connect frame codec for AGY Observer. |
-| 2026-12-31 13:26:45 | [agy-store](https://crates.io/crates/agy-store) | 0.2.5 | 0 | SQLite storage layer (WAL, rollups, FTS5) for AGY Observer. |
-| 2026-12-31 13:27:14 | [agy-rpc](https://crates.io/crates/agy-rpc) | 0.2.5 | 0 | Loopback Language Server discovery and Connect-RPC client for AGY Observer. |
-| 2026-12-31 13:27:30 | [doublestd](https://crates.io/crates/doublestd) | 0.1.0 | 0 | The features you'd expect Rust's standard library to have, but it doesn't: IP a… |
-| 2026-12-31 13:27:33 | [agy-collect](https://crates.io/crates/agy-collect) | 0.2.5 | 0 | Read-only Antigravity client discovery, SQLite reader, and transcript parser fo… |
-| 2026-12-31 13:28:03 | [kelson-api-types](https://crates.io/crates/kelson-api-types) | 0.1.0 | 0 | Shared HTTP, OpenAPI, and SSE wire types for Kelson workspaces and compute |
-| 2026-12-31 13:28:06 | [reforge-filevercmp](https://crates.io/crates/reforge-filevercmp) | 0.1.0 | 0 | Compare filenames as byte slices in GNU version order, preserving ties and hand… |
-| 2026-12-31 13:28:35 | [kelson-client](https://crates.io/crates/kelson-client) | 0.1.0 | 0 | Async Rust HTTP + SSE client SDK for Kelson versioned workspaces and on-demand… |
-| 2026-12-31 13:28:54 | [pravel-orm-macros](https://crates.io/crates/pravel-orm-macros) | 0.2.0 | 0 | The attributes `#[entity]` and `#[repository]` of pravel-orm: a syntax shell ov… |
-| 2026-12-31 13:28:55 | [canto-events](https://crates.io/crates/canto-events) | 1.0.0-rc.3 | 0 | Window-event vocabulary and two-phase routing for retained Canto trees |
-| 2026-12-31 13:30:15 | [fraktor-remote](https://crates.io/crates/fraktor-remote) | 0.4.0 | 0 | Remote transport bundle for fraktor-rs wiring std and Tokio adaptors into the r… |
-| 2026-12-31 13:30:17 | [stylot-dom](https://crates.io/crates/stylot-dom) | 0.26.0 | 0 | DOM state types for the Stylot CSS engine |
-| 2026-12-31 13:31:06 | [bareapk-jit](https://crates.io/crates/bareapk-jit) | 0.1.0 | 0 | Compiler from Android DEX bytecode to machine code, based on Cranelift. |
-| 2026-12-31 13:32:23 | [pravel-app-macros](https://crates.io/crates/pravel-app-macros) | 0.2.0 | 0 | The attributes of pravel-app: a syntax shell over its builders |
-| 2026-12-31 13:32:58 | [pravel-app](https://crates.io/crates/pravel-app) | 0.2.0 | 0 | A pravel application in a desktop window: the page calls handlers with guards,… |
-| 2026-12-31 13:33:05 | [pqty-set](https://crates.io/crates/pqty-set) | 0.1.15 | 0 | Find the files of a pqty package set by their names |
-| 2026-12-31 13:33:25 | [mimop-nucleo-f411re](https://crates.io/crates/mimop-nucleo-f411re) | 0.1.0 | 0 | ST Nucleo-F411RE board profile for the mimop STM32F411 emulator |
-| 2026-12-31 13:34:04 | [agy-analytics](https://crates.io/crates/agy-analytics) | 0.2.5 | 0 | Heatmaps, KPIs, project/subagent rollups, TPS, tips, and quota forecasting for… |
-| 2026-12-31 13:34:37 | [maomi-ui-designs](https://crates.io/crates/maomi-ui-designs) | 0.1.0-preview.6 | 0 | Design collections, interactive components and transitions for Maomi UI and Nat… |
-| 2026-12-31 13:34:40 | [geozx](https://crates.io/crates/geozx) | 0.0.1 | 0 | Geometric and quantitative ZX-calculus with exact scalars: a library and a comm… |
-| 2026-12-31 13:35:23 | [smart-eta](https://crates.io/crates/smart-eta) | 1.0.0 | 0 | Zero-dependency, empirically tuned ETA and speed estimator for progress bars an… |
-| 2026-12-31 13:36:50 | [jcs-float](https://crates.io/crates/jcs-float) | 0.1.0 | 0 | RFC 8785 (JCS) NUMBER serialization for f64: ECMAScript Number::toString semant… |
-| 2026-12-31 13:39:01 | [canto-history](https://crates.io/crates/canto-history) | 1.0.0-rc.3 | 0 | Bounded application undo and redo histories |
-| 2026-12-31 13:40:12 | [ferrodo](https://crates.io/crates/ferrodo) | 0.1.0 | 0 | A fast, local-first todo manager for the command line |
-| 2026-12-31 13:40:16 | [fraktor-remote-testkit](https://crates.io/crates/fraktor-remote-testkit) | 0.4.0 | 0 | Deterministic fake clock, timer, and transport ports for testing fraktor-rs rem… |
-| 2026-12-31 13:40:18 | [gatel-control](https://crates.io/crates/gatel-control) | 0.4.0 | 0 | Gatel file watcher and authenticated control-plane HTTP adapter |
-| 2026-12-31 13:42:31 | [unidevice](https://crates.io/crates/unidevice) | 0.1.0 | 0 | Cross-platform Android, HarmonyOS, and iOS device automation SDK in Rust |
-| 2026-12-31 13:42:35 | [unidevice-android](https://crates.io/crates/unidevice-android) | 0.1.0 | 0 | Android ADB, on-device DEX agent, and scrcpy driver for unidevice |
-| 2026-12-31 13:42:36 | [unidevice-codec](https://crates.io/crates/unidevice-codec) | 0.1.0 | 0 | H.264 and MJPEG video decoding pipeline for unidevice |
-| 2026-12-31 13:42:37 | [unidevice-harmony](https://crates.io/crates/unidevice-harmony) | 0.1.0 | 0 | HarmonyOS HDC and uitest gRPC driver for unidevice |
-| 2026-12-31 13:42:39 | [unidevice-ios](https://crates.io/crates/unidevice-ios) | 0.1.0 | 0 | iOS WebDriverAgent and video stream driver for unidevice |
-| 2026-12-31 13:43:53 | [mimop-nucleo-f446re](https://crates.io/crates/mimop-nucleo-f446re) | 0.1.0 | 0 | ST Nucleo-F446RE board profile for the mimop STM32F446 emulator |
-| 2026-12-31 13:45:53 | [soilmotif-core](https://crates.io/crates/soilmotif-core) | 0.1.0 | 0 | Scalar equal-area spline fitting, depth evaluation and carbon stock for soil pr… |
-| 2026-12-31 13:45:54 | [soilmotif-simd](https://crates.io/crates/soilmotif-simd) | 0.1.0 | 0 | SIMD batch kernels for soil profile splines and stocks, with a scalar fallback |
-| 2026-12-31 13:45:56 | [soilmotif-arrow](https://crates.io/crates/soilmotif-arrow) | 0.1.0 | 0 | Arrow adapter for soil horizon tables: spline fits, depth evaluations and stock… |
-| 2026-12-31 13:47:04 | [oniguruma-rs](https://crates.io/crates/oniguruma-rs) | 0.1.0 | 0 | Pure Rust port of the Oniguruma regex engine, with the behaviour of the commit… |
-| 2026-12-31 13:47:27 | [allstate-auto-transport](https://crates.io/crates/allstate-auto-transport) | 0.1.1 | 0 | Vehicle shipping distance and cost estimation utility |
-| 2026-12-31 13:49:08 | [canto-node-graph](https://crates.io/crates/canto-node-graph) | 1.0.0-rc.3 | 0 | Canvas node graph, wire index, panning and plotting |
-| 2026-12-31 13:49:40 | [nessie-repo](https://crates.io/crates/nessie-repo) | 0.5.0 | 0 | The repository contract for nessie-store volumes: workspaces, a linear trunk, r… |
-| 2026-12-31 13:49:48 | [lorius-build](https://crates.io/crates/lorius-build) | 0.2.0 | 0 | Assets, translations and bundles for apps made with Lorius |
-| 2026-12-31 13:49:51 | [lorius-media-interposer](https://crates.io/crates/lorius-media-interposer) | 0.2.0 | 0 | Passes uncompressed media between processes with low latency |
-| 2026-12-31 13:49:53 | [lorius-audio](https://crates.io/crates/lorius-audio) | 0.2.0 | 0 | Audio graphs over the audio devices of the system |
-| 2026-12-31 13:50:02 | [nessie-repo-conformance](https://crates.io/crates/nessie-repo-conformance) | 0.5.0 | 0 | Generic conformance suite every nessie-store Repo implementation must pass. |
-| 2026-12-31 13:50:15 | [fraktor-edge-domain](https://crates.io/crates/fraktor-edge-domain) | 0.4.0 | 0 | Pure no_std zero-alloc domain models and decision logic for fraktor-edge |
-| 2026-12-31 13:50:18 | [gatel-cli](https://crates.io/crates/gatel-cli) | 0.4.0 | 0 | Gatel command line and offline operations |
-| 2026-12-31 13:50:24 | [nessie-repo-mem](https://crates.io/crates/nessie-repo-mem) | 0.5.0 | 0 | In-memory reference Repo for nessie-store (passes full conformance; nothing is… |
-| 2026-12-31 13:51:23 | [nessie-repo-jj](https://crates.io/crates/nessie-repo-jj) | 0.5.0 | 0 | Git-backed Repo for nessie-store volumes: jj-lib history over a bare git reposi… |
-| 2026-12-31 13:51:46 | [nessie-merge](https://crates.io/crates/nessie-merge) | 0.5.0 | 0 | The landing loop for nessie-store volumes: keep every workspace on the trunk an… |
-| 2026-12-31 13:52:10 | [nessie-workspace](https://crates.io/crates/nessie-workspace) | 0.5.0 | 0 | A file-system view of one nessie-store workspace: the repository's working copy… |
-| 2026-12-31 13:54:08 | [ratboy](https://crates.io/crates/ratboy) | 0.1.0 | 0 | A Game Boy in your terminal, built with ratcn and Ratatui |
-| 2026-12-31 13:54:20 | [mimop-nucleo-g071rb](https://crates.io/crates/mimop-nucleo-g071rb) | 0.1.0 | 0 | ST Nucleo-G071RB board profile for the mimop STM32G071 emulator |
-| 2026-12-31 13:57:38 | [continuum-core](https://crates.io/crates/continuum-core) | 0.1.0 | 0 | Core types, traits, and primitives for the Continuum agent continuity infrastru… |
-| 2026-12-31 13:58:14 | [continuum-memory](https://crates.io/crates/continuum-memory) | 0.1.0 | 0 | Memory models, lifecycle states, and evidence tracking for agent memory in Cont… |
-| 2026-12-31 13:58:51 | [continuum-control](https://crates.io/crates/continuum-control) | 0.1.0 | 0 | Agent control plane primitives including sessions, devices, and credentials for… |
-| 2026-12-31 13:59:13 | [canto-terminal](https://crates.io/crates/canto-terminal) | 1.0.0-rc.3 | 0 | Local desktop pseudoterminal sessions and VT screen model |
-| 2026-12-31 14:00:14 | [fraktor-edge-port](https://crates.io/crates/fraktor-edge-port) | 0.4.0 | 0 | no_std sans-IO port traits and wire envelope types for fraktor-edge |
-| 2026-12-31 14:00:31 | [stylot](https://crates.io/crates/stylot) | 0.26.0 | 0 | Glory’s fork of Stylo, Servo’s CSS engine |
-| 2026-12-31 14:00:37 | [rustdp](https://crates.io/crates/rustdp) | 0.2.0 | 0 | ASP.NET Core Data Protection style encryption with a managed key ring |
-| 2026-12-31 14:01:33 | [inhoudsopgave](https://crates.io/crates/inhoudsopgave) | 0.1.0 | 0 | A small transactional tree database for WASM apps, on top of redb |
-| 2026-12-31 14:01:44 | [jkt48connect](https://crates.io/crates/jkt48connect) | 1.0.0 | 0 | Modul resmi JKT48Connect untuk Rust. Cukup pakai API key. |
-| 2026-12-31 14:02:26 | [adapton-bench](https://crates.io/crates/adapton-bench) | 0.1.0 | 0 | Benchmark workloads for Adapton with native dashboard replay |
-| 2026-12-31 14:04:46 | [mimop-nucleo-h743zi2](https://crates.io/crates/mimop-nucleo-h743zi2) | 0.1.0 | 0 | Board profile for the ST Nucleo-H743ZI2 board for mimop |
-| 2026-12-31 14:08:22 | [starfarer](https://crates.io/crates/starfarer) | 0.1.0 | 0 | A small, extensible deep-space exploration game for the terminal |
-| 2026-12-31 14:09:20 | [canto-tree-view](https://crates.io/crates/canto-tree-view) | 1.0.0-rc.3 | 0 | Lazy virtual trees, stable selection, reordering and keyboard navigation |
-| 2026-12-31 14:10:15 | [fraktor-edge-kernel](https://crates.io/crates/fraktor-edge-kernel) | 0.4.0 | 0 | no_std sans-IO client bridge and gateway proxy kernel for fraktor-edge |
-| 2026-12-31 14:12:50 | [write-witness](https://crates.io/crates/write-witness) | 0.1.0 | 0 | Zero-dep witnessed filesystem writes: fsync + read-back receipts, unprivileged… |
-| 2026-12-31 14:14:23 | [wabikit-leptos](https://crates.io/crates/wabikit-leptos) | 0.1.0-alpha.0 | 0 | Wabi UI components for Leptos. |
-| 2026-12-31 14:15:06 | [oell-adaptive](https://crates.io/crates/oell-adaptive) | 0.1.0 | 0 | Device capability detection, thermal headroom monitoring, and adaptive inferenc… |
-| 2026-12-31 14:15:14 | [mimop-nucleo-h753zi](https://crates.io/crates/mimop-nucleo-h753zi) | 0.1.0 | 0 | Board profile for the ST Nucleo-H753ZI board for mimop |
-| 2026-12-31 14:15:49 | [nessie-sshd](https://crates.io/crates/nessie-sshd) | 0.5.0 | 0 | An SSH server that serves SFTP only, over the workspaces of nessie-store volume… |
-| 2026-12-31 14:16:44 | [agy-sidecar](https://crates.io/crates/agy-sidecar) | 0.2.5 | 0 | Loopback HTTP sidecar, live stepDelta, and skills scanner for AGY Observer. |
-| 2026-12-31 14:17:02 | [agy-mcp](https://crates.io/crates/agy-mcp) | 0.2.5 | 0 | Stdio MCP server and SEP-1865 MCP App for AGY Observer. |
-| 2026-12-31 14:17:38 | [agy-observer](https://crates.io/crates/agy-observer) | 0.2.5 | 0 | Antigravity plugin for local-first token usage, heatmaps, session & context ana… |
-| 2026-12-31 14:19:25 | [sparcero](https://crates.io/crates/sparcero) | 0.0.0 | 0 | Placeholder |
-| 2026-12-31 14:19:26 | [canto-widgets](https://crates.io/crates/canto-widgets) | 1.0.0-rc.3 | 0 | Canto data grids, file browsing and dockable workspace models |
-| 2026-12-31 14:20:15 | [fraktor-edge-adaptor-tokio](https://crates.io/crates/fraktor-edge-adaptor-tokio) | 0.4.0 | 0 | Tokio TCP, TLS, and WebSocket gateway that stands for an edge device as an actor |
+| 2026-12-31 14:25:40 | [mimop-nucleo-l476rg](https://crates.io/crates/mimop-nucleo-l476rg) | 0.1.0 | 0 | ST Nucleo-L476RG board profile for the mimop STM32L476 emulator |
+| 2026-12-31 14:26:02 | [stripnest](https://crates.io/crates/stripnest) | 0.1.0 | 0 | Deterministic strip packing: places rectangles on a strip of fixed width, with… |
+| 2026-12-31 14:29:33 | [canto-controls](https://crates.io/crates/canto-controls) | 1.0.0-rc.3 | 0 | Native panels, control painting and input dispatch |
+| 2026-12-31 14:30:14 | [fraktor-edge](https://crates.io/crates/fraktor-edge) | 0.4.0 | 0 | no_std edge actor bundle wiring client bridge and gateway proxy entry points |
+| 2026-12-31 14:31:57 | [ohmic-kicad](https://crates.io/crates/ohmic-kicad) | 0.3.0 | 0 | Reads the schematics of KiCad and writes their netlists for a circuit simulator |
+| 2026-12-31 14:33:16 | [broomstick-compress](https://crates.io/crates/broomstick-compress) | 0.6.0 | 0 | Pure-Rust no_std error-bounded (ZFP) and bit-for-bit lossless floating-point co… |
+| 2026-12-31 14:33:20 | [stilbon-protocol](https://crates.io/crates/stilbon-protocol) | 0.1.0 | 0 | The Mercure protocol without any I/O: requests, topics, matchers, access tokens… |
+| 2026-12-31 14:33:20 | [broomstick-exact](https://crates.io/crates/broomstick-exact) | 0.6.0 | 0 | Exact Shewchuk adaptive geometric predicates, 256-bit integer arithmetic, and 2… |
+| 2026-12-31 14:33:22 | [stilbon-transport](https://crates.io/crates/stilbon-transport) | 0.1.0 | 0 | The trait that every Stilbon transport implements, and the code they share to s… |
+| 2026-12-31 14:33:24 | [stilbon-memory](https://crates.io/crates/stilbon-memory) | 0.1.0 | 0 | An in-memory transport for Stilbon |
+| 2026-12-31 14:33:25 | [stilbon-postgres](https://crates.io/crates/stilbon-postgres) | 0.1.0 | 0 | A transport for Stilbon that lets several nodes share a PostgreSQL database |
+| 2026-12-31 14:33:26 | [stilbon-redb](https://crates.io/crates/stilbon-redb) | 0.1.0 | 0 | A transport for Stilbon that keeps its history in a redb database |
+| 2026-12-31 14:36:13 | [mimop-cli](https://crates.io/crates/mimop-cli) | 0.1.0 | 0 | Microcontroller emulator and command-line runner for testing firmware on virtua… |
+| 2026-12-31 14:36:50 | [bareapk-native](https://crates.io/crates/bareapk-native) | 0.1.0 | 0 | Loads and runs the native libraries of Android apps: ELF, guest processors, Lin… |
+| 2026-12-31 14:37:19 | [bareapk-framework](https://crates.io/crates/bareapk-framework) | 0.1.0 | 0 | Native methods and system services of the Android framework, written in Rust fo… |
+| 2026-12-31 14:37:39 | [bareapk](https://crates.io/crates/bareapk) | 0.1.0 | 0 | Runs Android apps on macOS, Windows and Linux without an emulator or a virtual… |
+| 2026-12-31 14:38:00 | [bareapk-ffi](https://crates.io/crates/bareapk-ffi) | 0.1.0 | 0 | C interface of BareAPK: start Android apps, control them and read their screens. |
+| 2026-12-31 14:38:41 | [ferrimock-ops](https://crates.io/crates/ferrimock-ops) | 0.16.0 | 0 | The operations of the ferrimock command line as a library, for tools with a com… |
+| 2026-12-31 14:39:38 | [canto-css](https://crates.io/crates/canto-css) | 1.0.0-rc.3 | 0 | CSS tokenization, declarations and selector matching for Canto Canvas |
+| 2026-12-31 14:41:10 | [stilbon-redis](https://crates.io/crates/stilbon-redis) | 0.1.0 | 0 | A Redis transport for Stilbon |
+| 2026-12-31 14:43:53 | [moon-phase-render](https://crates.io/crates/moon-phase-render) | 0.6.0 | 0 | Render transparent Moon phases and customizable star-chart wallpapers from NASA… |
+| 2026-12-31 14:46:53 | [dynsys](https://crates.io/crates/dynsys) | 0.1.0 | 0 | Modeling, control, and estimation of dynamic systems. |
+| 2026-12-31 14:48:57 | [flora-gp](https://crates.io/crates/flora-gp) | 0.7.0 | 0 | FLORA: A fast, low-memory Rust library for genetic programming and search analy… |
+| 2026-12-31 14:49:44 | [canto-desktop](https://crates.io/crates/canto-desktop) | 1.0.0-rc.3 | 0 | Canto desktop services |
+| 2026-12-31 14:50:33 | [typscope](https://crates.io/crates/typscope) | 0.1.0 | 0 | Prints where Typst put everything on the page, as JSON |
+| 2026-12-31 14:51:39 | [stilbon-tower](https://crates.io/crates/stilbon-tower) | 0.1.0 | 0 | A Mercure hub as Tower middleware |
+| 2026-12-31 14:52:16 | [tauri-plugin-tauros2](https://crates.io/crates/tauri-plugin-tauros2) | 0.1.0 | 0 | Multi-transport ROS 2 communication plugin for Tauri v2 |
+| 2026-12-31 14:53:07 | [ledvar-ingest](https://crates.io/crates/ledvar-ingest) | 0.1.0 | 0 | The Ledvar collector→gateway ingest wire contract: the gRPC Submit service and… |
+| 2026-12-31 14:53:59 | [zizzupay](https://crates.io/crates/zizzupay) | 0.1.0 | 0 | Zizzupay API v3 SDK for Rust |
+| 2026-12-31 14:55:32 | [gpui-lamina-pretendard](https://crates.io/crates/gpui-lamina-pretendard) | 0.1.0 | 0 | The font Pretendard, for Latin, Greek, Cyrillic and Korean, as gpui-lamina uses… |
+| 2026-12-31 14:55:35 | [gpui-lamina-pretendard-std](https://crates.io/crates/gpui-lamina-pretendard-std) | 0.1.0 | 0 | The font Pretendard Std, which has no Korean and is small, as gpui-lamina uses… |
+| 2026-12-31 14:56:23 | [material3-color](https://crates.io/crates/material3-color) | 0.1.0 | 0 | HCT colour science and Material dynamic colour schemes, without dependencies |
+| 2026-12-31 14:56:28 | [material3-shapes](https://crates.io/crates/material3-shapes) | 0.1.0 | 0 | Rounded polygons, shape morphing and the 35 shapes of Material 3 Expressive |
+| 2026-12-31 14:56:33 | [material3-tokens](https://crates.io/crates/material3-tokens) | 0.1.0 | 0 | The design tokens of Material 3 Expressive as constants |
+| 2026-12-31 14:56:39 | [nsh-lottie-android](https://crates.io/crates/nsh-lottie-android) | 0.1.0 | 0 | Airbnb Lottie Android adapter for nsh-lottie. |
+| 2026-12-31 14:56:42 | [nsh-lottie-apple](https://crates.io/crates/nsh-lottie-apple) | 0.1.0 | 0 | Internal Apple adapter scaffold for nsh-lottie. |
+| 2026-12-31 14:56:44 | [material3-icons](https://crates.io/crates/material3-icons) | 0.1.0 | 0 | All Material Symbols, rounded, outlined and sharp, with any weight and fill |
+| 2026-12-31 14:56:44 | [nsh-lottie-portable](https://crates.io/crates/nsh-lottie-portable) | 0.1.0 | 0 | Internal portable renderer adapter scaffold for nsh-lottie. |
+| 2026-12-31 14:56:54 | [material3-locale](https://crates.io/crates/material3-locale) | 0.1.0 | 0 | Labels, dates and digits of user interface components in 84 languages |
+| 2026-12-31 14:58:12 | [nsh-lottie](https://crates.io/crates/nsh-lottie) | 0.1.0 | 0 | Lottie animation playback for Native Shell through platform-specific renderers. |
+| 2026-12-31 14:59:51 | [canto-icons](https://crates.io/crates/canto-icons) | 1.0.0-rc.3 | 0 | Scalable native Canto icon paths |
+| 2026-12-31 15:02:00 | [stilbon](https://crates.io/crates/stilbon) | 0.1.0 | 0 | An alternative Mercure hub, with Redis and PostgreSQL transports |
+| 2026-12-31 15:02:52 | [licit](https://crates.io/crates/licit) | 0.0.0 | 0 | licit |
+| 2026-12-31 15:02:54 | [licitd](https://crates.io/crates/licitd) | 0.0.0 | 0 | licit |
+| 2026-12-31 15:02:56 | [licit-core](https://crates.io/crates/licit-core) | 0.0.0 | 0 | licit |
+| 2026-12-31 15:02:58 | [licit-server](https://crates.io/crates/licit-server) | 0.0.0 | 0 | licit |
+| 2026-12-31 15:03:00 | [licit-relay](https://crates.io/crates/licit-relay) | 0.0.0 | 0 | licit |
+| 2026-12-31 15:03:00 | [cutver-macros](https://crates.io/crates/cutver-macros) | 0.1.0 | 0 | Compile-time proc-macros for the Cutver release platform |
+| 2026-12-31 15:04:49 | [patterned-format](https://crates.io/crates/patterned-format) | 1.0.0 | 0 | The file formats of patterned: item files, patterned.toml and patterned.lock |
+| 2026-12-31 15:04:51 | [patterned](https://crates.io/crates/patterned) | 1.0.0 | 0 | Applies patterned items, the conventions of a project, to the skill and the rul… |
+| 2026-12-31 15:06:31 | [material3](https://crates.io/crates/material3) | 0.0.1 | 0 | Material 3 Expressive for Android and the desktop, written in Rust |
+| 2026-12-31 15:06:36 | [reforge-aa-profile-includes](https://crates.io/crates/reforge-aa-profile-includes) | 0.1.0 | 0 | Check optional include lines in Debian AppArmor profiles, abstractions and tuna… |
+| 2026-12-31 15:07:16 | [fileboxer](https://crates.io/crates/fileboxer) | 1.0.0 | 0 | A virtual file system stored in a single file, with optional compression and au… |
+| 2026-12-31 15:09:56 | [canto-input](https://crates.io/crates/canto-input) | 1.0.0-rc.3 | 0 | Canto input services |
+| 2026-12-31 15:13:19 | [licit-cli](https://crates.io/crates/licit-cli) | 0.0.0 | 0 | licit |
+| 2026-12-31 15:14:45 | [hcl-checker](https://crates.io/crates/hcl-checker) | 1.0.0 | 0 | HashiCorp Configuration Language (HCL) syntax checker and parser, with serde su… |
+| 2026-12-31 15:16:19 | [fortnite-replay](https://crates.io/crates/fortnite-replay) | 0.1.0 | 0 | Parser for Fortnite .replay files: header, events, and the replicated network s… |
+| 2026-12-31 15:17:44 | [rustgp](https://crates.io/crates/rustgp) | 1.0.0 | 0 | Fast tree-based genetic programming for symbolic regression, with a CLI and Pyt… |
 
 ## Data source
 
