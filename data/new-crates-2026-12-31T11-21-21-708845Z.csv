@@ -1,0 +1,44 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T10:19:13.724117Z,cgl-stack-arena,0.0.0,0,0,https://github.com/CasiussDev/cgl-stack-arena,A bump/stack arena allocator backed by OS virtual memory reservations
+2026-12-31T10:20:14.415958Z,fraktor-persistence-port,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,no_std sans-IO plugin SPI traits and plugin registry contracts for fraktor-rs persistence
+2026-12-31T10:22:27.134186Z,miryad-connectors,0.1.0,0,0,https://github.com/miryad-org/miryad-connectors,"Standard protocol clients for the miryad ecosystem, with an async Rust face and an optional Rhai face"
+2026-12-31T10:23:03.954977Z,systemscape,0.6.0,0,0,https://github.com/DreamLab-AI/systemscape,Interactive 3D system telemetry and agent work history in the terminal
+2026-12-31T10:23:52.434597Z,mimop-ch32x035,0.1.0,0,0,https://github.com/sksat/mimop,Emulator for the WCH CH32X035 microcontroller
+2026-12-31T10:25:07.908608Z,depz-camera-sdk-slam,0.9.2,0,0,,"SLAM for DEPZ stereo cameras: the pose, the path and a map of the place (an optional part of depz-camera-sdk)"
+2026-12-31T10:27:07.170847Z,canto-animation,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Window-independent timelines, easing, drag springs and Lottie transforms"
+2026-12-31T10:30:13.778515Z,fraktor-persistence-typed-domain,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Pure no_std value objects and decision logic of fraktor-rs typed persistence
+2026-12-31T10:31:41.390149Z,velocers,0.1.0,0,0,https://github.com/surmeliugur/VeloceRS,"Zero-Python, hardware-aware local LLM engine and NVMe virtual-RAM orchestrator in pure Rust"
+2026-12-31T10:32:06.196482Z,npu-fluster,0.1.0,0,0,https://gitlab.ramon.moe/4G0NYY/fluester,"Speech to text on the Intel NPU, with dictation and file transcription"
+2026-12-31T10:34:20.152459Z,mimop-gdb,0.1.0,0,0,https://github.com/sksat/mimop,Cortex-M DebugTarget adapter for GDB and LLDB via gdbstub
+2026-12-31T10:36:30.158736Z,dof-convert,0.1.0,0,0,https://github.com/O-X-E-Y/libdof,"Convert .dof keyboard layouts to other formats, like mana2, akl.gg and kanata"
+2026-12-31T10:37:12.728698Z,canto-audio,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,File-backed audio playback for Canto applications
+2026-12-31T10:38:03.680758Z,polar-offline-licenses,1.0.0-rc.1,0,0,https://github.com/kurkik/polar-offline-licenses,"Check Ed25519-signed offline keys (leases) issued from Polar.sh license keys, and keep them renewed"
+2026-12-31T10:38:41.972722Z,cgel-stack-arena,0.1.0,0,0,https://github.com/CasiussDev/cgl-stack-arena,A bump/stack arena allocator backed by OS virtual memory reservations
+2026-12-31T10:40:15.607605Z,fraktor-coordination,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Leases for fraktor-rs: one owner at a time for a named resource
+2026-12-31T10:44:50.349106Z,mimop-nrf52840,0.1.0,0,0,https://github.com/sksat/mimop,Emulator for the Nordic nRF52840 microcontroller
+2026-12-31T10:47:18.243189Z,canto-parser,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Canto UI template parsing, includes, scope expansion and typed binding metadata"
+2026-12-31T10:49:55.505119Z,shruti-tula,1.1.1,0,0,https://github.com/fahara02/symlab-shruti,"Tula, the scorer: deterministic word and character error rates over normalised text (Bangla and English alike), a fixed alignment, key-term accuracy apart, and corpus sums with the worst utterances.…"
+2026-12-31T10:49:58.166214Z,shruti-nighantu,1.1.1,0,0,https://github.com/fahara02/symlab-shruti,"Nighantu, the term matcher: finds the spans of recognised text that are probably a misheard term of a host's list (exact, folded, edit distance, a Latin sound key, Bengali to Latin transliteration) a…"
+2026-12-31T10:50:16.186758Z,fraktor-persistence-kernel,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Executor-independent polling of persistence operations for fraktor-rs
+2026-12-31T10:50:22.482457Z,shruti-setu,1.1.1,0,0,https://github.com/fahara02/symlab-shruti,"Setu, the recogniser router: several recognition services behind one recogniser, routed by language, scored by health, hedged within a budget, with key-term limits per service and recorded answers to…"
+2026-12-31T10:50:25.20025Z,shruti-sankshep-sidecar,1.1.1,0,0,https://github.com/fahara02/symlab-shruti,"Sankshep, Shruti's optional compressed sound path: the hub's supervised decoder sidecar (a separate process with a pinned libopus, so no C runs in the hub), the Ogg container it keeps parts in, and t…"
+2026-12-31T10:54:01.519279Z,message-triage,0.1.0,0,0,https://tangled.org/drawings-and-code.eu/message-triage,"Tell with a local model whether an incoming message expects a reply, asks for work, both or neither."
+2026-12-31T10:55:19.290285Z,mimop-rp2040,0.1.0,0,0,https://github.com/sksat/mimop,RP2040 SoC emulator (dual Cortex-M0+) for the mimop microcontroller emulator
+2026-12-31T10:57:24.015878Z,canto-codegen,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Rust emission for expanded Canto UI templates
+2026-12-31T10:58:39.629832Z,lance-dedup-rs,0.1.0,0,0,https://github.com/dentiny/lance-dedup-rs,Zero-rehash corpus deduplication directly over Lance MinHash LSH scalar indexes
+2026-12-31T11:00:16.089044Z,fraktor-persistence-adaptor-std,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,"Standard-library synchronous persistence future driver, plugin registry, and crash-safe file-based persistence plugins for fraktor-rs"
+2026-12-31T11:03:07.194129Z,synct,0.0.1,0,0,,Run your Rust code on each change synct writes to your Postgres.
+2026-12-31T11:04:45.516408Z,abp-game-guest,0.1.0,0,0,https://github.com/abpilot-cc/daemon,"Room state, player events and control commands for ABP multiplayer WASM guests"
+2026-12-31T11:05:44.74055Z,ophydra-net,0.8.0,0,0,https://github.com/manustik/ophydra,Network runtime and built-in HTTP/SSH adapters for Ophydra live mode
+2026-12-31T11:05:47.998536Z,mimop-rp2350,0.1.0,0,0,https://github.com/sksat/mimop,RP2350 SoC model for the mimop microcontroller emulator
+2026-12-31T11:07:29.806022Z,canto-compiler,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Canto XML expansion, typed binding validation and Rust source generation"
+2026-12-31T11:08:10.594706Z,berid-core,0.0.3,0,0,https://github.com/bayramkotan/berid,"Core library of berid, an end-to-end encrypted messenger built on MLS (RFC 9420)"
+2026-12-31T11:08:15.975703Z,berid,0.0.3,0,0,https://github.com/bayramkotan/berid,berid - end-to-end encrypted messenger for the terminal
+2026-12-31T11:08:31.68256Z,ananke-raft,0.4.0,0,0,https://github.com/pchrysostomou/ananke,"Raft for ananke: a pure protocol core, its log in the ananke storage engine, and the server that runs it under the ananke Environment, tested under deterministic simulation"
+2026-12-31T11:08:34.034844Z,ananke-shard,0.4.0,0,0,https://github.com/pchrysostomou/ananke,"The range layer of ananke: many Raft groups on one node — range-tagged batch frames, the per-peer outbox and the node's inbox, under deterministic simulation"
+2026-12-31T11:09:57.066888Z,coa_lot_verifier,1.0.0,0,0,https://github.com/nbkdevs/coa-lot-verifier,"Analytical laboratory Certificate of Analysis (COA) validator: CAS check digits, HPLC purity grading, and MS ppm error."
+2026-12-31T11:10:15.289896Z,fraktor-persistence-adaptor-tokio,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Tokio runtime context adapters for persistence journal and snapshot store plugins in fraktor-rs
+2026-12-31T11:16:15.255585Z,mimop-stm32-common,0.1.0,0,0,https://github.com/sksat/mimop,"Shared bus, peripheral, flash and debug models for STM32 microcontrollers"
+2026-12-31T11:16:23.692185Z,mimop-nrf52840-dk,0.1.0,0,0,https://github.com/sksat/mimop,Board profile for the Nordic nRF52840 development kit
+2026-12-31T11:17:36.349227Z,canto-shader,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Canto shader passes, sampled materials, GPU keyframes and 3D viewports"
+2026-12-31T11:20:15.084171Z,fraktor-persistence-query,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Demand-driven persistence query sources for fraktor-rs
