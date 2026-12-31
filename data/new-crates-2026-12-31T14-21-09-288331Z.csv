@@ -1,0 +1,82 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T13:20:48.689829Z,viewr-ops,0.1.0,0,0,https://github.com/eleatools/viewr-ops,"egui views for monitoring and investigation tools: timelines, metrics, live logs, process trees, hex, heat maps and graphs"
+2026-12-31T13:21:00.218949Z,bareapk-adb,0.1.0,0,0,https://github.com/loruorg/bareapk,"The device side of the Android Debug Bridge: adb connect, shell, push, pull, forward and reverse for BareAPK sessions."
+2026-12-31T13:22:23.815484Z,console-colors,0.0.0,0,0,https://github.com/noirbizarre/console-colors,Universal terminal color detection for Rust.
+2026-12-31T13:22:58.612433Z,mimop-blue-pill,0.1.0,0,0,https://github.com/sksat/mimop,Blue Pill board profile for the mimop STM32F103 emulator
+2026-12-31T13:25:49.770969Z,agy-observer-core,0.2.5,0,0,https://github.com/Vishal-770/agy-observer,"Core domain types, model normalizer, pricing, redactor, and atomic I/O for AGY Observer."
+2026-12-31T13:26:08.559397Z,agy-proto,0.2.5,0,0,https://github.com/Vishal-770/agy-observer,Zero-alloc protobuf wire decoder and Connect frame codec for AGY Observer.
+2026-12-31T13:26:45.271357Z,agy-store,0.2.5,0,0,https://github.com/Vishal-770/agy-observer,"SQLite storage layer (WAL, rollups, FTS5) for AGY Observer."
+2026-12-31T13:27:14.094736Z,agy-rpc,0.2.5,0,0,https://github.com/Vishal-770/agy-observer,Loopback Language Server discovery and Connect-RPC client for AGY Observer.
+2026-12-31T13:27:30.168515Z,doublestd,0.1.0,0,0,https://github.com/doublestd/rust,"The features you'd expect Rust's standard library to have, but it doesn't: IP address classification, .env files and JSONC."
+2026-12-31T13:27:33.574809Z,agy-collect,0.2.5,0,0,https://github.com/Vishal-770/agy-observer,"Read-only Antigravity client discovery, SQLite reader, and transcript parser for AGY Observer."
+2026-12-31T13:28:03.880056Z,kelson-api-types,0.1.0,0,0,https://github.com/kelsonfs/kelson,"Shared HTTP, OpenAPI, and SSE wire types for Kelson workspaces and compute"
+2026-12-31T13:28:06.084793Z,reforge-filevercmp,0.1.0,0,0,,"Compare filenames as byte slices in GNU version order, preserving ties and handling non-UTF-8 names."
+2026-12-31T13:28:35.681586Z,kelson-client,0.1.0,0,0,https://github.com/kelsonfs/kelson,Async Rust HTTP + SSE client SDK for Kelson versioned workspaces and on-demand compute
+2026-12-31T13:28:54.93901Z,pravel-orm-macros,0.2.0,0,0,https://github.com/praveldev/orm,The attributes `#[entity]` and `#[repository]` of pravel-orm: a syntax shell over SeaORM and its repositories
+2026-12-31T13:28:55.80086Z,canto-events,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Window-event vocabulary and two-phase routing for retained Canto trees
+2026-12-31T13:30:15.490232Z,fraktor-remote,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Remote transport bundle for fraktor-rs wiring std and Tokio adaptors into the remote kernel
+2026-12-31T13:30:17.400585Z,stylot-dom,0.26.0,0,0,https://github.com/glory-rs/stylot,DOM state types for the Stylot CSS engine
+2026-12-31T13:31:06.716773Z,bareapk-jit,0.1.0,0,0,https://github.com/loruorg/bareapk,"Compiler from Android DEX bytecode to machine code, based on Cranelift."
+2026-12-31T13:32:23.097101Z,pravel-app-macros,0.2.0,0,0,https://github.com/praveldev/app,The attributes of pravel-app: a syntax shell over its builders
+2026-12-31T13:32:58.622356Z,pravel-app,0.2.0,0,0,https://github.com/praveldev/app,"A pravel application in a desktop window: the page calls handlers with guards, pipes and filters"
+2026-12-31T13:33:05.86304Z,pqty-set,0.1.15,0,0,https://github.com/backmatter/pqty,Find the files of a pqty package set by their names
+2026-12-31T13:33:25.65029Z,mimop-nucleo-f411re,0.1.0,0,0,https://github.com/sksat/mimop,ST Nucleo-F411RE board profile for the mimop STM32F411 emulator
+2026-12-31T13:34:04.277248Z,agy-analytics,0.2.5,0,0,https://github.com/Vishal-770/agy-observer,"Heatmaps, KPIs, project/subagent rollups, TPS, tips, and quota forecasting for AGY Observer."
+2026-12-31T13:34:37.744472Z,maomi-ui-designs,0.1.0-preview.6,0,0,https://github.com/whuanle/nsh_maomiui,"Design collections, interactive components and transitions for Maomi UI and Native Shell (NSH)"
+2026-12-31T13:34:40.660331Z,geozx,0.0.1,0,0,https://github.com/openql-org/geozx,Geometric and quantitative ZX-calculus with exact scalars: a library and a command-line tool.
+2026-12-31T13:35:23.725434Z,smart-eta,1.0.0,0,0,https://github.com/QubaPra/smart-eta,"Zero-dependency, empirically tuned ETA and speed estimator for progress bars and downloads"
+2026-12-31T13:36:50.968371Z,jcs-float,0.1.0,0,0,https://github.com/SuperInstance/jcs-float,"RFC 8785 (JCS) NUMBER serialization for f64: ECMAScript Number::toString semantics, shortest round-trip digits with the exact-midpoint even-tie rule, differentially validated against CPython repr"
+2026-12-31T13:39:01.334262Z,canto-history,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Bounded application undo and redo histories
+2026-12-31T13:40:12.271517Z,ferrodo,0.1.0,0,0,https://github.com/Anistus-H/ferrodo,"A fast, local-first todo manager for the command line"
+2026-12-31T13:40:16.730043Z,fraktor-remote-testkit,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,"Deterministic fake clock, timer, and transport ports for testing fraktor-rs remoting"
+2026-12-31T13:40:18.561912Z,gatel-control,0.4.0,0,0,https://github.com/salvo-rs/gatel,Gatel file watcher and authenticated control-plane HTTP adapter
+2026-12-31T13:42:31.419652Z,unidevice,0.1.0,0,0,,"Cross-platform Android, HarmonyOS, and iOS device automation SDK in Rust"
+2026-12-31T13:42:35.119335Z,unidevice-android,0.1.0,0,0,,"Android ADB, on-device DEX agent, and scrcpy driver for unidevice"
+2026-12-31T13:42:36.179369Z,unidevice-codec,0.1.0,0,0,,H.264 and MJPEG video decoding pipeline for unidevice
+2026-12-31T13:42:37.638301Z,unidevice-harmony,0.1.0,0,0,,HarmonyOS HDC and uitest gRPC driver for unidevice
+2026-12-31T13:42:39.051533Z,unidevice-ios,0.1.0,0,0,,iOS WebDriverAgent and video stream driver for unidevice
+2026-12-31T13:43:53.313101Z,mimop-nucleo-f446re,0.1.0,0,0,https://github.com/sksat/mimop,ST Nucleo-F446RE board profile for the mimop STM32F446 emulator
+2026-12-31T13:45:53.190122Z,soilmotif-core,0.1.0,0,0,https://github.com/brownag/soilmotif-rs,"Scalar equal-area spline fitting, depth evaluation and carbon stock for soil profiles"
+2026-12-31T13:45:54.789768Z,soilmotif-simd,0.1.0,0,0,https://github.com/brownag/soilmotif-rs,"SIMD batch kernels for soil profile splines and stocks, with a scalar fallback"
+2026-12-31T13:45:56.510725Z,soilmotif-arrow,0.1.0,0,0,https://github.com/brownag/soilmotif-rs,"Arrow adapter for soil horizon tables: spline fits, depth evaluations and stocks as RecordBatches"
+2026-12-31T13:47:04.037348Z,oniguruma-rs,0.1.0,0,0,https://github.com/rust-works/oniguruma-rs,"Pure Rust port of the Oniguruma regex engine, with the behaviour of the commit jq 1.7.1 bundles"
+2026-12-31T13:47:27.10598Z,allstate-auto-transport,0.1.1,0,0,https://github.com/davidparkerr-cloud/allstate-auto-transport,Vehicle shipping distance and cost estimation utility
+2026-12-31T13:49:08.329988Z,canto-node-graph,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Canvas node graph, wire index, panning and plotting"
+2026-12-31T13:49:40.205238Z,nessie-repo,0.5.0,0,0,https://github.com/Gilamonster-Foundation/nessie-store,"The repository contract for nessie-store volumes: workspaces, a linear trunk, recorded conflicts and an operation log."
+2026-12-31T13:49:48.918374Z,lorius-build,0.2.0,0,0,https://github.com/Hiroki-Kawakami/Lorius,"Assets, translations and bundles for apps made with Lorius"
+2026-12-31T13:49:51.064519Z,lorius-media-interposer,0.2.0,0,0,https://github.com/Hiroki-Kawakami/Lorius,Passes uncompressed media between processes with low latency
+2026-12-31T13:49:53.179882Z,lorius-audio,0.2.0,0,0,https://github.com/Hiroki-Kawakami/Lorius,Audio graphs over the audio devices of the system
+2026-12-31T13:50:02.311655Z,nessie-repo-conformance,0.5.0,0,0,https://github.com/Gilamonster-Foundation/nessie-store,Generic conformance suite every nessie-store Repo implementation must pass.
+2026-12-31T13:50:15.782261Z,fraktor-edge-domain,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,Pure no_std zero-alloc domain models and decision logic for fraktor-edge
+2026-12-31T13:50:18.892415Z,gatel-cli,0.4.0,0,0,https://github.com/salvo-rs/gatel,Gatel command line and offline operations
+2026-12-31T13:50:24.593556Z,nessie-repo-mem,0.5.0,0,0,https://github.com/Gilamonster-Foundation/nessie-store,In-memory reference Repo for nessie-store (passes full conformance; nothing is stored).
+2026-12-31T13:51:23.954258Z,nessie-repo-jj,0.5.0,0,0,https://github.com/Gilamonster-Foundation/nessie-store,Git-backed Repo for nessie-store volumes: jj-lib history over a bare git repository.
+2026-12-31T13:51:46.053177Z,nessie-merge,0.5.0,0,0,https://github.com/Gilamonster-Foundation/nessie-store,The landing loop for nessie-store volumes: keep every workspace on the trunk and land finished changes in a line.
+2026-12-31T13:52:10.959043Z,nessie-workspace,0.5.0,0,0,https://github.com/Gilamonster-Foundation/nessie-store,"A file-system view of one nessie-store workspace: the repository's working copy under a local spool, flushed in batches."
+2026-12-31T13:54:08.568293Z,ratboy,0.1.0,0,0,https://github.com/kristoferlund/ratboy,"A Game Boy in your terminal, built with ratcn and Ratatui"
+2026-12-31T13:54:20.122769Z,mimop-nucleo-g071rb,0.1.0,0,0,https://github.com/sksat/mimop,ST Nucleo-G071RB board profile for the mimop STM32G071 emulator
+2026-12-31T13:57:38.818453Z,continuum-core,0.1.0,0,0,https://github.com/bigwalkdoe/continuum,"Core types, traits, and primitives for the Continuum agent continuity infrastructure"
+2026-12-31T13:58:14.931338Z,continuum-memory,0.1.0,0,0,https://github.com/bigwalkdoe/continuum,"Memory models, lifecycle states, and evidence tracking for agent memory in Continuum"
+2026-12-31T13:58:51.001289Z,continuum-control,0.1.0,0,0,https://github.com/bigwalkdoe/continuum,"Agent control plane primitives including sessions, devices, and credentials for Continuum"
+2026-12-31T13:59:13.957969Z,canto-terminal,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,Local desktop pseudoterminal sessions and VT screen model
+2026-12-31T14:00:14.007653Z,fraktor-edge-port,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,no_std sans-IO port traits and wire envelope types for fraktor-edge
+2026-12-31T14:00:31.240931Z,stylot,0.26.0,0,0,https://github.com/glory-rs/stylot,"Glory’s fork of Stylo, Servo’s CSS engine"
+2026-12-31T14:00:37.951874Z,rustdp,0.2.0,0,0,https://github.com/theunal/rustdp,ASP.NET Core Data Protection style encryption with a managed key ring
+2026-12-31T14:01:33.879078Z,inhoudsopgave,0.1.0,0,0,https://github.com/andunieee/inhoudsopgave,"A small transactional tree database for WASM apps, on top of redb"
+2026-12-31T14:01:44.893775Z,jkt48connect,1.0.0,0,0,,Modul resmi JKT48Connect untuk Rust. Cukup pakai API key.
+2026-12-31T14:02:26.052359Z,adapton-bench,0.1.0,0,0,https://github.com/Adapton/adapton-rs,Benchmark workloads for Adapton with native dashboard replay
+2026-12-31T14:04:46.835269Z,mimop-nucleo-h743zi2,0.1.0,0,0,https://github.com/sksat/mimop,Board profile for the ST Nucleo-H743ZI2 board for mimop
+2026-12-31T14:08:22.64221Z,starfarer,0.1.0,0,0,https://github.com/kgjgtf/starfarer,"A small, extensible deep-space exploration game for the terminal"
+2026-12-31T14:09:20.242357Z,canto-tree-view,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Lazy virtual trees, stable selection, reordering and keyboard navigation"
+2026-12-31T14:10:15.680778Z,fraktor-edge-kernel,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,no_std sans-IO client bridge and gateway proxy kernel for fraktor-edge
+2026-12-31T14:12:50.349567Z,write-witness,0.1.0,0,0,https://github.com/SuperInstance/write-witness,"Zero-dep witnessed filesystem writes: fsync + read-back receipts, unprivileged inotify/poll watch mode journaling into a fleet-cell-compatible hash chain, and a post-mortem straggler/flush/second-wri…"
+2026-12-31T14:14:23.430874Z,wabikit-leptos,0.1.0-alpha.0,0,0,https://github.com/wabikit/wabi,Wabi UI components for Leptos.
+2026-12-31T14:15:06.284622Z,oell-adaptive,0.1.0,0,0,https://github.com/HZLMaminirinaRH/oell-adaptive,"Device capability detection, thermal headroom monitoring, and adaptive inference policy planning for local LLM runtimes (pure Rust, zero C++)."
+2026-12-31T14:15:14.158065Z,mimop-nucleo-h753zi,0.1.0,0,0,https://github.com/sksat/mimop,Board profile for the ST Nucleo-H753ZI board for mimop
+2026-12-31T14:15:49.729617Z,nessie-sshd,0.5.0,0,0,https://github.com/Gilamonster-Foundation/nessie-store,"An SSH server that serves SFTP only, over the workspaces of nessie-store volumes. Logins are public keys fetched per login and cached."
+2026-12-31T14:16:44.716266Z,agy-sidecar,0.2.5,0,0,https://github.com/Vishal-770/agy-observer,"Loopback HTTP sidecar, live stepDelta, and skills scanner for AGY Observer."
+2026-12-31T14:17:02.62846Z,agy-mcp,0.2.5,0,0,https://github.com/Vishal-770/agy-observer,Stdio MCP server and SEP-1865 MCP App for AGY Observer.
+2026-12-31T14:17:38.961637Z,agy-observer,0.2.5,0,0,https://github.com/Vishal-770/agy-observer,"Antigravity plugin for local-first token usage, heatmaps, session & context analytics, and live quota forecasting."
+2026-12-31T14:19:25.305193Z,sparcero,0.0.0,0,0,,Placeholder
+2026-12-31T14:19:26.422449Z,canto-widgets,1.0.0-rc.3,0,0,https://github.com/srktnc/canto-canvas,"Canto data grids, file browsing and dockable workspace models"
+2026-12-31T14:20:15.674084Z,fraktor-edge-adaptor-tokio,0.4.0,0,0,https://github.com/fraktor-io/fraktor-rs,"Tokio TCP, TLS, and WebSocket gateway that stands for an edge device as an actor"
