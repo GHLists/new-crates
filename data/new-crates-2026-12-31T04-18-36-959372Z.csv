@@ -1,0 +1,83 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T03:19:51.909583Z,consortium-ipc-can,0.9.0,0,0,https://github.com/consortium-rs/consortium,Segmenting CAN IPC transport for Consortium
+2026-12-31T03:20:22.084854Z,coral-plan-verifier,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral plan verifier: the plan data types, the static checks with their proofs, verify_plan and verify_deployment."
+2026-12-31T03:20:38.231742Z,kubai-icons-freya,0.1.1,0,0,https://github.com/congchuahiep/kubai-icons-freya,Kubai Icons for Freya.
+2026-12-31T03:22:29.121819Z,meshmallow-cache,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Bounded cache tables, byte admission, miss sharing and a byte store interface"
+2026-12-31T03:22:29.736688Z,ninep-wire,0.1.0,0,0,https://github.com/andymac4182/agentuplink,Allocation-bounded raw 9P2000.L wire primitives
+2026-12-31T03:22:52.810086Z,forget-cert,0.1.0,0,0,https://github.com/SuperInstance/forget-cert,"Verifiable deletion receipts for persistent records, with logical and cryptographic erasure modes: an erasure is a receipted, chain-bound operation a regulator can verify, not a bare rm."
+2026-12-31T03:23:55.944399Z,text-splitters-exact,0.1.0,0,0,https://github.com/Ru0k3/text-splitters-exact,"LangChain-style Character/RecursiveCharacter text splitter semantics in Rust (independent, not affiliated with LangChain)"
+2026-12-31T03:24:04.134495Z,critx-vendor-duroxide-pg,0.1.35-critx.1,0,0,https://github.com/microsoft/duroxide-pg,PostgreSQL provider for Duroxide with PostgreSQL-only SQLx chrono support for CritX Workflow
+2026-12-31T03:24:32.433182Z,critx-state,0.2.0,0,0,https://github.com/CritX-AI/CritX-Workflow,"Lifecycle records, knowledge stores and execution ledgers for CritX Workflow"
+2026-12-31T03:24:36.134611Z,lotype-client,0.1.0-alpha.2,0,0,https://github.com/lotype/lotype,Realtime WebSocket sync client for lotype-server with capability-negotiated schema manifests.
+2026-12-31T03:24:40.411958Z,critx-context,0.2.0,0,0,https://github.com/CritX-AI/CritX-Workflow,Lossless conversation archives and context folding for CritX Workflow
+2026-12-31T03:24:43.96762Z,critx-review,0.1.0,0,0,https://github.com/CritX-AI/CritX-Workflow,"Immutable review revisions, local Review Studio and review assistance for CritX Workflow"
+2026-12-31T03:24:50.146153Z,ident-accounts,0.1.0,0,0,https://gitlab.com/ident-rs/ident,"Accounts, sessions, enrolment, the two login methods, recovery, admin operations and the audit log, as sans-IO steps over the ident-base store effect"
+2026-12-31T03:25:43.884531Z,critx-runners,0.2.0,0,0,https://github.com/CritX-AI/CritX-Workflow,Run verification suites and examine recorded evidence for CritX Workflow
+2026-12-31T03:25:58.464272Z,hanzo-steward,0.1.0,0,0,https://git.hanzo.ai/hanzoai/node,"Opt-in custody of hanzo-chain for hanzod: fetch, verify, run, stop"
+2026-12-31T03:26:06.15341Z,louver-model,0.0.0,0,0,,The model behind louver's derives
+2026-12-31T03:28:49.292701Z,rolloutflow-sdk,0.1.0,0,0,,Native local-evaluation Rust server SDK and OpenFeature provider for RolloutFlow.
+2026-12-31T03:28:54.681279Z,nativane-appkit,0.1.0,0,0,https://github.com/ventrion/nativane,The AppKit backend of Nativane
+2026-12-31T03:29:08.798756Z,mummu-format,0.11.0,0,0,https://github.com/physics515/Mummu,"Burn-free reader, writer, buddy layout allocator, and portable capsule format for single-file .mummu v2 MoE^2 models."
+2026-12-31T03:29:59.22281Z,recorders-core,0.1.0,0,0,https://github.com/hyperlapse122/recorders,Device-independent types and traits for AI voice recorder drivers
+2026-12-31T03:30:04.704659Z,recorders-genspark,0.1.0,0,0,https://github.com/hyperlapse122/recorders,Driver for the Genspark SecondBrain Note voice recorder
+2026-12-31T03:30:21.59046Z,coral-plan-contract-builders,0.1.0,0,0,https://github.com/coral-sys/coral,The words a kernel's contract is written with: proved functions that make the contract's data.
+2026-12-31T03:30:39.417582Z,expert-forge,0.1.0,0,0,https://github.com/SuperInstance/expert-forge,"Witnessed MoE expert-surgery CLI over GGUF: inventory, extract, prune and glue experts on top of the gguf-mmap writer/repack, emitting expert-forge/v1 JSON reports with sha256 manifests, optional box…"
+2026-12-31T03:30:42.909989Z,recorders-plaud,0.1.0,0,0,https://github.com/hyperlapse122/recorders,"Driver for the Plaud Note Pro voice recorder: Bluetooth sessions, verified downloads, and live audio"
+2026-12-31T03:31:04.493245Z,recorders-desktop,0.1.0,0,0,https://github.com/hyperlapse122/recorders,"Bluetooth and Wi-Fi for the recorders crates on macOS, Linux, and Windows"
+2026-12-31T03:31:08.377386Z,recorders,0.1.0,0,0,https://github.com/hyperlapse122/recorders,Connect to AI voice recorders such as the Plaud Note Pro and the Genspark SecondBrain Note
+2026-12-31T03:34:04.215101Z,constraint-gate,0.1.0,0,0,https://github.com/SuperInstance/constraint-gate,"Hard-constraint admission gate for proposed agent actions: a three-valued verdict (admit / refuse / abstain-refuse-closed), structural refusal naming the exact violated rule, and a receipt-ledger rec…"
+2026-12-31T03:34:20.693958Z,sakuya_var_int,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/sakuya,"QUIC variable-length integers (RFC 9000 §16), read and written in memory and on nitori sources and sinks"
+2026-12-31T03:35:01.427897Z,ident-host,0.1.0,0,0,https://gitlab.com/ident-rs/ident,"The shell-neutral host of an ident deployment: the routing table, the request layer, the key ring and its schedule, the secrets inventory and the seams each shell answers"
+2026-12-31T03:35:04.404708Z,kasen_handshake,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/kasen,"TLS 1.3 handshake messages, extensions, key schedule and handshakes for QUIC and TLS record streams"
+2026-12-31T03:35:21.066835Z,kasen_platform_verifier,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/kasen,OS-native X.509 certificate chain verification for kasen_handshake
+2026-12-31T03:35:35.597481Z,kasen_record,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/kasen,TLS 1.3 records and authenticated streams over nitori_io
+2026-12-31T03:35:59.701877Z,limen-gateway,0.1.0,0,0,https://github.com/zclaudia/limen,Official Rust SDK for the Limen Gateway Protocol v4
+2026-12-31T03:36:03.692177Z,mystia_wire,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/mystia,Wire format for Media over QUIC Transport (draft-ietf-moq-transport-23)
+2026-12-31T03:36:09.169777Z,mscalc,0.1.0,0,0,https://github.com/c4i0b/mscalc,Windows Calculator experience for Linux in Rust
+2026-12-31T03:36:24.425858Z,louver-codegen,0.0.0,0,0,,Rust code for louver's entities
+2026-12-31T03:37:17.047402Z,critx-duroxide,0.2.0,0,0,https://github.com/CritX-AI/CritX-Workflow,Durable engineering missions and release rounds for CritX Workflow on PostgreSQL and SQLite
+2026-12-31T03:37:49.909581Z,mystia_transport,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/mystia,Protocol-neutral stream and datagram session transport traits
+2026-12-31T03:39:18.622808Z,nativane,0.1.0,0,0,https://github.com/ventrion/nativane,"Native applications written as code: one API that drives the controls of GTK4, Win32, AppKit and the browser"
+2026-12-31T03:40:15.792575Z,pintaildb-database,0.4.0,0,0,https://github.com/pintaildb/pintaildb,"Databases, connections and settings of PintailDB, a Rust port of DuckDB"
+2026-12-31T03:40:21.828073Z,coral-planner-lm,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral's planner of language models: the plans of any model with one token a step, built in memory against a kernel catalog value."
+2026-12-31T03:40:43.805048Z,mmap-io-commit,0.1.0,0,0,https://github.com/jamesgober/mmap-io,"All-or-nothing changes to memory-mapped files: after a crash or power cut, each commit is there completely or not at all."
+2026-12-31T03:41:17.597186Z,memory-lattice,0.1.0,0,0,https://github.com/SuperInstance/memory-lattice,Offline-first CRDT agent memory: named memory cells that auto-resolve conflicts across devices with receipted merges. No cloud account.
+2026-12-31T03:46:11.457398Z,bestowen,0.1.0,0,0,https://github.com/HEKPYTO/BESTOWEN,IDE-grade incremental semantic engine for Elixir
+2026-12-31T03:46:16.179736Z,continuity-cert,0.1.0,0,0,https://github.com/SuperInstance/continuity-cert,"Provable identity continuity across instantiations (the Ship of Theseus): continuity evidence records link a predecessor identity to a successor via chain roots, and three-valued verification (Contin…"
+2026-12-31T03:46:41.374141Z,louver-derive,0.0.0,0,0,,Derive macros for louver
+2026-12-31T03:47:50.39542Z,mystia_transport_memory,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/mystia,Deterministic in-memory implementation of mystia_transport
+2026-12-31T03:49:02.679053Z,unless,0.1.1,0,0,,"Ruby's unless, as a Rust macro: let x = unless!(done { 1 });"
+2026-12-31T03:49:16.57262Z,rubyisms-macros,0.1.1,0,0,,The ruby! macro behind rubyisms: Ruby idioms in Rust.
+2026-12-31T03:49:19.93647Z,rubyisms,0.1.1,0,0,,"Use Ruby idioms in Rust. Minimal performance impact, maximum pleasure: unless, blocks, 5.times, puts, #{}, def and end."
+2026-12-31T03:49:42.425407Z,nativane-cli,0.1.0,0,0,https://github.com/ventrion/nativane,"The `nativane` command: inspects and operates a running Nativane application, also as an MCP server"
+2026-12-31T03:49:46.109524Z,downpour,0.1.0,0,0,https://github.com/AutumnusK/downpour,A general-purpose concurrent download engine for Rust.
+2026-12-31T03:50:20.953755Z,coral-runtime-executor,0.1.0,0,0,https://github.com/coral-sys/coral,"What a server asks of an engine, and what an engine asks of the one that decides what runs next: traits and plain data."
+2026-12-31T03:52:29.763885Z,pimitly,0.0.1,0,0,https://github.com/pimitly/rust-sdk,pimitly — name reservation. The real Rust SDK ships as 0.1.0; this placeholder exists so the crate name belongs to the pimitly org.
+2026-12-31T03:54:47.288463Z,reforge-aa-signal-rule,0.3.0,0,0,,"Build, preview and merge decoded Debian AppArmor signal rules with permission defaults, peer checks and parser diagnostics."
+2026-12-31T03:56:58.31831Z,louver-sql,0.0.0,0,0,,"SQL for louver's queries, without a driver"
+2026-12-31T03:57:50.87176Z,mystia_session,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/mystia,Endpoint session layer for Media over QUIC Transport (draft-ietf-moq-transport-23)
+2026-12-31T03:59:41.632432Z,ironside-debug,0.6.0,0,0,https://github.com/yundu-ai/ironside,"Zero-dependency Layer 1 debug event model, bounded ring buffer, and zero-residue instrumentation macros for Ironside"
+2026-12-31T03:59:44.424195Z,patex-succinct,0.1.0,0,0,https://github.com/cpud36/patex,Implementation detail for patex crate. Contains succinct data-structures implementations.
+2026-12-31T03:59:51.918271Z,patex,0.1.0,0,0,https://github.com/cpud36/patex,Lossless syntax trees optimized for size overhead with guaranteed worst-case performance
+2026-12-31T04:00:21.366521Z,coral-runtime-submission,0.1.0,0,0,https://github.com/coral-sys/coral,"The submission records: the functions that make a device log entry, a ticket's tokens, completion evidence or a captured graph's read-back (trust assumptions record-op, record-replay, record-saw, obs…"
+2026-12-31T04:01:18.646348Z,ironside-render-embedded,0.6.0,0,0,https://github.com/yundu-ai/ironside,"Pure-Rust #![no_std] embedded display renderer, MIPI DBI/SSD1306 pixel encoder, RLE codec, and COBS+CRC-32 Hardware Preview Bridge wire protocol for Ironside (ADR-0044)"
+2026-12-31T04:01:20.409638Z,critx-dash,0.2.0,0,0,https://github.com/CritX-AI/CritX-Workflow,"Read-only dashboard for CritX Workflow plans, execution attempts and release rounds"
+2026-12-31T04:01:29.958025Z,ironside-render-pdf,0.6.0,0,0,https://github.com/yundu-ai/ironside,Optional Layer-4 pure-Rust searchable vector PDF 1.4 renderer and native OS print seam consuming paginated RenderScene frames for Ironside (ADR-0039)
+2026-12-31T04:01:53.195039Z,critx-regen,0.2.0,0,0,https://github.com/CritX-AI/CritX-Workflow,ReGen mappings and documentation renderer for CritX Workflow
+2026-12-31T04:02:12.96483Z,ironside-render-software,0.6.0,0,0,https://github.com/yundu-ai/ironside,Pure-Rust CPU software rendering backend for Ironside powered by tiny-skia and cosmic-text
+2026-12-31T04:03:18.950383Z,meshmallow-http,0.2.0,0,0,https://github.com/andymac4182/agentuplink,"Bounded HTTP body buffers, byte admission, and header helpers"
+2026-12-31T04:03:20.939989Z,redis-transport,0.2.0,0,0,https://github.com/andymac4182/agentuplink,Bounded RESP2 transport for Redis and Valkey: batched shared connections and leased ones
+2026-12-31T04:03:22.865393Z,ironside-devtools,0.6.0,0,0,https://github.com/yundu-ai/ironside,"Publishable debug sinks, Perfetto/Chrome trace exporters, time-travel kernel replay, discovery registry, and the ironside-inspector CLI/TUI for Ironside"
+2026-12-31T04:03:43.725779Z,ironside-cli,0.6.0,0,0,https://github.com/yundu-ai/ironside,Unified human- and AI-Agent-first CLI (`is`) and MCP 2026-07-28 developer server for Ironside
+2026-12-31T04:04:26.605429Z,critx-workflow,0.2.0,0,0,https://github.com/CritX-AI/CritX-Workflow,"Plan work, run verification suites and review delivery evidence with CritX Workflow"
+2026-12-31T04:05:04.379908Z,wefto-site-builder,0.3.2,0,0,https://codeberg.org/MysteryDevices/wefto-rs,A static site generator built on the principal that a website doesn't need be anything more than some files in a directory.
+2026-12-31T04:06:33.025271Z,doh3,0.1.0,0,0,https://github.com/genmeta/ddns,Signed DDNS lookup and publication over HTTP/3
+2026-12-31T04:06:40.168545Z,meshmallow-coordination,0.1.0,0,0,https://github.com/andymac4182/agentuplink,"Fenced leases, singleflight and expiring holder advertisements"
+2026-12-31T04:07:24.777132Z,tauri-plugin-titlebar,0.1.0,0,0,https://github.com/Vkango/tauri-plugin-titlebar,Declarative dynamic titlebar plugin for Tauri v2
+2026-12-31T04:07:49.252251Z,iku_field_coding,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/iku,Prefixed integers and Huffman coding shared by HPACK and QPACK
+2026-12-31T04:08:20.751142Z,origin-receipt,0.1.0,0,0,https://github.com/SuperInstance/origin-receipt,Honestly-timestamped action and justification receipts: origin/ownership/justification/surprise receipts on a hash chain; detects post-hoc rationalization presented as pre-rational.
+2026-12-31T04:08:43.158352Z,witness-receipt,0.1.0,0,0,,Recognition primitive: an act is not complete until another agent receives it. Witness-signed reception receipts attached to the actor's social biography; the witness's judgment arrives as a proposal…
+2026-12-31T04:10:58.475064Z,coral-runtime-plugin,0.1.0,0,0,https://github.com/coral-sys/coral,"Coral startup: the plugin traits every plugin implements, the engine's own form of a request and its output."
+2026-12-31T04:11:28.92156Z,relay-receipt,0.1.1,0,0,,"Provenance chains for relayed statements: records how a fact drifted across tellers. Origin-centric relay with per-hop perspective filters, chain-bound receipts, and a view-from-nowhere kill."
+2026-12-31T04:17:07.928374Z,meshmallow-transport,0.2.0,0,0,https://github.com/andymac4182/agentuplink,Bounded peer transport primitives and authenticated HTTP/2
+2026-12-31T04:17:49.346681Z,iku_uri,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/iku,"The parts of a target URI that HTTP uses (RFC 3986), checked at construction"
