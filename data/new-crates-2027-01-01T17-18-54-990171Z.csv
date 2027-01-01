@@ -1,0 +1,81 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T16:19:29.985695Z,wigglet-driver,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Drives any terminal program from outside: a real pseudo-terminal, typed keys, waits on the screen, and a trace to play a failed run back."
+2027-01-01T16:20:32.752876Z,verkodo-rust,0.8.0,0,0,https://github.com/verkodo/verkodo,"Rust from the norms of verkodo, with indexes, cases to test it and a proof in Lean that it says what the norm says"
+2027-01-01T16:21:45.74554Z,weavr-cli,1.0.0,0,0,https://github.com/jcucci/weavr,Agent-first structured merge conflict resolver & TUI reviewer for Git and Jujutsu (jj)
+2027-01-01T16:22:03.191223Z,qira-assay,1.8.0,0,0,https://github.com/qira-dev/assay,"Zero-network deterministic spec, code, runtime, evidence, and artifact verification engine CLI and read-only MCP server."
+2027-01-01T16:22:44.80645Z,replen-roles,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Role authority, allowlists and output schemas."
+2027-01-01T16:22:50.653379Z,agent-framework-rust-mistral,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,The chat and embedding clients of Mistral for Agent Framework for Rust
+2027-01-01T16:23:23.923401Z,view-axes,0.1.0,0,0,https://github.com/SuperInstance/view-axes,"Record a slice view as named axes, with every unused axis held at a named fixed coordinate. A slice is not the tensor."
+2027-01-01T16:24:58.386731Z,provider-icons,1.4.0-alpha.1,0,0,https://github.com/provider-icons/provider-icons,"AI provider and product logos as SVG, embedded for offline use, with brand colours, aliases and search"
+2027-01-01T16:25:49.120422Z,epicradle-codeintel,0.1.0,0,0,https://github.com/Epistates/epicradle,"Symbol extraction, code graphs, repository maps and diagnostics for epiCradle"
+2027-01-01T16:29:45.334182Z,wigglet-overlay-base,0.2.0,0,0,https://github.com/Maryarty/wigglet,"The base of wigglet's overlays, for terminal UIs: the overlay host, anchored popovers, panels, option lists and toasts."
+2027-01-01T16:29:57.356042Z,replen-telemetry,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Tokens, cache, cost and interventions."
+2027-01-01T16:31:04.564583Z,costmeter-core,0.1.0,0,0,https://github.com/ninduwaraminecraft12-dotcom/costmeter,"Zero-dependency AI coding task cost meter and hard USD budget guard with CLI, MCP, and WASM"
+2027-01-01T16:31:46.398014Z,laravel-rust-ntfy,0.1.0,0,0,https://github.com/ryangjchandler/laravel-rust-ntfy,An ntfy notification channel for Laravel Rust.
+2027-01-01T16:32:36.88716Z,lacodda-update,0.1.0,0,0,https://github.com/lacodda/furca,"Updates for a Tauri window: whether a newer version is out on the channel somebody chose, what it brings, and putting it in place on a press"
+2027-01-01T16:33:26.422444Z,codeowned,0.1.0,0,0,https://github.com/simonepri/codeowned,Google-style OWNERS files for GitHub pull requests
+2027-01-01T16:33:37.266427Z,wire-letter,0.1.0,0,0,https://github.com/SuperInstance/wire-letter,"Name NMEA wire letters C, K, and N and refuse looking them up as coulomb, kelvin, or newton."
+2027-01-01T16:33:40.602188Z,scx-fmath,0.11.0,0,0,https://github.com/tangency-labs/scx,"Correctly rounded elementary functions and error-free transformations, with the same bits on every platform"
+2027-01-01T16:34:11.362038Z,rom-weaver-save,0.0.1,0,0,https://github.com/rom-weaver/rom-weaver,Save engine for rom-weaver. The first full version ships with the next release.
+2027-01-01T16:34:23.449886Z,agent-framework-rust-ollama,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,The chat and embedding clients of Ollama for Agent Framework for Rust
+2027-01-01T16:34:58.224257Z,localhouse-core,0.1.0,0,0,https://github.com/david-engelmann/localhouse-cli,"Core configuration, supervision, local OAuth identity, manifest verification, and secret scrubbing for localhouse-cli"
+2027-01-01T16:34:59.868904Z,localhouse-console,0.1.0,0,0,https://github.com/david-engelmann/localhouse-cli,Embedded offline-first Axum web console and live SSE log viewer for localhouse-cli
+2027-01-01T16:35:21.165657Z,tailgun,0.1.0,0,0,https://github.com/kioqt/tailgun,Appendable compressed columnar files for time-ordered tables
+2027-01-01T16:35:50.815474Z,epicradle-mcp,0.1.0,0,0,https://github.com/Epistates/epicradle,Model Context Protocol client and tool routing for epiCradle
+2027-01-01T16:36:29.604905Z,yerseven,0.0.1,0,0,,YerSeven (Earth-lover - Open Climate) umbrella crate and brand metadata.
+2027-01-01T16:36:55.110066Z,trmnl-sim,0.1.0,0,0,https://github.com/kpouer/trmnl-sim,Unofficial simulator for the TRMNL e-ink display
+2027-01-01T16:36:59.359574Z,issuefox-core,1.0.0,0,0,https://github.com/jcucci/issuefox,"Core library for issuefox — git scoping, GitHub/GitLab/Linear issue tracking, cloud/local LLM providers, dynamic model catalog, and two-stage issue scoring."
+2027-01-01T16:37:30.273777Z,localhouse-cli,0.1.0,0,0,https://github.com/david-engelmann/localhouse-cli,Single-command orchestrator CLI (localhouse) for the localhouse.dev suite
+2027-01-01T16:37:38.845101Z,replen-testkit,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Fake provider, fake clock, temp workspace."
+2027-01-01T16:37:47.421535Z,albedome,0.0.1,0,0,,AlbeDome modular passive sky-window radiative cooling shelter crate.
+2027-01-01T16:38:56.412664Z,sinhalatoken-core,0.1.0,0,0,https://github.com/ninduwaraminecraft12-dotcom/sinhalatoken,"CLI, WASM, and MCP tool measuring the Sinhala and Singlish LLM token tax relative to English"
+2027-01-01T16:39:16.695035Z,codereceipt-core,0.1.0,0,0,https://github.com/ninduwaraminecraft12-dotcom/codereceipt,"Verifiable receipt generator summarizing AI coding agent diffs, risk flags, and test verification"
+2027-01-01T16:40:01.666008Z,wigglet-scroll,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Scrolling for wigglet terminal UIs: lists that build only the items in view, scroll views, a log view for large files, and scrollbars."
+2027-01-01T16:41:43.74152Z,issuefox,1.0.0,0,0,https://github.com/jcucci/issuefox,AI-driven codebase issue scout — interactive terminal triage and headless CI follow-up issue creation.
+2027-01-01T16:43:28.175894Z,supernoteff,0.1.0,0,0,https://github.com/flxzt/supernoteff,Experimental Supernote file parser
+2027-01-01T16:44:01.330812Z,agent-framework-rust-openai,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"The clients of the OpenAI APIs for Agent Framework for Rust: Responses, Chat Completions, embeddings, images, speech, live sessions, files and vector stores"
+2027-01-01T16:45:52.95755Z,epicradle-runtime,0.1.0,0,0,https://github.com/Epistates/epicradle,"Agent sessions, streaming model providers and workspace tools for epiCradle"
+2027-01-01T16:50:17.637509Z,wigglet-web-terminal,0.2.0,0,0,https://github.com/Maryarty/wigglet,"The browser terminal under `wigglet-web`: an emulator's screen drawn on a canvas, the keyboard, composition and paste. Use `wigglet-web`."
+2027-01-01T16:51:11.239767Z,tauri-plugin-lucida,0.1.0,0,0,https://github.com/lucidaanalytics/lucida-tauri,Lucida analytics and feature flags for Tauri 2 apps
+2027-01-01T16:52:58.495473Z,replen-addons,0.1.0,0,0,https://github.com/replen-harness/replen-base,"The addon registry, capabilities and hooks."
+2027-01-01T16:53:37.070271Z,agent-framework-rust-foundry-local,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,The client of Foundry Local for Agent Framework for Rust: models that run on this computer
+2027-01-01T16:55:16.238626Z,trimmomatic-rs,0.3.0,0,0,https://github.com/henriksson-lab/trimmomatic-rs,Native Rust port of Trimmomatic's FASTQ trimming pipeline
+2027-01-01T16:55:52.302849Z,epicradle-tui,0.1.0,0,0,https://github.com/Epistates/epicradle,Interactive terminal interface for epiCradle with workspace and inline modes
+2027-01-01T16:57:37.167043Z,audiocpp-sys,0.1.0,0,0,https://github.com/gabotechs/MusicGPT,Low-level 1:1 dynamic FFI bindings to audio.cpp using libloading
+2027-01-01T16:57:39.819458Z,audiocpp,0.1.0,0,0,https://github.com/gabotechs/MusicGPT,"Safe, idiomatic Rust wrapper over audiocpp-sys"
+2027-01-01T16:58:13.637501Z,sqlhouse-catalog,0.1.0,0,0,https://github.com/david-engelmann/sqlhouse-local,"Local Unity Catalog metastore, Delta table registry, UC Volumes filesystem backend, OAuth 2.0 issuer, and RBAC evaluator for sqlhouse-local"
+2027-01-01T16:58:19.134765Z,sqlhouse-engine,0.1.0,0,0,https://github.com/david-engelmann/sqlhouse-local,"Apache DataFusion, delta-rs, and pipesql-core SQL Statement Execution engine with async state machine and signed EXTERNAL_LINKS chunks for sqlhouse-local"
+2027-01-01T17:00:03.963107Z,paisa-core,1.0.0,0,0,https://github.com/Tuhin-SnapD/paisa-rs,"Core money, journal and event types for a double-entry ledger and three-way reconciliation engine"
+2027-01-01T17:00:13.66402Z,replen-agent-skills,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Standard Agent Skills (SKILL.md) parsing, discovery and activation."
+2027-01-01T17:00:33.61608Z,paisa-observability,1.0.0,0,0,https://github.com/Tuhin-SnapD/paisa-rs,"Metrics, tracing and OTLP span export for Paisa-rs"
+2027-01-01T17:00:36.276082Z,wigglet-editing,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Text editing for wigglet terminal UIs: fields and areas, a caret and selection, undo, input formatters, decorations and autocomplete."
+2027-01-01T17:00:49.538573Z,paisa-ledger,1.0.0,0,0,https://github.com/Tuhin-SnapD/paisa-rs,"Double-entry posting engine with multi-currency balances, reversals and SHA-256 state hashing"
+2027-01-01T17:01:03.143625Z,paisa-ingestion,1.0.0,0,0,https://github.com/Tuhin-SnapD/paisa-rs,"Payment event and bank statement parsers: JSONL, CSV, MT940, with dead-letter isolation"
+2027-01-01T17:01:03.61328Z,cosmicstudio,0.0.1,0,0,https://github.com/bayramkotan/CosmicStudio,"Stellar evolution from the ZAMS to white dwarfs, neutron stars and black holes (Hurley-Pols-Tout SSE), with polytropic interiors and a `cosmo` CLI"
+2027-01-01T17:01:14.379708Z,paisa-reconciliation,1.0.0,0,0,https://github.com/Tuhin-SnapD/paisa-rs,"Three-way reconciliation of gateway events, bank settlements and the ledger"
+2027-01-01T17:03:22.746245Z,agent-framework-rust-nvidia,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,The embedding client of NVIDIA NIM for Agent Framework for Rust
+2027-01-01T17:04:58.115891Z,itk-cli,0.1.0,0,0,https://github.com/itk-rust/itk-rust,"Command line interface for ITK for Rust: inspect, convert, filter, segment, register, and fake medical images. Inspired by the Insight Toolkit (ITK)."
+2027-01-01T17:05:05.708932Z,itk,0.1.0,0,0,https://github.com/itk-rust/itk-rust,"Medical image reading, writing, processing, segmentation, and registration in pure Rust, plus the `itk` command. An independent project inspired by the Insight Toolkit (ITK); not affiliated with or e…"
+2027-01-01T17:05:52.831944Z,epicradle-web,0.1.0,0,0,https://github.com/Epistates/epicradle,Embedded dashboard and live session API for epiCradle
+2027-01-01T17:07:02.112485Z,semaform-model,0.1.0,0,0,https://github.com/semaform/semantic-sdk,Loads and checks Apache Ossie semantic models
+2027-01-01T17:07:35.156942Z,replen-app,0.1.0,0,0,https://github.com/replen-harness/replen-base,"The application adapter protocol, and the desktop adapter."
+2027-01-01T17:08:08.663157Z,sdrplay-sys,0.1.0,0,0,https://github.com/orottier/sdrplay-rs,Runtime-loaded Rust FFI bindings for SDRplay Hardware API 3.15
+2027-01-01T17:08:11.093038Z,sdrplay,0.1.0,0,0,https://github.com/orottier/sdrplay-rs,"Safe synchronous SDRplay receiver control, IQ streaming and simulation"
+2027-01-01T17:08:45.610257Z,semaform-expr,0.1.0,0,0,https://github.com/semaform/semantic-sdk,"Parses portable Apache Ossie expressions and checks their names, types and aggregates"
+2027-01-01T17:09:59.859941Z,semaform-dialect,0.1.0,0,0,https://github.com/semaform/semantic-sdk,Writes checked Apache Ossie expressions as SQL for Snowflake Semantic Views and Databricks Metric Views
+2027-01-01T17:10:16.527968Z,paisa-replay,1.0.0,0,0,https://github.com/Tuhin-SnapD/paisa-rs,"Deterministic replay of an event log into a shadow ledger, with state hash verification"
+2027-01-01T17:10:25.358726Z,sockel-style,0.27.0,0,0,https://github.com/udoprog/sockel,"The Sass, icons and class constants of sockel's components, for every framework they are written in."
+2027-01-01T17:10:47.866343Z,sockel-yew023,0.27.0,0,0,https://github.com/udoprog/sockel,"Yew components that keep their size as their content and state change, each shipped with its Sass, so an app's pages never jitter."
+2027-01-01T17:10:53.701008Z,wigglet-hooks,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Hooks for wigglet terminal UIs: state, effects, memos, tickers, animations, streams, futures and controllers declared in a build."
+2027-01-01T17:11:04.502354Z,semaform-adbc,0.1.0,0,0,https://github.com/semaform/semantic-sdk,Loads pinned ADBC drivers and opens connections without exposing credentials
+2027-01-01T17:11:31.375742Z,sockel-leptos08,0.27.0,0,0,https://github.com/udoprog/sockel,sockel's components for Leptos 0.8.
+2027-01-01T17:14:32.389702Z,vela-hardware,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,Non-blocking process and device telemetry for Vela
+2027-01-01T17:14:35.347955Z,vela-sand,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,Sparse granular surface transport for Vela
+2027-01-01T17:14:54.596415Z,agent-framework-rust-opentelemetry,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Brings the telemetry of Agent Framework for Rust to OpenTelemetry. The program chooses the exporters
+2027-01-01T17:15:07.48983Z,vela-shader-build,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,Build-time GLSL to WGSL artifacts for Vela GPU pipelines
+2027-01-01T17:15:27.092565Z,vela-onnx,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,Device selection and bounded native ONNX inference for Vela
+2027-01-01T17:15:57.215516Z,epicradle,0.1.0,0,0,https://github.com/Epistates/epicradle,"epiCradle coding assistant for the terminal with local and hosted models, tool approvals and session replay"
+2027-01-01T17:16:31.464783Z,buffer-lake,0.0.0,0,0,https://github.com/rust-proxy/wind,"Bounded, reusable buffers for adaptive stream relays"
+2027-01-01T17:16:37.750715Z,musli-net-macros,1.0.0-rc1,0,0,https://github.com/udoprog/musli,Macros for Müsli net.
+2027-01-01T17:16:46.253979Z,musli-net-core,1.0.0-rc1,0,0,https://github.com/udoprog/musli,Shared API definitions for Müsli networking.
+2027-01-01T17:16:58.179431Z,musli-net,0.7.1,0,0,https://github.com/udoprog/musli,Types for integrating Müsli with websocket frameworks.
