@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T03:19:58.838921Z,podly,0.4.0,0,0,https://github.com/nik-sm/podly,"Sandboxes for coding agents and a job queue for your machines, with rootless Podman"
+2027-01-01T03:20:41.704665Z,kv-tier,0.1.0,0,0,https://github.com/SuperInstance/kv-tier,"Zero-dep park/restore tier for large binary blobs (LLM KV caches first): 4KiB-grain io_uring block store on raw aarch64 syscalls, sha256-per-block receipts, hash-chained journal, LRU eviction with to…"
+2027-01-01T03:20:43.549196Z,eindir-sample,0.1.0,0,0,https://github.com/HaoZeke/eindir,"Sampling kernels shared by eindir, rgflux and anneal."
+2027-01-01T03:21:43.884142Z,agentengine-testkit,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Image comparison, contact sheets and tests in a process of their own"
+2027-01-01T03:22:52.301832Z,reforge-aa-mmap-test,0.1.1,0,0,,"Reconstruct Debian AppArmor shared mapping test jobs, profile changes and recorded read diagnostics without filesystem access."
+2027-01-01T03:24:26.871456Z,boxselect,0.1.0,0,0,https://github.com/jsoma/boxselect,Provider-agnostic CSS-like selector and directional region engine for positioned 2D document boxes.
+2027-01-01T03:25:12.652343Z,corexml-buildtools,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe, minimal-diff static editors for MSBuild, .slnx, NuSpec, and Maven POM with repository path-containment enforcement over corexml-trivia"
+2027-01-01T03:30:40.512729Z,verdict-bind,0.1.0,0,0,https://github.com/SuperInstance/verdict-bind,"Zero-dep verdict binder: binds a verdict to its evidence chain (preregistered claim, eval-seal window, write-witness tape head, executor receipt, gate result), re-verifies every leg, and refuses post…"
+2027-01-01T03:30:57.618913Z,agentengine-assets,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Asset cooker, packed files and hot reload"
+2027-01-01T03:35:32.687911Z,corexml-c14n,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,[Core Tier] Streaming UTF-8 Exclusive C14N 1.0 and Inclusive C14N 1.0/1.1 canonicalization options and engine
+2027-01-01T03:36:16.328962Z,rvifm-bzip2-rs,0.1.2,0,0,https://github.com/paolobarbolini/bzip2-rs,Pure Rust bzip2 decompressor (rvifm fork with block index hooks)
+2027-01-01T03:36:43.359173Z,ruleslint,0.3.0,0,0,https://github.com/namnhcntt/ruleslint,"Fast, deterministic linter, drift detector & token-budget auditor for CLAUDE.md, AGENTS.md, .cursorrules, and SKILL.md"
+2027-01-01T03:40:43.223815Z,certain-memory-cert,0.1.0,0,0,https://github.com/SuperInstance/certain-memory-cert,"Certificate over a memory-lattice store: a query returns a value only when every preferred repair under a declared partial priority agrees; otherwise NotDetermined, with disagreeing version digests o…"
+2027-01-01T03:41:38.081288Z,agentengine-canvas,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"2D paths, style boxes and shaped text"
+2027-01-01T03:43:47.439936Z,mirui-asset-viewport,0.66.0,0,0,https://github.com/W-Mai/mirui,"Declarative, aspect-ratio-preserving pixel-asset inspection viewport and synchronized camera extension for mirui"
+2027-01-01T03:44:52.457525Z,reforge-aa-mount-test,0.1.0,0,0,,"Replay Debian AppArmor mount regression arguments, Linux flags and recorded syscall results offline."
+2027-01-01T03:45:51.976606Z,corexml-catalogs,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,[Preview Companion] Offline directory-jailed OASIS XML Catalogs 1.1 parser and path-confined resolver
+2027-01-01T03:47:07.615645Z,hebesu-cli,0.1.0,0,0,https://github.com/ai-implementer/setoka,"Command-line linter for Japanese orthographic variants in Markdown and plain text, with auto-fix (installs the `hebesu` command)"
+2027-01-01T03:48:42.854628Z,zako-core,0.1.0,0,0,https://github.com/Sheyiyuan/zakochan,"Protocol-independent Linux shell core types, IME state machine, fractional-scale geometry, and clipboard/input helpers"
+2027-01-01T03:48:49.695089Z,zako-present,0.1.0,0,0,https://github.com/Sheyiyuan/zakochan,"Pixel conversion and software SHM, wgpu, and dynamically loaded Wayland EGL presentation backends for zakochan"
+2027-01-01T03:48:56.707326Z,zako-desktop,0.1.0,0,0,https://github.com/Sheyiyuan/zakochan,"Display-protocol-independent Linux desktop runtime contracts and D-Bus services (XDG Portal, theme watcher, StatusNotifierItem tray)"
+2027-01-01T03:49:03.684537Z,zako-wayland,0.1.0,0,0,https://github.com/Sheyiyuan/zakochan,"Zero-GTK native Wayland shell runtime (layer-shell, xdg-shell, fractional scale, text-input-v3, wl_shm, optional wl_egl_window)"
+2027-01-01T03:49:10.874281Z,zako-x11,0.1.0,0,0,https://github.com/Sheyiyuan/zakochan,"Pure-Rust X11 shell runtime via x11rb RustConnection (zero libX11/libxcb, ARGB32, MIT-SHM, SHAPE, RandR, Xdnd, Fcitx5 D-Bus IME)"
+2027-01-01T03:49:25.38472Z,vpflux-mesh,0.2.0,0,0,https://github.com/alwinw/vpflux,Mesh representation for VPFlux
+2027-01-01T03:49:27.076321Z,vpflux-numerics,0.2.0,0,0,https://github.com/alwinw/vpflux,Numerical methods for VPFlux
+2027-01-01T03:49:28.883308Z,vpflux-solver,0.2.0,0,0,https://github.com/alwinw/vpflux,Flow solver for VPFlux
+2027-01-01T03:50:41.45573Z,jev-garden,0.1.0,0,0,https://github.com/SuperInstance/jev-garden,"Rust rebuild of the jev-garden judgment garden (rhizome field, weave compiler, systemone serve) — bit-exact against the JS oracle"
+2027-01-01T03:50:58.497429Z,agentengine-mods,0.1.0,0,0,https://github.com/BetterAgents/agentengine,Sandbox and recorded actions of game mods
+2027-01-01T03:53:51.890519Z,zakochan,0.1.0,0,0,https://github.com/Sheyiyuan/zakochan,"Zero-GTK, zero-libX11 native Linux desktop shell runtime with Wayland and pure-Rust X11 backends"
+2027-01-01T03:55:38.324502Z,actplane-sandbox,0.1.8,0,0,https://github.com/eunomia-bpf/ActPlane,Unprivileged ActPlane enforcement backend: maps static policy clauses to Landlock and seccomp filters applied by the launcher.
+2027-01-01T03:55:40.07376Z,reforge-aa-mount-propagation,0.1.0,0,0,,Replay Debian AppArmor test mount propagation setup and cleanup using recorded findmnt and init output.
+2027-01-01T03:56:13.401181Z,corexml-compression,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Preview Companion] Bounded, zero-unsafe streaming Zstandard XML framing, RFC 9842 HTTP dcz dictionaries, and precompressed XML directory store"
+2027-01-01T04:00:40.290037Z,erised-seq,0.1.0,0,0,https://github.com/SuperInstance/erised-exocortex,"Rewindable sha256-chained TTRPG ledger: erised-sequencer semantics in Rust (vendored sha256 + mulberry32, zero deps). JS oracle: SuperInstance/erised-exocortex engine.mjs."
+2027-01-01T04:01:02.67638Z,agentengine-reflect,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"State that agents can query, change, hash, save and describe by name"
+2027-01-01T04:04:59.964618Z,qqnt-kit,0.1.0,0,0,https://github.com/yunshenya/qqnt-kit,"macOS QQNT reverse-engineering, patching, LiteLoaderQQNT deployment, and upgrade-gating CLI toolkit"
+2027-01-01T04:06:22.813955Z,reforge-aa-mount-cases,0.1.0,0,0,,"List Debian AppArmor mount regression cases, expected outcomes and helper arguments from feature observations."
+2027-01-01T04:06:36.236445Z,corexml-http,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Core Tier] Bounded, zero-unsafe streaming HTTP/http-body/reqwest XML & MTOM/XOP adapters with RFC 7303 encoding checks, encrypted disk spooling, and ScrubbedBuf"
+2027-01-01T04:10:11.39127Z,smartqueue,0.1.0,0,0,https://github.com/drshy-org/smartqueue,"A small, careful job queue for one Mac with Apple silicon"
+2027-01-01T04:10:19.60887Z,eft-macros,0.1.1,0,0,https://github.com/vi-is-ramen/eft,Embedded File Tree implementation detail: proc-macro crate
+2027-01-01T04:10:24.896546Z,eft,0.1.1,0,0,https://github.com/vi-is-ramen/eft,Embedded File Tree
+2027-01-01T04:10:43.0301Z,erised-exocortex,0.1.0,0,0,https://github.com/SuperInstance/erised-exocortex,"Autopilot layer over erised-seq: divergence, deadband verdicts, ExoJ compiler, token economics, HMAC checkpoints (zero deps; erised-seq path dep). JS oracle: exocortex.mjs."
+2027-01-01T04:11:14.753189Z,agentengine-remote,0.1.0,0,0,https://github.com/BetterAgents/agentengine,A socket through which agents and scripts drive a running game
+2027-01-01T04:11:26.626878Z,stankotorg-machine-passports,0.1.0,0,0,,"Open engineering reference checklists for machine-tool commissioning, passport documentation verification, and acceptance tests."
+2027-01-01T04:16:17.421414Z,kiri-runtime-sys,0.2.1,0,0,https://github.com/yieldspace/kiri-runtime,Low-level C FFI bindings to libkiri_runtime.
+2027-01-01T04:16:39.90742Z,kiri-runtime,0.2.1,0,0,https://github.com/yieldspace/kiri-runtime,Safe Rust bindings for kiri-runtime: quantized SIMD kernels and static-arena Graph IR execution.
+2027-01-01T04:16:47.281919Z,wishbone-cuda,0.0.1,0,0,https://github.com/dingyisun0101/Wishbone,CUDA backend for Wishbone numerical operations
+2027-01-01T04:16:55.525292Z,corexml-legaldocml,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe Akoma Ntoso 3.0 / LegalDocML FRBR URI parser, temporal provision model, and minimal-diff redliner over corexml-trivia"
+2027-01-01T04:17:27.581892Z,reforge-aa-move-mount-test,0.1.0,0,0,,"Replay Debian AppArmor move_mount test helper calls, diagnostic messages and descriptor cleanup offline."
