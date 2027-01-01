@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T07:20:41.155017Z,camel-3d,0.1.0,0,0,https://github.com/SuperInstance/Tripartite-LFM,"Staged 3D orientation predicate for integer points: an f64 filter with a certified error bound, an exact i128 expansion, and a typed overflow report. No dependencies, no unsafe code."
+2027-01-01T07:20:56.692712Z,rivet-cli-load-snowflake,0.35.0,0,0,https://github.com/rivet-lab/rivet,"Rivet's Snowflake load target: its loader, REST client, SQL dialect and type and partition rules. Internal to rivet-cli, no stable API (ADR-0044)."
+2027-01-01T07:22:39.844813Z,carb-corner,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,The app as a small window over all others.
+2027-01-01T07:22:51.859888Z,thin-rust-cddl-rust,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Generate checked CBOR record codecs from a bounded CDDL schema; the first usable version follows
+2027-01-01T07:22:55.020444Z,pipit-gpu,0.2.0,0,0,https://github.com/pipitry/pipit-engine,Safe graphics and compute contracts for Pipit rendering backends
+2027-01-01T07:23:54.734654Z,corexml-epub,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe EPUB 3.3 OCF container reader, validator, Accessibility 1.1/EAA reporter, and non-cryptographic font de-obfuscation helper"
+2027-01-01T07:23:57.227686Z,pipit-wgpu,0.2.0,0,0,https://github.com/pipitry/pipit-engine,"Graphics, compute and native window presentation for Pipit on wgpu adapters"
+2027-01-01T07:25:08.803695Z,plexor-journal,0.1.0-beta.1,0,0,https://gitlab.com/plexo/plexor,Segmented Write-Ahead Log (WAL) sequencer and filtered replay engine for Plexor applications.
+2027-01-01T07:26:15.508094Z,traceguard-arrow,0.1.0,0,0,https://github.com/dentiny/agent-traceguard-rs,Zero-copy Apache Arrow v59 RecordBatch adapters for traceguard (zero Parquet dependencies).
+2027-01-01T07:26:25.469344Z,tileink-cosmic-text,0.19.0,0,0,https://github.com/Jianqoq/tileink,Pinned upstream COSMIC Text snapshot for the Tileink renderer
+2027-01-01T07:28:40.858543Z,cdk8s-core,0.1.0,0,0,https://github.com/cdk8s-rs/cdk8s-rs,"Core of cdk8s-rs: apps, charts, constructs and deterministic Kubernetes manifest synthesis"
+2027-01-01T07:29:10.253137Z,stockwise-mcp,0.9.0,0,0,https://github.com/iamsaquib8/stockwise,Model Context Protocol (MCP) server and multi-client installer for StockWise.
+2027-01-01T07:29:24.086911Z,cdk8s-helm,0.1.0,0,0,https://github.com/cdk8s-rs/cdk8s-rs,"Helm charts in cdk8s-rs: renders vendored charts with the Helm binary, as typed objects"
+2027-01-01T07:30:38.709918Z,cdk8s-crdgen,0.1.0,0,0,https://github.com/cdk8s-rs/cdk8s-rs,Generate typed Rust resources for cdk8s-rs from Kubernetes CustomResourceDefinitions
+2027-01-01T07:31:05.516926Z,qroom-core,0.1.0,0,0,https://github.com/SuperInstance/qroom,QRoom room kernel — qroom-core
+2027-01-01T07:31:12.212714Z,rivet-cli-plan,0.35.0,0,0,https://github.com/rivet-lab/rivet,"Rivet's plan layer: the resolved plan of a run, its artifacts and the diagnostics a plan reads. Internal to rivet-cli, no stable API (ADR-0044)."
+2027-01-01T07:32:04.94383Z,jattach,0.1.0,0,0,https://github.com/burningtnt/jattach,Send diagnostic commands to local HotSpot JVMs using the Attach protocol
+2027-01-01T07:32:40.630641Z,carb-files,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"Files of the person: only those the person gives, and a place the person chooses for ours."
+2027-01-01T07:34:14.14815Z,corexml-imf,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe SMPTE IMF package reader (VOLINDEX, ASSETMAP, PKL, CPL, OPL), canonical root/symlink confinement, O(1)-heap streaming MXF fixity verifier, and ST 430-2 RSA-SHA256+ trus…"
+2027-01-01T07:35:17.829972Z,plexor-projector,0.1.0-beta.1,0,0,https://gitlab.com/plexo/plexor,Thin WAL projection runner for plexor-journal derived views and search indexes.
+2027-01-01T07:40:41.731834Z,zk-field-exact,0.1.0,0,0,https://github.com/SuperInstance/zk-field-exact,"Zero-dep no_std exact modular arithmetic for the small prime fields modern STARK/sumcheck provers use (Mersenne-31, BabyBear, KoalaBear, Goldilocks): canonical little-endian encoding, checked boundar…"
+2027-01-01T07:41:26.711945Z,rivet-cli-pipeline,0.35.0,0,0,https://github.com/rivet-lab/rivet,"Rivet's pipeline layer: the runners that drive a resolved plan from source to destination. Internal to rivet-cli, no stable API (ADR-0044)."
+2027-01-01T07:42:41.569723Z,carb-full,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"The app over the whole screen, without the bars of the system."
+2027-01-01T07:44:35.387659Z,corexml-iso20022,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe, offline ISO 20022 Business Message envelope validator, dual-reference XMLDSig signer/verifier, HMAC LAU authenticator, and catalog-backed XSD compiler"
+2027-01-01T07:45:12.226309Z,plexor-reactant-otlp,0.1.0-beta.1,0,0,https://gitlab.com/plexo/plexor,OpenTelemetry (OTLP) Sink Reactant for the Plexo distributed system architecture.
+2027-01-01T07:45:17.767331Z,bacnet-sc-codec,0.17.0,0,0,https://github.com/jscott3201/rusty-bacnet,Portable no-std BACnet/SC (Annex AB) BVLC message codec
+2027-01-01T07:45:22.917925Z,bacnet-ops-core,0.17.0,0,0,https://github.com/jscott3201/rusty-bacnet,"I/O-free BACnet frame decode, value formatter, value grammar and labels behind bacnet-ops; builds for WebAssembly"
+2027-01-01T07:50:49.21832Z,stragglers-macros,0.1.0,0,0,https://github.com/am2rican5/stragglers,"The attribute macro of stragglers, which re-exports it"
+2027-01-01T07:50:51.969245Z,stragglers,0.1.0,0,0,https://github.com/am2rican5/stragglers,"Finds threads and tokio tasks that outlive the test that started them, and panics in them that the test did not notice"
+2027-01-01T07:51:01.030669Z,qroom-hal,0.1.0,0,0,https://github.com/SuperInstance/qroom,"QRoom room kernel — typed bridge to the MCU, the sketch compiler, and the simulated STM32"
+2027-01-01T07:51:07.867948Z,ely-nsh-shadcn,0.3.0,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Shadcn-Components,"Standalone shadcn/ui and Vercel-style component library for NSH (Native Shell): 320 components and 24 themes, separate from ely-nsh-ui."
+2027-01-01T07:52:41.418547Z,carb-ink,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"Something drawn by hand: with a pen that feels how hard it is pressed, with a finger, with a mouse."
+2027-01-01T07:52:50.226478Z,thin-rust-org,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,"Syntax events with source ranges for Org documents, under limits that the caller sets; the first usable version follows"
+2027-01-01T07:54:23.398861Z,servo-agent-protocol,0.0.1,0,0,https://github.com/brandonburrus/servo,The messages that Servo's processes speak with each other
+2027-01-01T07:54:25.260079Z,servo-agent-plugin-sdk,0.0.1,0,0,https://github.com/brandonburrus/servo,Write harness plugins for the Servo agent
+2027-01-01T07:54:55.015612Z,corexml-niem,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe offline NIEM 5.2 / 6.0 CTAS validator and IEPD ZIP/directory package loader over corexml-zip, corexml-catalogs, and corexml-schema"
+2027-01-01T07:55:42.896552Z,qrace-control,2027.1.0-rc.6,0,0,https://github.com/qrace-org/qrace,"Turns OpenQASM 3 programs into instructions for radio frequency controllers, and runs them"
+2027-01-01T07:55:44.423545Z,qrace-twin,2027.1.0-rc.6,0,0,https://github.com/qrace-org/qrace,"A twin of a chip behind the emulated instruments of qrace-control, for tests"
+2027-01-01T07:55:51.813082Z,qrace-tuner,2027.1.0-rc.6,0,0,https://github.com/qrace-org/qrace,Tunes up a chip of transmons and tunable couplers through qrace-control
+2027-01-01T07:55:57.257402Z,qrace,2027.1.0-rc.6,0,0,https://github.com/qrace-org/qrace,"Quantum circuits, and what runs them: the SDK of qrace with its control library and tuner"
+2027-01-01T08:00:42.05645Z,mst-sync-cert,0.1.0,0,0,https://github.com/SuperInstance/mst-sync-cert,"Zero-dep verifier for AT Protocol Merkle Search Tree authenticated sync: re-derive the MST root from a record set, verify inclusion/exclusion proofs, certify a sync delta preserves the committed root…"
+2027-01-01T08:02:39.733323Z,carb-link,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,An address that opens the app: `polygon:note`.
+2027-01-01T08:05:15.405572Z,corexml-relaxng,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Preview Companion] Zero-unsafe, streaming ISO/IEC 19757-2 RELAX NG (XML & Compact) validator and Part 4 NVDL dispatcher"
+2027-01-01T08:06:27.127659Z,pdfkern,0.1.0,0,0,https://github.com/pdfkern/pdfkern-rs,"Make PDF files: text in any TrueType font, tables, images, drawings, and pages of existing PDF files, with encryption"
+2027-01-01T08:11:00.64355Z,qroom-forge,0.1.0,0,0,https://github.com/SuperInstance/qroom,"QRoom room kernel — the kernel itself: sessions, app supervisor, watchdog, forge loop, experience"
+2027-01-01T08:11:10.442626Z,omochabox-cli,0.1.0,0,0,https://github.com/lovelygenerator/omochabox,"Catalog of game mechanics for omochabox: search, a shared glossary, term links in documents, and one-time scaffolding (cargo omochabox). omochabox のメカニクスのカタログ(検索・用語集・文書への用語リンク・足場の生成)"
+2027-01-01T08:11:11.118459Z,omochabox-macros,0.1.0,0,0,https://github.com/lovelygenerator/omochabox,The #[rules] and derive(Arg) macros for omochabox; use them through the omochabox crate. omochabox のルール宣言マクロ
+2027-01-01T08:11:13.223366Z,omochabox,0.1.0,0,0,https://github.com/lovelygenerator/omochabox,"Write game mechanics as pure functions and run, test and replay them without a screen (core). ゲームのルールだけを純粋関数で書き、画面なしで動かし・テストし・再現するフレームワーク(コア)"
+2027-01-01T08:11:15.225946Z,omochabox-kit,0.1.0,0,0,https://github.com/lovelygenerator/omochabox,"Small pure functions and value types shared by omochabox rules (grid, random streams, agenda). omochabox のルールで使い回す小さな純粋関数と値型(格子・乱数の流れ・予定表)"
+2027-01-01T08:11:16.438422Z,omochabox-runtime,0.1.0,0,0,https://github.com/lovelygenerator/omochabox,"Runtime for omochabox: runs rules, scenario scripts, logs, a CLI and testing helpers (fuzzing, playtest metrics). omochabox のランタイム: 実行・台本・ログ・CLI・テスト補助"
+2027-01-01T08:12:40.248389Z,carb-lock,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"Is it the owner? A finger, a face or the code of the screen."
+2027-01-01T08:12:43.771003Z,localnx-macros,0.1.0,0,0,https://github.com/xiaowine/localnx,Compile-time locale and catalog generation for localnx
+2027-01-01T08:12:45.455932Z,localnx,0.1.0,0,0,https://github.com/xiaowine/localnx,Compile-time localization for Rust with typed messages and shared locales
+2027-01-01T08:15:35.659646Z,corexml-saml2,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Preview Companion] Standalone zero-unsafe OASIS SAML 2.0 WebSSO, HTTP-Redirect/POST bindings, metadata, and EncryptedAssertion built on corexml-crypto"
+2027-01-01T08:16:02.267986Z,ares-solid,0.6.0,0,0,https://github.com/ryancinsight/ares,"Solid momentum balance: kinematics, stress, equilibrium, and boundary conditions"
+2027-01-01T08:16:03.884183Z,ares-operator,0.6.0,0,0,https://github.com/ryancinsight/ares,Athena linear-operator seam for the Ares solid momentum balance
+2027-01-01T08:21:00.423326Z,qroom-net,0.1.0,0,0,https://github.com/SuperInstance/qroom,"QRoom room kernel — the LAN surface: HTTP/1.1, WebSocket, mDNS discovery and an HTTP model client"
+2027-01-01T08:22:15.933775Z,crabby-scanny,0.1.0,0,0,https://github.com/AtoyPaldo/crabby-scanny,"Compare Android APK sizes, identify file-level storage changes, and enforce size limits in CI."
