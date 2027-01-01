@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T14:20:46.4586Z,key-lines,0.1.0,0,0,https://github.com/SuperInstance/key-lines,Parse dianoia first-space stdout lines and refuse JSON.
+2027-01-01T14:23:15.196739Z,agent-framework-rust-anthropic,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,The client of the Anthropic Messages API for Agent Framework for Rust
+2027-01-01T14:25:07.577591Z,smart-glasses-core,0.2.0,0,0,https://github.com/hyperlapse122/smart-glasses,"Device-independent display, input and transport traits for smart glasses"
+2027-01-01T14:25:09.176984Z,smart-glasses-even-audio,0.2.0,0,0,https://github.com/hyperlapse122/smart-glasses,LC3 microphone packet decoder for Even glasses
+2027-01-01T14:25:10.736799Z,smart-glasses-even-protocol,0.2.0,0,0,https://github.com/hyperlapse122/smart-glasses,Wire codecs for Even G2 glasses and R1 rings
+2027-01-01T14:25:13.816424Z,smart-glasses-even-session,0.2.0,0,0,https://github.com/hyperlapse122/smart-glasses,Platform-independent Even G2 and R1 host session
+2027-01-01T14:25:16.516728Z,smart-glasses-even,0.2.0,0,0,https://github.com/hyperlapse122/smart-glasses,Even G2 driver and session integration for smart-glasses
+2027-01-01T14:27:06.504669Z,flash-fastq-rs,0.2.12,0,0,https://github.com/henriksson-lab/flash-fastq-rs,Rust port of FLASH (Fast Length Adjustment of SHort reads)
+2027-01-01T14:30:04.844439Z,smart-glasses,0.2.0,0,0,https://github.com/hyperlapse122/smart-glasses,Common Rust API and optional drivers for smart glasses
+2027-01-01T14:30:59.343686Z,layout-receipt,0.1.0,0,0,https://github.com/SuperInstance/layout-receipt,Hash a pack-layout arrange and refuse a later quantize or decode that names a different layout.
+2027-01-01T14:33:06.362993Z,agent-framework-rust-azure-identity,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Sign in to Azure with the Azure CLI, a managed identity, a workload identity or an app, for Agent Framework for Rust"
+2027-01-01T14:33:53.830803Z,nekomoji-render,0.2.0,0,0,https://github.com/lovelygenerator/nekomoji,"GPU-independent rendering base for nekomoji adapters (fonts, glyph atlas, quads)"
+2027-01-01T14:35:08.957038Z,rustmemlab-core,1.0.0,0,0,https://github.com/ChrystianSchutz/RustMemLab,Find JavaScript memory leaks in V8 heap snapshots: memlab's algorithms in one fast native binary
+2027-01-01T14:35:09.802009Z,rustmemlab-errlog,1.0.0,0,0,https://github.com/ChrystianSchutz/RustMemLab,Local JSONL log of internal errors (panics) for the RustMemLab binaries; never sends anything
+2027-01-01T14:35:11.994063Z,rustmemlab-leaks,1.0.0,0,0,https://github.com/ChrystianSchutz/RustMemLab,"find-leaks (baseline/target/final), leak and trace filters, clustering, memlab-compatible"
+2027-01-01T14:35:12.852855Z,rustmemlab-report,1.0.0,0,0,https://github.com/ChrystianSchutz/RustMemLab,"Heap reports (stats, class histogram, class diff, retainer traces), memlab-compatible"
+2027-01-01T14:35:15.129392Z,rustmemlab-analysis,1.0.0,0,0,https://github.com/ChrystianSchutz/RustMemLab,"Heap analysis plugins (detached DOM, unmounted Fiber, object size, strings, globals, stale collections, unbound growth)"
+2027-01-01T14:39:42.019589Z,outbound-policy-core,0.1.0,0,0,https://github.com/AkitoTsukahara/outbound-policy,"Evaluate outbound HTTP request policies offline by client, origin, method, path and IP address"
+2027-01-01T14:39:54.013109Z,replen-core,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Identifiers, versions and the shared vocabulary."
+2027-01-01T14:41:12.440028Z,mean-refuse,0.1.0,0,0,https://github.com/SuperInstance/mean-refuse,Refuse a reported mean that falls outside the sample range or disagrees with a wider recompute.
+2027-01-01T14:42:46.464767Z,agent-framework-rust-bedrock,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,The clients of Amazon Bedrock for Agent Framework for Rust
+2027-01-01T14:45:28.779389Z,rustmemlab,1.0.0,0,0,https://github.com/ChrystianSchutz/RustMemLab,Find JavaScript memory leaks in V8 heap snapshots: memlab's algorithms in one fast native binary
+2027-01-01T14:47:03.130517Z,rondine-email,0.0.16,0,0,https://github.com/aaaristo/rondine,"Email for Rondine apps: one way to send it, with the provider chosen per environment and nothing sent locally"
+2027-01-01T14:47:13.302313Z,rondine-mcp,0.0.16,0,0,https://github.com/aaaristo/rondine,"MCP client for Rondine apps: lists and calls the tools of MCP servers, for the app or for a language model"
+2027-01-01T14:47:55.932423Z,rondine-sandbox,0.0.16,0,0,https://github.com/aaaristo/rondine,"Runs Python code that a language model wrote, for Rondine apps: with the app's tools, and without access to anything else"
+2027-01-01T14:50:53.152191Z,lumink-scanners,0.0.0,0,0,https://github.com/magic-akari/lumink,Temporary placeholder for the Lumink package lumink-scanners
+2027-01-01T14:51:25.599561Z,nmea-hdm,0.1.0,0,0,https://github.com/SuperInstance/nmea-hdm,Lift NMEA 0183 HDM magnetic-heading sentences into integer facts with source identity.
+2027-01-01T14:51:56.268901Z,mailslit,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/mailslit,"Reads Outlook .msg files: people, dates, plain, HTML and RTF bodies, HTML out of RTF, attachments, embedded messages. No unsafe, no_std, no dependencies, runs in WebAssembly."
+2027-01-01T14:52:04.264693Z,algol-cortex-age,0.13.3,0,0,https://github.com/0ryant/cortex-releases,"age 0.13.0 with compiled-in message catalogs, maintained by Algol for Cortex. Not an official age release."
+2027-01-01T14:52:23.201995Z,switchboard-ui,0.1.0,0,0,https://bitbucket.org/sbitz/switchboard-ui,"The Switchboard review UI: a Node-built bundle, embedded in a crate with rust-embed"
+2027-01-01T14:52:53.686816Z,desireeia-native-linux-x64-hip,0.5.3,0,0,https://github.com/francescopaolopassaro/DesireeIA,"Native DesireeIA engine for Linux x64 (glibc 2.35 or newer), CPU and AMD GPUs (ROCm 7). Used by the desireeia crate."
+2027-01-01T14:54:28.72034Z,agent-framework-rust-chatkit,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Use agents of Agent Framework for Rust behind the chat window of OpenAI ChatKit
+2027-01-01T14:55:08.485479Z,p2pmux-vt100,0.16.2,0,0,https://github.com/pelazas/p2pmux,"The vt100 terminal parser, with the changes p2pmux needs"
+2027-01-01T14:55:22.799475Z,rustmemlab-mcp,1.0.0,0,0,https://github.com/ChrystianSchutz/RustMemLab,MCP server (stdio) exposing RustMemLab heap snapshot analysis to AI agents
+2027-01-01T14:56:44.994852Z,wigglet-macros,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Attribute macros for wigglet terminal UIs: `#[routes]` and `#[route]`, which make named actions of an app's methods."
+2027-01-01T14:56:48.880729Z,wigglet-unicode,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Unicode for terminal cells: grapheme clusters, display widths, text cut to fit and bidirectional order, with no dependencies."
+2027-01-01T14:56:53.956444Z,wigglet-input,0.2.0,0,0,https://github.com/Maryarty/wigglet,"A terminal input parser: keys in the legacy, xterm and kitty protocols, the mouse, paste, focus, resize and replies to queries."
+2027-01-01T14:56:57.771Z,wigglet-l10n,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Localization for wigglet terminal UIs: locales, CLDR plural rules, messages split at compile time, formatters and the widgets' built-in texts."
+2027-01-01T14:57:01.784062Z,wigglet-math,0.2.0,0,0,https://github.com/Maryarty/wigglet,"TeX math for the terminal: fractions, roots, sums, limits, boxes and matrices, laid out as rows of text in Unicode or ASCII."
+2027-01-01T14:58:11.985607Z,wonderful_iced,0.4.0,0,0,https://github.com/jacquesh82/wonderful_iced,"Animated widgets for iced: liquid glass, blocks that fade and blur, rolling numbers, springy controls"
+2027-01-01T14:58:14.815736Z,samd21-embassy-time,0.1.0,0,0,https://github.com/clemkraw/samd21-embassy-rs,"An embassy-time driver for the SAMD21, on its RTC: Embassy timers on any SAMD21 board (Arduino MKR, Feather M0, XIAO, Nano 33 IoT...)"
+2027-01-01T14:58:27.823085Z,samd21-embassy-usb,0.1.0,0,0,https://github.com/clemkraw/samd21-embassy-rs,"An embassy-usb driver for the SAMD21's USB device peripheral: async serial ports, HID, MIDI and every embassy-usb class on any SAMD21 board"
+2027-01-01T15:01:38.885807Z,nmea-rot,0.1.0,0,0,https://github.com/SuperInstance/nmea-rot,Lift NMEA 0183 ROT rate-of-turn sentences into integer facts with source identity.
+2027-01-01T15:03:00.79282Z,agent-framework-rust-cohere,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,The embedding client of Cohere for Agent Framework for Rust
+2027-01-01T15:07:20.256366Z,wigglet-core,0.2.0,0,0,https://github.com/Maryarty/wigglet,"A terminal rendering core: a packed cell buffer, a damage-driven diff, a minimal ANSI stream, input, screen modes and a frame loop."
+2027-01-01T15:11:01.747862Z,ozzy-kafka,0.18.0,0,0,https://github.com/paddor/ozzy,Kafka protocol gateway for Ozzy brokers.
+2027-01-01T15:11:13.574939Z,forge-orm,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,"Forge ORM for Rust — typed async queries, schema migrations and an optional admin board for SQLite, PostgreSQL, MySQL, MariaDB and SQL Server"
+2027-01-01T15:11:52.103017Z,nmea-rsa,0.1.0,0,0,https://github.com/SuperInstance/nmea-rsa,Lift NMEA 0183 RSA rudder-angle sentences into integer facts with source identity.
+2027-01-01T15:12:39.62444Z,wabikit-dioxus,0.1.0-alpha.0,0,0,https://github.com/wabikit/wabi,Wabi UI components for Dioxus.
+2027-01-01T15:13:53.971543Z,agent-framework-rust-compaction,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Makes long conversations smaller for Agent Framework for Rust: groups, strategies, summaries, token budgets"
+2027-01-01T15:15:17.38121Z,replen-errors,0.1.0,0,0,https://github.com/replen-harness/replen-base,The error taxonomy and its model-facing formatting.
+2027-01-01T15:15:22.488966Z,replen-budget,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Work credits: reserve, settle, refund."
+2027-01-01T15:15:25.314034Z,replen-embed,0.1.0,0,0,https://github.com/replen-harness/replen-base,Pinned local embeddings and their cache.
+2027-01-01T15:15:34.760671Z,replen-events,0.1.0,0,0,https://github.com/replen-harness/replen-base,"The event vocabulary, one type per fact."
+2027-01-01T15:15:38.527165Z,replen-instructions,0.1.0,0,0,https://github.com/replen-harness/replen-base,AGENTS.md import and instruction precedence.
+2027-01-01T15:17:39.886073Z,wigglet-render,0.2.0,0,0,https://github.com/Maryarty/wigglet,"The render tree of wigglet, for terminal UIs: box constraints, layout and painting of only what changed, intrinsic sizes and hit tests."
+2027-01-01T15:18:45.195107Z,replen-permissions,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Actions, resources, scopes and rule resolution."
