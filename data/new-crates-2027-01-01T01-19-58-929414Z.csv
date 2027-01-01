@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T00:19:35.522601Z,turevia-screens,0.1.0,0,0,https://github.com/atifdag/turevia,"Takvim, iş panosu, akış, yazışma, e-posta ve notların ekran bilmeyen davranışı // Calendar, task board, feed, chat, email and notes, independent of any screen"
+2027-01-01T00:20:42.830934Z,ns-lean-bridge,0.1.0,0,0,https://github.com/SuperInstance/ns-lean-bridge,"Lean-source trust auditor: file-set walker, machine-readable inventory (JSON), proof-graph-lite uses edges, MAV2-manifestable output, and a byte-stable re-verify CLI contract. Audit aggregator; zero…"
+2027-01-01T00:22:31.52225Z,gerry-abi,0.6.1,0,0,https://github.com/ClaudTheToad/gerry-engine,"Gerry Engine byte-exact #![no_std] cross-layer ABI contracts for Input (64B), Render Arena, and Audio SPSC Ring Buffer"
+2027-01-01T00:22:32.325347Z,starflare,0.1.1,0,0,https://github.com/tabotkevin/starflare,A distributed orchestration and data processing framework.
+2027-01-01T00:23:01.345592Z,gerry-audio-dsp,0.6.1,0,0,https://github.com/ClaudTheToad/gerry-engine,Gerry Engine #![no_std] Zero-Glue Raw C-ABI AudioWorklet 3D Spatial & Psychoacoustic Wasm DSP Engine
+2027-01-01T00:23:09.18465Z,gerry-sim,0.6.1,0,0,https://github.com/ClaudTheToad/gerry-engine,"Gerry Engine AoSoA Simulation, Tiered Rapier 3D/2D & Parry Physics, SIMD128 Culling & Acoustic Raycasts (Zero-Glue Wasm cdylib)"
+2027-01-01T00:23:23.357237Z,gerry-engine,0.6.1,0,0,https://github.com/ClaudTheToad/gerry-engine,"Gerry Engine unified Rust facade crate re-exporting cross-layer ABI contracts, AoSoA/Rapier simulation, and #![no_std] 3D spatial audio DSP"
+2027-01-01T00:23:27.057581Z,phzyx-identity,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,"Passkeys, device-bound sessions, one-time codes, passwords, OAuth 2.1 and OpenID Connect on PostgreSQL"
+2027-01-01T00:29:14.566365Z,crake-android,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake,Shows a Crake app with Jetpack Compose on Android.
+2027-01-01T00:29:38.853569Z,nacre-perl-cover,0.1.0,0,0,https://github.com/jtk18/nacre,"Fast, drop-in collation and reporting for Perl's Devel::Cover, plus a batching test runner"
+2027-01-01T00:29:52.677401Z,turevia-export,0.1.0,0,0,https://github.com/atifdag/turevia,"Tablodaki kayıtları gerçek değerleriyle Excel dosyasına yazar, yazdırılacak raporu hazırlar // Writes table records to Excel with their real values and prepares printable reports"
+2027-01-01T00:30:13.77171Z,lucash-brush-interactive,0.5.0,0,0,https://github.com/reubeno/brush,Interactive layer of brush-shell
+2027-01-01T00:30:42.715517Z,inverse-pull,0.1.1,0,0,https://github.com/SuperInstance/inverse-pull,"Inverse-pull query engine for cut-and-project quasilattices: exact inverse-companion deflation in Z[lambda]^N, checked limb arithmetic with typed depth-overflow, ternary-delta neighbor enumeration, a…"
+2027-01-01T00:31:50.780719Z,brawlertui-bruiser,0.1.0,0,0,https://github.com/brawlertui/bruiser,Independent immediate-mode terminal UI library for Rust.
+2027-01-01T00:36:18.984338Z,reforge-aa-i18n-cases,0.1.0,0,0,,"Reconstruct byte-exact filenames, profile arguments and expected open results for Debian AppArmor i18n regression tests offline."
+2027-01-01T00:36:44.876268Z,cargo-arcanum,0.1.0,0,0,https://github.com/Uncarnate/cargo-arcanum,Explore Rust call maps and spell circles in an offline HTML viewer or export them as SVG
+2027-01-01T00:39:50.029186Z,crake-web,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake,Shows a Crake app as a website: HTML from the server that the browser then takes over.
+2027-01-01T00:40:21.973017Z,turevia-web,0.1.0,0,0,https://github.com/atifdag/turevia,Leptos ile yazılan Turevia ekran parçaları // Turevia user interface components built with Leptos
+2027-01-01T00:40:42.904571Z,cert-telemetry,0.1.0,0,0,https://github.com/SuperInstance/cert-telemetry,Spike: do honest-core certificate rows survive deadband-link's deadband coalescing without losing the rare first-divergence row?
+2027-01-01T00:41:48.135227Z,lucash-brush-builtins,0.3.0,0,0,https://github.com/reubeno/brush,Builtins for a POSIX/bash shell (used by brush-shell)
+2027-01-01T00:46:38.456348Z,nicxlive-sys,0.0.1,0,0,https://github.com/ekicyou/areka,"Raw bindings and a bundled C++ build of nicxlive, a runtime for nijilive puppets"
+2027-01-01T00:46:41.628943Z,nicxlive,0.0.1,0,0,https://github.com/ekicyou/areka,"Safe Rust API for nicxlive, a runtime for nijilive puppets"
+2027-01-01T00:47:04.636319Z,reforge-aa-introspect,0.1.1,0,0,,"Replay Debian AppArmor introspect diagnostics from recorded confinement replies, including PID parsing, return lengths and mode mismatches."
+2027-01-01T00:50:38.290016Z,crake-cli,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake,"The crake command: make, run and hot reload native apps in Rust."
+2027-01-01T00:50:42.627926Z,hermes-invariant-audit,0.1.0,0,0,https://github.com/SuperInstance/hermes-invariant-audit,"Executable audits of the P56-60 verification checklist: closed-form invariants as tests plus an F-1..F-9 code-smell scanner, with pass-fail reports and denominators."
+2027-01-01T00:50:49.843164Z,turevia-desktop,0.1.0,0,0,https://github.com/atifdag/turevia,Iced ile yazılan Turevia ekran parçaları // Turevia user interface components built with Iced
+2027-01-01T00:53:38.322372Z,lucash-runtime,0.11.0,0,0,https://github.com/lucash-org/lucash,Builtins that run translated lucash code in the lucash shell
+2027-01-01T00:59:02.292437Z,maso-ffmpeg,0.0.1,0,0,https://github.com/EzeranD/maso,Safe FFmpeg wrapper
+2027-01-01T00:59:04.392348Z,maso,0.0.1,0,0,https://github.com/EzeranD/maso,Media decoding library
+2027-01-01T01:00:41.775417Z,scp-handoff,0.1.0,0,0,https://github.com/SuperInstance/scp-handoff,"SCP v1.0 handover artifact generator and validator: handoff.md, contract.json, trace_log.txt, and context_snapshot against the Four Pillars."
+2027-01-01T01:01:18.467556Z,turevia,0.1.0,0,0,https://github.com/atifdag/turevia,"Web, masaüstü ve telefon uygulamaları için arayüz kütüphanesi // A user interface library for web, desktop and phone apps"
+2027-01-01T01:05:25.169244Z,cargo-dry,0.1.0,0,0,https://github.com/artemijan/cargo-dry,"Find duplicated Rust code, with rules modelled on RustRover's ""Duplicated code fragment"" inspection"
+2027-01-01T01:05:26.908386Z,lsc,0.11.0,0,0,https://github.com/lucash-org/lucash,The lucash type checker: finds type errors before a script runs
+2027-01-01T01:07:33.108154Z,rav1d-asm,0.1.0,0,0,https://github.com/imazen/rav1d-safe,Internal hand-written x86 (NASM) and ARM assembly backend for rav1d-safe
+2027-01-01T01:09:15.155098Z,reforge-aa-uring-test,0.1.0,0,0,,"Replay Debian AppArmor io_uring regression diagnostics for 23 offline scenarios and inspect conflicting messages, exit status and parsed options."
+2027-01-01T01:10:41.677101Z,tapscript-resonance,0.1.0,0,0,https://github.com/SuperInstance/tapscript-resonance,"Strict parser for tapscript resonance/entropy/cadence tags: named errors, canonical re-encoding, and fixture conformance."
+2027-01-01T01:10:43.414478Z,fiscalbr-ini,0.1.0,0,0,https://github.com/gladson/fiscal-rs,"Leitura de arquivos INI de NF-e, NFC-e, MDF-e e NFS-e para os tipos do fiscalbr"
+2027-01-01T01:10:49.628067Z,fiscalbr-pdf,0.1.0,0,0,https://github.com/gladson/fiscal-rs,"PDF de documentos fiscais brasileiros em Rust puro: DANFE, DANFCE, DAMDFE e DANFSe"
+2027-01-01T01:12:08.780714Z,crake,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake,"iOS, Android and web apps in Rust, with each platform's own controls."
+2027-01-01T01:16:09.514927Z,tcpro,0.14.1,0,0,https://github.com/DareDev256/terminal-video-editor,"Terminal video editor for coding agents: your agent proposes a cut, you review and change it in the terminal"
+2027-01-01T01:17:23.997666Z,lucash-brush-shell,0.5.0,0,0,https://github.com/reubeno/brush,Rust-implemented shell focused on POSIX and bash compatibility

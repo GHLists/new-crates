@@ -8,70 +8,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 00:18 UTC
+## Latest list — 2027-01-01 01:19 UTC
 
-New crates published between 2026-12-31 23:22 UTC and 2027-01-01 00:18 UTC.
+New crates published between 2027-01-01 00:18 UTC and 2027-01-01 01:19 UTC.
 
-[Full CSV](data/new-crates-2027-01-01T00-18-42-682719Z.csv)
+[Full CSV](data/new-crates-2027-01-01T01-19-58-929414Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-31 23:23:33 | [id_vassay](https://crates.io/crates/id_vassay) | 0.5.0 | 0 | Assay — Nix unit testing: claim algebra + isolated eval runner |
-| 2026-12-31 23:27:40 | [clabyx](https://crates.io/crates/clabyx) | 0.1.0 | 0 | A Small, generic 2D vector library for Rust, with arithmetic, scalar product, m… |
-| 2026-12-31 23:29:18 | [lucash-brush-winnow-args-adapter](https://crates.io/crates/lucash-brush-winnow-args-adapter) | 0.1.0 | 0 | winnow-args adapter for brush builtins |
-| 2026-12-31 23:31:01 | [axis-slice](https://crates.io/crates/axis-slice) | 0.1.0 | 0 | Materialize a 1-, 2-, or 3-axis slice of a rank-N tensor without allocating the… |
-| 2026-12-31 23:33:06 | [phzyx-auth](https://crates.io/crates/phzyx-auth) | 0.10.0 | 0 | Cookie sessions, CSRF protection, JWT, API keys and roles for Axum services |
-| 2026-12-31 23:33:10 | [phzyx-cache](https://crates.io/crates/phzyx-cache) | 0.10.0 | 0 | Memory and Redis cache, single flight, rate limits and an invalidation bus over… |
-| 2026-12-31 23:33:13 | [phzyx-pulse-macros](https://crates.io/crates/phzyx-pulse-macros) | 0.10.0 | 0 | The #[task] attribute for phzyx-pulse |
-| 2026-12-31 23:33:17 | [phzyx-schema-macros](https://crates.io/crates/phzyx-schema-macros) | 0.10.0 | 0 | Derive macros for phzyx-schema and phzyx-forge |
-| 2026-12-31 23:33:23 | [phzyx-pulse](https://crates.io/crates/phzyx-pulse) | 0.10.0 | 0 | Background jobs with late acknowledgement, retries, schedules and dead letters… |
-| 2026-12-31 23:34:11 | [turevia-locale](https://crates.io/crates/turevia-locale) | 0.1.0 | 0 | Dillerin yönü, sayı ve tarih yazımı, her dilde çalışan arama |
-| 2026-12-31 23:34:17 | [turevia-theme](https://crates.io/crates/turevia-theme) | 0.1.0 | 0 | Turevia arayüzünün temaları, renkleri, ölçüleri ve simgeleri |
-| 2026-12-31 23:34:24 | [turevia-fonts](https://crates.io/crates/turevia-fonts) | 0.1.0 | 0 | Turevia temalarının yazı tipleri, Latin ve Arapça harfleriyle |
-| 2026-12-31 23:34:31 | [ghostrc](https://crates.io/crates/ghostrc) | 0.2.0 | 0 | All In One Code Formatter Configured By .ghostrc |
-| 2026-12-31 23:34:31 | [turevia-validation](https://crates.io/crates/turevia-validation) | 0.1.0 | 0 | E-posta, telefon, T.C. kimlik numarası, sayı ve tarih için doğrulama kuralları |
-| 2026-12-31 23:34:37 | [turevia-messages](https://crates.io/crates/turevia-messages) | 0.1.0 | 0 | Turevia doğrulama hataları için Türkçe, İngilizce ve Arapça hazır cümleler |
-| 2026-12-31 23:38:32 | [flintstack](https://crates.io/crates/flintstack) | 0.1.0 | 0 | Interactive flame graph SVGs and profiler stack folding (perf, DTrace, sample,… |
-| 2026-12-31 23:39:20 | [reforge-aa-fd-inheritance](https://crates.io/crates/reforge-aa-fd-inheritance) | 0.1.1 | 0 | Replay Debian AppArmor file descriptor inheritance tests from recorded reads, i… |
-| 2026-12-31 23:40:42 | [delta-slot-cross-hw](https://crates.io/crates/delta-slot-cross-hw) | 0.1.0 | 0 | Spike P0.3: CPU<->GPU bit-identity of the 48-byte DELTA_SLOT receipt (integer-o… |
-| 2026-12-31 23:42:44 | [emls-store-sqlite](https://crates.io/crates/emls-store-sqlite) | 0.5.0 | 0 | A durable SQLite Store for emls-driver: one transaction per operation, with the… |
-| 2026-12-31 23:42:45 | [emls-didwebvh-resolve](https://crates.io/crates/emls-didwebvh-resolve) | 0.5.0 | 0 | Resolves a did:webvh DID to a verified log for emls-didwebvh: the URL, a cache,… |
-| 2026-12-31 23:42:47 | [emls-inspect](https://crates.io/crates/emls-inspect) | 0.5.0 | 0 | Bytes in, decoded MLS out: a command that renders an MLSMessage, the drafts eml… |
-| 2026-12-31 23:43:06 | [starflare-common](https://crates.io/crates/starflare-common) | 0.1.0 | 0 | Shared Starflare components. |
-| 2026-12-31 23:43:07 | [starflare-planner](https://crates.io/crates/starflare-planner) | 0.1.0 | 0 | Distributed query planning for Starflare |
-| 2026-12-31 23:43:08 | [starflare-storage](https://crates.io/crates/starflare-storage) | 0.1.0 | 0 | The Storage layer for Starflare. |
-| 2026-12-31 23:43:09 | [starflare-execution](https://crates.io/crates/starflare-execution) | 0.1.0 | 0 | Computation layer for Starflare. |
-| 2026-12-31 23:43:11 | [starflare-runtime](https://crates.io/crates/starflare-runtime) | 0.1.0 | 0 | The Runtime layer. |
-| 2026-12-31 23:43:39 | [phzyx-schema](https://crates.io/crates/phzyx-schema) | 0.10.0 | 0 | Declare database tables as Rust structs: the schema description and derive macr… |
-| 2026-12-31 23:44:48 | [adze-common-type-ops-core](https://crates.io/crates/adze-common-type-ops-core) | 0.10.0 | 0 | Single-responsibility type transformation helpers for macro/tool syntax handlin… |
-| 2026-12-31 23:44:57 | [turevia-form](https://crates.io/crates/turevia-form) | 0.1.0 | 0 | Form alanlarının değerini, hatasını ve gönderilmesini yöneten, ekran bilmeyen d… |
-| 2026-12-31 23:48:04 | [swaywm-rs](https://crates.io/crates/swaywm-rs) | 0.1.0 | 0 | Unofficial Rust Library for the Sway window manager |
-| 2026-12-31 23:51:00 | [axis-space](https://crates.io/crates/axis-space) | 0.1.0 | 0 | Draw a 3-axis isometric voxel view from an already materialized slice. |
-| 2026-12-31 23:53:19 | [phzyx-forge](https://crates.io/crates/phzyx-forge) | 0.10.0-alpha.1 | 0 | Phzyx Forge preview for Rust models, schema validation and JSON manifests, with… |
-| 2026-12-31 23:55:12 | [oxifix-macros](https://crates.io/crates/oxifix-macros) | 0.1.0 | 0 | The derive macros of oxifix, which exports those for applications |
-| 2026-12-31 23:55:14 | [oxifix](https://crates.io/crates/oxifix) | 0.1.0 | 0 | FIX protocol sessions, as initiator and acceptor, that lose no messages if the… |
-| 2026-12-31 23:55:42 | [solid-engine-outbox](https://crates.io/crates/solid-engine-outbox) | 1.5.0 | 0 | Experimental: jobs that an application writes in PostgreSQL, in its own transac… |
-| 2026-12-31 23:56:40 | [scoras-pqc](https://crates.io/crates/scoras-pqc) | 0.4.0 | 0 | Cryptographic inventory and post-quantum readiness for code, configuration and… |
-| 2026-12-31 23:57:16 | [moto-qcow2](https://crates.io/crates/moto-qcow2) | 0.1.0 | 0 | Minimal zero-dependency pure-Rust QCOW2 disk image library. |
-| 2026-12-31 23:57:34 | [wincon](https://crates.io/crates/wincon) | 0.0.1 | 0 | Rust Windows bindings to various sources to get temperature data. |
-| 2026-12-31 23:58:36 | [adze-tool](https://crates.io/crates/adze-tool) | 0.10.0 | 0 | Build-time code generation tool for Adze grammar definitions |
-| 2026-12-31 23:59:05 | [turevia-shell](https://crates.io/crates/turevia-shell) | 0.1.0 | 0 | Gezinme, menü, komut paleti, kısayol, panel ve bildirim sırasını yöneten, ekran… |
-| 2027-01-01 00:00:10 | [adze-cli](https://crates.io/crates/adze-cli) | 0.10.0 | 0 | Command-line tools for Adze grammar development and validation |
-| 2027-01-01 00:00:32 | [xio-pwn](https://crates.io/crates/xio-pwn) | 0.1.0 | 0 | Extended Input & Output for Pwnable |
-| 2027-01-01 00:00:41 | [hermes-gap-matrix](https://crates.io/crates/hermes-gap-matrix) | 0.1.0 | 0 | Typed gap matrix (P01-P03 -> Hermes sensors) with executable audit checks: drif… |
-| 2027-01-01 00:00:54 | [fitq](https://crates.io/crates/fitq) | 0.1.0 | 0 | FITQ 2.0 codec: bit-exact checkpoint reader, trellis decode, and BFP pack/unpack |
-| 2027-01-01 00:01:47 | [reforge-aa-unbindable-mount](https://crates.io/crates/reforge-aa-unbindable-mount) | 0.1.0 | 0 | Reconstruct Debian AppArmor unbindable mount test arguments and failure diagnos… |
-| 2027-01-01 00:04:38 | [phzyx-admin](https://crates.io/crates/phzyx-admin) | 0.10.0 | 0 | Admin board service: typed CRUD, permissions, two-person approval and audit, wi… |
-| 2027-01-01 00:07:25 | [cortexkit-add-computer](https://crates.io/crates/cortexkit-add-computer) | 0.1.0 | 0 | The authenticated, one-code exchange for adding a computer to a CortexKit accou… |
-| 2027-01-01 00:09:22 | [turevia-data](https://crates.io/crates/turevia-data) | 0.1.0 | 0 | Tablonun süzülmesini, sıralanmasını, seçimini ve sayfalarını yöneten, ekran bil… |
-| 2027-01-01 00:10:39 | [tensor-engine-rocm](https://crates.io/crates/tensor-engine-rocm) | 0.5.0 | 0 | AMD ROCm backend for dense tensor products and graphs |
-| 2027-01-01 00:10:41 | [bitplane-ternary](https://crates.io/crates/bitplane-ternary) | 0.1.0 | 0 | Dual-bitplane SWAR ternary kernels (pos/neg u64 planes) that are bit-identical… |
-| 2027-01-01 00:12:28 | [reforge-aa-fork-check](https://crates.io/crates/reforge-aa-fork-check) | 0.1.0 | 0 | Compare recorded parent and child file access results and replay the Debian App… |
-| 2027-01-01 00:13:26 | [phzyx-engine](https://crates.io/crates/phzyx-engine) | 0.10.0 | 0 | Compare a declared schema with a live database and write safe, archive-first mi… |
-| 2027-01-01 00:17:33 | [crake-core](https://crates.io/crates/crake-core) | 0.1.0-alpha.1 | 0 | The core of Crake: state, elements and what changed, for native apps in Rust. |
-| 2027-01-01 00:17:38 | [crake-ui](https://crates.io/crates/crake-ui) | 0.1.0-alpha.1 | 0 | Crake's default controls: the platform's own. Use it, restyle it, or replace it. |
-| 2027-01-01 00:17:46 | [crake-wasm](https://crates.io/crates/crake-wasm) | 0.1.0-alpha.1 | 0 | Runs a Crake app's logic from a WebAssembly module, for hot reload and updates. |
-| 2027-01-01 00:18:38 | [crake-ios](https://crates.io/crates/crake-ios) | 0.1.0-alpha.1 | 0 | Shows a Crake app with real UIKit views on iOS. |
+| 2027-01-01 00:19:35 | [turevia-screens](https://crates.io/crates/turevia-screens) | 0.1.0 | 0 | Takvim, iş panosu, akış, yazışma, e-posta ve notların ekran bilmeyen davranışı… |
+| 2027-01-01 00:20:42 | [ns-lean-bridge](https://crates.io/crates/ns-lean-bridge) | 0.1.0 | 0 | Lean-source trust auditor: file-set walker, machine-readable inventory (JSON),… |
+| 2027-01-01 00:22:31 | [gerry-abi](https://crates.io/crates/gerry-abi) | 0.6.1 | 0 | Gerry Engine byte-exact #![no_std] cross-layer ABI contracts for Input (64B), R… |
+| 2027-01-01 00:22:32 | [starflare](https://crates.io/crates/starflare) | 0.1.1 | 0 | A distributed orchestration and data processing framework. |
+| 2027-01-01 00:23:01 | [gerry-audio-dsp](https://crates.io/crates/gerry-audio-dsp) | 0.6.1 | 0 | Gerry Engine #![no_std] Zero-Glue Raw C-ABI AudioWorklet 3D Spatial & Psychoaco… |
+| 2027-01-01 00:23:09 | [gerry-sim](https://crates.io/crates/gerry-sim) | 0.6.1 | 0 | Gerry Engine AoSoA Simulation, Tiered Rapier 3D/2D & Parry Physics, SIMD128 Cul… |
+| 2027-01-01 00:23:23 | [gerry-engine](https://crates.io/crates/gerry-engine) | 0.6.1 | 0 | Gerry Engine unified Rust facade crate re-exporting cross-layer ABI contracts,… |
+| 2027-01-01 00:23:27 | [phzyx-identity](https://crates.io/crates/phzyx-identity) | 0.10.0 | 0 | Passkeys, device-bound sessions, one-time codes, passwords, OAuth 2.1 and OpenI… |
+| 2027-01-01 00:29:14 | [crake-android](https://crates.io/crates/crake-android) | 0.1.0-alpha.1 | 0 | Shows a Crake app with Jetpack Compose on Android. |
+| 2027-01-01 00:29:38 | [nacre-perl-cover](https://crates.io/crates/nacre-perl-cover) | 0.1.0 | 0 | Fast, drop-in collation and reporting for Perl's Devel::Cover, plus a batching… |
+| 2027-01-01 00:29:52 | [turevia-export](https://crates.io/crates/turevia-export) | 0.1.0 | 0 | Tablodaki kayıtları gerçek değerleriyle Excel dosyasına yazar, yazdırılacak rap… |
+| 2027-01-01 00:30:13 | [lucash-brush-interactive](https://crates.io/crates/lucash-brush-interactive) | 0.5.0 | 0 | Interactive layer of brush-shell |
+| 2027-01-01 00:30:42 | [inverse-pull](https://crates.io/crates/inverse-pull) | 0.1.1 | 0 | Inverse-pull query engine for cut-and-project quasilattices: exact inverse-comp… |
+| 2027-01-01 00:31:50 | [brawlertui-bruiser](https://crates.io/crates/brawlertui-bruiser) | 0.1.0 | 0 | Independent immediate-mode terminal UI library for Rust. |
+| 2027-01-01 00:36:18 | [reforge-aa-i18n-cases](https://crates.io/crates/reforge-aa-i18n-cases) | 0.1.0 | 0 | Reconstruct byte-exact filenames, profile arguments and expected open results f… |
+| 2027-01-01 00:36:44 | [cargo-arcanum](https://crates.io/crates/cargo-arcanum) | 0.1.0 | 0 | Explore Rust call maps and spell circles in an offline HTML viewer or export th… |
+| 2027-01-01 00:39:50 | [crake-web](https://crates.io/crates/crake-web) | 0.1.0-alpha.1 | 0 | Shows a Crake app as a website: HTML from the server that the browser then take… |
+| 2027-01-01 00:40:21 | [turevia-web](https://crates.io/crates/turevia-web) | 0.1.0 | 0 | Leptos ile yazılan Turevia ekran parçaları // Turevia user interface components… |
+| 2027-01-01 00:40:42 | [cert-telemetry](https://crates.io/crates/cert-telemetry) | 0.1.0 | 0 | Spike: do honest-core certificate rows survive deadband-link's deadband coalesc… |
+| 2027-01-01 00:41:48 | [lucash-brush-builtins](https://crates.io/crates/lucash-brush-builtins) | 0.3.0 | 0 | Builtins for a POSIX/bash shell (used by brush-shell) |
+| 2027-01-01 00:46:38 | [nicxlive-sys](https://crates.io/crates/nicxlive-sys) | 0.0.1 | 0 | Raw bindings and a bundled C++ build of nicxlive, a runtime for nijilive puppets |
+| 2027-01-01 00:46:41 | [nicxlive](https://crates.io/crates/nicxlive) | 0.0.1 | 0 | Safe Rust API for nicxlive, a runtime for nijilive puppets |
+| 2027-01-01 00:47:04 | [reforge-aa-introspect](https://crates.io/crates/reforge-aa-introspect) | 0.1.1 | 0 | Replay Debian AppArmor introspect diagnostics from recorded confinement replies… |
+| 2027-01-01 00:50:38 | [crake-cli](https://crates.io/crates/crake-cli) | 0.1.0-alpha.1 | 0 | The crake command: make, run and hot reload native apps in Rust. |
+| 2027-01-01 00:50:42 | [hermes-invariant-audit](https://crates.io/crates/hermes-invariant-audit) | 0.1.0 | 0 | Executable audits of the P56-60 verification checklist: closed-form invariants… |
+| 2027-01-01 00:50:49 | [turevia-desktop](https://crates.io/crates/turevia-desktop) | 0.1.0 | 0 | Iced ile yazılan Turevia ekran parçaları // Turevia user interface components b… |
+| 2027-01-01 00:53:38 | [lucash-runtime](https://crates.io/crates/lucash-runtime) | 0.11.0 | 0 | Builtins that run translated lucash code in the lucash shell |
+| 2027-01-01 00:59:02 | [maso-ffmpeg](https://crates.io/crates/maso-ffmpeg) | 0.0.1 | 0 | Safe FFmpeg wrapper |
+| 2027-01-01 00:59:04 | [maso](https://crates.io/crates/maso) | 0.0.1 | 0 | Media decoding library |
+| 2027-01-01 01:00:41 | [scp-handoff](https://crates.io/crates/scp-handoff) | 0.1.0 | 0 | SCP v1.0 handover artifact generator and validator: handoff.md, contract.json,… |
+| 2027-01-01 01:01:18 | [turevia](https://crates.io/crates/turevia) | 0.1.0 | 0 | Web, masaüstü ve telefon uygulamaları için arayüz kütüphanesi // A user interfa… |
+| 2027-01-01 01:05:25 | [cargo-dry](https://crates.io/crates/cargo-dry) | 0.1.0 | 0 | Find duplicated Rust code, with rules modelled on RustRover's "Duplicated code… |
+| 2027-01-01 01:05:26 | [lsc](https://crates.io/crates/lsc) | 0.11.0 | 0 | The lucash type checker: finds type errors before a script runs |
+| 2027-01-01 01:07:33 | [rav1d-asm](https://crates.io/crates/rav1d-asm) | 0.1.0 | 0 | Internal hand-written x86 (NASM) and ARM assembly backend for rav1d-safe |
+| 2027-01-01 01:09:15 | [reforge-aa-uring-test](https://crates.io/crates/reforge-aa-uring-test) | 0.1.0 | 0 | Replay Debian AppArmor io_uring regression diagnostics for 23 offline scenarios… |
+| 2027-01-01 01:10:41 | [tapscript-resonance](https://crates.io/crates/tapscript-resonance) | 0.1.0 | 0 | Strict parser for tapscript resonance/entropy/cadence tags: named errors, canon… |
+| 2027-01-01 01:10:43 | [fiscalbr-ini](https://crates.io/crates/fiscalbr-ini) | 0.1.0 | 0 | Leitura de arquivos INI de NF-e, NFC-e, MDF-e e NFS-e para os tipos do fiscalbr |
+| 2027-01-01 01:10:49 | [fiscalbr-pdf](https://crates.io/crates/fiscalbr-pdf) | 0.1.0 | 0 | PDF de documentos fiscais brasileiros em Rust puro: DANFE, DANFCE, DAMDFE e DAN… |
+| 2027-01-01 01:12:08 | [crake](https://crates.io/crates/crake) | 0.1.0-alpha.1 | 0 | iOS, Android and web apps in Rust, with each platform's own controls. |
+| 2027-01-01 01:16:09 | [tcpro](https://crates.io/crates/tcpro) | 0.14.1 | 0 | Terminal video editor for coding agents: your agent proposes a cut, you review… |
+| 2027-01-01 01:17:23 | [lucash-brush-shell](https://crates.io/crates/lucash-brush-shell) | 0.5.0 | 0 | Rust-implemented shell focused on POSIX and bash compatibility |
 
 ## Data source
 
