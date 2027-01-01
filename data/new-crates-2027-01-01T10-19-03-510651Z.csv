@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T09:22:39.512086Z,carb-place,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,Where the machine is.
+2027-01-01T09:24:35.309763Z,codedna-core,0.2.0,0,0,https://github.com/AradPilevarJavid/Code-DNA,"Source code similarity analysis with Jaccard, longest common subsequence, and edit distance"
+2027-01-01T09:28:19.434842Z,thermo-fem,0.1.0,0,0,https://github.com/VitalyVorobyev/thermo-fem,Finite element solver for heat conduction and linear thermo-elasticity
+2027-01-01T09:28:24.341611Z,corexml-geo-metadata,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe ISO 19115-3 (2023 and legacy mdb/1.0, mdb/2.0) and ISO 19139 (gmd) metadata reader and INSPIRE-aligned XPath 2.0 Schematron / offline catalog XSD validator"
+2027-01-01T09:28:25.009279Z,thermo-fem-io,0.1.0,0,0,https://github.com/VitalyVorobyev/thermo-fem,"Mesh, problem and result file formats for thermo-fem"
+2027-01-01T09:32:40.780932Z,carb-play,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"Music and films, as the system plays them."
+2027-01-01T09:34:46.565002Z,oidc-login-checks,0.1.0,0,0,https://github.com/2commits/oidc-login-checks,"The checks that a server makes when a person signs in through an OpenID Connect provider: the discovery document, the key set, the token request and the ID token."
+2027-01-01T09:38:42.318719Z,thermo-fem-cli,0.1.0,0,0,https://github.com/VitalyVorobyev/thermo-fem,Command-line interface for thermo-fem
+2027-01-01T09:38:45.006646Z,corexml-publishing,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe streaming ONIX 3.0/3.1, DITA 1.3/2.0 map/conref/DITAVAL, DocBook 5.1/5.2 assembly/RELAX NG, and JATS/BITS/Crossref/DataCite profile helpers"
+2027-01-01T09:38:50.70125Z,bloodydb-primitives,0.2.0,0,0,https://github.com/TechDev009/bloodydb,"Byte codecs, checksums, mmap and token budgeting for BloodyDB."
+2027-01-01T09:38:50.761513Z,letbang-macros,0.1.0,0,0,https://github.com/dbrattli/letbang,"Procedural macros for letbang, F#-style computation expressions for Rust"
+2027-01-01T09:38:52.323648Z,letbang,0.1.0,0,0,https://github.com/dbrattli/letbang,"Collect every validation error, or run async steps concurrently, with F#-style computation expressions"
+2027-01-01T09:38:54.147387Z,bloodydb-index,0.2.0,0,0,https://github.com/TechDev009/bloodydb,BloodyDB filtered vector index with SIMD int8 and 1-bit quantization.
+2027-01-01T09:38:56.971941Z,bloodydb-core,0.2.0,0,0,https://github.com/TechDev009/bloodydb,"BloodyDB storage engine: write-ahead log, MVCC records, segments and branches."
+2027-01-01T09:38:59.588249Z,bloodydb-query,0.2.0,0,0,https://github.com/TechDev009/bloodydb,"BloodyDB hybrid query planner: pre-filtering, rank fusion, recency decay and token budgets."
+2027-01-01T09:39:00.60593Z,bloodydb-realtime,0.2.0,0,0,https://github.com/TechDev009/bloodydb,"BloodyDB change-data-capture broker with filtered, resumable subscriptions."
+2027-01-01T09:41:40.343708Z,veritest-macros,0.1.0,0,0,https://github.com/rexlunae/veritest,"Zero-dependency proc macros for veritest: #[property], #[model_check], and #[derive(Arbitrary)]"
+2027-01-01T09:41:41.966491Z,veritest,0.1.0,0,0,https://github.com/rexlunae/veritest,"Deterministic property-based testing, structural shrinking, and finite-state model checking with zero external dependencies"
+2027-01-01T09:42:39.43369Z,carb-print,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"A screen of the app on paper: the print window of the system, and pages as a file (PDF)."
+2027-01-01T09:43:45.046275Z,xjtu-charon-core,0.1.0,0,0,https://github.com/haiziyao/xjtu-olympus,Local service discovery and routing for private web services
+2027-01-01T09:44:10.777086Z,xjtu-charon-transport,0.1.0,0,0,https://github.com/haiziyao/xjtu-olympus,Route campus HTTP requests through direct connections or WebVPN using XJTU account sessions
+2027-01-01T09:44:51.365321Z,wishbone-physics,0.0.2,0,0,https://github.com/dingyisun0101/Wishbone,"Immediate particle, spring, stochastic and discrete dynamics on Wishbone"
+2027-01-01T09:47:42.22355Z,bloodydb-server,0.2.0,0,0,https://github.com/TechDev009/bloodydb,BloodyDB embedded service and HTTP server with SSE and WebSocket change streams.
+2027-01-01T09:49:05.595282Z,corexml-s1000d,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Air-gapped zero-unsafe S1000D (Issues 4.1-6.0) DMC/PMC/ICN parser, applicability evaluator, layered BREX validator, and CSDB ZIP/directory reader"
+2027-01-01T09:52:41.0415Z,carb-proof,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"A shell without a screen, to compare pictures: the app as a bare ARM program that runs on any phone. Never ships."
+2027-01-01T09:53:52.495824Z,solmath-fields,0.1.0,0,0,https://github.com/DJBarker87/solmath,"Plonky3-compatible Mersenne-31, BabyBear and KoalaBear field arithmetic and Poseidon2 tuned for verifying zero-knowledge proofs on Solana, with Lean 4 proofs for all 176 public functions."
+2027-01-01T09:56:58.446755Z,fita-pack-api,0.1.0,0,0,https://github.com/Fita-data/fita-packs,Interface between Fita and the functions of its country packs
+2027-01-01T09:57:03.51789Z,fita-pack-es,0.1.0,0,0,https://github.com/Fita-data/fita-packs,"Spain pack for Fita: tax ids (NIF, NIE, CIF), phones, IBAN, BIC, amounts and dates"
+2027-01-01T09:57:06.496271Z,fita-pack-us,0.1.0,0,0,https://github.com/Fita-data/fita-packs,"United States pack for Fita: phones, amounts and dates"
+2027-01-01T09:57:22.536775Z,fita-pack,0.1.0,0,0,https://github.com/Fita-data/fita-packs,"Loader and validator for Fita country packs, with every pack bundled"
+2027-01-01T09:58:07.909898Z,bloodydb,0.2.0,0,0,https://github.com/TechDev009/bloodydb,BloodyDB server and command line: an embeddable database for AI agent memory.
+2027-01-01T09:59:30.024064Z,corexml-soap,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Core Tier] Bounded, zero-unsafe SOAP 1.2 (and opt-in SOAP 1.1/BSP 1.1) WS-Security, WS-Addressing 1.0, WS-Trust 1.3/1.4, streaming MTOM type-state Tower pipeline, and WsaActionRouter"
+2027-01-01T10:00:55.965555Z,extramobs-rijndael,0.0.2,0,0,https://github.com/ExtraMobs/rjindael,An implementation of the Rijndael algorithm
+2027-01-01T10:02:38.858959Z,carb-secret,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"A password, a key, a token: what only this app of this person may read."
+2027-01-01T10:05:52.730527Z,git-branch-pruner,0.1.0,0,0,https://github.com/arcmantle/git-branch-pruner,A CLI tool to find and delete merged git branches
+2027-01-01T10:09:51.805579Z,corexml-xbrl,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe XBRL 2.1, Taxonomy Package 1.0, DTS, Dimensions 1.0, Inline XBRL 1.1, OIM 1.0 (xBRL-JSON/xBRL-CSV), Formula 1.0, and Table Linkbase 1.0 helpers"
+2027-01-01T10:12:40.402979Z,carb-sense,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"How a phone is held and moved, and how light it is around it."
+2027-01-01T10:16:29.076083Z,cargo-buildscan,0.1.0,0,0,https://github.com/sl91994/cargo-buildscan,"Statically analyzes the build scripts of dependency crates without running them, and reports operations that deserve review"

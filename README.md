@@ -8,47 +8,52 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 09:22 UTC
+## Latest list — 2027-01-01 10:19 UTC
 
-New crates published between 2027-01-01 08:22 UTC and 2027-01-01 09:22 UTC.
+New crates published between 2027-01-01 09:22 UTC and 2027-01-01 10:19 UTC.
 
-[Full CSV](data/new-crates-2027-01-01T09-22-27-211095Z.csv)
+[Full CSV](data/new-crates-2027-01-01T10-19-03-510651Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-01 08:22:32 | [localats](https://crates.io/crates/localats) | 2.0.1 | 0 | Offline, evidence-grounded resume-to-JD audit engine and ONNX reader for LocalA… |
-| 2027-01-01 08:22:40 | [carb-login](https://crates.io/crates/carb-login) | 1.0.0-alpha.2 | 0 | The app begins when the person logs in to the computer. |
-| 2027-01-01 08:24:39 | [feature-gates](https://crates.io/crates/feature-gates) | 0.1.0 | 0 | etcd/k8s 风格 Feature Gate：编译期索引 + u64 bitset + clap 集成 |
-| 2027-01-01 08:25:55 | [corexml-wsdl](https://crates.io/crates/corexml-wsdl) | 0.1.0 | 0 | [Preview Companion] Bounded, zero-unsafe offline WSDL 1.1 and WSDL 2.0 parser w… |
-| 2027-01-01 08:28:27 | [quantunnel](https://crates.io/crates/quantunnel) | 0.32.0 | 0 | Embeddable Rust networking framework and Linux VPN with hybrid X25519 and ML-KE… |
-| 2027-01-01 08:31:01 | [qroom-mcp](https://crates.io/crates/qroom-mcp) | 0.1.0 | 0 | QRoom room kernel — the MCP surface: the room's actions as tools for a model th… |
-| 2027-01-01 08:32:39 | [carb-mic](https://crates.io/crates/carb-mic) | 1.0.0-alpha.2 | 0 | What the microphone hears: how loud it is, and a recording. |
-| 2027-01-01 08:36:14 | [phineup-mail](https://crates.io/crates/phineup-mail) | 0.2.0 | 0 | Send and receive email with Phine UP Mail. |
-| 2027-01-01 08:36:16 | [corexml-xades](https://crates.io/crates/corexml-xades) | 0.1.0 | 0 | [Preview Companion] Offline-first ETSI EN 319 132-1 V1.3.1 XAdES Baseline (B-B,… |
-| 2027-01-01 08:37:10 | [heisenberg-config](https://crates.io/crates/heisenberg-config) | 0.8.0 | 0 | Internal configuration and project discovery utilities for heisenberg |
-| 2027-01-01 08:37:55 | [dbfly](https://crates.io/crates/dbfly) | 0.1.0 | 0 | High-performance HTAP edge-native database engine |
-| 2027-01-01 08:41:01 | [qroomd](https://crates.io/crates/qroomd) | 0.1.0 | 0 | QRoom — the resident room kernel for Arduino UNO Q and VENTUNO Q (daemon, CLI,… |
-| 2027-01-01 08:42:39 | [carb-nfc](https://crates.io/crates/carb-nfc) | 1.0.0-alpha.2 | 0 | A tag held to a phone: what it says, and what is to be written on it. |
-| 2027-01-01 08:46:38 | [corexml-xpath2](https://crates.io/crates/corexml-xpath2) | 0.1.0 | 0 | [Core Tier] Bounded, zero-unsafe W3C XPath 2.0 (opt-in 3.1 subset) engine and I… |
-| 2027-01-01 08:50:49 | [cookie-inspector-core](https://crates.io/crates/cookie-inspector-core) | 0.1.0 | 0 | Value-free HTTP cookie metadata, observation evidence, and diagnostic types |
-| 2027-01-01 08:52:41 | [carb-notice](https://crates.io/crates/carb-notice) | 1.0.0-alpha.2 | 0 | Notices of the system: now or later, with a picture, with a clock that runs dow… |
-| 2027-01-01 08:56:06 | [megumi-sticker](https://crates.io/crates/megumi-sticker) | 0.1.0 | 0 | Convert images and short videos to WhatsApp WebP stickers with optional Opus au… |
-| 2027-01-01 08:57:24 | [corexml-asic](https://crates.io/crates/corexml-asic) | 0.1.0 | 0 | [Preview Companion] Offline-first, zero-unsafe ETSI EN 319 162-1 ASiC-S and ASi… |
-| 2027-01-01 08:59:24 | [coordinode-cypher](https://crates.io/crates/coordinode-cypher) | 0.1.0 | 0 | CoordiNode Cypher grammar, parser, semantic analysis and language tools |
-| 2027-01-01 09:02:35 | [bistand](https://crates.io/crates/bistand) | 0.0.0 | 0 | BCP security system. |
-| 2027-01-01 09:02:42 | [carb-pad](https://crates.io/crates/carb-pad) | 1.0.0-alpha.2 | 0 | A gamepad: two sticks, two triggers and its buttons. |
-| 2027-01-01 09:03:17 | [emperordb](https://crates.io/crates/emperordb) | 0.1.0 | 0 | Safe embedded Rust bindings for the Perry-compiled EmperorDB library |
-| 2027-01-01 09:03:23 | [gapp-rs](https://crates.io/crates/gapp-rs) | 0.11.0 | 0 | Rust server runtime for the gapp unified protobuf app framework |
-| 2027-01-01 09:03:35 | [gapp-build](https://crates.io/crates/gapp-build) | 0.11.0 | 0 | Single-source Prost build.rs integration reading gapp.json |
-| 2027-01-01 09:05:49 | [waddle-pdf](https://crates.io/crates/waddle-pdf) | 0.10.0 | 0 | Write a tagged PDF, PDF/UA where the document allows it, from a docling Docling… |
-| 2027-01-01 09:07:45 | [corexml-codelists](https://crates.io/crates/corexml-codelists) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe OASIS genericode 1.0 (.gc) reader and CVA 1.0 co… |
-| 2027-01-01 09:08:18 | [lumora-iced-fx](https://crates.io/crates/lumora-iced-fx) | 0.3.1 | 0 | lumora-fx for lumora-iced, a fork of iced: CSS-like box-shadow, glow and real m… |
-| 2027-01-01 09:08:38 | [lumora-iced-kit](https://crates.io/crates/lumora-iced-kit) | 0.2.2 | 0 | lumora-kit for lumora-iced, a fork of iced: Parts, states, light and motion for… |
-| 2027-01-01 09:12:20 | [yard-sdk](https://crates.io/crates/yard-sdk) | 1.0.0 | 0 | Yard's SDK for Rust: license keys, updates and the whole API |
-| 2027-01-01 09:12:43 | [carb-people](https://crates.io/crates/carb-people) | 1.0.0-alpha.2 | 0 | One person out of those the owner knows, by the owner's choice. |
-| 2027-01-01 09:17:52 | [funpay-rs](https://crates.io/crates/funpay-rs) | 0.1.0 | 0 | Async Rust client for the FunPay API, Runner chats, orders, marketplace and sel… |
-| 2027-01-01 09:18:05 | [corexml-fpml](https://crates.io/crates/corexml-fpml) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe FpML 5.13/5.14 derivatives XML messaging reader,… |
-| 2027-01-01 09:20:39 | [dsa-tree](https://crates.io/crates/dsa-tree) | 0.1.0-red | 0 | Fast directory tree for humans and agents: compact repo view, numbered entries,… |
+| 2027-01-01 09:22:39 | [carb-place](https://crates.io/crates/carb-place) | 1.0.0-alpha.2 | 0 | Where the machine is. |
+| 2027-01-01 09:24:35 | [codedna-core](https://crates.io/crates/codedna-core) | 0.2.0 | 0 | Source code similarity analysis with Jaccard, longest common subsequence, and e… |
+| 2027-01-01 09:28:19 | [thermo-fem](https://crates.io/crates/thermo-fem) | 0.1.0 | 0 | Finite element solver for heat conduction and linear thermo-elasticity |
+| 2027-01-01 09:28:24 | [corexml-geo-metadata](https://crates.io/crates/corexml-geo-metadata) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe ISO 19115-3 (2023 and legacy mdb/1.0, mdb/2.0) a… |
+| 2027-01-01 09:28:25 | [thermo-fem-io](https://crates.io/crates/thermo-fem-io) | 0.1.0 | 0 | Mesh, problem and result file formats for thermo-fem |
+| 2027-01-01 09:32:40 | [carb-play](https://crates.io/crates/carb-play) | 1.0.0-alpha.2 | 0 | Music and films, as the system plays them. |
+| 2027-01-01 09:34:46 | [oidc-login-checks](https://crates.io/crates/oidc-login-checks) | 0.1.0 | 0 | The checks that a server makes when a person signs in through an OpenID Connect… |
+| 2027-01-01 09:38:42 | [thermo-fem-cli](https://crates.io/crates/thermo-fem-cli) | 0.1.0 | 0 | Command-line interface for thermo-fem |
+| 2027-01-01 09:38:45 | [corexml-publishing](https://crates.io/crates/corexml-publishing) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe streaming ONIX 3.0/3.1, DITA 1.3/2.0 map/conref/… |
+| 2027-01-01 09:38:50 | [bloodydb-primitives](https://crates.io/crates/bloodydb-primitives) | 0.2.0 | 0 | Byte codecs, checksums, mmap and token budgeting for BloodyDB. |
+| 2027-01-01 09:38:50 | [letbang-macros](https://crates.io/crates/letbang-macros) | 0.1.0 | 0 | Procedural macros for letbang, F#-style computation expressions for Rust |
+| 2027-01-01 09:38:52 | [letbang](https://crates.io/crates/letbang) | 0.1.0 | 0 | Collect every validation error, or run async steps concurrently, with F#-style… |
+| 2027-01-01 09:38:54 | [bloodydb-index](https://crates.io/crates/bloodydb-index) | 0.2.0 | 0 | BloodyDB filtered vector index with SIMD int8 and 1-bit quantization. |
+| 2027-01-01 09:38:56 | [bloodydb-core](https://crates.io/crates/bloodydb-core) | 0.2.0 | 0 | BloodyDB storage engine: write-ahead log, MVCC records, segments and branches. |
+| 2027-01-01 09:38:59 | [bloodydb-query](https://crates.io/crates/bloodydb-query) | 0.2.0 | 0 | BloodyDB hybrid query planner: pre-filtering, rank fusion, recency decay and to… |
+| 2027-01-01 09:39:00 | [bloodydb-realtime](https://crates.io/crates/bloodydb-realtime) | 0.2.0 | 0 | BloodyDB change-data-capture broker with filtered, resumable subscriptions. |
+| 2027-01-01 09:41:40 | [veritest-macros](https://crates.io/crates/veritest-macros) | 0.1.0 | 0 | Zero-dependency proc macros for veritest: #[property], #[model_check], and #[de… |
+| 2027-01-01 09:41:41 | [veritest](https://crates.io/crates/veritest) | 0.1.0 | 0 | Deterministic property-based testing, structural shrinking, and finite-state mo… |
+| 2027-01-01 09:42:39 | [carb-print](https://crates.io/crates/carb-print) | 1.0.0-alpha.2 | 0 | A screen of the app on paper: the print window of the system, and pages as a fi… |
+| 2027-01-01 09:43:45 | [xjtu-charon-core](https://crates.io/crates/xjtu-charon-core) | 0.1.0 | 0 | Local service discovery and routing for private web services |
+| 2027-01-01 09:44:10 | [xjtu-charon-transport](https://crates.io/crates/xjtu-charon-transport) | 0.1.0 | 0 | Route campus HTTP requests through direct connections or WebVPN using XJTU acco… |
+| 2027-01-01 09:44:51 | [wishbone-physics](https://crates.io/crates/wishbone-physics) | 0.0.2 | 0 | Immediate particle, spring, stochastic and discrete dynamics on Wishbone |
+| 2027-01-01 09:47:42 | [bloodydb-server](https://crates.io/crates/bloodydb-server) | 0.2.0 | 0 | BloodyDB embedded service and HTTP server with SSE and WebSocket change streams. |
+| 2027-01-01 09:49:05 | [corexml-s1000d](https://crates.io/crates/corexml-s1000d) | 0.1.0 | 0 | [Domain Companion] Air-gapped zero-unsafe S1000D (Issues 4.1-6.0) DMC/PMC/ICN p… |
+| 2027-01-01 09:52:41 | [carb-proof](https://crates.io/crates/carb-proof) | 1.0.0-alpha.2 | 0 | A shell without a screen, to compare pictures: the app as a bare ARM program th… |
+| 2027-01-01 09:53:52 | [solmath-fields](https://crates.io/crates/solmath-fields) | 0.1.0 | 0 | Plonky3-compatible Mersenne-31, BabyBear and KoalaBear field arithmetic and Pos… |
+| 2027-01-01 09:56:58 | [fita-pack-api](https://crates.io/crates/fita-pack-api) | 0.1.0 | 0 | Interface between Fita and the functions of its country packs |
+| 2027-01-01 09:57:03 | [fita-pack-es](https://crates.io/crates/fita-pack-es) | 0.1.0 | 0 | Spain pack for Fita: tax ids (NIF, NIE, CIF), phones, IBAN, BIC, amounts and da… |
+| 2027-01-01 09:57:06 | [fita-pack-us](https://crates.io/crates/fita-pack-us) | 0.1.0 | 0 | United States pack for Fita: phones, amounts and dates |
+| 2027-01-01 09:57:22 | [fita-pack](https://crates.io/crates/fita-pack) | 0.1.0 | 0 | Loader and validator for Fita country packs, with every pack bundled |
+| 2027-01-01 09:58:07 | [bloodydb](https://crates.io/crates/bloodydb) | 0.2.0 | 0 | BloodyDB server and command line: an embeddable database for AI agent memory. |
+| 2027-01-01 09:59:30 | [corexml-soap](https://crates.io/crates/corexml-soap) | 0.1.0 | 0 | [Core Tier] Bounded, zero-unsafe SOAP 1.2 (and opt-in SOAP 1.1/BSP 1.1) WS-Secu… |
+| 2027-01-01 10:00:55 | [extramobs-rijndael](https://crates.io/crates/extramobs-rijndael) | 0.0.2 | 0 | An implementation of the Rijndael algorithm |
+| 2027-01-01 10:02:38 | [carb-secret](https://crates.io/crates/carb-secret) | 1.0.0-alpha.2 | 0 | A password, a key, a token: what only this app of this person may read. |
+| 2027-01-01 10:05:52 | [git-branch-pruner](https://crates.io/crates/git-branch-pruner) | 0.1.0 | 0 | A CLI tool to find and delete merged git branches |
+| 2027-01-01 10:09:51 | [corexml-xbrl](https://crates.io/crates/corexml-xbrl) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe XBRL 2.1, Taxonomy Package 1.0, DTS, Dimensions… |
+| 2027-01-01 10:12:40 | [carb-sense](https://crates.io/crates/carb-sense) | 1.0.0-alpha.2 | 0 | How a phone is held and moved, and how light it is around it. |
+| 2027-01-01 10:16:29 | [cargo-buildscan](https://crates.io/crates/cargo-buildscan) | 0.1.0 | 0 | Statically analyzes the build scripts of dependency crates without running them… |
 
 ## Data source
 
