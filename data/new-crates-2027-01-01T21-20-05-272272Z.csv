@@ -1,0 +1,68 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T20:23:08.641133Z,agent-framework-rust-typesafe,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"The client of TypeSafe AI for Agent Framework for Rust: questions with fixed answers, and calls of tools"
+2027-01-01T20:23:20.675727Z,vulkane-msl-emit,0.61.0,0,0,https://github.com/ThinkersJournal/vulkane,"The Metal Shading Language compute-kernel emitter for Unpopped: kernel-layer IR to MSL source (device buffers, threadgroup arrays, threadgroup_barrier, structured control flow) over the shared vulkan…"
+2027-01-01T20:24:46.331919Z,newt-ocap,0.9.1,0,0,https://github.com/Gilamonster-Foundation/newt-agent,"Newt-Agent OCAP security primitives: verification results, the b1 property set, value-based disclosure filtering, separation-of-duties, and the achieved-security ceiling model, extracted from newt-co…"
+2027-01-01T20:26:59.118135Z,orin-firkin,0.1.0,0,0,https://github.com/orin-dx/firkin,tsconfig-aware TypeScript barrel file generator.
+2027-01-01T20:27:48.983182Z,replen-sandbox-exec,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Applies a landlock ruleset, then execs."
+2027-01-01T20:28:23.070676Z,newt-tty,0.9.1,0,0,https://github.com/Gilamonster-Foundation/newt-agent,"Newt-Agent terminal primitives: line-ownership caps, width measurement, and spinner frames, extracted from newt-core."
+2027-01-01T20:28:32.843772Z,entropydb,0.1.0,0,0,https://github.com/buildwithteky/entropydb-rust,Async Rust client for EntropyDB over its PostgreSQL wire protocol (tokio-postgres + deadpool-postgres).
+2027-01-01T20:28:33.912569Z,downpat,0.1.0,0,0,https://github.com/DougLau/downpat/,Convert markdown to plain text
+2027-01-01T20:30:22.129093Z,dunlin-text,0.1.0,0,0,,"Pure text, wrapping, markdown and link rendering primitives for Zeroth"
+2027-01-01T20:31:00.459567Z,dunlin-model,0.1.0,0,0,,The shared conversation vocabulary of Zeroth
+2027-01-01T20:33:17.915532Z,agent-framework-rust-vectors,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Embeddings, vector stores, filters and search as a tool for Agent Framework for Rust"
+2027-01-01T20:34:46.667947Z,runkon-events,0.30.0-alpha,0,0,https://github.com/runkon/runkon,"Typed events a running script step reports to runkon: progress and waits, with a replaceable writer and reader and the jsonl-1 format"
+2027-01-01T20:37:24.108093Z,windforce,0.0.0,0,0,,JavaScript Engine
+2027-01-01T20:38:36.997478Z,dunlin-media,0.1.0,0,0,,Inline pictures and clipboard I/O for Zeroth
+2027-01-01T20:43:12.404366Z,replen-scheduler,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Readiness, conflicts, slots and reservations."
+2027-01-01T20:44:31.168492Z,agent-framework-rust-azure-ai-search,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Azure AI Search for Agent Framework for Rust: vector store and context providers
+2027-01-01T20:48:38.085852Z,dunlin-tools,0.1.0,0,0,,The model-facing tool schemas and their pure engines
+2027-01-01T20:49:43.199511Z,crake-device,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-device,"The device's clock, time zone, region and language, the app's own version, and a screen that stays on."
+2027-01-01T20:49:44.703867Z,crake-share,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-share,"The system's share sheet, for text, links and files."
+2027-01-01T20:49:46.274413Z,crake-secrets,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-secrets,"Small secrets, such as a session's token, kept where the system keeps its own."
+2027-01-01T20:49:48.726652Z,crake-camera,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-camera,"A live camera with your own controls on it, and pictures from the photo library."
+2027-01-01T20:49:50.085045Z,crake-files,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-files,"Files that the user picks, and saving files where they like."
+2027-01-01T20:50:38.732553Z,replen-scip,0.1.0,0,0,https://github.com/replen-harness/replen-base,"SCIP indexes, the precise tier."
+2027-01-01T20:50:56.892408Z,keywrapr-core,1.1.1,0,0,https://github.com/keywrapr/keywrapr,Keywrapr envelope encryption (pqc1. + pqc2. ML-KEM)
+2027-01-01T20:51:13.679721Z,keywrapr-audit,1.1.1,0,0,https://github.com/keywrapr/keywrapr,Keywrapr crypto hygiene scanner (read-only)
+2027-01-01T20:51:50.991557Z,keywrapr-mcp,1.1.1,0,0,https://github.com/keywrapr/keywrapr,MCP server for Keywrapr audit tools (stdio)
+2027-01-01T20:52:38.826602Z,agent-framework-rust-mongodb,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,MongoDB as a vector store for Agent Framework for Rust
+2027-01-01T20:54:42.158579Z,ohmic-extract,0.4.0,0,0,https://github.com/CyberdyneCorp/ohmic,"Finds devices and wires in a chip layout (GDSII, OASIS) and writes their netlist"
+2027-01-01T20:55:28.287866Z,guestbox-fs,0.1.0,0,0,https://github.com/zifeo/substantial,Workspace paths for the Guestbox virtual filesystem
+2027-01-01T20:55:30.252107Z,drawer,0.1.0,0,0,https://github.com/dsoyet/files,A Wayland file manager and FileChooser portal using egui and Vulkan
+2027-01-01T20:55:34.626787Z,showtime,0.1.0,0,0,https://github.com/dsoyet/player,"A Wayland video player using VA-API, DRM PRIME, Vulkan and ALSA"
+2027-01-01T20:55:37.532484Z,sinogram,0.1.0,0,0,https://github.com/dsoyet/pinyin,A native Wayland Chinese Pinyin input method with an embedded dictionary
+2027-01-01T20:55:51.010529Z,keywrapr,1.1.1,0,0,https://github.com/keywrapr/keywrapr,Keywrapr CLI — crypto audit and hygiene (facade for keywrapr-audit)
+2027-01-01T20:55:59.55388Z,ohmic-lvs,0.4.0,0,0,https://github.com/CyberdyneCorp/ohmic,Compares the netlist of a layout with that of its schematic (LVS)
+2027-01-01T20:56:15.198905Z,ohmic-capi,0.4.0,0,0,https://github.com/CyberdyneCorp/ohmic,Interface for C and C++ of the circuit simulator Ohmic
+2027-01-01T20:56:51.578694Z,yomichanrs_importer,0.1.0,0,0,https://github.com/aramrw/yomichan_rs,A Yomichan/Yomitan dictionary deserializer and streaming importer
+2027-01-01T20:56:57.32054Z,yomichanrs_models,0.1.0,0,0,https://github.com/aramrw/yomichan_rs,"Pure serde output data models and UTF-8 hover-slice helpers for yomichan_rs (zero SQLite, zero HTTP)"
+2027-01-01T20:57:32.512419Z,yomichanrs_cli,0.1.0,0,0,https://github.com/aramrw/yomichan_rs,"Reusable CLI for yomichan_rs dictionary management, lookups, and Anki note generation"
+2027-01-01T20:57:43.47327Z,ycdrs-ipc,0.1.0,0,0,https://github.com/aramrw/ycdrs,"Cross-platform loopback TCP NDJSON IPC protocol and headless Extension SDK for ycdrs (stable Rust, zero SQLite/GPUI)"
+2027-01-01T20:57:53.913847Z,replen-secrets,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Credential resolution, zeroization and redaction."
+2027-01-01T20:57:59.282843Z,ycdrs-core,0.1.0,0,0,https://github.com/aramrw/ycdrs,"Headless application core for ycdrs (drafts DB, Anki cache, HTML DOM parser, settings, SharedYomichan) — zero GPUI by default"
+2027-01-01T20:58:36.051558Z,dunlin-tools-ask,0.1.0,0,0,https://github.com/dhjfgks/zzz,"The AskUserQuestion tool: question shapes, the gate and every result text"
+2027-01-01T21:00:22.782417Z,crake-geo,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-geo,"Where the device is, once or as it moves."
+2027-01-01T21:00:40.150966Z,sanity-client,0.1.0,0,0,https://github.com/adoprog/sanity-rs,"Typed, async client for the Sanity.io Content Lake: GROQ queries, mutations, patches and transactions"
+2027-01-01T21:02:58.751053Z,agent-framework-rust-documentdb,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Azure DocumentDB as a vector store for Agent Framework for Rust
+2027-01-01T21:03:00.921364Z,hekatekey-dynamodb,0.9.0,0,0,https://github.com/hekatekey/hekatekey,Amazon DynamoDB storage for Hekatekey: the hekatekey-identity storage traits over one table.
+2027-01-01T21:03:23.436685Z,jsonstorage-client,0.1.0,0,0,https://github.com/adoprog/jsonstorage-rs,"Typed, async Rust client for jsonstorage.net"
+2027-01-01T21:04:19.18679Z,hekatekey-mongodb,0.9.0,0,0,https://github.com/hekatekey/hekatekey,MongoDB storage for Hekatekey: the hekatekey-identity storage traits over a replica set or a sharded cluster.
+2027-01-01T21:05:16.20493Z,hekatekey-firestore,0.9.0,0,0,https://github.com/hekatekey/hekatekey,Native Google Cloud Firestore storage for Hekatekey.
+2027-01-01T21:07:20.583467Z,hekatekey-mcp,0.9.0,0,0,https://github.com/hekatekey/hekatekey,"Model Context Protocol (MCP) server for Hekatekey identity, Keycloak Admin API, PQC, federation, and UMA 2.0 operations."
+2027-01-01T21:08:36.902088Z,dunlin-tools-memory,0.1.0,0,0,https://github.com/dhjfgks/zzz,The remember tool and the agent-memory files it writes
+2027-01-01T21:08:58.59281Z,wcslib-src,0.1.0,0,0,https://github.com/astro-rust/wcslib-rs,"Bundles the C library WCSLIB, version 8.10 with fixes, for the Rust crate wcslib"
+2027-01-01T21:09:01.566151Z,wcslib,0.1.0,0,0,https://github.com/astro-rust/wcslib-rs,"FITS world coordinates (WCS): a safe wrapper of the C library WCSLIB (bundles version 8.10 with fixes), with projections, distortions, spectral axes, lookup tables and units"
+2027-01-01T21:09:21.369547Z,speaux,0.1.0,0,0,,Async client for the system one decision model API
+2027-01-01T21:10:56.493571Z,hekatekey-lambda,0.9.0,0,0,https://github.com/hekatekey/hekatekey,"Native AWS Lambda Web Function runtime for Hekatekey (Lambda Function URLs, API Gateway HTTP/REST API, DynamoDB, Post-Quantum ML-KEM-768 + ML-DSA)."
+2027-01-01T21:10:56.815731Z,crake-maps,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-maps,"Apple's map on iOS and Google's on Android, with pins and lines."
+2027-01-01T21:11:02.171761Z,darbor,0.17.0,0,0,https://gitlab.com/darbor/darbor-rs,"Reference implementation of the Darbor format (Levels 0-3): lexer, compiler, denormalizer, schema compiler, validator"
+2027-01-01T21:11:04.384791Z,darb,0.17.0,0,0,https://gitlab.com/darbor/darbor-rs,"Command-line toolchain for the Darbor format: compile, validate, infer, and import/export JSON, YAML, TOML, XML, CBOR, Avro, Protocol Buffers, ASN.1 DER, and JSON Schema"
+2027-01-01T21:11:04.837693Z,darbor-lsp,0.1.6,0,0,https://gitlab.com/darbor/darbor-rs,Language server for the Darbor file family: live per-file diagnostics from the Darbor pipeline
+2027-01-01T21:11:05.169101Z,kaiv2darb,0.17.0,0,0,https://gitlab.com/darbor/darbor-rs,Migrate kaiv 0.15 files (the -aiv family) and authored kvarb 0.16 files to Darbor
+2027-01-01T21:13:40.908568Z,replen-net,0.1.0,0,0,https://github.com/replen-harness/replen-base,"HTTP with host policy, SSRF protection and redaction."
+2027-01-01T21:13:49.190536Z,agent-framework-rust-qdrant,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Qdrant as a vector store for Agent Framework for Rust
+2027-01-01T21:16:42.166334Z,airtube,0.2.2,0,0,https://github.com/veryviolet/airtube,"Fast local multimodal message, data, image, and file bus for AI agent harnesses"
+2027-01-01T21:17:07.560183Z,chess960,3.3.0,0,0,https://github.com/cuneytinan/chess,Chess move generator with Chess960 castling. A fork of the chess crate.
+2027-01-01T21:17:34.969928Z,replen-docs,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Dependency documentation: lockfile, ingester, staleness."
+2027-01-01T21:18:38.082779Z,dunlin-tools-search,0.1.0,0,0,,The glob and grep tools: native search over the working directory
+2027-01-01T21:19:28.059125Z,unified-providers,0.1.0,0,0,https://github.com/community-sdks/unified-providers-rust,"Opt-in Rust adapters for storage, messaging, AI, DNS, payments and cloud services"
