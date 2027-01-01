@@ -1,0 +1,77 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T17:20:38.450732Z,dronerefly-flight-display,0.1.0,0,0,https://github.com/dronerefly/dronerefly,"How a drone flight is shown, whatever draws it: the units, the values as text, the charts with their lines, scales and zones"
+2027-01-01T17:21:08.062292Z,wigglet-overlay,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Overlays for wigglet terminal UIs: dialogs, menu bars, context menus, tooltips, floating windows and a command palette."
+2027-01-01T17:21:21.7655Z,lmac,0.3.4,0,0,https://github.com/asouthgate/lmac,Low-memory Biological Connectivity Analysis
+2027-01-01T17:22:11.372485Z,paisa-storage,1.0.0,0,0,https://github.com/Tuhin-SnapD/paisa-rs,"In-memory ledger storage with atomic posting, durable idempotency records and a transactional outbox"
+2027-01-01T17:23:05.810911Z,replen-client,0.1.0,0,0,https://github.com/replen-harness/replen-base,The client that speaks the daemon protocol.
+2027-01-01T17:23:52.065233Z,agent-framework-rust-exporters,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Sets up OpenTelemetry for Agent Framework for Rust: OTLP, console, resource and views"
+2027-01-01T17:25:49.107008Z,epicradle-mcp-server,0.1.0,0,0,https://github.com/Epistates/epicradle,"epiCradle as an MCP server: an external agent controls epiCradle through the same policy, approval and taint gates as the in-process model."
+2027-01-01T17:27:58.44109Z,capsid-history,0.1.0-alpha.7,0,0,https://github.com/tinrab/capsid,"The history of a database's clients, and a checker that finds operations which contradict each other."
+2027-01-01T17:28:31.68388Z,capsid-offsite,0.1.0-alpha.7,0,0,https://github.com/tinrab/capsid,"Backups of a Capsid cluster in an S3 bucket: a client for the bucket, sealed pieces that backups share, and the index of each backup."
+2027-01-01T17:28:45.594479Z,capsid-check,0.1.0-alpha.7,0,0,https://github.com/tinrab/capsid,"Tests a database that runs on Capsid under faults, and checks what it answered."
+2027-01-01T17:30:16.949323Z,replen-git,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Lanes: worktrees, branches and commit policy."
+2027-01-01T17:30:56.444671Z,gatotkaca-snap-contracts,0.4.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-snap,Structs and traits shared by the crates of Gatotkaca Snap. Standard library only.
+2027-01-01T17:31:00.040705Z,gatotkaca-snap-core,0.4.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-snap,"The core of Gatotkaca Snap: the reactor, sockets and signals, who drives its timers, and the task. Adapted from async-io and async-task, on `mio`."
+2027-01-01T17:31:27.049069Z,wigglet-data,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Data widgets for wigglet terminal UIs: charts, gauges, sparklines, heatmaps, calendars, tables, trees and task lists."
+2027-01-01T17:31:33.368084Z,paisa-service,1.0.0,0,0,https://github.com/Tuhin-SnapD/paisa-rs,"Transport-independent operations for the Paisa-rs ledger, shared by the REST API and gRPC"
+2027-01-01T17:34:03.354195Z,agent-framework-rust-program,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Child processes for the agents of Agent Framework for Rust that run in another program
+2027-01-01T17:35:48.400172Z,epicradle-repl,0.1.0,0,0,https://github.com/Epistates/epicradle,"Pluggable REPL API for epiCradle: engine traits, limits, permission model and per-agent session manager"
+2027-01-01T17:36:09.020445Z,dawnsight-engine,0.1.0,0,0,https://github.com/yitom486/alhazen-core,"Dawnsight’s Alhazen fork for Rust: plays video and audio from files and HTTP, with pure-Rust and OS (GPU) decoders. UI-agnostic."
+2027-01-01T17:37:46.118867Z,replen-kernel,0.1.0,0,0,https://github.com/replen-harness/replen-base,"The CPython supervisor, protocol and artifacts."
+2027-01-01T17:38:24.239645Z,waclient-rs,1.0.0,0,0,https://gitlab.com/Rumengol/waclient-rs,Rust client for the World Anvil (Boromir) public API
+2027-01-01T17:40:45.052595Z,sci-graph,0.1.0,0,0,https://github.com/p-sira/sci,Graph algorithms for scientific computing with shared sparse matrices
+2027-01-01T17:41:46.221093Z,wigglet-controls,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Controls for wigglet terminal UIs: buttons, checkboxes, sliders, selects, number inputs, chips, tabs, forms, date and file pickers."
+2027-01-01T17:42:45.590759Z,paisa-api,1.0.0,0,0,https://github.com/Tuhin-SnapD/paisa-rs,Axum REST API for the Paisa-rs ledger and reconciliation engine
+2027-01-01T17:43:23.880477Z,agent-framework-rust-purview,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Policies of Microsoft Purview for Agent Framework for Rust
+2027-01-01T17:44:04.21941Z,noruma-toolcmd,2.6.0,0,0,https://github.com/bitbytelabio/noruma,"Tools of a noruma agent as commands inside its shell: the supervisor of a command, the client behind each tool name, and the link both speak"
+2027-01-01T17:47:36.502306Z,blinc_sass,0.7.0,0,0,https://github.com/project-blinc/Blinc,"Compile Blinc's component stylesheets from SCSS at build time, with shared mixins"
+2027-01-01T17:49:17.992999Z,borsh-bounded-derive,0.1.0,0,0,https://github.com/encody/near-flow,`#[derive(MaxBorshSize)]` and `#[derive(MaxJsonLen)]` for borsh-bounded
+2027-01-01T17:49:18.612419Z,near-flow-gas,0.1.0,0,0,https://github.com/encody/near-flow,"near-flow's gas cost model and the format of a flow's budget breakdown, shared by near-flow, its macros and its profiler"
+2027-01-01T17:49:19.125484Z,borsh-bounded,0.1.0,0,0,https://github.com/encody/near-flow,Borsh types with a maximum serialized size known at compile time
+2027-01-01T17:49:19.743327Z,near-flow-profile,0.1.0,0,0,https://github.com/encody/near-flow,Gas profiling for near-flow: the flow-gas.lock format and a sandbox-test runner
+2027-01-01T17:49:20.607579Z,cargo-near-flow,0.1.0,0,0,https://github.com/encody/near-flow,"`cargo near-flow profile`, `budget` and `check-wasm`: measure near-flow contracts' gas into flow-gas.lock, and show what each flow's budget is made of"
+2027-01-01T17:50:51.114499Z,near-flow-macros,0.1.0,0,0,https://github.com/encody/near-flow,Procedural macros for near-flow
+2027-01-01T17:51:45.895759Z,paisa-cli,1.0.0,0,0,https://github.com/Tuhin-SnapD/paisa-rs,Command-line front end for the Paisa-rs ledger and reconciliation engine
+2027-01-01T17:52:03.994966Z,wigglet-cli,0.2.0,0,0,https://github.com/Maryarty/wigglet,"A console for command-line tools: prompts, confirmations, choices, spinners, progress, log messages, and a fake terminal for their tests."
+2027-01-01T17:52:10.52458Z,testloss,0.1.0,0,0,https://github.com/SaschaOnTour/testloss,"Safeguards the work of AI agents: lists the tests, assertions and contracts a change has lost, for Rust, Python and shell"
+2027-01-01T17:52:17.031036Z,gateaegis-platform,0.1.1,0,0,https://github.com/PyRin-c/gateaegis,"Socket options, admin IPC, signal handling and systemd socket activation for GateAegis."
+2027-01-01T17:52:18.050498Z,gateaegis-tls,0.1.1,0,0,https://github.com/PyRin-c/gateaegis,"TLS policy, SNI certificate resolution and QUIC integration for GateAegis using quantaegis-rustls."
+2027-01-01T17:52:18.530218Z,gateaegis-wasm-sdk,0.1.1,0,0,https://github.com/PyRin-c/gateaegis,A no_std guest SDK for sandboxed GateAegis WebAssembly plugins.
+2027-01-01T17:52:22.429501Z,gateaegis-core,0.1.1,0,0,https://github.com/PyRin-c/gateaegis,"Embed a programmable web server, reverse proxy, load balancer and HTTP cache in a Rust application."
+2027-01-01T17:52:24.334187Z,gateaegis,0.1.1,0,0,https://github.com/PyRin-c/gateaegis,"Standalone Rust web server, reverse proxy and load balancer with HTTP caching and post-quantum TLS support."
+2027-01-01T17:52:49.967809Z,agent-framework-rust-skills,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Skills of Agent Framework for Rust: instructions, documents and scripts that an agent loads when it needs them"
+2027-01-01T17:52:58.038282Z,tactum,0.1.0,0,0,https://github.com/luofang34/tactum,"Zero-dependency hybrid input router for canvas apps and games: multi-touch gestures, mouse/trackpad normalization, pointer-lock policy, and physical keymaps."
+2027-01-01T17:53:08.36117Z,replen-delegates,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Child runs, their kernels and their briefs."
+2027-01-01T17:55:31.017859Z,desqueezer,1.0.0,0,0,https://github.com/kagantner/desqueezer,Desqueeze anamorphic Sony .ARW files into raw .DNG files
+2027-01-01T18:00:15.954202Z,blinc_recorder,0.7.0,0,0,https://github.com/project-blinc/Blinc,Recording and debugging infrastructure for Blinc applications
+2027-01-01T18:00:20.055476Z,replen-merge,0.1.0,0,0,https://github.com/replen-harness/replen-base,The merge queue and its conflict handling.
+2027-01-01T18:00:47.744812Z,blinc,0.7.0,0,0,https://github.com/project-blinc/Blinc,"GPU-accelerated, cross-platform UI framework for Rust"
+2027-01-01T18:00:55.999662Z,ferroseal-core,0.1.0,0,0,https://github.com/Genie-Usman/ferroseal,FerroSeal core streaming AEAD encryption engine and .epkg container format implementation
+2027-01-01T18:00:59.429129Z,near-flow,0.1.0,0,0,https://github.com/encody/near-flow,"async/await cross-contract calls for NEAR, on top of near-sdk"
+2027-01-01T18:01:32.938378Z,ferroseal-local-kms,0.1.0,0,0,https://github.com/Genie-Usman/ferroseal,"FerroSeal offline key derivation, multi-recipient envelopes, header rotation, and Shamir quorum KMS"
+2027-01-01T18:01:58.105242Z,laurel-session-bus,0.1.0,0,0,https://codeberg.org/wvhulle/laurel,"Typed D-Bus interfaces of the Laurel wallpaper slideshow, for its server and its clients"
+2027-01-01T18:02:21.91599Z,ferroseal-crypto-agility,0.1.0,0,0,https://github.com/Genie-Usman/ferroseal,FerroSeal cryptographic agility and hybrid post-quantum key encapsulation (X25519 + ML-KEM-768)
+2027-01-01T18:02:24.618084Z,wigglet,0.2.0,0,0,https://github.com/Maryarty/wigglet,"A widget framework for terminal UIs: layout, controls, text editing, scrolling, tables, charts, dialogs, themes, animation, keyboard and mouse."
+2027-01-01T18:03:44.22601Z,can-opener-core,0.2.0,0,0,https://github.com/omnidotdev/can-opener,Clean-room rebuild engine for Can Opener
+2027-01-01T18:03:48.498725Z,ferroseal-cli,0.1.0,0,0,https://github.com/Genie-Usman/ferroseal,FerroSeal post-quantum streaming file and archive encryption CLI (.epkg)
+2027-01-01T18:04:02.57499Z,agent-framework-rust-mcp,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Tools, prompts and skills of MCP servers for Agent Framework for Rust"
+2027-01-01T18:04:12.90211Z,can-opener,0.2.0,0,0,https://github.com/omnidotdev/can-opener,Turn closed source into open source
+2027-01-01T18:04:49.365479Z,ferroseal-wasm,0.1.0,0,0,https://github.com/Genie-Usman/ferroseal,FerroSeal WebAssembly (wasm32-unknown-unknown) bindings for post-quantum .epkg encryption in browsers
+2027-01-01T18:05:44.396363Z,brink-frontend-ink,0.0.17,0,0,https://github.com/syynth/brink,Lowers parsed .ink files to the IR that the brink compiler works on
+2027-01-01T18:05:45.283086Z,brink-frontend-native,0.0.17,0,0,https://github.com/syynth/brink,"Lowers parsed .brink files to the IR that the brink compiler works on, and prints that IR as .brink"
+2027-01-01T18:05:46.090612Z,brink-tools-native,0.0.17,0,0,https://github.com/syynth/brink,"The parts of brink's editor tools that read and write .brink text: its formatter, and more to come"
+2027-01-01T18:05:47.020207Z,brink-source-info,0.0.17,0,0,https://github.com/syynth/brink,"What an editor shows about ink and brink source lines: colours, line roles and convention matches"
+2027-01-01T18:05:47.484162Z,brink-tools-ink,0.0.17,0,0,https://github.com/syynth/brink,"The parts of brink's editor tools that read and write .ink text: its formatter, and more to come"
+2027-01-01T18:07:41.178604Z,replen-plan,0.1.0,0,0,https://github.com/replen-harness/replen-base,"The plan store, its schema and validation."
+2027-01-01T18:09:52.051825Z,rsewah,0.1.0,0,0,https://github.com/lemire/rsewah,Compressed bitmaps (bitsets) in the 32-bit and 64-bit EWAH formats
+2027-01-01T18:10:58.350819Z,near-flow-ext-nep,0.1.0,0,0,https://github.com/encody/near-flow,"near-flow interfaces for NEAR's NEPs: NEP-141, NEP-145, NEP-171 and NEP-245"
+2027-01-01T18:12:37.222131Z,gapless,1.0.0,0,0,https://github.com/fernandodilland/gapless,"How many samples to skip at the start and at the end of an MP3, M4A, Opus or Vorbis file, without decoding it, so that nothing is heard between two songs"
+2027-01-01T18:12:41.465488Z,wigglet-inspect,0.2.0,0,0,https://github.com/Maryarty/wigglet,"The inspector of wigglet terminal apps, the screen of `wigglet inspect`: the widget tree, each node's properties and layout, a pick by a click."
+2027-01-01T18:13:55.362174Z,paisa-rs,1.0.0,0,0,https://github.com/Tuhin-SnapD/paisa-rs,"A double-entry ledger and three-way reconciliation engine in Rust, with deterministic replay"
+2027-01-01T18:14:18.996502Z,agent-framework-rust-telemetry,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Telemetry of Agent Framework for Rust: spans, measurements and messages with the names of OpenTelemetry"
+2027-01-01T18:15:01.632074Z,funxbrowser,0.1.0,0,0,https://github.com/funxdata/browser,Cross-platform WebView rendering library with a Chromium (CEF) backend on Linux
+2027-01-01T18:15:58.457508Z,crossfade,1.0.0,0,0,https://github.com/fernandodilland/crossfade,"Joins two sounds without a dip or a jump in the volume: measures how alike they are, and from that gets the curve of the crossfade"
+2027-01-01T18:17:06.078247Z,trimerge,1.0.0,0,0,https://github.com/fernandodilland/trimerge,"Three-way merge of JSON: joins the changes of two people to the same data, with lists whose elements are matched by their id, and says what conflicts"
+2027-01-01T18:17:26.571053Z,clx-protocol,0.0.0,0,0,https://github.com/jdx/clx,Placeholder. The first real version will be published from github.com/jdx/clx.
+2027-01-01T18:17:37.181773Z,capsid-sim,0.1.0-alpha.7,0,0,https://github.com/tinrab/capsid,"Runs a Capsid cluster in one process, with a real leader and workers whose sandboxes are only sockets, for the tests of programs that use the guest API."
+2027-01-01T18:17:57.197347Z,wavezoom,1.0.0,0,0,https://github.com/fernandodilland/wavezoom,"The lowest, the highest and the energy of any piece of a sound, to draw its waveform at any zoom without reading all its samples"
