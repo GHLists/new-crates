@@ -1,0 +1,81 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T18:18:45.062353Z,jlip,0.1.0,0,0,https://github.com/n-car/jlip-rs,JLIP serial control and transport status for JVC video cassette recorders
+2027-01-01T18:18:47.885805Z,jlipctl,0.1.0,0,0,https://github.com/n-car/jlip-rs,Command-line control of JVC VCRs via JLIP
+2027-01-01T18:18:51.689681Z,labelfit,1.0.0,0,0,https://github.com/fernandodilland/labelfit,"Places the labels of the points of a chart or a map, so that none covers another one or a point, and as many as possible fit"
+2027-01-01T18:19:19.268495Z,asciidocr-markdown,0.7.2,0,0,https://github.com/delfanbaum/asciidocr,"Converts Markdown with asciidocr's backends (DOCX, HTML and others); in development"
+2027-01-01T18:20:58.476627Z,near-flow-ext-mpc-signer,0.1.0,0,0,https://github.com/encody/near-flow,near-flow interface for NEAR's MPC signer (chain signatures)
+2027-01-01T18:23:07.013919Z,wigglet-mermaid,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Mermaid diagrams for the terminal: flowcharts, sequence, class, state, ER and Gantt diagrams and the other kinds, drawn in cells."
+2027-01-01T18:23:14.716429Z,replen-graph,0.1.0,0,0,https://github.com/replen-harness/replen-base,"The derived code graph: schema, queries, labels."
+2027-01-01T18:23:39.769547Z,agent-framework-rust-engine,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"The tool loop of Agent Framework for Rust: model calls, tool calls, limits, middleware, approvals and recovery"
+2027-01-01T18:25:09.77574Z,watchtower-crash,0.1.0,0,0,https://github.com/watchtowerobservability/watchtower-crash,"Watchtower crash reporter for desktop Rust apps: panics, native minidumps, breadcrumbs, consent"
+2027-01-01T18:26:48.34516Z,blinc_noise,0.1.0,0,0,https://github.com/project-blinc/blinc_noise,"Fast noise functions for creative coding — Perlin, fractal Brownian motion, and more"
+2027-01-01T18:27:53.107177Z,shipmantis,0.1.0,0,0,https://github.com/shipmantis/mantis-rust,"Async Mantis client for queries, live snapshots, files, auth and analytics"
+2027-01-01T18:27:55.783809Z,tauri-plugin-watchtower,0.1.0,0,0,https://github.com/watchtowerobservability/watchtower-tauri,"Watchtower for Tauri 2: panics, native and webview crashes, breadcrumbs, consent, session shared with the webview"
+2027-01-01T18:28:39.212609Z,garba_guessing_game,0.1.0,0,0,,A fun game where you guess what number the computer has chosen.
+2027-01-01T18:29:46.100524Z,keepeol,1.0.0,0,0,https://github.com/fernandodilland/keepeol,"Edits a text file with \n and gives back to each line the end that it had, \r\n or \n, with its BOM and its positions"
+2027-01-01T18:30:42.661726Z,replen-canvas,0.1.0,0,0,https://github.com/replen-harness/replen-base,JSON Canvas export of the graph.
+2027-01-01T18:31:24.807878Z,seedx-colors,0.1.0,0,0,https://github.com/RelayHQX/seedx,Tailwind-inspired color palette plugin for Seedx
+2027-01-01T18:31:49.475953Z,ngui-clipboard,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,ngui text and image clipboard
+2027-01-01T18:31:50.505435Z,ngui-geom,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,ngui geometry and color vocabulary
+2027-01-01T18:31:57.068597Z,ngui-icons,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,Embedded icon sets for ngui
+2027-01-01T18:32:04.660267Z,ngui-macros,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,ngui proc macros
+2027-01-01T18:32:11.794717Z,ngui-platform,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,ngui native desktop services: file dialogs and notifications
+2027-01-01T18:32:33.192582Z,ayna,0.5.0,0,0,https://github.com/yenilikci/ayna,"A small VNC server for Windows, encrypted on the network"
+2027-01-01T18:33:06.717761Z,agent-framework-rust-agent,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Agents of Agent Framework for Rust: sessions and where they are kept, the history of a conversation, context providers"
+2027-01-01T18:33:44.045053Z,wigglet-ssh,0.2.0,0,0,https://github.com/Maryarty/wigglet,Serves wigglet terminal apps to SSH clients: a server with key and password logins that runs one app per session and never a shell.
+2027-01-01T18:34:16.486918Z,candbc-batch,0.1.0,0,0,https://github.com/Ru0k3/candbc-batch,DBC subset parser with precompiled batch and streaming CAN signal codec
+2027-01-01T18:35:49.882519Z,blinc_portal_ui,0.1.0,0,0,https://github.com/project-blinc/blinc_portal_ui,"Immediate-mode widget toolkit for canvas closures. Drives widgets and free-form paint inside a CanvasKit element, with Blinc signal subscriptions for reactive state and host-side overlay escape for p…"
+2027-01-01T18:35:57.37182Z,behemoth-libxc-src,0.1.0,0,0,https://github.com/peter88szabo/Behemoth-QC,Bundled Libxc with fourth derivatives enabled for Behemoth-QC
+2027-01-01T18:36:26.296282Z,blinc_node_editor,0.1.1,0,0,https://github.com/project-blinc/blinc_node_graph,Renamed to blinc_node_graph. This crate re-exports it.
+2027-01-01T18:36:42.310227Z,blinc_game_kit,0.1.1,0,0,https://github.com/project-blinc/blinc_game_kit,glTF 2.0 loading and skeletal animation for Blinc
+2027-01-01T18:36:57.446745Z,blinc_lottie,0.1.0,0,0,https://github.com/project-blinc/blinc_lottie,Lottie animation player for Blinc sketches — implements blinc_canvas_kit's Player trait
+2027-01-01T18:37:21.939833Z,rsnetwork-rsasync,0.1.0,0,0,https://github.com/loadingalias/rsnetwork,"HTTP/1.1, HTTP/2, HTTP/3, QUIC and TLS on the local workers and the movable pool of rsasync."
+2027-01-01T18:37:22.423697Z,rsnetwork-tokio,0.1.0,0,0,https://github.com/loadingalias/rsnetwork,"HTTP/1.1, HTTP/2, HTTP/3, QUIC and TLS on the Tokio runtime of your application."
+2027-01-01T18:38:22.932471Z,replen-extract,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Tree-sitter extraction, the approximate tier."
+2027-01-01T18:39:30.122351Z,kira-umi,0.1.0,0,0,https://github.com/ARyaskov/kira-umi,Exact molecular identifier grouping and counting
+2027-01-01T18:39:30.512241Z,behemoth-libecpint-sys,0.1.0,0,0,https://github.com/peter88szabo/Behemoth-QC,Bundled libecpint with a C bridge and Rust bindings for scalar ECP integrals and derivatives
+2027-01-01T18:40:59.086391Z,yearless,1.0.0,0,0,https://github.com/fernandodilland/yearless,"Finds the year of the dates of a log that do not have it, such as Dec 31 23:59:58, also around New Year"
+2027-01-01T18:42:41.654442Z,helixdraw-ir,0.1.0,0,0,https://github.com/wang-q/helixdraw,"Drawing instructions, styles and font resources for HelixDraw"
+2027-01-01T18:42:44.185795Z,helixdraw-geometry,0.1.0,0,0,https://github.com/wang-q/helixdraw,"Path geometry, paint bounds and marker placement for HelixDraw"
+2027-01-01T18:42:46.050268Z,helixdraw-typeset,0.1.0,0,0,https://github.com/wang-q/helixdraw,"Text, formula, list and table typesetting for HelixDraw"
+2027-01-01T18:42:49.196959Z,helixdraw-render,0.1.0,0,0,https://github.com/wang-q/helixdraw,"SVG, HTML, PDF, PNG and terminal writers for HelixDraw drawings"
+2027-01-01T18:42:50.980287Z,helixdraw,0.1.0,0,0,https://github.com/wang-q/helixdraw,"2D graphics and typesetting for text, formulas and scientific figures"
+2027-01-01T18:43:48.990259Z,gaud_macros,0.1.0,0,0,https://github.com/xacrimon/gaud,Internal crate. Use `gaud` instead.
+2027-01-01T18:43:58.252735Z,wigglet-state,0.2.0,0,0,https://github.com/Maryarty/wigglet,"External stores for wigglet terminal UIs: one subscription shared by a subtree, and widgets that rebuild when the part they select changes."
+2027-01-01T18:43:58.278656Z,gaud,0.1.0,0,0,https://github.com/xacrimon/gaud,Lazy HTML templates that stay cheap to compile.
+2027-01-01T18:44:15.912495Z,agent-framework-rust-agent-hooks,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,The agent hooks contract (AGENT-HOOKS-0.1) as middleware of Agent Framework for Rust
+2027-01-01T18:46:11.637629Z,behemoth-qc,0.1.0,0,0,https://github.com/peter88szabo/Behemoth-QC,"Molecular electronic structure, gradients and vibrational analysis in Rust"
+2027-01-01T18:50:41.3068Z,uxv-macros,0.1.0,0,0,https://github.com/k18k/uxide,The `#[derive(Uxv)]` of uxv.
+2027-01-01T18:50:42.852376Z,uxv,0.1.0,0,0,https://github.com/k18k/uxide,"One struct for JSON, its rules and its JSON Schema. Reading checks, and every mistake comes at once, with its place."
+2027-01-01T18:51:53.473407Z,reprlib,1.0.0,0,0,https://github.com/fernandodilland/reprlib,"Shortens the output of Debug from the inside: long lists, long texts and deep values, for logs. The idea of reprlib of Python"
+2027-01-01T18:53:44.683301Z,flux-trace,0.1.0,0,0,https://github.com/SuperInstance/flux-geometry,"Dialect-tagged FLUX execution-trace records: a neutral step format plus an opcode-to-semantic-class map, so geometry can be measured across runtimes that disagree on opcode bytes."
+2027-01-01T18:53:47.258386Z,agent-framework-rust-claude,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,An agent on top of the Claude Code program in Agent Framework for Rust
+2027-01-01T18:53:52.22523Z,replen-labels,0.1.0,0,0,https://github.com/replen-harness/replen-base,The label registry and the semantic router.
+2027-01-01T18:54:16.338271Z,wigglet-test,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Tests for wigglet terminal apps with no sleeps: the real app on a terminal in memory, a fake clock, keys and clicks, finders and snapshots."
+2027-01-01T18:57:22.002548Z,replen-bridge,0.1.0,0,0,https://github.com/replen-harness/replen-base,The typed RPC between Python and Rust.
+2027-01-01T19:02:45.50227Z,fingerpost,0.1.0,0,0,https://github.com/renoseven/fingerpost,"CLI and MCP server for reading, searching, and editing long Markdown documents by section"
+2027-01-01T19:02:50.47089Z,agent-framework-rust-copilotstudio,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,An agent of Microsoft Copilot Studio in Agent Framework for Rust
+2027-01-01T19:04:29.001399Z,wigglet-tokio,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Tokio for wigglet terminal UIs: tasks aborted when their widget unmounts, streams through a bounded queue, and watch channels."
+2027-01-01T19:06:44.247866Z,inkcue,0.1.0,0,0,https://github.com/jsoma/inkcue,Visual text style and color detection from PDF and scanned page image crops.
+2027-01-01T19:08:37.118478Z,debink,0.1.0,0,0,https://github.com/openberts/debink,"Decoder for Bink 1 video files (.bik), ported from FFmpeg"
+2027-01-01T19:10:04.193556Z,ancestor,1.0.0,0,0,https://github.com/fernandodilland/ancestor,"Ancestor at a depth, fork point and reorganization path in a growing tree of blocks, in a few dozen steps with one jump per node (Myers 1983)"
+2027-01-01T19:10:30.58474Z,nisse-core,0.1.0,0,0,https://github.com/ivandenysov/nisse,"Core state store, validation, and IPC types for the nisse self-hosted web app runtime"
+2027-01-01T19:10:31.144798Z,nisse-static-site-wrapper,0.1.0,0,0,https://github.com/ivandenysov/nisse,Pack any directory of static HTML/CSS/JS assets into a single nisse-compatible Linux web server binary
+2027-01-01T19:10:33.220865Z,nisse-sandbox,0.1.0,0,0,https://github.com/ivandenysov/nisse,Hardened gVisor (runsc) OCI sandbox manager and distroless rootfs setup for nisse
+2027-01-01T19:10:35.552908Z,nisse-runtime,0.1.0,0,0,https://github.com/ivandenysov/nisse,"Deploy, pre-deploy health check, rollback, and online SQLite backup orchestrator for nisse"
+2027-01-01T19:10:37.711637Z,nisse,0.1.0,0,0,https://github.com/ivandenysov/nisse,Self-hosted single-binary + SQLite web app runtime powered by hardened gVisor sandboxes
+2027-01-01T19:11:57.165243Z,truthsayer,0.1.1,0,0,https://github.com/wc0x2b/truthsayer,Check the numbers in your Markdown docs against the data files they come from
+2027-01-01T19:13:00.549108Z,blinc_node_graph,0.1.0,0,0,https://github.com/project-blinc/blinc_node_graph,"Metadata-driven node-graph editor toolkit over blinc_canvas_kit: typed ports, bezier connectors, drag-to-connect, port-type matching, auto-layout, blinc_theme-aware. Generic over the host's port-type…"
+2027-01-01T19:13:21.993318Z,replen-lsp,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Language servers: sessions, backends, diagnostics."
+2027-01-01T19:13:39.133864Z,agent-framework-rust-foundry,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Models, agents and services of Microsoft Foundry for Agent Framework for Rust"
+2027-01-01T19:14:41.456731Z,wigglet-web,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Runs a wigglet terminal app in the browser: the app, a terminal emulator and a canvas renderer in one WebAssembly module."
+2027-01-01T19:15:01.412066Z,chonkstore-storage,0.0.1,0,0,https://github.com/webern/chonkstore,"Reads and adds objects in a cloud storage bucket, never overwriting; the storage layer of chonkstore"
+2027-01-01T19:15:12.920679Z,chonkstore,0.0.1,0,0,https://github.com/webern/chonkstore,"Keeps data too large for git in a bucket, named by its sha256, with lock files in git"
+2027-01-01T19:16:00.190728Z,rehearsal-stage,0.1.0,0,0,https://github.com/udoprog/rehearsal,"The page's half of a stage, which rehearsal resets an application through."
+2027-01-01T19:16:31.180097Z,rehearsal-leptos08,0.1.0,0,0,https://github.com/udoprog/rehearsal,Reset a Leptos application in place between the browser tests of rehearsal.
+2027-01-01T19:17:54.372535Z,rusty_bincode_derive,0.3.0,0,0,https://github.com/Remade-With-Rust/rusty_bincode,Derive macros for rusty_bincode
+2027-01-01T19:18:02.562811Z,rusty_bincode,0.3.0,0,0,https://github.com/Remade-With-Rust/rusty_bincode,"Compact binary serialization in the bincode 2 wire format: a maintained, instruction-counted fork of OxiCode"
+2027-01-01T19:19:07.92967Z,flaresolver-browser,0.1.0,0,0,https://github.com/cryptoquick/FlareSolverrrs,Chromium CDP client and Cloudflare challenge loop for flaresolver
+2027-01-01T19:19:08.546381Z,flaresolver-protocol,0.1.0,0,0,https://github.com/cryptoquick/FlareSolverrrs,FlareSolverr 3.5.2 JSON protocol types for flaresolver
+2027-01-01T19:19:09.545798Z,flaresolver,0.1.0,0,0,https://github.com/cryptoquick/FlareSolverrrs,FlareSolverr 3.5.2 compatible proxy server (Rust)
+2027-01-01T19:20:43.484903Z,replen-orchestrator,0.1.0,0,0,https://github.com/replen-harness/replen-base,The transition table and the stuck detector.

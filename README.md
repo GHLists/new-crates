@@ -8,90 +8,94 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 18:18 UTC
+## Latest list — 2027-01-01 19:21 UTC
 
-New crates published between 2027-01-01 17:18 UTC and 2027-01-01 18:18 UTC.
+New crates published between 2027-01-01 18:18 UTC and 2027-01-01 19:21 UTC.
 
-[Full CSV](data/new-crates-2027-01-01T18-18-38-936409Z.csv)
+[Full CSV](data/new-crates-2027-01-01T19-21-51-009224Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-01 17:20:38 | [dronerefly-flight-display](https://crates.io/crates/dronerefly-flight-display) | 0.1.0 | 0 | How a drone flight is shown, whatever draws it: the units, the values as text,… |
-| 2027-01-01 17:21:08 | [wigglet-overlay](https://crates.io/crates/wigglet-overlay) | 0.2.0 | 0 | Overlays for wigglet terminal UIs: dialogs, menu bars, context menus, tooltips,… |
-| 2027-01-01 17:21:21 | [lmac](https://crates.io/crates/lmac) | 0.3.4 | 0 | Low-memory Biological Connectivity Analysis |
-| 2027-01-01 17:22:11 | [paisa-storage](https://crates.io/crates/paisa-storage) | 1.0.0 | 0 | In-memory ledger storage with atomic posting, durable idempotency records and a… |
-| 2027-01-01 17:23:05 | [replen-client](https://crates.io/crates/replen-client) | 0.1.0 | 0 | The client that speaks the daemon protocol. |
-| 2027-01-01 17:23:52 | [agent-framework-rust-exporters](https://crates.io/crates/agent-framework-rust-exporters) | 0.1.0 | 0 | Sets up OpenTelemetry for Agent Framework for Rust: OTLP, console, resource and… |
-| 2027-01-01 17:25:49 | [epicradle-mcp-server](https://crates.io/crates/epicradle-mcp-server) | 0.1.0 | 0 | epiCradle as an MCP server: an external agent controls epiCradle through the sa… |
-| 2027-01-01 17:27:58 | [capsid-history](https://crates.io/crates/capsid-history) | 0.1.0-alpha.7 | 0 | The history of a database's clients, and a checker that finds operations which… |
-| 2027-01-01 17:28:31 | [capsid-offsite](https://crates.io/crates/capsid-offsite) | 0.1.0-alpha.7 | 0 | Backups of a Capsid cluster in an S3 bucket: a client for the bucket, sealed pi… |
-| 2027-01-01 17:28:45 | [capsid-check](https://crates.io/crates/capsid-check) | 0.1.0-alpha.7 | 0 | Tests a database that runs on Capsid under faults, and checks what it answered. |
-| 2027-01-01 17:30:16 | [replen-git](https://crates.io/crates/replen-git) | 0.1.0 | 0 | Lanes: worktrees, branches and commit policy. |
-| 2027-01-01 17:30:56 | [gatotkaca-snap-contracts](https://crates.io/crates/gatotkaca-snap-contracts) | 0.4.0 | 0 | Structs and traits shared by the crates of Gatotkaca Snap. Standard library onl… |
-| 2027-01-01 17:31:00 | [gatotkaca-snap-core](https://crates.io/crates/gatotkaca-snap-core) | 0.4.0 | 0 | The core of Gatotkaca Snap: the reactor, sockets and signals, who drives its ti… |
-| 2027-01-01 17:31:27 | [wigglet-data](https://crates.io/crates/wigglet-data) | 0.2.0 | 0 | Data widgets for wigglet terminal UIs: charts, gauges, sparklines, heatmaps, ca… |
-| 2027-01-01 17:31:33 | [paisa-service](https://crates.io/crates/paisa-service) | 1.0.0 | 0 | Transport-independent operations for the Paisa-rs ledger, shared by the REST AP… |
-| 2027-01-01 17:34:03 | [agent-framework-rust-program](https://crates.io/crates/agent-framework-rust-program) | 0.1.0 | 0 | Child processes for the agents of Agent Framework for Rust that run in another… |
-| 2027-01-01 17:35:48 | [epicradle-repl](https://crates.io/crates/epicradle-repl) | 0.1.0 | 0 | Pluggable REPL API for epiCradle: engine traits, limits, permission model and p… |
-| 2027-01-01 17:36:09 | [dawnsight-engine](https://crates.io/crates/dawnsight-engine) | 0.1.0 | 0 | Dawnsight’s Alhazen fork for Rust: plays video and audio from files and HTTP, w… |
-| 2027-01-01 17:37:46 | [replen-kernel](https://crates.io/crates/replen-kernel) | 0.1.0 | 0 | The CPython supervisor, protocol and artifacts. |
-| 2027-01-01 17:38:24 | [waclient-rs](https://crates.io/crates/waclient-rs) | 1.0.0 | 0 | Rust client for the World Anvil (Boromir) public API |
-| 2027-01-01 17:40:45 | [sci-graph](https://crates.io/crates/sci-graph) | 0.1.0 | 0 | Graph algorithms for scientific computing with shared sparse matrices |
-| 2027-01-01 17:41:46 | [wigglet-controls](https://crates.io/crates/wigglet-controls) | 0.2.0 | 0 | Controls for wigglet terminal UIs: buttons, checkboxes, sliders, selects, numbe… |
-| 2027-01-01 17:42:45 | [paisa-api](https://crates.io/crates/paisa-api) | 1.0.0 | 0 | Axum REST API for the Paisa-rs ledger and reconciliation engine |
-| 2027-01-01 17:43:23 | [agent-framework-rust-purview](https://crates.io/crates/agent-framework-rust-purview) | 0.1.0 | 0 | Policies of Microsoft Purview for Agent Framework for Rust |
-| 2027-01-01 17:44:04 | [noruma-toolcmd](https://crates.io/crates/noruma-toolcmd) | 2.6.0 | 0 | Tools of a noruma agent as commands inside its shell: the supervisor of a comma… |
-| 2027-01-01 17:47:36 | [blinc_sass](https://crates.io/crates/blinc_sass) | 0.7.0 | 0 | Compile Blinc's component stylesheets from SCSS at build time, with shared mixi… |
-| 2027-01-01 17:49:17 | [borsh-bounded-derive](https://crates.io/crates/borsh-bounded-derive) | 0.1.0 | 0 | `#[derive(MaxBorshSize)]` and `#[derive(MaxJsonLen)]` for borsh-bounded |
-| 2027-01-01 17:49:18 | [near-flow-gas](https://crates.io/crates/near-flow-gas) | 0.1.0 | 0 | near-flow's gas cost model and the format of a flow's budget breakdown, shared… |
-| 2027-01-01 17:49:19 | [borsh-bounded](https://crates.io/crates/borsh-bounded) | 0.1.0 | 0 | Borsh types with a maximum serialized size known at compile time |
-| 2027-01-01 17:49:19 | [near-flow-profile](https://crates.io/crates/near-flow-profile) | 0.1.0 | 0 | Gas profiling for near-flow: the flow-gas.lock format and a sandbox-test runner |
-| 2027-01-01 17:49:20 | [cargo-near-flow](https://crates.io/crates/cargo-near-flow) | 0.1.0 | 0 | `cargo near-flow profile`, `budget` and `check-wasm`: measure near-flow contrac… |
-| 2027-01-01 17:50:51 | [near-flow-macros](https://crates.io/crates/near-flow-macros) | 0.1.0 | 0 | Procedural macros for near-flow |
-| 2027-01-01 17:51:45 | [paisa-cli](https://crates.io/crates/paisa-cli) | 1.0.0 | 0 | Command-line front end for the Paisa-rs ledger and reconciliation engine |
-| 2027-01-01 17:52:03 | [wigglet-cli](https://crates.io/crates/wigglet-cli) | 0.2.0 | 0 | A console for command-line tools: prompts, confirmations, choices, spinners, pr… |
-| 2027-01-01 17:52:10 | [testloss](https://crates.io/crates/testloss) | 0.1.0 | 0 | Safeguards the work of AI agents: lists the tests, assertions and contracts a c… |
-| 2027-01-01 17:52:17 | [gateaegis-platform](https://crates.io/crates/gateaegis-platform) | 0.1.1 | 0 | Socket options, admin IPC, signal handling and systemd socket activation for Ga… |
-| 2027-01-01 17:52:18 | [gateaegis-tls](https://crates.io/crates/gateaegis-tls) | 0.1.1 | 0 | TLS policy, SNI certificate resolution and QUIC integration for GateAegis using… |
-| 2027-01-01 17:52:18 | [gateaegis-wasm-sdk](https://crates.io/crates/gateaegis-wasm-sdk) | 0.1.1 | 0 | A no_std guest SDK for sandboxed GateAegis WebAssembly plugins. |
-| 2027-01-01 17:52:22 | [gateaegis-core](https://crates.io/crates/gateaegis-core) | 0.1.1 | 0 | Embed a programmable web server, reverse proxy, load balancer and HTTP cache in… |
-| 2027-01-01 17:52:24 | [gateaegis](https://crates.io/crates/gateaegis) | 0.1.1 | 0 | Standalone Rust web server, reverse proxy and load balancer with HTTP caching a… |
-| 2027-01-01 17:52:49 | [agent-framework-rust-skills](https://crates.io/crates/agent-framework-rust-skills) | 0.1.0 | 0 | Skills of Agent Framework for Rust: instructions, documents and scripts that an… |
-| 2027-01-01 17:52:58 | [tactum](https://crates.io/crates/tactum) | 0.1.0 | 0 | Zero-dependency hybrid input router for canvas apps and games: multi-touch gest… |
-| 2027-01-01 17:53:08 | [replen-delegates](https://crates.io/crates/replen-delegates) | 0.1.0 | 0 | Child runs, their kernels and their briefs. |
-| 2027-01-01 17:55:31 | [desqueezer](https://crates.io/crates/desqueezer) | 1.0.0 | 0 | Desqueeze anamorphic Sony .ARW files into raw .DNG files |
-| 2027-01-01 18:00:15 | [blinc_recorder](https://crates.io/crates/blinc_recorder) | 0.7.0 | 0 | Recording and debugging infrastructure for Blinc applications |
-| 2027-01-01 18:00:20 | [replen-merge](https://crates.io/crates/replen-merge) | 0.1.0 | 0 | The merge queue and its conflict handling. |
-| 2027-01-01 18:00:47 | [blinc](https://crates.io/crates/blinc) | 0.7.0 | 0 | GPU-accelerated, cross-platform UI framework for Rust |
-| 2027-01-01 18:00:55 | [ferroseal-core](https://crates.io/crates/ferroseal-core) | 0.1.0 | 0 | FerroSeal core streaming AEAD encryption engine and .epkg container format impl… |
-| 2027-01-01 18:00:59 | [near-flow](https://crates.io/crates/near-flow) | 0.1.0 | 0 | async/await cross-contract calls for NEAR, on top of near-sdk |
-| 2027-01-01 18:01:32 | [ferroseal-local-kms](https://crates.io/crates/ferroseal-local-kms) | 0.1.0 | 0 | FerroSeal offline key derivation, multi-recipient envelopes, header rotation, a… |
-| 2027-01-01 18:01:58 | [laurel-session-bus](https://crates.io/crates/laurel-session-bus) | 0.1.0 | 0 | Typed D-Bus interfaces of the Laurel wallpaper slideshow, for its server and it… |
-| 2027-01-01 18:02:21 | [ferroseal-crypto-agility](https://crates.io/crates/ferroseal-crypto-agility) | 0.1.0 | 0 | FerroSeal cryptographic agility and hybrid post-quantum key encapsulation (X255… |
-| 2027-01-01 18:02:24 | [wigglet](https://crates.io/crates/wigglet) | 0.2.0 | 0 | A widget framework for terminal UIs: layout, controls, text editing, scrolling,… |
-| 2027-01-01 18:03:44 | [can-opener-core](https://crates.io/crates/can-opener-core) | 0.2.0 | 0 | Clean-room rebuild engine for Can Opener |
-| 2027-01-01 18:03:48 | [ferroseal-cli](https://crates.io/crates/ferroseal-cli) | 0.1.0 | 0 | FerroSeal post-quantum streaming file and archive encryption CLI (.epkg) |
-| 2027-01-01 18:04:02 | [agent-framework-rust-mcp](https://crates.io/crates/agent-framework-rust-mcp) | 0.1.0 | 0 | Tools, prompts and skills of MCP servers for Agent Framework for Rust |
-| 2027-01-01 18:04:12 | [can-opener](https://crates.io/crates/can-opener) | 0.2.0 | 0 | Turn closed source into open source |
-| 2027-01-01 18:04:49 | [ferroseal-wasm](https://crates.io/crates/ferroseal-wasm) | 0.1.0 | 0 | FerroSeal WebAssembly (wasm32-unknown-unknown) bindings for post-quantum .epkg… |
-| 2027-01-01 18:05:44 | [brink-frontend-ink](https://crates.io/crates/brink-frontend-ink) | 0.0.17 | 0 | Lowers parsed .ink files to the IR that the brink compiler works on |
-| 2027-01-01 18:05:45 | [brink-frontend-native](https://crates.io/crates/brink-frontend-native) | 0.0.17 | 0 | Lowers parsed .brink files to the IR that the brink compiler works on, and prin… |
-| 2027-01-01 18:05:46 | [brink-tools-native](https://crates.io/crates/brink-tools-native) | 0.0.17 | 0 | The parts of brink's editor tools that read and write .brink text: its formatte… |
-| 2027-01-01 18:05:47 | [brink-source-info](https://crates.io/crates/brink-source-info) | 0.0.17 | 0 | What an editor shows about ink and brink source lines: colours, line roles and… |
-| 2027-01-01 18:05:47 | [brink-tools-ink](https://crates.io/crates/brink-tools-ink) | 0.0.17 | 0 | The parts of brink's editor tools that read and write .ink text: its formatter,… |
-| 2027-01-01 18:07:41 | [replen-plan](https://crates.io/crates/replen-plan) | 0.1.0 | 0 | The plan store, its schema and validation. |
-| 2027-01-01 18:09:52 | [rsewah](https://crates.io/crates/rsewah) | 0.1.0 | 0 | Compressed bitmaps (bitsets) in the 32-bit and 64-bit EWAH formats |
-| 2027-01-01 18:10:58 | [near-flow-ext-nep](https://crates.io/crates/near-flow-ext-nep) | 0.1.0 | 0 | near-flow interfaces for NEAR's NEPs: NEP-141, NEP-145, NEP-171 and NEP-245 |
-| 2027-01-01 18:12:37 | [gapless](https://crates.io/crates/gapless) | 1.0.0 | 0 | How many samples to skip at the start and at the end of an MP3, M4A, Opus or Vo… |
-| 2027-01-01 18:12:41 | [wigglet-inspect](https://crates.io/crates/wigglet-inspect) | 0.2.0 | 0 | The inspector of wigglet terminal apps, the screen of `wigglet inspect`: the wi… |
-| 2027-01-01 18:13:55 | [paisa-rs](https://crates.io/crates/paisa-rs) | 1.0.0 | 0 | A double-entry ledger and three-way reconciliation engine in Rust, with determi… |
-| 2027-01-01 18:14:18 | [agent-framework-rust-telemetry](https://crates.io/crates/agent-framework-rust-telemetry) | 0.1.0 | 0 | Telemetry of Agent Framework for Rust: spans, measurements and messages with th… |
-| 2027-01-01 18:15:01 | [funxbrowser](https://crates.io/crates/funxbrowser) | 0.1.0 | 0 | Cross-platform WebView rendering library with a Chromium (CEF) backend on Linux |
-| 2027-01-01 18:15:58 | [crossfade](https://crates.io/crates/crossfade) | 1.0.0 | 0 | Joins two sounds without a dip or a jump in the volume: measures how alike they… |
-| 2027-01-01 18:17:06 | [trimerge](https://crates.io/crates/trimerge) | 1.0.0 | 0 | Three-way merge of JSON: joins the changes of two people to the same data, with… |
-| 2027-01-01 18:17:26 | [clx-protocol](https://crates.io/crates/clx-protocol) | 0.0.0 | 0 | Placeholder. The first real version will be published from github.com/jdx/clx. |
-| 2027-01-01 18:17:37 | [capsid-sim](https://crates.io/crates/capsid-sim) | 0.1.0-alpha.7 | 0 | Runs a Capsid cluster in one process, with a real leader and workers whose sand… |
-| 2027-01-01 18:17:57 | [wavezoom](https://crates.io/crates/wavezoom) | 1.0.0 | 0 | The lowest, the highest and the energy of any piece of a sound, to draw its wav… |
+| 2027-01-01 18:18:45 | [jlip](https://crates.io/crates/jlip) | 0.1.0 | 0 | JLIP serial control and transport status for JVC video cassette recorders |
+| 2027-01-01 18:18:47 | [jlipctl](https://crates.io/crates/jlipctl) | 0.1.0 | 0 | Command-line control of JVC VCRs via JLIP |
+| 2027-01-01 18:18:51 | [labelfit](https://crates.io/crates/labelfit) | 1.0.0 | 0 | Places the labels of the points of a chart or a map, so that none covers anothe… |
+| 2027-01-01 18:19:19 | [asciidocr-markdown](https://crates.io/crates/asciidocr-markdown) | 0.7.2 | 0 | Converts Markdown with asciidocr's backends (DOCX, HTML and others); in develop… |
+| 2027-01-01 18:20:58 | [near-flow-ext-mpc-signer](https://crates.io/crates/near-flow-ext-mpc-signer) | 0.1.0 | 0 | near-flow interface for NEAR's MPC signer (chain signatures) |
+| 2027-01-01 18:23:07 | [wigglet-mermaid](https://crates.io/crates/wigglet-mermaid) | 0.2.0 | 0 | Mermaid diagrams for the terminal: flowcharts, sequence, class, state, ER and G… |
+| 2027-01-01 18:23:14 | [replen-graph](https://crates.io/crates/replen-graph) | 0.1.0 | 0 | The derived code graph: schema, queries, labels. |
+| 2027-01-01 18:23:39 | [agent-framework-rust-engine](https://crates.io/crates/agent-framework-rust-engine) | 0.1.0 | 0 | The tool loop of Agent Framework for Rust: model calls, tool calls, limits, mid… |
+| 2027-01-01 18:25:09 | [watchtower-crash](https://crates.io/crates/watchtower-crash) | 0.1.0 | 0 | Watchtower crash reporter for desktop Rust apps: panics, native minidumps, brea… |
+| 2027-01-01 18:26:48 | [blinc_noise](https://crates.io/crates/blinc_noise) | 0.1.0 | 0 | Fast noise functions for creative coding — Perlin, fractal Brownian motion, and… |
+| 2027-01-01 18:27:53 | [shipmantis](https://crates.io/crates/shipmantis) | 0.1.0 | 0 | Async Mantis client for queries, live snapshots, files, auth and analytics |
+| 2027-01-01 18:27:55 | [tauri-plugin-watchtower](https://crates.io/crates/tauri-plugin-watchtower) | 0.1.0 | 0 | Watchtower for Tauri 2: panics, native and webview crashes, breadcrumbs, consen… |
+| 2027-01-01 18:28:39 | [garba_guessing_game](https://crates.io/crates/garba_guessing_game) | 0.1.0 | 0 | A fun game where you guess what number the computer has chosen. |
+| 2027-01-01 18:29:46 | [keepeol](https://crates.io/crates/keepeol) | 1.0.0 | 0 | Edits a text file with \n and gives back to each line the end that it had, \r\n… |
+| 2027-01-01 18:30:42 | [replen-canvas](https://crates.io/crates/replen-canvas) | 0.1.0 | 0 | JSON Canvas export of the graph. |
+| 2027-01-01 18:31:24 | [seedx-colors](https://crates.io/crates/seedx-colors) | 0.1.0 | 0 | Tailwind-inspired color palette plugin for Seedx |
+| 2027-01-01 18:31:49 | [ngui-clipboard](https://crates.io/crates/ngui-clipboard) | 0.1.0 | 0 | ngui text and image clipboard |
+| 2027-01-01 18:31:50 | [ngui-geom](https://crates.io/crates/ngui-geom) | 0.1.0 | 0 | ngui geometry and color vocabulary |
+| 2027-01-01 18:31:57 | [ngui-icons](https://crates.io/crates/ngui-icons) | 0.1.0 | 0 | Embedded icon sets for ngui |
+| 2027-01-01 18:32:04 | [ngui-macros](https://crates.io/crates/ngui-macros) | 0.1.0 | 0 | ngui proc macros |
+| 2027-01-01 18:32:11 | [ngui-platform](https://crates.io/crates/ngui-platform) | 0.1.0 | 0 | ngui native desktop services: file dialogs and notifications |
+| 2027-01-01 18:32:33 | [ayna](https://crates.io/crates/ayna) | 0.5.0 | 0 | A small VNC server for Windows, encrypted on the network |
+| 2027-01-01 18:33:06 | [agent-framework-rust-agent](https://crates.io/crates/agent-framework-rust-agent) | 0.1.0 | 0 | Agents of Agent Framework for Rust: sessions and where they are kept, the histo… |
+| 2027-01-01 18:33:44 | [wigglet-ssh](https://crates.io/crates/wigglet-ssh) | 0.2.0 | 0 | Serves wigglet terminal apps to SSH clients: a server with key and password log… |
+| 2027-01-01 18:34:16 | [candbc-batch](https://crates.io/crates/candbc-batch) | 0.1.0 | 0 | DBC subset parser with precompiled batch and streaming CAN signal codec |
+| 2027-01-01 18:35:49 | [blinc_portal_ui](https://crates.io/crates/blinc_portal_ui) | 0.1.0 | 0 | Immediate-mode widget toolkit for canvas closures. Drives widgets and free-form… |
+| 2027-01-01 18:35:57 | [behemoth-libxc-src](https://crates.io/crates/behemoth-libxc-src) | 0.1.0 | 0 | Bundled Libxc with fourth derivatives enabled for Behemoth-QC |
+| 2027-01-01 18:36:26 | [blinc_node_editor](https://crates.io/crates/blinc_node_editor) | 0.1.1 | 0 | Renamed to blinc_node_graph. This crate re-exports it. |
+| 2027-01-01 18:36:42 | [blinc_game_kit](https://crates.io/crates/blinc_game_kit) | 0.1.1 | 0 | glTF 2.0 loading and skeletal animation for Blinc |
+| 2027-01-01 18:36:57 | [blinc_lottie](https://crates.io/crates/blinc_lottie) | 0.1.0 | 0 | Lottie animation player for Blinc sketches — implements blinc_canvas_kit's Play… |
+| 2027-01-01 18:37:21 | [rsnetwork-rsasync](https://crates.io/crates/rsnetwork-rsasync) | 0.1.0 | 0 | HTTP/1.1, HTTP/2, HTTP/3, QUIC and TLS on the local workers and the movable poo… |
+| 2027-01-01 18:37:22 | [rsnetwork-tokio](https://crates.io/crates/rsnetwork-tokio) | 0.1.0 | 0 | HTTP/1.1, HTTP/2, HTTP/3, QUIC and TLS on the Tokio runtime of your application. |
+| 2027-01-01 18:38:22 | [replen-extract](https://crates.io/crates/replen-extract) | 0.1.0 | 0 | Tree-sitter extraction, the approximate tier. |
+| 2027-01-01 18:39:30 | [kira-umi](https://crates.io/crates/kira-umi) | 0.1.0 | 0 | Exact molecular identifier grouping and counting |
+| 2027-01-01 18:39:30 | [behemoth-libecpint-sys](https://crates.io/crates/behemoth-libecpint-sys) | 0.1.0 | 0 | Bundled libecpint with a C bridge and Rust bindings for scalar ECP integrals an… |
+| 2027-01-01 18:40:59 | [yearless](https://crates.io/crates/yearless) | 1.0.0 | 0 | Finds the year of the dates of a log that do not have it, such as Dec 31 23:59:… |
+| 2027-01-01 18:42:41 | [helixdraw-ir](https://crates.io/crates/helixdraw-ir) | 0.1.0 | 0 | Drawing instructions, styles and font resources for HelixDraw |
+| 2027-01-01 18:42:44 | [helixdraw-geometry](https://crates.io/crates/helixdraw-geometry) | 0.1.0 | 0 | Path geometry, paint bounds and marker placement for HelixDraw |
+| 2027-01-01 18:42:46 | [helixdraw-typeset](https://crates.io/crates/helixdraw-typeset) | 0.1.0 | 0 | Text, formula, list and table typesetting for HelixDraw |
+| 2027-01-01 18:42:49 | [helixdraw-render](https://crates.io/crates/helixdraw-render) | 0.1.0 | 0 | SVG, HTML, PDF, PNG and terminal writers for HelixDraw drawings |
+| 2027-01-01 18:42:50 | [helixdraw](https://crates.io/crates/helixdraw) | 0.1.0 | 0 | 2D graphics and typesetting for text, formulas and scientific figures |
+| 2027-01-01 18:43:48 | [gaud_macros](https://crates.io/crates/gaud_macros) | 0.1.0 | 0 | Internal crate. Use `gaud` instead. |
+| 2027-01-01 18:43:58 | [wigglet-state](https://crates.io/crates/wigglet-state) | 0.2.0 | 0 | External stores for wigglet terminal UIs: one subscription shared by a subtree,… |
+| 2027-01-01 18:43:58 | [gaud](https://crates.io/crates/gaud) | 0.1.0 | 0 | Lazy HTML templates that stay cheap to compile. |
+| 2027-01-01 18:44:15 | [agent-framework-rust-agent-hooks](https://crates.io/crates/agent-framework-rust-agent-hooks) | 0.1.0 | 0 | The agent hooks contract (AGENT-HOOKS-0.1) as middleware of Agent Framework for… |
+| 2027-01-01 18:46:11 | [behemoth-qc](https://crates.io/crates/behemoth-qc) | 0.1.0 | 0 | Molecular electronic structure, gradients and vibrational analysis in Rust |
+| 2027-01-01 18:50:41 | [uxv-macros](https://crates.io/crates/uxv-macros) | 0.1.0 | 0 | The `#[derive(Uxv)]` of uxv. |
+| 2027-01-01 18:50:42 | [uxv](https://crates.io/crates/uxv) | 0.1.0 | 0 | One struct for JSON, its rules and its JSON Schema. Reading checks, and every m… |
+| 2027-01-01 18:51:53 | [reprlib](https://crates.io/crates/reprlib) | 1.0.0 | 0 | Shortens the output of Debug from the inside: long lists, long texts and deep v… |
+| 2027-01-01 18:53:44 | [flux-trace](https://crates.io/crates/flux-trace) | 0.1.0 | 0 | Dialect-tagged FLUX execution-trace records: a neutral step format plus an opco… |
+| 2027-01-01 18:53:47 | [agent-framework-rust-claude](https://crates.io/crates/agent-framework-rust-claude) | 0.1.0 | 0 | An agent on top of the Claude Code program in Agent Framework for Rust |
+| 2027-01-01 18:53:52 | [replen-labels](https://crates.io/crates/replen-labels) | 0.1.0 | 0 | The label registry and the semantic router. |
+| 2027-01-01 18:54:16 | [wigglet-test](https://crates.io/crates/wigglet-test) | 0.2.0 | 0 | Tests for wigglet terminal apps with no sleeps: the real app on a terminal in m… |
+| 2027-01-01 18:57:22 | [replen-bridge](https://crates.io/crates/replen-bridge) | 0.1.0 | 0 | The typed RPC between Python and Rust. |
+| 2027-01-01 19:02:45 | [fingerpost](https://crates.io/crates/fingerpost) | 0.1.0 | 0 | CLI and MCP server for reading, searching, and editing long Markdown documents… |
+| 2027-01-01 19:02:50 | [agent-framework-rust-copilotstudio](https://crates.io/crates/agent-framework-rust-copilotstudio) | 0.1.0 | 0 | An agent of Microsoft Copilot Studio in Agent Framework for Rust |
+| 2027-01-01 19:04:29 | [wigglet-tokio](https://crates.io/crates/wigglet-tokio) | 0.2.0 | 0 | Tokio for wigglet terminal UIs: tasks aborted when their widget unmounts, strea… |
+| 2027-01-01 19:06:44 | [inkcue](https://crates.io/crates/inkcue) | 0.1.0 | 0 | Visual text style and color detection from PDF and scanned page image crops. |
+| 2027-01-01 19:08:37 | [debink](https://crates.io/crates/debink) | 0.1.0 | 0 | Decoder for Bink 1 video files (.bik), ported from FFmpeg |
+| 2027-01-01 19:10:04 | [ancestor](https://crates.io/crates/ancestor) | 1.0.0 | 0 | Ancestor at a depth, fork point and reorganization path in a growing tree of bl… |
+| 2027-01-01 19:10:30 | [nisse-core](https://crates.io/crates/nisse-core) | 0.1.0 | 0 | Core state store, validation, and IPC types for the nisse self-hosted web app r… |
+| 2027-01-01 19:10:31 | [nisse-static-site-wrapper](https://crates.io/crates/nisse-static-site-wrapper) | 0.1.0 | 0 | Pack any directory of static HTML/CSS/JS assets into a single nisse-compatible… |
+| 2027-01-01 19:10:33 | [nisse-sandbox](https://crates.io/crates/nisse-sandbox) | 0.1.0 | 0 | Hardened gVisor (runsc) OCI sandbox manager and distroless rootfs setup for nis… |
+| 2027-01-01 19:10:35 | [nisse-runtime](https://crates.io/crates/nisse-runtime) | 0.1.0 | 0 | Deploy, pre-deploy health check, rollback, and online SQLite backup orchestrato… |
+| 2027-01-01 19:10:37 | [nisse](https://crates.io/crates/nisse) | 0.1.0 | 0 | Self-hosted single-binary + SQLite web app runtime powered by hardened gVisor s… |
+| 2027-01-01 19:11:57 | [truthsayer](https://crates.io/crates/truthsayer) | 0.1.1 | 0 | Check the numbers in your Markdown docs against the data files they come from |
+| 2027-01-01 19:13:00 | [blinc_node_graph](https://crates.io/crates/blinc_node_graph) | 0.1.0 | 0 | Metadata-driven node-graph editor toolkit over blinc_canvas_kit: typed ports, b… |
+| 2027-01-01 19:13:21 | [replen-lsp](https://crates.io/crates/replen-lsp) | 0.1.0 | 0 | Language servers: sessions, backends, diagnostics. |
+| 2027-01-01 19:13:39 | [agent-framework-rust-foundry](https://crates.io/crates/agent-framework-rust-foundry) | 0.1.0 | 0 | Models, agents and services of Microsoft Foundry for Agent Framework for Rust |
+| 2027-01-01 19:14:41 | [wigglet-web](https://crates.io/crates/wigglet-web) | 0.2.0 | 0 | Runs a wigglet terminal app in the browser: the app, a terminal emulator and a… |
+| 2027-01-01 19:15:01 | [chonkstore-storage](https://crates.io/crates/chonkstore-storage) | 0.0.1 | 0 | Reads and adds objects in a cloud storage bucket, never overwriting; the storag… |
+| 2027-01-01 19:15:12 | [chonkstore](https://crates.io/crates/chonkstore) | 0.0.1 | 0 | Keeps data too large for git in a bucket, named by its sha256, with lock files… |
+| 2027-01-01 19:16:00 | [rehearsal-stage](https://crates.io/crates/rehearsal-stage) | 0.1.0 | 0 | The page's half of a stage, which rehearsal resets an application through. |
+| 2027-01-01 19:16:31 | [rehearsal-leptos08](https://crates.io/crates/rehearsal-leptos08) | 0.1.0 | 0 | Reset a Leptos application in place between the browser tests of rehearsal. |
+| 2027-01-01 19:17:54 | [rusty_bincode_derive](https://crates.io/crates/rusty_bincode_derive) | 0.3.0 | 0 | Derive macros for rusty_bincode |
+| 2027-01-01 19:18:02 | [rusty_bincode](https://crates.io/crates/rusty_bincode) | 0.3.0 | 0 | Compact binary serialization in the bincode 2 wire format: a maintained, instru… |
+| 2027-01-01 19:19:07 | [flaresolver-browser](https://crates.io/crates/flaresolver-browser) | 0.1.0 | 0 | Chromium CDP client and Cloudflare challenge loop for flaresolver |
+| 2027-01-01 19:19:08 | [flaresolver-protocol](https://crates.io/crates/flaresolver-protocol) | 0.1.0 | 0 | FlareSolverr 3.5.2 JSON protocol types for flaresolver |
+| 2027-01-01 19:19:09 | [flaresolver](https://crates.io/crates/flaresolver) | 0.1.0 | 0 | FlareSolverr 3.5.2 compatible proxy server (Rust) |
+| 2027-01-01 19:20:43 | [replen-orchestrator](https://crates.io/crates/replen-orchestrator) | 0.1.0 | 0 | The transition table and the stuck detector. |
 
 ## Data source
 
