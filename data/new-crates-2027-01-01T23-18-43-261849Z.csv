@@ -1,0 +1,73 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T22:22:17.44641Z,dnsr-proto,0.1.0,0,0,https://github.com/mata-my/dnsr,"Runtime-independent DNS fundamental types, resource limits, and wire protocol primitives."
+2027-01-01T22:22:19.538044Z,dnsr-testkit,0.1.0,0,0,https://github.com/mata-my/dnsr,"Deterministic testing infrastructure for dnsr: virtual clock, seeded RNG, event recorder, and resource budgets."
+2027-01-01T22:22:24.805559Z,dnsr-cache,0.1.0,0,0,https://github.com/mata-my/dnsr,"Runtime-independent positive, RFC 2308 negative, and RFC 9520 failure DNS caches with deterministic clock support."
+2027-01-01T22:22:32.322664Z,dnsr-dnssec,0.1.0,0,0,https://github.com/mata-my/dnsr,DNSSEC and RFC 8945 TSIG cryptographic authentication primitives for dnsr.
+2027-01-01T22:22:40.380228Z,dnsr-net,0.1.0,0,0,https://github.com/mata-my/dnsr,"DNS transport contracts, RFC 7766 TCP framing, async UDP transport, and deterministic in-memory transport for dnsr."
+2027-01-01T22:23:51.534157Z,agent-framework-rust-workflows,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Graph workflows of Agent Framework for Rust: executors, edges, rounds, checkpoints, requests to a person"
+2027-01-01T22:23:58.960519Z,crake-browser,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-browser,"Web pages in the system's own browser, without leaving the app."
+2027-01-01T22:25:43.602317Z,fita-survive,0.1.0,0,0,https://github.com/Fita-data/fita,Survivorship and golden record values for Fita
+2027-01-01T22:28:07.19Z,refine-demand,0.1.0,0,0,https://github.com/SuperInstance/refine-demand,"Build an occupancy-boundary demand set, refine only named tiles, and receipt the demand bytes."
+2027-01-01T22:28:23.501125Z,dnsr-observe,0.1.0,0,0,https://github.com/mata-my/dnsr,"Lock-free DNS metrics, bounded operational events, and Prometheus exposition for dnsr."
+2027-01-01T22:30:14.123863Z,wcol-exec,0.3.0,0,0,https://github.com/davidgtonge/wcol,"Internal to WCOL, with no promises. Execution: the stream pool's tasks, the kernels they call, their programs, ports and spill, and the Wasm exports"
+2027-01-01T22:32:40.857191Z,lingocon,0.0.1,0,0,https://github.com/alexcircuits/lingocon,"Languages made on LingoCon, the studio for constructed languages, in Rust. Holds the name; the library follows."
+2027-01-01T22:32:42.596474Z,agent-framework-rust-a2a,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"The A2A protocol for Agent Framework for Rust: remote agents, and agents that others can call"
+2027-01-01T22:33:03.1984Z,aur-resolver,1.0.0,0,0,https://github.com/pfeifferj/aur-depends,"Dependency resolution and update checks for Arch Linux repositories, PKGBUILDs and the AUR"
+2027-01-01T22:33:22.802555Z,replen-routing,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Model selection from criteria, with a recorded reason."
+2027-01-01T22:34:32.47689Z,crake-background,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-background,"Work that the system wakes the app up for, while nobody has it open."
+2027-01-01T22:35:36.697545Z,sortnet-mlir,1.0.0,0,0,https://github.com/HJLebbink/sortnet-mlir,"A fast drop-in replacement for sort_unstable on slices of integers and floats, and a sort of keys with values: ready AVX-512, AVX2, SSE4.2, NEON and SVE2 code, generated from sorting networks with ML…"
+2027-01-01T22:35:56.719326Z,fita-config,0.1.0,0,0,https://github.com/Fita-data/fita,Loads and validates Fita projects
+2027-01-01T22:38:23.256227Z,dnsr-policy,0.1.0,0,0,https://github.com/mata-my/dnsr,"Runtime-independent protective DNS policy compiler, exact/suffix/CIDR matcher, explainable decisions, and atomic reload."
+2027-01-01T22:38:31.851621Z,tile-splat,0.1.0,0,0,https://github.com/SuperInstance/tile-splat,Splat occupancy and constraint cells into NVFP4 VEC16_UE4M3 tile shape on CPU.
+2027-01-01T22:38:50.144865Z,kyno-tun,0.6.0,0,0,https://github.com/kynocdn/kynotun,"Kyno tunnel protocol and client: QUIC, with a WebSocket/TCP fallback"
+2027-01-01T22:40:32.578857Z,wcol-plan,0.3.0,0,0,https://github.com/davidgtonge/wcol,"Internal to WCOL, with no promises. WCOL coordinator planner (SQL parser, logical and physical planning)"
+2027-01-01T22:40:34.271578Z,replen-shell,0.1.0,0,0,https://github.com/replen-harness/replen-base,The shell parser: what the shell will actually run.
+2027-01-01T22:42:48.840564Z,agent-framework-rust-declarative,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Agents and workflows from YAML for Agent Framework for Rust
+2027-01-01T22:45:06.743408Z,crake-mapbox,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-mapbox,A wrapper around Mapbox's iOS SDK.
+2027-01-01T22:46:16.422563Z,fita-export,0.1.0,0,0,https://github.com/Fita-data/fita,"Export of Fita golden records to Parquet, Excel, CSV and dbt"
+2027-01-01T22:47:54.310801Z,replen-skills,0.1.0,0,0,https://github.com/replen-harness/replen-base,"The SKILL.toml catalog, overlays and clean room."
+2027-01-01T22:48:24.636545Z,dnsr-zone,0.1.0,0,0,https://github.com/mata-my/dnsr,"Zone data model, RRset invariants, master file parsing, validation, and immutable snapshots for dnsr."
+2027-01-01T22:48:57.066413Z,nmea-course,0.1.0,0,0,https://github.com/SuperInstance/nmea-course,"Lift NMEA 0183 VTG, HDT, and GLL sentences into ground facts with source identity."
+2027-01-01T22:49:18.405442Z,dunlin-providers,0.1.0,0,0,,"The provider gateway of Zeroth: one adapter per wire, the model catalog and the credential policy"
+2027-01-01T22:50:46.769946Z,wcol-host,0.3.0,0,0,https://github.com/davidgtonge/wcol,"Internal to WCOL, with no promises. The native host: runs one planned graph's tasks in this process, with its file I/O, memory budget and measurements"
+2027-01-01T22:50:50.038956Z,veynt,0.1.2,0,0,https://github.com/veynt-for-developers/sdk-rust,"Veynt customer access, release delivery and server SDK"
+2027-01-01T22:50:56.04772Z,kitfox-derive,0.1.0,0,0,https://github.com/ChaosAssembler/kitfox,Proc-macro derives and attributes for kitfox
+2027-01-01T22:51:58.304221Z,mtlsmgr,0.1.0,0,0,https://github.com/ThomasHabets/mtlsmgr,mTLS client cert manager
+2027-01-01T22:52:00.756804Z,kitfox,0.1.0,0,0,https://github.com/ChaosAssembler/kitfox,Type-safe dependency injection with cyclic dependency support
+2027-01-01T22:52:24.590624Z,networkwatch,0.2.0,0,0,,Desktop connection monitor and per-peer firewall controls for Linux
+2027-01-01T22:52:47.893328Z,dunlin-context,0.1.0,0,0,,The pure conversation context assembly for Zeroth
+2027-01-01T22:53:19.000793Z,dunlin-tools-bash,0.1.0,0,0,https://github.com/dhjfgks/zzz,"The bash tool family: commands, sessions and their live output"
+2027-01-01T22:53:28.511954Z,agent-framework-rust-durable,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Durable agents and workflows on the Durable Task Scheduler for Agent Framework for Rust
+2027-01-01T22:53:45.419718Z,snelsort,1.0.0,0,0,https://github.com/HJLebbink/snelsort,A faster drop-in replacement for the sort of uutils coreutils on Linux.
+2027-01-01T22:55:08.781672Z,teksilo-gpu,0.34.0,0,0,https://github.com/FernTech-EU/teksilo.git,"GpuView for Teksilo: a widget an application draws with wgpu, in the window's own pass and only when it asks to."
+2027-01-01T22:55:32.019301Z,teksilo-gpu-kit,0.34.0,0,0,https://github.com/FernTech-EU/teksilo.git,"Cameras, lines, meshes, picking and input for an application that draws in Teksilo's GpuView."
+2027-01-01T22:55:40.468828Z,crake-health,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-health,A wrapper around Apple's HealthKit and WorkoutKit.
+2027-01-01T22:56:24.915168Z,fita-match,0.1.0,0,0,https://github.com/Fita-data/fita,Matching and clustering for Fita
+2027-01-01T22:56:33.032415Z,rustycop,0.0.1,0,0,https://github.com/dpep/rustycop,A very fast RuboCop replacement with a plugin API for custom cops
+2027-01-01T22:58:23.725337Z,dnsr-proxy,0.1.0,0,0,https://github.com/mata-my/dnsr,"Runtime-independent DNS traffic proxy with backend pools, routing policies, health checks, admission quotas, and graceful draining."
+2027-01-01T22:59:12.469546Z,dunlin-kernel,0.1.0,0,0,,The sealed reply protocol of Zeroth
+2027-01-01T22:59:21.547526Z,nmea-mwv,0.1.0,0,0,https://github.com/SuperInstance/nmea-mwv,Lift NMEA 0183 MWV wind sentences into ground facts with source identity.
+2027-01-01T23:01:00.250581Z,odeyohd,0.2.0,0,0,https://github.com/MohannedAbbas/odeyoh,Resident dictation daemon and control socket for odeyoh
+2027-01-01T23:01:03.777103Z,wcol-engine,0.3.0,0,0,https://github.com/davidgtonge/wcol,"An embeddable SQL query engine over Parquet, CSV and Arrow, within a memory budget. Its library is called wcol"
+2027-01-01T23:03:12.582023Z,replen-store,0.1.0,0,0,https://github.com/replen-harness/replen-base,"The append-only event store, projections and replay."
+2027-01-01T23:03:46.341581Z,agent-framework-rust-cosmos,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Chat history, memory, checkpoints and vectors in Azure Cosmos DB for Agent Framework for Rust"
+2027-01-01T23:06:41.336761Z,fita-engine,0.1.0,0,0,https://github.com/Fita-data/fita,Runs Fita projects end to end
+2027-01-01T23:08:09.617633Z,replen-session,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Session state as a projection, and resume."
+2027-01-01T23:08:24.073241Z,dnsr-recursor,0.1.0,0,0,https://github.com/mata-my/dnsr,"Deterministic iterative DNS recursor with RFC 9156 QNAME minimisation, caching, and DNSSEC validation."
+2027-01-01T23:08:40.117293Z,dunlin,0.1.0,0,0,,"An embeddable agent core: sessions, tools and model transports, without a terminal"
+2027-01-01T23:10:00.719087Z,s3-memory,0.1.0,0,0,https://github.com/wavey-ai/s3-memory,In-memory S3-compatible HTTP server for tests
+2027-01-01T23:10:21.105764Z,transcribe-mock,0.1.0,0,0,https://github.com/wavey-ai/aws-mocks,Loopback deterministic speech fixture standing in for AWS Transcribe
+2027-01-01T23:11:17.760604Z,wcol-arrow,0.3.0,0,0,https://github.com/davidgtonge/wcol,WCOL's answers as record batches of the `arrow` crates
+2027-01-01T23:11:19.975487Z,shine-gui,0.0.1,0,0,https://github.com/tokhirceo/ShineGUI,"A small, composable native GUI framework for Rust"
+2027-01-01T23:11:39.847626Z,soundkit-gif,0.14.0,0,0,https://github.com/wavey-ai/soundkit,"Clean-room, zero-unsafe, high-throughput multi-threaded GIF87a/GIF89a decoder for SoundKit."
+2027-01-01T23:12:19.351859Z,roadhouse,0.1.0,0,0,https://github.com/89jobrien/homeserver,"Provisioning, backup, health check and remote control tools for an always-on home server"
+2027-01-01T23:12:58.20876Z,agent-framework-rust-hosting,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"The parts that each server around an agent of Agent Framework for Rust needs: owners, sessions, runs, events and errors"
+2027-01-01T23:16:30.765782Z,checking-protocol,0.1.0,0,0,https://github.com/wc0x2c/checking,Wire format of the telemetry frames that the sender sends to the GUI
+2027-01-01T23:16:31.601743Z,checking-fuel,0.1.0,0,0,https://github.com/wc0x2c/checking,Fuel strategy calculations
+2027-01-01T23:16:32.553453Z,checking-iracingio,0.1.0,0,0,https://github.com/wc0x2c/checking,Read iRacing telemetry from shared memory and send it over TCP
+2027-01-01T23:16:34.470572Z,checking-cli,0.1.0,0,0,https://github.com/wc0x2c/checking,GUI for iRacing fuel strategy
+2027-01-01T23:16:58.850815Z,fita-mcp,0.1.0,0,0,https://github.com/Fita-data/fita,"The MCP server of Fita: golden records for AI agents, read only"
+2027-01-01T23:17:08.294323Z,fita-tui,0.1.0,0,0,https://github.com/Fita-data/fita,The terminal review screen of Fita
+2027-01-01T23:17:49.57483Z,replen-ui,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Shared Rust UI model: scene tree, themes, layout and semantic actions."
+2027-01-01T23:18:24.740353Z,dnsr-resolver,0.1.0,0,0,https://github.com/mata-my/dnsr,"Embedded stub/forwarding DNS resolver with profile isolation, upstream failover, search domains, and in-flight coalescing."
+2027-01-01T23:18:39.250658Z,dunlin-acp,0.1.0,0,0,,ACP (Agent Client Protocol) adapter for the dunlin agent core
