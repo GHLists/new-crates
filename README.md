@@ -8,86 +8,72 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 05:20 UTC
+## Latest list — 2027-01-01 06:18 UTC
 
-New crates published between 2027-01-01 04:19 UTC and 2027-01-01 05:20 UTC.
+New crates published between 2027-01-01 05:20 UTC and 2027-01-01 06:18 UTC.
 
-[Full CSV](data/new-crates-2027-01-01T05-20-17-376933Z.csv)
+[Full CSV](data/new-crates-2027-01-01T06-18-55-957193Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-01 04:20:41 | [warpin-metering](https://crates.io/crates/warpin-metering) | 0.1.0 | 0 | Pure-computation usage metering, mutually-exclusive LLM/tool normalization, imm… |
-| 2027-01-01 04:21:14 | [warpin-billing-ledger](https://crates.io/crates/warpin-billing-ledger) | 0.1.0 | 0 | Immutable double-entry billing ledger, FEFO credit buckets, turn budget reserva… |
-| 2027-01-01 04:21:29 | [agentengine-voice](https://crates.io/crates/agentengine-voice) | 0.1.0 | 0 | Speech between microphones, packets and the mixer |
-| 2027-01-01 04:26:04 | [ts-sabi](https://crates.io/crates/ts-sabi) | 0.0.1 | 0 | A TypeScript compiler written in Rust (early placeholder; install from the repo… |
-| 2027-01-01 04:27:14 | [corexml-linking](https://crates.io/crates/corexml-linking) | 0.1.0 | 0 | [Preview Companion] Bounded, zero-unsafe W3C XLink 1.0/1.1 graph traversal, XPo… |
-| 2027-01-01 04:28:03 | [reforge-aa-mult-mount](https://crates.io/crates/reforge-aa-mult-mount) | 0.1.0 | 0 | Reconstruct profile arguments and expected outcomes for Debian AppArmor overlap… |
-| 2027-01-01 04:30:41 | [devils-seat](https://crates.io/crates/devils-seat) | 0.1.0 | 0 | Zero-dep contest ledger: no claim ships without its strongest sealed attack; ha… |
-| 2027-01-01 04:31:43 | [agentengine-cli](https://crates.io/crates/agentengine-cli) | 0.1.0 | 0 | The program with which agents make, run, inspect and test games |
-| 2027-01-01 04:34:11 | [carb-kernels](https://crates.io/crates/carb-kernels) | 1.0.0-alpha.2 | 0 | Pixel loops of the carb painter: one source for NEON, SSE2 and wasm, the same b… |
-| 2027-01-01 04:34:20 | [carb-core](https://crates.io/crates/carb-core) | 1.0.0-alpha.2 | 0 | The core of `carb`, a small no_std UI: a screen is plain Rust functions, only w… |
-| 2027-01-01 04:34:30 | [carb-bake](https://crates.io/crates/carb-bake) | 1.0.0-alpha.2 | 0 | What an app is made of besides its code, made by cargo itself before each build… |
-| 2027-01-01 04:34:42 | [cargo-carb](https://crates.io/crates/cargo-carb) | 1.0.0-alpha.2 | 0 | `cargo carb`: from the sources of an app to a file one can install or send, for… |
-| 2027-01-01 04:34:52 | [carb-store](https://crates.io/crates/carb-store) | 1.0.0-alpha.2 | 0 | What an app keeps between its runs: tables, and whatever is put into one is on… |
-| 2027-01-01 04:37:26 | [decionis-verifying-provider](https://crates.io/crates/decionis-verifying-provider) | 0.1.0 | 0 | An independent Rust implementation of the Verifying Provider Profile (agent-saf… |
-| 2027-01-01 04:37:34 | [corexml-localization](https://crates.io/crates/corexml-localization) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe, fail-closed, minimal-diff localization XML edit… |
-| 2027-01-01 04:38:07 | [cyper-axum-oidc](https://crates.io/crates/cyper-axum-oidc) | 0.1.0 | 0 | OpenID Connect sign-in and browser sessions for Axum on Compio |
-| 2027-01-01 04:38:10 | [thin-rust-arrow-ipc](https://crates.io/crates/thin-rust-arrow-ipc) | 0.0.0 | 0 | Bounded reading and writing of Arrow IPC streams; the first usable version foll… |
-| 2027-01-01 04:38:13 | [thin-rust-parquet](https://crates.io/crates/thin-rust-parquet) | 0.0.0 | 0 | Bounded reading and writing of Parquet files; the first usable version follows |
-| 2027-01-01 04:38:41 | [reforge-aa-named-pipe](https://crates.io/crates/reforge-aa-named-pipe) | 0.1.1 | 0 | Reconstruct Debian AppArmor named pipe test profiles and replay FIFO helper dia… |
-| 2027-01-01 04:38:59 | [lottier-format](https://crates.io/crates/lottier-format) | 0.1.0 | 0 | Lottie data model and parser for Lottier, with .tgs and dotLottie containers |
-| 2027-01-01 04:39:00 | [lottier-geom](https://crates.io/crates/lottier-geom) | 0.1.0 | 0 | f32 geometry for Lottier: paths, transforms, beziers, flattening, stroking, das… |
-| 2027-01-01 04:39:05 | [lottier-raster](https://crates.io/crates/lottier-raster) | 0.1.0 | 0 | Coverage rasterizer, span masks and compositing for Lottier |
-| 2027-01-01 04:39:07 | [lottier](https://crates.io/crates/lottier) | 0.1.0 | 0 | A Lottie animation renderer: parse .json, .tgs and .lottie files and render fra… |
-| 2027-01-01 04:39:13 | [lottier-cli](https://crates.io/crates/lottier-cli) | 0.1.0 | 0 | The lottier command: inspect Lottie files, render frames and animations (PNG, A… |
-| 2027-01-01 04:40:41 | [attempt-complete](https://crates.io/crates/attempt-complete) | 0.1.0 | 0 | Zero-dep attempt-completeness packer: emits a pack manifest only if the post-pr… |
-| 2027-01-01 04:41:56 | [agentengine-ui](https://crates.io/crates/agentengine-ui) | 0.1.0 | 0 | Interface widgets with layout, focus and themes, for mouse, keys and gamepad |
-| 2027-01-01 04:42:42 | [carb-web](https://crates.io/crates/carb-web) | 1.0.0-alpha.2 | 0 | The browser shell: one HTML file with the program inside. |
-| 2027-01-01 04:44:05 | [aspenlink-core](https://crates.io/crates/aspenlink-core) | 0.0.0 | 0 | Reserved for AspenLink: open, self-hostable wallet connections over Nostr (Wall… |
-| 2027-01-01 04:44:12 | [aspenlink](https://crates.io/crates/aspenlink) | 0.0.0 | 0 | Reserved for AspenLink: open, self-hostable wallet connections over Nostr (Wall… |
-| 2027-01-01 04:45:58 | [leaptick](https://crates.io/crates/leaptick) | 0.1.0 | 0 | Epochs and durations with nanosecond precision in UTC, TAI, TT, ET, TDB, GPS, G… |
-| 2027-01-01 04:47:53 | [corexml-rm](https://crates.io/crates/corexml-rm) | 0.1.0 | 0 | [Preview Companion] Bounded, zero-unsafe OASIS WS-ReliableMessaging 1.1/1.2 hea… |
-| 2027-01-01 04:50:40 | [exoj-core](https://crates.io/crates/exoj-core) | 0.1.0 | 0 | Shared substrate for the exoj family: canonical JSON in the ECMAScript dialect… |
-| 2027-01-01 04:51:09 | [agentengine-world](https://crates.io/crates/agentengine-world) | 0.1.0 | 0 | Named entities with components, in the same order on every computer |
-| 2027-01-01 04:52:16 | [molly-core](https://crates.io/crates/molly-core) | 0.0.0 | 0 | Molly's core capabilities: a local-first, test-first coding loop. |
-| 2027-01-01 04:52:18 | [molly-cli](https://crates.io/crates/molly-cli) | 0.0.0 | 0 | Command-line interface for Molly, a local-first, test-first coding loop. |
-| 2027-01-01 04:52:19 | [leopold](https://crates.io/crates/leopold) | 0.0.0 | 0 | Leopold: versioned, deterministic source and documentation graphs for citing ev… |
-| 2027-01-01 04:52:43 | [carb-posix](https://crates.io/crates/carb-posix) | 1.0.0-alpha.2 | 0 | The file with what an app keeps, by the calls every system of the family has: A… |
-| 2027-01-01 04:53:47 | [phzyx-admin-axum](https://crates.io/crates/phzyx-admin-axum) | 0.10.0 | 0 | Axum router for the Phzyx admin board: the JSON API and the built web app |
-| 2027-01-01 04:53:54 | [phzyx-orm](https://crates.io/crates/phzyx-orm) | 0.10.0 | 0 | Async sessions and typed queries over Phzyx models, on PostgreSQL 16 to 19 |
-| 2027-01-01 04:53:58 | [gudget](https://crates.io/crates/gudget) | 0.1.0 | 0 | Unified desktop UI toolkit for Rust built on Iced, with cohesive light and dark… |
-| 2027-01-01 04:54:02 | [phzyx-orm-network](https://crates.io/crates/phzyx-orm-network) | 0.10.0 | 0 | MySQL, MariaDB and SQL Server sessions for phzyx-orm |
-| 2027-01-01 04:54:06 | [phzyx-orm-sqlite](https://crates.io/crates/phzyx-orm-sqlite) | 0.10.0 | 0 | SQLite backend for phzyx-orm |
-| 2027-01-01 04:54:12 | [phzyx-cli](https://crates.io/crates/phzyx-cli) | 0.10.0 | 0 | The forge command: push, migrate, check and adopt database schemas |
-| 2027-01-01 04:54:45 | [vestigium-core](https://crates.io/crates/vestigium-core) | 0.0.0 | 0 | Content IDs for files, folders and structured objects: framed SHA-256 and BLAKE… |
-| 2027-01-01 04:54:48 | [vestigium-bench](https://crates.io/crates/vestigium-bench) | 0.0.0 | 0 | Internal to vestigium, no stability promise: benchmarks of its hashing backends… |
-| 2027-01-01 04:54:48 | [vestigium-store](https://crates.io/crates/vestigium-store) | 0.0.0 | 0 | Hash tables, per-dataset hashes.parquet manifests and catalogs for vestigium IDs |
-| 2027-01-01 04:54:49 | [vestigium-cli](https://crates.io/crates/vestigium-cli) | 0.0.0 | 0 | The vestigium command: hash, verify, diff and prove files and folders, and writ… |
-| 2027-01-01 04:54:50 | [vestigium-interop](https://crates.io/crates/vestigium-interop) | 0.0.0 | 0 | Internal to vestigium, no stability promise: manifest rows as JSON for its bind… |
-| 2027-01-01 04:55:02 | [foxfire-blocks](https://crates.io/crates/foxfire-blocks) | 0.3.0 | 0 | Portable agent, workspace, file tree and diff blocks for Foxfire |
-| 2027-01-01 04:56:12 | [sort-chain](https://crates.io/crates/sort-chain) | 0.1.0 | 0 | Composable comparators for Rust with multi-key ordering, borrowed keys and expl… |
-| 2027-01-01 04:56:34 | [jeb-codec](https://crates.io/crates/jeb-codec) | 0.20261231235009.0 | 0 | Internal support crate for the jeb CLI. Not intended for direct use. |
-| 2027-01-01 04:56:37 | [jeb-pipe](https://crates.io/crates/jeb-pipe) | 0.20261231235009.0 | 0 | Internal support crate for the jeb CLI. Not intended for direct use. |
-| 2027-01-01 04:58:13 | [corexml-svg-sanitizer](https://crates.io/crates/corexml-svg-sanitizer) | 0.1.0 | 0 | [Preview Companion] Fail-closed, zero-unsafe allowlist SVG 1.1/2 sanitizer with… |
-| 2027-01-01 05:00:05 | [reforge-aa-namespace-test](https://crates.io/crates/reforge-aa-namespace-test) | 0.1.0 | 0 | Replay Debian AppArmor policy namespace regression checks from recorded directo… |
-| 2027-01-01 05:00:43 | [exoj](https://crates.io/crates/exoj) | 0.2.0 | 0 | ExoJ Rust rebuild: field + receipts chain (EXOJ-RECEIPTS-GENESIS), the wave-66… |
-| 2027-01-01 05:01:34 | [agentengine-animation](https://crates.io/crates/agentengine-animation) | 0.1.0 | 0 | Skeletons, clips, blending and animation graphs |
-| 2027-01-01 05:02:41 | [carb-android](https://crates.io/crates/carb-android) | 1.0.0-alpha.2 | 0 | The Android shell: fingers, keys and the window's surface. Only libandroid, lib… |
-| 2027-01-01 05:02:42 | [semmetree](https://crates.io/crates/semmetree) | 0.0.1 | 0 | Typed builders, readers and queries for source code, generated from tree-sitter… |
-| 2027-01-01 05:02:49 | [semmetree-core](https://crates.io/crates/semmetree-core) | 0.0.1 | 0 | The native core of semmetree: typed builders, readers and queries for source co… |
-| 2027-01-01 05:03:46 | [servo-agent-plugin-plan](https://crates.io/crates/servo-agent-plugin-plan) | 0.0.1 | 0 | Servo agent harness plan built-in plugin |
-| 2027-01-01 05:05:03 | [vestigium-sqlmodel-gen](https://crates.io/crates/vestigium-sqlmodel-gen) | 0.0.0 | 0 | Internal to vestigium, no stability promise: generates its Python SQLModel clas… |
-| 2027-01-01 05:06:19 | [tokimori](https://crates.io/crates/tokimori) | 0.1.1 | 0 | Finite-state model checking for temporal properties in Rust tests |
-| 2027-01-01 05:06:56 | [ish-code](https://crates.io/crates/ish-code) | 0.2.1 | 0 | Native Rust coding agent for ISH: the library behind `ish code`. |
-| 2027-01-01 05:08:33 | [corexml-xpath](https://crates.io/crates/corexml-xpath) | 0.1.0 | 0 | [Preview Companion] Zero-unsafe bounded W3C XPath 1.0 compiler and evaluator ov… |
-| 2027-01-01 05:10:40 | [reforge-aa-inet-address](https://crates.io/crates/reforge-aa-inet-address) | 0.1.0 | 0 | Decode Debian AppArmor net_inet test IP literals and decimal port prefixes into… |
-| 2027-01-01 05:10:47 | [speedplan-cert](https://crates.io/crates/speedplan-cert) | 0.1.0 | 0 | Independent re-deriver of S-curve speed-plan speed, acceleration, and jerk limi… |
-| 2027-01-01 05:11:47 | [agentengine-land](https://crates.io/crates/agentengine-land) | 0.1.0 | 0 | Terrain, what grows on it and what is painted on it, from a few numbers |
-| 2027-01-01 05:12:21 | [phantom-triage](https://crates.io/crates/phantom-triage) | 0.1.0 | 0 | A rust written CLI tool that shows you cpu, gpu, memory and disk statistics in… |
-| 2027-01-01 05:12:41 | [carb-desk](https://crates.io/crates/carb-desk) | 1.0.0-alpha.2 | 0 | What a window on a desk is, whatever the system: its own buttons, what an event… |
-| 2027-01-01 05:15:03 | [vestigium-conformance](https://crates.io/crates/vestigium-conformance) | 0.0.0 | 0 | Conformance vectors and the adapter test kit for vestigium |
-| 2027-01-01 05:18:52 | [corexml-zip](https://crates.io/crates/corexml-zip) | 0.1.0 | 0 | [Preview Companion] Bounded, zero-unsafe pure-Rust ZIP and ECMA-376 OPC/OOXML/O… |
-| 2027-01-01 05:19:34 | [sentihelx](https://crates.io/crates/sentihelx) | 0.7.1 | 0 | Local security scanner for targets you own, usable from the terminal or as an M… |
+| 2027-01-01 05:20:41 | [thin-rust-toml](https://crates.io/crates/thin-rust-toml) | 0.1.0 | 0 | TOML 1.1 reader and writer that work with borrowed events, write a fixed layout… |
+| 2027-01-01 05:20:44 | [p3109-format-cert](https://crates.io/crates/p3109-format-cert) | 0.1.0 | 0 | Named-format receipt for IEEE P3109 draft arithmetic formats: bitwidth K, preci… |
+| 2027-01-01 05:20:59 | [agentengine-nav](https://crates.io/crates/agentengine-nav) | 0.1.0 | 0 | Paths over grids and navigation meshes, and walkers that avoid each other |
+| 2027-01-01 05:21:01 | [soratemp](https://crates.io/crates/soratemp) | 0.1.0 | 0 | Template tooling: composable declarative components from an external registry,… |
+| 2027-01-01 05:21:22 | [reforge-aa-inet-cases](https://crates.io/crates/reforge-aa-inet-cases) | 0.1.0 | 0 | Reconstruct Debian AppArmor net_inet regression test and profile arguments offl… |
+| 2027-01-01 05:22:52 | [carb-windows](https://crates.io/crates/carb-windows) | 1.0.0-alpha.2 | 0 | The Windows shell: one window, painted by the processor. Only the system's own… |
+| 2027-01-01 05:24:33 | [gerasql](https://crates.io/crates/gerasql) | 0.1.0 | 0 | Conector de GeraSQL para Rust |
+| 2027-01-01 05:25:02 | [vestigium-wasm](https://crates.io/crates/vestigium-wasm) | 0.0.0 | 0 | vestigium for JavaScript: content IDs in browsers, Web Workers and Node through… |
+| 2027-01-01 05:27:39 | [rivet-cli-env](https://crates.io/crates/rivet-cli-env) | 0.35.0 | 0 | Rivet's bottom layer: EnvVar, every environment variable the product reads, and… |
+| 2027-01-01 05:27:39 | [rivet-cli-error](https://crates.io/crates/rivet-cli-error) | 0.35.0 | 0 | Rivet's error type: an anyhow chain that cannot be built without a registered c… |
+| 2027-01-01 05:27:40 | [rivet-cli-core](https://crates.io/crates/rivet-cli-core) | 0.35.0 | 0 | Rivet's lowest layer: errors, credentials and redaction, the type system, the S… |
+| 2027-01-01 05:27:42 | [rivet-cli-config](https://crates.io/crates/rivet-cli-config) | 0.35.0 | 0 | Rivet's config layer: the config model and its parsing, tuning profiles, enrich… |
+| 2027-01-01 05:27:44 | [rivet-cli-source](https://crates.io/crates/rivet-cli-source) | 0.35.0 | 0 | Rivet's source layer: the Source trait, the shared source code, the engine read… |
+| 2027-01-01 05:29:41 | [corexml-axum](https://crates.io/crates/corexml-axum) | 0.1.0 | 0 | [Core Tier] Zero-unsafe Axum/Tower streaming XML extractors, RFC 9457 ProblemXm… |
+| 2027-01-01 05:30:30 | [qbt-api](https://crates.io/crates/qbt-api) | 0.1.0 | 0 | Async client for the qBittorrent Web UI API (v2) |
+| 2027-01-01 05:30:33 | [qbt-sync](https://crates.io/crates/qbt-sync) | 0.1.0 | 0 | Incremental rid-based sync state for qBittorrent torrent lists |
+| 2027-01-01 05:30:36 | [qbt-core](https://crates.io/crates/qbt-core) | 0.1.0 | 0 | Sessions, profiles and secrets for the qbremote qBittorrent client |
+| 2027-01-01 05:30:40 | [qbt-qt](https://crates.io/crates/qbt-qt) | 0.1.0 | 0 | Qt Quick bridge (cxx-qt) for the qbremote qBittorrent client |
+| 2027-01-01 05:30:43 | [qbremote](https://crates.io/crates/qbremote) | 0.1.0 | 0 | Native desktop client for a remote qBittorrent Web UI API |
+| 2027-01-01 05:30:54 | [spectro-core](https://crates.io/crates/spectro-core) | 0.1.0 | 0 | Tier-0 lexical spectrograph: echo-masked accord, exact-value mismatch, and hone… |
+| 2027-01-01 05:31:20 | [agentengine-net](https://crates.io/crates/agentengine-net) | 0.1.0 | 0 | Ticked input, bounded packets and simulated connections between players |
+| 2027-01-01 05:31:45 | [fitq-cli](https://crates.io/crates/fitq-cli) | 0.1.0 | 0 | Command-line tools for FITQ 2.0 checkpoints: verify, decode, decode-all, bench |
+| 2027-01-01 05:31:59 | [reforge-aa-inet-replay](https://crates.io/crates/reforge-aa-inet-replay) | 0.1.1 | 0 | Replay Debian AppArmor net_inet sender and receiver diagnostics and exit status… |
+| 2027-01-01 05:32:43 | [carb-linux](https://crates.io/crates/carb-linux) | 1.0.0-alpha.2 | 0 | The Linux shell: a window by the words of the desktop itself. Nothing of the sy… |
+| 2027-01-01 05:35:48 | [holix-edit](https://crates.io/crates/holix-edit) | 2.9.2 | 0 | CAS byte-span splice and atomic sink layer built downstream of holix-rs and hol… |
+| 2027-01-01 05:37:56 | [ironside-updater](https://crates.io/crates/ironside-updater) | 0.7.0 | 0 | Optional cryptographically verified HTTPS + Ed25519 desktop auto-updater for Ir… |
+| 2027-01-01 05:38:02 | [rivet-cli-source-mongo](https://crates.io/crates/rivet-cli-source-mongo) | 0.35.0 | 0 | Rivet's MongoDB source engine: its driver session, document reader, catalog and… |
+| 2027-01-01 05:38:09 | [ironside-plugins](https://crates.io/crates/ironside-plugins) | 0.7.0 | 0 | Plugin extension API, manifest parser, capability gates, and host runtime for I… |
+| 2027-01-01 05:40:03 | [corexml-crypto](https://crates.io/crates/corexml-crypto) | 0.1.0 | 0 | [Core Tier] Fail-closed XMLDSig 1.1 limits, privacy-safe security errors, algor… |
+| 2027-01-01 05:40:26 | [ytmusic-client](https://crates.io/crates/ytmusic-client) | 1.4.0 | 0 | Unofficial async Rust client for YouTube Music |
+| 2027-01-01 05:40:46 | [certisum](https://crates.io/crates/certisum) | 0.2.1 | 0 | CPU-reference certificate for an exact MX block reduction: MXFP4, MXFP6, and MX… |
+| 2027-01-01 05:40:57 | [agentengine-physics](https://crates.io/crates/agentengine-physics) | 0.1.0 | 0 | Rigid bodies, colliders, characters and casts in space and in the plane, the sa… |
+| 2027-01-01 05:41:28 | [nano-h264](https://crates.io/crates/nano-h264) | 0.1.0 | 0 | Zero-dependency H.264 Constrained Baseline encoder with SIMD and optional CUDA… |
+| 2027-01-01 05:42:43 | [carb-image](https://crates.io/crates/carb-image) | 1.0.0-alpha.2 | 0 | Pictures: from files, whatever stands in them, and into files. |
+| 2027-01-01 05:48:21 | [rivet-cli-source-mssql](https://crates.io/crates/rivet-cli-source-mssql) | 0.35.0 | 0 | Rivet's SQL Server source engine: its driver, row loop, decoders, CDC reader an… |
+| 2027-01-01 05:49:56 | [rex-scope](https://crates.io/crates/rex-scope) | 1.0.0 | 0 | Symbol-first, agent-paired code review plugin for Rex |
+| 2027-01-01 05:50:23 | [corexml-dash](https://crates.io/crates/corexml-dash) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe UTF-8 MPEG-DASH MPD reader/writer, exact rationa… |
+| 2027-01-01 05:50:29 | [roka-compose](https://crates.io/crates/roka-compose) | 0.2.0 | 0 | Inspect Compose files and run multi-service projects with Roka |
+| 2027-01-01 05:50:43 | [scitt-lineage-receipt](https://crates.io/crates/scitt-lineage-receipt) | 0.1.0 | 0 | Re-derive a weight-journal lineage verdict and an RFC 9942 inclusion receipt fr… |
+| 2027-01-01 05:51:11 | [agentengine-scene](https://crates.io/crates/agentengine-scene) | 0.1.0 | 0 | Scenes and prefabs as text files that agents can write, compare and reload |
+| 2027-01-01 05:52:44 | [carb-sound](https://crates.io/crates/carb-sound) | 1.0.0-alpha.2 | 0 | Sounds that an app has or makes itself. |
+| 2027-01-01 05:53:57 | [edge-mem-core](https://crates.io/crates/edge-mem-core) | 0.1.0 | 0 | Lightweight, zero-LLM, CPU-first embedded agent memory engine in Rust |
+| 2027-01-01 05:54:21 | [edge-mem-gateway](https://crates.io/crates/edge-mem-gateway) | 0.1.0 | 0 | Optional zero-LLM 5-Gate API firewall, typed contract registry, and bitmask que… |
+| 2027-01-01 05:54:47 | [edge-mem-mcp](https://crates.io/crates/edge-mem-mcp) | 0.1.0 | 0 | Optional Model Context Protocol (MCP) JSON-RPC stdio server for edge-mem and ed… |
+| 2027-01-01 05:58:38 | [rivet-cli-source-mysql](https://crates.io/crates/rivet-cli-source-mysql) | 0.35.0 | 0 | Rivet's MySQL source engine: its driver, row loop, decoders, CDC reader and cat… |
+| 2027-01-01 06:00:43 | [origami-deviation-cert](https://crates.io/crates/origami-deviation-cert) | 0.1.0 | 0 | Strict canonical parser and exact outward-rounded deviation certificate for lat… |
+| 2027-01-01 06:00:43 | [corexml-dtd-infoset](https://crates.io/crates/corexml-dtd-infoset) | 0.1.0 | 0 | [Preview Companion] Opt-in, catalog-jailed DTD Infoset adapter with MathML/JATS… |
+| 2027-01-01 06:01:07 | [agentengine-render](https://crates.io/crates/agentengine-render) | 0.1.0 | 0 | Scene tree and forward renderer with materials, shadows, fog and GPU-culled ass… |
+| 2027-01-01 06:02:43 | [carb-awake](https://crates.io/crates/carb-awake) | 1.0.0-alpha.2 | 0 | The screen does not go dark while the app shows something that is to be looked… |
+| 2027-01-01 06:08:57 | [rivet-cli-source-oracle](https://crates.io/crates/rivet-cli-source-oracle) | 0.35.0 | 0 | Rivet's Oracle Database engine: its driver, row loop, decoders, LogMiner CDC re… |
+| 2027-01-01 06:10:44 | [audio-render-cert](https://crates.io/crates/audio-render-cert) | 0.1.0 | 0 | CPU-reference deterministic audio render certificate: named fixture to PCM, sha… |
+| 2027-01-01 06:11:03 | [corexml-gml](https://crates.io/crates/corexml-gml) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe streaming GML 3.1/3.2/3.3 coordinate parser, bou… |
+| 2027-01-01 06:12:41 | [carb-form](https://crates.io/crates/carb-form) | 1.0.0-alpha.2 | 0 | What people choose and set with: squares, circles, switches, lists that open, s… |
+| 2027-01-01 06:16:10 | [plexo-schemas](https://crates.io/crates/plexo-schemas) | 3.2.0 | 0 | Rust language bindings for Plexo Cap'n Proto schemas |
+| 2027-01-01 06:16:15 | [plexor-codegen-neurons](https://crates.io/crates/plexor-codegen-neurons) | 0.1.0-beta.1 | 0 | Build-time Rust Neuron and Namespace code generator for Cap'n Proto schemas. |
+| 2027-01-01 06:16:19 | [plexor-wire](https://crates.io/crates/plexor-wire) | 0.1.0-beta.1 | 0 | The PlexoMessage frame code for Plexor transports: encode and decode with stand… |
+| 2027-01-01 06:16:34 | [plexo-neurons](https://crates.io/crates/plexo-neurons) | 0.1.0 | 0 | Typed Plexo Neurons and Namespaces generated from plexo-schemas. |
+| 2027-01-01 06:16:43 | [plexor-gateway](https://crates.io/crates/plexor-gateway) | 0.1.0-beta.1 | 0 | Gateway hub, Mailboxes, Envelopes, and client authentication middleware for Ple… |
 
 ## Data source
 

@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T05:20:41.867722Z,thin-rust-toml,0.1.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,"TOML 1.1 reader and writer that work with borrowed events, write a fixed layout and take each limit from the caller"
+2027-01-01T05:20:44.740026Z,p3109-format-cert,0.1.0,0,0,https://github.com/SuperInstance/p3109-format-cert,"Named-format receipt for IEEE P3109 draft arithmetic formats: bitwidth K, precision P, signedness, domain, saturation versus overflow, and conversion to a named IEEE format. Draft-format receipt, not…"
+2027-01-01T05:20:59.354952Z,agentengine-nav,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Paths over grids and navigation meshes, and walkers that avoid each other"
+2027-01-01T05:21:01.179112Z,soratemp,0.1.0,0,0,https://github.com/ademrdev/soratemp,"Template tooling: composable declarative components from an external registry, with per-component check/update"
+2027-01-01T05:21:22.783478Z,reforge-aa-inet-cases,0.1.0,0,0,,Reconstruct Debian AppArmor net_inet regression test and profile arguments offline from recorded port probes.
+2027-01-01T05:22:52.810932Z,carb-windows,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"The Windows shell: one window, painted by the processor. Only the system's own libraries."
+2027-01-01T05:24:33.464768Z,gerasql,0.1.0,0,0,https://github.com/OmarAguilar22/gerasql-rust,Conector de GeraSQL para Rust
+2027-01-01T05:25:02.637937Z,vestigium-wasm,0.0.0,0,0,https://github.com/VanimaAI/vestigium,"vestigium for JavaScript: content IDs in browsers, Web Workers and Node through WebAssembly"
+2027-01-01T05:27:39.145449Z,rivet-cli-env,0.35.0,0,0,https://github.com/rivet-lab/rivet,"Rivet's bottom layer: EnvVar, every environment variable the product reads, and the one crate that reads the process environment. Internal to rivet-cli, no stable API (ADR-0044)."
+2027-01-01T05:27:39.424631Z,rivet-cli-error,0.35.0,0,0,https://github.com/rivet-lab/rivet,"Rivet's error type: an anyhow chain that cannot be built without a registered code. Internal to rivet-cli, no stable API (ADR-0044)."
+2027-01-01T05:27:40.492647Z,rivet-cli-core,0.35.0,0,0,https://github.com/rivet-lab/rivet,"Rivet's lowest layer: errors, credentials and redaction, the type system, the SQL dialect and the engine identity. Internal to rivet-cli, no stable API (ADR-0044)."
+2027-01-01T05:27:42.368495Z,rivet-cli-config,0.35.0,0,0,https://github.com/rivet-lab/rivet,"Rivet's config layer: the config model and its parsing, tuning profiles, enrichment, quality checks and the journal. Internal to rivet-cli, no stable API (ADR-0044)."
+2027-01-01T05:27:44.222421Z,rivet-cli-source,0.35.0,0,0,https://github.com/rivet-lab/rivet,"Rivet's source layer: the Source trait, the shared source code, the engine readers and the connection seam. Internal to rivet-cli, no stable API (ADR-0044)."
+2027-01-01T05:29:41.982997Z,corexml-axum,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Core Tier] Zero-unsafe Axum/Tower streaming XML extractors, RFC 9457 ProblemXml responses, and FHIR R4 Directory XML<->JSON bridge"
+2027-01-01T05:30:30.232729Z,qbt-api,0.1.0,0,0,https://github.com/topher-au/qbremote,Async client for the qBittorrent Web UI API (v2)
+2027-01-01T05:30:33.385212Z,qbt-sync,0.1.0,0,0,https://github.com/topher-au/qbremote,Incremental rid-based sync state for qBittorrent torrent lists
+2027-01-01T05:30:36.380032Z,qbt-core,0.1.0,0,0,https://github.com/topher-au/qbremote,"Sessions, profiles and secrets for the qbremote qBittorrent client"
+2027-01-01T05:30:40.126683Z,qbt-qt,0.1.0,0,0,https://github.com/topher-au/qbremote,Qt Quick bridge (cxx-qt) for the qbremote qBittorrent client
+2027-01-01T05:30:43.555323Z,qbremote,0.1.0,0,0,https://github.com/topher-au/qbremote,Native desktop client for a remote qBittorrent Web UI API
+2027-01-01T05:30:54.110313Z,spectro-core,0.1.0,0,0,https://github.com/SuperInstance/Tripartite-LFM,"Tier-0 lexical spectrograph: echo-masked accord, exact-value mismatch, and honest verdicts for N free-text answers. no_std + alloc, forbid(unsafe_code)."
+2027-01-01T05:31:20.379762Z,agentengine-net,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Ticked input, bounded packets and simulated connections between players"
+2027-01-01T05:31:45.137006Z,fitq-cli,0.1.0,0,0,,"Command-line tools for FITQ 2.0 checkpoints: verify, decode, decode-all, bench"
+2027-01-01T05:31:59.094334Z,reforge-aa-inet-replay,0.1.1,0,0,,Replay Debian AppArmor net_inet sender and receiver diagnostics and exit status from recorded socket outcomes offline.
+2027-01-01T05:32:43.059108Z,carb-linux,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"The Linux shell: a window by the words of the desktop itself. Nothing of the system but its kernel is needed, so one file runs on every Linux there is."
+2027-01-01T05:35:48.505398Z,holix-edit,2.9.2,0,0,https://github.com/steveSujo/holix,CAS byte-span splice and atomic sink layer built downstream of holix-rs and holix-core-verified.
+2027-01-01T05:37:56.3517Z,ironside-updater,0.7.0,0,0,https://github.com/yundu-ai/ironside,Optional cryptographically verified HTTPS + Ed25519 desktop auto-updater for Ironside
+2027-01-01T05:38:02.510936Z,rivet-cli-source-mongo,0.35.0,0,0,https://github.com/rivet-lab/rivet,"Rivet's MongoDB source engine: its driver session, document reader, catalog and change-stream reader. Internal to rivet-cli, no stable API (ADR-0044)."
+2027-01-01T05:38:09.4789Z,ironside-plugins,0.7.0,0,0,https://github.com/yundu-ai/ironside,"Plugin extension API, manifest parser, capability gates, and host runtime for Ironside"
+2027-01-01T05:40:03.283414Z,corexml-crypto,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Core Tier] Fail-closed XMLDSig 1.1 limits, privacy-safe security errors, algorithm tiers, and aws-lc-rs FIPS support"
+2027-01-01T05:40:26.651999Z,ytmusic-client,1.4.0,0,0,https://github.com/Leuvex/ytmusicapi-rs,Unofficial async Rust client for YouTube Music
+2027-01-01T05:40:46.401439Z,certisum,0.2.1,0,0,https://github.com/SuperInstance/certisum,"CPU-reference certificate for an exact MX block reduction: MXFP4, MXFP6, and MXFP8 sums with a sha256 digest. Native exactness is claimed only against the named CPU reference when the exact bound hol…"
+2027-01-01T05:40:57.952206Z,agentengine-physics,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Rigid bodies, colliders, characters and casts in space and in the plane, the same on every computer"
+2027-01-01T05:41:28.095888Z,nano-h264,0.1.0,0,0,https://github.com/Mecha-Corp/nano-h264,Zero-dependency H.264 Constrained Baseline encoder with SIMD and optional CUDA backends for Jetson Orin Nano and GPUs without NVENC
+2027-01-01T05:42:43.610553Z,carb-image,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"Pictures: from files, whatever stands in them, and into files."
+2027-01-01T05:48:21.050296Z,rivet-cli-source-mssql,0.35.0,0,0,https://github.com/rivet-lab/rivet,"Rivet's SQL Server source engine: its driver, row loop, decoders, CDC reader and catalog SQL text. Internal to rivet-cli, no stable API (ADR-0044)."
+2027-01-01T05:49:56.09099Z,rex-scope,1.0.0,0,0,,"Symbol-first, agent-paired code review plugin for Rex"
+2027-01-01T05:50:23.76178Z,corexml-dash,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe UTF-8 MPEG-DASH MPD reader/writer, exact rational i128 ISO 8601 duration, bounded SegmentTimeline expander, MPD patcher, and SSRF-safe XLink policy"
+2027-01-01T05:50:29.57076Z,roka-compose,0.2.0,0,0,https://github.com/tako-sh/roka,Inspect Compose files and run multi-service projects with Roka
+2027-01-01T05:50:43.817356Z,scitt-lineage-receipt,0.1.0,0,0,https://github.com/SuperInstance/scitt-lineage-receipt,Re-derive a weight-journal lineage verdict and an RFC 9942 inclusion receipt from a DSSE statement. A valid signature is not a lineage pass.
+2027-01-01T05:51:11.719537Z,agentengine-scene,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Scenes and prefabs as text files that agents can write, compare and reload"
+2027-01-01T05:52:44.616679Z,carb-sound,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,Sounds that an app has or makes itself.
+2027-01-01T05:53:57.615523Z,edge-mem-core,0.1.0,0,0,https://github.com/praveensaneforceofficial/edge-mem,"Lightweight, zero-LLM, CPU-first embedded agent memory engine in Rust"
+2027-01-01T05:54:21.366547Z,edge-mem-gateway,0.1.0,0,0,https://github.com/praveensaneforceofficial/edge-mem,"Optional zero-LLM 5-Gate API firewall, typed contract registry, and bitmask query planner for edge-mem"
+2027-01-01T05:54:47.147398Z,edge-mem-mcp,0.1.0,0,0,https://github.com/praveensaneforceofficial/edge-mem,Optional Model Context Protocol (MCP) JSON-RPC stdio server for edge-mem and edge-mem-gateway
+2027-01-01T05:58:38.971129Z,rivet-cli-source-mysql,0.35.0,0,0,https://github.com/rivet-lab/rivet,"Rivet's MySQL source engine: its driver, row loop, decoders, CDC reader and catalog SQL text. Internal to rivet-cli, no stable API (ADR-0044)."
+2027-01-01T06:00:43.891586Z,origami-deviation-cert,0.1.0,0,0,https://github.com/SuperInstance/origami-deviation-cert,Strict canonical parser and exact outward-rounded deviation certificate for lattice DNA-origami blueprints.
+2027-01-01T06:00:43.994715Z,corexml-dtd-infoset,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Preview Companion] Opt-in, catalog-jailed DTD Infoset adapter with MathML/JATS named entities and default attributes"
+2027-01-01T06:01:07.112225Z,agentengine-render,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Scene tree and forward renderer with materials, shadows, fog and GPU-culled assemblies"
+2027-01-01T06:02:43.989421Z,carb-awake,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,The screen does not go dark while the app shows something that is to be looked at.
+2027-01-01T06:08:57.818119Z,rivet-cli-source-oracle,0.35.0,0,0,https://github.com/rivet-lab/rivet,"Rivet's Oracle Database engine: its driver, row loop, decoders, LogMiner CDC reader and catalog SQL. Internal to rivet-cli, no stable API (ADR-0044)."
+2027-01-01T06:10:44.919812Z,audio-render-cert,0.1.0,0,0,https://github.com/SuperInstance/audio-render-cert,"CPU-reference deterministic audio render certificate: named fixture to PCM, sha256 digest, 7-bit MIDI battery across 128 regimes, 16-bit exhaustive scaling."
+2027-01-01T06:11:03.355132Z,corexml-gml,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe streaming GML 3.1/3.2/3.3 coordinate parser, bounded gml:id/xlink:href reference resolver, and CityGML/OWS bindings"
+2027-01-01T06:12:41.403187Z,carb-form,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"What people choose and set with: squares, circles, switches, lists that open, segments, chips, a slider."
+2027-01-01T06:16:10.093348Z,plexo-schemas,3.2.0,0,0,https://gitlab.com/plexo/plexo-schemas-rust,Rust language bindings for Plexo Cap'n Proto schemas
+2027-01-01T06:16:15.181261Z,plexor-codegen-neurons,0.1.0-beta.1,0,0,https://gitlab.com/plexo/plexor,Build-time Rust Neuron and Namespace code generator for Cap'n Proto schemas.
+2027-01-01T06:16:19.130122Z,plexor-wire,0.1.0-beta.1,0,0,https://gitlab.com/plexo/plexor,The PlexoMessage frame code for Plexor transports: encode and decode with standard or packed Cap'n Proto framing.
+2027-01-01T06:16:34.74023Z,plexo-neurons,0.1.0,0,0,https://gitlab.com/plexo/plexo-neurons-rust,Typed Plexo Neurons and Namespaces generated from plexo-schemas.
+2027-01-01T06:16:43.118376Z,plexor-gateway,0.1.0-beta.1,0,0,https://gitlab.com/plexo/plexor,"Gateway hub, Mailboxes, Envelopes, and client authentication middleware for Plexor."
