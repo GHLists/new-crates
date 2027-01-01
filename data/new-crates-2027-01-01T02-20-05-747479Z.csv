@@ -1,0 +1,44 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T01:20:33.175826Z,create-gpui-kit-app,0.1.0,0,0,https://github.com/involvex/create-gpui-kit-app,Scaffold a desktop GPUI app that depends on gpui-kit
+2027-01-01T01:20:41.995811Z,fabric-mcp-core,0.1.0,0,0,https://github.com/SuperInstance/fabric-mcp-core,"Temporal event-driven core for fabric-mcp: FabricClock, ring-buffer EventBus with EventFilter queries, CommitmentEngine promise state machine, AgentRegistry heartbeats - std-only, zero deps."
+2027-01-01T01:29:10.627745Z,lucash,0.11.0,0,0,https://github.com/lucash-org/lucash,Gradual typing for Bash: a bash-compatible shell with types and contracts
+2027-01-01T01:30:22.263209Z,openmoc3,1.0.0,0,0,https://github.com/Ayatsuri2D/ayatsuri_2d,"A safe, allocation-free reader for Live2D .moc3 model files"
+2027-01-01T01:30:43.977596Z,missing-heartbeat,0.1.0,0,0,https://github.com/SuperInstance/missing-heartbeat,"Conformance-led Missing Heartbeat slice: a simulated sensor room goes quiet; watchman, expert, and greenhorn distinguish sleep, network loss, stale state, and sensor failure under explicit authority,…"
+2027-01-01T01:30:47.403331Z,brawlertui-brawl,0.1.0,0,0,https://github.com/brawlertui/brawl,"Widgets, components and themes for the Bruiser terminal UI library."
+2027-01-01T01:31:52.233895Z,ayatsuri-cmo3,0.6.6,0,0,https://github.com/Ayatsuri2D/ayatsuri_2d,"Live2D Cubism .cmo3 reader and writer: the CAFF container and the main.xml model graph, re-emitted byte for byte"
+2027-01-01T01:31:53.791695Z,ayatsuri-format,0.6.6,0,0,https://github.com/Ayatsuri2D/ayatsuri_2d,"The puppet format: .aom types, versioning, serialisation"
+2027-01-01T01:31:58.435408Z,ayatsuri-core,0.6.6,0,0,https://github.com/Ayatsuri2D/ayatsuri_2d,"Deformation, physics, masking, animation, draw order. No I/O, no renderer, no allocation after load."
+2027-01-01T01:32:02.872261Z,ayatsuri-import,0.6.6,0,0,https://github.com/Ayatsuri2D/ayatsuri_2d,"Loads Live2D .moc3 and the Cubism JSON files into the Ayatsuri2D puppet model; paint documents (PSD, Krita, Clip Studio) and .cmo3 behind a feature"
+2027-01-01T01:32:03.818085Z,lns-events-contract,0.151.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of the events of a sandbox: the closed list of kinds with the details of each, the reason codes, the envelope, the cursor that a reader continues from, the ports of the log that keeps th…"
+2027-01-01T01:33:20.05992Z,crake-draw,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-draw,"Lines, rings, charts and other shapes, drawn by each platform's own graphics."
+2027-01-01T01:33:50.422874Z,lns-fleet-events-contract,0.151.0,0,0,https://github.com/lensapp/lens-sandbox,"The stream of the events of a fleet and of one sandbox, as the LNS Fleet API sends it: the operations, the query, the lines, and how long a stream is silent. Types and constants only."
+2027-01-01T01:38:39.52848Z,arrivamail,0.2.1,0,0,https://github.com/ArrivaMail/arrivamail,ArrivaMail for Rust. Unlimited email addresses. Send unlimited emails. No daily limit. No monthly ceiling. Free sign-up.
+2027-01-01T01:41:09.957202Z,axis-animate,0.1.0,0,0,https://github.com/SuperInstance/axis-animate,Animate already-materialized 2-axis or 3-axis slices over time as a filmstrip.
+2027-01-01T01:43:55.018074Z,crake-store,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-store,"State that every screen can reach, and state that is still there next time."
+2027-01-01T01:50:42.109045Z,proof-statement-cert,0.1.0,0,0,https://github.com/SuperInstance/proof-statement-cert,"Classify an inference-proof statement by claim kind and refuse to collapse a statistical score, a tamper check, or attester evidence into a stronger verdict."
+2027-01-01T01:51:51.26848Z,reforge-aa-link-test,0.1.1,0,0,,Replay Debian AppArmor hard link test output and recover the ordered path pair when a failed link still exits zero.
+2027-01-01T01:54:29.940259Z,crake-router,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-router,"Every screen has an address: one typed list for links, going places and back."
+2027-01-01T01:55:38.872317Z,oime-script,0.0.1,0,0,https://github.com/zaoangod/oime-script,A zero-dependency embeddable scripting engine for Rust with a bytecode VM and configurable execution limits
+2027-01-01T02:00:29.570755Z,patchboard,0.1.0,0,0,https://github.com/accessware/patchboard,"Registers keyboard shortcuts that work system-wide, whichever program has focus, and passes a value of your choosing to a callback when one is pressed."
+2027-01-01T02:00:42.462222Z,mx-block-exact,0.1.0,0,0,https://github.com/SuperInstance/mx-block-exact,"MX block exactness certificate: decode OCP MX v1.1 blocks into dyadic-exact values, apply the CertiSum T-bar bound, and recompute outputs the bound does not certify."
+2027-01-01T02:00:51.499953Z,wx-tasks,0.1.0,0,0,https://github.com/accessware/wx-utils,"Runs async tasks on the UI thread of a wxDragon app, ties them to windows, and gives them background threads to wait on."
+2027-01-01T02:00:56.625471Z,agentengine-core,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Math, colour, structured errors, a job pool and data tables that reload while the program runs"
+2027-01-01T02:00:59.334202Z,agentengine-freetype,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"FreeType with the options that Agent Engine needs, and its Rust bindings"
+2027-01-01T02:01:01.680182Z,agentengine-mod-derive,0.1.0,0,0,https://github.com/BetterAgents/agentengine,The Keep derive for Agent Engine mods
+2027-01-01T02:01:04.94904Z,agentengine-reflect-derive,0.1.0,0,0,https://github.com/BetterAgents/agentengine,The derives of agentengine-reflect
+2027-01-01T02:01:07.06898Z,agentengine-turns,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"A line for builds and tests, so that many of them on one computer do not slow each other down"
+2027-01-01T02:01:24.66356Z,moq5-sys,0.2.0-rc.1,0,0,https://github.com/openmoq/moq5,"Raw FFI bindings to libmoq (MOQ5), by tier: core, simulator, media, LOCMAF, service, player"
+2027-01-01T02:01:27.470759Z,wx-keymap,0.1.0,0,0,https://github.com/accessware/wx-utils,"A dialog that lets the user change a wxDragon app's keyboard shortcuts, with conflict checks, keyboard layout support, and screen reader announcements."
+2027-01-01T02:01:31.094983Z,moq5-core,0.2.0-rc.1,0,0,https://github.com/openmoq/moq5,Safe Rust API for the libmoq (MOQ5) sans-I/O core
+2027-01-01T02:05:03.904477Z,crake-image,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-image,"Images from the network: decoded off the UI thread at the size shown, and cached."
+2027-01-01T02:08:31.203814Z,rge-net,0.13.0,0,0,https://github.com/jefersondaniel/retro-game-engine,Beta: a WebRTC link between two players of an rge-engine game.
+2027-01-01T02:08:31.635008Z,rge-vita,0.13.0,0,0,https://github.com/jefersondaniel/retro-game-engine,"Beta: host of rge-engine for the PlayStation Vita (GXM renderer, sceCtrl, sceTouch, sceAudioOut)."
+2027-01-01T02:10:42.599452Z,megatheorem-receipt,0.1.0,0,0,https://github.com/SuperInstance/megatheorem-receipt,"Axiom-partition receipt for one formal-papers work directory: Lean core three, declared PaperLib megatheorem, and undeclared extra."
+2027-01-01T02:11:16.35408Z,agentengine-video,0.1.0,0,0,https://github.com/BetterAgents/agentengine,Makes an mp4 of pictures with the encoder that the system has
+2027-01-01T02:14:29.517176Z,didakt,0.5.1,0,0,https://github.com/hexaquarks/didakt,"Terminal workspace for discovering, reading and organizing research papers"
+2027-01-01T02:14:47.334342Z,midi-format,0.9.0,0,0,https://github.com/tiborgats/midi-format,"Reads and writes all MIDI messages and files, 1.0 and 2.0. Checked against panics; never loses data silently."
+2027-01-01T02:14:54.237581Z,aft-documents,0.87.0,0,0,https://github.com/cortexkit/aft,"Text and places from Word, Excel, PowerPoint, EPUB, email and PDF files for Agent Foundational Toolkit"
+2027-01-01T02:15:05.21031Z,reforge-aa-link-subset,0.1.0,0,0,,Check Debian AppArmor link_subset regression masks and reconstruct expected hard link outcomes and filename suffixes offline.
+2027-01-01T02:15:38.270475Z,crake-haptics,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-haptics,"Taps and buzzes, using each platform's own patterns."
+2027-01-01T02:19:07.756268Z,orgwide,0.1.0,0,0,https://github.com/orgwide/orgwide,Manage a group of Git repositories
+2027-01-01T02:19:24.266234Z,rgdesc-align,0.6.0,0,0,https://github.com/OmniPotentRPC/rgdesc,"Rigid alignment, RMSD, atom assignment and structure matching on plain coordinates."
