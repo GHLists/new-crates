@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T12:20:34.417132Z,basalt-harness-core,0.1.3,0,0,https://github.com/crxig-rxberts/harness,"Domain types, config and context building for the harness agent app."
+2027-01-01T12:20:35.818791Z,basalt-harness-client,0.1.3,0,0,https://github.com/crxig-rxberts/harness,"Basalt client, launcher, GPU stats and a fake Basalt server for the harness agent app."
+2027-01-01T12:20:36.187137Z,basalt-harness-store,0.1.3,0,0,https://github.com/crxig-rxberts/harness,Per-folder SQLite storage for the harness agent app.
+2027-01-01T12:20:36.348184Z,basalt-harness-tools,0.1.3,0,0,https://github.com/crxig-rxberts/harness,Workspace-scoped file and search tools and approval-gated shell commands for harness.
+2027-01-01T12:20:37.186893Z,basalt-harness-agent,0.1.3,0,0,https://github.com/crxig-rxberts/harness,"Multi-agent runtime (turn policies, tool loop, approvals) for the harness agent app."
+2027-01-01T12:22:47.220582Z,carb-laws,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"What must hold for every app on carb, checked with random fingers. For tests only: std, never in an app."
+2027-01-01T12:22:59.931859Z,bittensor-timelock,0.2.1,0,0,https://github.com/shukuzo/bittensor-metal,Drand quicknet timelock IBE over BLS12-381 with AES-GCM for Bittensor weights.
+2027-01-01T12:24:26.326507Z,open_table_reversi,1.2.4,0,0,https://github.com/joduranvillan/games_tables_sdk,Deterministic 8x8 public-domain Reversi strategy board game engine for OpenTable SDK.
+2027-01-01T12:24:28.762847Z,open_table_gomoku,1.2.4,0,0,https://github.com/joduranvillan/games_tables_sdk,Deterministic 15x15 public-domain Gomoku (Five in a Row) board game engine for OpenTable SDK.
+2027-01-01T12:24:30.904159Z,open_table_morris,1.2.4,0,0,https://github.com/joduranvillan/games_tables_sdk,Deterministic Nine Men's Morris (Molino) classic 3-phase strategy game engine for OpenTable SDK.
+2027-01-01T12:24:32.971471Z,open_table_generala,1.2.4,0,0,https://github.com/joduranvillan/games_tables_sdk,Classic public-domain Generala five-dice game engine for OpenTable SDK.
+2027-01-01T12:24:42.470376Z,open_table_brisca,1.2.4,0,0,https://github.com/joduranvillan/games_tables_sdk,Classic public-domain 40-card Spanish-deck Brisca game engine for OpenTable SDK.
+2027-01-01T12:28:20.411331Z,axis-sheet,0.1.0,0,0,https://github.com/SuperInstance/axis-sheet,Draw a 2-axis spreadsheet and PPM heatmap from an already materialized slice.
+2027-01-01T12:28:56.844771Z,coa-purity-auditor,1.0.0,0,0,https://github.com/nbkdevs/coa-purity-auditor,"Offline laboratory COA HPLC purity, MS mass-error (ppm), and net-content lot record auditor."
+2027-01-01T12:31:52.290917Z,analizador_secuencia_masa_cr,1.0.0,0,0,https://github.com/nbkdevs/analizador-secuencia-masa-cr,"Analizador de secuencias de aminoácidos: peso molecular (Da), pI, carga neta a pH 7 y GRAVY."
+2027-01-01T12:32:31.575471Z,bittensor-evm,0.2.1,0,0,https://github.com/shukuzo/bittensor-metal,"Zero-allocation EVM transactions (Legacy/2930/1559/7702), RLP, H160, and association."
+2027-01-01T12:34:02.222975Z,gfx_ui_shadcn,0.1.0,0,0,https://github.com/Jianqoq/gfx_ui_shadcn,Native shadcn/ui Base components built directly on gfx_ui
+2027-01-01T12:35:15.164358Z,cr_coa_purity_verifier,1.0.0,0,0,https://github.com/nbkdevs/cr-coa-purity-verifier,"Certificate of Analysis (COA) verifier for HPLC purity %, MS ppm mass accuracy, and net vial mass variance."
+2027-01-01T12:36:34.831496Z,resonare,0.1.0,0,0,https://github.com/Herzchens/resonare,"Finds music across YouTube, SoundCloud, Deezer, Spotify and more, and resolves it to metadata, audio and video streams"
+2027-01-01T12:37:48.895414Z,cordix,0.1.0,0,0,https://github.com/EypzX-369/Cordix,"A fast, full-featured pure-Rust Discord API v10 library modeled after discord.js"
+2027-01-01T12:38:33.763445Z,act-replay,0.1.0,0,0,https://github.com/SuperInstance/act-replay,"Refuse actuation unless the caller-supplied fact lift, query, and hold checks all passed."
+2027-01-01T12:39:04.54615Z,gtd,0.1.0,0,0,https://github.com/uuirs/gtd,Local-first project and task management CLI for humans and AI agents
+2027-01-01T12:40:13.934221Z,chembl_api,0.1.0,0,0,https://github.com/rvnztolentino/chembl_terminal,"A small, polite, blocking client for the ChEMBL bioactivity REST API"
+2027-01-01T12:42:52.858727Z,bittensor-rpc,0.2.1,0,0,https://github.com/shukuzo/bittensor-metal,"Zero-allocation JSON-RPC framing and btauth/1 payloads, headers, and verification."
+2027-01-01T12:44:18.248375Z,seedx-theme,0.1.0,0,0,https://github.com/RelayHQX/seedx,"Theme tokens, colors, spacing, and typography helpers for Seedx"
+2027-01-01T12:44:49.257097Z,seedx-macros,0.1.0,0,0,https://github.com/RelayHQX/seedx,Optional procedural macros for Seedx
+2027-01-01T12:45:09.859349Z,seedx-core,0.1.0,0,0,https://github.com/RelayHQX/seedx,"Core application lifecycle, View/State reactivity, Router, and Seedx.toml config"
+2027-01-01T12:45:23.309167Z,seedx-ui,0.1.0,0,0,https://github.com/RelayHQX/seedx,Ergonomic layout primitives and UI components on top of GPUI
+2027-01-01T12:45:31.537Z,seedx,0.1.0,0,0,https://github.com/RelayHQX/seedx,"A lightweight, ergonomic Rust desktop framework powered by GPUI"
+2027-01-01T12:48:15.192272Z,therapy-session-rates,0.1.0,0,0,https://github.com/therapyworth/therapy-session-rates,"What a therapy session is billed, set and paid at in the U.S.: median charges billed to Medicare by state (2024), Medicare 2027 amounts by locality, and what Medicaid paid by state. Offline."
+2027-01-01T12:48:46.912946Z,call-card,0.1.0,0,0,https://github.com/SuperInstance/call-card,Match documented calls in docs/agents.md to source. A documented call absent from source refuses.
+2027-01-01T12:52:24.113877Z,gg-note,0.2.0,0,0,https://github.com/yunforge/gg,像 man 一样查询你自己的命令笔记 / Query your own command notes like man
+2027-01-01T12:52:30.374167Z,bittensor-runtime,0.2.1,0,0,https://github.com/shukuzo/bittensor-metal,"Runtime-independent Substrate extrinsic construction, decoding, signing payloads, and Era."
+2027-01-01T12:54:04.271773Z,seedx-cli,0.1.0,0,0,https://github.com/RelayHQX/seedx,Project scaffolding and developer CLI for Seedx
+2027-01-01T12:58:38.264337Z,rustchunk-core,0.1.1,0,0,https://github.com/AlirezaAbd-dev/rustchunk,Zero-copy SoA text and Markdown chunking core with SIMD memchr scanning and hybrid I/O
+2027-01-01T12:58:44.348462Z,request-fingerprint,0.1.0,0,0,https://github.com/Ru0k3/request-fingerprint,Canonicalize URLs and fingerprint requests with w3lib 2.6.0 and Scrapy 2.20.0 semantics
+2027-01-01T12:59:00.480712Z,cell-shift,0.1.0,0,0,https://github.com/SuperInstance/cell-shift,"Count occupancy cell-index changes after NVFP4 decode-plus-origin, and count reconstructed rows outside the named grid."
+2027-01-01T12:59:16.13783Z,rustchunk-token,0.1.1,0,0,https://github.com/AlirezaAbd-dev/rustchunk,Runtime-dispatched AVX2/NEON/SWAR token estimator and optional cached tiktoken BPE sizer
+2027-01-01T12:59:25.680278Z,rustchunk-ast,0.1.1,0,0,https://github.com/AlirezaAbd-dev/rustchunk,"Zero-copy tree-sitter AST code chunker for Python, TypeScript, TSX, Rust, and Go"
+2027-01-01T12:59:48.800623Z,basalt-harness-ui,0.1.3,0,0,https://github.com/crxig-rxberts/harness,egui desktop interface for the harness agent app.
+2027-01-01T13:00:03.254016Z,rustchunk-cli,0.1.1,0,0,https://github.com/AlirezaAbd-dev/rustchunk,Command-line interface for rustchunk supporting heuristic and exact BPE tokenization
+2027-01-01T13:00:07.026385Z,basalt-harness,0.1.3,0,0,https://github.com/crxig-rxberts/harness,Memory-frugal desktop agent harness for local models served by Basalt.
+2027-01-01T13:01:37.139867Z,koton,0.1.0,0,0,https://github.com/yu7400ki/koton,"Japanese text layout with ruby, emphasis marks, and vertical writing"
+2027-01-01T13:02:19.577463Z,tktrie,0.1.0,0,0,https://github.com/tagkyon/tktrie,"A typed trie as bytes: places with values, holes and aliases, searched as it is stored. A format with a spec, in Rust and TypeScript"
+2027-01-01T13:02:27.900612Z,tktrie_bootstrap,0.1.0,0,0,https://github.com/tagkyon/tktrie,"The kernel of tktrie: the small set of types a trie can name with nothing else known, and how it is written"
+2027-01-01T13:03:34.585503Z,bittensor-subtensor,0.2.1,0,0,https://github.com/shukuzo/bittensor-metal,"Subtensor weights, signing transactions, pallet-pq-keys, call preimages, and orders."
+2027-01-01T13:04:43.8013Z,plurex,0.11.0,0,0,https://github.com/Plurex/plurex-sdk,The Rust client of the Plurex SDK: one trading API for many exchanges and brokers.
+2027-01-01T13:04:57.684711Z,keycap,0.1.0,0,0,https://github.com/dsoyet/terminal,A Wayland terminal emulator with Vulkan rendering and an Alacritty terminal core
+2027-01-01T13:07:33.703279Z,rime-config,0.1.0,0,0,https://github.com/rime-rs/rime-config,Standalone Rime-compatible YAML configuration compiler
+2027-01-01T13:08:18.506537Z,mojifolia,0.1.0,0,0,https://github.com/kent-tokyo/mojifolia,"Local OCR for printed Japanese, Chinese and Korean documents"
+2027-01-01T13:08:47.963878Z,clir_complete,0.2.0,0,0,https://github.com/joatloa/clir,Shell completion scripts for CLIs built with clir.
+2027-01-01T13:08:58.206939Z,clir_man,0.2.0,0,0,https://github.com/joatloa/clir,Man pages for CLIs built with clir.
+2027-01-01T13:09:13.572129Z,claim-kind,0.1.0,0,0,https://github.com/SuperInstance/claim-kind,Admit a claim only when the evidence class can support that claim.
+2027-01-01T13:13:26.275653Z,bittensor-shield,0.2.1,0,0,https://github.com/shukuzo/bittensor-metal,MEV Shield ML-KEM-768 and XChaCha20-Poly1305 encryption and transaction proofs.
+2027-01-01T13:14:20.139435Z,rc-sm83,0.1.0,0,0,https://github.com/elpapimango/retroclawd-core,"The Game Boy's processor (Sharp SM83), exact to the machine cycle, with a disassembler"
+2027-01-01T13:14:23.328008Z,rc-msx-cas,0.1.0,0,0,https://github.com/elpapimango/retroclawd-core,"MSX tape images (.cas): the blocks, and the sound the machine's BIOS reads"
+2027-01-01T13:15:30.790727Z,arena-byte,0.1.0,0,0,https://codeberg.org/increasing/arena-byte,multithreaded arena allocator for byte slices
