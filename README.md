@@ -8,56 +8,70 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 23:22 UTC
+## Latest list — 2027-01-01 00:18 UTC
 
-New crates published between 2026-12-31 22:18 UTC and 2026-12-31 23:22 UTC.
+New crates published between 2026-12-31 23:22 UTC and 2027-01-01 00:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-31T23-22-00-73806Z.csv)
+[Full CSV](data/new-crates-2027-01-01T00-18-42-682719Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-31 22:20:45 | [prove-macros](https://crates.io/crates/prove-macros) | 0.4.0 | 0 | Procedural contract attributes for rust-prove |
-| 2026-12-31 22:20:51 | [falsim-sdk](https://crates.io/crates/falsim-sdk) | 0.9.0 | 0 | Assertions and test marks for Falsim's falsim check |
-| 2026-12-31 22:20:53 | [falsim-test-macros](https://crates.io/crates/falsim-test-macros) | 0.9.0 | 0 | Test attributes for falsim-test |
-| 2026-12-31 22:20:53 | [rust-prove](https://crates.io/crates/rust-prove) | 0.4.0 | 0 | Design-by-contract attributes and runtime checks for Rust |
-| 2026-12-31 22:21:00 | [nmea-void](https://crates.io/crates/nmea-void) | 0.1.0 | 0 | Name VOID when a lifted NMEA measurement is marked invalid. |
-| 2026-12-31 22:21:02 | [falsim-test](https://crates.io/crates/falsim-test) | 0.9.0 | 0 | Rust tests in Falsim guests for cargo test and cargo nextest |
-| 2026-12-31 22:21:13 | [cargo-prove](https://crates.io/crates/cargo-prove) | 0.4.0 | 0 | Cargo subcommand for contract manifests, adapter orchestration, cache, and proo… |
-| 2026-12-31 22:23:19 | [lately](https://crates.io/crates/lately) | 0.1.0 | 0 | Update your tools, and see what changed and whether it matters to you |
-| 2026-12-31 22:31:00 | [tip-receipt](https://crates.io/crates/tip-receipt) | 0.1.0 | 0 | Pack a derivation tip into a size-capped receipt that carries the tip itself. |
-| 2026-12-31 22:32:20 | [id_vnixfetch](https://crates.io/crates/id_vnixfetch) | 0.1.0 | 0 | vnixfetch: fixed-output fetchers (hash, verify, fetch-url, fetch-git, store-pat… |
-| 2026-12-31 22:33:00 | [zng-wgt-windows-icons](https://crates.io/crates/zng-wgt-windows-icons) | 0.1.1 | 0 | Part of the zng project. |
-| 2026-12-31 22:38:18 | [reforge-aa-exec-qual](https://crates.io/crates/reforge-aa-exec-qual) | 0.1.1 | 0 | Reconstruct ordered Debian AppArmor exec_qual regression records and expected c… |
-| 2026-12-31 22:40:22 | [foxfire-review](https://crates.io/crates/foxfire-review) | 0.1.0 | 0 | Portable repository review state shared by Foxfire blocks and views |
-| 2026-12-31 22:40:22 | [foxfire-review-ui](https://crates.io/crates/foxfire-review-ui) | 0.1.0 | 0 | Renderer-neutral themes, palettes and picker behavior for Foxfire reviews |
-| 2026-12-31 22:40:24 | [foxfire-review-ratatui](https://crates.io/crates/foxfire-review-ratatui) | 0.1.0 | 0 | Embeddable Ratatui Markdown rendering and read-only diff previews |
-| 2026-12-31 22:41:00 | [vcd-time](https://crates.io/crates/vcd-time) | 0.1.0 | 0 | Turn a VCD timescale magnitude, unit, and integer stamp into an exact duration. |
-| 2026-12-31 22:50:59 | [request-cap](https://crates.io/crates/request-cap) | 0.1.0 | 0 | Refuse an already-encoded request whose byte length exceeds a caller-named cap. |
-| 2026-12-31 22:53:09 | [tensa-model-kit](https://crates.io/crates/tensa-model-kit) | 0.20.0 | 0 | Backend-generic model-building toolkit (sampler, weight loader, unified KV cach… |
-| 2026-12-31 22:54:15 | [tensa-llada3-live](https://crates.io/crates/tensa-llada3-live) | 0.20.0 | 0 | Native Metal / CUDA full-duplex speech-to-speech inference engine for LLaDA3.0-… |
-| 2026-12-31 22:54:41 | [tensa-groova](https://crates.io/crates/tensa-groova) | 0.20.0 | 0 | GroovaMusic Producer native Metal/CUDA 48 kHz stereo music generation engine (Q… |
-| 2026-12-31 22:55:47 | [tensa-movieroll](https://crates.io/crates/tensa-movieroll) | 0.20.0 | 0 | MovieRoll streaming long-form video generation engine for tensa (54-layer MMDiT… |
-| 2026-12-31 22:58:01 | [fusion-neutron-utils](https://crates.io/crates/fusion-neutron-utils) | 0.5.0 | 0 | Neutron energies, spectra, reactivities and emission rates for D+T, D+D and T+T… |
-| 2026-12-31 23:00:42 | [claim-sufficiency-cert](https://crates.io/crates/claim-sufficiency-cert) | 0.1.0 | 0 | Issue and verify a certificate that a declared claim class is recomputable from… |
-| 2026-12-31 23:03:16 | [reforge-aa-exec-stack](https://crates.io/crates/reforge-aa-exec-stack) | 0.1.0 | 0 | Reconstruct indexed setup calls and expected checks from Debian AppArmor stacke… |
-| 2026-12-31 23:05:52 | [brago-core](https://crates.io/crates/brago-core) | 0.1.0 | 0 | Markdown storage, evidence, and report generation for the Brago career journal |
-| 2026-12-31 23:05:54 | [brago-mcp](https://crates.io/crates/brago-mcp) | 0.1.0 | 0 | Model Context Protocol server for the Brago career journal |
-| 2026-12-31 23:05:55 | [brago-server](https://crates.io/crates/brago-server) | 0.1.0 | 0 | Local HTTP server and embedded web UI for the Brago career journal |
-| 2026-12-31 23:05:55 | [brago](https://crates.io/crates/brago) | 0.1.0 | 0 | A local Markdown career journal with a web UI for self-reviews and peer feedback |
-| 2026-12-31 23:10:42 | [proof-verification-receipt](https://crates.io/crates/proof-verification-receipt) | 0.1.0 | 0 | Bounded receipt certificate for a mock Lean fixture: hazard-scan, ingested axio… |
-| 2026-12-31 23:11:19 | [keydex](https://crates.io/crates/keydex) | 0.1.0 | 0 | Compile keyboard shortcuts into a searchable catalog |
-| 2026-12-31 23:12:27 | [sonicgit](https://crates.io/crates/sonicgit) | 0.1.0 | 0 | A Git-compatible CLI, being rewritten in Rust |
-| 2026-12-31 23:13:44 | [reforge-aa-fchdir](https://crates.io/crates/reforge-aa-fchdir) | 0.1.0 | 0 | Replay Debian AppArmor fchdir regression diagnostics from recorded directory ou… |
-| 2026-12-31 23:16:15 | [lucash-wasm](https://crates.io/crates/lucash-wasm) | 0.11.0 | 0 | Bounded execution of numeric WebAssembly extensions for lucash |
-| 2026-12-31 23:16:24 | [gitctl-core](https://crates.io/crates/gitctl-core) | 0.1.0 | 0 | Internal library of gitctl, without a stable API |
-| 2026-12-31 23:16:33 | [gitctl](https://crates.io/crates/gitctl) | 0.1.0 | 0 | Clone, update and manage all your repositories from a Git provider |
-| 2026-12-31 23:16:39 | [lucash-lv](https://crates.io/crates/lucash-lv) | 0.11.0 | 0 | The lucash package manager: import specifiers, the cache, and lucash.lock |
-| 2026-12-31 23:17:06 | [lucash-brush-parser](https://crates.io/crates/lucash-brush-parser) | 0.5.0 | 0 | POSIX/bash shell tokenizer and parsers (used by brush-shell) |
-| 2026-12-31 23:17:31 | [lucash-syntax](https://crates.io/crates/lucash-syntax) | 0.11.0 | 0 | Translates lucash syntax into bash for the lucash shell |
-| 2026-12-31 23:17:58 | [lucash-brush-core](https://crates.io/crates/lucash-brush-core) | 0.6.0 | 0 | Reusable core of a POSIX/bash shell (used by brush-shell) |
-| 2026-12-31 23:19:08 | [receipt-check](https://crates.io/crates/receipt-check) | 0.1.0 | 0 | Deterministic checks of a completion claim against its evidence. No model calls. |
-| 2026-12-31 23:19:25 | [receipt-pack](https://crates.io/crates/receipt-pack) | 0.1.0 | 0 | Token-capped context packs with provenance, kinds and score breakdowns. No mode… |
-| 2026-12-31 23:20:50 | [float-rounding-cert](https://crates.io/crates/float-rounding-cert) | 0.1.0 | 0 | A bounded certificate for one float reduction: the named spec and the pinned-sc… |
+| 2026-12-31 23:23:33 | [id_vassay](https://crates.io/crates/id_vassay) | 0.5.0 | 0 | Assay — Nix unit testing: claim algebra + isolated eval runner |
+| 2026-12-31 23:27:40 | [clabyx](https://crates.io/crates/clabyx) | 0.1.0 | 0 | A Small, generic 2D vector library for Rust, with arithmetic, scalar product, m… |
+| 2026-12-31 23:29:18 | [lucash-brush-winnow-args-adapter](https://crates.io/crates/lucash-brush-winnow-args-adapter) | 0.1.0 | 0 | winnow-args adapter for brush builtins |
+| 2026-12-31 23:31:01 | [axis-slice](https://crates.io/crates/axis-slice) | 0.1.0 | 0 | Materialize a 1-, 2-, or 3-axis slice of a rank-N tensor without allocating the… |
+| 2026-12-31 23:33:06 | [phzyx-auth](https://crates.io/crates/phzyx-auth) | 0.10.0 | 0 | Cookie sessions, CSRF protection, JWT, API keys and roles for Axum services |
+| 2026-12-31 23:33:10 | [phzyx-cache](https://crates.io/crates/phzyx-cache) | 0.10.0 | 0 | Memory and Redis cache, single flight, rate limits and an invalidation bus over… |
+| 2026-12-31 23:33:13 | [phzyx-pulse-macros](https://crates.io/crates/phzyx-pulse-macros) | 0.10.0 | 0 | The #[task] attribute for phzyx-pulse |
+| 2026-12-31 23:33:17 | [phzyx-schema-macros](https://crates.io/crates/phzyx-schema-macros) | 0.10.0 | 0 | Derive macros for phzyx-schema and phzyx-forge |
+| 2026-12-31 23:33:23 | [phzyx-pulse](https://crates.io/crates/phzyx-pulse) | 0.10.0 | 0 | Background jobs with late acknowledgement, retries, schedules and dead letters… |
+| 2026-12-31 23:34:11 | [turevia-locale](https://crates.io/crates/turevia-locale) | 0.1.0 | 0 | Dillerin yönü, sayı ve tarih yazımı, her dilde çalışan arama |
+| 2026-12-31 23:34:17 | [turevia-theme](https://crates.io/crates/turevia-theme) | 0.1.0 | 0 | Turevia arayüzünün temaları, renkleri, ölçüleri ve simgeleri |
+| 2026-12-31 23:34:24 | [turevia-fonts](https://crates.io/crates/turevia-fonts) | 0.1.0 | 0 | Turevia temalarının yazı tipleri, Latin ve Arapça harfleriyle |
+| 2026-12-31 23:34:31 | [ghostrc](https://crates.io/crates/ghostrc) | 0.2.0 | 0 | All In One Code Formatter Configured By .ghostrc |
+| 2026-12-31 23:34:31 | [turevia-validation](https://crates.io/crates/turevia-validation) | 0.1.0 | 0 | E-posta, telefon, T.C. kimlik numarası, sayı ve tarih için doğrulama kuralları |
+| 2026-12-31 23:34:37 | [turevia-messages](https://crates.io/crates/turevia-messages) | 0.1.0 | 0 | Turevia doğrulama hataları için Türkçe, İngilizce ve Arapça hazır cümleler |
+| 2026-12-31 23:38:32 | [flintstack](https://crates.io/crates/flintstack) | 0.1.0 | 0 | Interactive flame graph SVGs and profiler stack folding (perf, DTrace, sample,… |
+| 2026-12-31 23:39:20 | [reforge-aa-fd-inheritance](https://crates.io/crates/reforge-aa-fd-inheritance) | 0.1.1 | 0 | Replay Debian AppArmor file descriptor inheritance tests from recorded reads, i… |
+| 2026-12-31 23:40:42 | [delta-slot-cross-hw](https://crates.io/crates/delta-slot-cross-hw) | 0.1.0 | 0 | Spike P0.3: CPU<->GPU bit-identity of the 48-byte DELTA_SLOT receipt (integer-o… |
+| 2026-12-31 23:42:44 | [emls-store-sqlite](https://crates.io/crates/emls-store-sqlite) | 0.5.0 | 0 | A durable SQLite Store for emls-driver: one transaction per operation, with the… |
+| 2026-12-31 23:42:45 | [emls-didwebvh-resolve](https://crates.io/crates/emls-didwebvh-resolve) | 0.5.0 | 0 | Resolves a did:webvh DID to a verified log for emls-didwebvh: the URL, a cache,… |
+| 2026-12-31 23:42:47 | [emls-inspect](https://crates.io/crates/emls-inspect) | 0.5.0 | 0 | Bytes in, decoded MLS out: a command that renders an MLSMessage, the drafts eml… |
+| 2026-12-31 23:43:06 | [starflare-common](https://crates.io/crates/starflare-common) | 0.1.0 | 0 | Shared Starflare components. |
+| 2026-12-31 23:43:07 | [starflare-planner](https://crates.io/crates/starflare-planner) | 0.1.0 | 0 | Distributed query planning for Starflare |
+| 2026-12-31 23:43:08 | [starflare-storage](https://crates.io/crates/starflare-storage) | 0.1.0 | 0 | The Storage layer for Starflare. |
+| 2026-12-31 23:43:09 | [starflare-execution](https://crates.io/crates/starflare-execution) | 0.1.0 | 0 | Computation layer for Starflare. |
+| 2026-12-31 23:43:11 | [starflare-runtime](https://crates.io/crates/starflare-runtime) | 0.1.0 | 0 | The Runtime layer. |
+| 2026-12-31 23:43:39 | [phzyx-schema](https://crates.io/crates/phzyx-schema) | 0.10.0 | 0 | Declare database tables as Rust structs: the schema description and derive macr… |
+| 2026-12-31 23:44:48 | [adze-common-type-ops-core](https://crates.io/crates/adze-common-type-ops-core) | 0.10.0 | 0 | Single-responsibility type transformation helpers for macro/tool syntax handlin… |
+| 2026-12-31 23:44:57 | [turevia-form](https://crates.io/crates/turevia-form) | 0.1.0 | 0 | Form alanlarının değerini, hatasını ve gönderilmesini yöneten, ekran bilmeyen d… |
+| 2026-12-31 23:48:04 | [swaywm-rs](https://crates.io/crates/swaywm-rs) | 0.1.0 | 0 | Unofficial Rust Library for the Sway window manager |
+| 2026-12-31 23:51:00 | [axis-space](https://crates.io/crates/axis-space) | 0.1.0 | 0 | Draw a 3-axis isometric voxel view from an already materialized slice. |
+| 2026-12-31 23:53:19 | [phzyx-forge](https://crates.io/crates/phzyx-forge) | 0.10.0-alpha.1 | 0 | Phzyx Forge preview for Rust models, schema validation and JSON manifests, with… |
+| 2026-12-31 23:55:12 | [oxifix-macros](https://crates.io/crates/oxifix-macros) | 0.1.0 | 0 | The derive macros of oxifix, which exports those for applications |
+| 2026-12-31 23:55:14 | [oxifix](https://crates.io/crates/oxifix) | 0.1.0 | 0 | FIX protocol sessions, as initiator and acceptor, that lose no messages if the… |
+| 2026-12-31 23:55:42 | [solid-engine-outbox](https://crates.io/crates/solid-engine-outbox) | 1.5.0 | 0 | Experimental: jobs that an application writes in PostgreSQL, in its own transac… |
+| 2026-12-31 23:56:40 | [scoras-pqc](https://crates.io/crates/scoras-pqc) | 0.4.0 | 0 | Cryptographic inventory and post-quantum readiness for code, configuration and… |
+| 2026-12-31 23:57:16 | [moto-qcow2](https://crates.io/crates/moto-qcow2) | 0.1.0 | 0 | Minimal zero-dependency pure-Rust QCOW2 disk image library. |
+| 2026-12-31 23:57:34 | [wincon](https://crates.io/crates/wincon) | 0.0.1 | 0 | Rust Windows bindings to various sources to get temperature data. |
+| 2026-12-31 23:58:36 | [adze-tool](https://crates.io/crates/adze-tool) | 0.10.0 | 0 | Build-time code generation tool for Adze grammar definitions |
+| 2026-12-31 23:59:05 | [turevia-shell](https://crates.io/crates/turevia-shell) | 0.1.0 | 0 | Gezinme, menü, komut paleti, kısayol, panel ve bildirim sırasını yöneten, ekran… |
+| 2027-01-01 00:00:10 | [adze-cli](https://crates.io/crates/adze-cli) | 0.10.0 | 0 | Command-line tools for Adze grammar development and validation |
+| 2027-01-01 00:00:32 | [xio-pwn](https://crates.io/crates/xio-pwn) | 0.1.0 | 0 | Extended Input & Output for Pwnable |
+| 2027-01-01 00:00:41 | [hermes-gap-matrix](https://crates.io/crates/hermes-gap-matrix) | 0.1.0 | 0 | Typed gap matrix (P01-P03 -> Hermes sensors) with executable audit checks: drif… |
+| 2027-01-01 00:00:54 | [fitq](https://crates.io/crates/fitq) | 0.1.0 | 0 | FITQ 2.0 codec: bit-exact checkpoint reader, trellis decode, and BFP pack/unpack |
+| 2027-01-01 00:01:47 | [reforge-aa-unbindable-mount](https://crates.io/crates/reforge-aa-unbindable-mount) | 0.1.0 | 0 | Reconstruct Debian AppArmor unbindable mount test arguments and failure diagnos… |
+| 2027-01-01 00:04:38 | [phzyx-admin](https://crates.io/crates/phzyx-admin) | 0.10.0 | 0 | Admin board service: typed CRUD, permissions, two-person approval and audit, wi… |
+| 2027-01-01 00:07:25 | [cortexkit-add-computer](https://crates.io/crates/cortexkit-add-computer) | 0.1.0 | 0 | The authenticated, one-code exchange for adding a computer to a CortexKit accou… |
+| 2027-01-01 00:09:22 | [turevia-data](https://crates.io/crates/turevia-data) | 0.1.0 | 0 | Tablonun süzülmesini, sıralanmasını, seçimini ve sayfalarını yöneten, ekran bil… |
+| 2027-01-01 00:10:39 | [tensor-engine-rocm](https://crates.io/crates/tensor-engine-rocm) | 0.5.0 | 0 | AMD ROCm backend for dense tensor products and graphs |
+| 2027-01-01 00:10:41 | [bitplane-ternary](https://crates.io/crates/bitplane-ternary) | 0.1.0 | 0 | Dual-bitplane SWAR ternary kernels (pos/neg u64 planes) that are bit-identical… |
+| 2027-01-01 00:12:28 | [reforge-aa-fork-check](https://crates.io/crates/reforge-aa-fork-check) | 0.1.0 | 0 | Compare recorded parent and child file access results and replay the Debian App… |
+| 2027-01-01 00:13:26 | [phzyx-engine](https://crates.io/crates/phzyx-engine) | 0.10.0 | 0 | Compare a declared schema with a live database and write safe, archive-first mi… |
+| 2027-01-01 00:17:33 | [crake-core](https://crates.io/crates/crake-core) | 0.1.0-alpha.1 | 0 | The core of Crake: state, elements and what changed, for native apps in Rust. |
+| 2027-01-01 00:17:38 | [crake-ui](https://crates.io/crates/crake-ui) | 0.1.0-alpha.1 | 0 | Crake's default controls: the platform's own. Use it, restyle it, or replace it. |
+| 2027-01-01 00:17:46 | [crake-wasm](https://crates.io/crates/crake-wasm) | 0.1.0-alpha.1 | 0 | Runs a Crake app's logic from a WebAssembly module, for hot reload and updates. |
+| 2027-01-01 00:18:38 | [crake-ios](https://crates.io/crates/crake-ios) | 0.1.0-alpha.1 | 0 | Shows a Crake app with real UIKit views on iOS. |
 
 ## Data source
 

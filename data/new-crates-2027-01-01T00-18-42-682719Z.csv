@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-31T23:23:33.327465Z,id_vassay,0.5.0,0,0,https://github.com/Industrial/id_vassay,Assay — Nix unit testing: claim algebra + isolated eval runner
+2026-12-31T23:27:40.313367Z,clabyx,0.1.0,0,0,,"A Small, generic 2D vector library for Rust, with arithmetic, scalar product, magnitude, and normalization."
+2026-12-31T23:29:18.137354Z,lucash-brush-winnow-args-adapter,0.1.0,0,0,https://github.com/reubeno/brush,winnow-args adapter for brush builtins
+2026-12-31T23:31:01.01887Z,axis-slice,0.1.0,0,0,https://github.com/SuperInstance/axis-slice,"Materialize a 1-, 2-, or 3-axis slice of a rank-N tensor without allocating the dense array."
+2026-12-31T23:33:06.075571Z,phzyx-auth,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,"Cookie sessions, CSRF protection, JWT, API keys and roles for Axum services"
+2026-12-31T23:33:10.745854Z,phzyx-cache,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,"Memory and Redis cache, single flight, rate limits and an invalidation bus over PostgreSQL"
+2026-12-31T23:33:13.72Z,phzyx-pulse-macros,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,The #[task] attribute for phzyx-pulse
+2026-12-31T23:33:17.566721Z,phzyx-schema-macros,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,Derive macros for phzyx-schema and phzyx-forge
+2026-12-31T23:33:23.827418Z,phzyx-pulse,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,"Background jobs with late acknowledgement, retries, schedules and dead letters on PostgreSQL or Redis"
+2026-12-31T23:34:11.654876Z,turevia-locale,0.1.0,0,0,https://github.com/atifdag/turevia,"Dillerin yönü, sayı ve tarih yazımı, her dilde çalışan arama"
+2026-12-31T23:34:17.717815Z,turevia-theme,0.1.0,0,0,https://github.com/atifdag/turevia,"Turevia arayüzünün temaları, renkleri, ölçüleri ve simgeleri"
+2026-12-31T23:34:24.154784Z,turevia-fonts,0.1.0,0,0,https://github.com/atifdag/turevia,"Turevia temalarının yazı tipleri, Latin ve Arapça harfleriyle"
+2026-12-31T23:34:31.04911Z,ghostrc,0.2.0,0,0,,All In One Code Formatter Configured By .ghostrc
+2026-12-31T23:34:31.217524Z,turevia-validation,0.1.0,0,0,https://github.com/atifdag/turevia,"E-posta, telefon, T.C. kimlik numarası, sayı ve tarih için doğrulama kuralları"
+2026-12-31T23:34:37.582075Z,turevia-messages,0.1.0,0,0,https://github.com/atifdag/turevia,"Turevia doğrulama hataları için Türkçe, İngilizce ve Arapça hazır cümleler"
+2026-12-31T23:38:32.931321Z,flintstack,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/flintstack,"Interactive flame graph SVGs and profiler stack folding (perf, DTrace, sample, xctrace, VTune, GHC). A drop-in replacement for the inferno crate 0.12. No unsafe."
+2026-12-31T23:39:20.406324Z,reforge-aa-fd-inheritance,0.1.1,0,0,,"Replay Debian AppArmor file descriptor inheritance tests from recorded reads, including truncated arguments and failure diagnostics."
+2026-12-31T23:40:42.551115Z,delta-slot-cross-hw,0.1.0,0,0,,Spike P0.3: CPU<->GPU bit-identity of the 48-byte DELTA_SLOT receipt (integer-only CUDA kernels)
+2026-12-31T23:42:44.557537Z,emls-store-sqlite,0.5.0,0,0,https://github.com/MarkAtwood/crate-emls,"A durable SQLite Store for emls-driver: one transaction per operation, with the caller's own rows in it"
+2026-12-31T23:42:45.934761Z,emls-didwebvh-resolve,0.5.0,0,0,https://github.com/MarkAtwood/crate-emls,"Resolves a did:webvh DID to a verified log for emls-didwebvh: the URL, a cache, and an answer for an unreachable log; the fetch is the caller's"
+2026-12-31T23:42:47.068913Z,emls-inspect,0.5.0,0,0,https://github.com/MarkAtwood/crate-emls,"Bytes in, decoded MLS out: a command that renders an MLSMessage, the drafts emls implements included, and diffs two of them"
+2026-12-31T23:43:06.101702Z,starflare-common,0.1.0,0,0,https://github.com/tabotkevin/starflare,Shared Starflare components.
+2026-12-31T23:43:07.95067Z,starflare-planner,0.1.0,0,0,https://github.com/tabotkevin/starflare,Distributed query planning for Starflare
+2026-12-31T23:43:08.24859Z,starflare-storage,0.1.0,0,0,https://github.com/tabotkevin/starflare,The Storage layer for Starflare.
+2026-12-31T23:43:09.453628Z,starflare-execution,0.1.0,0,0,https://github.com/tabotkevin/starflare,Computation layer for Starflare.
+2026-12-31T23:43:11.104529Z,starflare-runtime,0.1.0,0,0,https://github.com/tabotkevin/starflare,The Runtime layer.
+2026-12-31T23:43:39.821348Z,phzyx-schema,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,Declare database tables as Rust structs: the schema description and derive macro behind phzyx-forge
+2026-12-31T23:44:48.626656Z,adze-common-type-ops-core,0.10.0,0,0,https://github.com/EffortlessMetrics/adze,Single-responsibility type transformation helpers for macro/tool syntax handling.
+2026-12-31T23:44:57.55418Z,turevia-form,0.1.0,0,0,https://github.com/atifdag/turevia,"Form alanlarının değerini, hatasını ve gönderilmesini yöneten, ekran bilmeyen davranış"
+2026-12-31T23:48:04.344719Z,swaywm-rs,0.1.0,0,0,https://github.com/gwennocas/swaywm-rs,Unofficial Rust Library for the Sway window manager
+2026-12-31T23:51:00.69088Z,axis-space,0.1.0,0,0,https://github.com/SuperInstance/axis-space,Draw a 3-axis isometric voxel view from an already materialized slice.
+2026-12-31T23:53:19.143354Z,phzyx-forge,0.10.0-alpha.1,0,0,https://github.com/phzyxyz/phzyx-rs,"Phzyx Forge preview for Rust models, schema validation and JSON manifests, with optional authentication and cache"
+2026-12-31T23:55:12.656764Z,oxifix-macros,0.1.0,0,0,https://git.sr.ht/~lorenzwegener/oxifix,"The derive macros of oxifix, which exports those for applications"
+2026-12-31T23:55:14.899897Z,oxifix,0.1.0,0,0,https://git.sr.ht/~lorenzwegener/oxifix,"FIX protocol sessions, as initiator and acceptor, that lose no messages if the application crashes or the power fails"
+2026-12-31T23:55:42.376924Z,solid-engine-outbox,1.5.0,0,0,https://github.com/nicolasva/solid-engine,"Experimental: jobs that an application writes in PostgreSQL, in its own transactions, for SolidEngine"
+2026-12-31T23:56:40.941433Z,scoras-pqc,0.4.0,0,0,https://github.com/scoras-labs/scoras-pqc,"Cryptographic inventory and post-quantum readiness for code, configuration and TLS endpoints. One Rust binary, with no Python or OpenSSL to install; static on Linux (musl). By Scoras Digital."
+2026-12-31T23:57:16.435257Z,moto-qcow2,0.1.0,0,0,https://github.com/moturus/motor-os,Minimal zero-dependency pure-Rust QCOW2 disk image library.
+2026-12-31T23:57:34.323542Z,wincon,0.0.1,0,0,https://github.com/ClementTsang/wincon,Rust Windows bindings to various sources to get temperature data.
+2026-12-31T23:58:36.503064Z,adze-tool,0.10.0,0,0,https://github.com/effortlessmetrics/adze,Build-time code generation tool for Adze grammar definitions
+2026-12-31T23:59:05.15089Z,turevia-shell,0.1.0,0,0,https://github.com/atifdag/turevia,"Gezinme, menü, komut paleti, kısayol, panel ve bildirim sırasını yöneten, ekran bilmeyen davranış // Navigation, menus, command palette, shortcuts, panels and notification queue, independent of any s…"
+2027-01-01T00:00:10.341639Z,adze-cli,0.10.0,0,0,https://github.com/effortlessmetrics/adze,Command-line tools for Adze grammar development and validation
+2027-01-01T00:00:32.190042Z,xio-pwn,0.1.0,0,0,https://github.com/bschxn/XIO,Extended Input & Output for Pwnable
+2027-01-01T00:00:41.954752Z,hermes-gap-matrix,0.1.0,0,0,https://github.com/SuperInstance/hermes-gap-matrix,"Typed gap matrix (P01-P03 -> Hermes sensors) with executable audit checks: drift/fleet-budget/kurtosis/Reynolds/normalization-stability detectors, pre-registered kills, honest implemented-vs-design p…"
+2027-01-01T00:00:54.306799Z,fitq,0.1.0,0,0,,"FITQ 2.0 codec: bit-exact checkpoint reader, trellis decode, and BFP pack/unpack"
+2027-01-01T00:01:47.038201Z,reforge-aa-unbindable-mount,0.1.0,0,0,,Reconstruct Debian AppArmor unbindable mount test arguments and failure diagnostics for offline review of interrupted cleanup.
+2027-01-01T00:04:38.085587Z,phzyx-admin,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,"Admin board service: typed CRUD, permissions, two-person approval and audit, without a web framework"
+2027-01-01T00:07:25.489661Z,cortexkit-add-computer,0.1.0,0,0,https://github.com/cortexkit/callosum,"The authenticated, one-code exchange for adding a computer to a CortexKit account. No network or storage."
+2027-01-01T00:09:22.018251Z,turevia-data,0.1.0,0,0,https://github.com/atifdag/turevia,"Tablonun süzülmesini, sıralanmasını, seçimini ve sayfalarını yöneten, ekran bilmeyen davranış // Filtering, sorting, selection and paging of a table, independent of any screen"
+2027-01-01T00:10:39.338346Z,tensor-engine-rocm,0.5.0,0,0,https://github.com/knoguchi/tensor-engine,AMD ROCm backend for dense tensor products and graphs
+2027-01-01T00:10:41.666273Z,bitplane-ternary,0.1.0,0,0,,"Dual-bitplane SWAR ternary kernels (pos/neg u64 planes) that are bit-identical to ternary-engine-q32 0.1.0. no_std + alloc, forbid(unsafe_code), zero runtime deps."
+2027-01-01T00:12:28.877813Z,reforge-aa-fork-check,0.1.0,0,0,,Compare recorded parent and child file access results and replay the Debian AppArmor fork regression diagnostics offline.
+2027-01-01T00:13:26.000749Z,phzyx-engine,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,"Compare a declared schema with a live database and write safe, archive-first migrations"
+2027-01-01T00:17:33.556241Z,crake-core,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake,"The core of Crake: state, elements and what changed, for native apps in Rust."
+2027-01-01T00:17:38.456737Z,crake-ui,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake,"Crake's default controls: the platform's own. Use it, restyle it, or replace it."
+2027-01-01T00:17:46.762076Z,crake-wasm,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake,"Runs a Crake app's logic from a WebAssembly module, for hot reload and updates."
+2027-01-01T00:18:38.67896Z,crake-ios,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake,Shows a Crake app with real UIKit views on iOS.
