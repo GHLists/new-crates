@@ -8,52 +8,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 10:19 UTC
+## Latest list — 2027-01-01 11:19 UTC
 
-New crates published between 2027-01-01 09:22 UTC and 2027-01-01 10:19 UTC.
+New crates published between 2027-01-01 10:19 UTC and 2027-01-01 11:19 UTC.
 
-[Full CSV](data/new-crates-2027-01-01T10-19-03-510651Z.csv)
+[Full CSV](data/new-crates-2027-01-01T11-19-58-323814Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-01 09:22:39 | [carb-place](https://crates.io/crates/carb-place) | 1.0.0-alpha.2 | 0 | Where the machine is. |
-| 2027-01-01 09:24:35 | [codedna-core](https://crates.io/crates/codedna-core) | 0.2.0 | 0 | Source code similarity analysis with Jaccard, longest common subsequence, and e… |
-| 2027-01-01 09:28:19 | [thermo-fem](https://crates.io/crates/thermo-fem) | 0.1.0 | 0 | Finite element solver for heat conduction and linear thermo-elasticity |
-| 2027-01-01 09:28:24 | [corexml-geo-metadata](https://crates.io/crates/corexml-geo-metadata) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe ISO 19115-3 (2023 and legacy mdb/1.0, mdb/2.0) a… |
-| 2027-01-01 09:28:25 | [thermo-fem-io](https://crates.io/crates/thermo-fem-io) | 0.1.0 | 0 | Mesh, problem and result file formats for thermo-fem |
-| 2027-01-01 09:32:40 | [carb-play](https://crates.io/crates/carb-play) | 1.0.0-alpha.2 | 0 | Music and films, as the system plays them. |
-| 2027-01-01 09:34:46 | [oidc-login-checks](https://crates.io/crates/oidc-login-checks) | 0.1.0 | 0 | The checks that a server makes when a person signs in through an OpenID Connect… |
-| 2027-01-01 09:38:42 | [thermo-fem-cli](https://crates.io/crates/thermo-fem-cli) | 0.1.0 | 0 | Command-line interface for thermo-fem |
-| 2027-01-01 09:38:45 | [corexml-publishing](https://crates.io/crates/corexml-publishing) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe streaming ONIX 3.0/3.1, DITA 1.3/2.0 map/conref/… |
-| 2027-01-01 09:38:50 | [bloodydb-primitives](https://crates.io/crates/bloodydb-primitives) | 0.2.0 | 0 | Byte codecs, checksums, mmap and token budgeting for BloodyDB. |
-| 2027-01-01 09:38:50 | [letbang-macros](https://crates.io/crates/letbang-macros) | 0.1.0 | 0 | Procedural macros for letbang, F#-style computation expressions for Rust |
-| 2027-01-01 09:38:52 | [letbang](https://crates.io/crates/letbang) | 0.1.0 | 0 | Collect every validation error, or run async steps concurrently, with F#-style… |
-| 2027-01-01 09:38:54 | [bloodydb-index](https://crates.io/crates/bloodydb-index) | 0.2.0 | 0 | BloodyDB filtered vector index with SIMD int8 and 1-bit quantization. |
-| 2027-01-01 09:38:56 | [bloodydb-core](https://crates.io/crates/bloodydb-core) | 0.2.0 | 0 | BloodyDB storage engine: write-ahead log, MVCC records, segments and branches. |
-| 2027-01-01 09:38:59 | [bloodydb-query](https://crates.io/crates/bloodydb-query) | 0.2.0 | 0 | BloodyDB hybrid query planner: pre-filtering, rank fusion, recency decay and to… |
-| 2027-01-01 09:39:00 | [bloodydb-realtime](https://crates.io/crates/bloodydb-realtime) | 0.2.0 | 0 | BloodyDB change-data-capture broker with filtered, resumable subscriptions. |
-| 2027-01-01 09:41:40 | [veritest-macros](https://crates.io/crates/veritest-macros) | 0.1.0 | 0 | Zero-dependency proc macros for veritest: #[property], #[model_check], and #[de… |
-| 2027-01-01 09:41:41 | [veritest](https://crates.io/crates/veritest) | 0.1.0 | 0 | Deterministic property-based testing, structural shrinking, and finite-state mo… |
-| 2027-01-01 09:42:39 | [carb-print](https://crates.io/crates/carb-print) | 1.0.0-alpha.2 | 0 | A screen of the app on paper: the print window of the system, and pages as a fi… |
-| 2027-01-01 09:43:45 | [xjtu-charon-core](https://crates.io/crates/xjtu-charon-core) | 0.1.0 | 0 | Local service discovery and routing for private web services |
-| 2027-01-01 09:44:10 | [xjtu-charon-transport](https://crates.io/crates/xjtu-charon-transport) | 0.1.0 | 0 | Route campus HTTP requests through direct connections or WebVPN using XJTU acco… |
-| 2027-01-01 09:44:51 | [wishbone-physics](https://crates.io/crates/wishbone-physics) | 0.0.2 | 0 | Immediate particle, spring, stochastic and discrete dynamics on Wishbone |
-| 2027-01-01 09:47:42 | [bloodydb-server](https://crates.io/crates/bloodydb-server) | 0.2.0 | 0 | BloodyDB embedded service and HTTP server with SSE and WebSocket change streams. |
-| 2027-01-01 09:49:05 | [corexml-s1000d](https://crates.io/crates/corexml-s1000d) | 0.1.0 | 0 | [Domain Companion] Air-gapped zero-unsafe S1000D (Issues 4.1-6.0) DMC/PMC/ICN p… |
-| 2027-01-01 09:52:41 | [carb-proof](https://crates.io/crates/carb-proof) | 1.0.0-alpha.2 | 0 | A shell without a screen, to compare pictures: the app as a bare ARM program th… |
-| 2027-01-01 09:53:52 | [solmath-fields](https://crates.io/crates/solmath-fields) | 0.1.0 | 0 | Plonky3-compatible Mersenne-31, BabyBear and KoalaBear field arithmetic and Pos… |
-| 2027-01-01 09:56:58 | [fita-pack-api](https://crates.io/crates/fita-pack-api) | 0.1.0 | 0 | Interface between Fita and the functions of its country packs |
-| 2027-01-01 09:57:03 | [fita-pack-es](https://crates.io/crates/fita-pack-es) | 0.1.0 | 0 | Spain pack for Fita: tax ids (NIF, NIE, CIF), phones, IBAN, BIC, amounts and da… |
-| 2027-01-01 09:57:06 | [fita-pack-us](https://crates.io/crates/fita-pack-us) | 0.1.0 | 0 | United States pack for Fita: phones, amounts and dates |
-| 2027-01-01 09:57:22 | [fita-pack](https://crates.io/crates/fita-pack) | 0.1.0 | 0 | Loader and validator for Fita country packs, with every pack bundled |
-| 2027-01-01 09:58:07 | [bloodydb](https://crates.io/crates/bloodydb) | 0.2.0 | 0 | BloodyDB server and command line: an embeddable database for AI agent memory. |
-| 2027-01-01 09:59:30 | [corexml-soap](https://crates.io/crates/corexml-soap) | 0.1.0 | 0 | [Core Tier] Bounded, zero-unsafe SOAP 1.2 (and opt-in SOAP 1.1/BSP 1.1) WS-Secu… |
-| 2027-01-01 10:00:55 | [extramobs-rijndael](https://crates.io/crates/extramobs-rijndael) | 0.0.2 | 0 | An implementation of the Rijndael algorithm |
-| 2027-01-01 10:02:38 | [carb-secret](https://crates.io/crates/carb-secret) | 1.0.0-alpha.2 | 0 | A password, a key, a token: what only this app of this person may read. |
-| 2027-01-01 10:05:52 | [git-branch-pruner](https://crates.io/crates/git-branch-pruner) | 0.1.0 | 0 | A CLI tool to find and delete merged git branches |
-| 2027-01-01 10:09:51 | [corexml-xbrl](https://crates.io/crates/corexml-xbrl) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe XBRL 2.1, Taxonomy Package 1.0, DTS, Dimensions… |
-| 2027-01-01 10:12:40 | [carb-sense](https://crates.io/crates/carb-sense) | 1.0.0-alpha.2 | 0 | How a phone is held and moved, and how light it is around it. |
-| 2027-01-01 10:16:29 | [cargo-buildscan](https://crates.io/crates/cargo-buildscan) | 0.1.0 | 0 | Statically analyzes the build scripts of dependency crates without running them… |
+| 2027-01-01 10:20:37 | [corexml-einvoicing](https://crates.io/crates/corexml-einvoicing) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe EN 16931, Peppol BIS Billing 3.0, XRechnung 3.0/… |
+| 2027-01-01 10:22:38 | [carb-share](https://crates.io/crates/carb-share) | 1.0.0-alpha.2 | 0 | Out of the app: the system's own sheet for a text or a file, and the program an… |
+| 2027-01-01 10:25:53 | [xassets](https://crates.io/crates/xassets) | 0.0.1 | 0 | An asset manager made for my projects. |
+| 2027-01-01 10:29:08 | [garuda-core](https://crates.io/crates/garuda-core) | 0.1.6 | 0 | Shared limits, errors and query budgets for Garuda |
+| 2027-01-01 10:29:09 | [garuda-memcache](https://crates.io/crates/garuda-memcache) | 0.1.6 | 0 | Bounded, file-local cache of binary document identities for Garuda |
+| 2027-01-01 10:29:12 | [garuda-schema](https://crates.io/crates/garuda-schema) | 0.1.6 | 0 | Typed document schemas and binary codecs for Garuda |
+| 2027-01-01 10:29:15 | [garuda-storage](https://crates.io/crates/garuda-storage) | 0.1.6 | 0 | Transactional redb storage, bitmap postings and snapshots for Garuda |
+| 2027-01-01 10:29:17 | [garuda-query](https://crates.io/crates/garuda-query) | 0.1.6 | 0 | Structured FT.SEARCH parsing and query execution for Garuda |
+| 2027-01-01 10:29:54 | [fluxion-dsp-cuda](https://crates.io/crates/fluxion-dsp-cuda) | 0.5.0 | 0 | Framework-agnostic CUDA DSP kernels via embedded PTX and the CUDA Driver API. |
+| 2027-01-01 10:32:39 | [carb-shell](https://crates.io/crates/carb-shell) | 1.0.0-alpha.2 | 0 | The shell of whatever system the app is built for: `carb_shell::main!(start)`. |
+| 2027-01-01 10:33:06 | [topalias-rs](https://crates.io/crates/topalias-rs) | 1.2.0 | 0 | Linux bash aliases generator (Rust port) for https://linux.org.ru |
+| 2027-01-01 10:34:46 | [kista-mount](https://crates.io/crates/kista-mount) | 5.5.1 | 0 | Optional read-only FUSE snapshot mount for kista (--features mount) |
+| 2027-01-01 10:35:03 | [kista](https://crates.io/crates/kista) | 5.5.1 | 0 | Content-addressed, end-to-end encrypted backup CLI for Linux written in Rust |
+| 2027-01-01 10:35:09 | [garuda-engine](https://crates.io/crates/garuda-engine) | 0.1.6 | 0 | Garuda index lifecycle, storage coordination, queries and offline backups |
+| 2027-01-01 10:40:16 | [twilightmc-packwiz](https://crates.io/crates/twilightmc-packwiz) | 0.1.0 | 0 | Clean-room Packwiz pack.toml/index.toml/*.pw.toml export and import without any… |
+| 2027-01-01 10:42:43 | [carb-shortcut](https://crates.io/crates/carb-shortcut) | 1.0.0-alpha.2 | 0 | What a long press on the icon of the app offers. |
+| 2027-01-01 10:45:09 | [garuda-server](https://crates.io/crates/garuda-server) | 0.1.6 | 0 | Garuda RESP3 command handling and per-index write scheduling |
+| 2027-01-01 10:46:26 | [eikopixel-psd](https://crates.io/crates/eikopixel-psd) | 0.1.0 | 0 | Eikogram PSD/PSB format model: lossless Adobe Photoshop PSD and PSB reader/writ… |
+| 2027-01-01 10:47:14 | [fission-compose-syntax](https://crates.io/crates/fission-compose-syntax) | 0.17.0 | 0 | Shared parser for Fission Compose components |
+| 2027-01-01 10:47:32 | [eikopixel-cms](https://crates.io/crates/eikopixel-cms) | 0.1.0 | 0 | Pure-Rust ICC v2/v4 colour management over the eikopixel raster surface |
+| 2027-01-01 10:49:34 | [twilightmc-pack](https://crates.io/crates/twilightmc-pack) | 0.1.0 | 0 | TwilightMC .twpack v2 modpack format (7z) with content indexes, Packwiz embeddi… |
+| 2027-01-01 10:52:38 | [carb-steps](https://crates.io/crates/carb-steps) | 1.0.0-alpha.2 | 0 | How many steps the person has made. |
+| 2027-01-01 10:55:41 | [redliner-plugin-k3s](https://crates.io/crates/redliner-plugin-k3s) | 0.11.0 | 0 | Redliner plugin that builds an app, deploys it to K3s for one load test and rem… |
+| 2027-01-01 10:55:41 | [redliner-plugin-pprof](https://crates.io/crates/redliner-plugin-pprof) | 0.11.0 | 0 | Redliner plugin that stores Go pprof profiles of the tested service with the re… |
+| 2027-01-01 10:57:14 | [ratom-workers](https://crates.io/crates/ratom-workers) | 0.1.0 | 0 | Ask-style sub-agent orchestration for ratom: spawn workers, wait in the same tu… |
+| 2027-01-01 10:57:27 | [ratom-dispatchers](https://crates.io/crates/ratom-dispatchers) | 0.1.0 | 0 | Tell-style sub-agent orchestration for ratom: dispatch returns at once, complet… |
+| 2027-01-01 10:58:03 | [texere](https://crates.io/crates/texere) | 0.1.0 | 0 | Editor buffer framework: piece tree text, multi-cursor selections, undo history |
+| 2027-01-01 10:59:30 | [sefer-ghost](https://crates.io/crates/sefer-ghost) | 0.0.0 | 0 | Compile-time-gated checks for cross-thread protocols, used by the sefer-alloc a… |
+| 2027-01-01 10:59:32 | [sefer-platform](https://crates.io/crates/sefer-platform) | 0.0.0 | 0 | Operating system layer of the sefer-alloc allocator. Placeholder: the first usa… |
+| 2027-01-01 10:59:33 | [sefer-policy](https://crates.io/crates/sefer-policy) | 0.0.0 | 0 | Configuration and policy layer of the sefer-alloc allocator. Placeholder: the f… |
+| 2027-01-01 10:59:34 | [sefer-concurrent](https://crates.io/crates/sefer-concurrent) | 0.0.0 | 0 | Concurrent region containers, extracted from sefer-alloc. Placeholder: the firs… |
+| 2027-01-01 10:59:36 | [sefer-segment](https://crates.io/crates/sefer-segment) | 0.0.0 | 0 | Segment layer of the sefer-alloc allocator. Placeholder: the first usable versi… |
+| 2027-01-01 11:02:24 | [keyboard-tauri](https://crates.io/crates/keyboard-tauri) | 0.1.0 | 0 | The on-screen keyboard for Tauri 2 on iOS and Android: a port of @capacitor/key… |
+| 2027-01-01 11:02:28 | [fission-command-fmt](https://crates.io/crates/fission-command-fmt) | 0.17.0 | 0 | Cargo and rustfmt integration for Fission Compose components |
+| 2027-01-01 11:02:39 | [carb-tile](https://crates.io/crates/carb-tile) | 1.0.0-alpha.2 | 0 | A button of the app in the shade of Android, among those for the light and the… |
+| 2027-01-01 11:05:19 | [anarchitects-modeling-workbench](https://crates.io/crates/anarchitects-modeling-workbench) | 0.0.1 | 0 | Headless modeling authoring and projection |
+| 2027-01-01 11:08:50 | [rs1030](https://crates.io/crates/rs1030) | 0.1.0 | 0 | Decode Mode S interrogations, the uplink on 1030 MHz |
+| 2027-01-01 11:08:52 | [uplink1030](https://crates.io/crates/uplink1030) | 0.1.0 | 0 | Receive and decode Mode S interrogations on 1030 MHz |
+| 2027-01-01 11:09:53 | [sefer-alloc-core](https://crates.io/crates/sefer-alloc-core) | 0.0.0 | 0 | Single-thread core of the sefer-alloc allocator. Placeholder: the first usable… |
+| 2027-01-01 11:12:40 | [carb-torch](https://crates.io/crates/carb-torch) | 1.0.0-alpha.2 | 0 | The light beside the camera of a phone. |
+| 2027-01-01 11:16:09 | [herdr-governor](https://crates.io/crates/herdr-governor) | 20270101.0.0 | 0 | Monitor Linux resource pressure and coordinate concurrent builds across coding… |
 
 ## Data source
 

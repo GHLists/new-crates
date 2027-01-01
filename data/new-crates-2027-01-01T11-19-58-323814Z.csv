@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T10:20:37.966321Z,corexml-einvoicing,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe EN 16931, Peppol BIS Billing 3.0, XRechnung 3.0/3.0.2, Factur-X CII D22B, and FatturaPA v1.2.2 e-invoicing validator over schema, schematron, xpath2, xades, and asic"
+2027-01-01T10:22:38.936796Z,carb-share,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"Out of the app: the system's own sheet for a text or a file, and the program an address is for."
+2027-01-01T10:25:53.341926Z,xassets,0.0.1,0,0,,An asset manager made for my projects.
+2027-01-01T10:29:08.693722Z,garuda-core,0.1.6,0,0,https://github.com/iDigimon/garuda,"Shared limits, errors and query budgets for Garuda"
+2027-01-01T10:29:09.91241Z,garuda-memcache,0.1.6,0,0,https://github.com/iDigimon/garuda,"Bounded, file-local cache of binary document identities for Garuda"
+2027-01-01T10:29:12.227968Z,garuda-schema,0.1.6,0,0,https://github.com/iDigimon/garuda,Typed document schemas and binary codecs for Garuda
+2027-01-01T10:29:15.004964Z,garuda-storage,0.1.6,0,0,https://github.com/iDigimon/garuda,"Transactional redb storage, bitmap postings and snapshots for Garuda"
+2027-01-01T10:29:17.07923Z,garuda-query,0.1.6,0,0,https://github.com/iDigimon/garuda,Structured FT.SEARCH parsing and query execution for Garuda
+2027-01-01T10:29:54.823853Z,fluxion-dsp-cuda,0.5.0,0,0,https://github.com/matteospanio/fluxion,Framework-agnostic CUDA DSP kernels via embedded PTX and the CUDA Driver API.
+2027-01-01T10:32:39.91172Z,carb-shell,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,The shell of whatever system the app is built for: `carb_shell::main!(start)`.
+2027-01-01T10:33:06.442827Z,topalias-rs,1.2.0,0,0,,Linux bash aliases generator (Rust port) for https://linux.org.ru
+2027-01-01T10:34:46.424414Z,kista-mount,5.5.1,0,0,https://github.com/qira-dev/kista,Optional read-only FUSE snapshot mount for kista (--features mount)
+2027-01-01T10:35:03.227414Z,kista,5.5.1,0,0,https://github.com/qira-dev/kista,"Content-addressed, end-to-end encrypted backup CLI for Linux written in Rust"
+2027-01-01T10:35:09.638128Z,garuda-engine,0.1.6,0,0,https://github.com/iDigimon/garuda,"Garuda index lifecycle, storage coordination, queries and offline backups"
+2027-01-01T10:40:16.082555Z,twilightmc-packwiz,0.1.0,0,0,https://github.com/BlackCatOfficialytb/TwilightMC-OSS,Clean-room Packwiz pack.toml/index.toml/*.pw.toml export and import without any Java installer
+2027-01-01T10:42:43.183589Z,carb-shortcut,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,What a long press on the icon of the app offers.
+2027-01-01T10:45:09.932121Z,garuda-server,0.1.6,0,0,https://github.com/iDigimon/garuda,Garuda RESP3 command handling and per-index write scheduling
+2027-01-01T10:46:26.149402Z,eikopixel-psd,0.1.0,0,0,https://github.com/eikopixel/eikopixel-psd,"Eikogram PSD/PSB format model: lossless Adobe Photoshop PSD and PSB reader/writer, layers, surfaces and PSD->Surface projection (clean adoption of craft-psd from craft-libs)"
+2027-01-01T10:47:14.218657Z,fission-compose-syntax,0.17.0,0,0,https://github.com/fission-ui/fission,Shared parser for Fission Compose components
+2027-01-01T10:47:32.824021Z,eikopixel-cms,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Pure-Rust ICC v2/v4 colour management over the eikopixel raster surface
+2027-01-01T10:49:34.165931Z,twilightmc-pack,0.1.0,0,0,https://github.com/BlackCatOfficialytb/TwilightMC-OSS,"TwilightMC .twpack v2 modpack format (7z) with content indexes, Packwiz embedding and pure-Rust fallback"
+2027-01-01T10:52:38.754619Z,carb-steps,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,How many steps the person has made.
+2027-01-01T10:55:41.482514Z,redliner-plugin-k3s,0.11.0,0,0,https://github.com/danny-oneal/redliner,"Redliner plugin that builds an app, deploys it to K3s for one load test and removes it"
+2027-01-01T10:55:41.985249Z,redliner-plugin-pprof,0.11.0,0,0,https://github.com/danny-oneal/redliner,Redliner plugin that stores Go pprof profiles of the tested service with the report
+2027-01-01T10:57:14.14382Z,ratom-workers,0.1.0,0,0,https://github.com/DotNetAge/ratom,"Ask-style sub-agent orchestration for ratom: spawn workers, wait in the same turn, merge their answers"
+2027-01-01T10:57:27.003877Z,ratom-dispatchers,0.1.0,0,0,https://github.com/DotNetAge/ratom,"Tell-style sub-agent orchestration for ratom: dispatch returns at once, completion watcher brings the answers back"
+2027-01-01T10:58:03.270995Z,texere,0.1.0,0,0,https://github.com/iamkotovsky/texere,"Editor buffer framework: piece tree text, multi-cursor selections, undo history"
+2027-01-01T10:59:30.424255Z,sefer-ghost,0.0.0,0,0,https://github.com/PHPCraftdream/sefer-alloc,"Compile-time-gated checks for cross-thread protocols, used by the sefer-alloc allocator. Placeholder: the first usable version is 0.1.0."
+2027-01-01T10:59:32.016466Z,sefer-platform,0.0.0,0,0,https://github.com/PHPCraftdream/sefer-alloc,Operating system layer of the sefer-alloc allocator. Placeholder: the first usable version is 0.1.0.
+2027-01-01T10:59:33.406699Z,sefer-policy,0.0.0,0,0,https://github.com/PHPCraftdream/sefer-alloc,Configuration and policy layer of the sefer-alloc allocator. Placeholder: the first usable version is 0.1.0.
+2027-01-01T10:59:34.99433Z,sefer-concurrent,0.0.0,0,0,https://github.com/PHPCraftdream/sefer-alloc,"Concurrent region containers, extracted from sefer-alloc. Placeholder: the first usable version is 0.1.0."
+2027-01-01T10:59:36.416375Z,sefer-segment,0.0.0,0,0,https://github.com/PHPCraftdream/sefer-alloc,Segment layer of the sefer-alloc allocator. Placeholder: the first usable version is 0.1.0.
+2027-01-01T11:02:24.791822Z,keyboard-tauri,0.1.0,0,0,https://github.com/org-408/keyboard-tauri,The on-screen keyboard for Tauri 2 on iOS and Android: a port of @capacitor/keyboard
+2027-01-01T11:02:28.370925Z,fission-command-fmt,0.17.0,0,0,https://github.com/fission-ui/fission,Cargo and rustfmt integration for Fission Compose components
+2027-01-01T11:02:39.088025Z,carb-tile,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"A button of the app in the shade of Android, among those for the light and the net."
+2027-01-01T11:05:19.490431Z,anarchitects-modeling-workbench,0.0.1,0,0,https://github.com/anarchitects/anarchitecture-modeling,Headless modeling authoring and projection
+2027-01-01T11:08:50.088457Z,rs1030,0.1.0,0,0,https://github.com/xoolive/uplink1030,"Decode Mode S interrogations, the uplink on 1030 MHz"
+2027-01-01T11:08:52.75039Z,uplink1030,0.1.0,0,0,https://github.com/xoolive/uplink1030,Receive and decode Mode S interrogations on 1030 MHz
+2027-01-01T11:09:53.090457Z,sefer-alloc-core,0.0.0,0,0,https://github.com/PHPCraftdream/sefer-alloc,Single-thread core of the sefer-alloc allocator. Placeholder: the first usable version is 0.1.0.
+2027-01-01T11:12:40.535065Z,carb-torch,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,The light beside the camera of a phone.
+2027-01-01T11:16:09.844425Z,herdr-governor,20270101.0.0,0,0,https://github.com/ducks/herdr-governor,Monitor Linux resource pressure and coordinate concurrent builds across coding sessions with an optional Herdr dashboard
