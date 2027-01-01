@@ -8,57 +8,82 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 02:20 UTC
+## Latest list — 2027-01-01 03:19 UTC
 
-New crates published between 2027-01-01 01:19 UTC and 2027-01-01 02:20 UTC.
+New crates published between 2027-01-01 02:20 UTC and 2027-01-01 03:19 UTC.
 
-[Full CSV](data/new-crates-2027-01-01T02-20-05-747479Z.csv)
+[Full CSV](data/new-crates-2027-01-01T03-19-44-562319Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-01 01:20:33 | [create-gpui-kit-app](https://crates.io/crates/create-gpui-kit-app) | 0.1.0 | 0 | Scaffold a desktop GPUI app that depends on gpui-kit |
-| 2027-01-01 01:20:41 | [fabric-mcp-core](https://crates.io/crates/fabric-mcp-core) | 0.1.0 | 0 | Temporal event-driven core for fabric-mcp: FabricClock, ring-buffer EventBus wi… |
-| 2027-01-01 01:29:10 | [lucash](https://crates.io/crates/lucash) | 0.11.0 | 0 | Gradual typing for Bash: a bash-compatible shell with types and contracts |
-| 2027-01-01 01:30:22 | [openmoc3](https://crates.io/crates/openmoc3) | 1.0.0 | 0 | A safe, allocation-free reader for Live2D .moc3 model files |
-| 2027-01-01 01:30:43 | [missing-heartbeat](https://crates.io/crates/missing-heartbeat) | 0.1.0 | 0 | Conformance-led Missing Heartbeat slice: a simulated sensor room goes quiet; wa… |
-| 2027-01-01 01:30:47 | [brawlertui-brawl](https://crates.io/crates/brawlertui-brawl) | 0.1.0 | 0 | Widgets, components and themes for the Bruiser terminal UI library. |
-| 2027-01-01 01:31:52 | [ayatsuri-cmo3](https://crates.io/crates/ayatsuri-cmo3) | 0.6.6 | 0 | Live2D Cubism .cmo3 reader and writer: the CAFF container and the main.xml mode… |
-| 2027-01-01 01:31:53 | [ayatsuri-format](https://crates.io/crates/ayatsuri-format) | 0.6.6 | 0 | The puppet format: .aom types, versioning, serialisation |
-| 2027-01-01 01:31:58 | [ayatsuri-core](https://crates.io/crates/ayatsuri-core) | 0.6.6 | 0 | Deformation, physics, masking, animation, draw order. No I/O, no renderer, no a… |
-| 2027-01-01 01:32:02 | [ayatsuri-import](https://crates.io/crates/ayatsuri-import) | 0.6.6 | 0 | Loads Live2D .moc3 and the Cubism JSON files into the Ayatsuri2D puppet model;… |
-| 2027-01-01 01:32:03 | [lns-events-contract](https://crates.io/crates/lns-events-contract) | 0.151.0 | 0 | The contract of the events of a sandbox: the closed list of kinds with the deta… |
-| 2027-01-01 01:33:20 | [crake-draw](https://crates.io/crates/crake-draw) | 0.1.0-alpha.1 | 0 | Lines, rings, charts and other shapes, drawn by each platform's own graphics. |
-| 2027-01-01 01:33:50 | [lns-fleet-events-contract](https://crates.io/crates/lns-fleet-events-contract) | 0.151.0 | 0 | The stream of the events of a fleet and of one sandbox, as the LNS Fleet API se… |
-| 2027-01-01 01:38:39 | [arrivamail](https://crates.io/crates/arrivamail) | 0.2.1 | 0 | ArrivaMail for Rust. Unlimited email addresses. Send unlimited emails. No daily… |
-| 2027-01-01 01:41:09 | [axis-animate](https://crates.io/crates/axis-animate) | 0.1.0 | 0 | Animate already-materialized 2-axis or 3-axis slices over time as a filmstrip. |
-| 2027-01-01 01:43:55 | [crake-store](https://crates.io/crates/crake-store) | 0.1.0-alpha.1 | 0 | State that every screen can reach, and state that is still there next time. |
-| 2027-01-01 01:50:42 | [proof-statement-cert](https://crates.io/crates/proof-statement-cert) | 0.1.0 | 0 | Classify an inference-proof statement by claim kind and refuse to collapse a st… |
-| 2027-01-01 01:51:51 | [reforge-aa-link-test](https://crates.io/crates/reforge-aa-link-test) | 0.1.1 | 0 | Replay Debian AppArmor hard link test output and recover the ordered path pair… |
-| 2027-01-01 01:54:29 | [crake-router](https://crates.io/crates/crake-router) | 0.1.0-alpha.1 | 0 | Every screen has an address: one typed list for links, going places and back. |
-| 2027-01-01 01:55:38 | [oime-script](https://crates.io/crates/oime-script) | 0.0.1 | 0 | A zero-dependency embeddable scripting engine for Rust with a bytecode VM and c… |
-| 2027-01-01 02:00:29 | [patchboard](https://crates.io/crates/patchboard) | 0.1.0 | 0 | Registers keyboard shortcuts that work system-wide, whichever program has focus… |
-| 2027-01-01 02:00:42 | [mx-block-exact](https://crates.io/crates/mx-block-exact) | 0.1.0 | 0 | MX block exactness certificate: decode OCP MX v1.1 blocks into dyadic-exact val… |
-| 2027-01-01 02:00:51 | [wx-tasks](https://crates.io/crates/wx-tasks) | 0.1.0 | 0 | Runs async tasks on the UI thread of a wxDragon app, ties them to windows, and… |
-| 2027-01-01 02:00:56 | [agentengine-core](https://crates.io/crates/agentengine-core) | 0.1.0 | 0 | Math, colour, structured errors, a job pool and data tables that reload while t… |
-| 2027-01-01 02:00:59 | [agentengine-freetype](https://crates.io/crates/agentengine-freetype) | 0.1.0 | 0 | FreeType with the options that Agent Engine needs, and its Rust bindings |
-| 2027-01-01 02:01:01 | [agentengine-mod-derive](https://crates.io/crates/agentengine-mod-derive) | 0.1.0 | 0 | The Keep derive for Agent Engine mods |
-| 2027-01-01 02:01:04 | [agentengine-reflect-derive](https://crates.io/crates/agentengine-reflect-derive) | 0.1.0 | 0 | The derives of agentengine-reflect |
-| 2027-01-01 02:01:07 | [agentengine-turns](https://crates.io/crates/agentengine-turns) | 0.1.0 | 0 | A line for builds and tests, so that many of them on one computer do not slow e… |
-| 2027-01-01 02:01:24 | [moq5-sys](https://crates.io/crates/moq5-sys) | 0.2.0-rc.1 | 0 | Raw FFI bindings to libmoq (MOQ5), by tier: core, simulator, media, LOCMAF, ser… |
-| 2027-01-01 02:01:27 | [wx-keymap](https://crates.io/crates/wx-keymap) | 0.1.0 | 0 | A dialog that lets the user change a wxDragon app's keyboard shortcuts, with co… |
-| 2027-01-01 02:01:31 | [moq5-core](https://crates.io/crates/moq5-core) | 0.2.0-rc.1 | 0 | Safe Rust API for the libmoq (MOQ5) sans-I/O core |
-| 2027-01-01 02:05:03 | [crake-image](https://crates.io/crates/crake-image) | 0.1.0-alpha.1 | 0 | Images from the network: decoded off the UI thread at the size shown, and cache… |
-| 2027-01-01 02:08:31 | [rge-net](https://crates.io/crates/rge-net) | 0.13.0 | 0 | Beta: a WebRTC link between two players of an rge-engine game. |
-| 2027-01-01 02:08:31 | [rge-vita](https://crates.io/crates/rge-vita) | 0.13.0 | 0 | Beta: host of rge-engine for the PlayStation Vita (GXM renderer, sceCtrl, sceTo… |
-| 2027-01-01 02:10:42 | [megatheorem-receipt](https://crates.io/crates/megatheorem-receipt) | 0.1.0 | 0 | Axiom-partition receipt for one formal-papers work directory: Lean core three,… |
-| 2027-01-01 02:11:16 | [agentengine-video](https://crates.io/crates/agentengine-video) | 0.1.0 | 0 | Makes an mp4 of pictures with the encoder that the system has |
-| 2027-01-01 02:14:29 | [didakt](https://crates.io/crates/didakt) | 0.5.1 | 0 | Terminal workspace for discovering, reading and organizing research papers |
-| 2027-01-01 02:14:47 | [midi-format](https://crates.io/crates/midi-format) | 0.9.0 | 0 | Reads and writes all MIDI messages and files, 1.0 and 2.0. Checked against pani… |
-| 2027-01-01 02:14:54 | [aft-documents](https://crates.io/crates/aft-documents) | 0.87.0 | 0 | Text and places from Word, Excel, PowerPoint, EPUB, email and PDF files for Age… |
-| 2027-01-01 02:15:05 | [reforge-aa-link-subset](https://crates.io/crates/reforge-aa-link-subset) | 0.1.0 | 0 | Check Debian AppArmor link_subset regression masks and reconstruct expected har… |
-| 2027-01-01 02:15:38 | [crake-haptics](https://crates.io/crates/crake-haptics) | 0.1.0-alpha.1 | 0 | Taps and buzzes, using each platform's own patterns. |
-| 2027-01-01 02:19:07 | [orgwide](https://crates.io/crates/orgwide) | 0.1.0 | 0 | Manage a group of Git repositories |
-| 2027-01-01 02:19:24 | [rgdesc-align](https://crates.io/crates/rgdesc-align) | 0.6.0 | 0 | Rigid alignment, RMSD, atom assignment and structure matching on plain coordina… |
+| 2027-01-01 02:21:28 | [agentengine-audio](https://crates.io/crates/agentengine-audio) | 0.1.0 | 0 | 3D sound mixer with buses, filters and streamed Vorbis |
+| 2027-01-01 02:22:14 | [corexml-core](https://crates.io/crates/corexml-core) | 0.1.0 | 0 | [Core Tier] Zero-unsafe, zero-on-reuse XML 1.0/1.1 core primitives, scrubbed bu… |
+| 2027-01-01 02:22:17 | [corexml-derive](https://crates.io/crates/corexml-derive) | 0.1.0 | 0 | [Core Tier] Zero-reflection proc-macro derives for CoreXml Rust serialization a… |
+| 2027-01-01 02:22:19 | [corexml-lint](https://crates.io/crates/corexml-lint) | 0.1.0 | 0 | [Core Tier] Consumer security policy AST linter (cargo-corexml-audit) with 34 C… |
+| 2027-01-01 02:22:25 | [gwz-proxy](https://crates.io/crates/gwz-proxy) | 0.0.0-bootstrap.1 | 0 | Placeholder for gwz-proxy, which is in development; it holds no code yet. |
+| 2027-01-01 02:22:26 | [gwz-winauth](https://crates.io/crates/gwz-winauth) | 0.0.0-bootstrap.1 | 0 | Placeholder for gwz-winauth, which is in development; it holds no code yet. |
+| 2027-01-01 02:22:28 | [gwz-http](https://crates.io/crates/gwz-http) | 0.0.0-bootstrap.1 | 0 | Placeholder for gwz-http, which is in development; it holds no code yet. |
+| 2027-01-01 02:22:48 | [corexml-broadcast](https://crates.io/crates/corexml-broadcast) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe streaming UTF-8 codecs for EBUCore v1.10, SMPTE… |
+| 2027-01-01 02:22:50 | [corexml-dom](https://crates.io/crates/corexml-dom) | 0.1.0 | 0 | [Core Tier] Read-only flat preorder row-arena XML document model with strict xm… |
+| 2027-01-01 02:26:13 | [crake-charts](https://crates.io/crates/crake-charts) | 0.1.0-alpha.1 | 0 | Lines, areas, bars, dots, bands, pies and rings, to read with a finger. The loo… |
+| 2027-01-01 02:26:32 | [rustydemon-frostbite](https://crates.io/crates/rustydemon-frostbite) | 0.12.0 | 0 | Rust library for reading Frostbite 3 game data (Dragon Age: Inquisition) |
+| 2027-01-01 02:26:55 | [rustydemon-myp](https://crates.io/crates/rustydemon-myp) | 0.12.0 | 0 | Rust library for reading MYP archives (.tor files of Star Wars: The Old Republi… |
+| 2027-01-01 02:27:17 | [rustydemon-gawb](https://crates.io/crates/rustydemon-gawb) | 0.12.0 | 0 | Rust library for reading GAWB models (the .gr2 files of Star Wars: The Old Repu… |
+| 2027-01-01 02:27:40 | [rustydemon-oodle](https://crates.io/crates/rustydemon-oodle) | 0.12.0 | 0 | Rust decoder for Oodle Kraken compressed data, with no unsafe code |
+| 2027-01-01 02:28:05 | [rustydemon-unreal](https://crates.io/crates/rustydemon-unreal) | 0.12.0 | 0 | Rust library for reading the pak archives and cooked assets of Unreal Engine 4… |
+| 2027-01-01 02:30:41 | [quilt-mhs](https://crates.io/crates/quilt-mhs) | 0.2.0 | 0 | Bridge the quilt ecosystem to the Model Hardware Standard (MHS): quilt drives M… |
+| 2027-01-01 02:30:41 | [odeyoh-core](https://crates.io/crates/odeyoh-core) | 0.1.0 | 0 | Core types, traits and contracts for odeyoh |
+| 2027-01-01 02:31:14 | [odeyoh-models](https://crates.io/crates/odeyoh-models) | 0.1.0 | 0 | Model catalog, checksum verification, cache and installer for odeyoh |
+| 2027-01-01 02:31:21 | [odeyoh-audio](https://crates.io/crates/odeyoh-audio) | 0.1.0 | 0 | WAV decoding and canonical 16 kHz mono audio for odeyoh |
+| 2027-01-01 02:31:42 | [agentengine-gpu](https://crates.io/crates/agentengine-gpu) | 0.1.0 | 0 | Device, frame graph and WGSL pipelines on Metal, Direct3D 12 and Vulkan |
+| 2027-01-01 02:33:09 | [corexml-gpx](https://crates.io/crates/corexml-gpx) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe streaming GPX 1.1 reader and writer with strict… |
+| 2027-01-01 02:34:14 | [costtorch-generator](https://crates.io/crates/costtorch-generator) | 0.1.0 | 0 | Deterministic synthetic FOCUS datasets for FinOps testing and demos |
+| 2027-01-01 02:34:47 | [manifold-engine](https://crates.io/crates/manifold-engine) | 0.2.1 | 0 | The execution core of Manifold, a GraphQL engine: plans, the resolve phase and… |
+| 2027-01-01 02:34:47 | [manifold-macros](https://crates.io/crates/manifold-macros) | 0.2.1 | 0 | Derives for Manifold: the types of a GraphQL schema from structs and enums, fie… |
+| 2027-01-01 02:34:48 | [manifold-syntax](https://crates.io/crates/manifold-syntax) | 0.2.1 | 0 | The syntax of GraphQL for Manifold: a parser, the document it makes, and a prin… |
+| 2027-01-01 02:34:49 | [manifold-schema](https://crates.io/crates/manifold-schema) | 0.2.1 | 0 | The type system of GraphQL for Manifold: a schema as data, built in code or rea… |
+| 2027-01-01 02:34:51 | [manifold-plan](https://crates.io/crates/manifold-plan) | 0.2.1 | 0 | Binding and planning for Manifold: a GraphQL document checked against a schema,… |
+| 2027-01-01 02:36:46 | [reforge-aa-longpath](https://crates.io/crates/reforge-aa-longpath) | 0.1.0 | 0 | Replay one Debian AppArmor long path regression step from recorded file observa… |
+| 2027-01-01 02:36:48 | [oximd-core](https://crates.io/crates/oximd-core) | 2.0.0 | 0 | Shared types and options for OxiMD |
+| 2027-01-01 02:36:58 | [oximd-markdown](https://crates.io/crates/oximd-markdown) | 2.0.0 | 0 | Writes the Markdown of OxiMD: headings, lists, code, tables and formulas |
+| 2027-01-01 02:37:14 | [oximd-ocr](https://crates.io/crates/oximd-ocr) | 2.0.0 | 0 | Reads the text of page images for OxiMD, with its own small models |
+| 2027-01-01 02:37:28 | [oximd-tables](https://crates.io/crates/oximd-tables) | 2.0.0 | 0 | Reads the tables of a page from where its texts stand, for OxiMD |
+| 2027-01-01 02:37:47 | [oximd-pdf](https://crates.io/crates/oximd-pdf) | 2.0.0 | 0 | Reads PDF files for OxiMD: text, fonts, tables, formulas and pictures |
+| 2027-01-01 02:40:43 | [erasure-class-cert](https://crates.io/crates/erasure-class-cert) | 0.1.0 | 0 | Certificate that refuses to collapse chain-bound deletion, output suppression,… |
+| 2027-01-01 02:41:29 | [kicad-sexpr](https://crates.io/crates/kicad-sexpr) | 0.1.0 | 0 | Mutable S-expression model and KiCad formatter for KiCad file formats |
+| 2027-01-01 02:41:30 | [appcast](https://crates.io/crates/appcast) | 0.1.0 | 0 | Check that Sparkle will offer and accept the update of a macOS app, before and… |
+| 2027-01-01 02:41:36 | [dyld-check](https://crates.io/crates/dyld-check) | 0.1.0 | 0 | Find out why a macOS app or tool would not launch on another Mac, before you sh… |
+| 2027-01-01 02:41:54 | [agentengine-mod](https://crates.io/crates/agentengine-mod) | 0.1.0 | 0 | The interface between a game mod and its host |
+| 2027-01-01 02:43:28 | [corexml-json](https://crates.io/crates/corexml-json) | 0.1.0 | 0 | [Core Tier] Bounded, zero-unsafe XML<->JSON transcoder with convention, schema,… |
+| 2027-01-01 02:44:03 | [manifold-http](https://crates.io/crates/manifold-http) | 0.2.1 | 0 | GraphQL over HTTP for Manifold: an HTTP request in, an HTTP response out, for w… |
+| 2027-01-01 02:46:47 | [frazer](https://crates.io/crates/frazer) | 0.1.0 | 0 | Check names against Frazer's naming rules: resource IDs, project IDs and servic… |
+| 2027-01-01 02:47:22 | [oximd-convert](https://crates.io/crates/oximd-convert) | 2.0.0 | 0 | Converts PDF, Office, EPUB and HTML to Markdown, JSON and chunks: the library b… |
+| 2027-01-01 02:47:36 | [reforge-aa-mkdir-test](https://crates.io/crates/reforge-aa-mkdir-test) | 0.1.1 | 0 | Reconstruct Debian AppArmor mkdir and rmdir regression fixtures and replay reco… |
+| 2027-01-01 02:50:42 | [training-order-cert](https://crates.io/crates/training-order-cert) | 0.1.0 | 0 | Pre-registered training-example-order commitments with per-step batch receipts;… |
+| 2027-01-01 02:51:05 | [agentengine-mouth](https://crates.io/crates/agentengine-mouth) | 0.1.0 | 0 | Fit mouth shapes to recorded speech for the Agent Engine command line |
+| 2027-01-01 02:52:09 | [pakeep](https://crates.io/crates/pakeep) | 0.21.0 | 0 | Deduplicating, client-encrypted archiver |
+| 2027-01-01 02:52:43 | [chronograph-core](https://crates.io/crates/chronograph-core) | 0.5.0 | 0 | Versioned graphs with O(1) branches, merges and exact incremental indexes; Cyph… |
+| 2027-01-01 02:53:49 | [corexml-serialization](https://crates.io/crates/corexml-serialization) | 0.1.0 | 0 | [Core Tier] Bounded, zero-unsafe typed XML serialization, zero-reflection deriv… |
+| 2027-01-01 02:55:32 | [tsplable](https://crates.io/crates/tsplable) | 0.1.0 | 0 | TSPL thermal printing utility. |
+| 2027-01-01 02:57:33 | [oximd-search](https://crates.io/crates/oximd-search) | 2.0.0 | 0 | Searches documents, reads their sections and checks quotes, for OxiMD |
+| 2027-01-01 02:57:41 | [plainview-core](https://crates.io/crates/plainview-core) | 0.1.0 | 0 | File, .env and request handling for the Plainview app |
+| 2027-01-01 02:57:45 | [plainview](https://crates.io/crates/plainview) | 0.1.0 | 0 | Command for Plainview, a small app for looking at code. Needs the desktop app. |
+| 2027-01-01 02:59:01 | [odeyoh-eval](https://crates.io/crates/odeyoh-eval) | 0.1.0 | 0 | WER, CER and evaluation helpers for odeyoh |
+| 2027-01-01 02:59:06 | [odeyoh-text](https://crates.io/crates/odeyoh-text) | 0.1.0 | 0 | English and Spanish text processing for odeyoh |
+| 2027-01-01 02:59:22 | [odeyoh-asr](https://crates.io/crates/odeyoh-asr) | 0.1.0 | 0 | ASR engine adapters for odeyoh |
+| 2027-01-01 02:59:30 | [odeyoh-input](https://crates.io/crates/odeyoh-input) | 0.1.0 | 0 | Text sink and future desktop delivery backends for odeyoh |
+| 2027-01-01 03:00:43 | [quilt-mhs-cli](https://crates.io/crates/quilt-mhs-cli) | 0.2.0 | 0 | Command-line interface for quilt-mhs: read and write MHS channels, run code fil… |
+| 2027-01-01 03:01:22 | [agentengine-platform](https://crates.io/crates/agentengine-platform) | 0.1.0 | 0 | Window, keyboard, mouse, gamepads, clipboard and the folder of a player |
+| 2027-01-01 03:04:09 | [corexml-timedtext](https://crates.io/crates/corexml-timedtext) | 0.1.0 | 0 | [Domain Companion] Zero-unsafe streaming TTML parser, exact rational i128 timec… |
+| 2027-01-01 03:07:40 | [oximd](https://crates.io/crates/oximd) | 2.0.0 | 0 | Convert PDF, Word, Excel, PowerPoint, EPUB and HTML to Markdown, structured JSO… |
+| 2027-01-01 03:07:45 | [odeyoh-cli](https://crates.io/crates/odeyoh-cli) | 0.1.0 | 0 | Command-line interface for odeyoh |
+| 2027-01-01 03:10:42 | [traj-divergence](https://crates.io/crates/traj-divergence) | 0.1.0 | 0 | Zero-dep lossy-vs-exact trajectory divergence: first-divergence ticks (digest/e… |
+| 2027-01-01 03:10:55 | [reforge-aa-mkprofile](https://crates.io/crates/reforge-aa-mkprofile) | 0.1.0 | 0 | Preview offline Debian AppArmor mkprofile.pl regression fixtures from rule argu… |
+| 2027-01-01 03:11:33 | [agentengine-sim](https://crates.io/crates/agentengine-sim) | 0.1.0 | 0 | A fixed-step simulation on its own thread, with recording, replay and state has… |
+| 2027-01-01 03:14:28 | [corexml-trivia](https://crates.io/crates/corexml-trivia) | 0.1.0 | 0 | [Preview Companion] Lossless, zero-unsafe trivia-preserving UTF-8 XML syntax tr… |
+| 2027-01-01 03:14:31 | [effective-shell](https://crates.io/crates/effective-shell) | 0.1.0 | 0 | Matrix rain and fireworks for interactive Bash and Zsh terminals |
+| 2027-01-01 03:17:52 | [master-control](https://crates.io/crates/master-control) | 0.1.1 | 0 | Foreground TLC command. It launches the pinned java and returns TLC's exit. |
+| 2027-01-01 03:19:16 | [marlin-cli](https://crates.io/crates/marlin-cli) | 0.1.0 | 0 | The Black Marlin command-line tool: create, generate, run and explain Black Mar… |
 
 ## Data source
 

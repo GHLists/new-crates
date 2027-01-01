@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T02:21:28.383481Z,agentengine-audio,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"3D sound mixer with buses, filters and streamed Vorbis"
+2027-01-01T02:22:14.148031Z,corexml-core,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Core Tier] Zero-unsafe, zero-on-reuse XML 1.0/1.1 core primitives, scrubbed buffers, options, errors, and strict character validators"
+2027-01-01T02:22:17.185117Z,corexml-derive,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,[Core Tier] Zero-reflection proc-macro derives for CoreXml Rust serialization and deserialization
+2027-01-01T02:22:19.695391Z,corexml-lint,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Core Tier] Consumer security policy AST linter (cargo-corexml-audit) with 34 CXML1001-CXML9009 rules, safe --fix autofixes, and SARIF 2.1.0 output"
+2027-01-01T02:22:25.015567Z,gwz-proxy,0.0.0-bootstrap.1,0,0,https://github.com/owebeeone/gwz-crates,"Placeholder for gwz-proxy, which is in development; it holds no code yet."
+2027-01-01T02:22:26.519959Z,gwz-winauth,0.0.0-bootstrap.1,0,0,https://github.com/owebeeone/gwz-crates,"Placeholder for gwz-winauth, which is in development; it holds no code yet."
+2027-01-01T02:22:28.012802Z,gwz-http,0.0.0-bootstrap.1,0,0,https://github.com/owebeeone/gwz-crates,"Placeholder for gwz-http, which is in development; it holds no code yet."
+2027-01-01T02:22:48.076668Z,corexml-broadcast,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe streaming UTF-8 codecs for EBUCore v1.10, SMPTE ST 2021-4 BXF, and SCTE 224 (ESNI)"
+2027-01-01T02:22:50.989889Z,corexml-dom,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,[Core Tier] Read-only flat preorder row-arena XML document model with strict xml:id and duplicate-ID enforcement
+2027-01-01T02:26:13.15096Z,crake-charts,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-charts,"Lines, areas, bars, dots, bands, pies and rings, to read with a finger. The look is yours."
+2027-01-01T02:26:32.374936Z,rustydemon-frostbite,0.12.0,0,0,https://github.com/HoldMyBeer-gg/rustydemon,Rust library for reading Frostbite 3 game data (Dragon Age: Inquisition)
+2027-01-01T02:26:55.37576Z,rustydemon-myp,0.12.0,0,0,https://github.com/HoldMyBeer-gg/rustydemon,Rust library for reading MYP archives (.tor files of Star Wars: The Old Republic)
+2027-01-01T02:27:17.873158Z,rustydemon-gawb,0.12.0,0,0,https://github.com/HoldMyBeer-gg/rustydemon,Rust library for reading GAWB models (the .gr2 files of Star Wars: The Old Republic)
+2027-01-01T02:27:40.953137Z,rustydemon-oodle,0.12.0,0,0,https://github.com/HoldMyBeer-gg/rustydemon,"Rust decoder for Oodle Kraken compressed data, with no unsafe code"
+2027-01-01T02:28:05.382798Z,rustydemon-unreal,0.12.0,0,0,https://github.com/HoldMyBeer-gg/rustydemon,Rust library for reading the pak archives and cooked assets of Unreal Engine 4 games
+2027-01-01T02:30:41.508337Z,quilt-mhs,0.2.0,0,0,https://github.com/SuperInstance/quilt-mhs,"Bridge the quilt ecosystem to the Model Hardware Standard (MHS): quilt drives MHS devices, and quilt runtimes expose themselves as MHS devices."
+2027-01-01T02:30:41.657661Z,odeyoh-core,0.1.0,0,0,https://github.com/MohannedAbbas/odeyoh,"Core types, traits and contracts for odeyoh"
+2027-01-01T02:31:14.107296Z,odeyoh-models,0.1.0,0,0,https://github.com/MohannedAbbas/odeyoh,"Model catalog, checksum verification, cache and installer for odeyoh"
+2027-01-01T02:31:21.462658Z,odeyoh-audio,0.1.0,0,0,https://github.com/MohannedAbbas/odeyoh,WAV decoding and canonical 16 kHz mono audio for odeyoh
+2027-01-01T02:31:42.717031Z,agentengine-gpu,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Device, frame graph and WGSL pipelines on Metal, Direct3D 12 and Vulkan"
+2027-01-01T02:33:09.957099Z,corexml-gpx,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,[Domain Companion] Zero-unsafe streaming GPX 1.1 reader and writer with strict coordinate bounds and extension namespace preservation
+2027-01-01T02:34:14.551217Z,costtorch-generator,0.1.0,0,0,https://github.com/CostTorch/costtorch-generator,Deterministic synthetic FOCUS datasets for FinOps testing and demos
+2027-01-01T02:34:47.032922Z,manifold-engine,0.2.1,0,0,https://github.com/shergin/manifold,"The execution core of Manifold, a GraphQL engine: plans, the resolve phase and the write phase."
+2027-01-01T02:34:47.98645Z,manifold-macros,0.2.1,0,0,https://github.com/shergin/manifold,"Derives for Manifold: the types of a GraphQL schema from structs and enums, fields from methods. Used through the crate `manifold`."
+2027-01-01T02:34:48.664578Z,manifold-syntax,0.2.1,0,0,https://github.com/shergin/manifold,"The syntax of GraphQL for Manifold: a parser, the document it makes, and a printer."
+2027-01-01T02:34:49.639425Z,manifold-schema,0.2.1,0,0,https://github.com/shergin/manifold,"The type system of GraphQL for Manifold: a schema as data, built in code or read from SDL, checked and printed."
+2027-01-01T02:34:51.651586Z,manifold-plan,0.2.1,0,0,https://github.com/shergin/manifold,"Binding and planning for Manifold: a GraphQL document checked against a schema, and its operations made into plans for the engine."
+2027-01-01T02:36:46.561837Z,reforge-aa-longpath,0.1.0,0,0,,"Replay one Debian AppArmor long path regression step from recorded file observations, including fallback and stop conditions."
+2027-01-01T02:36:48.326594Z,oximd-core,2.0.0,0,0,https://github.com/augustocesarperin/oximd,Shared types and options for OxiMD
+2027-01-01T02:36:58.342277Z,oximd-markdown,2.0.0,0,0,https://github.com/augustocesarperin/oximd,"Writes the Markdown of OxiMD: headings, lists, code, tables and formulas"
+2027-01-01T02:37:14.359722Z,oximd-ocr,2.0.0,0,0,https://github.com/augustocesarperin/oximd,"Reads the text of page images for OxiMD, with its own small models"
+2027-01-01T02:37:28.111972Z,oximd-tables,2.0.0,0,0,https://github.com/augustocesarperin/oximd,"Reads the tables of a page from where its texts stand, for OxiMD"
+2027-01-01T02:37:47.804486Z,oximd-pdf,2.0.0,0,0,https://github.com/augustocesarperin/oximd,"Reads PDF files for OxiMD: text, fonts, tables, formulas and pictures"
+2027-01-01T02:40:43.473346Z,erasure-class-cert,0.1.0,0,0,https://github.com/SuperInstance/erasure-class-cert,"Certificate that refuses to collapse chain-bound deletion, output suppression, and elimination of a data point's model influence into one verdict."
+2027-01-01T02:41:29.376114Z,kicad-sexpr,0.1.0,0,0,https://github.com/ulikoehler/kicad-sexpr,Mutable S-expression model and KiCad formatter for KiCad file formats
+2027-01-01T02:41:30.467839Z,appcast,0.1.0,0,0,https://github.com/naviapps/appcast,"Check that Sparkle will offer and accept the update of a macOS app, before and after you publish it"
+2027-01-01T02:41:36.149892Z,dyld-check,0.1.0,0,0,https://github.com/naviapps/dyld-check,"Find out why a macOS app or tool would not launch on another Mac, before you ship it"
+2027-01-01T02:41:54.51312Z,agentengine-mod,0.1.0,0,0,https://github.com/BetterAgents/agentengine,The interface between a game mod and its host
+2027-01-01T02:43:28.974111Z,corexml-json,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Core Tier] Bounded, zero-unsafe XML<->JSON transcoder with convention, schema, and FHIR R4 Directory profiles"
+2027-01-01T02:44:03.084612Z,manifold-http,0.2.1,0,0,https://github.com/shergin/manifold,"GraphQL over HTTP for Manifold: an HTTP request in, an HTTP response out, for whatever server carries them."
+2027-01-01T02:46:47.937987Z,frazer,0.1.0,0,0,,"Check names against Frazer's naming rules: resource IDs, project IDs and service IDs."
+2027-01-01T02:47:22.105775Z,oximd-convert,2.0.0,0,0,https://github.com/augustocesarperin/oximd,"Converts PDF, Office, EPUB and HTML to Markdown, JSON and chunks: the library behind OxiMD"
+2027-01-01T02:47:36.372381Z,reforge-aa-mkdir-test,0.1.1,0,0,,Reconstruct Debian AppArmor mkdir and rmdir regression fixtures and replay recorded outcomes without filesystem access.
+2027-01-01T02:50:42.727373Z,training-order-cert,0.1.0,0,0,https://github.com/SuperInstance/training-order-cert,"Pre-registered training-example-order commitments with per-step batch receipts; catches post-hoc fabricated provenance via the origin-receipt lateness oracle. Certifies the commitment, not the statis…"
+2027-01-01T02:51:05.312778Z,agentengine-mouth,0.1.0,0,0,https://github.com/BetterAgents/agentengine,Fit mouth shapes to recorded speech for the Agent Engine command line
+2027-01-01T02:52:09.376697Z,pakeep,0.21.0,0,0,https://github.com/kstrafe/pakeep,"Deduplicating, client-encrypted archiver"
+2027-01-01T02:52:43.873877Z,chronograph-core,0.5.0,0,0,https://github.com/yoichiozaki/chronograph,"Versioned graphs with O(1) branches, merges and exact incremental indexes; Cypher, SPARQL, Datalog, OWL 2 RL, SHACL and 300+ algorithms. No dependencies."
+2027-01-01T02:53:49.893317Z,corexml-serialization,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Core Tier] Bounded, zero-unsafe typed XML serialization, zero-reflection derive traits, and optional serde bridge backed by corexml-core"
+2027-01-01T02:55:32.435477Z,tsplable,0.1.0,0,0,https://github.com/jellytera/tsplable.rs,TSPL thermal printing utility.
+2027-01-01T02:57:33.905948Z,oximd-search,2.0.0,0,0,https://github.com/augustocesarperin/oximd,"Searches documents, reads their sections and checks quotes, for OxiMD"
+2027-01-01T02:57:41.694441Z,plainview-core,0.1.0,0,0,https://github.com/korkje/plainview,"File, .env and request handling for the Plainview app"
+2027-01-01T02:57:45.857196Z,plainview,0.1.0,0,0,https://github.com/korkje/plainview,"Command for Plainview, a small app for looking at code. Needs the desktop app."
+2027-01-01T02:59:01.352337Z,odeyoh-eval,0.1.0,0,0,https://github.com/MohannedAbbas/odeyoh,"WER, CER and evaluation helpers for odeyoh"
+2027-01-01T02:59:06.702053Z,odeyoh-text,0.1.0,0,0,https://github.com/MohannedAbbas/odeyoh,English and Spanish text processing for odeyoh
+2027-01-01T02:59:22.682668Z,odeyoh-asr,0.1.0,0,0,https://github.com/MohannedAbbas/odeyoh,ASR engine adapters for odeyoh
+2027-01-01T02:59:30.576266Z,odeyoh-input,0.1.0,0,0,https://github.com/MohannedAbbas/odeyoh,Text sink and future desktop delivery backends for odeyoh
+2027-01-01T03:00:43.52522Z,quilt-mhs-cli,0.2.0,0,0,https://github.com/SuperInstance/quilt-mhs,"Command-line interface for quilt-mhs: read and write MHS channels, run code files and scenarios, check a transport against the conformance suite, and serve one over stdio (wire protocol or MCP)."
+2027-01-01T03:01:22.209928Z,agentengine-platform,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Window, keyboard, mouse, gamepads, clipboard and the folder of a player"
+2027-01-01T03:04:09.078693Z,corexml-timedtext,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe streaming TTML parser, exact rational i128 timecode arithmetic, IMSC 1.1/1.2 and EBU-TT-D validators, and bounded SMPTE-TT image reader"
+2027-01-01T03:07:40.555528Z,oximd,2.0.0,0,0,https://github.com/augustocesarperin/oximd,"Convert PDF, Word, Excel, PowerPoint, EPUB and HTML to Markdown, structured JSON and RAG chunks"
+2027-01-01T03:07:45.401262Z,odeyoh-cli,0.1.0,0,0,https://github.com/MohannedAbbas/odeyoh,Command-line interface for odeyoh
+2027-01-01T03:10:42.851112Z,traj-divergence,0.1.0,0,0,https://github.com/SuperInstance/traj-divergence,"Zero-dep lossy-vs-exact trajectory divergence: first-divergence ticks (digest/event/observation), divergence growth curves, faithful-but-not-bit-faithful classification, and a bounded-betting e-proce…"
+2027-01-01T03:10:55.991024Z,reforge-aa-mkprofile,0.1.0,0,0,,Preview offline Debian AppArmor mkprofile.pl regression fixtures from rule arguments or default template markers.
+2027-01-01T03:11:33.992782Z,agentengine-sim,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"A fixed-step simulation on its own thread, with recording, replay and state hashes"
+2027-01-01T03:14:28.469686Z,corexml-trivia,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Preview Companion] Lossless, zero-unsafe trivia-preserving UTF-8 XML syntax tree and minimal-diff span patcher"
+2027-01-01T03:14:31.086909Z,effective-shell,0.1.0,0,0,https://github.com/msfukui/effective-shell,Matrix rain and fireworks for interactive Bash and Zsh terminals
+2027-01-01T03:17:52.857483Z,master-control,0.1.1,0,0,https://github.com/MikeGrier/master-control,Foreground TLC command. It launches the pinned java and returns TLC's exit.
+2027-01-01T03:19:16.976356Z,marlin-cli,0.1.0,0,0,https://github.com/blackmarlin-dev/black-marlin,"The Black Marlin command-line tool: create, generate, run and explain Black Marlin apps."
