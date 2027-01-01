@@ -1,0 +1,74 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T21:21:30.518091Z,crake-media,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-media,"Video and audio, played by the system's own player."
+2027-01-01T21:22:59.474018Z,agent-framework-rust-redis,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Chat history, memory and vectors in Redis or Valkey for Agent Framework for Rust"
+2027-01-01T21:23:20.805291Z,termly,0.1.0,0,0,,Unified CLI/TUI platform for KhulnaSoft tools
+2027-01-01T21:24:12.144533Z,typstty,0.1.0,0,0,https://github.com/mlavrinenko/typstty,"Render native Typst inline content as terminal text, ANSI, and Unicode cell widths"
+2027-01-01T21:28:37.193333Z,dunlin-web,0.1.0,0,0,,Web search and page reading primitives for Zeroth
+2027-01-01T21:32:05.011667Z,crake-record,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-record,Record sound with the microphone.
+2027-01-01T21:32:49.82515Z,agent-framework-rust-sql,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,What the vector stores for SQL databases of Agent Framework for Rust share
+2027-01-01T21:33:03.304097Z,replen-mcp,0.1.0,0,0,https://github.com/replen-harness/replen-base,The MCP client and server adapters.
+2027-01-01T21:35:34.190843Z,aero-sync,2.0.1,0,0,https://github.com/sathwik4444/aerosync,Low-latency Wayland screen-to-keyboard RGB synchronization for ASUS Aura laptops
+2027-01-01T21:38:36.650685Z,dunlin-tools-skill,0.1.0,0,0,https://github.com/dhjfgks/zzz,"The skill tool: SKILL.md discovery, parsing and rendering"
+2027-01-01T21:40:16.952223Z,replen-provider,0.1.0,0,0,https://github.com/replen-harness/replen-base,The provider trait and its adapters.
+2027-01-01T21:40:31.2226Z,stratadb-kms,0.0.1,0,0,https://github.com/bradwestness/stratadb,"Cloud KMS provider adapters (AWS KMS, GCP Cloud KMS, Azure Key Vault, HashiCorp Vault) implementing StrataDB KeyManagementService"
+2027-01-01T21:40:40.795854Z,stratadb-lakehouse,0.0.1,0,0,https://github.com/bradwestness/stratadb,Zero-egress Parquet and Apache Iceberg v2 export engine for StrataDB
+2027-01-01T21:42:38.15998Z,crake-unlock,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-unlock,"Face ID, a fingerprint or the passcode, to see that it is really them."
+2027-01-01T21:44:10.747736Z,agent-framework-rust-duckdb,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,A vector store in DuckDB for Agent Framework for Rust
+2027-01-01T21:45:43.396513Z,pbelib,0.1.0,0,0,https://github.com/HugoMVale/pbelib,"Population balance equations: aggregation, breakage, growth, sources and flow."
+2027-01-01T21:47:31.083935Z,replen-context,0.1.0,0,0,https://github.com/replen-harness/replen-base,The context compiler and its section budgets.
+2027-01-01T21:47:34.859344Z,vargo,0.1.0,0,0,https://github.com/hawfinchtechnologies/vargo,"Drop-in Cargo build accelerator with sound hardlink CAS, live RAM Guard, cold-build tuning, and auto linker"
+2027-01-01T21:48:36.652733Z,dunlin-tools-tasks,0.1.0,0,0,https://github.com/dhjfgks/zzz,The task tools' one-lock executor over the shared task list
+2027-01-01T21:48:56.710292Z,crake-signin,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-signin,"Signing in with Apple, with Google, or on any other website that does OAuth."
+2027-01-01T21:49:16.127414Z,zakura-pq-model,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2027-01-01T21:50:14.196173Z,zakura-transaction-wire,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2027-01-01T21:53:09.491249Z,agent-framework-rust-oracle,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,A vector store in Oracle AI Database for Agent Framework for Rust
+2027-01-01T21:55:40.466668Z,lz-turbo,0.1.0,0,0,https://tee-git.com/hacer-bark/lz-turbo,Fast LZ codecs in safe Rust
+2027-01-01T21:56:52.539986Z,comb-check,0.1.0,0,0,https://github.com/SuperInstance/comb-check,Refuse a combinational loop on a scalar netlist and name the wire that closes it.
+2027-01-01T21:58:37.53258Z,dunlin-tools-web,0.1.0,0,0,https://github.com/dhjfgks/zzz,The web_search and web_fetch tools
+2027-01-01T21:59:09.945794Z,sqlhouse-api,0.1.0,0,0,https://github.com/david-engelmann/sqlhouse-local,"Wire-compatible Axum REST API for the Databricks SQL Statement Execution API, Unity Catalog, Volumes FS, OAuth 2.0, and observability"
+2027-01-01T21:59:12.477171Z,sqlhouse-vcr,0.1.0,0,0,https://github.com/david-engelmann/sqlhouse-local,"Token-scrubbing HTTP VCR recorder, secret leak scanner, and strict wire-shape conformance replayer for sqlhouse-local"
+2027-01-01T21:59:14.895807Z,sqlhoused,0.1.0,0,0,https://github.com/david-engelmann/sqlhouse-local,"Local Databricks SQL Statement Execution API and Unity Catalog Volumes daemon powered by DataFusion, delta-rs, and pipesql-core"
+2027-01-01T22:00:23.270622Z,botijo,0.1.0,0,0,https://github.com/zamarrowski/botijo,"Animated avatars with one shape and two eyes, for terminals, native apps and servers"
+2027-01-01T22:00:25.831006Z,botijo-egui,0.1.0,0,0,https://github.com/zamarrowski/botijo,Living botijo avatars for egui
+2027-01-01T22:00:26.434749Z,botijo-iced,0.1.0,0,0,https://github.com/zamarrowski/botijo,Living botijo avatars for iced
+2027-01-01T22:00:26.782382Z,botijo-ratatui,0.1.0,0,0,https://github.com/zamarrowski/botijo,Living botijo avatars for ratatui
+2027-01-01T22:00:29.319186Z,botijo-cli,0.1.0,0,0,https://github.com/zamarrowski/botijo,"Living avatars for the terminal, and SVG and PNG files of them"
+2027-01-01T22:02:46.176035Z,replen-agent,0.1.0,0,0,https://github.com/replen-harness/replen-base,"The turn loop: stream, tools, cancel, retry."
+2027-01-01T22:02:49.303851Z,crake-push,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-push,"Push notifications, through Apple, Firebase and browsers."
+2027-01-01T22:03:57.181218Z,agent-framework-rust-postgres,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,A vector store in PostgreSQL with pgvector for Agent Framework for Rust
+2027-01-01T22:05:06.963441Z,fita-core,0.1.0,0,0,https://github.com/Fita-data/fita,"Domain types, ids, errors and storage traits for Fita"
+2027-01-01T22:05:16.331733Z,fita-connect,0.1.0,0,0,https://github.com/Fita-data/fita,Source connectors for Fita
+2027-01-01T22:05:20.213451Z,fita-expr,0.1.0,0,0,https://github.com/Fita-data/fita,The rule expression language of Fita: parser and evaluator
+2027-01-01T22:05:24.722239Z,fita-normalize,0.1.0,0,0,https://github.com/Fita-data/fita,Attribute types and normalizers for Fita
+2027-01-01T22:05:31.813444Z,fita-report,0.1.0,0,0,https://github.com/Fita-data/fita,The HTML report of fita diagnose
+2027-01-01T22:07:17.154348Z,proof-replay,0.1.0,0,0,https://github.com/SuperInstance/proof-replay,Recompute a prolog-hdl SHA-256 derivation chain from a proof sidecar.
+2027-01-01T22:08:23.682163Z,pipewright-macros,0.0.1,0,0,https://github.com/udoprog/pipewright,Derive macros for pipewright.
+2027-01-01T22:08:30.875416Z,pipewright,0.0.1,0,0,https://github.com/udoprog/pipewright,"A PipeWire client in pure Rust, without libpipewire."
+2027-01-01T22:08:38.448313Z,dunlin-tools-file,0.1.0,0,0,,"The file tools: read, write, edit and remember"
+2027-01-01T22:08:52.958523Z,graphaxis-core,1.8.0,0,0,https://github.com/leuyim/graphaxis,Zero-diffusion Cartesian graph2img core renderer (CPU Rayon + GPU wgpu)
+2027-01-01T22:08:54.262598Z,watchword-web,0.13.1,0,0,https://github.com/udoprog/watchword,"What watchword's frontends share: the HTTP client, transports, service, media loading and form logic under its components."
+2027-01-01T22:09:30.518647Z,watchword-leptos08,0.13.1,0,0,https://github.com/udoprog/watchword,"watchword's Leptos 0.8 frontend: sign-in, registration, account and user management components, the auth context and its HTTP client."
+2027-01-01T22:09:42.871179Z,wcol-data,0.3.0,0,0,https://github.com/davidgtonge/wcol,"Internal to WCOL, with no promises. WCOL's canonical data: batches, column views, dictionaries, the catalog and the WCS1 wire"
+2027-01-01T22:09:43.83931Z,wcol-iceberg,0.3.0,0,0,https://github.com/davidgtonge/wcol,"Internal to WCOL, with no promises. Iceberg table metadata, sans I/O: a table's columns and the files of its current snapshot"
+2027-01-01T22:09:46.027864Z,wcol-aggregate,0.3.0,0,0,https://github.com/davidgtonge/wcol,"Internal to WCOL, with no promises. Aggregation: the group table, aggregates and sketches, the combiner, partial frames, spill and merge"
+2027-01-01T22:09:46.56716Z,wcol-predicate,0.3.0,0,0,https://github.com/davidgtonge/wcol,"Internal to WCOL, with no promises. Typed predicate compile, mask operations, and batch filter evaluation"
+2027-01-01T22:09:46.886214Z,wcol-remote,0.3.0,0,0,https://github.com/davidgtonge/wcol,"Internal to WCOL, with no promises. Files elsewhere, read by byte ranges: objects of S3 and files at URLs"
+2027-01-01T22:10:03.489257Z,replen-evals,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Behavioural evals: what the agent did, not what it said."
+2027-01-01T22:11:18.965686Z,botijo-gpui,0.1.0,0,0,https://github.com/zamarrowski/botijo,Living botijo avatars for gpui
+2027-01-01T22:13:12.321562Z,agent-framework-rust-sql-server,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,A vector store in SQL Server and Azure SQL for Agent Framework for Rust
+2027-01-01T22:13:25.246052Z,crake-pay,0.1.0-alpha.1,0,0,https://github.com/silver-mountain-technologies/crake-pay,Selling digital things and subscriptions through the App Store and Google Play.
+2027-01-01T22:13:57.313483Z,audio-device-pulse-sys,0.1.1,0,0,https://github.com/udoprog/audio,audio-device system bindings for PulseAudio
+2027-01-01T22:13:59.959506Z,audio-device-pipewire-sys,0.1.1,0,0,https://github.com/udoprog/audio,audio-device system bindings for PipeWire
+2027-01-01T22:14:22.216204Z,toli_mcp,0.1.0,0,0,https://github.com/gizmodemente/toli_mcp,Serve toli tools to AI agents over the Model Context Protocol (MCP).
+2027-01-01T22:15:38.156085Z,fita-store,0.1.0,0,0,https://github.com/Fita-data/fita,Storage backends for Fita
+2027-01-01T22:16:54.699877Z,bfd-core,0.1.0,0,0,https://github.com/Liloche19/bf-denoiser,"Denoising core of bf-denoiser: image planes, noise model and denoisers. No I/O."
+2027-01-01T22:16:57.264191Z,bfd-io,0.1.0,0,0,https://github.com/Liloche19/bf-denoiser,File input and output for bf-denoiser: RAW decoding and DNG writing.
+2027-01-01T22:16:59.488527Z,bf-denoiser,0.1.0,0,0,https://github.com/Liloche19/bf-denoiser,The bfd command line tool: a blazingly fast RAW denoiser.
+2027-01-01T22:17:38.433112Z,bogkit-core,0.1.0,0,0,https://github.com/flowercomputers/bogkit,Core storage and runtime internals for BogKit
+2027-01-01T22:17:39.179311Z,bogkit-derive,0.1.0,0,0,https://github.com/flowercomputers/bogkit,Derive macros for BogKit
+2027-01-01T22:17:41.514063Z,bogkit,0.1.0,0,0,https://github.com/flowercomputers/bogkit,An ACID-compliant incremental data runtime
+2027-01-01T22:17:42.12886Z,occupancy-tile,0.1.0,0,0,https://github.com/SuperInstance/occupancy-tile,Fine occupancy grid and conservative coarse OR hull. Missing stays distinct from empty and occupied.
+2027-01-01T22:17:50.285808Z,replen-research,0.1.0,0,0,https://github.com/replen-harness/replen-base,Keyless paper and citation lookup.
+2027-01-01T22:18:36.166456Z,dunlin-runtime,0.1.0,0,0,https://github.com/dhjfgks/zzz,The pty and process runtime Zeroth tools drive
+2027-01-01T22:19:18.057897Z,phin,0.1.0,0,0,https://github.com/transact-rs/phin,A fast in-memory cache with a configurable eviction policy
+2027-01-01T22:20:01.784352Z,wcol-parquet,0.3.0,0,0,https://github.com/davidgtonge/wcol,"Internal to WCOL, with no promises. Parquet read and write: the sans-I/O scanner, the footer plan, and the encoder"
