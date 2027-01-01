@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T19:23:52.721275Z,agent-framework-rust-github-copilot,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,An agent on top of the GitHub Copilot program in Agent Framework for Rust
+2027-01-01T19:25:26.77008Z,wigglet-dev,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Developer tools for wigglet terminal apps, as the `wigglet` command: create an app, run it with hot reload, inspect it, read its logs, record and play it."
+2027-01-01T19:27:59.952004Z,replen-questions,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Questions, triage and policy auto-answers."
+2027-01-01T19:28:13.605476Z,jamb,0.1.0,0,0,,"A tiny declarative GUI toolkit for macOS, built directly on AppKit"
+2027-01-01T19:32:51.224309Z,agent-framework-rust-harness,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Parts around an agent of Agent Framework for Rust: a todo list, modes, files and notes"
+2027-01-01T19:32:55.901402Z,sigvet,1.0.0,0,0,https://github.com/fernandodilland/sigvet,"Feeds a signature verifier the variants of a good signature that the standard says to reject: ECDSA, Ed25519, BIP 340 and ML-DSA."
+2027-01-01T19:35:58.473028Z,wigglet-rich,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Rich text for wigglet terminal UIs: Markdown, syntax highlighting, diffs, JSON trees, big text, QR codes and images."
+2027-01-01T19:37:29.691877Z,grafeo-cuda,0.6.5,0,0,https://github.com/GrafeoDB/grafeo-cuda,"GPU accelerator for Grafeo's whole-graph algorithms: graphs kept on the GPU, results equal to Grafeo's CPU algorithms."
+2027-01-01T19:37:36.15834Z,nwsfp_gre,1.0.0,0,0,https://github.com/Thell/nwsfp_gre,Reduction engine for the Node-Weighted Steiner Forest Problem
+2027-01-01T19:40:30.850045Z,cfi,0.1.0,0,0,https://github.com/alexm-dev/cfi,cat-for-images terminal image viewer
+2027-01-01T19:42:55.52848Z,renegates,0.1.0,0,0,https://github.com/Odonno/renegates,"Verification gates for coding agents: gates and a flow DAG, run only what changed, with a Pi skill + hook."
+2027-01-01T19:43:14.766274Z,http-sans-io,0.1.4,0,0,,"A safe, I/O-free Rust wrapper around llhttp"
+2027-01-01T19:43:16.836478Z,replen-repl-mcp,0.1.0,0,0,https://github.com/replen-harness/replen-base,REPL-MCP configuration: session-scoped MCP servers without skill coupling.
+2027-01-01T19:43:17.354375Z,agent-framework-rust-security,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Security labels of Agent Framework for Rust: who wrote a text, who may read it, and which tool calls that allows"
+2027-01-01T19:44:55.33781Z,stero-tenancy,0.1.0-alpha.1,0,0,https://github.com/educonectgh/stero-tenancy,"Multi-tenancy for Laravel Rust with a central tenant registry, scoped execution and dedicated tenant databases"
+2027-01-01T19:47:12.215429Z,zsh_path_manager,0.0.0,0,0,https://github.com/kirprapfr/zsh_utils,A command-line utility for managing Zsh configuration and aliases
+2027-01-01T19:47:48.480309Z,kestrel-wasi,0.14.0,0,0,https://github.com/kunemi-group/kestrel,"Single-artifact WASI runtime (JSON-RPC over stdin and stdout) for embedding Kestrel in Go, Python, Java, .NET, and polyglot hosts"
+2027-01-01T19:47:57.765955Z,zsh_utils,1.0.2,0,0,https://github.com/kirprapfr/zsh_utils,A command-line utility for managing Zsh configuration and aliases
+2027-01-01T19:48:09.92893Z,thermalx,0.1.0,0,0,https://github.com/cmccomb/thermalx,Steady and transient lumped thermal network analysis
+2027-01-01T19:48:32.556244Z,dunlin-delta,0.1.0,0,0,,Static declarative provider Delta table and engine for dunlin
+2027-01-01T19:48:33.524639Z,dunlin-fs,0.1.0,0,0,,"Filesystem, project-document and checkpoint-free path primitives for Zeroth"
+2027-01-01T19:48:34.578913Z,dunlin-heap,0.1.0,0,0,,Return free heap pages to the OS after a large transient
+2027-01-01T19:48:35.801329Z,dunlin-mcp,0.1.0,0,0,,MCP client for Zeroth: connect external MCP servers (stdio / HTTP) and surface their tools to the agent loop
+2027-01-01T19:48:36.886204Z,dunlin-memory,0.1.0,0,0,,"Fixed-capacity channels, buffers and memory budget for the dunlin core"
+2027-01-01T19:49:25.544293Z,p-run,0.2.2-alpha,0,0,https://github.com/314rock/P-Run,"Lightweight, dependency-free neural inference in Rust and WebAssembly"
+2027-01-01T19:50:31.856694Z,pleochroma-build,0.13.0,0,0,https://github.com/suitable-name/pleochroma,"Internal build support of the pleochroma crate: the shader assembly, the source hash walk and the lock file reader that its build script and its tests share."
+2027-01-01T19:50:32.389597Z,replen-repl-tools,0.1.0,0,0,https://github.com/replen-harness/replen-base,REPL-Tools manifests: session-local typed Python tool packages.
+2027-01-01T19:50:33.221729Z,pleochroma-rules,0.13.0,0,0,https://github.com/suitable-name/pleochroma,"Test support for the Pleochroma workspace: the source-tree rules (no lint attributes, file length, spelling, doc wording, encoding, thread spawns) that each crate's rules test calls, and the audit of…"
+2027-01-01T19:50:38.691487Z,pleochroma-text,0.13.0,0,0,https://github.com/suitable-name/pleochroma,"Text that Pleochroma draws itself and that must look the same on every machine: Noto Sans Regular and Bold compiled in, shaping, measuring, drawing and font subsets."
+2027-01-01T19:52:13.597707Z,xberg-rust-h264,0.6.1,0,0,https://github.com/xberg-io/rust_h264,Xberg fork of the pure Rust H.264/AVC decoder with bounded progressive IDR decoding
+2027-01-01T19:53:27.064695Z,warm-core,0.2.0-rc.1,0,0,https://github.com/theblixguy/warm-worktrees,Build checkouts and cache management for Warm.
+2027-01-01T19:53:29.579902Z,warm-typescript,0.2.0-rc.1,0,0,https://github.com/theblixguy/warm-worktrees,TypeScript compiler integration for Warm.
+2027-01-01T19:54:09.871353Z,agent-framework-rust-tools,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Tools for agents of Agent Framework for Rust: a local shell, a shell in a container, and local Python code"
+2027-01-01T19:56:46.822117Z,worldweft_macros,0.1.0,0,0,,Procedural macros for the worldweft entity-component system.
+2027-01-01T19:57:45.348386Z,replen-resolve,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Name resolution, confidence and ambiguity."
+2027-01-01T19:58:00.704082Z,linkedflow,0.1.0,0,0,https://github.com/l-ndr/linked-flow,"Embedded session database and CLI with revisioned forks, keyword search and vector search"
+2027-01-01T19:59:00.45898Z,dunlin-state,0.1.0,0,0,,Shared conversation state vocabulary and small catalogs for Zeroth
+2027-01-01T20:00:02.253892Z,zooming-proto,0.1.0,0,0,https://github.com/zoomingcomputer/zooming,Protocol Buffer definitions and agent output schemas for Zooming
+2027-01-01T20:00:03.939872Z,zooming-cli,0.1.0,0,0,https://github.com/zoomingcomputer/zooming,Continuous verification CLI for humans and coding agents
+2027-01-01T20:02:49.718668Z,agent-framework-rust-hyperlight,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Code of a model in small virtual machines of Hyperlight for Agent Framework for Rust
+2027-01-01T20:08:14.511177Z,fino-convert,0.1.0,0,0,https://github.com/joshrotenberg/fino,Converts Lua source to Luau for the Fino runtime
+2027-01-01T20:08:40.374751Z,dunlin-transport,0.1.0,0,0,,Low-memory blocking HTTP/1.1 transport for dunlin (rustls 0.23 + RustCrypto)
+2027-01-01T20:10:51.66711Z,webpee,0.0.0,0,0,https://github.com/maplesque/maple,Safe-Rust WebP encoder and decoder
+2027-01-01T20:11:18.981318Z,fino,0.1.0,0,0,https://github.com/joshrotenberg/fino,"A Luau runtime for scripts, project automation and agent tools"
+2027-01-01T20:12:31.317681Z,cuffer,0.1.0,0,0,https://github.com/hamzader1/cuffer,A generic cursor for reading slices and byte buffers
+2027-01-01T20:13:01.749645Z,replen-sandbox,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Sandbox profiles: landlock, grants, network modes."
+2027-01-01T20:13:03.01069Z,agent-framework-rust-monty,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Python code of a model in the interpreter Monty for Agent Framework for Rust
+2027-01-01T20:19:21.382349Z,flux-exec-sheaf,0.1.0,0,0,https://github.com/SuperInstance/flux-geometry,"Cellular sheaf on a FLUX execution graph: coboundary, sheaf Laplacian, and the integer Dirichlet energy H_coh of an observed section. Spectral analysis is offline-only."
+2027-01-01T20:20:37.013694Z,replen-plugins,0.1.0,0,0,https://github.com/replen-harness/replen-base,Out-of-process Go plugin host for Replen.
