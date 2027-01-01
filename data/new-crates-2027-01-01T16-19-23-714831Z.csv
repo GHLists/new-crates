@@ -1,0 +1,80 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T15:21:59.034087Z,itk-core,0.1.0,0,0,https://github.com/itk-rust/itk-rust,"N-dimensional medical image types, geometry, interpolation, and transforms. Part of ITK for Rust, inspired by the Insight Toolkit (ITK)."
+2027-01-01T15:22:05.539785Z,nmea-vbw,0.1.0,0,0,https://github.com/SuperInstance/nmea-vbw,Lift NMEA 0183 VBW water and ground speed sentences into integer facts with source identity.
+2027-01-01T15:22:37.081646Z,itk-dicom,0.1.0,0,0,https://github.com/itk-rust/itk-rust,"Read DICOM images and series, and write synthetic DICOM series. Part of ITK for Rust, inspired by the Insight Toolkit (ITK)."
+2027-01-01T15:22:41.54256Z,itk-filter,0.1.0,0,0,https://github.com/itk-rust/itk-rust,"Medical image filters: intensity, smoothing, gradient, geometry, resampling, statistics. Part of ITK for Rust, inspired by the Insight Toolkit (ITK)."
+2027-01-01T15:22:45.421771Z,itk-fake,0.1.0,0,0,https://github.com/itk-rust/itk-rust,"Generate synthetic medical image phantoms with ground-truth labels. No patient data. Part of ITK for Rust, inspired by the Insight Toolkit (ITK)."
+2027-01-01T15:22:54.366905Z,itk-io,0.1.0,0,0,https://github.com/itk-rust/itk-rust,"Read and write medical images: NIfTI, NRRD, MetaImage, PNG, and DICOM (feature). Part of ITK for Rust, inspired by the Insight Toolkit (ITK)."
+2027-01-01T15:24:06.375584Z,agent-framework-rust-contentunderstanding,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Reads files with Azure Content Understanding for Agent Framework for Rust
+2027-01-01T15:27:55.44397Z,glasstap,0.6.0,0,0,https://github.com/Correlens/glasstap,"L7 egress inspector, policy/rewrite proxy, AI & DNS guard, and fail-closed File Vault"
+2027-01-01T15:27:59.0108Z,wigglet-framework,0.2.0,0,0,https://github.com/Maryarty/wigglet,"The framework layer of wigglet, for terminal UIs: widgets, elements, state, keys, inherited values, notifications, focus and rebuilds."
+2027-01-01T15:28:03.795569Z,itk-segmentation,0.1.0,0,0,https://github.com/itk-rust/itk-rust,"Medical image segmentation: Otsu, connected components, region growing, morphology, overlap. Part of ITK for Rust, inspired by the Insight Toolkit (ITK)."
+2027-01-01T15:29:29.966624Z,meowdev-plugin-sdk,0.1.0,0,0,https://github.com/mhome-ai/meow-dev,Native plugin workers and local Host services for MeowDev
+2027-01-01T15:29:58.056411Z,doc_inject_detection,0.2.1,0,0,https://github.com/MrMarshalRF/doc_inject_detection,Offline document inspection for prompt injection and hidden content
+2027-01-01T15:30:40.376193Z,hashscript,1.5.0,0,0,,"Use the encryption algorithms of your HashScript .hs files in Rust, with the same engine as the editor."
+2027-01-01T15:32:18.547553Z,pass-scope,0.1.0,0,0,https://github.com/SuperInstance/pass-scope,Refuse a pass record that names no limit and keep a shared-GPU pass from becoming a rate.
+2027-01-01T15:34:12.973638Z,agent-framework-rust-evaluation,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Evaluations for Agent Framework for Rust: checks answers of agents, locally or with a service"
+2027-01-01T15:34:15.690112Z,replen-config,0.1.0,0,0,https://github.com/replen-harness/replen-base,Layered configuration with provenance and `explain`.
+2027-01-01T15:35:28.472065Z,veiled-rs,0.1.0,0,0,https://github.com/veiled-official/veiled.rs,"Official Rust Bot API v10 client, Raw Gateway v10 client, and zero-code-change Discord migration adapter for Veiled (https://veiled.lol)"
+2027-01-01T15:37:30.260073Z,epicradle-plugin,0.1.0,0,0,https://github.com/Epistates/epicradle,"Dependency-light plugin API for epiCradle: traits, registry, capabilities and manifests"
+2027-01-01T15:37:35.989829Z,lighter-fastq-rs,0.2.0,0,0,https://github.com/henriksson-lab/lighter-fastq-rs,Rust port of Lighter sequencing read error correction
+2027-01-01T15:37:44.875788Z,epicradle-swarm,0.1.0,0,0,https://github.com/Epistates/epicradle,Task dependency planning and parallel agent execution for epiCradle
+2027-01-01T15:37:45.290202Z,epicradle-tasks,0.1.0,0,0,https://github.com/Epistates/epicradle,"Project task runners for epiCradle: find, list and plan runs of justfile, Taskfile, Makefile and package.json scripts"
+2027-01-01T15:38:09.984962Z,synapse-registration-store,1.0.0,0,0,https://github.com/sustentabilitas/synapse-gateway,Tenant-scoped MCP server registration types and store contract
+2027-01-01T15:38:15.306661Z,wigglet-provider,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Providers for wigglet terminal UIs: values, notifiers, futures and streams given to a subtree, and read, watched or selected by type."
+2027-01-01T15:38:17.140728Z,itk-registration,0.1.0,0,0,https://github.com/itk-rust/itk-rust,"Intensity-based medical image registration: translation, rigid, affine. Part of ITK for Rust, inspired by the Insight Toolkit (ITK)."
+2027-01-01T15:38:37.934069Z,txtab,1.0.0-beta.1,0,0,https://github.com/boligolov/txtab-rust,"Text Tables (.txtab), CSV that describes itself: read, check, write, edit, and make SQL tables from it"
+2027-01-01T15:39:29.314231Z,txtab-cli,1.0.0-beta.1,0,0,https://github.com/boligolov/txtab-rust,"txtab, the command line for Text Tables (.txtab): check, describe, dump a database into a file and restore it"
+2027-01-01T15:39:32.121884Z,synapse-task-store,1.0.0,0,0,https://github.com/sustentabilitas/synapse-gateway,A2A task lifecycle storage contract and trait
+2027-01-01T15:40:14.195176Z,synapse-identity,1.0.0,0,0,https://github.com/sustentabilitas/synapse-gateway,"SPIFFE X.509-SVID mTLS, RFC 9449 DPoP proof-of-possession, and RFC 8693 OAuth token exchange primitives for Synapse."
+2027-01-01T15:40:14.852576Z,epicradle-types,0.1.0,0,0,https://github.com/Epistates/epicradle,"Shared configuration, events, agent instructions and budget types for epiCradle"
+2027-01-01T15:40:15.618079Z,epicradle-harness,0.1.0,0,0,https://github.com/Epistates/epicradle,"Load, validate and compile epiCradle agent instructions and manage workspace edits"
+2027-01-01T15:41:29.020621Z,network-watch,0.1.0,0,0,,Desktop connection monitor and per-peer firewall controls for Linux
+2027-01-01T15:42:06.48209Z,model-trainer,0.1.0,0,0,,Train local language model adapters with your own datasets
+2027-01-01T15:42:31.442572Z,scale-sense,0.1.0,0,0,https://github.com/SuperInstance/scale-sense,Name whether a per-tensor f32 NVFP4 scale is a multiplier or a divisor and refuse a mix.
+2027-01-01T15:43:30.147866Z,qira-assay-core,1.8.0,0,0,https://github.com/qira-dev/assay,"Core pure data model, canonical hashing, redaction, path guard, config, and verdict engine for assay."
+2027-01-01T15:43:51.013135Z,agent-framework-rust-gemini,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,The chat and embedding clients of Gemini and Vertex AI for Agent Framework for Rust
+2027-01-01T15:43:59.718603Z,qira-assay-spec,1.8.0,0,0,https://github.com/qira-dev/assay,"Hybrid Markdown/TOML/YAML specification parser, EARS linter, unit/glossary checks, and importers for assay."
+2027-01-01T15:44:03.027401Z,qira-assay-lock,1.8.0,0,0,https://github.com/qira-dev/assay,"Tamper-evident spec.lock.json compiler, domain-separated Merkle tree, atomic writes, tombstones, waivers, and diff/anti-tamper engine for assay."
+2027-01-01T15:44:08.393332Z,qira-assay-trace,1.8.0,0,0,https://github.com/qira-dev/assay,"tree-sitter AST tracer, content-addressed cache, stale detection, and architecture rules for assay."
+2027-01-01T15:44:13.980943Z,qira-assay-evidence,1.8.0,0,0,https://github.com/qira-dev/assay,"Structured test ingest, anti-gaming, holdout anti-leak, independence, and statistical budgets for assay."
+2027-01-01T15:44:59.288609Z,sc-map,0.12.0,0,0,https://github.com/Fluffy-SC2013/fluffy-open-scp,"Offline map editor documents, terrain, ecology, transport and artwork"
+2027-01-01T15:45:49.474284Z,eikobar,0.1.0,0,0,https://github.com/eikobar/eikobar,"The Eikobar Bar Symbol Model: the format-neutral bar-code super-model, Code 128 / EAN-13 / UPC-A / Code 39 / PDF417 encoders, and the ToBars / FromBars projection contract"
+2027-01-01T15:45:52.223197Z,epicradle-policy,0.1.0,0,0,https://github.com/Epistates/epicradle,"Cedar authorization, repository trust, shell risk analysis and secret redaction for epiCradle"
+2027-01-01T15:48:37.014508Z,wigglet-widgets,0.2.0,0,0,https://github.com/Maryarty/wigglet,"The basic widgets of wigglet, for terminal UIs: text, styles, themes, layout, pointer gestures, pictures and semantics."
+2027-01-01T15:52:03.455078Z,qira-assay-gate,1.8.0,0,0,https://github.com/qira-dev/assay,"Sole subprocess-spawning crate for assay: hardened git diff, argv-only gates, JSON-over-stdio plugins, golden snapshots, artifact audit, and offline bundles."
+2027-01-01T15:52:14.569267Z,crtx-pages,0.9.3,0,0,https://github.com/0ryant/cortex,Page memory and answer cards built from recorded browsing sessions (pure library).
+2027-01-01T15:52:44.279829Z,snap-receipt,0.1.0,0,0,https://github.com/SuperInstance/snap-receipt,Hash a canonical occupancy-snap snapshot and refuse a later exclusive or rate claim whose digest does not match.
+2027-01-01T15:54:20.636706Z,agent-framework-rust-media,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Clients for images, speech, files, vector stores and live sessions for Agent Framework for Rust: the contracts and the layers around them"
+2027-01-01T15:55:50.230085Z,epicradle-storage,0.1.0,0,0,https://github.com/Epistates/epicradle,"SQLite session history, search and content-addressed storage for epiCradle"
+2027-01-01T15:55:51.936242Z,weavr-core,1.0.0,0,0,https://github.com/jcucci/weavr,"Pure merge logic engine for weavr - no IO, no UI, no Git"
+2027-01-01T15:55:53.671028Z,weavr-vcs,1.0.0,0,0,https://github.com/jcucci/weavr,VCS abstraction trait for weavr - backend-agnostic version control operations
+2027-01-01T15:55:55.618287Z,weavr-git,1.0.0,0,0,https://github.com/jcucci/weavr,Git integration for weavr - repository discovery and conflict detection
+2027-01-01T15:55:57.630078Z,weavr-jj,1.0.0,0,0,https://github.com/jcucci/weavr,Jujutsu (jj) integration for weavr - repository discovery and conflict detection
+2027-01-01T15:56:03.287905Z,weavr-ai,1.0.0,0,0,https://github.com/jcucci/weavr,Optional legacy direct LLM API providers for weavr merge conflict resolver
+2027-01-01T15:57:44.837597Z,trmnl-api,0.1.0,0,0,https://github.com/kpouer/trmnl-api,Unofficial Rust types for the TRMNL Device API
+2027-01-01T15:58:55.306431Z,wigglet-animation,0.2.0,0,0,https://github.com/Maryarty/wigglet,"Animation for wigglet terminal UIs: controllers, curves, tweens, animated widgets, cell effects, spinners, progress bars and skeletons."
+2027-01-01T16:01:04.481424Z,weavr-ast,1.0.0,0,0,https://github.com/jcucci/weavr,AST-based merge strategies for weavr
+2027-01-01T16:02:03.717997Z,qira-assay-report,1.8.0,0,0,https://github.com/qira-dev/assay,"Deterministic JSON, SARIF 2.1.0, Markdown PR summary, and zero-JS HTML report generators for assay."
+2027-01-01T16:02:29.208452Z,mg-pqc,0.1.0,0,0,https://github.com/MoongladeAI/mg-crypto,Domain-separated post-quantum & hybrid (Ed25519 + ML-DSA-65) signature wrapper traits for mg-crypto.
+2027-01-01T16:02:43.980318Z,agent-framework-rust-clients,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Layers around a model client of Agent Framework for Rust: a cache of answers, routing, fail-over, images and a selection of tools"
+2027-01-01T16:02:57.473095Z,speed-kind,0.1.0,0,0,https://github.com/SuperInstance/speed-kind,Keep water speed and speed over ground as separate kinds and refuse a mix.
+2027-01-01T16:03:18.580108Z,ferriskit,0.5.1,0,0,https://github.com/santoshguru-11/FerrisKit,"254 offline tools for PDFs, images, data, text and more, in pure Rust"
+2027-01-01T16:05:16.285864Z,replen-policy,0.1.0,0,0,https://github.com/replen-harness/replen-base,Policies: the rung ladder before any model is asked.
+2027-01-01T16:05:25.370525Z,replen-decide,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Decision requests, proposals and their validator."
+2027-01-01T16:05:52.057165Z,epicradle-sandbox,0.1.0,0,0,https://github.com/Epistates/epicradle,Command isolation and network policy for epiCradle on macOS and Linux
+2027-01-01T16:06:22.375369Z,replen-proto,0.1.0,0,0,https://github.com/replen-harness/replen-base,The client protocol: JSON-RPC methods and events.
+2027-01-01T16:07:34.738797Z,replen-pybindings,0.1.0,0,0,https://github.com/replen-harness/replen-base,Internal Rust extension bindings exposed behind Python REPL modules.
+2027-01-01T16:08:08.774846Z,duoplus-market-notes,0.1.0,0,0,https://github.com/DogeMKT/duoplus-seller-notes,"Weekly device-isolation notes for small multi-storefront sellers: six shops, one cloud phone per shop, one clean IP per shop"
+2027-01-01T16:09:11.353762Z,wigglet-term,0.2.0,0,0,https://github.com/Maryarty/wigglet,"An embedded terminal for wigglet terminal UIs: a permissive VT emulator, a pseudo-terminal, and a widget that runs a program in one."
+2027-01-01T16:11:24.464803Z,weavr-tui,1.0.0,0,0,https://github.com/jcucci/weavr,Terminal UI for weavr merge conflict resolver
+2027-01-01T16:12:03.406278Z,qira-assay-mcp,1.8.0,0,0,https://github.com/qira-dev/assay,Read-only stdio JSON-RPC 2.0 MCP server for the assay verification engine.
+2027-01-01T16:13:10.779733Z,tminus-refine,0.1.0,0,0,https://github.com/SuperInstance/tminus-refine,"Score named tiles as Met, Late, or Missed on logical ticks and receipt that demand set."
+2027-01-01T16:14:01.949203Z,agent-framework-rust-mem0,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Long-term memory with Mem0 for Agent Framework for Rust
+2027-01-01T16:15:45.898023Z,vectorhouse-index,0.1.0,0,0,https://github.com/david-engelmann/vectorhouse-local,"Pure Rust HNSW and exact ANN vector index, metadata filter engine, hybrid BM25+RRF search, and Delta-Sync reader over delta-rs."
+2027-01-01T16:15:46.431073Z,vectorhouse-vcr,0.1.0,0,0,https://github.com/david-engelmann/vectorhouse-local,"Token-scrubbing HTTP VCR recorder, secret leak scanner, and strict-diff conformance replayer for Databricks Vector Search."
+2027-01-01T16:15:47.454786Z,vectorhouse-gateway,0.1.0,0,0,https://github.com/david-engelmann/vectorhouse-local,"Local Mosaic AI Gateway serving-endpoints handler with deterministic offline embeddings, mock chat completions, optional Ollama pass-through, rate limiting, and scrubbed audit logs."
+2027-01-01T16:15:49.082202Z,vectorhouse-api,0.1.0,0,0,https://github.com/david-engelmann/vectorhouse-local,Wire-compatible local Databricks Vector Search and Mosaic AI Gateway REST API with local OAuth 2.0 and Unity Catalog RBAC enforcement.
+2027-01-01T16:15:50.781056Z,vectorhoused,0.1.0,0,0,https://github.com/david-engelmann/vectorhouse-local,MinIO-style local Databricks Vector Search and Mosaic AI Gateway daemon for offline RAG development and CI.
+2027-01-01T16:15:52.908959Z,epicradle-evolve,0.1.0,0,0,https://github.com/Epistates/epicradle,"Harness improvement proposals, evaluation and session lessons for epiCradle"
+2027-01-01T16:18:09.433682Z,anarchitects-governance-bitol,0.0.1,0,0,https://github.com/anarchitects/anarchitecture-governance,Governance workspace projection for Bitol artifacts
