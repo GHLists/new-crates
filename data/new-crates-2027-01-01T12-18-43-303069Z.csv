@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T11:20:10.044707Z,sefer-registry,0.0.0,0,0,https://github.com/PHPCraftdream/sefer-alloc,Per-thread heap registry of the sefer-alloc allocator. Placeholder: the first usable version is 0.1.0.
+2027-01-01T11:20:45.400236Z,gwz-wire,0.3.0,0,0,https://github.com/owebeeone/gwz-crates,"One call of GWZ's core in a process of its own: its events, its answer and its remotes, over two pipes"
+2027-01-01T11:22:38.804948Z,carb-tray,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"A sign beside the clock of a computer: the window is closed, and the app goes on."
+2027-01-01T11:25:56.137468Z,strip-sequencer,0.1.0,0,0,https://github.com/HybridChild/strip-sequencer,A lightweight Rust library for animating WS2812-style addressable LED strips through programmable color sequences
+2027-01-01T11:26:44.970979Z,midi-stretcher,0.0.3,0,0,https://github.com/gabrielfalcao/midi-stretcher,"stretch midi notes/chords by a factor of float value. (i.e.: -0.5 halves the notes' duration, while 2.0 doubles the notes duration)"
+2027-01-01T11:27:09.313737Z,aa-api,1.0.0,0,0,https://github.com/audienceacuity/aa-api,Client for the Audience Acuity API.
+2027-01-01T11:28:05.273863Z,zvado_browser,0.5.0,0,0,https://github.com/viktor111/zvado_browser,"browz: a text-mode web browser for the terminal, without JavaScript"
+2027-01-01T11:29:32.332352Z,ambervein-core,1.1.0,0,0,https://github.com/AmberVein-dev/ambervein,"AmberVein deterministic offline core engine for Day-0 context graphs, architecture guardrails, and causal veins"
+2027-01-01T11:30:27.000606Z,ghost-lint,0.0.0,0,0,https://github.com/PHPCraftdream/sefer-alloc,Checks Rust sources against your own rules about atomic orderings and the order of operations. Placeholder: the first usable version is 0.1.0.
+2027-01-01T11:31:22.459577Z,ambervein-cli,1.1.0,0,0,https://github.com/AmberVein-dev/ambervein,AmberVein offline CLI and ultra-slim 8-tool local MCP server for coding-agent context and Git diff guardrails
+2027-01-01T11:31:55.635168Z,patch1337,0.3.0,0,0,https://github.com/GGLinnk/lib1337patch-rs,Command-line tool that applies and makes the .1337 patch files of x64dbg.
+2027-01-01T11:32:39.395812Z,carb-turn,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"The page stands upright or lies on its side, whatever way the phone is held."
+2027-01-01T11:32:49.412168Z,eikopixel-pnm,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram Netpbm codec: pure-Rust PBM/PGM/PPM/PAM/PFM decode and encode over the eikopixel raster super-model
+2027-01-01T11:32:55.034958Z,eikopixel-tga,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram TGA codec: pure-Rust uncompressed and RLE Targa decode and encode over the eikopixel raster super-model
+2027-01-01T11:33:02.586259Z,eikopixel-qoi,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram QOI codec: pure-Rust Quite OK Image decode and encode over the eikopixel raster super-model
+2027-01-01T11:33:15.794777Z,eikopixel-dds,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram DDS codec: pure-Rust DirectDraw Surface decode (uncompressed and BC1-BC5) and uncompressed encode over the eikopixel raster super-model
+2027-01-01T11:33:20.6622Z,eikopixel-caps,0.1.0,0,0,https://github.com/eikopixel/eikopixel,Eikogram raster codec capability matrix and fidelity warnings over the eikopixel raster super-model
+2027-01-01T11:34:45.835764Z,relam-numeric,0.1.0,0,0,https://github.com/SuperInstance/relam-rs,"The NumPy-parity numeric core behind the relam-rs port: pairwise reductions, binning primitives, and a bit-exact PCG64/ziggurat stream."
+2027-01-01T11:35:22.041979Z,quantunnel-core,0.33.0,0,0,https://github.com/kunal171/quantunnel,Shared Quantunnel protocol field sizes and identity IDs
+2027-01-01T11:35:25.094368Z,quantunnel-wire,0.33.0,0,0,https://github.com/kunal171/quantunnel,Quantunnel v2 datagram and handshake codecs
+2027-01-01T11:35:27.667854Z,quantunnel-crypto,0.33.0,0,0,https://github.com/kunal171/quantunnel,"Quantunnel identity, key schedule and packet protection"
+2027-01-01T11:35:30.447701Z,quantunnel-handshake,0.33.0,0,0,https://github.com/kunal171/quantunnel,I/O-free Quantunnel hybrid handshake state machines
+2027-01-01T11:35:33.625591Z,quantunnel-tunnel,0.33.0,0,0,https://github.com/kunal171/quantunnel,Quantunnel client and server endpoints and IP routing without a runtime
+2027-01-01T11:35:42.681908Z,lintree,0.1.1,0,0,https://github.com/tagkyon/lintree,A protocol for trees stored as flat arrays: implement the traits on your own type and get walks and queries such as LCA
+2027-01-01T11:35:53.938449Z,powertraces,0.1.0,0,0,,"Bodies, headers, users, database parameters and service calls on your OpenTelemetry spans, with sensitive fields masked."
+2027-01-01T11:35:59.49036Z,secure-zkdb,0.1.0,0,0,https://github.com/TheArchitect2000/secure-zk-database,Secure zk-Database: a record store that proves its writes and range queries with Halo2 zero-knowledge proofs
+2027-01-01T11:36:59.541049Z,fntune,0.0.1,0,0,https://github.com/fntune/fntune,fntune — open-source durable workflows for AI agents you can edit mid-flight
+2027-01-01T11:37:50.602186Z,quantunnel-runtime,0.33.0,0,0,https://github.com/kunal171/quantunnel,Tokio UDP drivers and packet device interface for Quantunnel
+2027-01-01T11:38:31.801217Z,minato,0.1.0,0,0,https://github.com/tako-sh/minato,"Local development domains, HTTPS and opt-in mDNS sharing"
+2027-01-01T11:40:17.487082Z,takoz-macros,0.1.0,0,0,https://github.com/yenilikci/takoz,The #[measure] macro of takoz
+2027-01-01T11:40:18.982462Z,takoz,0.1.0,0,0,https://github.com/yenilikci/takoz,Finds out why Rust code is slow: whether each scope burns CPU or waits
+2027-01-01T11:40:43.908262Z,sefer-alloc-api,0.0.0,0,0,https://github.com/PHPCraftdream/sefer-alloc,Allocator API adapters for sefer-alloc. Placeholder: the first usable version is 0.1.0.
+2027-01-01T11:40:56.404127Z,lance-doctor,0.1.0,0,0,https://github.com/dentiny/lance-doctor,Read-only pre-flight health diagnostics for Lance datasets
+2027-01-01T11:40:58.272645Z,lance-doctor-cli,0.1.0,0,0,https://github.com/dentiny/lance-doctor,CLI for read-only pre-flight health diagnostics on Lance datasets
+2027-01-01T11:41:40.347907Z,math-qa,0.6.10,0,0,https://github.com/pierreaubert/math-audio,Quality assurance suite: Wolfram Engine cross-validation for math-audio
+2027-01-01T11:42:38.874426Z,carb-veil,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,Nobody takes a picture of what the window shows.
+2027-01-01T11:46:17.572053Z,path-util,0.1.0,0,0,https://github.com/gabrielfalcao/path-util,"command-line utility to manipulate paths: resolve canonical path, join path parts and so on"
+2027-01-01T11:46:29.977768Z,axis-echogram,0.1.0,0,0,https://github.com/SuperInstance/axis-echogram,Draw a 1-axis-over-time echogram from an already materialized 2-axis slice.
+2027-01-01T11:47:18.207344Z,relam-entropy,0.1.0,0,0,https://github.com/SuperInstance/relam-rs,"Plug-in Shannon, Renyi and Tsallis entropy over fixed-width robust bins: the estimator layer of the relam-rs port."
+2027-01-01T11:47:49.795418Z,quantunnel-platform-linux,0.33.0,0,0,https://github.com/kunal171/quantunnel,"Quantunnel Linux TUN, DNS, routes and firewall integration"
+2027-01-01T11:52:39.31864Z,carb-widget,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,A screen of the app on the home screen of a phone.
+2027-01-01T11:53:36.562319Z,blackcube-caprover-sdk,0.0.29,0,0,https://github.com/blackcubeio/rust-caprover-sdk,Blackcube CapRover SDK: the client of the CapRover API. The port of the official caprover-api SDK: the same calls send the same requests.
+2027-01-01T11:54:59.411723Z,gfx_motion,0.1.0,0,0,https://github.com/Jianqoq/gfx_motion,"Deterministic, UI-independent native Motion animation engine"
+2027-01-01T11:57:33.03365Z,relam-transfer,0.1.0,0,0,https://github.com/SuperInstance/relam-rs,Bidirectional transfer entropy over ordinal (Bandt-Pompe) symbols with circular-shift surrogate nulls: the arrow-of-time layer of the relam-rs port.
+2027-01-01T11:57:50.966206Z,quantunnel-daemon,0.33.0,0,0,https://github.com/kunal171/quantunnel,"Quantunnel Linux configuration, enrollment and tunnel supervision"
+2027-01-01T12:00:26.149509Z,feature-gates-derive,0.2.0,0,0,https://github.com/crochee/feature-gates,feature-gates 的 #[derive(FeatureSet)]：请通过 feature_gates::FeatureSet 使用，不要直接依赖本 crate
+2027-01-01T12:00:38.973927Z,system-permissions,0.1.0,0,0,https://github.com/naviapps/system-permissions,"Check and request privacy permissions on macOS and Windows, and open the right settings page"
+2027-01-01T12:02:35.849148Z,alientek-el15,0.1.0,0,0,https://github.com/rssdev10/el15,"Unofficial client for the ALIENTEK EL15 DC electronic load over Bluetooth LE: command frames, status parsing, scanning and a connection"
+2027-01-01T12:02:39.142676Z,carb-words,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"The languages of an app: its words out of `lang/`, which language to speak, flags."
+2027-01-01T12:03:04.023191Z,velvetamp-core,0.1.0,0,0,https://github.com/clockworkengineer/velvetamp,"Core domain models, playlist engine, and player controller for VelvetAmp"
+2027-01-01T12:03:06.479453Z,velvetamp-audio,0.1.0,0,0,https://github.com/clockworkengineer/velvetamp,"Audio decoding, metadata reading, and playback backend for VelvetAmp"
+2027-01-01T12:03:13.797126Z,velvetamp,0.1.0,0,0,https://github.com/clockworkengineer/velvetamp,VelvetAmp — sleek native Rust MPEG and audio file player
+2027-01-01T12:04:02.267472Z,reforge-aa-regression-verdict,0.1.0,0,0,,Replay Debian AppArmor regression test diagnostics and failure counts from a captured child log and expected outcome.
+2027-01-01T12:07:47.093658Z,relam-capacity,0.1.0,0,0,https://github.com/SuperInstance/relam-rs,"Discrete channel capacity of the empirical channel, by the Arimoto-Blahut iteration: the capacity layer of the relam-rs port."
+2027-01-01T12:07:51.78575Z,quantunnel-cli,0.33.0,0,0,https://github.com/kunal171/quantunnel,Command-line implementation for the quantunnel executable
+2027-01-01T12:15:15.569104Z,bittensor-timing,0.2.1,0,0,https://github.com/shukuzo/bittensor-metal,"Constant-time selection, comparison, stack wiping, and optimizer barriers."
+2027-01-01T12:15:19.405043Z,gfx_ui_macros,0.1.0,0,0,https://github.com/Jianqoq/gfx-ui,Procedural macros for declaring gfx_ui widgets and applications
+2027-01-01T12:15:21.746002Z,decibri-audio-host,0.0.0,0,0,,"Cross-platform native audio I/O infrastructure for Rust, designed for real-time audio capture, playback, device management and low-latency audio streaming for Voice AI, Physical AI and general-purpos…"
+2027-01-01T12:15:24.598566Z,bittensor-scale,0.2.1,0,0,https://github.com/shukuzo/bittensor-metal,"Zero-allocation SCALE codec primitives: integers, compact values, and sequences."
+2027-01-01T12:15:29.766665Z,bittensor-weights,0.2.1,0,0,https://github.com/shukuzo/bittensor-metal,Shared Subtensor neuron UID and weight types.
+2027-01-01T12:16:00.503871Z,gfx_ui,0.1.0,0,0,https://github.com/Jianqoq/gfx-ui,"Native Rust desktop UI toolkit with GPU rendering, retained scenes and reactive widgets"
+2027-01-01T12:16:37.646357Z,bittensor-crypto,0.2.1,0,0,https://github.com/shukuzo/bittensor-metal,"Classical and post-quantum cryptography, hashes, BIP-39, SURI, and SS58 for Bittensor."
+2027-01-01T12:16:48.719996Z,bittensor-metadata,0.2.1,0,0,https://github.com/shukuzo/bittensor-metal,"Zero-allocation Metadata V15/V16 decoding, cursors, typed encoding, and RFC-0078 proofs."
+2027-01-01T12:18:01.445384Z,relam-ks,0.1.0,0,0,https://github.com/SuperInstance/relam-rs,"The 1D Kuramoto-Sivashinsky integrator (dealiased ETDRK4) and a coupled map lattice, with a zero-dependency complex FFT."
+2027-01-01T12:18:11.436779Z,carb,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"Apps in plain Rust, one source for Android, the web, Windows and Linux: small, fast, and what can panic does not link."
