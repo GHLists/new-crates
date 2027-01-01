@@ -1,0 +1,73 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T04:20:41.305758Z,warpin-metering,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"Pure-computation usage metering, mutually-exclusive LLM/tool normalization, immutable dual-track rational pricing, and FX conversion kernel"
+2027-01-01T04:21:14.12153Z,warpin-billing-ledger,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"Immutable double-entry billing ledger, FEFO credit buckets, turn budget reservations, subject-scoped multi-timezone quotas, concurrent redemption codes, and dual-approval adjustments"
+2027-01-01T04:21:29.814599Z,agentengine-voice,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Speech between microphones, packets and the mixer"
+2027-01-01T04:26:04.338136Z,ts-sabi,0.0.1,0,0,https://github.com/kazhiramatsu/tsc-rs,A TypeScript compiler written in Rust (early placeholder; install from the repository for now)
+2027-01-01T04:27:14.701245Z,corexml-linking,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Preview Companion] Bounded, zero-unsafe W3C XLink 1.0/1.1 graph traversal, XPointer element() fragment resolver, and SSRF-safe external link policy"
+2027-01-01T04:28:03.922883Z,reforge-aa-mult-mount,0.1.0,0,0,,Reconstruct profile arguments and expected outcomes for Debian AppArmor overlapping mount regression tests.
+2027-01-01T04:30:41.572339Z,devils-seat,0.1.0,0,0,https://github.com/SuperInstance/devils-seat,"Zero-dep contest ledger: no claim ships without its strongest sealed attack; hash-chained counter-records (attack, excluded_evidence, resolution, dissent) with fail-closed resolve laws"
+2027-01-01T04:31:43.846041Z,agentengine-cli,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"The program with which agents make, run, inspect and test games"
+2027-01-01T04:34:11.496721Z,carb-kernels,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"Pixel loops of the carb painter: one source for NEON, SSE2 and wasm, the same bytes everywhere."
+2027-01-01T04:34:20.996033Z,carb-core,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"The core of `carb`, a small no_std UI: a screen is plain Rust functions, only what changed is painted, and an app that can panic does not link."
+2027-01-01T04:34:30.643358Z,carb-bake,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"What an app is made of besides its code, made by cargo itself before each build: letters out of its fonts, words out of `lang/`."
+2027-01-01T04:34:42.781697Z,cargo-carb,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"`cargo carb`: from the sources of an app to a file one can install or send, for every system. It builds and nothing else."
+2027-01-01T04:34:52.707518Z,carb-store,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"What an app keeps between its runs: tables, and whatever is put into one is on the disk by itself."
+2027-01-01T04:37:26.180759Z,decionis-verifying-provider,0.1.0,0,0,https://github.com/decionis/agentsafe,"An independent Rust implementation of the Verifying Provider Profile (agent-safe.verifying-provider/1): how a system of record, or the hop in front of it, verifies the executor's signed request and t…"
+2027-01-01T04:37:34.04986Z,corexml-localization,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe, fail-closed, minimal-diff localization XML editors for .resx, XLIFF 1.2/2.x, and Android resource XML over corexml-trivia"
+2027-01-01T04:38:07.303113Z,cyper-axum-oidc,0.1.0,0,0,https://github.com/George-Miao/Saifu,OpenID Connect sign-in and browser sessions for Axum on Compio
+2027-01-01T04:38:10.830487Z,thin-rust-arrow-ipc,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Bounded reading and writing of Arrow IPC streams; the first usable version follows
+2027-01-01T04:38:13.793788Z,thin-rust-parquet,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Bounded reading and writing of Parquet files; the first usable version follows
+2027-01-01T04:38:41.778831Z,reforge-aa-named-pipe,0.1.1,0,0,,Reconstruct Debian AppArmor named pipe test profiles and replay FIFO helper diagnostics and exit status offline.
+2027-01-01T04:38:59.563966Z,lottier-format,0.1.0,0,0,https://github.com/aminparsa18/Lottier,"Lottie data model and parser for Lottier, with .tgs and dotLottie containers"
+2027-01-01T04:39:00.608799Z,lottier-geom,0.1.0,0,0,https://github.com/aminparsa18/Lottier,"f32 geometry for Lottier: paths, transforms, beziers, flattening, stroking, dashing, trimming"
+2027-01-01T04:39:05.142266Z,lottier-raster,0.1.0,0,0,https://github.com/aminparsa18/Lottier,"Coverage rasterizer, span masks and compositing for Lottier"
+2027-01-01T04:39:07.528406Z,lottier,0.1.0,0,0,https://github.com/aminparsa18/Lottier,"A Lottie animation renderer: parse .json, .tgs and .lottie files and render frames into a pixel buffer"
+2027-01-01T04:39:13.708342Z,lottier-cli,0.1.0,0,0,https://github.com/aminparsa18/Lottier,"The lottier command: inspect Lottie files, render frames and animations (PNG, APNG, GIF, WebP), compare renders"
+2027-01-01T04:40:41.126038Z,attempt-complete,0.1.0,0,0,https://github.com/SuperInstance/attempt-complete,"Zero-dep attempt-completeness packer: emits a pack manifest only if the post-prereg log range contains every attempt, fail, and abort — refuses chain breaks (10), ordering-law violations (20), droppe…"
+2027-01-01T04:41:56.266861Z,agentengine-ui,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Interface widgets with layout, focus and themes, for mouse, keys and gamepad"
+2027-01-01T04:42:42.129978Z,carb-web,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,The browser shell: one HTML file with the program inside.
+2027-01-01T04:44:05.439788Z,aspenlink-core,0.0.0,0,0,https://github.com/xch-nyc/AspenLink,"Reserved for AspenLink: open, self-hostable wallet connections over Nostr (WalletConnect-compatible). Not yet released."
+2027-01-01T04:44:12.143579Z,aspenlink,0.0.0,0,0,https://github.com/xch-nyc/AspenLink,"Reserved for AspenLink: open, self-hostable wallet connections over Nostr (WalletConnect-compatible). Not yet released."
+2027-01-01T04:45:58.888419Z,leaptick,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/leaptick,"Epochs and durations with nanosecond precision in UTC, TAI, TT, ET, TDB, GPS, Galileo and BeiDou time. A drop-in replacement for the hifitime crate 4.3 with no dependencies, no unsafe, no_std."
+2027-01-01T04:47:53.977026Z,corexml-rm,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Preview Companion] Bounded, zero-unsafe OASIS WS-ReliableMessaging 1.1/1.2 header codec and coalescing sequence state machine"
+2027-01-01T04:50:40.320204Z,exoj-core,0.1.0,0,0,https://github.com/SuperInstance/exoj,"Shared substrate for the exoj family: canonical JSON in the ECMAScript dialect (Number::toString, Math.round half-up), SHA-256 (FIPS 180-4, vendored), mulberry32 / FNV-1a 32+64 / LCG streams, axial h…"
+2027-01-01T04:51:09.894401Z,agentengine-world,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Named entities with components, in the same order on every computer"
+2027-01-01T04:52:16.502178Z,molly-core,0.0.0,0,0,https://github.com/sifrious/molly,"Molly's core capabilities: a local-first, test-first coding loop."
+2027-01-01T04:52:18.942174Z,molly-cli,0.0.0,0,0,https://github.com/sifrious/molly,"Command-line interface for Molly, a local-first, test-first coding loop."
+2027-01-01T04:52:19.8603Z,leopold,0.0.0,0,0,https://github.com/sifrious/leopold,"Leopold: versioned, deterministic source and documentation graphs for citing every call in generated code."
+2027-01-01T04:52:43.48596Z,carb-posix,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"The file with what an app keeps, by the calls every system of the family has: Android and Linux."
+2027-01-01T04:53:47.230737Z,phzyx-admin-axum,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,Axum router for the Phzyx admin board: the JSON API and the built web app
+2027-01-01T04:53:54.554286Z,phzyx-orm,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,"Async sessions and typed queries over Phzyx models, on PostgreSQL 16 to 19"
+2027-01-01T04:53:58.837213Z,gudget,0.1.0,0,0,https://github.com/GordonGu1998/Gudget,"Unified desktop UI toolkit for Rust built on Iced, with cohesive light and dark themes, forms, pickers, tables, menus, dialogs, 2D plots, and 3D views"
+2027-01-01T04:54:02.097033Z,phzyx-orm-network,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,"MySQL, MariaDB and SQL Server sessions for phzyx-orm"
+2027-01-01T04:54:06.921987Z,phzyx-orm-sqlite,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,SQLite backend for phzyx-orm
+2027-01-01T04:54:12.932001Z,phzyx-cli,0.10.0,0,0,https://github.com/phzyxyz/phzyx-rs,"The forge command: push, migrate, check and adopt database schemas"
+2027-01-01T04:54:45.900647Z,vestigium-core,0.0.0,0,0,https://github.com/VanimaAI/vestigium,"Content IDs for files, folders and structured objects: framed SHA-256 and BLAKE3 hashes"
+2027-01-01T04:54:48.025961Z,vestigium-bench,0.0.0,0,0,https://github.com/VanimaAI/vestigium,"Internal to vestigium, no stability promise: benchmarks of its hashing backends; use vestigium-core instead"
+2027-01-01T04:54:48.577053Z,vestigium-store,0.0.0,0,0,https://github.com/VanimaAI/vestigium,"Hash tables, per-dataset hashes.parquet manifests and catalogs for vestigium IDs"
+2027-01-01T04:54:49.902246Z,vestigium-cli,0.0.0,0,0,https://github.com/VanimaAI/vestigium,"The vestigium command: hash, verify, diff and prove files and folders, and write their manifests"
+2027-01-01T04:54:50.373417Z,vestigium-interop,0.0.0,0,0,https://github.com/VanimaAI/vestigium,"Internal to vestigium, no stability promise: manifest rows as JSON for its bindings; use vestigium-store instead"
+2027-01-01T04:55:02.65355Z,foxfire-blocks,0.3.0,0,0,https://github.com/jcarver989/foxfire,"Portable agent, workspace, file tree and diff blocks for Foxfire"
+2027-01-01T04:56:12.749393Z,sort-chain,0.1.0,0,0,https://github.com/IrisMeasure/sort-chain,"Composable comparators for Rust with multi-key ordering, borrowed keys and explicit tie-breaking"
+2027-01-01T04:56:34.94933Z,jeb-codec,0.20261231235009.0,0,0,,Internal support crate for the jeb CLI. Not intended for direct use.
+2027-01-01T04:56:37.122431Z,jeb-pipe,0.20261231235009.0,0,0,,Internal support crate for the jeb CLI. Not intended for direct use.
+2027-01-01T04:58:13.377607Z,corexml-svg-sanitizer,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Preview Companion] Fail-closed, zero-unsafe allowlist SVG 1.1/2 sanitizer with XSS, SSRF, CSS, DTD, and <use> DAG expansion bomb guards"
+2027-01-01T05:00:05.756346Z,reforge-aa-namespace-test,0.1.0,0,0,,Replay Debian AppArmor policy namespace regression checks from recorded directory listings and generated names.
+2027-01-01T05:00:43.544086Z,exoj,0.2.0,0,0,https://github.com/SuperInstance/exoj,"ExoJ Rust rebuild: field + receipts chain (EXOJ-RECEIPTS-GENESIS), the wave-66 atlas gate sweep kit with an injectable clock, the wave-69 unit-table GAN with sxc1 envelopes (float ban), and the spec…"
+2027-01-01T05:01:34.424193Z,agentengine-animation,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Skeletons, clips, blending and animation graphs"
+2027-01-01T05:02:41.994492Z,carb-android,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"The Android shell: fingers, keys and the window's surface. Only libandroid, liblog and libc of the system."
+2027-01-01T05:02:42.270467Z,semmetree,0.0.1,0,0,https://github.com/refactory-lang/sittir,"Typed builders, readers and queries for source code, generated from tree-sitter grammars. Placeholder release: the code follows."
+2027-01-01T05:02:49.657634Z,semmetree-core,0.0.1,0,0,https://github.com/refactory-lang/sittir,"The native core of semmetree: typed builders, readers and queries for source code. Placeholder release: the code follows."
+2027-01-01T05:03:46.15364Z,servo-agent-plugin-plan,0.0.1,0,0,https://github.com/brandonburrus/servo,Servo agent harness plan built-in plugin
+2027-01-01T05:05:03.860037Z,vestigium-sqlmodel-gen,0.0.0,0,0,https://github.com/VanimaAI/vestigium,"Internal to vestigium, no stability promise: generates its Python SQLModel classes; use the vestigium Python package instead"
+2027-01-01T05:06:19.845478Z,tokimori,0.1.1,0,0,https://github.com/CAPHTECH/tokimori,Finite-state model checking for temporal properties in Rust tests
+2027-01-01T05:06:56.698588Z,ish-code,0.2.1,0,0,https://github.com/ish-harness/ish-harness,Native Rust coding agent for ISH: the library behind `ish code`.
+2027-01-01T05:08:33.42879Z,corexml-xpath,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,[Preview Companion] Zero-unsafe bounded W3C XPath 1.0 compiler and evaluator over corexml-dom
+2027-01-01T05:10:40.108709Z,reforge-aa-inet-address,0.1.0,0,0,,Decode Debian AppArmor net_inet test IP literals and decimal port prefixes into network-order bytes.
+2027-01-01T05:10:47.017774Z,speedplan-cert,0.1.0,0,0,https://github.com/SuperInstance/speedplan-cert,"Independent re-deriver of S-curve speed-plan speed, acceleration, and jerk limits. House schema, exact rationals, stored verdict never trusted."
+2027-01-01T05:11:47.828164Z,agentengine-land,0.1.0,0,0,https://github.com/BetterAgents/agentengine,"Terrain, what grows on it and what is painted on it, from a few numbers"
+2027-01-01T05:12:21.648796Z,phantom-triage,0.1.0,0,0,https://github.com/phantom-ascii/triage,"A rust written CLI tool that shows you cpu, gpu, memory and disk statistics in a nice simplistic format with exit codes and a summary"
+2027-01-01T05:12:41.938498Z,carb-desk,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"What a window on a desk is, whatever the system: its own buttons, what an event means, when there is something to draw."
+2027-01-01T05:15:03.956523Z,vestigium-conformance,0.0.0,0,0,https://github.com/VanimaAI/vestigium,Conformance vectors and the adapter test kit for vestigium
+2027-01-01T05:18:52.421629Z,corexml-zip,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Preview Companion] Bounded, zero-unsafe pure-Rust ZIP and ECMA-376 OPC/OOXML/OCF/KMZ reader and writer with span-disjointness and bomb defenses"
+2027-01-01T05:19:34.621845Z,sentihelx,0.7.1,0,0,https://github.com/helx-systems/SentiHelx,"Local security scanner for targets you own, usable from the terminal or as an MCP server for agents"
