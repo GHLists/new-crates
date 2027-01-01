@@ -1,0 +1,34 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T08:22:32.211295Z,localats,2.0.1,0,0,https://github.com/cognical-si/localats,"Offline, evidence-grounded resume-to-JD audit engine and ONNX reader for LocalATS"
+2027-01-01T08:22:40.956306Z,carb-login,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,The app begins when the person logs in to the computer.
+2027-01-01T08:24:39.655664Z,feature-gates,0.1.0,0,0,https://github.com/crochee/feature-gates,etcd/k8s 风格 Feature Gate：编译期索引 + u64 bitset + clap 集成
+2027-01-01T08:25:55.755417Z,corexml-wsdl,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Preview Companion] Bounded, zero-unsafe offline WSDL 1.1 and WSDL 2.0 parser with catalog-jailed imports, XSD compilation, and Rust stub codegen"
+2027-01-01T08:28:27.912869Z,quantunnel,0.32.0,0,0,https://github.com/kunal171/quantunnel,Embeddable Rust networking framework and Linux VPN with hybrid X25519 and ML-KEM-768 key establishment
+2027-01-01T08:31:01.437644Z,qroom-mcp,0.1.0,0,0,https://github.com/SuperInstance/qroom,QRoom room kernel — the MCP surface: the room's actions as tools for a model that lives elsewhere
+2027-01-01T08:32:39.454874Z,carb-mic,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"What the microphone hears: how loud it is, and a recording."
+2027-01-01T08:36:14.394681Z,phineup-mail,0.2.0,0,0,https://github.com/phineup/mail,Send and receive email with Phine UP Mail.
+2027-01-01T08:36:16.873497Z,corexml-xades,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Preview Companion] Offline-first ETSI EN 319 132-1 V1.3.1 XAdES Baseline (B-B, B-T, B-LT, B-LTA) signing and verification backed by aws-lc-rs"
+2027-01-01T08:37:10.636373Z,heisenberg-config,0.8.0,0,0,https://github.com/adlio/heisenberg,Internal configuration and project discovery utilities for heisenberg
+2027-01-01T08:37:55.767988Z,dbfly,0.1.0,0,0,https://github.com/bbhcoder/dbfly,High-performance HTAP edge-native database engine
+2027-01-01T08:41:01.700095Z,qroomd,0.1.0,0,0,https://github.com/SuperInstance/qroom,"QRoom — the resident room kernel for Arduino UNO Q and VENTUNO Q (daemon, CLI, LAN page)"
+2027-01-01T08:42:39.681636Z,carb-nfc,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"A tag held to a phone: what it says, and what is to be written on it."
+2027-01-01T08:46:38.719813Z,corexml-xpath2,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Core Tier] Bounded, zero-unsafe W3C XPath 2.0 (opt-in 3.1 subset) engine and ISO Schematron query binding"
+2027-01-01T08:50:49.708202Z,cookie-inspector-core,0.1.0,0,0,https://github.com/AkitoTsukahara/cookie-inspector,"Value-free HTTP cookie metadata, observation evidence, and diagnostic types"
+2027-01-01T08:52:41.855232Z,carb-notice,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"Notices of the system: now or later, with a picture, with a clock that runs down."
+2027-01-01T08:56:06.646515Z,megumi-sticker,0.1.0,0,0,https://gitlab.com/miruchigawa/megumi,Convert images and short videos to WhatsApp WebP stickers with optional Opus audio
+2027-01-01T08:57:24.225288Z,corexml-asic,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Preview Companion] Offline-first, zero-unsafe ETSI EN 319 162-1 ASiC-S and ASiC-E signed container writer and verifier over corexml-zip and corexml-xades"
+2027-01-01T08:59:24.145486Z,coordinode-cypher,0.1.0,0,0,https://github.com/structured-world/coordinode-cypher,"CoordiNode Cypher grammar, parser, semantic analysis and language tools"
+2027-01-01T09:02:35.491194Z,bistand,0.0.0,0,0,,BCP security system.
+2027-01-01T09:02:42.181086Z,carb-pad,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"A gamepad: two sticks, two triggers and its buttons."
+2027-01-01T09:03:17.336363Z,emperordb,0.1.0,0,0,https://github.com/skelpo/EmperorDB,Safe embedded Rust bindings for the Perry-compiled EmperorDB library
+2027-01-01T09:03:23.91452Z,gapp-rs,0.11.0,0,0,https://github.com/germtb/gapp,Rust server runtime for the gapp unified protobuf app framework
+2027-01-01T09:03:35.829872Z,gapp-build,0.11.0,0,0,https://github.com/germtb/gapp,Single-source Prost build.rs integration reading gapp.json
+2027-01-01T09:05:49.404097Z,waddle-pdf,0.10.0,0,0,https://github.com/excelano/waddle,"Write a tagged PDF, PDF/UA where the document allows it, from a docling DoclingDocument"
+2027-01-01T09:07:45.45979Z,corexml-codelists,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,[Domain Companion] Zero-unsafe OASIS genericode 1.0 (.gc) reader and CVA 1.0 compiler/validator over XPath 1.0 and XPath 2.0
+2027-01-01T09:08:18.944714Z,lumora-iced-fx,0.3.1,0,0,https://github.com/Almanakh/lumora-fx,"lumora-fx for lumora-iced, a fork of iced: CSS-like box-shadow, glow and real materials (steel, wood, leather, marble) for iced: a polished desktop look without writing shaders"
+2027-01-01T09:08:38.566433Z,lumora-iced-kit,0.2.2,0,0,https://github.com/Almanakh/lumora-kit,"lumora-kit for lumora-iced, a fork of iced: Parts, states, light and motion for iced windows — the widget kit of Lumora"
+2027-01-01T09:12:20.956789Z,yard-sdk,1.0.0,0,0,https://github.com/yard-sh/yard-rust,"Yard's SDK for Rust: license keys, updates and the whole API"
+2027-01-01T09:12:43.978244Z,carb-people,1.0.0-alpha.2,0,0,https://github.com/smir-ant/carb,"One person out of those the owner knows, by the owner's choice."
+2027-01-01T09:17:52.851314Z,funpay-rs,0.1.0,0,0,,"Async Rust client for the FunPay API, Runner chats, orders, marketplace and seller tools"
+2027-01-01T09:18:05.269685Z,corexml-fpml,0.1.0,0,0,https://github.com/ChaseDRedmon/corexml-rs,"[Domain Companion] Zero-unsafe FpML 5.13/5.14 derivatives XML messaging reader, bounded id/href reference graph validator, XPath 2.0 rule packs, and offline catalog XSD validation"
+2027-01-01T09:20:39.308434Z,dsa-tree,0.1.0-red,0,0,https://github.com/black-ether/dsa,"Fast directory tree for humans and agents: compact repo view, numbered entries, shell wrappers, single Rust binary"
