@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T13:19:26.772928Z,disagree-keep,0.1.0,0,0,https://github.com/SuperInstance/disagree-keep,Keep disagreeing integer readings. Do not publish a blended value.
+2027-01-01T13:23:04.886368Z,falsim-ebpf,0.11.1,0,0,https://github.com/semistrict/falsim,"Falsim guest kernel assertions, probes, TGID tracking, and CO-RE helpers for Aya eBPF programs"
+2027-01-01T13:23:50.585754Z,umberwatch-core,0.1.2,0,0,https://github.com/zerotrustiq/umberwatch,"Shared types for umberwatch: evidence levels, coverage, rules, redaction and the platform trait."
+2027-01-01T13:24:01.194287Z,umberwatch-owner,0.1.2,0,0,https://github.com/zerotrustiq/umberwatch,"Finds who owns a host for umberwatch: cached certificate, DNS and TLS lookups."
+2027-01-01T13:24:07.23557Z,umberwatch-sources,0.1.2,0,0,https://github.com/zerotrustiq/umberwatch,"App discovery and on-disk readers for umberwatch: HTTP cache, asar, install snapshot and Codex home."
+2027-01-01T13:24:15.852846Z,umberwatch-record,0.1.2,0,0,https://github.com/zerotrustiq/umberwatch,NetLog recording and app relaunch for umberwatch.
+2027-01-01T13:24:27.330999Z,umberwatch-intercept,0.1.2,0,0,https://github.com/zerotrustiq/umberwatch,"Local proxy, session certificate authority and system-wide redirect for umberwatch."
+2027-01-01T13:26:03.158808Z,registro-cadena-frio-lab,0.1.0,0,0,https://www.peptidospty.com/,"Laboratory cold-chain temperature excursion calculator: minutes out of range, degree-minutes, longest excursion and compliance status from timestamped readings."
+2027-01-01T13:27:29.359656Z,sekaio-architecture,0.1.0,0,0,https://github.com/youyoEulgo/sekaio,Workspace dependency rules and build checks for Sekaio projects
+2027-01-01T13:27:30.377516Z,sekaio-debug-protocol,0.1.0,0,0,https://github.com/youyoEulgo/sekaio,Wire types and local debugger transport for Sekaio inspection
+2027-01-01T13:27:31.741368Z,sekaio-syntax,0.1.0,0,0,https://github.com/youyoEulgo/sekaio,Shared Rust syntax for Sekaio macros and source analysis
+2027-01-01T13:27:35.347071Z,cargo-warudoo,0.1.0,0,0,https://github.com/youyoEulgo/sekaio,CLI and optional graphical workbench for Sekaio projects
+2027-01-01T13:27:36.590141Z,sekaio-macros,0.1.0,0,0,https://github.com/youyoEulgo/sekaio,Definition and composition macros re-exported by Sekaio
+2027-01-01T13:29:23.629654Z,xs-xsl,0.1.1,0,0,https://gitlab.com/barry.van.acker/xml-suite,Provides XSL transformation for XML
+2027-01-01T13:29:39.868937Z,dual-surprise,0.1.0,0,0,https://github.com/SuperInstance/dual-surprise,"Name whether surprise came from perception, prediction, or the mapping between two stores."
+2027-01-01T13:33:38.297273Z,livery-strongroom,0.1.0,0,0,https://github.com/liveryhq/livery,"Content-addressed store for files, directory trees and versioned data, with snapshots, checkouts and sync."
+2027-01-01T13:34:33.835777Z,umberwatch,0.1.2,0,0,https://github.com/zerotrustiq/umberwatch,"See what Claude, ChatGPT and Cursor sent from your machine."
+2027-01-01T13:34:50.546171Z,ism-usagency,20230609.0.0,0,0,https://github.com/knitli/ism-data,"ODNI USAgency schema package, vendored. Designed as a build-dependency for codegen. SHA-256 verified at compile time."
+2027-01-01T13:35:07.077819Z,swan-proto,0.0.1,0,0,https://github.com/graphrpc/swan,"The traits and codecs of swan, which turns Rust values into bytes and back."
+2027-01-01T13:35:10.067499Z,swan,0.0.1,0,0,https://github.com/graphrpc/swan,"A serialization framework for GraphQL: whole messages, or only the fields that a selection asks for."
+2027-01-01T13:35:10.166194Z,lib-unknown-binfmt,0.10.0,0,0,https://github.com/AlbusPhos/lib-unknown,"Safe no_std executable binary format parsers (ELF, PE, Mach-O) for lib-unknown."
+2027-01-01T13:35:35.512465Z,lib-unknown-protect,0.10.0,0,0,https://github.com/AlbusPhos/lib-unknown,"no_std runtime protection probes and runtime lock for lib-unknown: anti-debugging, anti-sandbox, anti-vm, and fail-closed gating."
+2027-01-01T13:38:21.241471Z,sekaio,0.1.0,0,0,https://github.com/youyoEulgo/sekaio,A lightweight Rust ECS with explicit system order and next-tick event delivery
+2027-01-01T13:39:33.760973Z,ferrocrypto,0.1.0-alpha.1,0,0,https://github.com/FerroCrypto/FerroCrypto,"Pure-Rust cryptographic library with zero external crates (early 0.1.0 preview, NOT security reviewed, not for production)"
+2027-01-01T13:39:39.879618Z,langgraph-rs-remote,0.2.5,0,0,,"RemoteGraph of langgraph-rs, an unofficial Rust port of LangGraph: runs a graph that a LangGraph server serves, on its own, as a node or as an agent."
+2027-01-01T13:39:46.724602Z,langgraph-rs-server,0.2.5,0,0,,"An HTTP server for the graphs of langgraph-rs, an unofficial Rust port of LangGraph, with the API of a LangGraph server, for SQLite and Postgres."
+2027-01-01T13:39:53.675265Z,error-demand,0.1.0,0,0,https://github.com/SuperInstance/error-demand,Name cells by NVFP4 decode error and keep that set distinct from occupancy-boundary demand.
+2027-01-01T13:40:26.853447Z,open_table_hex,1.2.4,0,0,https://github.com/joduranvillan/games_tables_sdk,Classic public-domain 11x11 Hex connection board game engine for OpenTable SDK.
+2027-01-01T13:45:19.436196Z,turaes-core,0.2.0,0,0,https://github.com/maulanasly/turaes,"Core types, config, storage and crypto for turaes"
+2027-01-01T13:45:20.200963Z,turaes-monitor,0.2.0,0,0,https://github.com/maulanasly/turaes,"Health checks, Prometheus scraping and resource stats for turaes"
+2027-01-01T13:45:22.397596Z,turaes-proxy,0.2.0,0,0,https://github.com/maulanasly/turaes,In-process reverse proxy (Pingora) for turaes
+2027-01-01T13:45:23.023127Z,turaes-runtime,0.2.0,0,0,https://github.com/maulanasly/turaes,Native process runtime (systemd + embedded supervisor) for turaes
+2027-01-01T13:45:26.371671Z,turaes,0.2.0,0,0,https://github.com/maulanasly/turaes,"A lightweight, self-hosted, Docker-less deployment platform"
+2027-01-01T13:45:33.35162Z,audiotail,0.2.0,0,0,https://github.com/malleroid/audiotail,Stream the audio of selected macOS apps to stdout as PCM
+2027-01-01T13:48:03.658718Z,sekaio-runtime,0.1.0,0,0,https://github.com/youyoEulgo/sekaio,Event-driven and fixed-rate frame loops for Sekaio applications
+2027-01-01T13:50:06.992222Z,gsa-void,0.1.0,0,0,https://github.com/SuperInstance/gsa-void,Map lifted gsa_fix to a void or live decision without inventing a no_fix fact.
+2027-01-01T13:50:37.273748Z,ferrotls,0.1.0-alpha.1,0,0,https://github.com/FerroTLS/FerroTLS,"FerroTLS: an independently implemented TLS library in Rust (work in progress, not security-reviewed)."
+2027-01-01T13:52:40.870984Z,ward-lang,0.7.0,0,0,https://github.com/SHAURYASANYAL3/ward,"Capability-locked, dry-run-first automation scripting language"
+2027-01-01T13:57:58.378628Z,sekaio-async-runtime,0.1.0,0,0,https://github.com/youyoEulgo/sekaio,Optional Tokio executor with explicit shutdown for Sekaio applications
+2027-01-01T14:00:20.046813Z,gsv-group,0.1.0,0,0,https://github.com/SuperInstance/gsv-group,Assemble lifted GSV fragments into one group and refuse an incomplete or disagreeing group.
+2027-01-01T14:02:12.840053Z,nativane-canvas,0.2.0,0,0,https://github.com/ventrion/nativane,"A drawing by the application, for Nativane: charts, ratings and diagrams"
+2027-01-01T14:04:14.424672Z,nbcart-spec,1.0.0,0,0,https://github.com/neuroboy-ai/nbcart-spec,Open .nbcart v1 AI cartridge manifest specification and constant-time SHA-256 / Ed25519 read-only verifier.
+2027-01-01T14:07:33.133689Z,injected,0.1.0,0,0,https://github.com/bonnetn/injekt,A small dependency registry with async and fallible constructors
+2027-01-01T14:08:33.210998Z,fast_matrix_market-rs,0.2.0,0,0,,Partial Rust translation of the fast_matrix_market Matrix Market I/O library
+2027-01-01T14:10:06.492052Z,agent-framework-rust-blocks,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Cuts streamed Markdown into blocks, decides when they go out, and keeps the state of an answer"
+2027-01-01T14:10:07.315456Z,agent-framework-rust-transport,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,How the model clients of Agent Framework for Rust send their requests
+2027-01-01T14:10:07.980818Z,agent-framework-rust-types,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Messages, contents, answers and errors of Agent Framework for Rust, and their JSON form"
+2027-01-01T14:10:10.642858Z,agent-framework-rust-transcript,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"The message list of a run in Agent Framework for Rust: identity, origin, marks of compaction, tokens"
+2027-01-01T14:10:13.294837Z,agent-framework-rust-core,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"The contracts between the parts of Agent Framework for Rust: streams, clients, tools, sessions, middleware, providers"
+2027-01-01T14:10:33.257613Z,heading-kind,0.1.0,0,0,https://github.com/SuperInstance/heading-kind,Keep true heading and magnetic heading as separate kinds and refuse a mix.
+2027-01-01T14:11:12.993559Z,xmbc-rs,0.1.0,0,0,https://github.com/q32757468/xmbc-rs,A Windows CLI tool compatible with X-Mouse Button Control (XMBC) Simulated Keystrokes syntax
+2027-01-01T14:13:00.04619Z,s3wal,0.1.0,0,0,https://github.com/cachix/s3wal,A write-ahead log built on conditional object storage writes
+2027-01-01T14:13:26.911638Z,agent-framework-rust-aws,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Signed requests and event streams of Amazon Web Services for Agent Framework for Rust

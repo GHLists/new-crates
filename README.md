@@ -8,71 +8,67 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 13:18 UTC
+## Latest list — 2027-01-01 14:19 UTC
 
-New crates published between 2027-01-01 12:18 UTC and 2027-01-01 13:18 UTC.
+New crates published between 2027-01-01 13:18 UTC and 2027-01-01 14:19 UTC.
 
-[Full CSV](data/new-crates-2027-01-01T13-18-50-083767Z.csv)
+[Full CSV](data/new-crates-2027-01-01T14-19-05-854372Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-01 12:20:34 | [basalt-harness-core](https://crates.io/crates/basalt-harness-core) | 0.1.3 | 0 | Domain types, config and context building for the harness agent app. |
-| 2027-01-01 12:20:35 | [basalt-harness-client](https://crates.io/crates/basalt-harness-client) | 0.1.3 | 0 | Basalt client, launcher, GPU stats and a fake Basalt server for the harness age… |
-| 2027-01-01 12:20:36 | [basalt-harness-store](https://crates.io/crates/basalt-harness-store) | 0.1.3 | 0 | Per-folder SQLite storage for the harness agent app. |
-| 2027-01-01 12:20:36 | [basalt-harness-tools](https://crates.io/crates/basalt-harness-tools) | 0.1.3 | 0 | Workspace-scoped file and search tools and approval-gated shell commands for ha… |
-| 2027-01-01 12:20:37 | [basalt-harness-agent](https://crates.io/crates/basalt-harness-agent) | 0.1.3 | 0 | Multi-agent runtime (turn policies, tool loop, approvals) for the harness agent… |
-| 2027-01-01 12:22:47 | [carb-laws](https://crates.io/crates/carb-laws) | 1.0.0-alpha.2 | 0 | What must hold for every app on carb, checked with random fingers. For tests on… |
-| 2027-01-01 12:22:59 | [bittensor-timelock](https://crates.io/crates/bittensor-timelock) | 0.2.1 | 0 | Drand quicknet timelock IBE over BLS12-381 with AES-GCM for Bittensor weights. |
-| 2027-01-01 12:24:26 | [open_table_reversi](https://crates.io/crates/open_table_reversi) | 1.2.4 | 0 | Deterministic 8x8 public-domain Reversi strategy board game engine for OpenTabl… |
-| 2027-01-01 12:24:28 | [open_table_gomoku](https://crates.io/crates/open_table_gomoku) | 1.2.4 | 0 | Deterministic 15x15 public-domain Gomoku (Five in a Row) board game engine for… |
-| 2027-01-01 12:24:30 | [open_table_morris](https://crates.io/crates/open_table_morris) | 1.2.4 | 0 | Deterministic Nine Men's Morris (Molino) classic 3-phase strategy game engine f… |
-| 2027-01-01 12:24:32 | [open_table_generala](https://crates.io/crates/open_table_generala) | 1.2.4 | 0 | Classic public-domain Generala five-dice game engine for OpenTable SDK. |
-| 2027-01-01 12:24:42 | [open_table_brisca](https://crates.io/crates/open_table_brisca) | 1.2.4 | 0 | Classic public-domain 40-card Spanish-deck Brisca game engine for OpenTable SDK. |
-| 2027-01-01 12:28:20 | [axis-sheet](https://crates.io/crates/axis-sheet) | 0.1.0 | 0 | Draw a 2-axis spreadsheet and PPM heatmap from an already materialized slice. |
-| 2027-01-01 12:28:56 | [coa-purity-auditor](https://crates.io/crates/coa-purity-auditor) | 1.0.0 | 0 | Offline laboratory COA HPLC purity, MS mass-error (ppm), and net-content lot re… |
-| 2027-01-01 12:31:52 | [analizador_secuencia_masa_cr](https://crates.io/crates/analizador_secuencia_masa_cr) | 1.0.0 | 0 | Analizador de secuencias de aminoácidos: peso molecular (Da), pI, carga neta a… |
-| 2027-01-01 12:32:31 | [bittensor-evm](https://crates.io/crates/bittensor-evm) | 0.2.1 | 0 | Zero-allocation EVM transactions (Legacy/2930/1559/7702), RLP, H160, and associ… |
-| 2027-01-01 12:34:02 | [gfx_ui_shadcn](https://crates.io/crates/gfx_ui_shadcn) | 0.1.0 | 0 | Native shadcn/ui Base components built directly on gfx_ui |
-| 2027-01-01 12:35:15 | [cr_coa_purity_verifier](https://crates.io/crates/cr_coa_purity_verifier) | 1.0.0 | 0 | Certificate of Analysis (COA) verifier for HPLC purity %, MS ppm mass accuracy,… |
-| 2027-01-01 12:36:34 | [resonare](https://crates.io/crates/resonare) | 0.1.0 | 0 | Finds music across YouTube, SoundCloud, Deezer, Spotify and more, and resolves… |
-| 2027-01-01 12:37:48 | [cordix](https://crates.io/crates/cordix) | 0.1.0 | 0 | A fast, full-featured pure-Rust Discord API v10 library modeled after discord.js |
-| 2027-01-01 12:38:33 | [act-replay](https://crates.io/crates/act-replay) | 0.1.0 | 0 | Refuse actuation unless the caller-supplied fact lift, query, and hold checks a… |
-| 2027-01-01 12:39:04 | [gtd](https://crates.io/crates/gtd) | 0.1.0 | 0 | Local-first project and task management CLI for humans and AI agents |
-| 2027-01-01 12:40:13 | [chembl_api](https://crates.io/crates/chembl_api) | 0.1.0 | 0 | A small, polite, blocking client for the ChEMBL bioactivity REST API |
-| 2027-01-01 12:42:52 | [bittensor-rpc](https://crates.io/crates/bittensor-rpc) | 0.2.1 | 0 | Zero-allocation JSON-RPC framing and btauth/1 payloads, headers, and verificati… |
-| 2027-01-01 12:44:18 | [seedx-theme](https://crates.io/crates/seedx-theme) | 0.1.0 | 0 | Theme tokens, colors, spacing, and typography helpers for Seedx |
-| 2027-01-01 12:44:49 | [seedx-macros](https://crates.io/crates/seedx-macros) | 0.1.0 | 0 | Optional procedural macros for Seedx |
-| 2027-01-01 12:45:09 | [seedx-core](https://crates.io/crates/seedx-core) | 0.1.0 | 0 | Core application lifecycle, View/State reactivity, Router, and Seedx.toml config |
-| 2027-01-01 12:45:23 | [seedx-ui](https://crates.io/crates/seedx-ui) | 0.1.0 | 0 | Ergonomic layout primitives and UI components on top of GPUI |
-| 2027-01-01 12:45:31 | [seedx](https://crates.io/crates/seedx) | 0.1.0 | 0 | A lightweight, ergonomic Rust desktop framework powered by GPUI |
-| 2027-01-01 12:48:15 | [therapy-session-rates](https://crates.io/crates/therapy-session-rates) | 0.1.0 | 0 | What a therapy session is billed, set and paid at in the U.S.: median charges b… |
-| 2027-01-01 12:48:46 | [call-card](https://crates.io/crates/call-card) | 0.1.0 | 0 | Match documented calls in docs/agents.md to source. A documented call absent fr… |
-| 2027-01-01 12:52:24 | [gg-note](https://crates.io/crates/gg-note) | 0.2.0 | 0 | 像 man 一样查询你自己的命令笔记 / Query your own command notes like man |
-| 2027-01-01 12:52:30 | [bittensor-runtime](https://crates.io/crates/bittensor-runtime) | 0.2.1 | 0 | Runtime-independent Substrate extrinsic construction, decoding, signing payload… |
-| 2027-01-01 12:54:04 | [seedx-cli](https://crates.io/crates/seedx-cli) | 0.1.0 | 0 | Project scaffolding and developer CLI for Seedx |
-| 2027-01-01 12:58:38 | [rustchunk-core](https://crates.io/crates/rustchunk-core) | 0.1.1 | 0 | Zero-copy SoA text and Markdown chunking core with SIMD memchr scanning and hyb… |
-| 2027-01-01 12:58:44 | [request-fingerprint](https://crates.io/crates/request-fingerprint) | 0.1.0 | 0 | Canonicalize URLs and fingerprint requests with w3lib 2.6.0 and Scrapy 2.20.0 s… |
-| 2027-01-01 12:59:00 | [cell-shift](https://crates.io/crates/cell-shift) | 0.1.0 | 0 | Count occupancy cell-index changes after NVFP4 decode-plus-origin, and count re… |
-| 2027-01-01 12:59:16 | [rustchunk-token](https://crates.io/crates/rustchunk-token) | 0.1.1 | 0 | Runtime-dispatched AVX2/NEON/SWAR token estimator and optional cached tiktoken… |
-| 2027-01-01 12:59:25 | [rustchunk-ast](https://crates.io/crates/rustchunk-ast) | 0.1.1 | 0 | Zero-copy tree-sitter AST code chunker for Python, TypeScript, TSX, Rust, and Go |
-| 2027-01-01 12:59:48 | [basalt-harness-ui](https://crates.io/crates/basalt-harness-ui) | 0.1.3 | 0 | egui desktop interface for the harness agent app. |
-| 2027-01-01 13:00:03 | [rustchunk-cli](https://crates.io/crates/rustchunk-cli) | 0.1.1 | 0 | Command-line interface for rustchunk supporting heuristic and exact BPE tokeniz… |
-| 2027-01-01 13:00:07 | [basalt-harness](https://crates.io/crates/basalt-harness) | 0.1.3 | 0 | Memory-frugal desktop agent harness for local models served by Basalt. |
-| 2027-01-01 13:01:37 | [koton](https://crates.io/crates/koton) | 0.1.0 | 0 | Japanese text layout with ruby, emphasis marks, and vertical writing |
-| 2027-01-01 13:02:19 | [tktrie](https://crates.io/crates/tktrie) | 0.1.0 | 0 | A typed trie as bytes: places with values, holes and aliases, searched as it is… |
-| 2027-01-01 13:02:27 | [tktrie_bootstrap](https://crates.io/crates/tktrie_bootstrap) | 0.1.0 | 0 | The kernel of tktrie: the small set of types a trie can name with nothing else… |
-| 2027-01-01 13:03:34 | [bittensor-subtensor](https://crates.io/crates/bittensor-subtensor) | 0.2.1 | 0 | Subtensor weights, signing transactions, pallet-pq-keys, call preimages, and or… |
-| 2027-01-01 13:04:43 | [plurex](https://crates.io/crates/plurex) | 0.11.0 | 0 | The Rust client of the Plurex SDK: one trading API for many exchanges and broke… |
-| 2027-01-01 13:04:57 | [keycap](https://crates.io/crates/keycap) | 0.1.0 | 0 | A Wayland terminal emulator with Vulkan rendering and an Alacritty terminal core |
-| 2027-01-01 13:07:33 | [rime-config](https://crates.io/crates/rime-config) | 0.1.0 | 0 | Standalone Rime-compatible YAML configuration compiler |
-| 2027-01-01 13:08:18 | [mojifolia](https://crates.io/crates/mojifolia) | 0.1.0 | 0 | Local OCR for printed Japanese, Chinese and Korean documents |
-| 2027-01-01 13:08:47 | [clir_complete](https://crates.io/crates/clir_complete) | 0.2.0 | 0 | Shell completion scripts for CLIs built with clir. |
-| 2027-01-01 13:08:58 | [clir_man](https://crates.io/crates/clir_man) | 0.2.0 | 0 | Man pages for CLIs built with clir. |
-| 2027-01-01 13:09:13 | [claim-kind](https://crates.io/crates/claim-kind) | 0.1.0 | 0 | Admit a claim only when the evidence class can support that claim. |
-| 2027-01-01 13:13:26 | [bittensor-shield](https://crates.io/crates/bittensor-shield) | 0.2.1 | 0 | MEV Shield ML-KEM-768 and XChaCha20-Poly1305 encryption and transaction proofs. |
-| 2027-01-01 13:14:20 | [rc-sm83](https://crates.io/crates/rc-sm83) | 0.1.0 | 0 | The Game Boy's processor (Sharp SM83), exact to the machine cycle, with a disas… |
-| 2027-01-01 13:14:23 | [rc-msx-cas](https://crates.io/crates/rc-msx-cas) | 0.1.0 | 0 | MSX tape images (.cas): the blocks, and the sound the machine's BIOS reads |
-| 2027-01-01 13:15:30 | [arena-byte](https://crates.io/crates/arena-byte) | 0.1.0 | 0 | multithreaded arena allocator for byte slices |
+| 2027-01-01 13:19:26 | [disagree-keep](https://crates.io/crates/disagree-keep) | 0.1.0 | 0 | Keep disagreeing integer readings. Do not publish a blended value. |
+| 2027-01-01 13:23:04 | [falsim-ebpf](https://crates.io/crates/falsim-ebpf) | 0.11.1 | 0 | Falsim guest kernel assertions, probes, TGID tracking, and CO-RE helpers for Ay… |
+| 2027-01-01 13:23:50 | [umberwatch-core](https://crates.io/crates/umberwatch-core) | 0.1.2 | 0 | Shared types for umberwatch: evidence levels, coverage, rules, redaction and th… |
+| 2027-01-01 13:24:01 | [umberwatch-owner](https://crates.io/crates/umberwatch-owner) | 0.1.2 | 0 | Finds who owns a host for umberwatch: cached certificate, DNS and TLS lookups. |
+| 2027-01-01 13:24:07 | [umberwatch-sources](https://crates.io/crates/umberwatch-sources) | 0.1.2 | 0 | App discovery and on-disk readers for umberwatch: HTTP cache, asar, install sna… |
+| 2027-01-01 13:24:15 | [umberwatch-record](https://crates.io/crates/umberwatch-record) | 0.1.2 | 0 | NetLog recording and app relaunch for umberwatch. |
+| 2027-01-01 13:24:27 | [umberwatch-intercept](https://crates.io/crates/umberwatch-intercept) | 0.1.2 | 0 | Local proxy, session certificate authority and system-wide redirect for umberwa… |
+| 2027-01-01 13:26:03 | [registro-cadena-frio-lab](https://crates.io/crates/registro-cadena-frio-lab) | 0.1.0 | 0 | Laboratory cold-chain temperature excursion calculator: minutes out of range, d… |
+| 2027-01-01 13:27:29 | [sekaio-architecture](https://crates.io/crates/sekaio-architecture) | 0.1.0 | 0 | Workspace dependency rules and build checks for Sekaio projects |
+| 2027-01-01 13:27:30 | [sekaio-debug-protocol](https://crates.io/crates/sekaio-debug-protocol) | 0.1.0 | 0 | Wire types and local debugger transport for Sekaio inspection |
+| 2027-01-01 13:27:31 | [sekaio-syntax](https://crates.io/crates/sekaio-syntax) | 0.1.0 | 0 | Shared Rust syntax for Sekaio macros and source analysis |
+| 2027-01-01 13:27:35 | [cargo-warudoo](https://crates.io/crates/cargo-warudoo) | 0.1.0 | 0 | CLI and optional graphical workbench for Sekaio projects |
+| 2027-01-01 13:27:36 | [sekaio-macros](https://crates.io/crates/sekaio-macros) | 0.1.0 | 0 | Definition and composition macros re-exported by Sekaio |
+| 2027-01-01 13:29:23 | [xs-xsl](https://crates.io/crates/xs-xsl) | 0.1.1 | 0 | Provides XSL transformation for XML |
+| 2027-01-01 13:29:39 | [dual-surprise](https://crates.io/crates/dual-surprise) | 0.1.0 | 0 | Name whether surprise came from perception, prediction, or the mapping between… |
+| 2027-01-01 13:33:38 | [livery-strongroom](https://crates.io/crates/livery-strongroom) | 0.1.0 | 0 | Content-addressed store for files, directory trees and versioned data, with sna… |
+| 2027-01-01 13:34:33 | [umberwatch](https://crates.io/crates/umberwatch) | 0.1.2 | 0 | See what Claude, ChatGPT and Cursor sent from your machine. |
+| 2027-01-01 13:34:50 | [ism-usagency](https://crates.io/crates/ism-usagency) | 20230609.0.0 | 0 | ODNI USAgency schema package, vendored. Designed as a build-dependency for code… |
+| 2027-01-01 13:35:07 | [swan-proto](https://crates.io/crates/swan-proto) | 0.0.1 | 0 | The traits and codecs of swan, which turns Rust values into bytes and back. |
+| 2027-01-01 13:35:10 | [swan](https://crates.io/crates/swan) | 0.0.1 | 0 | A serialization framework for GraphQL: whole messages, or only the fields that… |
+| 2027-01-01 13:35:10 | [lib-unknown-binfmt](https://crates.io/crates/lib-unknown-binfmt) | 0.10.0 | 0 | Safe no_std executable binary format parsers (ELF, PE, Mach-O) for lib-unknown. |
+| 2027-01-01 13:35:35 | [lib-unknown-protect](https://crates.io/crates/lib-unknown-protect) | 0.10.0 | 0 | no_std runtime protection probes and runtime lock for lib-unknown: anti-debuggi… |
+| 2027-01-01 13:38:21 | [sekaio](https://crates.io/crates/sekaio) | 0.1.0 | 0 | A lightweight Rust ECS with explicit system order and next-tick event delivery |
+| 2027-01-01 13:39:33 | [ferrocrypto](https://crates.io/crates/ferrocrypto) | 0.1.0-alpha.1 | 0 | Pure-Rust cryptographic library with zero external crates (early 0.1.0 preview,… |
+| 2027-01-01 13:39:39 | [langgraph-rs-remote](https://crates.io/crates/langgraph-rs-remote) | 0.2.5 | 0 | RemoteGraph of langgraph-rs, an unofficial Rust port of LangGraph: runs a graph… |
+| 2027-01-01 13:39:46 | [langgraph-rs-server](https://crates.io/crates/langgraph-rs-server) | 0.2.5 | 0 | An HTTP server for the graphs of langgraph-rs, an unofficial Rust port of LangG… |
+| 2027-01-01 13:39:53 | [error-demand](https://crates.io/crates/error-demand) | 0.1.0 | 0 | Name cells by NVFP4 decode error and keep that set distinct from occupancy-boun… |
+| 2027-01-01 13:40:26 | [open_table_hex](https://crates.io/crates/open_table_hex) | 1.2.4 | 0 | Classic public-domain 11x11 Hex connection board game engine for OpenTable SDK. |
+| 2027-01-01 13:45:19 | [turaes-core](https://crates.io/crates/turaes-core) | 0.2.0 | 0 | Core types, config, storage and crypto for turaes |
+| 2027-01-01 13:45:20 | [turaes-monitor](https://crates.io/crates/turaes-monitor) | 0.2.0 | 0 | Health checks, Prometheus scraping and resource stats for turaes |
+| 2027-01-01 13:45:22 | [turaes-proxy](https://crates.io/crates/turaes-proxy) | 0.2.0 | 0 | In-process reverse proxy (Pingora) for turaes |
+| 2027-01-01 13:45:23 | [turaes-runtime](https://crates.io/crates/turaes-runtime) | 0.2.0 | 0 | Native process runtime (systemd + embedded supervisor) for turaes |
+| 2027-01-01 13:45:26 | [turaes](https://crates.io/crates/turaes) | 0.2.0 | 0 | A lightweight, self-hosted, Docker-less deployment platform |
+| 2027-01-01 13:45:33 | [audiotail](https://crates.io/crates/audiotail) | 0.2.0 | 0 | Stream the audio of selected macOS apps to stdout as PCM |
+| 2027-01-01 13:48:03 | [sekaio-runtime](https://crates.io/crates/sekaio-runtime) | 0.1.0 | 0 | Event-driven and fixed-rate frame loops for Sekaio applications |
+| 2027-01-01 13:50:06 | [gsa-void](https://crates.io/crates/gsa-void) | 0.1.0 | 0 | Map lifted gsa_fix to a void or live decision without inventing a no_fix fact. |
+| 2027-01-01 13:50:37 | [ferrotls](https://crates.io/crates/ferrotls) | 0.1.0-alpha.1 | 0 | FerroTLS: an independently implemented TLS library in Rust (work in progress, n… |
+| 2027-01-01 13:52:40 | [ward-lang](https://crates.io/crates/ward-lang) | 0.7.0 | 0 | Capability-locked, dry-run-first automation scripting language |
+| 2027-01-01 13:57:58 | [sekaio-async-runtime](https://crates.io/crates/sekaio-async-runtime) | 0.1.0 | 0 | Optional Tokio executor with explicit shutdown for Sekaio applications |
+| 2027-01-01 14:00:20 | [gsv-group](https://crates.io/crates/gsv-group) | 0.1.0 | 0 | Assemble lifted GSV fragments into one group and refuse an incomplete or disagr… |
+| 2027-01-01 14:02:12 | [nativane-canvas](https://crates.io/crates/nativane-canvas) | 0.2.0 | 0 | A drawing by the application, for Nativane: charts, ratings and diagrams |
+| 2027-01-01 14:04:14 | [nbcart-spec](https://crates.io/crates/nbcart-spec) | 1.0.0 | 0 | Open .nbcart v1 AI cartridge manifest specification and constant-time SHA-256 /… |
+| 2027-01-01 14:07:33 | [injected](https://crates.io/crates/injected) | 0.1.0 | 0 | A small dependency registry with async and fallible constructors |
+| 2027-01-01 14:08:33 | [fast_matrix_market-rs](https://crates.io/crates/fast_matrix_market-rs) | 0.2.0 | 0 | Partial Rust translation of the fast_matrix_market Matrix Market I/O library |
+| 2027-01-01 14:10:06 | [agent-framework-rust-blocks](https://crates.io/crates/agent-framework-rust-blocks) | 0.1.0 | 0 | Cuts streamed Markdown into blocks, decides when they go out, and keeps the sta… |
+| 2027-01-01 14:10:07 | [agent-framework-rust-transport](https://crates.io/crates/agent-framework-rust-transport) | 0.1.0 | 0 | How the model clients of Agent Framework for Rust send their requests |
+| 2027-01-01 14:10:07 | [agent-framework-rust-types](https://crates.io/crates/agent-framework-rust-types) | 0.1.0 | 0 | Messages, contents, answers and errors of Agent Framework for Rust, and their J… |
+| 2027-01-01 14:10:10 | [agent-framework-rust-transcript](https://crates.io/crates/agent-framework-rust-transcript) | 0.1.0 | 0 | The message list of a run in Agent Framework for Rust: identity, origin, marks… |
+| 2027-01-01 14:10:13 | [agent-framework-rust-core](https://crates.io/crates/agent-framework-rust-core) | 0.1.0 | 0 | The contracts between the parts of Agent Framework for Rust: streams, clients,… |
+| 2027-01-01 14:10:33 | [heading-kind](https://crates.io/crates/heading-kind) | 0.1.0 | 0 | Keep true heading and magnetic heading as separate kinds and refuse a mix. |
+| 2027-01-01 14:11:12 | [xmbc-rs](https://crates.io/crates/xmbc-rs) | 0.1.0 | 0 | A Windows CLI tool compatible with X-Mouse Button Control (XMBC) Simulated Keys… |
+| 2027-01-01 14:13:00 | [s3wal](https://crates.io/crates/s3wal) | 0.1.0 | 0 | A write-ahead log built on conditional object storage writes |
+| 2027-01-01 14:13:26 | [agent-framework-rust-aws](https://crates.io/crates/agent-framework-rust-aws) | 0.1.0 | 0 | Signed requests and event streams of Amazon Web Services for Agent Framework fo… |
 
 ## Data source
 
