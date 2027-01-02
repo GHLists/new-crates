@@ -1,0 +1,89 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T15:21:48.658924Z,ll2-python,1.5.0,0,0,https://github.com/hakuturu583/simple_lanelet2,PyO3 bindings exposing ll2-core as the `lanelet2` Python package
+2027-01-02T15:22:59.573861Z,warpforge-wide,0.1.0,0,0,https://github.com/Azazel-Labs/Warpforge,"Compile one Rust function for each processor level and pick the best at run time, with no dependencies"
+2027-01-02T15:24:17.321086Z,hodlfs-s3,0.2.0,0,0,https://github.com/seuros/hodlfs,Hodl S3 protocol face (rama service over the content-addressed namespace)
+2027-01-02T15:24:51.067813Z,rustscape-jit,0.1.0,0,0,https://github.com/vanedaltro/rustscape,Native code at run time for rustscape models (an internal part of rustscape)
+2027-01-02T15:26:25.765562Z,sub-gridpack-core,0.6.1,0,0,https://git.exil.es/algo/SubGridPack,SubGridPack (SGP1): no_std + alloc progressive and ROI error-bounded 2D raster codec
+2027-01-02T15:26:29.458068Z,sub-meshpack-core,0.4.1,0,0,https://git.exil.es/algo/SubMeshPack,SubMeshPack: no_std + alloc GLB mesh-attribute codec with 16-bit quantization
+2027-01-02T15:26:33.076221Z,sub-seriespack-core,0.6.1,0,0,https://git.exil.es/algo/SubSeriesPack,SubSeriesPack: no_std DeXOR decimal-space XOR streaming floating-point time-series codec
+2027-01-02T15:26:36.559327Z,sub-voxelcrown-core,0.5.1,0,0,https://git.exil.es/algo/SubVoxelCrown,"SubVoxelCrown: no_std + alloc sparse 8x8x8 bitmask brick 3D canopy voxelizer, effective-volume & porosity estimator, Fast GICP trunk-caliper fitter, and DDA raycaster"
+2027-01-02T15:26:41.23441Z,sub-windsplat-core,0.10.1,0,0,https://git.exil.es/algo/SubWindSplat,SubWindSplat: bit-exact no_std + alloc Rust implementation of the WindSplat (WSP2-WSP6) lossless animated splat codec
+2027-01-02T15:27:37.768629Z,correxxt-abi,0.0.0,0,0,https://github.com/antiguru/correxxt,Placeholder reserving the name for the correxxt Rexx interpreter. Not yet released.
+2027-01-02T15:27:40.373438Z,correxxt-held,0.0.0,0,0,https://github.com/antiguru/correxxt,Placeholder reserving the name for the correxxt Rexx interpreter. Not yet released.
+2027-01-02T15:27:42.48201Z,correxxt-forks,0.0.0,0,0,https://github.com/antiguru/correxxt,Placeholder reserving the name for the correxxt Rexx interpreter. Not yet released.
+2027-01-02T15:27:44.5496Z,correxxt-macros,0.0.0,0,0,https://github.com/antiguru/correxxt,Placeholder reserving the name for the correxxt Rexx interpreter. Not yet released.
+2027-01-02T15:27:52.555348Z,ucslabs-asr-runtime,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR start-up for a product: verify its policy, harden the process, probe and check capabilities, build vault settings"
+2027-01-02T15:28:18.457598Z,fuyu-contracts-plugins,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu contracts between plugins: plugins
+2027-01-02T15:32:06.78644Z,secret-redactor,0.2.0,0,0,https://github.com/redbricksoftware/secret-redactor,"Deterministic secret redaction library for plain text, JSON, and encoded representations."
+2027-01-02T15:32:48.620924Z,rune-sarif,0.1.0,0,0,https://github.com/alexile/runes,"SARIF 2.1.0 for security findings: typed log model, writer from rune-finding, reader for CodeQL, Semgrep, Trivy and Gitleaks output, GitHub upload checks"
+2027-01-02T15:32:57.914929Z,rune-landlock,0.1.0,0,0,https://github.com/alexile/runes,Landlock LSM filesystem sandboxing: path allowlist rulesets with ABI detection and best-effort fallback on older kernels
+2027-01-02T15:33:06.715607Z,rune-namespaces,0.1.0,0,0,https://github.com/alexile/runes,Linux namespace process isolation: spawn children under bubblewrap or unshare(2) with an ordered mount plan and environment allowlist
+2027-01-02T15:33:16.350893Z,rune-seccomp,0.1.0,0,0,https://github.com/alexile/runes,"seccomp-bpf system call filtering: deny-by-default allowlists and denylists with errno, trap, log and kill actions, kernel detection and best-effort fallback"
+2027-01-02T15:33:27.785061Z,rune-pledge,0.1.0,0,0,https://github.com/alexile/runes,"pledge-style capability reduction: map a simple promise profile to Landlock and seccomp on Linux, with a documented best-effort no-op elsewhere"
+2027-01-02T15:35:14.278075Z,rustscape-results,0.1.0,0,0,https://github.com/vanedaltro/rustscape,"Recorded results, export and energy accounting for rustscape"
+2027-01-02T15:38:08.681032Z,hodlfs-zfs,0.2.0,0,0,https://github.com/seuros/hodlfs,Hodl FsBackend for ZFS (block cloning + checksummed integrity)
+2027-01-02T15:38:16.111808Z,ucslabs-asr-vault-service,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR vault service: a product's keys in a process of their own, which gives out results and never a key"
+2027-01-02T15:38:27.55336Z,fuyu-contracts-search,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu contracts between plugins: search
+2027-01-02T15:38:37.185985Z,propagation,0.1.0,0,0,https://github.com/monotelemetry/propagation,Compose W3C Baggage and Trace Context for Rust transports
+2027-01-02T15:38:53.475907Z,propagation-tower,0.1.0,0,0,https://github.com/monotelemetry/propagation,W3C Baggage and Trace Context propagation for Tower services and clients.
+2027-01-02T15:39:07.963255Z,propagation-reqwest,0.1.0,0,0,https://github.com/monotelemetry/propagation,W3C Baggage and Trace Context propagation for reqwest clients.
+2027-01-02T15:39:24.966321Z,propagation-poem,0.1.0,0,0,https://github.com/monotelemetry/propagation,W3C Baggage and Trace Context propagation for Poem endpoints.
+2027-01-02T15:39:37.616419Z,distribution-bars,0.1.0,0,0,https://github.com/rodrgz/distribution-bars,Render proportional distribution bars for terminal output
+2027-01-02T15:39:40.344747Z,propagation-actix,0.1.0,0,0,https://github.com/monotelemetry/propagation,W3C Baggage and Trace Context propagation for Actix Web and awc.
+2027-01-02T15:40:07.865892Z,rune-aspm-correlate,0.1.0,0,0,https://github.com/alexile/runes,"ASPM correlation: ingest external SARIF and DAST findings, correlate SAST and DAST into one risk view with provenance"
+2027-01-02T15:44:09.101181Z,warpforge-codegen,0.61.0,0,0,https://github.com/Azazel-Labs/Warpforge,"Kernel representation, validation and CPU code generation for Warpforge"
+2027-01-02T15:44:10.759904Z,warpforge-macros,0.61.0,0,0,https://github.com/Azazel-Labs/Warpforge,Procedural macros for Warpforge compute kernels
+2027-01-02T15:44:12.675352Z,warpforge,0.61.0,0,0,https://github.com/Azazel-Labs/Warpforge,Rust compute kernels for Vulkan and native CPU SIMD
+2027-01-02T15:45:04.71203Z,licgraph,0.2.0,0,0,https://github.com/anguswu529-prog/licgraph,Agent-friendly dependency graph license propagation solver and THIRD_PARTY_NOTICES generator
+2027-01-02T15:45:37.324837Z,rustscape-rf,0.1.0,0,0,https://github.com/vanedaltro/rustscape,"S-parameters, noise figures and Touchstone files (an internal part of rustscape)"
+2027-01-02T15:47:49.901479Z,xls-audit,0.1.0,0,0,https://github.com/radevgit/xls-audit,"Report what is inside a spreadsheet file: sheets, functions, errors, names and VBA"
+2027-01-02T15:48:35.600297Z,fuyu-contracts-sync,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu contracts between plugins: sync
+2027-01-02T15:49:16.699959Z,xdp-net,0.0.1,0,0,https://github.com/youyuanwu/rust-xdp-net,"Bounded, owned packet I/O over AF_XDP"
+2027-01-02T15:49:18.47243Z,xdp-net-http,0.0.1,0,0,https://github.com/youyuanwu/rust-xdp-net,Worker-local HTTP clients and servers for AF_XDP TCP sockets
+2027-01-02T15:49:19.941485Z,xdp-net-tonic,0.0.1,0,0,https://github.com/youyuanwu/rust-xdp-net,Worker-local gRPC and optional tonic transport adapters for AF_XDP TCP sockets
+2027-01-02T15:50:06.05269Z,rune-sandbox-preset,0.1.0,0,0,https://github.com/alexile/runes,"Reusable sandbox presets (dev-tool, network-tool) that compile to rune-namespaces, rune-seccomp, rune-landlock and rune-egress-proxy"
+2027-01-02T15:50:48.411171Z,voe-core,0.1.0,0,0,https://github.com/josoning/voe,"Core types, paths, configuration, and cryptographic primitives for voe"
+2027-01-02T15:50:50.219067Z,voe-content,0.1.0,0,0,https://github.com/josoning/voe,"Content-addressed object, chunk, and pack formats for voe"
+2027-01-02T15:50:50.849555Z,voe-identity,0.1.0,0,0,https://github.com/josoning/voe,"Signing keys, trust policy, and record verification for voe"
+2027-01-02T15:50:51.442074Z,voe-kernel,0.1.0,0,0,https://github.com/josoning/voe,"SQLite metadata kernel, snapshots, and transactions for voe"
+2027-01-02T15:50:51.853669Z,voe-plugin,0.1.0,0,0,https://github.com/josoning/voe,"Plugin manifest validation, dependency resolution, store, and capability grants for voe"
+2027-01-02T15:54:39.243503Z,hodlfs,0.2.0,0,0,https://github.com/seuros/hodlfs,Hodl content-addressed filesystem — umbrella crate (core + feature-gated backends and protocol faces)
+2027-01-02T15:54:53.433015Z,hodlfs-cli,0.2.0,0,0,https://github.com/seuros/hodlfs,"Content-addressed durable storage with S3, CAS and MCP interfaces"
+2027-01-02T15:55:43.58398Z,rune-service-probe,0.1.0,0,0,https://github.com/alexile/runes,"Read-only service probing framework: a sans-I/O ServiceProbe trait, ServiceInfo model and a bounded tokio runner"
+2027-01-02T15:56:00.159949Z,rustscape-spice,0.1.0,0,0,https://github.com/vanedaltro/rustscape,SPICE netlists for rustscape (an internal part of rustscape)
+2027-01-02T15:57:17.426112Z,eyepop,5.0.0-dev.1,0,0,https://github.com/eyepop-ai/eyepop-sdk,"Run EyePop inference on photos, videos, and livestreams."
+2027-01-02T15:57:32.169489Z,voe-repo,0.1.0,0,0,https://github.com/josoning/voe,Filesystem storage engine for voe
+2027-01-02T15:57:59.650718Z,gatotkaca-iouring-contracts,0.3.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-iouring,"The interfaces between the gatotkaca-iouring crates: buffers, files, completions and the work they leave."
+2027-01-02T15:58:02.541228Z,gatotkaca-iouring-core,0.3.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-iouring,"A small io_uring core for one thread, with hooks to plug more into it."
+2027-01-02T15:58:05.474086Z,gatotkaca-iouring-scheduler,0.3.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-iouring,"Drives a ring of gatotkaca-iouring-core: when to submit, how long to sleep, and the work of completions in order."
+2027-01-02T15:58:08.495157Z,gatotkaca-iouring-streams,0.3.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-iouring,"The sockets and the file of the standard library on io_uring, files and sockets as streams of chunks in BytesMut, and the buffers of bytes."
+2027-01-02T15:58:11.428455Z,adaptif-gatotkaca-iouring,0.3.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-iouring,"io_uring for Rust: one ring for one thread, files and sockets as futures, streams of BytesMut and timers. Each part is a feature."
+2027-01-02T15:58:44.38931Z,fuyu-system-capture,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu system contracts: Screen and video capture
+2027-01-02T16:00:39.196523Z,onelf-fs,0.7.0,0,0,https://github.com/QaidVoid/onelf,Directory-anchored filesystem operations for onelf
+2027-01-02T16:01:40.732013Z,postal-addressing,1.0.0,0,0,https://github.com/mailwoman/postal-addressing,"UPU S42 / ISO 19160-4 postal address formatting, layout validation, standardization, and national addressing tables for 249 countries and territories."
+2027-01-02T16:02:44.128366Z,world-codex,1.0.0,0,0,https://github.com/mailwoman/world-codex,"Zero-allocation no_std RGY1 reader and standardized registries for ISO 3166-1 countries, IATA airports, BCP 47 language tags, ISO 639 languages, ISO 15924 scripts, and temporal country groupings."
+2027-01-02T16:04:08.296632Z,pdf-veil-scan,0.2.3,0,0,https://github.com/aventine-labs/pdf-veil-scan,"Zero-dependency, memory-safe Rust static scanner for PDF indirect prompt injection, empty-password RC4/AES-128/AES-256 encrypted payloads, hidden text layers, /ToUnicode CMap spoofing, and parser-dif…"
+2027-01-02T16:04:26.061928Z,chant-runtime,0.0.1,0,0,,"Reserved for the Chant project - runtime library (entity model, game loop, eval hooks). https://chant.dev"
+2027-01-02T16:04:28.439265Z,chant-cli,0.0.1,0,0,,Reserved for the Chant project - command-line interface (chant build / run / fmt). https://chant.dev
+2027-01-02T16:04:30.658376Z,chant-macros,0.0.1,0,0,,Reserved for the Chant project - proc-macro helpers. https://chant.dev
+2027-01-02T16:04:32.873033Z,chant-parser,0.0.1,0,0,,Reserved for the Chant project - the Chant parser/tokenizer. https://chant.dev
+2027-01-02T16:04:35.146184Z,chant-core,0.0.1,0,0,,Reserved for the Chant project - low-level shared types. https://chant.dev
+2027-01-02T16:06:08.44957Z,rune-hsts,0.1.0,0,0,https://github.com/alexile/runes,Parse and analyze Strict-Transport-Security headers and check HSTS preload-list eligibility and membership
+2027-01-02T16:06:23.997949Z,rustscape-vams,0.1.0,0,0,https://github.com/vanedaltro/rustscape,Front end for Verilog-A and the grammar of Verilog-AMS (an internal part of rustscape)
+2027-01-02T16:07:32.061133Z,voe-engine,0.1.0,0,0,https://github.com/josoning/voe,Domain algorithms and application operations for voe
+2027-01-02T16:07:49.36258Z,donk-nucleo,27.1.0,0,0,https://gitlab.com/alteronauta/donk,"Tools, projection, snapshot, config and session storage for donk"
+2027-01-02T16:07:50.320721Z,bunnylmao-worker,0.1.0,0,0,,Rust runtime for Bunnylmao worker API v1
+2027-01-02T16:07:53.044189Z,rogilefs,0.1.0,0,0,https://github.com/stukenov/rogilefs,"Blocking MogileFS client for byte keys, HTTP file transfers and tracker administration"
+2027-01-02T16:07:55.306855Z,rogilefs-network,0.1.0,0,0,https://github.com/stukenov/rogilefs,IPv4 zone lookup and replica placement policies for MogileFS-compatible storage
+2027-01-02T16:08:54.72601Z,fuyu-contracts-capture,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu contracts between plugins: capture
+2027-01-02T16:09:48.233322Z,monotelemetry-tracecontext,0.1.0,0,0,https://github.com/monotelemetry/monotelemetry-rust,Add incoming W3C trace IDs to a MonoTelemetry sink.
+2027-01-02T16:10:27.120606Z,beerba-ext-sdk,0.5.0,0,0,https://github.com/decomponendiscifris/beerba-extensions,"What a Beerba extension is written with: the requests it can make, what it gets back, and the entry points Beerba calls"
+2027-01-02T16:14:29.53741Z,chant-harness,0.0.1,0,0,,Reserved for the Chant project - the Chant harness (operator-facing editor application). https://chant.dev
+2027-01-02T16:16:47.310593Z,rustscape-osdi,0.1.0,0,0,https://github.com/vanedaltro/rustscape,Compact models that other tools have compiled (an internal part of rustscape)
+2027-01-02T16:17:15.798146Z,xlinx,0.0.1,0,0,https://github.com/xlinx-net/xlinx-sdk,xlinx for Rust
+2027-01-02T16:17:17.803768Z,xlinx-mqtt,0.0.1,0,0,https://github.com/xlinx-net/xlinx-sdk,xlinx for Rust
+2027-01-02T16:17:19.701024Z,xlinx-driver,0.0.1,0,0,https://github.com/xlinx-net/xlinx-sdk,xlinx for Rust
+2027-01-02T16:17:31.75027Z,voe-plugin-host,0.1.0,0,0,https://github.com/josoning/voe,"WebAssembly plugin host, host APIs, and diff/merge bridge types for voe"
+2027-01-02T16:18:53.903571Z,gaga-core,0.1.0,0,0,https://github.com/alxgsv/gagarchive,"Read and write Gagarchive files, an archive format with a separate index"
+2027-01-02T16:19:06.414331Z,chyabrung-mqtt,0.4.3,0,0,https://github.com/Chyabrung/chyabrung,"MQTT 3.1.1 and 5 for the Chyabrung web framework: a client, a broker and live pages fed by devices"
+2027-01-02T16:19:06.471372Z,fuyu-system-data,0.1.0,0,0,https://github.com/TixXin/fuyu,"Fuyu system contracts: Files, scanning, databases, archives, crypto and text"
