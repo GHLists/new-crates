@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T08:20:50.764034Z,froe-storage,0.13.0,0,0,https://github.com/koraytaylan/froe,"TarMK archives, segments, journals and storage primitives."
+2027-01-02T08:20:56.866657Z,froe-java,0.13.0,0,0,https://github.com/koraytaylan/froe,"Java string, charset, numeric, regex and collection semantics for Oak."
+2027-01-02T08:21:02.820583Z,froe-content,0.13.0,0,0,https://github.com/koraytaylan/froe,"Oak content trees, repository access and revision differences."
+2027-01-02T08:21:14.429377Z,froe-tika,0.13.0,0,0,https://github.com/koraytaylan/froe,Document parsing and text extraction for Oak binary properties.
+2027-01-02T08:21:18.490873Z,froe-records,0.13.0,0,0,https://github.com/koraytaylan/froe,"Shared Oak record encoding, in-memory segments and external binary support."
+2027-01-02T08:22:22.132118Z,kagari-dap,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Debug Adapter Protocol server for Kagari
+2027-01-02T08:23:46.524864Z,rnkit-render2d,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Static sprite batches and frame animation for Rust Native Kit
+2027-01-02T08:24:07.714497Z,hmk-rav1d,1.1.1-alpha.1,0,0,https://github.com/hold-my-keyboard/rav1d,Rust port of the dav1d AV1 decoder (Hold My Keyboard fork)
+2027-01-02T08:24:15.746567Z,dreamvm-image,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,"Pure-Rust image metadata, EXIF orientation, SIMD resize, crop, encode, and transform pipeline for DreamVM"
+2027-01-02T08:24:28.279312Z,pgsession,0.9.0,0,0,,"A Rust, Actix Web–based resource framework that provides convention-driven CRUD APIs over database entities, with layered ViewSet → Service → Repository architecture, validation/hooks, pagination, fi…"
+2027-01-02T08:24:35.355451Z,rustrade-chart,0.28.0,0,0,https://github.com/Niqnil/rustrade,"Interactive charts of a recorded Rustrade run: candles, trades, position, PnL and drawdown in one HTML file, or as SVG and PNG images."
+2027-01-02T08:27:49.851863Z,sakuya_wire_datagram,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,QUIC DATAGRAM frame formats and the max_datagram_frame_size transport parameter (RFC 9221)
+2027-01-02T08:28:08.410888Z,froe-lucene-analysis,0.13.0,0,0,https://github.com/koraytaylan/froe,"Oak and Lucene text analysis, tokenizers and numeric encodings."
+2027-01-02T08:29:34.32797Z,pnrange,1.0.0,0,0,https://github.com/fernandodilland/pnrange,"PN ranging codes of CCSDS and the DSN: generate them, find their delay in noise, and turn it into a distance"
+2027-01-02T08:29:58.955687Z,aocl-openrng-sys,0.10.5,0,0,https://github.com/ThinkersJournal/aocl,Unsafe FFI declarations for AOCL-OpenRNG (AMD's fork of Arm's OpenRNG; VSL-compatible RNG API)
+2027-01-02T08:30:05.443023Z,aocl-openrng,0.10.5,0,0,https://github.com/ThinkersJournal/aocl,Safe Rust wrappers for AOCL-OpenRNG (AMD's fork of Arm's OpenRNG; VSL-compatible RNG API)
+2027-01-02T08:30:14.59621Z,sadpath-macros,0.1.0,0,0,https://github.com/yxmicha/sadpath,Procedural macros for registering sadpath error classifiers and converters
+2027-01-02T08:30:17.755867Z,sadpath,0.1.0,0,0,https://github.com/yxmicha/sadpath,"Typed error classification (retryable, terminal, expected) with paired context frames"
+2027-01-02T08:33:38.719715Z,brookvane-cascade,0.2.1,0,0,https://github.com/sorchucky-ui/brookvane-cascade,Auditable material flow accounting for generic circular-economy cascades
+2027-01-02T08:33:47.229762Z,rnkit-render3d,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Static mesh batches and animated glTF models for Rust Native Kit
+2027-01-02T08:34:08.746611Z,hmk-rav1e,0.8.1-alpha.1,0,0,https://github.com/hold-my-keyboard/rav1e,The fastest and safest AV1 encoder (Hold My Keyboard fork)
+2027-01-02T08:34:18.020842Z,dreamvm-k8s,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Kubernetes Lease cluster membership and EndpointSlice peer discovery for DreamVM
+2027-01-02T08:35:57.250478Z,tuckpoint,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/tuckpoint,"Reads and edits INI files from the shell and leaves comments, order and spacing as they were. Takes the commands of crudini and gives its results and exit codes, without Python. A program and a Rust…"
+2027-01-02T08:36:43.959866Z,mailsarecheap,1.0.0,0,0,,"The mailsarecheap API: transactional email, newsletters, domains and webhooks."
+2027-01-02T08:37:52.500864Z,sakuya_stream_sets,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,QUIC stream senders and receivers with flow control and reset handling
+2027-01-02T08:38:24.26788Z,fastigial,0.1.0,0,0,https://github.com/christianschleifer/fastigial,Higher-level orchestration harness for coding agents.
+2027-01-02T08:41:56.335281Z,diodor-eval,0.3.0,0,0,https://github.com/enode/diodor,TLA+ expression and relation evaluator
+2027-01-02T08:41:59.172219Z,diodor-model,0.3.0,0,0,https://github.com/enode/diodor,"TLA+ semantic checking, lowering, and model binding"
+2027-01-02T08:42:00.036111Z,diodor-order,0.3.0,0,0,https://github.com/enode/diodor,TLC-compatible symbol interning and value ordering for TLA+
+2027-01-02T08:42:01.976973Z,diodor,0.3.0,0,0,https://github.com/enode/diodor,Native Rust TLA+ model checker library and CLI
+2027-01-02T08:43:47.735498Z,rnkit-game,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Build native 2D and 3D games and embed them in Rust Native Kit apps
+2027-01-02T08:44:08.009758Z,hmk-jack,0.14.0-alpha.1,0,0,https://github.com/hold-my-keyboard/cpal,Real time audio and midi with JACK (Hold My Keyboard fork)
+2027-01-02T08:44:25.792441Z,dreamvm-markdown,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,"Pure-Rust GFM Markdown rendering, safe-by-default HTML sanitization, heading/TOC extraction, and optional CSS selector queries for DreamVM"
+2027-01-02T08:50:02.305253Z,hh-tw-data-utils,0.1.0,0,0,https://github.com/thorughbred78ai-svg/taiwan-shared-crates,"Shared data helpers for Taiwan Rust services: CSV, civil dates, URL/XML escaping, and safe stdin-configured curl fetcher"
+2027-01-02T08:50:16.947137Z,hh-ogc-features,0.1.0,0,0,https://github.com/thorughbred78ai-svg/taiwan-shared-crates,"OGC API Features core types: collections, GeoJSON features, bbox/pagination queries, landing/conformance JSON builders"
+2027-01-02T08:50:33.085185Z,hh-service-core,0.1.0,0,0,https://github.com/thorughbred78ai-svg/taiwan-shared-crates,"Shared core for Taiwan Rust services: bind config, idle tracking, health payload, bilingual helpers, optional systemd socket activation and mimalloc macro"
+2027-01-02T08:50:47.558996Z,hh-ai-router,0.1.0,0,0,https://github.com/thorughbred78ai-svg/taiwan-shared-crates,"Local-first AI decision router: confidence thresholds, risk levels, human confirmation, cloud escalation / 本機優先 AI 判斷路由"
+2027-01-02T08:50:58.915956Z,ptmweight-core,0.1.0,0,0,https://github.com/bibymaths/ptmweight,"KinOpt and TFOpt in Rust: kinase-phosphosite and TF-mRNA weights, static and time-resolved"
+2027-01-02T08:51:00.789891Z,ptmweight-cli,0.1.0,0,0,https://github.com/bibymaths/ptmweight,The ptmweight command line: KinOpt and TFOpt runs (static and time-resolved)
+2027-01-02T08:51:11.947948Z,hh-ai-guardrails,0.1.0,0,0,https://github.com/thorughbred78ai-svg/taiwan-shared-crates,"AI guardrails: secret/PII redaction, prompt-injection detection, deny-by-default tool permissions, eval cases, prompt semver/hash registry (cannot_judge, confidential never cloud) / AI 護欄：遮蔽、注入偵測、工具權…"
+2027-01-02T08:52:49.565014Z,brawlertui,0.1.0,0,0,https://github.com/brawlertui/brawlertui,"Build terminal interfaces in Rust: drawing, input, widgets and themes through one dependency."
+2027-01-02T08:53:16.860041Z,clerical,0.1.0,0,0,https://github.com/dafrick/clerical,Checks a command-line tool against clig.dev and the AXI principles
+2027-01-02T08:53:46.479547Z,rnkit-game-build,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Build and import game data for RNKit
+2027-01-02T08:54:08.240466Z,hmk-cpal,0.19.0-alpha.1,0,0,https://github.com/hold-my-keyboard/cpal,Low-level cross-platform audio I/O library (Hold My Keyboard fork)
+2027-01-02T08:54:17.464498Z,dreamvm-nats,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,NATS JetStream pull-consumer idempotent ingress bridge for DreamVM durable grains
+2027-01-02T08:59:11.873802Z,iris-shared-llm,0.1.0,0,0,https://github.com/park285/shared-rs,"Native Gemini, Vertex AI, OpenAI Responses and Anthropic Messages protocols and bounded SSE decoding"
+2027-01-02T08:59:51.805089Z,sakuya_wire_multipath,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,"Multipath QUIC path IDs, frames, transport parameter and path abandonment errors (RFC 10069)"
+2027-01-02T09:00:45.165673Z,rustchem-embed,0.6.0,0,0,https://gitlab.com/CrtomirP/rustchem,Chemical space on a surface: self-organizing maps and the embeddings beside them
+2027-01-02T09:01:36.684309Z,sakuya_connection,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,"QUIC connection state, transport driver and application handles for sakuya"
+2027-01-02T09:03:46.598729Z,rnkit-game-profiler,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Report and compare RNKit game frame captures
+2027-01-02T09:03:55.412129Z,huiyu-gui-media,0.2.0,0,0,https://github.com/nihility23/huiyu-gui.git,"Cross-platform Native Self-drawn Gui By Rust. Inspired By Qml, Vue, Android"
+2027-01-02T09:04:08.45785Z,hmk-usvg,0.51.0-alpha.1,0,0,https://github.com/hold-my-keyboard/resvg,An SVG simplification library (Hold My Keyboard fork)
+2027-01-02T09:04:23.044488Z,huiyu-gui-operation,0.2.0,0,0,https://github.com/nihility23/huiyu-gui.git,"Cross-platform Native Self-drawn Gui By Rust. Inspired By Qml, Vue, Android"
+2027-01-02T09:04:36.841925Z,dreamvm-oban,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Typed Rust job enqueue client and native Rust worker execution bridge for Elixir Oban on DreamVM
+2027-01-02T09:05:17.236762Z,ariondb,0.1.0,0,0,https://github.com/ishyverma/ariondb,"Embedded context database for AI agents: graph + vector + keyword recall, time travel and provable forgetting"
+2027-01-02T09:05:17.540922Z,open-code-provenance-sdk,0.9.0,0,0,https://github.com/ultronstudio/open-code-provenance,Read-only Open Code Provenance public API client
+2027-01-02T09:05:28.145203Z,ariondb-cli,0.1.0,0,0,https://github.com/ishyverma/ariondb,Command line and MCP server for ArionDB
+2027-01-02T09:06:53.358063Z,rustchem-extract,0.6.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Chemistry out of documents: structures, identifiers and text from PDF, Word, PowerPoint and Excel files, each with its place in the document"
+2027-01-02T09:07:50.590945Z,sakuya_packet_protection_multipath,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Path-aware 1-RTT packet protection for Multipath QUIC (RFC 10069)
+2027-01-02T09:08:20.265764Z,froe-lucene,0.13.0,0,0,https://github.com/koraytaylan/froe,"Lucene 4.7 codec, compound files and segment writer for Oak."
+2027-01-02T09:08:32.710078Z,froe-index,0.13.0,0,0,https://github.com/koraytaylan/froe,"Oak index definitions, diagnostics, Lucene search and document construction."
+2027-01-02T09:08:47.797811Z,froe-query,0.13.0,0,0,https://github.com/koraytaylan/froe,"JCR-SQL2, SQL and XPath query engine for persisted Oak indexes."
+2027-01-02T09:08:49.732348Z,callgrove,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/callgrove,"Call graphs from profiler output (perf, Python pstats, callgrind, gprof, folded stacks and more) as Graphviz dot. The options and the graph of gprof2dot. No dependencies, no unsafe."
+2027-01-02T09:09:02.674869Z,froe-writer,0.13.0,0,0,https://github.com/koraytaylan/froe,"Offline Oak repository maintenance, commit and recovery."
+2027-01-02T09:13:44.270686Z,rnkit-scores,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Leaderboards and achievements for Rust Native Kit applications
+2027-01-02T09:13:48.096156Z,huiyu-gui-widgets,0.2.0,0,0,https://github.com/nihility23/huiyu-gui.git,"Cross-platform Native Self-drawn Gui By Rust. Inspired By Qml, Vue, Android"
+2027-01-02T09:14:08.190321Z,hmk-resvg,0.51.0-alpha.1,0,0,https://github.com/hold-my-keyboard/resvg,An SVG rendering library (Hold My Keyboard fork)
+2027-01-02T09:14:15.913167Z,dreamvm-tantivy,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Pure-Rust embedded Tantivy full-text search BIFs and shared Rust/BEAM index API for DreamVM
