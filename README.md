@@ -8,69 +8,68 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 10:19 UTC
+## Latest list — 2027-01-02 11:20 UTC
 
-New crates published between 2027-01-02 09:18 UTC and 2027-01-02 10:19 UTC.
+New crates published between 2027-01-02 10:19 UTC and 2027-01-02 11:20 UTC.
 
-[Full CSV](data/new-crates-2027-01-02T10-19-26-85012Z.csv)
+[Full CSV](data/new-crates-2027-01-02T11-20-33-785284Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-02 09:21:38 | [sakuya_wire_address_discovery](https://crates.io/crates/sakuya_wire_address_discovery) | 0.1.0-alpha.2 | 0 | QUIC OBSERVED_ADDRESS frames and the address_discovery transport parameter |
-| 2027-01-02 09:23:42 | [rnkit-shader-compiler](https://crates.io/crates/rnkit-shader-compiler) | 0.4.5 | 0 | Inspect WGSL and export SPIR-V, Metal and HLSL artifacts |
-| 2027-01-02 09:24:08 | [encre-format](https://crates.io/crates/encre-format) | 0.3.0-alpha.1 | 0 | The encre archive format v2: validated .mtsd font and .mtsp pack reader, stream… |
-| 2027-01-02 09:24:11 | [dreamvm-tauri](https://crates.io/crates/dreamvm-tauri) | 0.1.0 | 0 | Single-binary Tauri v2 desktop windows, declarative menus, OS dialogs, path-con… |
-| 2027-01-02 09:27:26 | [rustchem-smirnoff](https://crates.io/crates/rustchem-smirnoff) | 0.6.0 | 0 | OpenFF (SMIRNOFF) force fields: parameters by SMARTS, energies, and topologies… |
-| 2027-01-02 09:28:47 | [rustchem-thermo](https://crates.io/crates/rustchem-thermo) | 0.6.0 | 0 | Vibrational frequencies from the MMFF94 Hessian, point groups and symmetry numb… |
-| 2027-01-02 09:29:09 | [urcl](https://crates.io/crates/urcl) | 0.1.0 | 0 | Parse a command line into a URCL: its program, Path, Action and Flags. |
-| 2027-01-02 09:31:51 | [rustchem-mmgbsa](https://crates.io/crates/rustchem-mmgbsa) | 0.6.0 | 0 | MM-GBSA binding free energies: the ligand-receptor interaction energy, Generali… |
-| 2027-01-02 09:31:52 | [forkc](https://crates.io/crates/forkc) | 0.1.0 | 0 | Forkable rustc incremental compilation wrapper for Git branches, worktrees, par… |
-| 2027-01-02 09:31:59 | [rustchem-screen](https://crates.io/crates/rustchem-screen) | 0.6.0 | 0 | From a structure to a score: preparing a target, docking a library into it, res… |
-| 2027-01-02 09:33:46 | [sakuya_connection_handshake](https://crates.io/crates/sakuya_connection_handshake) | 0.1.0-alpha.2 | 0 | Client and server TLS handshakes for sakuya QUIC connections using kasen |
-| 2027-01-02 09:33:49 | [rnkit-studio](https://crates.io/crates/rnkit-studio) | 0.4.5 | 0 | RNKit scene authoring and isolated 2D and 3D play preview |
-| 2027-01-02 09:34:07 | [encre-msdfgen](https://crates.io/crates/encre-msdfgen) | 0.3.0-alpha.1 | 0 | Vendored msdfgen 1.13 behind a guarded C++ shim, with a safe Rust API for multi… |
-| 2027-01-02 09:34:12 | [dreamvm-telemetry](https://crates.io/crates/dreamvm-telemetry) | 0.1.0 | 0 | Library-only metrics and OpenTelemetry export bridge for DreamVM runtime snapsh… |
-| 2027-01-02 09:35:11 | [turnet](https://crates.io/crates/turnet) | 0.1.0 | 0 | Streaming turbulence onset prediction, training and embedded inference |
-| 2027-01-02 09:35:13 | [turnet_app](https://crates.io/crates/turnet_app) | 0.1.0 | 0 | Desktop and command-line tools for preparing Turnet datasets and training models |
-| 2027-01-02 09:36:39 | [replen-tui-mcp](https://crates.io/crates/replen-tui-mcp) | 0.1.0 | 0 | Headless MCP server and path explorer for the Replen TUI. |
-| 2027-01-02 09:37:51 | [sakuya_connection_id_strategy_checks](https://crates.io/crates/sakuya_connection_id_strategy_checks) | 0.1.0-alpha.2 | 0 | Contract checks for QUIC destination connection ID strategies |
-| 2027-01-02 09:42:44 | [structured-signature](https://crates.io/crates/structured-signature) | 0.1.0 | 0 | Validate signed documents with one call: integrity, trust, timestamps, baseline… |
-| 2027-01-02 09:44:08 | [encre-shaders](https://crates.io/crates/encre-shaders) | 0.3.0-alpha.1 | 0 | The shaders of the encre renderer as data: WGSL, entry points, pairs and bind g… |
-| 2027-01-02 09:44:15 | [dreamvm-tokens](https://crates.io/crates/dreamvm-tokens) | 0.1.0 | 0 | Pure-Rust LLM BPE tokenization, token counting, UTF-8-safe truncation, and over… |
-| 2027-01-02 09:45:53 | [openbim-pointcloud](https://crates.io/crates/openbim-pointcloud) | 0.1.0 | 0 | Reads and writes point clouds: LAS, LAZ and E57, streamed, in pure Rust |
-| 2027-01-02 09:47:51 | [sakuya_connection_keep_alive](https://crates.io/crates/sakuya_connection_keep_alive) | 0.1.0-alpha.2 | 0 | Request periodic PINGs on active QUIC paths to prevent idle timeout |
-| 2027-01-02 09:49:05 | [lopy-inject](https://crates.io/crates/lopy-inject) | 0.1.2 | 0 | Window-context-aware text injection with clipboard snapshot/restore |
-| 2027-01-02 09:49:06 | [lopy-proto](https://crates.io/crates/lopy-proto) | 0.1.2 | 0 | Shared IPC protocol, pipeline state machine and metrics types for Lopy |
-| 2027-01-02 09:49:09 | [lopy-core](https://crates.io/crates/lopy-core) | 0.1.2 | 0 | Audio capture, VAD, transcription and post-processing engine for Lopy |
-| 2027-01-02 09:49:10 | [lopy-overlay](https://crates.io/crates/lopy-overlay) | 0.1.2 | 0 | Floating layer-shell dictation pill for the Lopy daemon |
-| 2027-01-02 09:49:13 | [lopy-cli](https://crates.io/crates/lopy-cli) | 0.1.2 | 0 | Command-line client for the Lopy dictation daemon |
-| 2027-01-02 09:52:27 | [lattice-encoder](https://crates.io/crates/lattice-encoder) | 0.25.0 | 0 | Kernels, file reading and checks that the sentence encoders without outside pac… |
-| 2027-01-02 09:52:57 | [jones-polynomial](https://crates.io/crates/jones-polynomial) | 0.1.0 | 0 | Fast Jones polynomials of closed braids and link diagrams, over the integers an… |
-| 2027-01-02 09:53:06 | [lattice-encoder-embeddinggemma2](https://crates.io/crates/lattice-encoder-embeddinggemma2) | 0.25.0 | 0 | The EmbeddingGemma 2 text encoder on the CPU, with no outside packages |
-| 2027-01-02 09:53:08 | [cebolla-bundle](https://crates.io/crates/cebolla-bundle) | 0.0.1 | 0 | Packages a cebolla binary into a signed macOS app with an embedded File Provide… |
-| 2027-01-02 09:53:08 | [cebolla-files](https://crates.io/crates/cebolla-files) | 0.0.1 | 0 | Implement one async trait, get an OS-native cloud-files integration (macOS File… |
-| 2027-01-02 09:54:08 | [encre-acquire](https://crates.io/crates/encre-acquire) | 0.3.0-alpha.1 | 0 | Fonts and emoji packs by name for encre: a verified source store, the pinned em… |
-| 2027-01-02 09:54:18 | [dreamvm-tower](https://crates.io/crates/dreamvm-tower) | 0.1.0 | 0 | Tower HTTP middleware and Service adapters for DreamVM actors and grains |
-| 2027-01-02 09:56:38 | [excel-document-macro](https://crates.io/crates/excel-document-macro) | 0.1.0 | 0 | Derive macro for excel-document: #[excel_property] annotation-style row mapping |
-| 2027-01-02 09:56:55 | [excel-document](https://crates.io/crates/excel-document) | 0.1.0 | 0 | Fesod-style Excel toolkit for Rust: streaming xlsx read/write, template fill, C… |
-| 2027-01-02 09:57:51 | [sakuya_connection_migration](https://crates.io/crates/sakuya_connection_migration) | 0.1.0-alpha.2 | 0 | Client migration to a QUIC server's preferred address |
-| 2027-01-02 09:59:24 | [lopy-daemon](https://crates.io/crates/lopy-daemon) | 0.1.2 | 0 | Headless Lopy dictation daemon (Unix socket IPC) |
-| 2027-01-02 10:01:25 | [openslide-zune-core](https://crates.io/crates/openslide-zune-core) | 0.5.1 | 0 | OpenSlide patched fork of zune-core with JPEG decoder options |
-| 2027-01-02 10:01:32 | [openslide-zune-jpeg](https://crates.io/crates/openslide-zune-jpeg) | 0.5.15 | 0 | OpenSlide patched fork of zune-jpeg with TIFF JPEG assembly and region decode h… |
-| 2027-01-02 10:04:08 | [encre-art](https://crates.io/crates/encre-art) | 0.3.0-alpha.1 | 0 | Colour art as resolved quadratic paths: SVG files and COLR glyphs as layered en… |
-| 2027-01-02 10:04:14 | [dreamvm-axum](https://crates.io/crates/dreamvm-axum) | 0.1.0 | 0 | Thin Axum extractors, error mapping, health probes, and graceful shutdown for D… |
-| 2027-01-02 10:07:52 | [sakuya_qlog_v1](https://crates.io/crates/sakuya_qlog_v1) | 0.1.0-alpha.2 | 0 | Write QUIC connection events to a qlog JSON text sequence |
-| 2027-01-02 10:10:39 | [postext-verovio](https://crates.io/crates/postext-verovio) | 6.4.1 | 0 | The Verovio music engraver as a WebAssembly module for an interpreter, used by… |
-| 2027-01-02 10:10:43 | [ifc-lite](https://crates.io/crates/ifc-lite) | 0.0.1 | 0 | Early name of the coming ifc-lite package; for now it passes on ifc-lite-core. |
-| 2027-01-02 10:11:04 | [replen-daemon](https://crates.io/crates/replen-daemon) | 0.1.0 | 0 | Library-first workspace daemon, web backend and CLI for Replen. |
-| 2027-01-02 10:11:52 | [solti-runtime](https://crates.io/crates/solti-runtime) | 0.1.0 | 0 | Typed workloads and composable output on Tenure |
-| 2027-01-02 10:12:01 | [solti-process](https://crates.io/crates/solti-process) | 0.1.0 | 0 | Managed Unix process groups and bounded sanitized output |
-| 2027-01-02 10:12:06 | [solti-cli](https://crates.io/crates/solti-cli) | 0.1.0 | 0 | Common agent commands, configuration and shutdown signals |
-| 2027-01-02 10:12:07 | [solti-secrets](https://crates.io/crates/solti-secrets) | 0.1.0 | 0 | Host secret providers and explicit secret exposure |
-| 2027-01-02 10:12:17 | [solti-test](https://crates.io/crates/solti-test) | 0.1.0 | 0 | Standalone workload tests and controllable doubles |
-| 2027-01-02 10:14:07 | [encre-bundle-hyphenation](https://crates.io/crates/encre-bundle-hyphenation) | 0.3.0-alpha.1 | 0 | Hyphenation dictionaries for encre: Liang pattern sets compiled into .mthy, eac… |
-| 2027-01-02 10:14:10 | [dreamvm-axum-plug](https://crates.io/crates/dreamvm-axum-plug) | 0.1.0 | 0 | In-process Axum-to-Plug and WebSock adapter for running Elixir Plug, Phoenix, a… |
-| 2027-01-02 10:17:52 | [sakuya_connection_datagram](https://crates.io/crates/sakuya_connection_datagram) | 0.1.0-alpha.2 | 0 | Send and receive unreliable application datagrams over QUIC (RFC 9221) |
+| 2027-01-02 10:20:47 | [syzygy-probe](https://crates.io/crates/syzygy-probe) | 0.1.0 | 0 | Zero-unsafe, zero-dependency, clean-room pure Rust Syzygy 3-7 piece chess endga… |
+| 2027-01-02 10:22:23 | [solti-tracing](https://crates.io/crates/solti-tracing) | 0.1.0 | 0 | Structured lifecycle tracing for Solti |
+| 2027-01-02 10:24:08 | [encre-bundle-liberation](https://crates.io/crates/encre-bundle-liberation) | 0.3.0-alpha.1 | 0 | Liberation Sans, Serif and Mono as an encre bundle: the nine fonts, stored whol… |
+| 2027-01-02 10:24:11 | [dreamvm-axum-ws](https://crates.io/crates/dreamvm-axum-ws) | 0.1.0 | 0 | Pure-Rust Actor-per-WebSocket and Actor-per-SSE connections for Axum and DreamVM |
+| 2027-01-02 10:26:29 | [fe-table](https://crates.io/crates/fe-table) | 0.1.0 | 0 | Zero-dependency terminal tables and inline Unicode sparklines for ferrite studio |
+| 2027-01-02 10:27:51 | [sakuya_connection_reset_stream_at](https://crates.io/crates/sakuya_connection_reset_stream_at) | 0.1.0-alpha.2 | 0 | Negotiate and use RESET_STREAM_AT for reliable stream resets on QUIC connections |
+| 2027-01-02 10:28:42 | [byeol](https://crates.io/crates/byeol) | 0.8.0 | 0 | Find the right agent skill for the task, and load only that one. |
+| 2027-01-02 10:28:53 | [getbible-stats](https://crates.io/crates/getbible-stats) | 0.1.0 | 0 | Private and aggregate dashboards for the GetBible API archive on RustFS |
+| 2027-01-02 10:32:29 | [solti-opentelemetry](https://crates.io/crates/solti-opentelemetry) | 0.1.0 | 0 | OpenTelemetry instruments for Solti |
+| 2027-01-02 10:33:33 | [cargo-bundled-c-audit](https://crates.io/crates/cargo-bundled-c-audit) | 0.1.1 | 0 | Finds the C libraries that -sys crates in your Cargo.lock bundle, their version… |
+| 2027-01-02 10:34:08 | [encre-bundle-noto-emoji](https://crates.io/crates/encre-bundle-noto-emoji) | 0.3.0-alpha.1 | 0 | Noto Color Emoji as an encre bundle: a pack of paths made from the COLRv1 font,… |
+| 2027-01-02 10:34:10 | [dreamvm-tonic](https://crates.io/crates/dreamvm-tonic) | 0.1.0 | 0 | Thin Tonic 0.14 gRPC middleware, status mapping, streaming bridges, and gracefu… |
+| 2027-01-02 10:37:40 | [openbim-city](https://crates.io/crates/openbim-city) | 0.2.0 | 0 | A 3D city model in memory, whichever format it is read from: what openbim-cityg… |
+| 2027-01-02 10:37:45 | [openbim-cityjson](https://crates.io/crates/openbim-cityjson) | 0.2.0 | 0 | Reads and writes CityJSON 1.1 and 2.0 city models |
+| 2027-01-02 10:37:57 | [sakuya_connection_version_negotiation](https://crates.io/crates/sakuya_connection_version_negotiation) | 0.1.0-alpha.2 | 0 | Compatible Version Negotiation for sakuya QUIC connections (RFC 9368) |
+| 2027-01-02 10:40:25 | [atproto-record-parser](https://crates.io/crates/atproto-record-parser) | 0.1.0 | 0 | Strict AT Protocol lexicon parsing and record validation |
+| 2027-01-02 10:42:31 | [solti-container](https://crates.io/crates/solti-container) | 0.1.0 | 0 | Host-defined container execution |
+| 2027-01-02 10:44:08 | [encre-compiler](https://crates.io/crates/encre-compiler) | 0.3.0-alpha.1 | 0 | Builds encre bundles and packs of paths: fonts stored as sources or subsets, SV… |
+| 2027-01-02 10:44:09 | [dreamvm-tui](https://crates.io/crates/dreamvm-tui) | 0.1.0 | 0 | Declarative Ratatui + Crossterm terminal UI BIFs and Rust API with crash-safe t… |
+| 2027-01-02 10:44:41 | [aviutl2-cpui](https://crates.io/crates/aviutl2-cpui) | 0.1.0 | 0 | placeholder |
+| 2027-01-02 10:45:35 | [runtimeconditions-aws-dynamodb](https://crates.io/crates/runtimeconditions-aws-dynamodb) | 0.1.0 | 0 | Use this extension when your workload uses Amazon DynamoDB, the managed NoSQL d… |
+| 2027-01-02 10:47:42 | [xmasfetch](https://crates.io/crates/xmasfetch) | 1.0.0 | 0 | A Christmas-themed system fetch tool |
+| 2027-01-02 10:47:51 | [sakuya_connection_grease_quic_bit](https://crates.io/crates/sakuya_connection_grease_quic_bit) | 0.1.0-alpha.2 | 0 | QUIC Bit greasing for sakuya v1 and v2 connections (RFC 9287) |
+| 2027-01-02 10:52:22 | [viewr-kit](https://crates.io/crates/viewr-kit) | 0.1.0 | 0 | Parts to build egui views for data with: axes, ranges, zooming, summaries of mi… |
+| 2027-01-02 10:52:52 | [solti-agent](https://crates.io/crates/solti-agent) | 0.1.0 | 0 | Versioned commands and desired state reconciliation for Solti |
+| 2027-01-02 10:53:05 | [psx-r3000](https://crates.io/crates/psx-r3000) | 0.1.0 | 0 | Decoder and disassembler for the PlayStation's R3000A instruction set, GTE inst… |
+| 2027-01-02 10:53:08 | [psx-pad](https://crates.io/crates/psx-pad) | 0.1.0 | 0 | Reads the PlayStation's digital controllers, and exchanges bytes with any devic… |
+| 2027-01-02 10:53:12 | [psx-cd](https://crates.io/crates/psx-cd) | 0.1.0 | 0 | Driver for the PlayStation's CD-ROM controller: sector reads, interrupt-driven… |
+| 2027-01-02 10:53:16 | [psx-gpu](https://crates.io/crates/psx-gpu) | 0.1.0 | 0 | The PlayStation's GPU: drawing packets, ordering tables, texture and palette wo… |
+| 2027-01-02 10:53:20 | [psx-mdec](https://crates.io/crates/psx-mdec) | 0.1.0 | 0 | Driver for the PlayStation's MDEC, its macroblock decoder: commands, table uplo… |
+| 2027-01-02 10:54:06 | [dreamvm-typst](https://crates.io/crates/dreamvm-typst) | 0.1.0 | 0 | Sandboxed pure-Rust Typst to PDF, SVG, and PNG document rendering for DreamVM a… |
+| 2027-01-02 10:54:09 | [encre](https://crates.io/crates/encre) | 0.3.0-alpha.1 | 0 | GPU text for Vulkan and wgpu applications: shaping, layout and rendering from g… |
+| 2027-01-02 10:57:43 | [reiny-rmw-sys](https://crates.io/crates/reiny-rmw-sys) | 0.14.0 | 0 | ROS 2 RMW ABI bindings and runtime library loading |
+| 2027-01-02 10:57:44 | [reiny-ros-map](https://crates.io/crates/reiny-ros-map) | 0.14.0 | 0 | Map ROS message shapes between CDR and Protocol Buffers |
+| 2027-01-02 10:57:51 | [sakuya_connection_v2](https://crates.io/crates/sakuya_connection_v2) | 0.1.0-alpha.2 | 0 | QUIC v2 and compatible v1/v2 negotiation suites for sakuya connections (RFC 936… |
+| 2027-01-02 11:00:06 | [mzd-carrier](https://crates.io/crates/mzd-carrier) | 0.6.0 | 0 | Zero-brick Stock Linux 3.0.35 OS-agnostic carrier chainloader (mzd-carrier), GL… |
+| 2027-01-02 11:00:07 | [mzd-bootstrap](https://crates.io/crates/mzd-bootstrap) | 0.6.0 | 0 | Static ARMv7 musl Stock Mazda Connect Gen-1 zero-mutation USB bootstrapper, nat… |
+| 2027-01-02 11:03:10 | [solti-storage](https://crates.io/crates/solti-storage) | 0.1.0 | 0 | Optional persistent agent checkpoints |
+| 2027-01-02 11:04:03 | [psx-sound](https://crates.io/crates/psx-sound) | 0.1.0 | 0 | The PlayStation's Sound Processing Unit: ADPCM decoding, voices, envelopes, noi… |
+| 2027-01-02 11:04:08 | [dreamvm-vector](https://crates.io/crates/dreamvm-vector) | 0.1.0 | 0 | Pure-Rust embedded arena HNSW vector index for DreamVM and BEAM applications |
+| 2027-01-02 11:04:08 | [encre-cli](https://crates.io/crates/encre-cli) | 0.3.0-alpha.1 | 0 | The encre command: build bundles and emoji packs, inspect and verify encre arch… |
+| 2027-01-02 11:07:55 | [sakuya_connection_multipath](https://crates.io/crates/sakuya_connection_multipath) | 0.1.0-alpha.2 | 0 | Path management and per-path packet tracking for Multipath QUIC connections (RF… |
+| 2027-01-02 11:12:03 | [moru-net](https://crates.io/crates/moru-net) | 0.1.0 | 0 | Rust library for network clients and the daemons that run them: REST / WebSocke… |
+| 2027-01-02 11:13:44 | [solti-podium](https://crates.io/crates/solti-podium) | 0.1.0 | 0 | Agent-side delivery sessions and optional Podium HTTPS transport |
+| 2027-01-02 11:14:06 | [dreamvm-wasm](https://crates.io/crates/dreamvm-wasm) | 0.1.0 | 0 | Fuel- and epoch-metered, memory-capped WebAssembly plugin sandbox (Wasmtime 52)… |
+| 2027-01-02 11:14:08 | [encre-editor](https://crates.io/crates/encre-editor) | 0.3.0-alpha.1 | 0 | The text-editing engine of encre: a persistent UTF-8 rope with UTF-8, UTF-16 an… |
+| 2027-01-02 11:14:15 | [psx-gte](https://crates.io/crates/psx-gte) | 0.1.0 | 0 | The PlayStation's Geometry Transformation Engine: a bit-exact model for any tar… |
+| 2027-01-02 11:17:59 | [scadalgeria](https://crates.io/crates/scadalgeria) | 0.1.0-rc.1 | 0 | Connect a device to SCADALGERIA: send values and receive commands. |
+| 2027-01-02 11:19:07 | [escatir](https://crates.io/crates/escatir) | 0.1.0 | 0 | TBA |
+| 2027-01-02 11:19:11 | [decision-protocol](https://crates.io/crates/decision-protocol) | 0.1.0 | 0 | Wire types, validation, and hashing for the /v1/systemone decision protocol (Ty… |
+| 2027-01-02 11:19:23 | [decision-calibrate](https://crates.io/crates/decision-calibrate) | 0.1.0 | 0 | Probability calibration (Platt/temperature) and evaluation statistics (ECE, Bri… |
+| 2027-01-02 11:19:34 | [sakuya_connection_defaults](https://crates.io/crates/sakuya_connection_defaults) | 0.1.0-alpha.2 | 0 | Macros for selecting host components and extension defaults for sakuya connecti… |
+| 2027-01-02 11:19:35 | [decision-ood](https://crates.io/crates/decision-ood) | 0.1.0 | 0 | Out-of-domain detection gates for decision bundles: per-class centroid cosine d… |
+| 2027-01-02 11:20:18 | [decision-features](https://crates.io/crates/decision-features) | 0.1.0 | 0 | Deterministic feature extraction for decision bundles: Tier 0 meta features, Ti… |
 
 ## Data source
 

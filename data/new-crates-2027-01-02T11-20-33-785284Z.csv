@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T10:20:47.150589Z,syzygy-probe,0.1.0,0,0,https://github.com/harrowm/chess-rs,"Zero-unsafe, zero-dependency, clean-room pure Rust Syzygy 3-7 piece chess endgame tablebase prober (WDL & DTZ)"
+2027-01-02T10:22:23.841172Z,solti-tracing,0.1.0,0,0,https://github.com/soltiHQ/sdk,Structured lifecycle tracing for Solti
+2027-01-02T10:24:08.964441Z,encre-bundle-liberation,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"Liberation Sans, Serif and Mono as an encre bundle: the nine fonts, stored whole, with their OFL-1.1 licence, as data only"
+2027-01-02T10:24:11.858655Z,dreamvm-axum-ws,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Pure-Rust Actor-per-WebSocket and Actor-per-SSE connections for Axum and DreamVM
+2027-01-02T10:26:29.742786Z,fe-table,0.1.0,0,0,https://github.com/ferrite-studio/fe-table,Zero-dependency terminal tables and inline Unicode sparklines for ferrite studio
+2027-01-02T10:27:51.877407Z,sakuya_connection_reset_stream_at,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Negotiate and use RESET_STREAM_AT for reliable stream resets on QUIC connections
+2027-01-02T10:28:42.67741Z,byeol,0.8.0,0,0,https://github.com/choedaruhan/byeol,"Find the right agent skill for the task, and load only that one."
+2027-01-02T10:28:53.238952Z,getbible-stats,0.1.0,0,0,https://github.com/getbible/stats,Private and aggregate dashboards for the GetBible API archive on RustFS
+2027-01-02T10:32:29.008444Z,solti-opentelemetry,0.1.0,0,0,https://github.com/soltiHQ/sdk,OpenTelemetry instruments for Solti
+2027-01-02T10:33:33.288126Z,cargo-bundled-c-audit,0.1.1,0,0,https://github.com/Rootweave/cargo-bundled-c-audit,"Finds the C libraries that -sys crates in your Cargo.lock bundle, their versions and known vulnerabilities"
+2027-01-02T10:34:08.95186Z,encre-bundle-noto-emoji,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"Noto Color Emoji as an encre bundle: a pack of paths made from the COLRv1 font, with its OFL-1.1 licence, as data only"
+2027-01-02T10:34:10.634869Z,dreamvm-tonic,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,"Thin Tonic 0.14 gRPC middleware, status mapping, streaming bridges, and graceful shutdown for DreamVM"
+2027-01-02T10:37:40.777591Z,openbim-city,0.2.0,0,0,https://github.com/openbimrs/citygml,"A 3D city model in memory, whichever format it is read from: what openbim-citygml and openbim-cityjson read and write"
+2027-01-02T10:37:45.575493Z,openbim-cityjson,0.2.0,0,0,https://github.com/openbimrs/citygml,Reads and writes CityJSON 1.1 and 2.0 city models
+2027-01-02T10:37:57.42818Z,sakuya_connection_version_negotiation,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Compatible Version Negotiation for sakuya QUIC connections (RFC 9368)
+2027-01-02T10:40:25.16151Z,atproto-record-parser,0.1.0,0,0,https://code.octet-stream.net/atproto-record-parser.git,Strict AT Protocol lexicon parsing and record validation
+2027-01-02T10:42:31.392102Z,solti-container,0.1.0,0,0,https://github.com/soltiHQ/sdk,Host-defined container execution
+2027-01-02T10:44:08.481469Z,encre-compiler,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"Builds encre bundles and packs of paths: fonts stored as sources or subsets, SVG emoji sets and COLR fonts as path packs, licence gates, charsets and font embedding"
+2027-01-02T10:44:09.274007Z,dreamvm-tui,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Declarative Ratatui + Crossterm terminal UI BIFs and Rust API with crash-safe terminal restore and headless TestBackend for DreamVM
+2027-01-02T10:44:41.387751Z,aviutl2-cpui,0.1.0,0,0,,placeholder
+2027-01-02T10:45:35.57636Z,runtimeconditions-aws-dynamodb,0.1.0,0,0,https://github.com/runtimeconditions/extensions,"Use this extension when your workload uses Amazon DynamoDB, the managed NoSQL database service from AWS."
+2027-01-02T10:47:42.4327Z,xmasfetch,1.0.0,0,0,https://github.com/michaldziuba03/xmasfetch,A Christmas-themed system fetch tool
+2027-01-02T10:47:51.616666Z,sakuya_connection_grease_quic_bit,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,QUIC Bit greasing for sakuya v1 and v2 connections (RFC 9287)
+2027-01-02T10:52:22.368278Z,viewr-kit,0.1.0,0,0,https://github.com/eleatools/viewr-kit,"Parts to build egui views for data with: axes, ranges, zooming, summaries of millions of values, and pictures in tiles"
+2027-01-02T10:52:52.950875Z,solti-agent,0.1.0,0,0,https://github.com/soltiHQ/sdk,Versioned commands and desired state reconciliation for Solti
+2027-01-02T10:53:05.803018Z,psx-r3000,0.1.0,0,0,https://github.com/magne4000/psx-crates,"Decoder and disassembler for the PlayStation's R3000A instruction set, GTE instructions included."
+2027-01-02T10:53:08.962859Z,psx-pad,0.1.0,0,0,https://github.com/magne4000/psx-crates,"Reads the PlayStation's digital controllers, and exchanges bytes with any device on the controller port."
+2027-01-02T10:53:12.929081Z,psx-cd,0.1.0,0,0,https://github.com/magne4000/psx-crates,"Driver for the PlayStation's CD-ROM controller: sector reads, interrupt-driven streaming and real-time XA reads."
+2027-01-02T10:53:16.661987Z,psx-gpu,0.1.0,0,0,https://github.com/magne4000/psx-crates,"The PlayStation's GPU: drawing packets, ordering tables, texture and palette words, video memory, and a driver for the console."
+2027-01-02T10:53:20.416543Z,psx-mdec,0.1.0,0,0,https://github.com/magne4000/psx-crates,"Driver for the PlayStation's MDEC, its macroblock decoder: commands, table uploads and DMA."
+2027-01-02T10:54:06.237698Z,dreamvm-typst,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,"Sandboxed pure-Rust Typst to PDF, SVG, and PNG document rendering for DreamVM and BEAM applications"
+2027-01-02T10:54:09.258471Z,encre,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"GPU text for Vulkan and wgpu applications: shaping, layout and rendering from glyph outlines, with bold and italic synthesis and emoji packs"
+2027-01-02T10:57:43.615473Z,reiny-rmw-sys,0.14.0,0,0,https://github.com/MechanicalGirlDev/reiny,ROS 2 RMW ABI bindings and runtime library loading
+2027-01-02T10:57:44.449089Z,reiny-ros-map,0.14.0,0,0,https://github.com/MechanicalGirlDev/reiny,Map ROS message shapes between CDR and Protocol Buffers
+2027-01-02T10:57:51.401744Z,sakuya_connection_v2,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,QUIC v2 and compatible v1/v2 negotiation suites for sakuya connections (RFC 9369)
+2027-01-02T11:00:06.123549Z,mzd-carrier,0.6.0,0,0,https://github.com/OpenMZD/mzd-kit,"Zero-brick Stock Linux 3.0.35 OS-agnostic carrier chainloader (mzd-carrier), GLK2 stager, kexec-stock & bt-addr for Mazda Connect Gen-1"
+2027-01-02T11:00:07.15398Z,mzd-bootstrap,0.6.0,0,0,https://github.com/OpenMZD/mzd-kit,"Static ARMv7 musl Stock Mazda Connect Gen-1 zero-mutation USB bootstrapper, native OEM Opera prompt server, and FAT32 USB stager"
+2027-01-02T11:03:10.895204Z,solti-storage,0.1.0,0,0,https://github.com/soltiHQ/sdk,Optional persistent agent checkpoints
+2027-01-02T11:04:03.098926Z,psx-sound,0.1.0,0,0,https://github.com/magne4000/psx-crates,"The PlayStation's Sound Processing Unit: ADPCM decoding, voices, envelopes, noise and reverb, sample by sample, and a driver for the console."
+2027-01-02T11:04:08.142855Z,dreamvm-vector,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Pure-Rust embedded arena HNSW vector index for DreamVM and BEAM applications
+2027-01-02T11:04:08.786946Z,encre-cli,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"The encre command: build bundles and emoji packs, inspect and verify encre archives, and render text to PNG"
+2027-01-02T11:07:55.264301Z,sakuya_connection_multipath,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Path management and per-path packet tracking for Multipath QUIC connections (RFC 10069)
+2027-01-02T11:12:03.704395Z,moru-net,0.1.0,0,0,https://github.com/nanticj/moru-net,"Rust library for network clients and the daemons that run them: REST / WebSocket, TCP / UDP, protocol encodings, signing and process support."
+2027-01-02T11:13:44.913221Z,solti-podium,0.1.0,0,0,https://github.com/soltiHQ/sdk,Agent-side delivery sessions and optional Podium HTTPS transport
+2027-01-02T11:14:06.400908Z,dreamvm-wasm,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,"Fuel- and epoch-metered, memory-capped WebAssembly plugin sandbox (Wasmtime 52) for DreamVM and BEAM applications"
+2027-01-02T11:14:08.171879Z,encre-editor,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"The text-editing engine of encre: a persistent UTF-8 rope with UTF-8, UTF-16 and scalar positions, Unicode 18 boundaries, selections, edits, undo, IME and the view of one text box, functions only"
+2027-01-02T11:14:15.15855Z,psx-gte,0.1.0,0,0,https://github.com/magne4000/psx-crates,"The PlayStation's Geometry Transformation Engine: a bit-exact model for any target, the instructions on the console, and libgte's trigonometry and roots."
+2027-01-02T11:17:59.179121Z,scadalgeria,0.1.0-rc.1,0,0,https://github.com/SCADALGERIA/SDK-Rust,Connect a device to SCADALGERIA: send values and receive commands.
+2027-01-02T11:19:07.806911Z,escatir,0.1.0,0,0,,TBA
+2027-01-02T11:19:11.561817Z,decision-protocol,0.1.0,0,0,https://github.com/Gravity-3d/xgboost-infer,"Wire types, validation, and hashing for the /v1/systemone decision protocol (TypeSafe Jev-compatible), with local-routing extensions."
+2027-01-02T11:19:23.186953Z,decision-calibrate,0.1.0,0,0,https://github.com/Gravity-3d/xgboost-infer,"Probability calibration (Platt/temperature) and evaluation statistics (ECE, Brier, AUROC, Wilson interval, McNemar) for decision graduation reports."
+2027-01-02T11:19:34.711025Z,sakuya_connection_defaults,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Macros for selecting host components and extension defaults for sakuya connections
+2027-01-02T11:19:35.148785Z,decision-ood,0.1.0,0,0,https://github.com/Gravity-3d/xgboost-infer,Out-of-domain detection gates for decision bundles: per-class centroid cosine distance and an IsolationForest adapter over sklearn-infer.
+2027-01-02T11:20:18.440793Z,decision-features,0.1.0,0,0,https://github.com/Gravity-3d/xgboost-infer,"Deterministic feature extraction for decision bundles: Tier 0 meta features, Tier 1a hashed TF-IDF text features, and feature-flagged Tier 1b/Tier 2 embedding tiers."
