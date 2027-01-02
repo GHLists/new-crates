@@ -8,77 +8,71 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 02:18 UTC
+## Latest list — 2027-01-02 03:18 UTC
 
-New crates published between 2027-01-02 01:19 UTC and 2027-01-02 02:18 UTC.
+New crates published between 2027-01-02 02:18 UTC and 2027-01-02 03:18 UTC.
 
-[Full CSV](data/new-crates-2027-01-02T02-18-51-743969Z.csv)
+[Full CSV](data/new-crates-2027-01-02T03-18-38-713529Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-02 01:19:42 | [ratfolio-core](https://crates.io/crates/ratfolio-core) | 0.1.0 | 0 | Your GitHub contributions as a spinning 3D terminal chart, rendered with ratatu… |
-| 2027-01-02 01:20:20 | [kage-diff](https://crates.io/crates/kage-diff) | 4.2.1 | 0 | Response similarity for replay comparison and authorization checks: masked JSON… |
-| 2027-01-02 01:20:50 | [ratfolio](https://crates.io/crates/ratfolio) | 0.1.0 | 0 | Your GitHub contributions as a spinning 3D terminal chart, rendered with ratatu… |
-| 2027-01-02 01:23:04 | [agent-framework-rust](https://crates.io/crates/agent-framework-rust) | 0.1.0 | 0 | Build AI agents in Rust with the behavior of Microsoft Agent Framework: agents,… |
-| 2027-01-02 01:23:31 | [zakura-rpc-fuzz](https://crates.io/crates/zakura-rpc-fuzz) | 0.0.0 | 0 | Reserved |
-| 2027-01-02 01:24:06 | [manifold-installer-core](https://crates.io/crates/manifold-installer-core) | 0.2.70 | 0 | MIT-clean generic packaging factory, plug-in installer engine, and OS preflight… |
-| 2027-01-02 01:24:16 | [manifold-installer-host](https://crates.io/crates/manifold-installer-host) | 0.2.70 | 0 | Generic, reusable installer host adapters for Manifold: zero-WebView native egu… |
-| 2027-01-02 01:24:16 | [manifold-ydsp](https://crates.io/crates/manifold-ydsp) | 0.2.70 | 0 | Pure-MIT opt-in adapter bridging YUP YDSP (yup_dsp_jit) live JIT recompilation… |
-| 2027-01-02 01:26:03 | [kodecs-mediacodec](https://crates.io/crates/kodecs-mediacodec) | 0.1.0 | 0 | Android MediaCodec H.264 and H.265 hardware video |
-| 2027-01-02 01:26:17 | [ironclad-orchestrator](https://crates.io/crates/ironclad-orchestrator) | 0.7.0 | 0 | IronClad orchestrator: LLM message fan-out, QA review loop, model routing and t… |
-| 2027-01-02 01:26:53 | [mcb-todo-import](https://crates.io/crates/mcb-todo-import) | 0.8.0 | 0 | Offline import of mcbtodo workspace exports and legacy Markdown tasks into mcb… |
-| 2027-01-02 01:30:24 | [kage-query](https://crates.io/crates/kage-query) | 4.2.1 | 0 | The history query language shared by kaged and the desktop: key:value terms, AN… |
-| 2027-01-02 01:32:34 | [haxball-rs](https://crates.io/crates/haxball-rs) | 0.1.0 | 0 | Haxball room logic and physics in Rust, with a haxball.js-like API |
-| 2027-01-02 01:34:06 | [fast-amrwb](https://crates.io/crates/fast-amrwb) | 0.1.0 | 0 | AMR-WB (G.722.2) speech codec with NEON, I8MM, SVE and AVX2 kernels: a Rust por… |
-| 2027-01-02 01:34:33 | [zakura-scheduler](https://crates.io/crates/zakura-scheduler) | 0.0.0 | 0 | Reserved |
-| 2027-01-02 01:36:54 | [mcb-todo-ui](https://crates.io/crates/mcb-todo-ui) | 0.8.0 | 0 | Native workspace views and planner interactions for the mcb Todo client |
-| 2027-01-02 01:38:15 | [ironclad-pulse](https://crates.io/crates/ironclad-pulse) | 0.7.0 | 0 | IronClad pulse scheduler: cron-based autonomous task execution, job health trac… |
-| 2027-01-02 01:39:10 | [nessie-tree](https://crates.io/crates/nessie-tree) | 0.6.0 | 0 | The content-addressed tree of a nessie-store volume's trunk: one id names every… |
-| 2027-01-02 01:39:19 | [py2nium-sdk](https://crates.io/crates/py2nium-sdk) | 0.1.0-beta.2 | 0 | Synchronous Rust client SDK for the Py2nium Android automation server |
-| 2027-01-02 01:40:25 | [kage-quic](https://crates.io/crates/kage-quic) | 4.2.1 | 0 | QUIC primitives (RFC 9001 packet protection, client Initial parsing, transport… |
-| 2027-01-02 01:40:56 | [nessie-nefs](https://crates.io/crates/nessie-nefs) | 0.6.0 | 0 | nefs, the client that keeps a nessie-store volume as a plain local folder: work… |
-| 2027-01-02 01:41:14 | [fernim-bio](https://crates.io/crates/fernim-bio) | 0.1.0 | 0 | DNA, inheritance, trees of life and plants for fernim |
-| 2027-01-02 01:42:09 | [seutu_trees](https://crates.io/crates/seutu_trees) | 0.1.0 | 0 | Procedurally grown trees for Bevy: species as RON files, meshes up close, impos… |
-| 2027-01-02 01:42:44 | [toshi-providers](https://crates.io/crates/toshi-providers) | 0.2.0 | 0 | Pure-Rust, #![forbid(unsafe_code)] LLM provider catalog, models.dev snapshot pa… |
-| 2027-01-02 01:43:22 | [fernim-chemistry](https://crates.io/crates/fernim-chemistry) | 0.1.0 | 0 | Molecules, orbitals, atoms and reactions for fernim |
-| 2027-01-02 01:43:46 | [fernim-circuits](https://crates.io/crates/fernim-circuits) | 0.1.0 | 0 | Electric circuits and logic gates for fernim |
-| 2027-01-02 01:43:54 | [aur-checkout](https://crates.io/crates/aur-checkout) | 1.0.0 | 0 | Fetch, review and merge AUR package repositories |
-| 2027-01-02 01:45:23 | [pathfabric](https://crates.io/crates/pathfabric) | 0.1.0 | 0 | Monte Carlo option pricing with variance reduction, Greeks and a bit-exact mode… |
-| 2027-01-02 01:45:35 | [zakura-sim](https://crates.io/crates/zakura-sim) | 0.0.0 | 0 | Reserved |
-| 2027-01-02 01:47:12 | [mcb-todo-host](https://crates.io/crates/mcb-todo-host) | 0.8.0 | 0 | Local task storage, planning and the mcb-todo command-line application |
-| 2027-01-02 01:47:16 | [fern-sim-test-1981](https://crates.io/crates/fern-sim-test-1981) | 0.1.0 | 0 | A fern simulation project |
-| 2027-01-02 01:50:15 | [mcpref-core](https://crates.io/crates/mcpref-core) | 0.1.0 | 0 | Shared types, provider traits, and safety rules for the server |
-| 2027-01-02 01:50:19 | [dozenal-cli](https://crates.io/crates/dozenal-cli) | 0.1.1 | 0 | Command-line duodecimal (base-12) converter powered by dozenal-core |
-| 2027-01-02 01:50:25 | [mcpref-tools](https://crates.io/crates/mcpref-tools) | 0.1.1 | 0 | The tool registry, argument checks, limits, and pages |
-| 2027-01-02 01:50:27 | [ironclad-runtime](https://crates.io/crates/ironclad-runtime) | 0.7.0 | 0 | ReAct execution engine, multi-strategy planner, skills, sandbox, MCP, Pulse sch… |
-| 2027-01-02 01:50:32 | [mcpref-stdio](https://crates.io/crates/mcpref-stdio) | 0.1.1 | 0 | The standard input and output transport |
-| 2027-01-02 01:50:35 | [kage-rewrite](https://crates.io/crates/kage-rewrite) | 4.2.1 | 0 | Rewrite rules of the capture proxy: model, validation and engine |
-| 2027-01-02 01:50:44 | [mcpref-http](https://crates.io/crates/mcpref-http) | 0.1.1 | 0 | The Streamable HTTP transport |
-| 2027-01-02 01:51:16 | [howfar](https://crates.io/crates/howfar) | 1.0.0 | 0 | How far a matrix result is from the right one, with proof: SVD, eigenvalues, li… |
-| 2027-01-02 01:52:49 | [confirmations](https://crates.io/crates/confirmations) | 1.0.0 | 0 | How many confirmations a proof-of-work payment needs: the exact chance that an… |
-| 2027-01-02 01:53:26 | [guard-policy](https://crates.io/crates/guard-policy) | 0.1.1 | 0 | Shared governance ratchets, permanent waivers, expiring deferment bundles, ISO… |
-| 2027-01-02 01:53:28 | [guard-output](https://crates.io/crates/guard-output) | 0.1.0 | 0 | Shared CI-native output formatters (GitHub PR annotations, SARIF 2.1.0, Markdow… |
-| 2027-01-02 01:53:30 | [guard-resolve](https://crates.io/crates/guard-resolve) | 0.1.0 | 0 | Shared multi-language import and include path resolvers (TypeScript/JS, Rust, P… |
-| 2027-01-02 01:53:33 | [guard-scan](https://crates.io/crates/guard-scan) | 0.1.1 | 0 | Shared repository scanner, language & test-file detection, ordered parallel wor… |
-| 2027-01-02 01:56:12 | [gesta-iac-macros](https://crates.io/crates/gesta-iac-macros) | 0.5.0-alpha.2 | 0 | Derive named component outputs for gesta-iac. |
-| 2027-01-02 01:56:18 | [fernim-dynamics](https://crates.io/crates/fernim-dynamics) | 0.1.0 | 0 | Differential equations, pendulums, springs and maps for fernim |
-| 2027-01-02 01:56:30 | [mcb-mail-address](https://crates.io/crates/mcb-mail-address) | 0.10.0 | 0 | Mailbox address validation shared by mcb Mail composition, account setup and SM… |
-| 2027-01-02 01:56:37 | [zakura-sim-fuzz](https://crates.io/crates/zakura-sim-fuzz) | 0.0.0 | 0 | Reserved |
-| 2027-01-02 02:00:19 | [kage-rpc](https://crates.io/crates/kage-rpc) | 4.2.1 | 0 | kaged wire protocol: the frozen kage.v0 Bootstrap service, the versioned kage.v… |
-| 2027-01-02 02:02:34 | [ironclad-web](https://crates.io/crates/ironclad-web) | 0.7.0 | 0 | Headless Axum REST API, OpenAI-compatible gateway, and Localhost Web Dashboard… |
-| 2027-01-02 02:02:48 | [noncecheck](https://crates.io/crates/noncecheck) | 1.0.0 | 0 | Tests that a signer's nonces are even and never repeat: signs with a test key,… |
-| 2027-01-02 02:03:27 | [blind-entitlement](https://crates.io/crates/blind-entitlement) | 0.1.0 | 0 | Unlinkable subscription entitlement tokens built on RFC 9474 randomized blind R… |
-| 2027-01-02 02:05:37 | [conjunction](https://crates.io/crates/conjunction) | 1.0.0 | 0 | The days when the Sun gets in the way of a planet, and how long light takes to… |
-| 2027-01-02 02:06:30 | [mcb-mail-transport](https://crates.io/crates/mcb-mail-transport) | 0.10.0 | 0 | Cancellable implicit TLS connections for the mcb Mail IMAP and SMTP clients |
-| 2027-01-02 02:07:06 | [fernim-fourier](https://crates.io/crates/fernim-fourier) | 0.1.0 | 0 | Figures drawn by vectors that turn, their Fourier series, for fernim |
-| 2027-01-02 02:07:39 | [zakura-storage](https://crates.io/crates/zakura-storage) | 0.0.0 | 0 | Reserved |
-| 2027-01-02 02:10:23 | [kage-scope](https://crates.io/crates/kage-scope) | 4.2.1 | 0 | Target scope primitives for kage embedders: normalized targets, reserved addres… |
-| 2027-01-02 02:10:29 | [mcpref-content](https://crates.io/crates/mcpref-content) | 0.1.0 | 0 | Safe reading of a mounted folder |
-| 2027-01-02 02:10:30 | [mcpref-https](https://crates.io/crates/mcpref-https) | 0.1.0 | 0 | Requests to other systems over HTTPS, with root certificates that the operator… |
-| 2027-01-02 02:11:14 | [guard-cli](https://crates.io/crates/guard-cli) | 0.1.0 | 0 | Shared stdio JSON-RPC 2.0 MCP server runtime, composable Git pre-commit hooks,… |
-| 2027-01-02 02:16:22 | [noverflow](https://crates.io/crates/noverflow) | 1.0.0 | 0 | Checks, for every input at once, that integer arithmetic does not overflow: run… |
-| 2027-01-02 02:16:34 | [mcb-mail](https://crates.io/crates/mcb-mail) | 0.10.0 | 0 | Offline message parsing, reading and MIME composition for mcb Mail clients |
-| 2027-01-02 02:17:48 | [fernim-geo](https://crates.io/crates/fernim-geo) | 0.1.0 | 0 | Maps of the world and a globe for fernim |
+| 2027-01-02 02:20:25 | [kage-shardx](https://crates.io/crates/kage-shardx) | 4.2.1 | 0 | Kage's fork of noruma-shardx (ShardX anti-detect engine launcher): launches wit… |
+| 2027-01-02 02:25:36 | [marque](https://crates.io/crates/marque) | 0.1.0 | 0 | Track text spans, cursor positions and derivation across edits |
+| 2027-01-02 02:26:34 | [mcb-mail-google](https://crates.io/crates/mcb-mail-google) | 0.10.0 | 0 | Google desktop OAuth authorization and account verification for mcb Mail |
+| 2027-01-02 02:27:31 | [irsa](https://crates.io/crates/irsa) | 1.0.0 | 0 | How many devices can share a channel without taking turns, if each one repeats… |
+| 2027-01-02 02:28:31 | [fernim-physics](https://crates.io/crates/fernim-physics) | 0.1.0 | 0 | Collisions, light and electric charges for fernim |
+| 2027-01-02 02:30:31 | [kage-browser](https://crates.io/crates/kage-browser) | 4.2.1 | 0 | Kage browser profiles on kage-shardx: launch through the capture proxy with CA… |
+| 2027-01-02 02:35:15 | [kubee-hcloud-api](https://crates.io/crates/kubee-hcloud-api) | 0.1.0 | 0 | Client for the Hetzner Cloud API, generated from Hetzner's OpenAPI specification |
+| 2027-01-02 02:35:17 | [kubee-node](https://crates.io/crates/kubee-node) | 0.1.0 | 0 | The program Kubee installs on its nodes: updates the operating system, checks t… |
+| 2027-01-02 02:35:19 | [kubee-ssh](https://crates.io/crates/kubee-ssh) | 0.1.0 | 0 | Asynchronous SSH client built on russh, used by Kubee |
+| 2027-01-02 02:35:21 | [kubee-state](https://crates.io/crates/kubee-state) | 0.1.0 | 0 | Document storage on S3-compatible object storage with optimistic concurrency, u… |
+| 2027-01-02 02:35:24 | [kubee-core](https://crates.io/crates/kubee-core) | 0.1.0 | 0 | Core of Kubee: cluster definitions, the planner and the engines that create a K… |
+| 2027-01-02 02:36:34 | [mcb-mail-imap](https://crates.io/crates/mcb-mail-imap) | 0.10.0 | 0 | IMAP client for fetching mail and managing mailboxes over implicit TLS in mcb M… |
+| 2027-01-02 02:38:31 | [cop1](https://crates.io/crates/cop1) | 1.0.0 | 0 | The procedure that delivers commands to a spacecraft in order, without gaps or… |
+| 2027-01-02 02:40:24 | [fernim-rubik](https://crates.io/crates/fernim-rubik) | 0.1.0 | 0 | The cube of Rubik for fernim |
+| 2027-01-02 02:40:25 | [kage-sys](https://crates.io/crates/kage-sys) | 4.2.1 | 0 | The few OS calls kage needs that take unsafe code (macOS pf state lookup) |
+| 2027-01-02 02:40:37 | [constraint-tile](https://crates.io/crates/constraint-tile) | 0.1.0 | 0 | Compare an exact constraint boundary with an NVFP4 pack of the same values. |
+| 2027-01-02 02:41:39 | [routeros-rs](https://crates.io/crates/routeros-rs) | 0.1.0-alpha.1 | 0 | Independent Rust SDK for the MikroTik RouterOS REST API |
+| 2027-01-02 02:42:04 | [llvmbpf-compiler](https://crates.io/crates/llvmbpf-compiler) | 0.1.0 | 0 | Pure Rust eBPF to LLVM IR and native object compiler |
+| 2027-01-02 02:42:06 | [llvmbpf-runtime](https://crates.io/crates/llvmbpf-runtime) | 0.1.0 | 0 | Linux loader and C ABI for trusted llvmbpf native images |
+| 2027-01-02 02:42:09 | [llvmbpf-cli](https://crates.io/crates/llvmbpf-cli) | 0.1.0 | 0 | Command-line eBPF AOT compiler and native image runner |
+| 2027-01-02 02:43:55 | [kubee-dns-cloudflare](https://crates.io/crates/kubee-dns-cloudflare) | 0.1.0 | 0 | Cloudflare DNS provider for Kubee |
+| 2027-01-02 02:45:21 | [roka-docker](https://crates.io/crates/roka-docker) | 0.3.0 | 0 | Optional local Docker Engine API adapter for the Roka rootless runtime |
+| 2027-01-02 02:46:33 | [mcb-mail-smtp](https://crates.io/crates/mcb-mail-smtp) | 0.10.0 | 0 | Single-message SMTP submission over authenticated implicit TLS for mcb Mail |
+| 2027-01-02 02:49:17 | [blocklength](https://crates.io/crates/blocklength) | 1.0.0 | 0 | The best that any error-correcting code can do with short messages: limits on i… |
+| 2027-01-02 02:50:35 | [kage-toolkit-engine](https://crates.io/crates/kage-toolkit-engine) | 4.2.1 | 0 | kage proxy engine: MITM HTTP/HTTPS/WebSocket interception and certificate handl… |
+| 2027-01-02 02:50:36 | [seutu_buildings](https://crates.io/crates/seutu_buildings) | 0.1.0 | 0 | Procedural buildings for Bevy: masses refined into walls, windows and roofs by… |
+| 2027-01-02 02:50:54 | [dyadic-view](https://crates.io/crates/dyadic-view) | 0.1.0 | 0 | Reconstruct spasim observe records at named resolutions: exact, f32, and f16. |
+| 2027-01-02 02:51:13 | [fernim-stats](https://crates.io/crates/fernim-stats) | 0.1.0 | 0 | Distributions, histograms, box plots and a Galton board for fernim |
+| 2027-01-02 02:52:18 | [anda_tts_core](https://crates.io/crates/anda_tts_core) | 0.1.0 | 0 | Pure-Rust GGUF v3 reader, Q8_0/Q4_1/F16/F32 weight expansion, and SIMD kernels… |
+| 2027-01-02 02:52:20 | [anda_tts_en](https://crates.io/crates/anda_tts_en) | 0.1.0 | 0 | Pure-Rust American English TTS frontend (en-l1-1) for anda_tts |
+| 2027-01-02 02:52:23 | [anda_tts_acoustic](https://crates.io/crates/anda_tts_acoustic) | 0.1.0 | 0 | Pure-Rust Transformer acoustic model, FiLM v1 voice adapter, and mixed-phase so… |
+| 2027-01-02 02:52:28 | [anda_tts_zh](https://crates.io/crates/anda_tts_zh) | 0.1.0 | 0 | Pure-Rust Mandarin Chinese TTS frontend (zh-l1-1) with optional neural polyphon… |
+| 2027-01-02 02:53:01 | [anda_tts](https://crates.io/crates/anda_tts) | 0.1.0 | 0 | Pure-Rust, Apache-2.0, single-speaker bilingual (Mandarin + English) streaming… |
+| 2027-01-02 02:53:55 | [kubee-provider-hetzner](https://crates.io/crates/kubee-provider-hetzner) | 0.1.0 | 0 | Hetzner Cloud provider for Kubee |
+| 2027-01-02 02:55:42 | [reddb-io-topology](https://crates.io/crates/reddb-io-topology) | 1.67.0 | 0 | Pure, zero-Tokio, zero-IO cluster topology, membership, range ownership, failur… |
+| 2027-01-02 02:55:53 | [fobwatch](https://crates.io/crates/fobwatch) | 0.1.0 | 0 | A schedule manager for Laravel for Rust, a Rust alternative to Laravel Totem |
+| 2027-01-02 02:56:33 | [zapui](https://crates.io/crates/zapui) | 0.1.0 | 0 | A small CPU-rendered GUI library that only redraws what changed |
+| 2027-01-02 02:56:38 | [mcb-mail-owner](https://crates.io/crates/mcb-mail-owner) | 0.10.0 | 0 | Owner workflows for mcb Mail accounts, drafts, delivery approvals and receipt r… |
+| 2027-01-02 02:59:53 | [photonbits](https://crates.io/crates/photonbits) | 1.0.0 | 0 | How many bits fit in a few photons: the exact capacity of pulse-position modula… |
+| 2027-01-02 03:00:23 | [kage-toolkit-session](https://crates.io/crates/kage-toolkit-session) | 4.2.1 | 0 | Personas: per-identity headers and cookie jars applied to replays, with singlef… |
+| 2027-01-02 03:01:11 | [exact-fast-split](https://crates.io/crates/exact-fast-split) | 0.1.0 | 0 | Typed split between an exact reconstruction lane and a fast NVFP4 payload lane. |
+| 2027-01-02 03:01:23 | [vultr-rs](https://crates.io/crates/vultr-rs) | 0.1.0-alpha.1 | 0 | Independent Rust SDK for the Vultr API |
+| 2027-01-02 03:02:04 | [fernim-waves](https://crates.io/crates/fernim-waves) | 0.1.0 | 0 | Fourier series of functions, spectra and the winding machine for fernim |
+| 2027-01-02 03:03:55 | [kubee-provider-mock](https://crates.io/crates/kubee-provider-mock) | 0.1.0 | 0 | In-memory cloud provider for Kubee, for tests and demos |
+| 2027-01-02 03:04:34 | [fernim](https://crates.io/crates/fernim) | 0.1.0 | 0 | Math animation engine: record a scene in Rust, render it to MP4, GIF, WebM or P… |
+| 2027-01-02 03:06:47 | [mcb-mail-host](https://crates.io/crates/mcb-mail-host) | 0.10.0 | 0 | Local mailbox and account host with the mcb-mail CLI for IMAP, SMTP and offline… |
+| 2027-01-02 03:10:32 | [kage-verdict](https://crates.io/crates/kage-verdict) | 4.2.1 | 0 | What repeated probes prove: verdicts of timing and SQL injection tests, proved… |
+| 2027-01-02 03:11:18 | [dioxus-cedar](https://crates.io/crates/dioxus-cedar) | 0.0.0 | 0 | Cedar integration for Dioxus (name reservation) |
+| 2027-01-02 03:11:19 | [dioxus-react](https://crates.io/crates/dioxus-react) | 0.0.0 | 0 | React components in Dioxus (name reservation) |
+| 2027-01-02 03:11:19 | [typstform](https://crates.io/crates/typstform) | 0.0.0 | 0 | Forms for Typst documents (name reservation) |
+| 2027-01-02 03:11:34 | [origin-tile](https://crates.io/crates/origin-tile) | 0.1.0 | 0 | Pack origin-relative NVFP4 tiles. The origin is exact. The payload is approxima… |
+| 2027-01-02 03:12:17 | [proxmox-rs](https://crates.io/crates/proxmox-rs) | 0.1.0-alpha.1 | 0 | Transport-independent Rust types for the Proxmox VE API |
+| 2027-01-02 03:13:02 | [fecmargin](https://crates.io/crates/fecmargin) | 1.0.0 | 0 | How close an error-correcting code is to failing, from what it has corrected so… |
+| 2027-01-02 03:13:56 | [kubee](https://crates.io/crates/kubee) | 0.1.0 | 0 | Library entry point of Kubee: declarative RKE2 Kubernetes clusters on cloud inf… |
+| 2027-01-02 03:16:36 | [mcb-legacy](https://crates.io/crates/mcb-legacy) | 0.10.0 | 0 | Offline inventory of legacy mcbtodo backups, mailbox copies and document collec… |
+| 2027-01-02 03:17:30 | [tpm-seal](https://crates.io/crates/tpm-seal) | 0.1.1 | 0 | Seals a small secret with a TPM 2.0, over an encrypted session |
+| 2027-01-02 03:18:00 | [consigliere-cli](https://crates.io/crates/consigliere-cli) | 0.1.1 | 0 | A launcher that gives each service its connection to the secrets broker |
 
 ## Data source
 

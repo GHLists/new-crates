@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T02:20:25.624225Z,kage-shardx,4.2.1,0,0,https://github.com/bitbytelabio/kage,"Kage's fork of noruma-shardx (ShardX anti-detect engine launcher): launches without side traffic through the profile's proxy, behind an engine-provider seam"
+2027-01-02T02:25:36.423353Z,marque,0.1.0,0,0,https://github.com/knitli/notmarque,"Track text spans, cursor positions and derivation across edits"
+2027-01-02T02:26:34.371064Z,mcb-mail-google,0.10.0,0,0,https://github.com/MCB-SMART-BOY/mcb-mail,Google desktop OAuth authorization and account verification for mcb Mail
+2027-01-02T02:27:31.990726Z,irsa,1.0.0,0,0,https://github.com/fernandodilland/irsa,"How many devices can share a channel without taking turns, if each one repeats its packet and the receiver cancels collisions"
+2027-01-02T02:28:31.050238Z,fernim-physics,0.1.0,0,0,https://github.com/thaleoo/fernim,"Collisions, light and electric charges for fernim"
+2027-01-02T02:30:31.744854Z,kage-browser,4.2.1,0,0,https://github.com/bitbytelabio/kage,"Kage browser profiles on kage-shardx: launch through the capture proxy with CA trust, a CDP client, cookies/storage and a WebAuthn virtual-authenticator bridge"
+2027-01-02T02:35:15.119794Z,kubee-hcloud-api,0.1.0,0,0,https://github.com/RemiKalbe/kubee,"Client for the Hetzner Cloud API, generated from Hetzner's OpenAPI specification"
+2027-01-02T02:35:17.633081Z,kubee-node,0.1.0,0,0,https://github.com/RemiKalbe/kubee,"The program Kubee installs on its nodes: updates the operating system, checks the node after the reboot and rolls a broken update back"
+2027-01-02T02:35:19.703744Z,kubee-ssh,0.1.0,0,0,https://github.com/RemiKalbe/kubee,"Asynchronous SSH client built on russh, used by Kubee"
+2027-01-02T02:35:21.847971Z,kubee-state,0.1.0,0,0,https://github.com/RemiKalbe/kubee,"Document storage on S3-compatible object storage with optimistic concurrency, used by Kubee"
+2027-01-02T02:35:24.60117Z,kubee-core,0.1.0,0,0,https://github.com/RemiKalbe/kubee,"Core of Kubee: cluster definitions, the planner and the engines that create a Kubernetes cluster"
+2027-01-02T02:36:34.13383Z,mcb-mail-imap,0.10.0,0,0,https://github.com/MCB-SMART-BOY/mcb-mail,IMAP client for fetching mail and managing mailboxes over implicit TLS in mcb Mail
+2027-01-02T02:38:31.856899Z,cop1,1.0.0,0,0,https://github.com/fernandodilland/cop1,"The procedure that delivers commands to a spacecraft in order, without gaps or repeats: both ends of COP-1, from CCSDS 232.1-B-2"
+2027-01-02T02:40:24.989656Z,fernim-rubik,0.1.0,0,0,https://github.com/thaleoo/fernim,The cube of Rubik for fernim
+2027-01-02T02:40:25.712067Z,kage-sys,4.2.1,0,0,https://github.com/bitbytelabio/kage,The few OS calls kage needs that take unsafe code (macOS pf state lookup)
+2027-01-02T02:40:37.196366Z,constraint-tile,0.1.0,0,0,https://github.com/SuperInstance/constraint-tile,Compare an exact constraint boundary with an NVFP4 pack of the same values.
+2027-01-02T02:41:39.613007Z,routeros-rs,0.1.0-alpha.1,0,0,https://github.com/routeros-rs/routeros-rs,Independent Rust SDK for the MikroTik RouterOS REST API
+2027-01-02T02:42:04.668008Z,llvmbpf-compiler,0.1.0,0,0,https://github.com/eunomia-bpf/llvmbpf,Pure Rust eBPF to LLVM IR and native object compiler
+2027-01-02T02:42:06.320573Z,llvmbpf-runtime,0.1.0,0,0,https://github.com/eunomia-bpf/llvmbpf,Linux loader and C ABI for trusted llvmbpf native images
+2027-01-02T02:42:09.000713Z,llvmbpf-cli,0.1.0,0,0,https://github.com/eunomia-bpf/llvmbpf,Command-line eBPF AOT compiler and native image runner
+2027-01-02T02:43:55.980285Z,kubee-dns-cloudflare,0.1.0,0,0,https://github.com/RemiKalbe/kubee,Cloudflare DNS provider for Kubee
+2027-01-02T02:45:21.171643Z,roka-docker,0.3.0,0,0,https://github.com/tako-sh/roka,Optional local Docker Engine API adapter for the Roka rootless runtime
+2027-01-02T02:46:33.580347Z,mcb-mail-smtp,0.10.0,0,0,https://github.com/MCB-SMART-BOY/mcb-mail,Single-message SMTP submission over authenticated implicit TLS for mcb Mail
+2027-01-02T02:49:17.66068Z,blocklength,1.0.0,0,0,https://github.com/fernandodilland/blocklength,"The best that any error-correcting code can do with short messages: limits on its error, its length and the signal that it needs"
+2027-01-02T02:50:35.089823Z,kage-toolkit-engine,4.2.1,0,0,https://github.com/bitbytelabio/kage,kage proxy engine: MITM HTTP/HTTPS/WebSocket interception and certificate handling (go-mitmproxy v1.9.2 semantics)
+2027-01-02T02:50:36.522802Z,seutu_buildings,0.1.0,0,0,https://github.com/seutu/seutu_buildings,"Procedural buildings for Bevy: masses refined into walls, windows and roofs by rules in RON files"
+2027-01-02T02:50:54.545975Z,dyadic-view,0.1.0,0,0,https://github.com/SuperInstance/dyadic-view,"Reconstruct spasim observe records at named resolutions: exact, f32, and f16."
+2027-01-02T02:51:13.51978Z,fernim-stats,0.1.0,0,0,https://github.com/thaleoo/fernim,"Distributions, histograms, box plots and a Galton board for fernim"
+2027-01-02T02:52:18.330753Z,anda_tts_core,0.1.0,0,0,https://github.com/ldclabs/anda-tts,"Pure-Rust GGUF v3 reader, Q8_0/Q4_1/F16/F32 weight expansion, and SIMD kernels for anda_tts"
+2027-01-02T02:52:20.57207Z,anda_tts_en,0.1.0,0,0,https://github.com/ldclabs/anda-tts,Pure-Rust American English TTS frontend (en-l1-1) for anda_tts
+2027-01-02T02:52:23.823277Z,anda_tts_acoustic,0.1.0,0,0,https://github.com/ldclabs/anda-tts,"Pure-Rust Transformer acoustic model, FiLM v1 voice adapter, and mixed-phase source-filter vocoder for anda_tts"
+2027-01-02T02:52:28.495542Z,anda_tts_zh,0.1.0,0,0,https://github.com/ldclabs/anda-tts,Pure-Rust Mandarin Chinese TTS frontend (zh-l1-1) with optional neural polyphone & prosody Transformer for anda_tts
+2027-01-02T02:53:01.261853Z,anda_tts,0.1.0,0,0,https://github.com/ldclabs/anda-tts,"Pure-Rust, Apache-2.0, single-speaker bilingual (Mandarin + English) streaming neural TTS engine for Anda Bot."
+2027-01-02T02:53:55.976453Z,kubee-provider-hetzner,0.1.0,0,0,https://github.com/RemiKalbe/kubee,Hetzner Cloud provider for Kubee
+2027-01-02T02:55:42.423032Z,reddb-io-topology,1.67.0,0,0,https://github.com/reddb-io/reddb,"Pure, zero-Tokio, zero-IO cluster topology, membership, range ownership, failure-domain, partitioning, routing, and placement domain authority for RedDB."
+2027-01-02T02:55:53.775151Z,fobwatch,0.1.0,0,0,https://github.com/UpdevUK/fobwatch,"A schedule manager for Laravel for Rust, a Rust alternative to Laravel Totem"
+2027-01-02T02:56:33.25818Z,zapui,0.1.0,0,0,,A small CPU-rendered GUI library that only redraws what changed
+2027-01-02T02:56:38.296568Z,mcb-mail-owner,0.10.0,0,0,https://github.com/MCB-SMART-BOY/mcb-mail,"Owner workflows for mcb Mail accounts, drafts, delivery approvals and receipt recovery"
+2027-01-02T02:59:53.955858Z,photonbits,1.0.0,0,0,https://github.com/fernandodilland/photonbits,How many bits fit in a few photons: the exact capacity of pulse-position modulation when light is counted photon by photon
+2027-01-02T03:00:23.829383Z,kage-toolkit-session,4.2.1,0,0,https://github.com/bitbytelabio/kage,"Personas: per-identity headers and cookie jars applied to replays, with singleflight refresh macros"
+2027-01-02T03:01:11.757279Z,exact-fast-split,0.1.0,0,0,https://github.com/SuperInstance/exact-fast-split,Typed split between an exact reconstruction lane and a fast NVFP4 payload lane.
+2027-01-02T03:01:23.263995Z,vultr-rs,0.1.0-alpha.1,0,0,https://github.com/vultr-rs/vultr-rs,Independent Rust SDK for the Vultr API
+2027-01-02T03:02:04.037825Z,fernim-waves,0.1.0,0,0,https://github.com/thaleoo/fernim,"Fourier series of functions, spectra and the winding machine for fernim"
+2027-01-02T03:03:55.362524Z,kubee-provider-mock,0.1.0,0,0,https://github.com/RemiKalbe/kubee,"In-memory cloud provider for Kubee, for tests and demos"
+2027-01-02T03:04:34.533325Z,fernim,0.1.0,0,0,https://github.com/thaleoo/fernim,"Math animation engine: record a scene in Rust, render it to MP4, GIF, WebM or PNG"
+2027-01-02T03:06:47.631157Z,mcb-mail-host,0.10.0,0,0,https://github.com/MCB-SMART-BOY/mcb-mail,"Local mailbox and account host with the mcb-mail CLI for IMAP, SMTP and offline imports"
+2027-01-02T03:10:32.34955Z,kage-verdict,4.2.1,0,0,https://github.com/bitbytelabio/kage,"What repeated probes prove: verdicts of timing and SQL injection tests, proved with Verus"
+2027-01-02T03:11:18.448965Z,dioxus-cedar,0.0.0,0,0,,Cedar integration for Dioxus (name reservation)
+2027-01-02T03:11:19.166371Z,dioxus-react,0.0.0,0,0,,React components in Dioxus (name reservation)
+2027-01-02T03:11:19.818926Z,typstform,0.0.0,0,0,,Forms for Typst documents (name reservation)
+2027-01-02T03:11:34.420158Z,origin-tile,0.1.0,0,0,https://github.com/SuperInstance/origin-tile,Pack origin-relative NVFP4 tiles. The origin is exact. The payload is approximate.
+2027-01-02T03:12:17.313337Z,proxmox-rs,0.1.0-alpha.1,0,0,https://github.com/proxmox-rs/proxmox-rs,Transport-independent Rust types for the Proxmox VE API
+2027-01-02T03:13:02.962084Z,fecmargin,1.0.0,0,0,https://github.com/fernandodilland/fecmargin,"How close an error-correcting code is to failing, from what it has corrected so far"
+2027-01-02T03:13:56.329408Z,kubee,0.1.0,0,0,https://github.com/RemiKalbe/kubee,Library entry point of Kubee: declarative RKE2 Kubernetes clusters on cloud infrastructure
+2027-01-02T03:16:36.401325Z,mcb-legacy,0.10.0,0,0,https://github.com/MCB-SMART-BOY/mcb-mail,"Offline inventory of legacy mcbtodo backups, mailbox copies and document collections"
+2027-01-02T03:17:30.219717Z,tpm-seal,0.1.1,0,0,https://github.com/oguzbilgener/consigliere,"Seals a small secret with a TPM 2.0, over an encrypted session"
+2027-01-02T03:18:00.065214Z,consigliere-cli,0.1.1,0,0,https://github.com/oguzbilgener/consigliere,A launcher that gives each service its connection to the secrets broker
