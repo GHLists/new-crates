@@ -1,0 +1,101 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T13:20:45.115615Z,omochabox-bot,0.2.0,0,0,https://github.com/lovelygenerator/omochabox,"Computer opponents for omochabox games: one shape for bots, lookahead search, and strength and style as data"
+2027-01-02T13:22:22.77393Z,pressa-screen,0.1.0,0,0,https://github.com/gsoultan/pressa,"Lossless screen-sharing compression: changed tiles, scroll copies, a tile cache and context-coded pixels"
+2027-01-02T13:23:46.538802Z,pressa,0.1.0,0,0,https://github.com/gsoultan/pressa,A fast lossless compression library and tool
+2027-01-02T13:26:10.463101Z,effect-stm-delegation,0.1.0,0,0,https://github.com/ytakano/effect_stm,Synchronous and asynchronous transaction delegation for EffectSTM
+2027-01-02T13:26:58.910002Z,karina,0.0.1,0,0,https://github.com/ariesdevil/karina,"High-performance shared-nothing async runtime and server framework for Linux io_uring, inspired by Seastar."
+2027-01-02T13:27:01.863391Z,yoona,0.0.1,0,0,,Yoona — upcoming Rust systems library.
+2027-01-02T13:27:49.528631Z,hatate_wire_datagram,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/hatate,HTTP/3 datagram payloads and the SETTINGS_H3_DATAGRAM setting (RFC 9297)
+2027-01-02T13:30:07.809128Z,trel-codegen,0.1.0,0,0,https://github.com/Yunshiro/trel,"Generate deterministic Rust apps, capability manifests and tests from Trel specs."
+2027-01-02T13:33:21.203992Z,katar,0.1.0,0,0,https://github.com/maslenn1koff/katar,portable simd abstraction with runtime dispatch.
+2027-01-02T13:34:03.801114Z,chanx-grpc,201.1.0,0,0,https://github.com/chanx-dev/chanx-rs,Serve chanx consumers over gRPC with tonic: the same JSON frames on one bidirectional stream
+2027-01-02T13:36:15.717166Z,effect-stm,0.1.0,0,0,https://github.com/ytakano/effect_stm,Bounded software transactional memory with a checked transaction DSL
+2027-01-02T13:36:40.665721Z,nudge-autocomplete,1.0.3,0,0,https://github.com/SciNoLimits/Nudge,"Popup autocomplete and inline documentation for bash, zsh, and fish"
+2027-01-02T13:37:19.596352Z,solarix-macros,0.3.0,0,0,,Solarix rsx! procedural macro
+2027-01-02T13:39:00.886742Z,hatate_wire_web_transport,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/hatate,"WebTransport over HTTP/3 settings, stream headers and error codes (draft-ietf-webtrans-http3-17)"
+2027-01-02T13:39:26.865803Z,origami-macros,0.6.0-alpha.1,0,0,https://github.com/hold-my-keyboard/origami,"Procedural macros for Origami: #[element] automatic hook derivation, #[track] change tracking, and declarative view! trees."
+2027-01-02T13:40:47.992448Z,origami-ui,0.6.0-alpha.1,0,0,https://github.com/hold-my-keyboard/origami,"GPU-accelerated CSS, layout, animation, custom-element UI engine, HTML pack, Tailwind JIT, actions, reactive runtime, and dev hot-reload."
+2027-01-02T13:41:42.013015Z,origami-check,0.6.0-alpha.1,0,0,https://github.com/hold-my-keyboard/origami,"The build step of Origami documents: packs the sources, checks them against the whole schema, validates element CSS"
+2027-01-02T13:41:48.611771Z,origami-kit,0.6.0-alpha.1,0,0,https://github.com/hold-my-keyboard/origami,"Desktop widget kit, symbolic GPU icon pack, virtualized collections, live DevTools inspector, and IDE/studio workbench pack for Origami."
+2027-01-02T13:42:48.347263Z,origami-app,0.6.0-alpha.1,0,0,https://github.com/hold-my-keyboard/origami,"Turnkey multi-window desktop application host for Origami: backend-agnostic WindowAdapter, high-Hz pointer coalescing, HostRequest router, zero-CPU-idle WakePlan, and cross-window drag/tear-off suppo…"
+2027-01-02T13:43:28.589533Z,wordsieve,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/wordsieve,"Spell checking and fast suggestions with Hunspell dictionaries. A drop-in replacement for the spellbook crate 0.4 with no dependencies, no unsafe, no_std."
+2027-01-02T13:43:50.763912Z,ucslabs-asr-core,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR core: errors, capability discovery, lifecycle state machine, telemetry events"
+2027-01-02T13:43:53.107386Z,ucslabs-asr-inspect,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR compiled-artefact inspection: ELF, PE and Mach-O hardening properties"
+2027-01-02T13:43:54.008836Z,ucslabs-asr-memory,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR memory: owned secret buffers, zeroisation, memory locking, guard pages, secret memory, allocation limits, dump suppression"
+2027-01-02T13:43:54.358408Z,ucslabs-asr-primitives,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR primitives without keys: SHA-384 and the operating system's CSPRNG, with no signing, encryption or key-derivation code"
+2027-01-02T13:43:54.738123Z,pageful,0.1.0,0,0,https://github.com/jsoma/pageful,"Read a PDF page into letters, words, lines and boxes."
+2027-01-02T13:43:54.844588Z,ucslabs-asr-vault-protocol,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR vault protocol: the frames between a product and its vault process, and the product's side of the socket"
+2027-01-02T13:44:32.453278Z,trel-platform-windows,0.1.0,0,0,https://github.com/Yunshiro/trel,Windows desktop platform integration primitives for native Trel hosts.
+2027-01-02T13:44:35.091515Z,tako-rs-proto,3.0.0-rc.1,0,0,https://github.com/rust-dd/tako,Internal runtime-independent protocol engines for tako-rs. Use the `tako-rs` umbrella crate instead.
+2027-01-02T13:44:37.425379Z,tako-rs-io,3.0.0-rc.1,0,0,https://github.com/rust-dd/tako,"Internal bodies, timers and HTTP connections on Tokio and Compio for tako-rs. Use the `tako-rs` umbrella crate instead."
+2027-01-02T13:44:46.633962Z,tako-rs-grpc,3.0.0-rc.1,0,0,https://github.com/rust-dd/tako,Internal gRPC implementation for tako-rs. Use the `tako-rs` umbrella crate instead.
+2027-01-02T13:44:48.869362Z,tako-rs-ws,3.0.0-rc.1,0,0,https://github.com/rust-dd/tako,Internal WebSocket implementation for tako-rs. Use the `tako-rs` umbrella crate instead.
+2027-01-02T13:44:53.158818Z,tako-rs-graphql,3.0.0-rc.1,0,0,https://github.com/rust-dd/tako,Internal GraphQL implementation for tako-rs. Use the `tako-rs` umbrella crate instead.
+2027-01-02T13:46:15.198853Z,totem,0.2.4,0,0,https://github.com/proulxdev/totem,Build-time .rbxm prefab links for Rojo without Roblox Packages or runtime scripts
+2027-01-02T13:47:31.130181Z,buff-lang,0.2.0,0,0,https://github.com/LORAY-guy/Buff,A programming language for games that compiles to fast native code
+2027-01-02T13:47:51.747164Z,hatate_connection,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/hatate,HTTP/3 connection driver and request and response handles over a QUIC interface (RFC 9114)
+2027-01-02T13:48:00.68371Z,sdrconnect,0.1.0,0,0,https://github.com/orottier/sdrplay-rs,WebSocket client for SDRconnect and nRSP-ST receivers
+2027-01-02T13:48:23.506731Z,birdr-rs,0.1.0-alpha.2,0,0,https://github.com/birdr-rs/birdr-rs,Independent Rust SDK for the Vultr API
+2027-01-02T13:48:30.83922Z,lunecrypto-core,1.1.1,0,0,https://github.com/lune-rs/lunecrypto,"Core types of lunecrypto: errors, secrets, typed keys, algorithm traits and wire formats. Use the `lunecrypto` crate."
+2027-01-02T13:48:34.395726Z,lunecrypto-backend-rustcrypto,1.1.1,0,0,https://github.com/lune-rs/lunecrypto,RustCrypto backend of lunecrypto. Use the `lunecrypto` crate.
+2027-01-02T13:48:36.102827Z,lunecrypto-mls,1.1.1,0,0,https://github.com/lune-rs/lunecrypto,"MLS (RFC 9420) groups of lunecrypto, over openmls. Use the `lunecrypto` crate with the feature `mls`."
+2027-01-02T13:48:37.70736Z,lunecrypto-session,1.1.1,0,0,https://github.com/lune-rs/lunecrypto,End-to-end 1:1 sessions of lunecrypto (PQXDH and the Double Ratchet). Use the `lunecrypto` crate with the feature `session`.
+2027-01-02T13:48:41.790607Z,lunecrypto,1.1.1,0,0,https://github.com/lune-rs/lunecrypto,"Cryptography that is hard to misuse: encryption, hashing, passwords, post-quantum signatures and key exchange, with optional end-to-end sessions and MLS groups."
+2027-01-02T13:49:37.392411Z,ruflow-core,0.1.0,0,0,https://github.com/cecinuga/ru-flow,"Entities, errors, search DSL and store interfaces for ru-flow, an MLflow-compatible experiment tracker"
+2027-01-02T13:49:40.8978Z,ruflow-store,0.1.0,0,0,https://github.com/cecinuga/ru-flow,SQLite tracking/registry store (MLflow-compatible schema) and local artifact repository for ru-flow
+2027-01-02T13:49:41.581504Z,origami-tessera,0.6.0-alpha.1,0,0,https://github.com/hold-my-keyboard/origami,"Turnkey Tessera image and inline-SVG bridge for Origami and origami-app, sharing Origami's encre fonts for SVG text."
+2027-01-02T13:49:43.548279Z,ruflow-client,0.1.0,0,0,https://github.com/cecinuga/ru-flow,Rust client for MLflow-compatible tracking servers: MlflowClient + fluent run API (ru-flow)
+2027-01-02T13:49:44.80546Z,ruflow-server,0.1.0,0,0,https://github.com/cecinuga/ru-flow,"MLflow-compatible REST tracking server (tracking, registry, artifacts, traces) for ru-flow"
+2027-01-02T13:49:49.628436Z,ruflow-ui,0.1.0,0,0,https://github.com/cecinuga/ru-flow,"Native desktop UI for ru-flow, an MLflow-compatible experiment tracker (egui, no browser)"
+2027-01-02T13:53:32.75151Z,recto,0.1.0,0,0,https://github.com/MadeByADuck/recto,A simple 2d game framework to render rotated rectangles and handle input.
+2027-01-02T13:54:22.7483Z,ucslabs-asr-crypto,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR software crypto provider: AES-256-GCM-SIV, SHA-384, HMAC/HKDF-SHA-384, ML-DSA-87, SLH-DSA-SHA2-256s, ML-KEM-1024, Argon2id"
+2027-01-02T13:55:04.4633Z,wataridori-core,0.6.0,0,0,https://github.com/RiceaRaul/wataridori,"Operations, traits and runner of the wataridori library, without any database driver"
+2027-01-02T13:55:07.890546Z,wataridori-macros,0.6.0,0,0,https://github.com/RiceaRaul/wataridori,Macros of the wataridori library
+2027-01-02T13:55:16.98144Z,wataridori-conformance,0.6.0,0,0,https://github.com/RiceaRaul/wataridori,Checks that a provider of the wataridori library does what the library promises
+2027-01-02T13:55:24.304979Z,wataridori-sqlx,0.6.0,0,0,https://github.com/RiceaRaul/wataridori,"SQLite, PostgreSQL and MySQL providers of the wataridori library"
+2027-01-02T13:55:31.250663Z,wataridori-cli,0.6.0,0,0,https://github.com/RiceaRaul/wataridori,Command line of the wataridori library
+2027-01-02T13:56:59.190955Z,trel-render-wgpu,0.1.0,0,0,https://github.com/Yunshiro/trel,Self-hosted wgpu/Taffy/cosmic-text native renderer for Trel semantic trees.
+2027-01-02T13:58:27.192324Z,wlq,0.2.0,0,0,https://github.com/rotkonetworks/wlq,Remote into your Omarchy / Hyprland Wayland desktop over WebTransport/QUIC (native X11/Wayland client + embedded browser client)
+2027-01-02T13:58:29.74571Z,hatate_connection_extended_connect,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/hatate,Extended CONNECT negotiation and request handling for HTTP/3 (RFC 9220)
+2027-01-02T13:59:18.886621Z,prox-rs,0.1.0-alpha.3,0,0,https://github.com/prox-rs/prox-rs,Transport-independent Rust types for the Proxmox VE API
+2027-01-02T14:03:07.388858Z,ruflow,0.1.0,0,0,https://github.com/cecinuga/ru-flow,"MLflow-compatible experiment tracker: tracking server, native desktop UI and CLI in one binary"
+2027-01-02T14:03:34.595016Z,madder-tables,0.1.0,0,0,https://github.com/jsoma/madder,"PDF and OCR table layout, guide, and extraction engine."
+2027-01-02T14:04:47.547538Z,ucslabs-asr-policy,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR security policy: versioned schema, product profiles, signed policies, no-weakening rule"
+2027-01-02T14:05:22.622695Z,sub-tensorpack-core,0.3.1,0,0,https://git.exil.es/algo/SubTensorPack,"SubTensorPack: no_std + alloc GEMM-aligned lossless rANS, exponent-mantissa split, MX-native VQ, and multiplier-free KV tensor codec"
+2027-01-02T14:05:56.225035Z,wataridori-mssql,0.6.0,0,0,https://github.com/RiceaRaul/wataridori,SQL Server provider of the wataridori library
+2027-01-02T14:06:55.033594Z,fuyu-view,0.1.0,0,0,https://github.com/TixXin/fuyu,Types of the UI tree a Fuyu plugin sends to the app
+2027-01-02T14:06:58.75522Z,fuyu-api,0.1.0,0,0,https://github.com/TixXin/fuyu,"Base of Fuyu plugin contracts: services, errors and host messages"
+2027-01-02T14:07:02.95777Z,fuyu-plugin,0.1.0,0,0,https://github.com/TixXin/fuyu,Write Fuyu plugins in Rust
+2027-01-02T14:07:07.227849Z,fuyu-system-base,0.1.0,0,0,https://github.com/TixXin/fuyu,"Fuyu system contracts: Blobs, timers and OS permissions"
+2027-01-02T14:07:09.796632Z,fuyu-libs-edits,0.1.0,0,0,https://github.com/TixXin/fuyu,Small edits to somebody else's settings file that keep its comments and layout
+2027-01-02T14:07:51.363917Z,hatate_connection_datagram,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/hatate,HTTP Datagrams on the request streams of an HTTP/3 connection (RFC 9297)
+2027-01-02T14:07:58.26568Z,amane,0.1.4,0,0,https://github.com/MystiaFin/amane,A framework for building Wayland desktop shells purely in Rust
+2027-01-02T14:08:50.852081Z,trel-cli,0.1.0,0,0,https://github.com/Yunshiro/trel,"CLI toolchain for Trel apps: scaffold, generate, check, test and interactive preview."
+2027-01-02T14:10:25.178748Z,lunethreads,0.1.0,0,0,https://github.com/lune-rs/lunethreads,Global allocator with per-thread slabs for blocks of up to 128 KiB and a fallback allocator for the rest
+2027-01-02T14:10:50.906579Z,rosalyn-rs,0.1.0-alpha.3,0,0,https://github.com/rosalyn-rs/rosalyn-rs,Independent Rust SDK for the MikroTik RouterOS REST API
+2027-01-02T14:12:00.673778Z,rustscape-units,0.1.0,0,0,https://github.com/vanedaltro/rustscape,"Physical dimensions, units and conversion for rustscape"
+2027-01-02T14:12:02.847759Z,rustscape-ir,0.1.0,0,0,https://github.com/vanedaltro/rustscape,Language-neutral equation model for rustscape
+2027-01-02T14:12:05.19881Z,rustscape-compile,0.1.0,0,0,https://github.com/vanedaltro/rustscape,"Structural analysis, index reduction and simplification for rustscape"
+2027-01-02T14:12:07.490481Z,rustscape-digital,0.1.0,0,0,https://github.com/vanedaltro/rustscape,"Event-driven digital engine with four-state logic, and waveform files (an internal part of rustscape)"
+2027-01-02T14:12:09.716935Z,rustscape-pkg,0.1.0,0,0,https://github.com/vanedaltro/rustscape,"Packages of models with versions, checksums and a lock file (an internal part of rustscape)"
+2027-01-02T14:12:42.086226Z,lune-ui-core,0.8.5,0,0,https://github.com/lune-rs/luneui,"Pure core of the glass UI toolkit: painter, display list, widgets, theme and the seam types; no GPU, window or text-shaping dependency"
+2027-01-02T14:13:22.29838Z,klinegp-agg,0.10.0,0,0,https://github.com/pengwow/KLineGP,Tick-to-OHLCV aggregation for KLineGP with fixed-duration and calendar buckets.
+2027-01-02T14:14:00.70561Z,catenin-core,0.4.1,0,0,https://github.com/irylex-ai/catenin,"Renderer-agnostic semantic UI platform core, tokens, errors, and backend SPI for Catenin."
+2027-01-02T14:14:13.610305Z,ray-rust-core-macros-impl,0.2.0,0,0,https://github.com/arminhammer/ray-rust-core,Macro expansion logic for ray-rust-core actors and tasks
+2027-01-02T14:14:13.835172Z,ray-rust-core-sys,0.2.0,0,0,https://github.com/arminhammer/ray-rust-core,C++ bindings for Ray tasks and actors used by ray-rust-core
+2027-01-02T14:14:14.802566Z,ray-rust-core-macros,0.2.0,0,0,https://github.com/arminhammer/ray-rust-core,Actor and task attribute macros for ray-rust-core
+2027-01-02T14:14:16.469864Z,ray-rust-core,0.2.0,0,0,https://github.com/arminhammer/ray-rust-core,"Typed Rust actors and tasks on Ray, with no Python"
+2027-01-02T14:15:01.08026Z,catenin-base,0.4.1,0,0,https://github.com/irylex-ai/catenin,Renderer-agnostic base semantic component contracts and text boundary engine for Catenin.
+2027-01-02T14:15:14.045866Z,ucslabs-asr-policy-tool,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR policy tool: validate, sign offline and verify product security policies"
+2027-01-02T14:15:50.351871Z,ll2-core,1.5.0,0,0,https://github.com/hakuturu583/simple_lanelet2,Core data model and geometry for a Lanelet2-compatible library
+2027-01-02T14:15:54.422543Z,ll2-projection,1.5.0,0,0,https://github.com/hakuturu583/simple_lanelet2,Geodetic projections for a Lanelet2-compatible library
+2027-01-02T14:16:01.182654Z,ll2-traffic-rules,1.5.0,0,0,https://github.com/hakuturu583/simple_lanelet2,Traffic rules for a Lanelet2-compatible library
+2027-01-02T14:16:05.365407Z,catenin-base-gpui,0.4.1,0,0,https://github.com/irylex-ai/catenin,GPUI 0.3.0 production backend adapter for Catenin core and base components.
+2027-01-02T14:16:08.126703Z,ll2-io,1.5.0,0,0,https://github.com/hakuturu583/simple_lanelet2,OSM map reading and writing for a Lanelet2-compatible library
+2027-01-02T14:16:13.060525Z,ll2-matching,1.5.0,0,0,https://github.com/hakuturu583/simple_lanelet2,Matching objects to lanelets for a Lanelet2-compatible library
+2027-01-02T14:16:22.874974Z,wataridori-oracle,0.6.0,0,0,https://github.com/RiceaRaul/wataridori,Oracle provider of the wataridori library
+2027-01-02T14:16:38.543944Z,catenin-base-headless,0.4.1,0,0,https://github.com/irylex-ai/catenin,Deterministic headless test backend for Catenin.
+2027-01-02T14:17:24.242522Z,fuyu-contracts-agents,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu contracts between plugins: agents
+2027-01-02T14:17:51.539875Z,hatate_connection_web_transport,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/hatate,"WebTransport sessions, streams and datagrams over HTTP/3 (draft-ietf-webtrans-http3-17)"
+2027-01-02T14:18:08.15921Z,structurizr-parser,0.1.0,0,0,https://github.com/satz-rs/structurizr-parser,Located syntax and semantic validation for a Structurizr DSL subset
+2027-01-02T14:18:13.303009Z,catenin-gpui-family,0.4.1,0,0,https://github.com/irylex-ai/catenin,Application-facing facade crate and version anchor for the Catenin GPUI backend family.
