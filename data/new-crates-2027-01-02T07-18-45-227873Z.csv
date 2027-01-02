@@ -1,0 +1,79 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T06:20:48.004719Z,foundation_deployment_aws,0.0.1,0,0,https://github.com/ewe-studios/ewe_platform,Amazon Web Services (AWS) deployment providers for Foundation
+2027-01-02T06:22:09.910294Z,xenolith-lang-markdown,0.3.0,0,0,https://github.com/pr0d1r2/xenolith,"Markdown support for xenolith: code blocks holding shell, as sites for library callers"
+2027-01-02T06:22:19.129981Z,kagari-hir,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,High-level intermediate representation for Kagari
+2027-01-02T06:22:31.606913Z,mcpref-subscriptions,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,Tells clients what changed
+2027-01-02T06:23:28.896252Z,thesportsdbcom,0.1.0,0,0,https://github.com/pilgrimagesoftware/thesportsdbcom.rs,Rust library for the TheSportsDB API
+2027-01-02T06:23:43.245666Z,rnkit-gpu,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"RNKit GPU viewport mapping, frame scheduling and renderer integration"
+2027-01-02T06:23:54.103623Z,laravel-harmony-modules-macros,0.5.0,1,1,https://github.com/outafrica/laravel-harmony-modules,The migrations! macro of laravel-harmony-modules
+2027-01-02T06:24:25.391465Z,mcpref-telemetry,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,"Traces for OpenTelemetry, and an endpoint for metrics"
+2027-01-02T06:24:31.118101Z,laravel-harmony-modules,0.5.0,0,0,https://github.com/outafrica/laravel-harmony-modules,"Modules for Laravel Rust apps, beside modules in PHP and Go"
+2027-01-02T06:24:39.480048Z,sportdbdev,0.1.0,0,0,https://github.com/pilgrimagesoftware/sportdbdev.rs,Rust library for the sportdb.dev API
+2027-01-02T06:26:04.356587Z,ngui,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,Retained-mode GUI framework on GPUX
+2027-01-02T06:27:31.16474Z,easyecs-sys,4.8.0,0,0,https://github.com/JasonXuDeveloper/EasyEcs,"The fixed C functions of EasyEcs.Native: a C# EasyEcs world published as a Native AOT library, driven from Rust"
+2027-01-02T06:27:36.138232Z,easyecs,4.8.0,0,0,https://github.com/JasonXuDeveloper/EasyEcs,A safe API over easyecs-sys: the world of a C# EasyEcs project published as a Native AOT library
+2027-01-02T06:27:39.97821Z,ancode,0.1.0,0,0,https://github.com/fernandodilland/ancode,"Experimental: numbers that show if a bit of them changed, or if a sum or a product went wrong"
+2027-01-02T06:27:51.453404Z,sakuya_datagram_routing_v1,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Route incoming UDP datagrams to candidate QUIC connections and arbitrate delivery
+2027-01-02T06:28:51.174556Z,arrow-text-codecs-core,0.1.0,0,0,https://github.com/ddimm/arrow-text-codecs,"Pure Rust core: registry, encode/decode logic, Arrow array types."
+2027-01-02T06:29:38.115039Z,jsontint,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/jsontint,"Pretty-print JSON with terminal colours. Gives the output of the colored_json crate 5.0, without dependencies for JSON text, without unsafe, with a no_std core."
+2027-01-02T06:29:49.920401Z,gix-reqwest,0.1.0,0,0,https://github.com/GitoxideLabs/gitoxide,"An HTTP client with patches for gitoxide, maintained as a fork of reqwest."
+2027-01-02T06:32:09.737574Z,kagari-format,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Source formatter for Kagari
+2027-01-02T06:32:29.489054Z,vita-ratatui,0.1.0,0,0,https://github.com/jackmacqueen/vita-ratatui,"Ratatui backend and app kit for the PS Vita, drawn with vita2d"
+2027-01-02T06:33:42.480908Z,rnkit-game-android,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Native GPU view for RNKit games on Android
+2027-01-02T06:33:53.049928Z,gesso-gpu-shaders,0.1.0-alpha.1,0,0,https://github.com/hold-my-keyboard/gesso-gpu,"Shaders as data for gesso-gpu: units, layouts, keys, the shader pack reader and writer, and the compiler from WGSL to SPIR-V"
+2027-01-02T06:34:08.215091Z,holy-derive,0.2.2,0,0,https://github.com/KBVE/kbve,"Derive macros for the holy crate. Use holy, not this crate directly."
+2027-01-02T06:34:11.427002Z,billhook,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/billhook,"Removes the edges of a Graphviz DOT graph that longer paths already imply (transitive reduction, the job of tred) and leaves the rest of the text as it was. A DOT reader and writer, a library and a p…"
+2027-01-02T06:34:13.792955Z,gesso-gpu-core,0.1.0-alpha.1,0,0,https://github.com/hold-my-keyboard/gesso-gpu,"The types, descriptors, limits and shader reports both backends of gesso-gpu share"
+2027-01-02T06:34:31.283786Z,gesso-gpu-capi,0.1.0-alpha.1,0,0,https://github.com/hold-my-keyboard/gesso-gpu,"The C structs of gesso-gpu, for a program that lends it a Vulkan device"
+2027-01-02T06:34:57.209433Z,moru-types,0.1.0,0,0,https://github.com/nanticj/moru-types,"Rust library for exact values: decimal numbers, rounding, timestamps and civil dates, with no I/O."
+2027-01-02T06:35:03.952149Z,gesso-gpu-wgpu,0.1.0-alpha.1,0,0,https://github.com/hold-my-keyboard/gesso-gpu,"The wgpu backend of gesso-gpu: Metal, Direct3D 12, Vulkan and the browser through wgpu 30"
+2027-01-02T06:35:27.819791Z,gesso-gpu-vulkan,0.1.0-alpha.1,0,0,https://github.com/hold-my-keyboard/gesso-gpu,"The Vulkan 1.3 backend of gesso-gpu, directly through ash"
+2027-01-02T06:35:28.27749Z,mcpref-input,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,"Questions to the user, with signed state"
+2027-01-02T06:37:50.819628Z,sakuya_packet_protection_v1,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,"QUIC version 1 packet and header protection, key derivation and Retry integrity (RFC 9001)"
+2027-01-02T06:38:00.133434Z,rosier-core,0.28.0,0,0,https://github.com/nao1215/rosier,"Library identities, marks and reading positions for Rosier"
+2027-01-02T06:38:24.738504Z,thymus,0.1.0,0,0,https://github.com/fernandodilland/thymus,"Experimental: learns the short sequences of steps of a healthy program, and notices those that it never saw"
+2027-01-02T06:38:27.163374Z,rosier-store,0.28.0,0,0,https://github.com/nao1215/rosier,Local SQLite library and media index for Rosier
+2027-01-02T06:41:00.222428Z,relrs,0.1.0,0,0,https://github.com/OpenMZD/relrs,"Clean-room Reliance Nitro (RelFS v2.7.1) parser, inspector, verifier, and power-cut-safe in-place resizer"
+2027-01-02T06:42:12.147206Z,pii-guard-core,0.1.0,0,0,https://github.com/dentiny/pii-guard-rs,"Core span models, conflict resolution, and non-destructive redaction for pii-guard-rs"
+2027-01-02T06:42:23.302215Z,kagari-bytecode,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,"Compact bytecode representation, codec and verifier for Kagari"
+2027-01-02T06:43:42.334001Z,rnkit-game-animation,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"Fixed-tick animation signals, state blending and transforms for RNKit games"
+2027-01-02T06:44:08.508472Z,gesso-gpu,0.1.0-alpha.1,0,0,https://github.com/hold-my-keyboard/gesso-gpu,"One small graphics API over two backends: Vulkan 1.3 directly, and wgpu"
+2027-01-02T06:46:59.986632Z,mcpref-apps,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,The Apps extension: pages that show the result of a tool
+2027-01-02T06:47:50.792156Z,sakuya_recovery_v1,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,"Per-path QUIC loss recovery, congestion control, pacing and datagram size probing"
+2027-01-02T06:49:08.881754Z,dissent,0.1.0,0,0,https://github.com/fernandodilland/dissent,"Experimental: several versions of a calculation vote, and a trial says how much that vote is really worth"
+2027-01-02T06:51:15.390771Z,pii-guard-pii,0.1.0,0,0,https://github.com/dentiny/pii-guard-rs,High-precision structured PII detectors with deterministic validators for pii-guard-rs
+2027-01-02T06:51:17.817477Z,pii-guard-secrets,0.1.0,0,0,https://github.com/dentiny/pii-guard-rs,Two-stage SIMD prefilter and linear-time DFA secret detection engine for pii-guard-rs
+2027-01-02T06:51:20.223506Z,pii-guard-license,0.1.0,0,0,https://github.com/dentiny/pii-guard-rs,Fast header-bounded SPDX expression parser and license fingerprint scanner for pii-guard-rs
+2027-01-02T06:51:22.820336Z,pii-guard-arrow,0.1.0,0,0,https://github.com/dentiny/pii-guard-rs,Zero-copy Apache Arrow v59 RecordBatch and array scanner for pii-guard-rs
+2027-01-02T06:52:12.336593Z,mold-coff-arm64,3.2.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its PE/COFF linker for arm64"
+2027-01-02T06:52:14.849394Z,kagari-codegen-llvm,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,LLVM ahead-of-time compilation for Kagari
+2027-01-02T06:52:18.224457Z,mold-coff-i386,3.2.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its PE/COFF linker for i386"
+2027-01-02T06:52:30.334614Z,mold-elf-mips,3.2.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for mips"
+2027-01-02T06:52:39.636414Z,mold-elf-mipsel,3.2.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for mipsel"
+2027-01-02T06:52:48.715352Z,mold-elf-mips64,3.2.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for mips64"
+2027-01-02T06:53:45.662393Z,rnkit-game-apple,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Native GPU view for RNKit games on Apple
+2027-01-02T06:56:21.534364Z,mold-elf-mips64el,3.2.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for mips64el"
+2027-01-02T06:57:23.532647Z,mcpref-example,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,Sample tools that can be deleted
+2027-01-02T06:57:51.47641Z,sakuya_stream_v1,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,"Buffer, flow control and termination interfaces for sending and receiving QUIC streams"
+2027-01-02T06:59:59.839955Z,midst,0.1.0,0,0,https://github.com/fernandodilland/midst,"Sort keys between any two others, that stay short even when you always insert in the same place"
+2027-01-02T07:01:16.849615Z,drit-pdf,0.1.0,0,0,https://github.com/dritsoftware/drit-pdf,"Create, read and change PDF documents in pure Rust: text, images, fonts, forms, signatures, encryption, redaction, PDF/A and page rendering."
+2027-01-02T07:01:17.035658Z,pii-guard-rs,0.1.0,0,0,https://github.com/dentiny/pii-guard-rs,"High-throughput non-destructive PII, secret, and license span scanner in Rust"
+2027-01-02T07:02:13.762862Z,kagari-codegen-cranelift,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Cranelift JIT and ahead-of-time compilation for Kagari
+2027-01-02T07:03:31.276731Z,mold-elf-mipsn32,3.2.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for mipsn32"
+2027-01-02T07:03:46.173858Z,rnkit-game-core,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Fixed-step game sessions and frame timing for Rust Native Kit
+2027-01-02T07:07:17.045251Z,mojifolia-forms,0.3.0,0,0,https://github.com/kent-tokyo/mojifolia,"Template-driven field, table and section extraction from positioned text"
+2027-01-02T07:07:33.678437Z,mojifolia-invoice,0.3.0,0,0,https://github.com/kent-tokyo/mojifolia,Read Japanese qualified invoices and check their tax arithmetic
+2027-01-02T07:07:46.192091Z,emetpdf,0.1.1,0,0,https://github.com/sarielhp/emetpdf-rs,"Fast, clean-room Rust PDF/A, PDF/UA, WTPDF, WCAG 2.2, and Arlington PDF validator (compatible with veraPDF XML profiles)"
+2027-01-02T07:07:50.244853Z,sakuya_wire_grease_quic_bit,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,QUIC grease_quic_bit transport parameter (RFC 9287)
+2027-01-02T07:07:53.443732Z,mcpref-tasks,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,The Tasks extension: work that goes on after a call
+2027-01-02T07:10:27.708179Z,pelers,0.1.0-alpha.20270102.1,0,0,https://github.com/farhnkrnapratma/pelers,"Fast Mermaid renderer to themeable SVG, a Rust port of Pele with a CLI and Node.js and WebAssembly bindings"
+2027-01-02T07:10:50.942263Z,dixon,0.1.0,0,0,https://github.com/fernandodilland/dixon,"Exact solutions of systems of linear equations, as fractions, by p-adic lifting"
+2027-01-02T07:10:56.98336Z,plum-core,0.1.9,0,0,https://github.com/rime-rs/plum-rs,Cross-platform Rime Plum package and recipe library with native Rust installation and caller-provided catalogs
+2027-01-02T07:11:23.642539Z,plum-rs,0.1.9,0,0,https://github.com/rime-rs/plum-rs,Cross-platform Rime configuration manager with native Rust package installation and optional upstream shell compatibility
+2027-01-02T07:11:40.920079Z,up2down,0.1.0-alpha.20270102.1,0,0,https://github.com/farhnkrnapratma/up2down,"Convert HTML to clean GitHub Flavored Markdown for LLMs, with Node.js and WebAssembly bindings"
+2027-01-02T07:12:28.499323Z,kagari-sema,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Name resolution and type checking for Kagari
+2027-01-02T07:13:26.965209Z,mojifolia-desktop,0.3.0,0,0,https://github.com/kent-tokyo/mojifolia,Find a text in the window of a desktop application and return where it is
+2027-01-02T07:13:30.364764Z,mold-elf-mipsn32el,3.2.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for mipsn32el"
+2027-01-02T07:13:42.459348Z,rnkit-game-generate,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"Seeded dungeons, caves and dice for RNKit games"
+2027-01-02T07:17:06.148951Z,erly-sys,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,CPU topology and file metadata types shared with Erlang/OTP
+2027-01-02T07:17:50.045188Z,sakuya_wire_reset_stream_at,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,QUIC RESET_STREAM_AT frame and transport parameter for reliable stream resets

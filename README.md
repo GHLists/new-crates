@@ -8,84 +8,92 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 06:20 UTC
+## Latest list — 2027-01-02 07:18 UTC
 
-New crates published between 2027-01-02 05:21 UTC and 2027-01-02 06:20 UTC.
+New crates published between 2027-01-02 06:20 UTC and 2027-01-02 07:18 UTC.
 
-[Full CSV](data/new-crates-2027-01-02T06-20-33-452783Z.csv)
+[Full CSV](data/new-crates-2027-01-02T07-18-45-227873Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-02 05:22:18 | [kagari-exec](https://crates.io/crates/kagari-exec) | 0.1.0-alpha.1 | 0 | Executable contracts and calling conventions for Kagari |
-| 2027-01-02 05:22:29 | [ngui-window](https://crates.io/crates/ngui-window) | 0.1.0 | 0 | ngui window provider: contract re-exports and backend selection |
-| 2027-01-02 05:22:41 | [wom](https://crates.io/crates/wom) | 0.1.0 | 0 | A number that can be rewritten thousands of times in flash memory between two e… |
-| 2027-01-02 05:23:42 | [rnkit-particles](https://crates.io/crates/rnkit-particles) | 0.4.4 | 0 | Bounded particle simulation for RNKit 2D and 3D games |
-| 2027-01-02 05:23:50 | [mcpref-auth](https://crates.io/crates/mcpref-auth) | 0.1.0 | 0 | Checks the access tokens of callers over HTTP |
-| 2027-01-02 05:27:22 | [psefo-core](https://crates.io/crates/psefo-core) | 0.20.0 | 0 | What decides in Psefo: a claim and frozen rows in, a verdict out |
-| 2027-01-02 05:28:28 | [vedika](https://crates.io/crates/vedika) | 0.1.0 | 0 | The Rust client for the Vedika astrology API |
-| 2027-01-02 05:28:55 | [requote](https://crates.io/crates/requote) | 0.1.0 | 0 | Quote and unquote strings the way a shell writes them: escape() and unescape().… |
-| 2027-01-02 05:29:06 | [cyphr-identity](https://crates.io/crates/cyphr-identity) | 0.1.0 | 0 | Distinct identity dimensions, SPIFFE IDs, SPKI pins, and trust policies for cyp… |
-| 2027-01-02 05:30:23 | [oliphaunt-wasmer-wasix-types](https://crates.io/crates/oliphaunt-wasmer-wasix-types) | 0.4.0 | 0 | WASI and WASIX types for Wasmer WebAssembly runtime |
-| 2027-01-02 05:30:32 | [format198x-mattel-aquarius-caq](https://crates.io/crates/format198x-mattel-aquarius-caq) | 0.1.0 | 0 | Mattel Aquarius .caq cassette images, holding BASIC programs and arrays: read a… |
-| 2027-01-02 05:31:40 | [trus](https://crates.io/crates/trus) | 0.1.1 | 0 | Library crate for the trus programming language |
-| 2027-01-02 05:32:16 | [kagari-syntax](https://crates.io/crates/kagari-syntax) | 0.1.0-alpha.1 | 0 | Lossless syntax trees and parser for Kagari |
-| 2027-01-02 05:32:59 | [ngui-core](https://crates.io/crates/ngui-core) | 0.1.0 | 0 | ngui core: context, arena, styles, events, window loop |
-| 2027-01-02 05:33:26 | [uncron](https://crates.io/crates/uncron) | 0.1.0 | 0 | From the times when something ran to the cron expression that scheduled it |
-| 2027-01-02 05:33:36 | [canonic-agent-kit-codex](https://crates.io/crates/canonic-agent-kit-codex) | 0.21.0 | 0 | Codex app-server operations, account and thread control |
-| 2027-01-02 05:33:42 | [rnkit-game-scene](https://crates.io/crates/rnkit-game-scene) | 0.4.4 | 0 | Scene data, map validation, editing and import for RNKit games |
-| 2027-01-02 05:33:46 | [canonic-connection-kit-providers](https://crates.io/crates/canonic-connection-kit-providers) | 0.2.0 | 0 | Typed secret references and host-controlled provider adapters |
-| 2027-01-02 05:34:18 | [mcpref-prompts](https://crates.io/crates/mcpref-prompts) | 0.1.0 | 0 | Prompts from a mounted folder |
-| 2027-01-02 05:36:11 | [clamda](https://crates.io/crates/clamda) | 1.0.0-beta.1 | 0 | C++-style closure capture method specification |
-| 2027-01-02 05:39:25 | [cyphr-jose](https://crates.io/crates/cyphr-jose) | 0.1.0 | 0 | Pure-Rust no_std JWS, JWT, and JWKS with strict RFC 8259 JSON and RFC 9964 AKP… |
-| 2027-01-02 05:40:23 | [oliphaunt-wasmer-journal](https://crates.io/crates/oliphaunt-wasmer-journal) | 0.4.0 | 0 | Journaling functionality used by Wasmer to save and restore WASM state |
-| 2027-01-02 05:40:41 | [antmon](https://crates.io/crates/antmon) | 1.0.0-alpha.1 | 0 | Cross-platform asynchronous global input monitoring |
-| 2027-01-02 05:42:08 | [kagari-std-source](https://crates.io/crates/kagari-std-source) | 0.1.0-alpha.1 | 0 | Authored Kagari standard library sources for frontends |
-| 2027-01-02 05:43:18 | [ngui-themes](https://crates.io/crates/ngui-themes) | 0.1.0 | 0 | Built-in themes for ngui |
-| 2027-01-02 05:43:43 | [rnkit-game-story](https://crates.io/crates/rnkit-game-story) | 0.4.4 | 0 | Dialogue, items, quests and translations for RNKit games |
-| 2027-01-02 05:44:17 | [unstep](https://crates.io/crates/unstep) | 0.1.0 | 0 | Simulations that run backwards to the exact bit where they started, without sav… |
-| 2027-01-02 05:44:59 | [mcpref-resources](https://crates.io/crates/mcpref-resources) | 0.1.0 | 0 | Resources and templates from a mounted folder |
-| 2027-01-02 05:45:38 | [code-vad-rs](https://crates.io/crates/code-vad-rs) | 2026.1.2 | 0 | Bit-exact Rust port of code-vad, a streaming voice activity detector with the s… |
-| 2027-01-02 05:49:44 | [cyphr-dnssec](https://crates.io/crates/cyphr-dnssec) | 0.1.0 | 0 | Pure-Rust DNSSEC, DS, NSEC3, ZONEMD, and TSIG cryptographic adapters for cyphr |
-| 2027-01-02 05:50:04 | [homeworks-client](https://crates.io/crates/homeworks-client) | 0.1.0 | 0 | Unofficial async client and simulator for Lutron HomeWorks Illumination lightin… |
-| 2027-01-02 05:50:11 | [anyway-ntp](https://crates.io/crates/anyway-ntp) | 0.1.0-beta.2 | 0 | NTPv4 (RFC 5905) in Rust, clean room: the packet codec with RFC 7822 extension… |
-| 2027-01-02 05:50:13 | [anyway-clock-core](https://crates.io/crates/anyway-clock-core) | 0.1.0-beta.2 | 0 | Reads, ranks and steers a linuxptp grandmaster honestly: pmc, chronyc, gpsd and… |
-| 2027-01-02 05:50:23 | [oliphaunt-wasmer-wasix](https://crates.io/crates/oliphaunt-wasmer-wasix) | 0.4.0 | 0 | WASI and WASIX implementation library for Wasmer WebAssembly runtime |
-| 2027-01-02 05:50:32 | [uasift](https://crates.io/crates/uasift) | 0.1.0 | 0 | User-agent parser: browser, engine, OS, device, CPU and bots, with the results… |
-| 2027-01-02 05:52:05 | [kagari-core-source](https://crates.io/crates/kagari-core-source) | 0.1.0-alpha.1 | 0 | Authored Kagari core library sources for embedded frontends |
-| 2027-01-02 05:53:44 | [rnkit-shader](https://crates.io/crates/rnkit-shader) | 0.4.4 | 0 | WGSL validation, interface reflection and offline export for RNKit |
-| 2027-01-02 05:55:03 | [keyway](https://crates.io/crates/keyway) | 0.1.0 | 0 | What the parts of a storage engine have to agree on: the order of keys, how val… |
-| 2027-01-02 05:55:07 | [replayguard](https://crates.io/crates/replayguard) | 0.1.0 | 0 | Reject repeated commands, also after a power cut or a reset, without writing to… |
-| 2027-01-02 05:55:12 | [ngui-util](https://crates.io/crates/ngui-util) | 0.1.0 | 0 | ngui utils and helpers |
-| 2027-01-02 05:55:47 | [mcpref-server-card](https://crates.io/crates/mcpref-server-card) | 0.1.0 | 0 | The Server Cards extension: what a client can read before it connects |
-| 2027-01-02 05:56:41 | [ijevim](https://crates.io/crates/ijevim) | 0.4.5 | 0 | A minimal Vim-like TUI editor written in Rust |
-| 2027-01-02 05:57:40 | [tensa-zoo-rt](https://crates.io/crates/tensa-zoo-rt) | 0.3.0 | 0 | Shared zero-dependency, zero-libm pure-Rust wasm32+simd128 runtime facade built… |
-| 2027-01-02 05:57:44 | [tensa-zoo-pack](https://crates.io/crates/tensa-zoo-pack) | 0.3.0 | 0 | Pure-Rust, zero-third-party-dependency checkpoint inspector, manifest verifier,… |
-| 2027-01-02 06:00:10 | [cyphr-tls](https://crates.io/crates/cyphr-tls) | 0.1.0 | 0 | Pure-Rust TLS 1.3 and QUIC CryptoProvider for rustls backed by cyphr |
-| 2027-01-02 06:02:25 | [kagari-mir](https://crates.io/crates/kagari-mir) | 0.1.0-alpha.1 | 0 | Typed control flow and optimization passes for Kagari |
-| 2027-01-02 06:03:45 | [rnkit-asset-compiler](https://crates.io/crates/rnkit-asset-compiler) | 0.4.4 | 0 | Compile RNKit game content into indexed target packages |
-| 2027-01-02 06:04:46 | [thin-rust-par](https://crates.io/crates/thin-rust-par) | 0.0.0 | 0 | Structured parallelism on a caller-owned pool, with ordered results and an in-o… |
-| 2027-01-02 06:05:32 | [stepward](https://crates.io/crates/stepward) | 0.1.0 | 0 | Checkpoint, rewind, fork and diff AI agent workspaces, with secret redaction an… |
-| 2027-01-02 06:05:32 | [ngui-text-editor](https://crates.io/crates/ngui-text-editor) | 0.1.0 | 0 | Standard text editor widget for ngui |
-| 2027-01-02 06:05:57 | [dopplerfix](https://crates.io/crates/dopplerfix) | 0.1.0 | 0 | Where you are, from the Doppler shift of one satellite pass |
-| 2027-01-02 06:06:53 | [format198x-commodore-amiga-dms](https://crates.io/crates/format198x-commodore-amiga-dms) | 0.1.0 | 0 | Amiga DMS (Disk Masher) archives: unpack one into a disk image, in every compre… |
-| 2027-01-02 06:07:49 | [sakuya_link](https://crates.io/crates/sakuya_link) | 0.1.0-alpha.2 | 0 | Transport interfaces for binding local addresses and exchanging datagrams with… |
-| 2027-01-02 06:09:40 | [mcpref-skills](https://crates.io/crates/mcpref-skills) | 0.1.0 | 0 | Skills from a mounted folder |
-| 2027-01-02 06:09:55 | [branchlet-flow](https://crates.io/crates/branchlet-flow) | 0.1.0 | 0 | Optional expression analysis for branchlet |
-| 2027-01-02 06:10:02 | [branchlet](https://crates.io/crates/branchlet) | 0.1.0 | 0 | Small, typed shortcuts for field groups, decisions, and state updates |
-| 2027-01-02 06:10:36 | [cyphr-quic](https://crates.io/crates/cyphr-quic) | 0.1.0 | 0 | Pure-Rust quinn-proto crypto adapter backed by cyphr-tls and cyphr-primitives |
-| 2027-01-02 06:12:01 | [ngesend](https://crates.io/crates/ngesend) | 1.0.0 | 0 | Official Rust SDK for the ngesend transactional email API. |
-| 2027-01-02 06:12:14 | [kagari-codegen](https://crates.io/crates/kagari-codegen) | 0.1.0-alpha.1 | 0 | Shared native code generation for Kagari |
-| 2027-01-02 06:13:43 | [rnkit-game-ai](https://crates.io/crates/rnkit-game-ai) | 0.4.4 | 0 | Perception, pursuit, attack and interruption for RNKit game agents |
-| 2027-01-02 06:14:59 | [sakuya_udp_macos](https://crates.io/crates/sakuya_udp_macos) | 0.1.0-alpha.2 | 0 | macOS network events and interface MTUs for sakuya UDP links |
-| 2027-01-02 06:15:10 | [sakuya_udp_windows](https://crates.io/crates/sakuya_udp_windows) | 0.1.0-alpha.2 | 0 | Safe Windows socket and network adapter APIs for sakuya UDP links |
-| 2027-01-02 06:15:22 | [sakuya_wire](https://crates.io/crates/sakuya_wire) | 0.1.0-alpha.2 | 0 | Version-independent QUIC headers, connection IDs and Version Negotiation packet… |
-| 2027-01-02 06:15:39 | [sakuya_udp_tokio](https://crates.io/crates/sakuya_udp_tokio) | 0.1.0-alpha.2 | 0 | UDP bindings and links for sakuya on the Tokio runtime |
-| 2027-01-02 06:15:42 | [ngui-widgets](https://crates.io/crates/ngui-widgets) | 0.1.0 | 0 | Standard widget set for ngui |
-| 2027-01-02 06:16:50 | [honeywords](https://crates.io/crates/honeywords) | 0.1.0 | 0 | Experimental: stored passwords that also accept false ones, so that using a sto… |
-| 2027-01-02 06:17:50 | [sakuya_wire_v1](https://crates.io/crates/sakuya_wire_v1) | 0.1.0-alpha.2 | 0 | QUIC version 1 packet headers, frames and transport parameters (RFC 9000) |
-| 2027-01-02 06:19:42 | [canonic-agent-kit-dispatch](https://crates.io/crates/canonic-agent-kit-dispatch) | 0.21.0 | 0 | Agent conversation scheduling, tasks and durable workflows |
-| 2027-01-02 06:19:42 | [canonic-agent-kit-relay](https://crates.io/crates/canonic-agent-kit-relay) | 0.21.0 | 0 | Foreground relays, process supervision and connected control |
-| 2027-01-02 06:19:46 | [canonic-connection-kit-credentials](https://crates.io/crates/canonic-connection-kit-credentials) | 0.2.0 | 0 | Scoped, revocable grants for host-managed credentials |
+| 2027-01-02 06:20:48 | [foundation_deployment_aws](https://crates.io/crates/foundation_deployment_aws) | 0.0.1 | 0 | Amazon Web Services (AWS) deployment providers for Foundation |
+| 2027-01-02 06:22:09 | [xenolith-lang-markdown](https://crates.io/crates/xenolith-lang-markdown) | 0.3.0 | 0 | Markdown support for xenolith: code blocks holding shell, as sites for library… |
+| 2027-01-02 06:22:19 | [kagari-hir](https://crates.io/crates/kagari-hir) | 0.1.0-alpha.1 | 0 | High-level intermediate representation for Kagari |
+| 2027-01-02 06:22:31 | [mcpref-subscriptions](https://crates.io/crates/mcpref-subscriptions) | 0.1.0 | 0 | Tells clients what changed |
+| 2027-01-02 06:23:28 | [thesportsdbcom](https://crates.io/crates/thesportsdbcom) | 0.1.0 | 0 | Rust library for the TheSportsDB API |
+| 2027-01-02 06:23:43 | [rnkit-gpu](https://crates.io/crates/rnkit-gpu) | 0.4.4 | 0 | RNKit GPU viewport mapping, frame scheduling and renderer integration |
+| 2027-01-02 06:23:54 | [laravel-harmony-modules-macros](https://crates.io/crates/laravel-harmony-modules-macros) | 0.5.0 | 1 | The migrations! macro of laravel-harmony-modules |
+| 2027-01-02 06:24:25 | [mcpref-telemetry](https://crates.io/crates/mcpref-telemetry) | 0.1.0 | 0 | Traces for OpenTelemetry, and an endpoint for metrics |
+| 2027-01-02 06:24:31 | [laravel-harmony-modules](https://crates.io/crates/laravel-harmony-modules) | 0.5.0 | 0 | Modules for Laravel Rust apps, beside modules in PHP and Go |
+| 2027-01-02 06:24:39 | [sportdbdev](https://crates.io/crates/sportdbdev) | 0.1.0 | 0 | Rust library for the sportdb.dev API |
+| 2027-01-02 06:26:04 | [ngui](https://crates.io/crates/ngui) | 0.1.0 | 0 | Retained-mode GUI framework on GPUX |
+| 2027-01-02 06:27:31 | [easyecs-sys](https://crates.io/crates/easyecs-sys) | 4.8.0 | 0 | The fixed C functions of EasyEcs.Native: a C# EasyEcs world published as a Nati… |
+| 2027-01-02 06:27:36 | [easyecs](https://crates.io/crates/easyecs) | 4.8.0 | 0 | A safe API over easyecs-sys: the world of a C# EasyEcs project published as a N… |
+| 2027-01-02 06:27:39 | [ancode](https://crates.io/crates/ancode) | 0.1.0 | 0 | Experimental: numbers that show if a bit of them changed, or if a sum or a prod… |
+| 2027-01-02 06:27:51 | [sakuya_datagram_routing_v1](https://crates.io/crates/sakuya_datagram_routing_v1) | 0.1.0-alpha.2 | 0 | Route incoming UDP datagrams to candidate QUIC connections and arbitrate delive… |
+| 2027-01-02 06:28:51 | [arrow-text-codecs-core](https://crates.io/crates/arrow-text-codecs-core) | 0.1.0 | 0 | Pure Rust core: registry, encode/decode logic, Arrow array types. |
+| 2027-01-02 06:29:38 | [jsontint](https://crates.io/crates/jsontint) | 0.1.0 | 0 | Pretty-print JSON with terminal colours. Gives the output of the colored_json c… |
+| 2027-01-02 06:29:49 | [gix-reqwest](https://crates.io/crates/gix-reqwest) | 0.1.0 | 0 | An HTTP client with patches for gitoxide, maintained as a fork of reqwest. |
+| 2027-01-02 06:32:09 | [kagari-format](https://crates.io/crates/kagari-format) | 0.1.0-alpha.1 | 0 | Source formatter for Kagari |
+| 2027-01-02 06:32:29 | [vita-ratatui](https://crates.io/crates/vita-ratatui) | 0.1.0 | 0 | Ratatui backend and app kit for the PS Vita, drawn with vita2d |
+| 2027-01-02 06:33:42 | [rnkit-game-android](https://crates.io/crates/rnkit-game-android) | 0.4.4 | 0 | Native GPU view for RNKit games on Android |
+| 2027-01-02 06:33:53 | [gesso-gpu-shaders](https://crates.io/crates/gesso-gpu-shaders) | 0.1.0-alpha.1 | 0 | Shaders as data for gesso-gpu: units, layouts, keys, the shader pack reader and… |
+| 2027-01-02 06:34:08 | [holy-derive](https://crates.io/crates/holy-derive) | 0.2.2 | 0 | Derive macros for the holy crate. Use holy, not this crate directly. |
+| 2027-01-02 06:34:11 | [billhook](https://crates.io/crates/billhook) | 0.1.0 | 0 | Removes the edges of a Graphviz DOT graph that longer paths already imply (tran… |
+| 2027-01-02 06:34:13 | [gesso-gpu-core](https://crates.io/crates/gesso-gpu-core) | 0.1.0-alpha.1 | 0 | The types, descriptors, limits and shader reports both backends of gesso-gpu sh… |
+| 2027-01-02 06:34:31 | [gesso-gpu-capi](https://crates.io/crates/gesso-gpu-capi) | 0.1.0-alpha.1 | 0 | The C structs of gesso-gpu, for a program that lends it a Vulkan device |
+| 2027-01-02 06:34:57 | [moru-types](https://crates.io/crates/moru-types) | 0.1.0 | 0 | Rust library for exact values: decimal numbers, rounding, timestamps and civil… |
+| 2027-01-02 06:35:03 | [gesso-gpu-wgpu](https://crates.io/crates/gesso-gpu-wgpu) | 0.1.0-alpha.1 | 0 | The wgpu backend of gesso-gpu: Metal, Direct3D 12, Vulkan and the browser throu… |
+| 2027-01-02 06:35:27 | [gesso-gpu-vulkan](https://crates.io/crates/gesso-gpu-vulkan) | 0.1.0-alpha.1 | 0 | The Vulkan 1.3 backend of gesso-gpu, directly through ash |
+| 2027-01-02 06:35:28 | [mcpref-input](https://crates.io/crates/mcpref-input) | 0.1.0 | 0 | Questions to the user, with signed state |
+| 2027-01-02 06:37:50 | [sakuya_packet_protection_v1](https://crates.io/crates/sakuya_packet_protection_v1) | 0.1.0-alpha.2 | 0 | QUIC version 1 packet and header protection, key derivation and Retry integrity… |
+| 2027-01-02 06:38:00 | [rosier-core](https://crates.io/crates/rosier-core) | 0.28.0 | 0 | Library identities, marks and reading positions for Rosier |
+| 2027-01-02 06:38:24 | [thymus](https://crates.io/crates/thymus) | 0.1.0 | 0 | Experimental: learns the short sequences of steps of a healthy program, and not… |
+| 2027-01-02 06:38:27 | [rosier-store](https://crates.io/crates/rosier-store) | 0.28.0 | 0 | Local SQLite library and media index for Rosier |
+| 2027-01-02 06:41:00 | [relrs](https://crates.io/crates/relrs) | 0.1.0 | 0 | Clean-room Reliance Nitro (RelFS v2.7.1) parser, inspector, verifier, and power… |
+| 2027-01-02 06:42:12 | [pii-guard-core](https://crates.io/crates/pii-guard-core) | 0.1.0 | 0 | Core span models, conflict resolution, and non-destructive redaction for pii-gu… |
+| 2027-01-02 06:42:23 | [kagari-bytecode](https://crates.io/crates/kagari-bytecode) | 0.1.0-alpha.1 | 0 | Compact bytecode representation, codec and verifier for Kagari |
+| 2027-01-02 06:43:42 | [rnkit-game-animation](https://crates.io/crates/rnkit-game-animation) | 0.4.4 | 0 | Fixed-tick animation signals, state blending and transforms for RNKit games |
+| 2027-01-02 06:44:08 | [gesso-gpu](https://crates.io/crates/gesso-gpu) | 0.1.0-alpha.1 | 0 | One small graphics API over two backends: Vulkan 1.3 directly, and wgpu |
+| 2027-01-02 06:46:59 | [mcpref-apps](https://crates.io/crates/mcpref-apps) | 0.1.0 | 0 | The Apps extension: pages that show the result of a tool |
+| 2027-01-02 06:47:50 | [sakuya_recovery_v1](https://crates.io/crates/sakuya_recovery_v1) | 0.1.0-alpha.2 | 0 | Per-path QUIC loss recovery, congestion control, pacing and datagram size probi… |
+| 2027-01-02 06:49:08 | [dissent](https://crates.io/crates/dissent) | 0.1.0 | 0 | Experimental: several versions of a calculation vote, and a trial says how much… |
+| 2027-01-02 06:51:15 | [pii-guard-pii](https://crates.io/crates/pii-guard-pii) | 0.1.0 | 0 | High-precision structured PII detectors with deterministic validators for pii-g… |
+| 2027-01-02 06:51:17 | [pii-guard-secrets](https://crates.io/crates/pii-guard-secrets) | 0.1.0 | 0 | Two-stage SIMD prefilter and linear-time DFA secret detection engine for pii-gu… |
+| 2027-01-02 06:51:20 | [pii-guard-license](https://crates.io/crates/pii-guard-license) | 0.1.0 | 0 | Fast header-bounded SPDX expression parser and license fingerprint scanner for… |
+| 2027-01-02 06:51:22 | [pii-guard-arrow](https://crates.io/crates/pii-guard-arrow) | 0.1.0 | 0 | Zero-copy Apache Arrow v59 RecordBatch and array scanner for pii-guard-rs |
+| 2027-01-02 06:52:12 | [mold-coff-arm64](https://crates.io/crates/mold-coff-arm64) | 3.2.0 | 0 | An internal crate of the mold linker, which instantiates its PE/COFF linker for… |
+| 2027-01-02 06:52:14 | [kagari-codegen-llvm](https://crates.io/crates/kagari-codegen-llvm) | 0.1.0-alpha.1 | 0 | LLVM ahead-of-time compilation for Kagari |
+| 2027-01-02 06:52:18 | [mold-coff-i386](https://crates.io/crates/mold-coff-i386) | 3.2.0 | 0 | An internal crate of the mold linker, which instantiates its PE/COFF linker for… |
+| 2027-01-02 06:52:30 | [mold-elf-mips](https://crates.io/crates/mold-elf-mips) | 3.2.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for mips |
+| 2027-01-02 06:52:39 | [mold-elf-mipsel](https://crates.io/crates/mold-elf-mipsel) | 3.2.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for mip… |
+| 2027-01-02 06:52:48 | [mold-elf-mips64](https://crates.io/crates/mold-elf-mips64) | 3.2.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for mip… |
+| 2027-01-02 06:53:45 | [rnkit-game-apple](https://crates.io/crates/rnkit-game-apple) | 0.4.4 | 0 | Native GPU view for RNKit games on Apple |
+| 2027-01-02 06:56:21 | [mold-elf-mips64el](https://crates.io/crates/mold-elf-mips64el) | 3.2.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for mip… |
+| 2027-01-02 06:57:23 | [mcpref-example](https://crates.io/crates/mcpref-example) | 0.1.0 | 0 | Sample tools that can be deleted |
+| 2027-01-02 06:57:51 | [sakuya_stream_v1](https://crates.io/crates/sakuya_stream_v1) | 0.1.0-alpha.2 | 0 | Buffer, flow control and termination interfaces for sending and receiving QUIC… |
+| 2027-01-02 06:59:59 | [midst](https://crates.io/crates/midst) | 0.1.0 | 0 | Sort keys between any two others, that stay short even when you always insert i… |
+| 2027-01-02 07:01:16 | [drit-pdf](https://crates.io/crates/drit-pdf) | 0.1.0 | 0 | Create, read and change PDF documents in pure Rust: text, images, fonts, forms,… |
+| 2027-01-02 07:01:17 | [pii-guard-rs](https://crates.io/crates/pii-guard-rs) | 0.1.0 | 0 | High-throughput non-destructive PII, secret, and license span scanner in Rust |
+| 2027-01-02 07:02:13 | [kagari-codegen-cranelift](https://crates.io/crates/kagari-codegen-cranelift) | 0.1.0-alpha.1 | 0 | Cranelift JIT and ahead-of-time compilation for Kagari |
+| 2027-01-02 07:03:31 | [mold-elf-mipsn32](https://crates.io/crates/mold-elf-mipsn32) | 3.2.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for mip… |
+| 2027-01-02 07:03:46 | [rnkit-game-core](https://crates.io/crates/rnkit-game-core) | 0.4.4 | 0 | Fixed-step game sessions and frame timing for Rust Native Kit |
+| 2027-01-02 07:07:17 | [mojifolia-forms](https://crates.io/crates/mojifolia-forms) | 0.3.0 | 0 | Template-driven field, table and section extraction from positioned text |
+| 2027-01-02 07:07:33 | [mojifolia-invoice](https://crates.io/crates/mojifolia-invoice) | 0.3.0 | 0 | Read Japanese qualified invoices and check their tax arithmetic |
+| 2027-01-02 07:07:46 | [emetpdf](https://crates.io/crates/emetpdf) | 0.1.1 | 0 | Fast, clean-room Rust PDF/A, PDF/UA, WTPDF, WCAG 2.2, and Arlington PDF validat… |
+| 2027-01-02 07:07:50 | [sakuya_wire_grease_quic_bit](https://crates.io/crates/sakuya_wire_grease_quic_bit) | 0.1.0-alpha.2 | 0 | QUIC grease_quic_bit transport parameter (RFC 9287) |
+| 2027-01-02 07:07:53 | [mcpref-tasks](https://crates.io/crates/mcpref-tasks) | 0.1.0 | 0 | The Tasks extension: work that goes on after a call |
+| 2027-01-02 07:10:27 | [pelers](https://crates.io/crates/pelers) | 0.1.0-alpha.2027010… | 0 | Fast Mermaid renderer to themeable SVG, a Rust port of Pele with a CLI and Node… |
+| 2027-01-02 07:10:50 | [dixon](https://crates.io/crates/dixon) | 0.1.0 | 0 | Exact solutions of systems of linear equations, as fractions, by p-adic lifting |
+| 2027-01-02 07:10:56 | [plum-core](https://crates.io/crates/plum-core) | 0.1.9 | 0 | Cross-platform Rime Plum package and recipe library with native Rust installati… |
+| 2027-01-02 07:11:23 | [plum-rs](https://crates.io/crates/plum-rs) | 0.1.9 | 0 | Cross-platform Rime configuration manager with native Rust package installation… |
+| 2027-01-02 07:11:40 | [up2down](https://crates.io/crates/up2down) | 0.1.0-alpha.2027010… | 0 | Convert HTML to clean GitHub Flavored Markdown for LLMs, with Node.js and WebAs… |
+| 2027-01-02 07:12:28 | [kagari-sema](https://crates.io/crates/kagari-sema) | 0.1.0-alpha.1 | 0 | Name resolution and type checking for Kagari |
+| 2027-01-02 07:13:26 | [mojifolia-desktop](https://crates.io/crates/mojifolia-desktop) | 0.3.0 | 0 | Find a text in the window of a desktop application and return where it is |
+| 2027-01-02 07:13:30 | [mold-elf-mipsn32el](https://crates.io/crates/mold-elf-mipsn32el) | 3.2.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for mip… |
+| 2027-01-02 07:13:42 | [rnkit-game-generate](https://crates.io/crates/rnkit-game-generate) | 0.4.4 | 0 | Seeded dungeons, caves and dice for RNKit games |
+| 2027-01-02 07:17:06 | [erly-sys](https://crates.io/crates/erly-sys) | 0.1.0 | 0 | CPU topology and file metadata types shared with Erlang/OTP |
+| 2027-01-02 07:17:50 | [sakuya_wire_reset_stream_at](https://crates.io/crates/sakuya_wire_reset_stream_at) | 0.1.0-alpha.2 | 0 | QUIC RESET_STREAM_AT frame and transport parameter for reliable stream resets |
 
 ## Data source
 
