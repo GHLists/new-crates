@@ -1,0 +1,94 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T04:20:21.175925Z,kage-wire,4.2.1,0,0,https://github.com/bitbytelabio/kage,"Byte-faithful HTTP/1.1, HTTP/2 and HTTP/3 wire client: dial, TLS, verbatim send, response reading"
+2027-01-02T04:20:25.200422Z,oliphaunt-virtual-fs,0.4.0,0,0,https://github.com/wasmerio/wasmer,Wasmer Virtual FileSystem
+2027-01-02T04:20:26.829387Z,oliphaunt-extension-postgis-aot-windows-x64-part-006,0.5.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x86_64-pc-windows-msvc
+2027-01-02T04:20:47.845558Z,tensa-mla-lm,0.20.0,0,0,https://github.com/tyrchen/tensa,"Backend-generic Metal / CUDA / CPU native Multi-Head Latent Attention (MLA) and DeepSeekMoE inference engine for DeepSeek-V2-Lite, Moonlight-16B-A3B, and DeepSeek-V3/R1"
+2027-01-02T04:22:18.451442Z,lagtree,0.1.0,0,0,https://github.com/Noamcelermajer/lagtree,"Shows where a slow command spends its time: between output lines, in which subprocess, and during which silent wait"
+2027-01-02T04:22:55.405584Z,binscheme,0.2.0,0,0,https://github.com/kazakan/binscheme,Reads and writes binary data described by a schema in the binScheme language.
+2027-01-02T04:23:32.481155Z,canonic-agent-kit-context,0.21.0,0,0,https://github.com/canonic2/canonic,"Portable conversation context, message selection and turn interruption"
+2027-01-02T04:28:38.951252Z,hsiao,1.0.0,0,0,https://github.com/fernandodilland/hsiao,"Corrects one flipped bit and detects two in every 64, with the code that Hsiao gave to memories"
+2027-01-02T04:29:25.16164Z,manifold-server,0.3.0,0,0,https://github.com/shergin/manifold,"A GraphQL server for Manifold on tokio and hyper: sockets, deadlines and tasks around an endpoint of manifold-http."
+2027-01-02T04:29:25.675764Z,aes-wasm-turbo,0.1.0,0,0,https://github.com/scryer-media/aes-wasm-turbo,"Constant-time AES and its modes of operation for WebAssembly, in simd128 vectors"
+2027-01-02T04:30:13.198538Z,kage-proxy,4.2.1,0,0,https://github.com/bitbytelabio/kage,"kage proxy: MITM recording, SQLite/FTS5 history, blobs, HAR, archive, intercept, rewrite and tamper hooks, Repeater, SOCKS5, transparent TCP/UDP and WireGuard listeners"
+2027-01-02T04:30:23.624533Z,oliphaunt-extension-postgis-aot-windows-x64-part-007,0.5.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x86_64-pc-windows-msvc
+2027-01-02T04:30:52.0016Z,ngui-a11y,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,"ngui accessibility vocabulary: roles, actions, tree snapshot"
+2027-01-02T04:30:57.782474Z,ngui-layout,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,ngui layout vocabulary and taffy conversions
+2027-01-02T04:31:02.458346Z,ngui-style,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,ngui keyed style vocabulary and store
+2027-01-02T04:31:03.543023Z,polisd,0.3.0,0,0,https://github.com/LupumLabs/lupum,The Polis Daemon (polisd): LUPUM's local-first coordination wire protocol and permissive client SDK.
+2027-01-02T04:31:07.93204Z,ngui-text,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,"CPU-only text stack for ngui: shaping, bidi, rasterization, layout"
+2027-01-02T04:31:17.988459Z,ngui-render,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,ngui gpux backend and shared paint vocabulary
+2027-01-02T04:31:46.267326Z,tensa-z-image,0.20.0,0,0,https://github.com/tyrchen/tensa,"Native Metal / CUDA / CPU 6B S3-DiT image generation engine for Tongyi-MAI/Z-Image-Turbo (BF16 SafeTensors, 2D Block-FP8, and GGUF)"
+2027-01-02T04:33:15.879451Z,petunia-webp,0.2.0,0,0,https://github.com/ymvk/petunia,"Pure-Rust WebP decoder for still images (lossless VP8L, lossy VP8 with alpha), as TIFF WebP tiles store them."
+2027-01-02T04:36:59.882982Z,canonic-agent-kit-mcp,0.21.0,0,0,https://github.com/canonic2/canonic,"Agent MCP connections, discovery, tools and event subscriptions"
+2027-01-02T04:39:32.775512Z,sskg,1.0.0,0,0,https://github.com/fernandodilland/sskg,Keys that move forward and cannot go back: whoever steals the one of today cannot compute the one of yesterday
+2027-01-02T04:40:06.025502Z,dpc-tau-scheme,0.1.0,0,0,https://github.com/dpc/tau,Restricted Scheme evaluator for Tau experiments.
+2027-01-02T04:40:15.48696Z,kage-intruder,4.2.1,0,0,https://github.com/bitbytelabio/kage,Turbo Intruder port: Rhai-scripted HTTP/1.1 and HTTP/2 request engines with gates and the single-packet attack
+2027-01-02T04:40:23.631868Z,oliphaunt-extension-postgis-aot-windows-x64-part-008,0.5.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x86_64-pc-windows-msvc
+2027-01-02T04:40:56.35646Z,dpc-tau-codemode-worker,0.1.0,0,0,https://github.com/dpc/tau,Process-isolated VM workers for Tau.
+2027-01-02T04:41:24.421043Z,ngui-window-api,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,ngui window provider contract
+2027-01-02T04:41:29.871022Z,ngui-event,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,ngui widget identity and event vocabulary
+2027-01-02T04:44:32.87557Z,codecard-core,1.0.0,0,0,https://github.com/yuxuetr/code-card,"Pure-Rust AI-native declarative code card IR, syntax highlighting, deterministic linting, SVG/PNG/PDF/PPTX rendering, and animation core"
+2027-01-02T04:45:14.385576Z,dozenal-custom,0.1.1,0,0,https://github.com/zircote/dozenal,Duodecimal (base-12) Model Context Protocol tools powered by dozenal-core
+2027-01-02T04:45:31.907137Z,codecard-cli,1.0.0,0,0,https://github.com/yuxuetr/code-card,Single-binary CLI and stdio MCP server for CodeCard declarative code cards and animations
+2027-01-02T04:46:14.545697Z,dizge-components,0.0.1,0,0,https://github.com/DizgeLabs/dizge-lib,"Dependency-ordered start and stop of the parts of a service, and their health"
+2027-01-02T04:46:15.464527Z,dizge-cqrs,0.0.1,0,0,https://github.com/DizgeLabs/dizge-lib,"Commands and queries, each answered by one handler"
+2027-01-02T04:46:17.984138Z,dizge-web,0.0.1,0,0,https://github.com/DizgeLabs/dizge-lib,"HTTP and WebSockets for a service, with one form for errors, health probes and metrics"
+2027-01-02T04:49:09.81572Z,codeint-lang-batch,0.16.0,0,0,https://github.com/avidianity/codeint,Built-in Windows Batch Language plugin for codeint
+2027-01-02T04:49:51.097438Z,mcpref-testkit,0.1.1,0,0,https://github.com/zircote/dozenal,The safety tests that every tool goes through
+2027-01-02T04:49:54.3351Z,mcpref-server,0.1.1,0,0,https://github.com/zircote/dozenal,A Model Context Protocol server
+2027-01-02T04:49:58.158359Z,dozenal,0.1.1,0,0,https://github.com/zircote/dozenal,Exact duodecimal (base-12) Model Context Protocol (MCP) server
+2027-01-02T04:50:09.860315Z,kage-daemon,4.2.1,0,0,https://github.com/bitbytelabio/kage,"kaged: the kage daemon owning the capture proxy, store, sessions, events, function registry and Rhai exec, served over gRPC on a Unix socket"
+2027-01-02T04:50:20.764763Z,codeint-lang-powershell,0.16.0,0,0,https://github.com/avidianity/codeint,Built-in PowerShell Language plugin for codeint
+2027-01-02T04:50:23.093154Z,oliphaunt-extension-postgis-aot-windows-x64-part-009,0.5.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x86_64-pc-windows-msvc
+2027-01-02T04:50:23.38581Z,castout,1.0.0,0,0,https://github.com/fernandodilland/castout,"Checks that a list was sorted well, or that two matrices were multiplied well, without doing it again"
+2027-01-02T04:51:44.724164Z,ngui-theme,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,ngui theme stack: registered palettes resolved against the system mode
+2027-01-02T04:51:53.799417Z,mcpref-completion,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,Suggestions for the arguments of prompts and templates
+2027-01-02T04:52:06.444437Z,mcpref-content-oci,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,Safe reading of OCI artifacts that an operator names
+2027-01-02T04:53:57.356292Z,syzygy-eu-battery-passport-verify,1.0.0,0,0,https://github.com/arrowv14342492abdoul-ship-it/syzygy-eu-battery-passport-verify-rs,"Apache-2.0 EU Battery Regulation (EU) 2023/1542 Annex XIII Digital Product Passport verifier (24 fail-closed rules VOLTA-01..24), BMS SOH/aging physics, 3-tier RBAC, Dual-Hash SHA-512||SHA3-512 commi…"
+2027-01-02T04:54:17.888828Z,canonic-agent-kit-registration,0.21.0,0,0,https://github.com/canonic2/canonic,"Native agent registration, host catalog and reviewed publication"
+2027-01-02T04:54:26.89588Z,canonic-connection-kit-accounts,0.2.0,0,0,https://github.com/canonic2/canonic,Named accounts and scoped HTTP and MCP requests
+2027-01-02T04:55:16.793073Z,orr_fmod,0.0.4,0,0,https://github.com/pavlov-net/orr,"Plays sounds through FMOD as an orr scene carries them: muffled by walls, with the echoes its rooms give them."
+2027-01-02T04:55:17.084727Z,syzygy-ree-free-magnet-verify,1.0.0,0,0,https://github.com/arrowv14342492abdoul-ship-it/syzygy-ree-free-magnet-verify-rs,"Apache-2.0 EU CRMA (EU) 2024/1252 >0.2 kg permanent-magnet DPP, EU AMA COM(2026) 833 honesty lock, REE-free Ferrite-SynRM/EESM vs lab TRL 4-6 Fe16N2/FeNi physics, zero-carbon electrochemical cement E…"
+2027-01-02T04:55:18.740921Z,orr_liquid,0.0.4,0,0,https://github.com/pavlov-net/orr,"Liquids for orr: water simulated on the GPU as it pours, sloshes and fizzes in a glass."
+2027-01-02T04:56:41.873144Z,syzygy-eu-crcf-carbon-verify,1.0.0,0,0,https://github.com/arrowv14342492abdoul-ship-it/syzygy-eu-crcf-carbon-verify-rs,"Apache-2.0 EU CRCF Regulation (EU) 2024/3012 + Delegated Reg (EU) 2026/2617 (applicable Dec 17, 2026) QU.A.L.ITY auditor, temporary carbon-farming honesty lock, uncertainty & reversal buffer accounti…"
+2027-01-02T04:58:31.252134Z,syzygy-machinery-rail-safety-verify,1.0.0,0,0,https://github.com/arrowv14342492abdoul-ship-it/syzygy-machinery-rail-safety-verify-rs,"Apache-2.0 EU Machinery Regulation (EU) 2023/1230 (applicable Jan 20, 2027), ISO/TS 15066 cobot safety, ERA ETCS/FRMCS rail braking & radio, ADS-B TDOA/FDOA, Z24 SHM/InSAR, Bouc-Wen seismic & dam sta…"
+2027-01-02T04:59:15.43928Z,dizge-lib,0.0.1,0,0,https://github.com/DizgeLabs/dizge-lib,"What almost every service needs: parts that start and stop in order, commands and queries, and HTTP"
+2027-01-02T05:00:16.095655Z,kage-toolkit,4.2.1,0,0,https://github.com/bitbytelabio/kage,"Kage, an intercepting proxy for HTTP, WebSocket and HTTP/3 with a CLI for people and agents: installs `kage` and its daemon `kaged`"
+2027-01-02T05:00:23.589165Z,oliphaunt-extension-postgis-aot-windows-x64-part-010,0.5.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x86_64-pc-windows-msvc
+2027-01-02T05:01:00.293199Z,skew,0.1.0,0,0,https://github.com/fernandodilland/skew,"How far apart two clocks are, and between which limits, from the messages between them"
+2027-01-02T05:01:26.677967Z,canonic-agent-kit-opencode-config,0.21.0,0,0,https://github.com/canonic2/canonic,"OpenCode configuration, policy and local assets"
+2027-01-02T05:02:01.273344Z,kagari-base,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,"Identifiers, spans and cancellation primitives for Kagari"
+2027-01-02T05:02:02.692537Z,ngui-window-headless,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,Offscreen window provider for ngui (implementation detail)
+2027-01-02T05:02:10.158588Z,kagari-derive,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Derive macros for Kagari host types and value conversions
+2027-01-02T05:02:20.485972Z,kagari-image-data,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,"Feature-selected, immutable bytecode inputs for the platform linker"
+2027-01-02T05:02:28.981648Z,kagari-std-profile,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Standard module inventory shared by source tooling and artifact-only providers
+2027-01-02T05:02:32.918875Z,mcpref-events,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,"The Events extension: news from another system, by polling and by streams"
+2027-01-02T05:02:46.827424Z,kagari-types,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Type representations and numeric semantics for Kagari
+2027-01-02T05:04:07.82961Z,jot-todo,0.1.0,0,0,https://github.com/halalbeefrib/jot,Fast CLI TODO list manager
+2027-01-02T05:05:19.080534Z,sc-ai,0.10.0,0,0,https://github.com/randlee/sc-runtime,"Optional AI chat sessions for sc-runtime apps: storage rows, backend adapter trait and sc-command operations."
+2027-01-02T05:07:56.319776Z,cargo-rune-dist,0.5.0,0,0,https://github.com/andeya/rune-dist,"Cargo subcommand that takes a Rune app from source to installable artifacts on macOS, Windows, Linux, Android, iOS and Web"
+2027-01-02T05:07:57.68238Z,rnkit-game-audio,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"Bounded game sound mixing, streaming and a Firewheel output node for RNKit"
+2027-01-02T05:07:59.95083Z,rnkit-game-save,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Bounded versioned saves and recoverable document writes for RNKit games
+2027-01-02T05:08:03.659527Z,rnkit-game-assets,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"Stable asset keys, checked sprite sheets and budgeted game resources"
+2027-01-02T05:08:06.878546Z,rnkit-game-navigation,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"Weighted navigation, pathfinding and shared flow fields for RNKit"
+2027-01-02T05:08:10.671365Z,rnkit-game-input,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Logical game inputs for RNKit fixed-step simulations
+2027-01-02T05:10:23.119066Z,oliphaunt-wasmer-v8-windows-x64-msvc,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Internal Oliphaunt Windows engine carrier
+2027-01-02T05:11:49.998636Z,bruise,0.1.0,0,0,https://github.com/fernandodilland/bruise,"A tiny note, always the same size, that says which blocks of a file have changed"
+2027-01-02T05:11:58.5951Z,sultanset,0.2.0,0,0,https://github.com/xtheorem/sultanset,"Exact sets over 1- to 1024-bit addresses with packed keys, symbolic rules and bounded export"
+2027-01-02T05:12:10.199603Z,kagari-source,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Source snapshots and diagnostics for Kagari
+2027-01-02T05:12:19.813683Z,ngui-window-winit,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,winit window provider for ngui (implementation detail)
+2027-01-02T05:13:07.953815Z,mcpref-events-webhook,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,Webhook delivery for the Events extension
+2027-01-02T05:13:42.737944Z,rnkit-game-ui,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Safe-area HUD layout and multi-pointer game controls for Rust Native Kit
+2027-01-02T05:14:33.57686Z,sultanset-store,0.2.0,0,0,https://github.com/xtheorem/sultanset,SQLite-backed exact sets with batched edits and streaming differences for SultanSet
+2027-01-02T05:15:03.653853Z,canonic-agent-kit-usage,0.21.0,0,0,https://github.com/canonic2/canonic,"Agent usage, pricing, quota and trace reporting"
+2027-01-02T05:18:11.939004Z,cyphr-platform,0.1.0,0,0,https://github.com/mata-my/cyphr,OS-level memory locking primitives for cyphr
+2027-01-02T05:18:17.81179Z,cyphr-core,0.1.0,0,0,https://github.com/mata-my/cyphr,"Core secret types, entropy traits, runtime crypto policy, and inventory records for cyphr"
+2027-01-02T05:18:27.732392Z,cyphr-primitives,0.1.0,0,0,https://github.com/mata-my/cyphr,Pure-Rust cryptographic primitive wrappers for cyphr
+2027-01-02T05:18:31.965346Z,cyphr-keys,0.1.0,0,0,https://github.com/mata-my/cyphr,"Key lifecycle, capabilities, codecs, and provider abstractions for cyphr"
+2027-01-02T05:18:38.261048Z,cyphr-envelope,0.1.0,0,0,https://github.com/mata-my/cyphr,"Versioned authenticated envelope, STREAM, and block encryption formats for cyphr"
+2027-01-02T05:18:46.996883Z,cyphr-pki,0.1.0,0,0,https://github.com/mata-my/cyphr,"Pure-Rust X.509 certificate, CA/CSR/CRL issuance, and trust verification for cyphr"
+2027-01-02T05:20:20.890203Z,laravel-rust-mcp-server-macros,0.1.0,0,0,https://github.com/nalejandroveron/laravel-rust-mcp-server,"Procedural macros for laravel-rust-mcp-server (`#[derive(McpSchema)]`, `#[mcp_tool]`, and `#[mcp_exclude]`)."
+2027-01-02T05:20:23.152863Z,oliphaunt-wasmer,0.4.0,0,0,https://github.com/wasmerio/wasmer,High-performance WebAssembly runtime
+2027-01-02T05:20:41.890419Z,laravel-rust-mcp-server,0.1.0,0,0,https://github.com/nalejandroveron/laravel-rust-mcp-server,"Reusable Model Context Protocol (MCP) server plugin with native typed tools/resources/prompts/completions, in-process HTTP/OpenAPI bridge, OAuth 2.1/RFC 9728, Streamable HTTP & stdio transports, CLI…"
+2027-01-02T05:20:56.830324Z,emu198x-common-oric,0.1.0,0,0,https://github.com/emu198x/oric-atmos,"Shared Oric wiring: 6502, ULA, 6522 VIA, AY-3-8912, keyboard, cassette and expansion port, for boards with 16 KB or 64 KB of RAM"
+2027-01-02T05:21:01.888521Z,emu198x-machine-oric-1-16k,0.1.0,0,0,https://github.com/emu198x/oric-atmos,Fixed 16K Oric-1 board over shared Oric wiring
