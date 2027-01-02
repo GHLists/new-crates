@@ -8,102 +8,93 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 16:19 UTC
+## Latest list — 2027-01-02 17:18 UTC
 
-New crates published between 2027-01-02 15:19 UTC and 2027-01-02 16:19 UTC.
+New crates published between 2027-01-02 16:19 UTC and 2027-01-02 17:18 UTC.
 
-[Full CSV](data/new-crates-2027-01-02T16-19-33-759615Z.csv)
+[Full CSV](data/new-crates-2027-01-02T17-18-48-604932Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-02 15:21:48 | [ll2-python](https://crates.io/crates/ll2-python) | 1.5.0 | 0 | PyO3 bindings exposing ll2-core as the `lanelet2` Python package |
-| 2027-01-02 15:22:59 | [warpforge-wide](https://crates.io/crates/warpforge-wide) | 0.1.0 | 0 | Compile one Rust function for each processor level and pick the best at run tim… |
-| 2027-01-02 15:24:17 | [hodlfs-s3](https://crates.io/crates/hodlfs-s3) | 0.2.0 | 0 | Hodl S3 protocol face (rama service over the content-addressed namespace) |
-| 2027-01-02 15:24:51 | [rustscape-jit](https://crates.io/crates/rustscape-jit) | 0.1.0 | 0 | Native code at run time for rustscape models (an internal part of rustscape) |
-| 2027-01-02 15:26:25 | [sub-gridpack-core](https://crates.io/crates/sub-gridpack-core) | 0.6.1 | 0 | SubGridPack (SGP1): no_std + alloc progressive and ROI error-bounded 2D raster… |
-| 2027-01-02 15:26:29 | [sub-meshpack-core](https://crates.io/crates/sub-meshpack-core) | 0.4.1 | 0 | SubMeshPack: no_std + alloc GLB mesh-attribute codec with 16-bit quantization |
-| 2027-01-02 15:26:33 | [sub-seriespack-core](https://crates.io/crates/sub-seriespack-core) | 0.6.1 | 0 | SubSeriesPack: no_std DeXOR decimal-space XOR streaming floating-point time-ser… |
-| 2027-01-02 15:26:36 | [sub-voxelcrown-core](https://crates.io/crates/sub-voxelcrown-core) | 0.5.1 | 0 | SubVoxelCrown: no_std + alloc sparse 8x8x8 bitmask brick 3D canopy voxelizer, e… |
-| 2027-01-02 15:26:41 | [sub-windsplat-core](https://crates.io/crates/sub-windsplat-core) | 0.10.1 | 0 | SubWindSplat: bit-exact no_std + alloc Rust implementation of the WindSplat (WS… |
-| 2027-01-02 15:27:37 | [correxxt-abi](https://crates.io/crates/correxxt-abi) | 0.0.0 | 0 | Placeholder reserving the name for the correxxt Rexx interpreter. Not yet relea… |
-| 2027-01-02 15:27:40 | [correxxt-held](https://crates.io/crates/correxxt-held) | 0.0.0 | 0 | Placeholder reserving the name for the correxxt Rexx interpreter. Not yet relea… |
-| 2027-01-02 15:27:42 | [correxxt-forks](https://crates.io/crates/correxxt-forks) | 0.0.0 | 0 | Placeholder reserving the name for the correxxt Rexx interpreter. Not yet relea… |
-| 2027-01-02 15:27:44 | [correxxt-macros](https://crates.io/crates/correxxt-macros) | 0.0.0 | 0 | Placeholder reserving the name for the correxxt Rexx interpreter. Not yet relea… |
-| 2027-01-02 15:27:52 | [ucslabs-asr-runtime](https://crates.io/crates/ucslabs-asr-runtime) | 0.5.0 | 0 | ASR start-up for a product: verify its policy, harden the process, probe and ch… |
-| 2027-01-02 15:28:18 | [fuyu-contracts-plugins](https://crates.io/crates/fuyu-contracts-plugins) | 0.1.0 | 0 | Fuyu contracts between plugins: plugins |
-| 2027-01-02 15:32:06 | [secret-redactor](https://crates.io/crates/secret-redactor) | 0.2.0 | 0 | Deterministic secret redaction library for plain text, JSON, and encoded repres… |
-| 2027-01-02 15:32:48 | [rune-sarif](https://crates.io/crates/rune-sarif) | 0.1.0 | 0 | SARIF 2.1.0 for security findings: typed log model, writer from rune-finding, r… |
-| 2027-01-02 15:32:57 | [rune-landlock](https://crates.io/crates/rune-landlock) | 0.1.0 | 0 | Landlock LSM filesystem sandboxing: path allowlist rulesets with ABI detection… |
-| 2027-01-02 15:33:06 | [rune-namespaces](https://crates.io/crates/rune-namespaces) | 0.1.0 | 0 | Linux namespace process isolation: spawn children under bubblewrap or unshare(2… |
-| 2027-01-02 15:33:16 | [rune-seccomp](https://crates.io/crates/rune-seccomp) | 0.1.0 | 0 | seccomp-bpf system call filtering: deny-by-default allowlists and denylists wit… |
-| 2027-01-02 15:33:27 | [rune-pledge](https://crates.io/crates/rune-pledge) | 0.1.0 | 0 | pledge-style capability reduction: map a simple promise profile to Landlock and… |
-| 2027-01-02 15:35:14 | [rustscape-results](https://crates.io/crates/rustscape-results) | 0.1.0 | 0 | Recorded results, export and energy accounting for rustscape |
-| 2027-01-02 15:38:08 | [hodlfs-zfs](https://crates.io/crates/hodlfs-zfs) | 0.2.0 | 0 | Hodl FsBackend for ZFS (block cloning + checksummed integrity) |
-| 2027-01-02 15:38:16 | [ucslabs-asr-vault-service](https://crates.io/crates/ucslabs-asr-vault-service) | 0.5.0 | 0 | ASR vault service: a product's keys in a process of their own, which gives out… |
-| 2027-01-02 15:38:27 | [fuyu-contracts-search](https://crates.io/crates/fuyu-contracts-search) | 0.1.0 | 0 | Fuyu contracts between plugins: search |
-| 2027-01-02 15:38:37 | [propagation](https://crates.io/crates/propagation) | 0.1.0 | 0 | Compose W3C Baggage and Trace Context for Rust transports |
-| 2027-01-02 15:38:53 | [propagation-tower](https://crates.io/crates/propagation-tower) | 0.1.0 | 0 | W3C Baggage and Trace Context propagation for Tower services and clients. |
-| 2027-01-02 15:39:07 | [propagation-reqwest](https://crates.io/crates/propagation-reqwest) | 0.1.0 | 0 | W3C Baggage and Trace Context propagation for reqwest clients. |
-| 2027-01-02 15:39:24 | [propagation-poem](https://crates.io/crates/propagation-poem) | 0.1.0 | 0 | W3C Baggage and Trace Context propagation for Poem endpoints. |
-| 2027-01-02 15:39:37 | [distribution-bars](https://crates.io/crates/distribution-bars) | 0.1.0 | 0 | Render proportional distribution bars for terminal output |
-| 2027-01-02 15:39:40 | [propagation-actix](https://crates.io/crates/propagation-actix) | 0.1.0 | 0 | W3C Baggage and Trace Context propagation for Actix Web and awc. |
-| 2027-01-02 15:40:07 | [rune-aspm-correlate](https://crates.io/crates/rune-aspm-correlate) | 0.1.0 | 0 | ASPM correlation: ingest external SARIF and DAST findings, correlate SAST and D… |
-| 2027-01-02 15:44:09 | [warpforge-codegen](https://crates.io/crates/warpforge-codegen) | 0.61.0 | 0 | Kernel representation, validation and CPU code generation for Warpforge |
-| 2027-01-02 15:44:10 | [warpforge-macros](https://crates.io/crates/warpforge-macros) | 0.61.0 | 0 | Procedural macros for Warpforge compute kernels |
-| 2027-01-02 15:44:12 | [warpforge](https://crates.io/crates/warpforge) | 0.61.0 | 0 | Rust compute kernels for Vulkan and native CPU SIMD |
-| 2027-01-02 15:45:04 | [licgraph](https://crates.io/crates/licgraph) | 0.2.0 | 0 | Agent-friendly dependency graph license propagation solver and THIRD_PARTY_NOTI… |
-| 2027-01-02 15:45:37 | [rustscape-rf](https://crates.io/crates/rustscape-rf) | 0.1.0 | 0 | S-parameters, noise figures and Touchstone files (an internal part of rustscape) |
-| 2027-01-02 15:47:49 | [xls-audit](https://crates.io/crates/xls-audit) | 0.1.0 | 0 | Report what is inside a spreadsheet file: sheets, functions, errors, names and… |
-| 2027-01-02 15:48:35 | [fuyu-contracts-sync](https://crates.io/crates/fuyu-contracts-sync) | 0.1.0 | 0 | Fuyu contracts between plugins: sync |
-| 2027-01-02 15:49:16 | [xdp-net](https://crates.io/crates/xdp-net) | 0.0.1 | 0 | Bounded, owned packet I/O over AF_XDP |
-| 2027-01-02 15:49:18 | [xdp-net-http](https://crates.io/crates/xdp-net-http) | 0.0.1 | 0 | Worker-local HTTP clients and servers for AF_XDP TCP sockets |
-| 2027-01-02 15:49:19 | [xdp-net-tonic](https://crates.io/crates/xdp-net-tonic) | 0.0.1 | 0 | Worker-local gRPC and optional tonic transport adapters for AF_XDP TCP sockets |
-| 2027-01-02 15:50:06 | [rune-sandbox-preset](https://crates.io/crates/rune-sandbox-preset) | 0.1.0 | 0 | Reusable sandbox presets (dev-tool, network-tool) that compile to rune-namespac… |
-| 2027-01-02 15:50:48 | [voe-core](https://crates.io/crates/voe-core) | 0.1.0 | 0 | Core types, paths, configuration, and cryptographic primitives for voe |
-| 2027-01-02 15:50:50 | [voe-content](https://crates.io/crates/voe-content) | 0.1.0 | 0 | Content-addressed object, chunk, and pack formats for voe |
-| 2027-01-02 15:50:50 | [voe-identity](https://crates.io/crates/voe-identity) | 0.1.0 | 0 | Signing keys, trust policy, and record verification for voe |
-| 2027-01-02 15:50:51 | [voe-kernel](https://crates.io/crates/voe-kernel) | 0.1.0 | 0 | SQLite metadata kernel, snapshots, and transactions for voe |
-| 2027-01-02 15:50:51 | [voe-plugin](https://crates.io/crates/voe-plugin) | 0.1.0 | 0 | Plugin manifest validation, dependency resolution, store, and capability grants… |
-| 2027-01-02 15:54:39 | [hodlfs](https://crates.io/crates/hodlfs) | 0.2.0 | 0 | Hodl content-addressed filesystem — umbrella crate (core + feature-gated backen… |
-| 2027-01-02 15:54:53 | [hodlfs-cli](https://crates.io/crates/hodlfs-cli) | 0.2.0 | 0 | Content-addressed durable storage with S3, CAS and MCP interfaces |
-| 2027-01-02 15:55:43 | [rune-service-probe](https://crates.io/crates/rune-service-probe) | 0.1.0 | 0 | Read-only service probing framework: a sans-I/O ServiceProbe trait, ServiceInfo… |
-| 2027-01-02 15:56:00 | [rustscape-spice](https://crates.io/crates/rustscape-spice) | 0.1.0 | 0 | SPICE netlists for rustscape (an internal part of rustscape) |
-| 2027-01-02 15:57:17 | [eyepop](https://crates.io/crates/eyepop) | 5.0.0-dev.1 | 0 | Run EyePop inference on photos, videos, and livestreams. |
-| 2027-01-02 15:57:32 | [voe-repo](https://crates.io/crates/voe-repo) | 0.1.0 | 0 | Filesystem storage engine for voe |
-| 2027-01-02 15:57:59 | [gatotkaca-iouring-contracts](https://crates.io/crates/gatotkaca-iouring-contracts) | 0.3.0 | 0 | The interfaces between the gatotkaca-iouring crates: buffers, files, completion… |
-| 2027-01-02 15:58:02 | [gatotkaca-iouring-core](https://crates.io/crates/gatotkaca-iouring-core) | 0.3.0 | 0 | A small io_uring core for one thread, with hooks to plug more into it. |
-| 2027-01-02 15:58:05 | [gatotkaca-iouring-scheduler](https://crates.io/crates/gatotkaca-iouring-scheduler) | 0.3.0 | 0 | Drives a ring of gatotkaca-iouring-core: when to submit, how long to sleep, and… |
-| 2027-01-02 15:58:08 | [gatotkaca-iouring-streams](https://crates.io/crates/gatotkaca-iouring-streams) | 0.3.0 | 0 | The sockets and the file of the standard library on io_uring, files and sockets… |
-| 2027-01-02 15:58:11 | [adaptif-gatotkaca-iouring](https://crates.io/crates/adaptif-gatotkaca-iouring) | 0.3.0 | 0 | io_uring for Rust: one ring for one thread, files and sockets as futures, strea… |
-| 2027-01-02 15:58:44 | [fuyu-system-capture](https://crates.io/crates/fuyu-system-capture) | 0.1.0 | 0 | Fuyu system contracts: Screen and video capture |
-| 2027-01-02 16:00:39 | [onelf-fs](https://crates.io/crates/onelf-fs) | 0.7.0 | 0 | Directory-anchored filesystem operations for onelf |
-| 2027-01-02 16:01:40 | [postal-addressing](https://crates.io/crates/postal-addressing) | 1.0.0 | 0 | UPU S42 / ISO 19160-4 postal address formatting, layout validation, standardiza… |
-| 2027-01-02 16:02:44 | [world-codex](https://crates.io/crates/world-codex) | 1.0.0 | 0 | Zero-allocation no_std RGY1 reader and standardized registries for ISO 3166-1 c… |
-| 2027-01-02 16:04:08 | [pdf-veil-scan](https://crates.io/crates/pdf-veil-scan) | 0.2.3 | 0 | Zero-dependency, memory-safe Rust static scanner for PDF indirect prompt inject… |
-| 2027-01-02 16:04:26 | [chant-runtime](https://crates.io/crates/chant-runtime) | 0.0.1 | 0 | Reserved for the Chant project - runtime library (entity model, game loop, eval… |
-| 2027-01-02 16:04:28 | [chant-cli](https://crates.io/crates/chant-cli) | 0.0.1 | 0 | Reserved for the Chant project - command-line interface (chant build / run / fm… |
-| 2027-01-02 16:04:30 | [chant-macros](https://crates.io/crates/chant-macros) | 0.0.1 | 0 | Reserved for the Chant project - proc-macro helpers. https://chant.dev |
-| 2027-01-02 16:04:32 | [chant-parser](https://crates.io/crates/chant-parser) | 0.0.1 | 0 | Reserved for the Chant project - the Chant parser/tokenizer. https://chant.dev |
-| 2027-01-02 16:04:35 | [chant-core](https://crates.io/crates/chant-core) | 0.0.1 | 0 | Reserved for the Chant project - low-level shared types. https://chant.dev |
-| 2027-01-02 16:06:08 | [rune-hsts](https://crates.io/crates/rune-hsts) | 0.1.0 | 0 | Parse and analyze Strict-Transport-Security headers and check HSTS preload-list… |
-| 2027-01-02 16:06:23 | [rustscape-vams](https://crates.io/crates/rustscape-vams) | 0.1.0 | 0 | Front end for Verilog-A and the grammar of Verilog-AMS (an internal part of rus… |
-| 2027-01-02 16:07:32 | [voe-engine](https://crates.io/crates/voe-engine) | 0.1.0 | 0 | Domain algorithms and application operations for voe |
-| 2027-01-02 16:07:49 | [donk-nucleo](https://crates.io/crates/donk-nucleo) | 27.1.0 | 0 | Tools, projection, snapshot, config and session storage for donk |
-| 2027-01-02 16:07:50 | [bunnylmao-worker](https://crates.io/crates/bunnylmao-worker) | 0.1.0 | 0 | Rust runtime for Bunnylmao worker API v1 |
-| 2027-01-02 16:07:53 | [rogilefs](https://crates.io/crates/rogilefs) | 0.1.0 | 0 | Blocking MogileFS client for byte keys, HTTP file transfers and tracker adminis… |
-| 2027-01-02 16:07:55 | [rogilefs-network](https://crates.io/crates/rogilefs-network) | 0.1.0 | 0 | IPv4 zone lookup and replica placement policies for MogileFS-compatible storage |
-| 2027-01-02 16:08:54 | [fuyu-contracts-capture](https://crates.io/crates/fuyu-contracts-capture) | 0.1.0 | 0 | Fuyu contracts between plugins: capture |
-| 2027-01-02 16:09:48 | [monotelemetry-tracecontext](https://crates.io/crates/monotelemetry-tracecontext) | 0.1.0 | 0 | Add incoming W3C trace IDs to a MonoTelemetry sink. |
-| 2027-01-02 16:10:27 | [beerba-ext-sdk](https://crates.io/crates/beerba-ext-sdk) | 0.5.0 | 0 | What a Beerba extension is written with: the requests it can make, what it gets… |
-| 2027-01-02 16:14:29 | [chant-harness](https://crates.io/crates/chant-harness) | 0.0.1 | 0 | Reserved for the Chant project - the Chant harness (operator-facing editor appl… |
-| 2027-01-02 16:16:47 | [rustscape-osdi](https://crates.io/crates/rustscape-osdi) | 0.1.0 | 0 | Compact models that other tools have compiled (an internal part of rustscape) |
-| 2027-01-02 16:17:15 | [xlinx](https://crates.io/crates/xlinx) | 0.0.1 | 0 | xlinx for Rust |
-| 2027-01-02 16:17:17 | [xlinx-mqtt](https://crates.io/crates/xlinx-mqtt) | 0.0.1 | 0 | xlinx for Rust |
-| 2027-01-02 16:17:19 | [xlinx-driver](https://crates.io/crates/xlinx-driver) | 0.0.1 | 0 | xlinx for Rust |
-| 2027-01-02 16:17:31 | [voe-plugin-host](https://crates.io/crates/voe-plugin-host) | 0.1.0 | 0 | WebAssembly plugin host, host APIs, and diff/merge bridge types for voe |
-| 2027-01-02 16:18:53 | [gaga-core](https://crates.io/crates/gaga-core) | 0.1.0 | 0 | Read and write Gagarchive files, an archive format with a separate index |
-| 2027-01-02 16:19:06 | [chyabrung-mqtt](https://crates.io/crates/chyabrung-mqtt) | 0.4.3 | 0 | MQTT 3.1.1 and 5 for the Chyabrung web framework: a client, a broker and live p… |
-| 2027-01-02 16:19:06 | [fuyu-system-data](https://crates.io/crates/fuyu-system-data) | 0.1.0 | 0 | Fuyu system contracts: Files, scanning, databases, archives, crypto and text |
+| 2027-01-02 16:19:57 | [katana-document-viewer-gpui](https://crates.io/crates/katana-document-viewer-gpui) | 0.1.0 | 0 | Read-only PDF and Office document previews for GPUI hosts |
+| 2027-01-02 16:20:06 | [artsol](https://crates.io/crates/artsol) | 0.1.0 | 0 | A library for modeling aristic concepts |
+| 2027-01-02 16:20:34 | [gaga-app](https://crates.io/crates/gaga-app) | 0.1.0 | 0 | Pack, search, verify and extract Gagarchive files on disk, over HTTP and in Ama… |
+| 2027-01-02 16:23:16 | [atomic-matrix-lib](https://crates.io/crates/atomic-matrix-lib) | 0.1.0 | 0 | AtomicMatrix high level features extension |
+| 2027-01-02 16:23:48 | [harmos-usage](https://crates.io/crates/harmos-usage) | 0.1.48 | 0 | Opt-in usage reports for desktop applications: a fixed schema, a bounded queue… |
+| 2027-01-02 16:23:50 | [oxform_macros](https://crates.io/crates/oxform_macros) | 0.1.0 | 0 | Procedural macros for oxform: oxform! form definition macro |
+| 2027-01-02 16:23:53 | [oxform](https://crates.io/crates/oxform) | 0.1.0 | 0 | Declarative form validation for Rust with strongly-typed output and hierarchica… |
+| 2027-01-02 16:24:29 | [chant-lsp](https://crates.io/crates/chant-lsp) | 0.0.1 | 0 | Reserved for the Chant project - language server and editor tooling. https://ch… |
+| 2027-01-02 16:24:43 | [rowcomb-reach](https://crates.io/crates/rowcomb-reach) | 0.3.2 | 0 | Finds the databases that a project can reach, and says how careful to be with e… |
+| 2027-01-02 16:24:45 | [rowcomb-drivers](https://crates.io/crates/rowcomb-drivers) | 0.3.2 | 0 | Talks to databases, one family at a time |
+| 2027-01-02 16:24:47 | [rowcomb-guard](https://crates.io/crates/rowcomb-guard) | 0.3.2 | 0 | Recognises commands that destroy data, and finds the database they would reach |
+| 2027-01-02 16:24:50 | [rowcomb-memory](https://crates.io/crates/rowcomb-memory) | 0.3.2 | 0 | Remembers what a database held, shows what changed since, and rolls it back |
+| 2027-01-02 16:24:52 | [rowcomb-app](https://crates.io/crates/rowcomb-app) | 0.3.2 | 0 | What Rowcomb can do, for the commands and the page alike |
+| 2027-01-02 16:24:57 | [rune-permissions-policy](https://crates.io/crates/rune-permissions-policy) | 0.1.1 | 0 | Parse, analyze and canonicalize Permissions-Policy and legacy Feature-Policy he… |
+| 2027-01-02 16:25:07 | [rune-referrer-policy](https://crates.io/crates/rune-referrer-policy) | 0.1.0 | 0 | Parse and analyze Referrer-Policy headers and meta values, flagging leak-prone… |
+| 2027-01-02 16:27:10 | [rustscape-periodic](https://crates.io/crates/rustscape-periodic) | 0.1.0 | 0 | Periodic steady states by harmonic balance (an internal part of rustscape) |
+| 2027-01-02 16:27:32 | [voe-remote](https://crates.io/crates/voe-remote) | 0.1.0 | 0 | Remote URL and wire protocol types for voe |
+| 2027-01-02 16:29:15 | [fuyu-system-desktop](https://crates.io/crates/fuyu-system-desktop) | 0.1.0 | 0 | Fuyu system contracts: Apps, windows, accessibility and OS permissions |
+| 2027-01-02 16:31:49 | [orthographic-lattice](https://crates.io/crates/orthographic-lattice) | 0.2.0 | 0 | Shared language registry, SIMD kernels, tries, quantized layers, and lattice Vi… |
+| 2027-01-02 16:31:54 | [han-segmenter](https://crates.io/crates/han-segmenter) | 0.2.0 | 0 | Han and Japanese character-level neural word segmentation with lexicon fusion |
+| 2027-01-02 16:31:55 | [khmer-segmenter](https://crates.io/crates/khmer-segmenter) | 0.2.0 | 0 | Khmer neural and CRF word segmentation with Chuon Nath compound trie |
+| 2027-01-02 16:31:56 | [lao-segmenter](https://crates.io/crates/lao-segmenter) | 0.2.0 | 0 | Lao XLM-RoBERTa word segmentation with syllable snapping and dictionary merging |
+| 2027-01-02 16:31:57 | [myanmar-segmenter](https://crates.io/crates/myanmar-segmenter) | 0.2.0 | 0 | Myanmar-script and Kayah Li word segmentation (Burmese, Shan, Karen, Mon, Pa'O,… |
+| 2027-01-02 16:32:32 | [safe-agent-comms](https://crates.io/crates/safe-agent-comms) | 0.1.1 | 0 | Local cross-agent review ledger, live operator board, MCP server, and container… |
+| 2027-01-02 16:34:26 | [safe-agent-selftest](https://crates.io/crates/safe-agent-selftest) | 0.1.1 | 0 | Standalone Rust 16-case adversarial self-test suite and statistical gate evalua… |
+| 2027-01-02 16:34:30 | [chant-std](https://crates.io/crates/chant-std) | 0.0.1 | 0 | Reserved for the Chant project - the Chant standard library over the Chant runt… |
+| 2027-01-02 16:35:05 | [rowcomb-serve](https://crates.io/crates/rowcomb-serve) | 0.3.2 | 0 | Serves Rowcomb's page to this computer, and to nobody else |
+| 2027-01-02 16:36:19 | [rune-packet](https://crates.io/crates/rune-packet) | 0.1.0 | 0 | Zero-copy, sans-I/O Ethernet/802.1Q/ARP/IPv4/IPv6/TCP/UDP/ICMP parser and build… |
+| 2027-01-02 16:36:36 | [safe-agent-container](https://crates.io/crates/safe-agent-container) | 0.1.0 | 0 | Fast single-binary container and microVM sandbox (sac) plus AI telemetry, cover… |
+| 2027-01-02 16:37:13 | [heifer-jpeg](https://crates.io/crates/heifer-jpeg) | 1.0.0 | 0 | Pure-Rust JPEG decoder and encoder: baseline and progressive, gray, YCbCr, RGB,… |
+| 2027-01-02 16:37:31 | [voe-cli](https://crates.io/crates/voe-cli) | 0.1.0 | 0 | CLI command definitions and handlers for voe |
+| 2027-01-02 16:37:33 | [rustscape-waves](https://crates.io/crates/rustscape-waves) | 0.1.0 | 0 | Waves, and coefficients of floating bodies from files (an internal part of rust… |
+| 2027-01-02 16:37:56 | [sanskrit-segmenter](https://crates.io/crates/sanskrit-segmenter) | 0.2.0 | 0 | Sanskrit ByT5 word and sandhi segmentation with Cologne lexicon re-ranking |
+| 2027-01-02 16:39:25 | [fuyu-system-image](https://crates.io/crates/fuyu-system-image) | 0.1.0 | 0 | Fuyu system contracts: Images and text recognition |
+| 2027-01-02 16:42:14 | [oxidus-cli](https://crates.io/crates/oxidus-cli) | 0.1.0 | 0 | Create and work on Oxidus applications. |
+| 2027-01-02 16:42:14 | [oxidus-macros](https://crates.io/crates/oxidus-macros) | 0.1.0 | 0 | Procedural macros for the Oxidus web framework. |
+| 2027-01-02 16:42:15 | [oxidus](https://crates.io/crates/oxidus) | 0.1.0 | 0 | A batteries-included full-stack Rust web framework with Leptos SSR and a built-… |
+| 2027-01-02 16:44:29 | [chant-fmt](https://crates.io/crates/chant-fmt) | 0.0.1 | 0 | Reserved for the Chant project - the Chant formatter (chant fmt). https://chant… |
+| 2027-01-02 16:44:36 | [cotl-http](https://crates.io/crates/cotl-http) | 0.2.7 | 0 | HTTP/1.1 as bytes, without a socket: writes the head of a request and reads an… |
+| 2027-01-02 16:45:20 | [rowcomb](https://crates.io/crates/rowcomb) | 0.3.2 | 0 | A light database application that remembers what changed |
+| 2027-01-02 16:47:32 | [voe-server](https://crates.io/crates/voe-server) | 0.1.0 | 0 | Standalone HTTPS server runtime for voe |
+| 2027-01-02 16:47:40 | [owl-datatypes](https://crates.io/crates/owl-datatypes) | 0.1.0-alpha.1 | 0 | Checked OWL 2 owl:rational and owl:real lexical mappings and exact values |
+| 2027-01-02 16:47:41 | [rune-securitytxt](https://crates.io/crates/rune-securitytxt) | 0.1.0 | 0 | Parse and validate security.txt files (RFC 9116): fields, expiry, canonical URI… |
+| 2027-01-02 16:47:56 | [rdf-datatypes](https://crates.io/crates/rdf-datatypes) | 0.1.0-alpha.1 | 0 | Checked lexical mappings and values of the datatypes that RDF itself defines |
+| 2027-01-02 16:47:56 | [rustscape-multibody](https://crates.io/crates/rustscape-multibody) | 0.1.0 | 0 | Three-dimensional mechanics of rigid bodies and beams as equations with one-dim… |
+| 2027-01-02 16:47:58 | [thai-segmenter](https://crates.io/crates/thai-segmenter) | 0.2.0 | 0 | Pure-Rust CPU Thai syllable, LATTE neural word, and line segmentation |
+| 2027-01-02 16:47:59 | [rustscape-step](https://crates.io/crates/rustscape-step) | 0.1.0 | 0 | Solids from STEP files with their mass, frames on their features, and closed tr… |
+| 2027-01-02 16:48:18 | [frameharbor-core](https://crates.io/crates/frameharbor-core) | 0.1.4 | 0 | Scan, plan, copy, verify and report: the engine behind FrameHarbor |
+| 2027-01-02 16:48:32 | [frameharbor](https://crates.io/crates/frameharbor) | 0.1.4 | 0 | Verified camera-card ingest from the command line |
+| 2027-01-02 16:49:33 | [fuyu-system-input](https://crates.io/crates/fuyu-system-input) | 0.1.0 | 0 | Fuyu system contracts: Input, hotkeys, clipboard and selection |
+| 2027-01-02 16:53:39 | [kild-component](https://crates.io/crates/kild-component) | 0.1.0 | 0 | Write Kild components in Rust: the handshake, Connect serving, the component co… |
+| 2027-01-02 16:54:16 | [moonmcp](https://crates.io/crates/moonmcp) | 0.1.0 | 0 | Foundational Model Context Protocol (MCP) engine with rmcp re-export, multi-lev… |
+| 2027-01-02 16:54:30 | [chant-lint](https://crates.io/crates/chant-lint) | 0.0.1 | 0 | Reserved for the Chant project - the Chant linter. https://chant.dev |
+| 2027-01-02 16:54:43 | [openformula](https://crates.io/crates/openformula) | 0.1.0 | 0 | OpenFormula 1.3 function names, specification references and typo suggestions |
+| 2027-01-02 16:57:31 | [voe](https://crates.io/crates/voe) | 0.1.0 | 0 | A version control system with semi-centralized architecture |
+| 2027-01-02 16:58:06 | [tibetan-segmenter](https://crates.io/crates/tibetan-segmenter) | 0.2.0 | 0 | Tibetan-script word segmentation (Botok Tibetan and Himalayan dialects, Dzongkh… |
+| 2027-01-02 16:58:22 | [rustscape-diagram](https://crates.io/crates/rustscape-diagram) | 0.1.0 | 0 | Block diagrams of components, and changes of models through them (an internal p… |
+| 2027-01-02 16:59:22 | [squo](https://crates.io/crates/squo) | 0.1.0 | 0 | An embedded SQL database with SQLite's dialect, its data in an object store |
+| 2027-01-02 16:59:24 | [squo-tool](https://crates.io/crates/squo-tool) | 0.1.0 | 0 | The squo command: imports and exports SQLite files, copies and backs up squo da… |
+| 2027-01-02 16:59:40 | [fuyu-system-integration](https://crates.io/crates/fuyu-system-integration) | 0.1.0 | 0 | Fuyu system contracts: Shell integration, notifications, appearance and dialogs |
+| 2027-01-02 17:01:39 | [maquetta-media](https://crates.io/crates/maquetta-media) | 0.1.0 | 0 | Read document previews, rasters, camera RAW images and video frames with audio |
+| 2027-01-02 17:04:30 | [chant-lang](https://crates.io/crates/chant-lang) | 0.0.1 | 0 | Reserved for the Chant project - name protection, mirrors the chant-lang GitHub… |
+| 2027-01-02 17:05:52 | [doc41](https://crates.io/crates/doc41) | 0.1.3 | 0 | 单文件极简静态文档站编译器（面向人类与 AI Agent，推荐 Diátaxis 四合一文档思想，支持任意多级目录与 llms.txt） |
+| 2027-01-02 17:06:17 | [prism-ai](https://crates.io/crates/prism-ai) | 0.0.1 | 0 | Prism for Rust: a unified interface for working with LLMs |
+| 2027-01-02 17:06:19 | [prism-laravel](https://crates.io/crates/prism-laravel) | 0.0.1 | 0 | Prism for Laravel Rust |
+| 2027-01-02 17:08:08 | [vietnamese-segmenter](https://crates.io/crates/vietnamese-segmenter) | 0.2.0 | 0 | Vietnamese VnCoreNLP RDRsegmenter with Viet74K lexicon injection |
+| 2027-01-02 17:08:19 | [ratom-sandbox](https://crates.io/crates/ratom-sandbox) | 0.1.0 | 0 | OS-level command sandbox gate for ratom hosts (seatbelt / bubblewrap) |
+| 2027-01-02 17:08:44 | [rustscape-docs](https://crates.io/crates/rustscape-docs) | 0.1.0 | 0 | Reference pages and network diagrams of model packages (an internal part of rus… |
+| 2027-01-02 17:09:47 | [fuyu-system-legacy](https://crates.io/crates/fuyu-system-legacy) | 0.1.0 | 0 | Fuyu system contracts: What the previous Fuyu left on this computer |
+| 2027-01-02 17:10:29 | [ratom-tools](https://crates.io/crates/ratom-tools) | 0.1.0 | 0 | 外挂工具集 for ratom：WebSearch 与 WebFetch（中国区引擎实现） |
+| 2027-01-02 17:11:11 | [rollpoly-core](https://crates.io/crates/rollpoly-core) | 0.10.0 | 0 | A comprehensive dice rolling library for tabletop gaming with advanced polyhedr… |
+| 2027-01-02 17:13:45 | [remotesync-calls](https://crates.io/crates/remotesync-calls) | 0.98.0 | 0 | RemoteSync's voice calls: the protocol, Opus, RTP and the jitter buffer, for a… |
+| 2027-01-02 17:14:05 | [remotesync-screen](https://crates.io/crates/remotesync-screen) | 0.98.0 | 0 | A computer's screen on another device: the messages of RemoteSync's remote desk… |
+| 2027-01-02 17:14:08 | [rune-har](https://crates.io/crates/rune-har) | 0.1.0 | 0 | HAR 1.2 (HTTP Archive) reader and writer over rune-http-model, tolerant of Chro… |
+| 2027-01-02 17:14:18 | [rune-pcap](https://crates.io/crates/rune-pcap) | 0.1.0 | 0 | Streaming pcap and pcapng reader and writer with link-type aware dissection via… |
+| 2027-01-02 17:14:30 | [chant-engine](https://crates.io/crates/chant-engine) | 0.0.1 | 0 | Reserved for the Chant project - runtime engine alias. https://chant.dev |
+| 2027-01-02 17:17:18 | [config-hierarchy-rs](https://crates.io/crates/config-hierarchy-rs) | 2027.1.2 | 0 | Discover, merge and overlay a layered TOML configuration hierarchy. |
+| 2027-01-02 17:17:33 | [ratom-rpc](https://crates.io/crates/ratom-rpc) | 0.1.0 | 0 | The host of ratom: a long-running, multi-session, multi-agent JSON-RPC harness… |
+| 2027-01-02 17:18:00 | [orthographic-segmenter](https://crates.io/crates/orthographic-segmenter) | 0.2.0 | 0 | Unified multi-script pure-Rust CPU orthographic and word segmenter |
 
 ## Data source
 

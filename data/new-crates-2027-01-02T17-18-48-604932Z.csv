@@ -1,0 +1,80 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T16:19:57.69261Z,katana-document-viewer-gpui,0.1.0,0,0,https://github.com/yukiyukiyukihiro/katana-document-viewer,Read-only PDF and Office document previews for GPUI hosts
+2027-01-02T16:20:06.833957Z,artsol,0.1.0,0,0,,A library for modeling aristic concepts
+2027-01-02T16:20:34.323978Z,gaga-app,0.1.0,0,0,https://github.com/alxgsv/gagarchive,"Pack, search, verify and extract Gagarchive files on disk, over HTTP and in Amazon S3"
+2027-01-02T16:23:16.888217Z,atomic-matrix-lib,0.1.0,0,0,https://github.com/CodenamePhantom/AtomicMatrix,AtomicMatrix high level features extension
+2027-01-02T16:23:48.819938Z,harmos-usage,0.1.48,0,0,https://github.com/stokker-technologies/harmos,"Opt-in usage reports for desktop applications: a fixed schema, a bounded queue and deletion."
+2027-01-02T16:23:50.754335Z,oxform_macros,0.1.0,0,0,https://github.com/protibimbok/oxform,Procedural macros for oxform: oxform! form definition macro
+2027-01-02T16:23:53.863016Z,oxform,0.1.0,0,0,https://github.com/protibimbok/oxform,Declarative form validation for Rust with strongly-typed output and hierarchical errors
+2027-01-02T16:24:29.923488Z,chant-lsp,0.0.1,0,0,,Reserved for the Chant project - language server and editor tooling. https://chant.dev
+2027-01-02T16:24:43.174506Z,rowcomb-reach,0.3.2,0,0,https://github.com/engrmnaveed/rowcomb,"Finds the databases that a project can reach, and says how careful to be with each"
+2027-01-02T16:24:45.685607Z,rowcomb-drivers,0.3.2,0,0,https://github.com/engrmnaveed/rowcomb,"Talks to databases, one family at a time"
+2027-01-02T16:24:47.910588Z,rowcomb-guard,0.3.2,0,0,https://github.com/engrmnaveed/rowcomb,"Recognises commands that destroy data, and finds the database they would reach"
+2027-01-02T16:24:50.079629Z,rowcomb-memory,0.3.2,0,0,https://github.com/engrmnaveed/rowcomb,"Remembers what a database held, shows what changed since, and rolls it back"
+2027-01-02T16:24:52.56146Z,rowcomb-app,0.3.2,0,0,https://github.com/engrmnaveed/rowcomb,"What Rowcomb can do, for the commands and the page alike"
+2027-01-02T16:24:57.748737Z,rune-permissions-policy,0.1.1,0,0,https://github.com/alexile/runes,"Parse, analyze and canonicalize Permissions-Policy and legacy Feature-Policy headers, flagging over-permissive grants as rune-finding findings"
+2027-01-02T16:25:07.337137Z,rune-referrer-policy,0.1.0,0,0,https://github.com/alexile/runes,"Parse and analyze Referrer-Policy headers and meta values, flagging leak-prone policies as rune-finding findings"
+2027-01-02T16:27:10.721011Z,rustscape-periodic,0.1.0,0,0,https://github.com/vanedaltro/rustscape,Periodic steady states by harmonic balance (an internal part of rustscape)
+2027-01-02T16:27:32.094542Z,voe-remote,0.1.0,0,0,https://github.com/josoning/voe,Remote URL and wire protocol types for voe
+2027-01-02T16:29:15.742811Z,fuyu-system-desktop,0.1.0,0,0,https://github.com/TixXin/fuyu,"Fuyu system contracts: Apps, windows, accessibility and OS permissions"
+2027-01-02T16:31:49.787656Z,orthographic-lattice,0.2.0,0,0,https://github.com/yxmicha/orthographic-segmenter,"Shared language registry, SIMD kernels, tries, quantized layers, and lattice Viterbi segmentation"
+2027-01-02T16:31:54.958861Z,han-segmenter,0.2.0,0,0,https://github.com/yxmicha/orthographic-segmenter,Han and Japanese character-level neural word segmentation with lexicon fusion
+2027-01-02T16:31:55.732713Z,khmer-segmenter,0.2.0,0,0,https://github.com/yxmicha/orthographic-segmenter,Khmer neural and CRF word segmentation with Chuon Nath compound trie
+2027-01-02T16:31:56.976414Z,lao-segmenter,0.2.0,0,0,https://github.com/yxmicha/orthographic-segmenter,Lao XLM-RoBERTa word segmentation with syllable snapping and dictionary merging
+2027-01-02T16:31:57.733181Z,myanmar-segmenter,0.2.0,0,0,https://github.com/yxmicha/orthographic-segmenter,"Myanmar-script and Kayah Li word segmentation (Burmese, Shan, Karen, Mon, Pa'O, Rakhine)"
+2027-01-02T16:32:32.733748Z,safe-agent-comms,0.1.1,0,0,https://github.com/enumero-ai/safe-agent-comms,"Local cross-agent review ledger, live operator board, MCP server, and container bridge"
+2027-01-02T16:34:26.889587Z,safe-agent-selftest,0.1.1,0,0,https://github.com/enumero-ai/safe-agent-comms,Standalone Rust 16-case adversarial self-test suite and statistical gate evaluator for AI coding agents
+2027-01-02T16:34:30.389773Z,chant-std,0.0.1,0,0,,Reserved for the Chant project - the Chant standard library over the Chant runtime. https://chant.dev
+2027-01-02T16:35:05.968008Z,rowcomb-serve,0.3.2,0,0,https://github.com/engrmnaveed/rowcomb,"Serves Rowcomb's page to this computer, and to nobody else"
+2027-01-02T16:36:19.463036Z,rune-packet,0.1.0,0,0,https://github.com/alexile/runes,"Zero-copy, sans-I/O Ethernet/802.1Q/ARP/IPv4/IPv6/TCP/UDP/ICMP parser and builder with checksums"
+2027-01-02T16:36:36.774169Z,safe-agent-container,0.1.0,0,0,https://github.com/enumero-ai/safe-agent-container,"Fast single-binary container and microVM sandbox (sac) plus AI telemetry, covert-binary & MCP auditor (sac-scan) for AI coding agents"
+2027-01-02T16:37:13.238987Z,heifer-jpeg,1.0.0,0,0,https://github.com/memsafe-codecs/Heifer,"Pure-Rust JPEG decoder and encoder: baseline and progressive, gray, YCbCr, RGB, CMYK and YCCK, every sampling ratio, and metadata — no third-party dependency, no unsafe code"
+2027-01-02T16:37:31.705419Z,voe-cli,0.1.0,0,0,https://github.com/josoning/voe,CLI command definitions and handlers for voe
+2027-01-02T16:37:33.545778Z,rustscape-waves,0.1.0,0,0,https://github.com/vanedaltro/rustscape,"Waves, and coefficients of floating bodies from files (an internal part of rustscape)"
+2027-01-02T16:37:56.606351Z,sanskrit-segmenter,0.2.0,0,0,https://github.com/yxmicha/orthographic-segmenter,Sanskrit ByT5 word and sandhi segmentation with Cologne lexicon re-ranking
+2027-01-02T16:39:25.556555Z,fuyu-system-image,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu system contracts: Images and text recognition
+2027-01-02T16:42:14.060854Z,oxidus-cli,0.1.0,0,0,https://github.com/kjjd84/oxidus,Create and work on Oxidus applications.
+2027-01-02T16:42:14.523862Z,oxidus-macros,0.1.0,0,0,https://github.com/kjjd84/oxidus,Procedural macros for the Oxidus web framework.
+2027-01-02T16:42:15.412843Z,oxidus,0.1.0,0,0,https://github.com/kjjd84/oxidus,A batteries-included full-stack Rust web framework with Leptos SSR and a built-in admin panel.
+2027-01-02T16:44:29.858302Z,chant-fmt,0.0.1,0,0,,Reserved for the Chant project - the Chant formatter (chant fmt). https://chant.dev
+2027-01-02T16:44:36.808429Z,cotl-http,0.2.7,0,0,https://github.com/nowa/cotl,"HTTP/1.1 as bytes, without a socket: writes the head of a request and reads an answer as it comes. Part of the tool of the language cotl."
+2027-01-02T16:45:20.592557Z,rowcomb,0.3.2,0,0,https://github.com/engrmnaveed/rowcomb,A light database application that remembers what changed
+2027-01-02T16:47:32.898099Z,voe-server,0.1.0,0,0,https://github.com/josoning/voe,Standalone HTTPS server runtime for voe
+2027-01-02T16:47:40.648442Z,owl-datatypes,0.1.0-alpha.1,0,0,https://github.com/legra-ai/owl-datatypes,Checked OWL 2 owl:rational and owl:real lexical mappings and exact values
+2027-01-02T16:47:41.722126Z,rune-securitytxt,0.1.0,0,0,https://github.com/alexile/runes,"Parse and validate security.txt files (RFC 9116): fields, expiry, canonical URIs and OpenPGP cleartext signatures"
+2027-01-02T16:47:56.059741Z,rdf-datatypes,0.1.0-alpha.1,0,0,https://github.com/legra-ai/rdf-datatypes,Checked lexical mappings and values of the datatypes that RDF itself defines
+2027-01-02T16:47:56.817334Z,rustscape-multibody,0.1.0,0,0,https://github.com/vanedaltro/rustscape,Three-dimensional mechanics of rigid bodies and beams as equations with one-dimensional ports (an internal part of rustscape)
+2027-01-02T16:47:58.156277Z,thai-segmenter,0.2.0,0,0,https://github.com/yxmicha/orthographic-segmenter,"Pure-Rust CPU Thai syllable, LATTE neural word, and line segmentation"
+2027-01-02T16:47:59.403757Z,rustscape-step,0.1.0,0,0,https://github.com/vanedaltro/rustscape,"Solids from STEP files with their mass, frames on their features, and closed triangles (an internal part of rustscape)"
+2027-01-02T16:48:18.372334Z,frameharbor-core,0.1.4,0,0,https://github.com/yosofbadr/frameharbor,"Scan, plan, copy, verify and report: the engine behind FrameHarbor"
+2027-01-02T16:48:32.323958Z,frameharbor,0.1.4,0,0,https://github.com/yosofbadr/frameharbor,Verified camera-card ingest from the command line
+2027-01-02T16:49:33.724292Z,fuyu-system-input,0.1.0,0,0,https://github.com/TixXin/fuyu,"Fuyu system contracts: Input, hotkeys, clipboard and selection"
+2027-01-02T16:53:39.316204Z,kild-component,0.1.0,0,0,https://github.com/oxums/kild,"Write Kild components in Rust: the handshake, Connect serving, the component contract and health."
+2027-01-02T16:54:16.404459Z,moonmcp,0.1.0,0,0,https://github.com/DinaMoon/moonmcp,"Foundational Model Context Protocol (MCP) engine with rmcp re-export, multi-level JSON field projection, zero-Python filtering/sorting/aggregation, strict schema builders, security sandboxing, zero-r…"
+2027-01-02T16:54:30.42062Z,chant-lint,0.0.1,0,0,,Reserved for the Chant project - the Chant linter. https://chant.dev
+2027-01-02T16:54:43.578473Z,openformula,0.1.0,0,0,https://github.com/patrickomatic/openformula,"OpenFormula 1.3 function names, specification references and typo suggestions"
+2027-01-02T16:57:31.866916Z,voe,0.1.0,0,0,https://github.com/josoning/voe,A version control system with semi-centralized architecture
+2027-01-02T16:58:06.720533Z,tibetan-segmenter,0.2.0,0,0,https://github.com/yxmicha/orthographic-segmenter,"Tibetan-script word segmentation (Botok Tibetan and Himalayan dialects, Dzongkha)"
+2027-01-02T16:58:22.175968Z,rustscape-diagram,0.1.0,0,0,https://github.com/vanedaltro/rustscape,"Block diagrams of components, and changes of models through them (an internal part of rustscape)"
+2027-01-02T16:59:22.446713Z,squo,0.1.0,0,0,https://github.com/Kilantis/squo,"An embedded SQL database with SQLite's dialect, its data in an object store"
+2027-01-02T16:59:24.864116Z,squo-tool,0.1.0,0,0,https://github.com/Kilantis/squo,"The squo command: imports and exports SQLite files, copies and backs up squo databases"
+2027-01-02T16:59:40.611464Z,fuyu-system-integration,0.1.0,0,0,https://github.com/TixXin/fuyu,"Fuyu system contracts: Shell integration, notifications, appearance and dialogs"
+2027-01-02T17:01:39.485115Z,maquetta-media,0.1.0,0,0,https://github.com/Maquetta/maquetta-media,"Read document previews, rasters, camera RAW images and video frames with audio"
+2027-01-02T17:04:30.126813Z,chant-lang,0.0.1,0,0,,"Reserved for the Chant project - name protection, mirrors the chant-lang GitHub organization. https://chant.dev"
+2027-01-02T17:05:52.46887Z,doc41,0.1.3,0,0,https://github.com/rixingyike/doc41,单文件极简静态文档站编译器（面向人类与 AI Agent，推荐 Diátaxis 四合一文档思想，支持任意多级目录与 llms.txt）
+2027-01-02T17:06:17.254633Z,prism-ai,0.0.1,0,0,https://github.com/prismsdk,Prism for Rust: a unified interface for working with LLMs
+2027-01-02T17:06:19.13208Z,prism-laravel,0.0.1,0,0,https://github.com/prismsdk,Prism for Laravel Rust
+2027-01-02T17:08:08.727128Z,vietnamese-segmenter,0.2.0,0,0,https://github.com/yxmicha/orthographic-segmenter,Vietnamese VnCoreNLP RDRsegmenter with Viet74K lexicon injection
+2027-01-02T17:08:19.974378Z,ratom-sandbox,0.1.0,0,0,https://github.com/DotNetAge/ratom-sandbox,OS-level command sandbox gate for ratom hosts (seatbelt / bubblewrap)
+2027-01-02T17:08:44.98462Z,rustscape-docs,0.1.0,0,0,https://github.com/vanedaltro/rustscape,Reference pages and network diagrams of model packages (an internal part of rustscape)
+2027-01-02T17:09:47.774994Z,fuyu-system-legacy,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu system contracts: What the previous Fuyu left on this computer
+2027-01-02T17:10:29.437536Z,ratom-tools,0.1.0,0,0,https://github.com/DotNetAge/ratom-tools,外挂工具集 for ratom：WebSearch 与 WebFetch（中国区引擎实现）
+2027-01-02T17:11:11.712854Z,rollpoly-core,0.10.0,0,0,https://github.com/raykrueger/rollpoly,A comprehensive dice rolling library for tabletop gaming with advanced polyhedral dice support
+2027-01-02T17:13:45.512522Z,remotesync-calls,0.98.0,0,0,https://github.com/sunipkm/remotesync,"RemoteSync's voice calls: the protocol, Opus, RTP and the jitter buffer, for a program that supplies the sound devices"
+2027-01-02T17:14:05.78112Z,remotesync-screen,0.98.0,0,0,https://github.com/sunipkm/remotesync,"A computer's screen on another device: the messages of RemoteSync's remote desktop and shared screens, and what viewers have in common"
+2027-01-02T17:14:08.536261Z,rune-har,0.1.0,0,0,https://github.com/alexile/runes,"HAR 1.2 (HTTP Archive) reader and writer over rune-http-model, tolerant of Chrome, Firefox and Charles exports"
+2027-01-02T17:14:18.340549Z,rune-pcap,0.1.0,0,0,https://github.com/alexile/runes,Streaming pcap and pcapng reader and writer with link-type aware dissection via rune-packet
+2027-01-02T17:14:30.595055Z,chant-engine,0.0.1,0,0,,Reserved for the Chant project - runtime engine alias. https://chant.dev
+2027-01-02T17:17:18.266559Z,config-hierarchy-rs,2027.1.2,0,0,https://github.com/jr2804/config-hierarchy,"Discover, merge and overlay a layered TOML configuration hierarchy."
+2027-01-02T17:17:33.473478Z,ratom-rpc,0.1.0,0,0,https://github.com/DotNetAge/ratom-rpc,"The host of ratom: a long-running, multi-session, multi-agent JSON-RPC harness service"
+2027-01-02T17:18:00.547787Z,orthographic-segmenter,0.2.0,0,0,https://github.com/yxmicha/orthographic-segmenter,Unified multi-script pure-Rust CPU orthographic and word segmenter
