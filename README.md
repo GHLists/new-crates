@@ -8,82 +8,85 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 00:19 UTC
+## Latest list — 2027-01-02 01:19 UTC
 
-New crates published between 2027-01-01 23:18 UTC and 2027-01-02 00:19 UTC.
+New crates published between 2027-01-02 00:19 UTC and 2027-01-02 01:19 UTC.
 
-[Full CSV](data/new-crates-2027-01-02T00-19-50-429542Z.csv)
+[Full CSV](data/new-crates-2027-01-02T01-19-32-604703Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-01 23:20:06 | [molap-sys](https://crates.io/crates/molap-sys) | 2027.1.0 | 0 | The C API of MOLAP (molap.h), declared by hand; links libmolap, the C library o… |
-| 2027-01-01 23:20:17 | [molap](https://crates.io/crates/molap) | 2027.1.0 | 0 | Data frames: CSV, JSON and Parquet, filters, computed columns, grouping, joins,… |
-| 2027-01-01 23:21:27 | [azforge](https://crates.io/crates/azforge) | 0.1.7 | 0 | Local GitHub and Azure Repos emulation backed by Git |
-| 2027-01-01 23:21:31 | [wcol-datafusion](https://crates.io/crates/wcol-datafusion) | 0.3.0 | 0 | Makes DataFusion's queries over Parquet files faster, with one line: WCOL does… |
-| 2027-01-01 23:21:50 | [wakeonlan](https://crates.io/crates/wakeonlan) | 0.1.0 | 0 | Send Wake-on-LAN (WoL) magic packets from command-line |
-| 2027-01-01 23:22:22 | [drain-core](https://crates.io/crates/drain-core) | 0.1.0 | 0 | Backups of PostgreSQL, MySQL, MariaDB, MongoDB, SQLite, Redis and Valkey (the l… |
-| 2027-01-01 23:22:29 | [drain-cli](https://crates.io/crates/drain-cli) | 0.1.0 | 0 | Backups of PostgreSQL, MySQL, MariaDB, MongoDB, SQLite, Redis and Valkey with o… |
-| 2027-01-01 23:22:57 | [agent-framework-rust-ag-ui](https://crates.io/crates/agent-framework-rust-ag-ui) | 0.1.0 | 0 | The AG-UI protocol for Agent Framework for Rust: an agent for a user interface,… |
-| 2027-01-01 23:27:30 | [fita](https://crates.io/crates/fita) | 0.1.0 | 0 | The fita command line tool |
-| 2027-01-01 23:28:23 | [dnsr-axp](https://crates.io/crates/dnsr-axp) | 0.1.0 | 0 | Shared administrative command contracts, role enforcement, capability inventory… |
-| 2027-01-01 23:31:21 | [mcb-vault-graph](https://crates.io/crates/mcb-vault-graph) | 0.1.0 | 0 | Read-only Meros graph of documents and revisions in an mcb Vault snapshot |
-| 2027-01-01 23:31:48 | [mcb-vault-typst](https://crates.io/crates/mcb-vault-typst) | 0.1.0 | 0 | Static parser for mcb declarations in Typst documents without evaluating the so… |
-| 2027-01-01 23:32:06 | [mcb-vault](https://crates.io/crates/mcb-vault) | 0.1.0 | 0 | Single-owner storage for versioned documents, original files and transaction re… |
-| 2027-01-01 23:33:04 | [sonicgit](https://crates.io/crates/sonicgit) | 0.1.0 | 0 | A Git-compatible CLI, being rewritten in Rust |
-| 2027-01-01 23:33:18 | [replen-vault](https://crates.io/crates/replen-vault) | 0.1.0 | 0 | The Obsidian vault: parse, index, write, export. |
-| 2027-01-01 23:33:26 | [agent-framework-rust-azure-storage](https://crates.io/crates/agent-framework-rust-azure-storage) | 0.1.0 | 0 | Keeps the sessions of Agent Framework for Rust in Azure Blob Storage |
-| 2027-01-01 23:33:46 | [veripack-derive](https://crates.io/crates/veripack-derive) | 0.1.0 | 0 | Derive macro for VeriPack canonical float-free Merkleizable wire/storage codec |
-| 2027-01-01 23:34:03 | [veripack](https://crates.io/crates/veripack) | 0.1.0 | 0 | Canonical, float-free, SSZ-style Merkleizable wire/storage codec (veripack.sche… |
-| 2027-01-01 23:34:05 | [bookir](https://crates.io/crates/bookir) | 0.1.0 | 0 | Application-neutral book data from EPUB, KEPUB, and Kindle files |
-| 2027-01-01 23:34:27 | [verivm](https://crates.io/crates/verivm) | 0.1.0 | 0 | Deterministic metered Wasm runtime wrapping stock wasmtime with optional wasmi… |
-| 2027-01-01 23:35:00 | [veritrie](https://crates.io/crates/veritrie) | 0.1.0 | 0 | Verifiable COW-ART storage engine with SAL/DWAL, ExitCritical pinning, and veri… |
-| 2027-01-01 23:38:20 | [exact32](https://crates.io/crates/exact32) | 0.1.1 | 0 | Exact integer arithmetic built from 32-bit operations only, so a CPU, CUDA and… |
-| 2027-01-01 23:38:23 | [dnsr-authoritative](https://crates.io/crates/dnsr-authoritative) | 0.1.0 | 0 | Runtime-independent authoritative DNS query engine for dnsr. |
-| 2027-01-01 23:38:29 | [hl7hippo-core](https://crates.io/crates/hl7hippo-core) | 0.1.3 | 0 | SIMD-accelerated, zero-allocation HL7 v2.x parser, tape indexer, path query eng… |
-| 2027-01-01 23:38:47 | [hl7hippo-mllp](https://crates.io/crates/hl7hippo-mllp) | 0.1.3 | 0 | Zero-copy streaming MLLP (Minimum Lower Layer Protocol) framer, sync/async tran… |
-| 2027-01-01 23:38:50 | [hl7hippo-fhir](https://crates.io/crates/hl7hippo-fhir) | 0.1.3 | 0 | High-performance bidirectional HL7 v2 <-> FHIR R4/R5 converter, parser, and val… |
-| 2027-01-01 23:38:54 | [hl7hippo-arrow](https://crates.io/crates/hl7hippo-arrow) | 0.1.3 | 0 | Zero-copy Apache Arrow and Parquet batch extraction engine for HL7 v2 archives. |
-| 2027-01-01 23:38:58 | [hl7hippo](https://crates.io/crates/hl7hippo) | 0.1.3 | 0 | SIMD-accelerated, zero-allocation HL7 v2 & FHIR R4/R5 engine for Rust and Pytho… |
-| 2027-01-01 23:40:34 | [replen-coverage](https://crates.io/crates/replen-coverage) | 0.1.0 | 0 | Claims, semantic hashes, statuses and the lockfile. |
-| 2027-01-01 23:43:55 | [agent-framework-rust-azurefunctions](https://crates.io/crates/agent-framework-rust-azurefunctions) | 0.1.0 | 0 | Durable agents and workflows of Agent Framework for Rust as an Azure Functions… |
-| 2027-01-01 23:44:01 | [rupti](https://crates.io/crates/rupti) | 0.1.0 | 0 | Formally verified Linux CUDA profiling, graph timing and OpenRM sampling |
-| 2027-01-01 23:47:35 | [mycelr-retroot](https://crates.io/crates/mycelr-retroot) | 0.0.1 | 0 | Holds the name for the Rust version of Retroot, not released yet. JavaScript: @… |
-| 2027-01-01 23:47:45 | [replen-vault-tools](https://crates.io/crates/replen-vault-tools) | 0.1.0 | 0 | The `ai.vault` annotation capabilities, over the vault's disk store. |
-| 2027-01-01 23:48:23 | [dnsr-service](https://crates.io/crates/dnsr-service) | 0.1.0 | 0 | Runtime-independent DNS query service composition layer for dnsr. |
-| 2027-01-01 23:48:26 | [shard-sum](https://crates.io/crates/shard-sum) | 0.1.0 | 0 | An order-free 256-bit state digest for replicas, GPUs and audits: the lane-wise… |
-| 2027-01-01 23:48:38 | [dloop](https://crates.io/crates/dloop) | 0.1.1 | 0 | Render loop timing tools. |
-| 2027-01-01 23:53:08 | [kodecs-webrtc](https://crates.io/crates/kodecs-webrtc) | 0.1.0 | 0 | Sans-IO WebRTC sessions: ICE, DTLS-SRTP, RTP, RTCP, SDP, packetization and shar… |
-| 2027-01-01 23:53:39 | [agent-framework-rust-devui](https://crates.io/crates/agent-framework-rust-devui) | 0.1.0 | 0 | A screen for developers of Agent Framework for Rust: run agents and workflows o… |
-| 2027-01-01 23:55:31 | [webservant-cli](https://crates.io/crates/webservant-cli) | 0.0.0 | 0 | Placeholder for the webservant program package; the program is in `webservant`… |
-| 2027-01-01 23:55:39 | [editant-mcp](https://crates.io/crates/editant-mcp) | 0.0.0 | 0 | Placeholder for the library of the editant MCP server. No functionality yet. |
-| 2027-01-01 23:55:43 | [user-request-cli](https://crates.io/crates/user-request-cli) | 0.0.0 | 0 | Placeholder: reserved for the user-request program of ThinkersJournal/consent.… |
-| 2027-01-01 23:55:43 | [license-activation](https://crates.io/crates/license-activation) | 0.1.0 | 0 | License keys for desktop applications with activation, offline grace and recove… |
-| 2027-01-01 23:55:47 | [with-secret-cli](https://crates.io/crates/with-secret-cli) | 0.0.0 | 0 | Placeholder: reserved for the with-secret program of ThinkersJournal/consent. N… |
-| 2027-01-01 23:56:06 | [ciss](https://crates.io/crates/ciss) | 0.3.0 | 0 | Binary vulnerability inspection & reverse engineering CLI for security research |
-| 2027-01-01 23:58:27 | [dnsr-server](https://crates.io/crates/dnsr-server) | 0.1.0 | 0 | Versioned TOML configuration, atomic reload, readiness, and async runtime for d… |
-| 2027-01-01 23:58:37 | [settle-tape](https://crates.io/crates/settle-tape) | 0.1.0 | 0 | Deterministic ticks fed by many producers: inputs keyed (tick, lane, seq) so st… |
-| 2027-01-02 00:00:18 | [configurant-cli](https://crates.io/crates/configurant-cli) | 0.0.0 | 0 | Placeholder for the configurant program. No code yet. |
-| 2027-01-02 00:00:22 | [configurant-tui-app](https://crates.io/crates/configurant-tui-app) | 0.0.0 | 0 | Placeholder for ConfigurAnt's terminal program. No code yet. |
-| 2027-01-02 00:01:18 | [proc-io](https://crates.io/crates/proc-io) | 0.1.0 | 0 | Start, watch, measure and stop another program and everything it started, on Wi… |
-| 2027-01-02 00:04:14 | [agent-framework-rust-foundry-hosting](https://crates.io/crates/agent-framework-rust-foundry-hosting) | 0.1.0 | 0 | Runs agents and workflows of Agent Framework for Rust as hosted agents of Micro… |
-| 2027-01-02 00:04:21 | [replen-wasm](https://crates.io/crates/replen-wasm) | 0.1.0 | 0 | The WASM component host and its host functions. |
-| 2027-01-02 00:05:00 | [license-activation-polar](https://crates.io/crates/license-activation-polar) | 0.1.0 | 0 | Activate, validate and deactivate Polar license keys with the license-activatio… |
-| 2027-01-02 00:07:36 | [hl7hippo-ffi](https://crates.io/crates/hl7hippo-ffi) | 0.1.3 | 0 | C99, CGo, Node.js FFI, and direct JNI bindings for hl7hippo-core. |
-| 2027-01-02 00:07:39 | [replen-workflow-host](https://crates.io/crates/replen-workflow-host) | 0.1.0 | 0 | The production workflow host shared by the daemon and `replen run`. |
-| 2027-01-02 00:08:02 | [verihook](https://crates.io/crates/verihook) | 0.1.0 | 0 | In-process entry and return callbacks for Linux and macOS on x86-64 and AArch64 |
-| 2027-01-02 00:08:23 | [dnsr](https://crates.io/crates/dnsr) | 0.1.0 | 0 | Public facade for the dnsr modular DNS infrastructure framework. |
-| 2027-01-02 00:10:26 | [quarb-doc](https://crates.io/crates/quarb-doc) | 0.81.0 | 0 | Legacy Word (.doc, Word 97–2003) adapter for Quarb: the document in Word's own… |
-| 2027-01-02 00:10:56 | [antspawn-cli](https://crates.io/crates/antspawn-cli) | 0.0.0 | 0 | Placeholder: the command line programs of AntSpawn, a sandboxed job runner. Use… |
-| 2027-01-02 00:11:23 | [derv](https://crates.io/crates/derv) | 0.1.1 | 0 | A small key-value store that does not lose saved data in a crash |
-| 2027-01-02 00:13:47 | [whiplash](https://crates.io/crates/whiplash) | 0.0.1 | 0 | A compiler |
-| 2027-01-02 00:13:51 | [agent-framework-rust-foundry-hosting-a2a](https://crates.io/crates/agent-framework-rust-foundry-hosting-a2a) | 0.1.0 | 0 | The A2A protocol for hosted agents of Microsoft Foundry, for Agent Framework fo… |
-| 2027-01-02 00:14:35 | [mcb-protocol](https://crates.io/crates/mcb-protocol) | 0.9.0 | 0 | Wire types and validation for the local mcb client protocol |
-| 2027-01-02 00:14:54 | [mcb-client](https://crates.io/crates/mcb-client) | 0.9.0 | 0 | Synchronous Rust SDK and reference CLI for mcb clients on an authenticated chan… |
-| 2027-01-02 00:15:43 | [mcb](https://crates.io/crates/mcb) | 0.9.0 | 0 | Local package manager, plugin supervisor and owner CLI for mcb on Linux |
-| 2027-01-02 00:16:29 | [mcb-local-core](https://crates.io/crates/mcb-local-core) | 0.9.0 | 0 | Local runtime for selecting programs, opening data sources and connecting to th… |
-| 2027-01-02 00:16:59 | [mcb-local-owner](https://crates.io/crates/mcb-local-owner) | 0.9.0 | 0 | Owner operations for reviewing mcb proposals, managing plugins and reconciling… |
-| 2027-01-02 00:17:25 | [mcb-local-channel](https://crates.io/crates/mcb-local-channel) | 0.9.0 | 0 | Owner-side handling of mcb client sessions bound to an approved grant and data… |
-| 2027-01-02 00:18:24 | [dnsrd](https://crates.io/crates/dnsrd) | 0.1.0 | 0 | Standalone authoritative, forwarding, and protective DNS server daemon for dnsr. |
+| 2027-01-02 00:22:54 | [replen-workspace](https://crates.io/crates/replen-workspace) | 0.1.0 | 0 | The workspace manifest and project registry. |
+| 2027-01-02 00:23:24 | [agent-framework-rust-foundry-hosting-invocations](https://crates.io/crates/agent-framework-rust-foundry-hosting-invocations) | 0.1.0 | 0 | The Invocations protocol for hosted agents of Microsoft Foundry, for Agent Fram… |
+| 2027-01-02 00:25:21 | [velocity-core](https://crates.io/crates/velocity-core) | 0.1.0 | 0 | Experimental Rust core for the Velocity Browser project |
+| 2027-01-02 00:25:42 | [ironclad-kernel](https://crates.io/crates/ironclad-kernel) | 0.7.0 | 0 | Core types, traits, configuration, database helpers, and context primitives for… |
+| 2027-01-02 00:26:30 | [mcb-typst](https://crates.io/crates/mcb-typst) | 0.9.0 | 0 | Typst source navigation, editing and isolated page rendering for mcb |
+| 2027-01-02 00:26:40 | [ironclad-security](https://crates.io/crates/ironclad-security) | 0.7.0 | 0 | Security policy engine (Governor), Vault secret manager, SSRF defense, and SQLi… |
+| 2027-01-02 00:27:35 | [ironclad-rag](https://crates.io/crates/ironclad-rag) | 0.7.0 | 0 | Hybrid Graph-RAG (Tree-sitter AST chunker, HNSW ANN vector store, SQLite FTS5 B… |
+| 2027-01-02 00:28:24 | [dnsr-cli](https://crates.io/crates/dnsr-cli) | 0.1.0 | 0 | Command-line DNS query, resolver, zone, policy, simulation, and BIND migration… |
+| 2027-01-02 00:28:24 | [ironclad-inference](https://crates.io/crates/ironclad-inference) | 0.7.0 | 0 | Multi-provider LLM clients (Ollama, LM Studio, OpenAI, Anthropic, Gemini, NVIDI… |
+| 2027-01-02 00:29:22 | [ironclad-integrations](https://crates.io/crates/ironclad-integrations) | 0.7.0 | 0 | External-service integrations for IronClad: Telegram daemon, CLI agents, STT/TT… |
+| 2027-01-02 00:30:11 | [jobctl](https://crates.io/crates/jobctl) | 0.5.1 | 0 | Run coding agents in parallel Git worktrees and review their work from one term… |
+| 2027-01-02 00:30:18 | [replen-index](https://crates.io/crates/replen-index) | 0.1.0 | 0 | Discovery, watching and incremental indexing. |
+| 2027-01-02 00:31:52 | [kodecs-videotoolbox](https://crates.io/crates/kodecs-videotoolbox) | 0.1.0 | 0 | Hardware H.264 and H.265 encoding and decoding with Apple VideoToolbox |
+| 2027-01-02 00:33:11 | [fernim-core](https://crates.io/crates/fernim-core) | 0.1.0 | 0 | Scenes, objects, animations and the camera of fernim, a math animation engine |
+| 2027-01-02 00:33:15 | [agent-framework-rust-hosting-mcp](https://crates.io/crates/agent-framework-rust-hosting-mcp) | 0.1.0 | 0 | Offer agents of Agent Framework for Rust as tools of a server of the Model Cont… |
+| 2027-01-02 00:33:15 | [fernim-macros](https://crates.io/crates/fernim-macros) | 0.1.0 | 0 | The #[scene] attribute and the #[derive(Visual)] of fernim |
+| 2027-01-02 00:33:35 | [fernim-render](https://crates.io/crates/fernim-render) | 0.1.0 | 0 | Draws the scenes of fernim on the GPU, and writes their videos |
+| 2027-01-02 00:33:52 | [fernim-text](https://crates.io/crates/fernim-text) | 0.1.0 | 0 | Text and formulas for fernim, typeset with Typst |
+| 2027-01-02 00:34:04 | [fernim-svg](https://crates.io/crates/fernim-svg) | 0.1.0 | 0 | SVG files as objects of fernim |
+| 2027-01-02 00:34:16 | [fernim-audio](https://crates.io/crates/fernim-audio) | 0.1.0 | 0 | Music, voices and sound effects for the scenes of fernim |
+| 2027-01-02 00:35:07 | [kodecs-mediafoundation](https://crates.io/crates/kodecs-mediafoundation) | 0.1.0 | 0 | Windows Media Foundation H.264 and H.265 hardware video |
+| 2027-01-02 00:36:41 | [mcb-workspace](https://crates.io/crates/mcb-workspace) | 0.9.0 | 0 | Shared workspace engine for mcb desktop views, owner reviews and receipt recove… |
+| 2027-01-02 00:37:44 | [replen-knowledge](https://crates.io/crates/replen-knowledge) | 0.1.0 | 0 | Retrieval: fusion, budgets and provenance. |
+| 2027-01-02 00:39:05 | [zakura-header-chain-fuzz](https://crates.io/crates/zakura-header-chain-fuzz) | 0.0.0 | 0 | Reserved |
+| 2027-01-02 00:39:12 | [odeyoh-ibus](https://crates.io/crates/odeyoh-ibus) | 0.3.1 | 0 | IBus text delivery backend for odeyoh |
+| 2027-01-02 00:39:14 | [odeyoh-fcitx](https://crates.io/crates/odeyoh-fcitx) | 0.3.1 | 0 | Fcitx5 text delivery backend for odeyoh |
+| 2027-01-02 00:39:17 | [odeyoh-portal](https://crates.io/crates/odeyoh-portal) | 0.3.1 | 0 | xdg-desktop-portal RemoteDesktop text delivery backend for odeyoh |
+| 2027-01-02 00:39:53 | [arduino-mkr](https://crates.io/crates/arduino-mkr) | 0.1.0 | 0 | Embedded Rust for Arduino MKR boards, the easy way: pins by their silkscreen na… |
+| 2027-01-02 00:40:34 | [ironclad-memory](https://crates.io/crates/ironclad-memory) | 0.7.0 | 0 | SQLite-backed memory for IronClad: sessions and chat history, missions, claims… |
+| 2027-01-02 00:41:19 | [dozenal-core](https://crates.io/crates/dozenal-core) | 0.1.1 | 0 | Exact duodecimal (base-12) conversion, text-number word translation, string-blo… |
+| 2027-01-02 00:42:57 | [agent-framework-rust-hosting-openai](https://crates.io/crates/agent-framework-rust-hosting-openai) | 0.1.0 | 0 | Offer agents of Agent Framework for Rust in the form of the APIs of OpenAI: Res… |
+| 2027-01-02 00:44:54 | [fernim-video](https://crates.io/crates/fernim-video) | 0.1.0 | 0 | Videos inside the scenes of fernim, with their sound |
+| 2027-01-02 00:46:50 | [replen-tools](https://crates.io/crates/replen-tools) | 0.1.0 | 0 | Native capabilities behind the `ai` bridge. |
+| 2027-01-02 00:46:54 | [persian-text](https://crates.io/crates/persian-text) | 0.1.0 | 0 | Conservative Persian text normalization for storage, search and comparison, wit… |
+| 2027-01-02 00:47:19 | [mcb-desktop](https://crates.io/crates/mcb-desktop) | 0.10.0 | 0 | Native Linux desktop for managing mcb products, workspaces, documents and plugi… |
+| 2027-01-02 00:50:07 | [zakura-one-time-ivk-scenarios](https://crates.io/crates/zakura-one-time-ivk-scenarios) | 0.0.0 | 0 | Reserved |
+| 2027-01-02 00:51:52 | [ironclad-skills](https://crates.io/crates/ironclad-skills) | 0.7.0 | 0 | Built-in IronClad skills: filesystem, shell, web, browser, git, memory, orchest… |
+| 2027-01-02 00:53:26 | [memlab](https://crates.io/crates/memlab) | 0.0.0 | 0 | Reserved for potential future Rust development of MemLab's heap analysis capabi… |
+| 2027-01-02 00:53:42 | [agent-framework-rust-foundry-hosting-responses](https://crates.io/crates/agent-framework-rust-foundry-hosting-responses) | 0.1.0 | 0 | The Responses protocol for hosted agents of Microsoft Foundry, for Agent Framew… |
+| 2027-01-02 00:55:56 | [fernim-player](https://crates.io/crates/fernim-player) | 0.1.0 | 0 | The preview window of fernim, a math animation engine |
+| 2027-01-02 00:56:45 | [mcb-todo-graph](https://crates.io/crates/mcb-todo-graph) | 0.8.0 | 0 | Meros graph for task dependencies, project membership and pinned references in… |
+| 2027-01-02 00:57:46 | [uad](https://crates.io/crates/uad) | 0.4.1 | 0 | Batteries-included Axum framework: attribute routing, controllers, authorizatio… |
+| 2027-01-02 00:59:54 | [rsc-boundary](https://crates.io/crates/rsc-boundary) | 0.1.0 | 0 | Static analyzer that catches Next.js App Router Server/Client Component boundar… |
+| 2027-01-02 01:00:15 | [rabi](https://crates.io/crates/rabi) | 0.1.0 | 0 | Name reservation for rabi, a forthcoming remote desktop viewer. This release is… |
+| 2027-01-02 01:01:26 | [zakura-p2p-fuzz](https://crates.io/crates/zakura-p2p-fuzz) | 0.0.0 | 0 | Reserved |
+| 2027-01-02 01:02:47 | [replen-base](https://crates.io/crates/replen-base) | 0.1.0 | 0 | Headless embedding facade for the Replen harness. |
+| 2027-01-02 01:02:58 | [ironclad-react](https://crates.io/crates/ironclad-react) | 0.7.0 | 0 | IronClad ReAct execution engine: loop state machine, lookahead/MCTS action sear… |
+| 2027-01-02 01:03:52 | [agent-framework-rust-hosting-telegram](https://crates.io/crates/agent-framework-rust-hosting-telegram) | 0.1.0 | 0 | Offer agents of Agent Framework for Rust as a bot of Telegram |
+| 2027-01-02 01:04:16 | [quarb-save](https://crates.io/crates/quarb-save) | 0.81.0 | 0 | The writers of a Quarb save: a result as a JSON document, a delimited file, an… |
+| 2027-01-02 01:04:56 | [hydragen](https://crates.io/crates/hydragen) | 0.0.1 | 0 | Build distinct projects from shared layers |
+| 2027-01-02 01:06:44 | [mcb-todo-time](https://crates.io/crates/mcb-todo-time) | 0.8.0 | 0 | Task schedules, bounded recurrence and time zone-aware calendar projections |
+| 2027-01-02 01:06:49 | [fernim-slides](https://crates.io/crates/fernim-slides) | 0.1.0 | 0 | Presents the slides of a scene of fernim, a math animation engine |
+| 2027-01-02 01:08:00 | [replen-cli](https://crates.io/crates/replen-cli) | 0.1.0 | 0 | The `replen` command. |
+| 2027-01-02 01:08:59 | [dizge-contract-types](https://crates.io/crates/dizge-contract-types) | 0.0.1 | 0 | The Rust types that the packages of all dizge contracts share |
+| 2027-01-02 01:09:55 | [quarb-cli](https://crates.io/crates/quarb-cli) | 0.81.0 | 0 | qua and quai, the command line and the session of Quarb, in one install: both p… |
+| 2027-01-02 01:12:29 | [zakura-primitives-fuzz](https://crates.io/crates/zakura-primitives-fuzz) | 0.0.0 | 0 | Reserved |
+| 2027-01-02 01:12:40 | [agent-framework-rust-orchestrations](https://crates.io/crates/agent-framework-rust-orchestrations) | 0.1.0 | 0 | Teams of agents for Agent Framework for Rust: sequential, concurrent, group cha… |
+| 2027-01-02 01:14:07 | [configurant-gui-app](https://crates.io/crates/configurant-gui-app) | 0.0.0 | 0 | Placeholder for ConfigurAnt's window program. No code yet. |
+| 2027-01-02 01:14:15 | [configurant-scan-cli](https://crates.io/crates/configurant-scan-cli) | 0.0.0 | 0 | Placeholder for the ConfigurAnt source scan program. No code yet. |
+| 2027-01-02 01:14:22 | [ironclad-planner](https://crates.io/crates/ironclad-planner) | 0.7.0 | 0 | IronClad task planner: multi-strategy decomposition facade (MCTS, DAG, beam sea… |
+| 2027-01-02 01:14:32 | [persistant-migrate-core](https://crates.io/crates/persistant-migrate-core) | 0.0.0 | 0 | Placeholder for the library behind the persistant-migrate command. No code yet. |
+| 2027-01-02 01:15:15 | [kage-assist](https://crates.io/crates/kage-assist) | 4.2.1 | 0 | Assistants for test flows: a 2Captcha (API v2) client with widget detection and… |
+| 2027-01-02 01:15:16 | [kage-charset](https://crates.io/crates/kage-charset) | 4.2.1 | 0 | Charset of HTTP bodies: a Rust port of jsdom/html-encoding-sniffer (WHATWG pres… |
+| 2027-01-02 01:15:17 | [kage-http](https://crates.io/crates/kage-http) | 4.2.1 | 0 | HTTP header-name canonicalization, HPACK encoding and editable HTTP/1 message t… |
+| 2027-01-02 01:15:18 | [kage-mime](https://crates.io/crates/kage-mime) | 4.2.1 | 0 | Kage's fork of mimetype-detector: magic-number detection of ~610 formats, plus… |
+| 2027-01-02 01:15:19 | [kage-oast](https://crates.io/crates/kage-oast) | 4.2.1 | 0 | Pure-Rust Interactsh v1 client: register, poll and decrypt out-of-band interact… |
+| 2027-01-02 01:16:22 | [phylors-core](https://crates.io/crates/phylors-core) | 0.1.0 | 0 | High-performance data-oriented phylogenetic tree engine in pure Rust |
+| 2027-01-02 01:16:47 | [mcb-todo](https://crates.io/crates/mcb-todo) | 0.8.0 | 0 | Work items, task snapshots and authorized document references for mcb Todo clie… |
+| 2027-01-02 01:16:48 | [replen-tui](https://crates.io/crates/replen-tui) | 0.1.0 | 0 | Cell-grid Rust terminal client for Replen. |
+| 2027-01-02 01:16:57 | [phylors-cli](https://crates.io/crates/phylors-cli) | 0.1.0 | 0 | Blazing-fast CLI for giant phylogenetic trees (Newick/Nexus) |
+| 2027-01-02 01:17:55 | [fernim-algorithms](https://crates.io/crates/fernim-algorithms) | 0.1.0 | 0 | Sorting, trees, lists, graphs and mazes for fernim |
 
 ## Data source
 

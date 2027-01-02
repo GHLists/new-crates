@@ -1,0 +1,72 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T00:22:54.218051Z,replen-workspace,0.1.0,0,0,https://github.com/replen-harness/replen-base,The workspace manifest and project registry.
+2027-01-02T00:23:24.646985Z,agent-framework-rust-foundry-hosting-invocations,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"The Invocations protocol for hosted agents of Microsoft Foundry, for Agent Framework for Rust"
+2027-01-02T00:25:21.343939Z,velocity-core,0.1.0,0,0,https://github.com/Netrunner-sec/velocity-browser,Experimental Rust core for the Velocity Browser project
+2027-01-02T00:25:42.743433Z,ironclad-kernel,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"Core types, traits, configuration, database helpers, and context primitives for IronClad AI Agent"
+2027-01-02T00:26:30.982568Z,mcb-typst,0.9.0,0,0,https://github.com/MCB-SMART-BOY/mcb,"Typst source navigation, editing and isolated page rendering for mcb"
+2027-01-02T00:26:40.299182Z,ironclad-security,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"Security policy engine (Governor), Vault secret manager, SSRF defense, and SQLite audit logging for IronClad"
+2027-01-02T00:27:35.033241Z,ironclad-rag,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"Hybrid Graph-RAG (Tree-sitter AST chunker, HNSW ANN vector store, SQLite FTS5 BM25, KnowledgeGraph) for IronClad"
+2027-01-02T00:28:24.059988Z,dnsr-cli,0.1.0,0,0,https://github.com/mata-my/dnsr,"Command-line DNS query, resolver, zone, policy, simulation, and BIND migration audit tool for dnsr."
+2027-01-02T00:28:24.870759Z,ironclad-inference,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"Multi-provider LLM clients (Ollama, LM Studio, OpenAI, Anthropic, Gemini, NVIDIA NIM, OpenRouter) for IronClad"
+2027-01-02T00:29:22.135865Z,ironclad-integrations,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"External-service integrations for IronClad: Telegram daemon, CLI agents, STT/TTS, translation, GitHub API, Playwright browser grounding, health probes, and LangGraph checkpoints"
+2027-01-02T00:30:11.704773Z,jobctl,0.5.1,0,0,https://github.com/cjs675/jobctl,Run coding agents in parallel Git worktrees and review their work from one terminal
+2027-01-02T00:30:18.318881Z,replen-index,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Discovery, watching and incremental indexing."
+2027-01-02T00:31:52.053137Z,kodecs-videotoolbox,0.1.0,0,0,https://github.com/moq-dev/kodecs,Hardware H.264 and H.265 encoding and decoding with Apple VideoToolbox
+2027-01-02T00:33:11.055949Z,fernim-core,0.1.0,0,0,https://github.com/thaleoo/fernim,"Scenes, objects, animations and the camera of fernim, a math animation engine"
+2027-01-02T00:33:15.144531Z,agent-framework-rust-hosting-mcp,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Offer agents of Agent Framework for Rust as tools of a server of the Model Context Protocol
+2027-01-02T00:33:15.882908Z,fernim-macros,0.1.0,0,0,https://github.com/thaleoo/fernim,The #[scene] attribute and the #[derive(Visual)] of fernim
+2027-01-02T00:33:35.544352Z,fernim-render,0.1.0,0,0,https://github.com/thaleoo/fernim,"Draws the scenes of fernim on the GPU, and writes their videos"
+2027-01-02T00:33:52.964154Z,fernim-text,0.1.0,0,0,https://github.com/thaleoo/fernim,"Text and formulas for fernim, typeset with Typst"
+2027-01-02T00:34:04.549729Z,fernim-svg,0.1.0,0,0,https://github.com/thaleoo/fernim,SVG files as objects of fernim
+2027-01-02T00:34:16.044499Z,fernim-audio,0.1.0,0,0,https://github.com/thaleoo/fernim,"Music, voices and sound effects for the scenes of fernim"
+2027-01-02T00:35:07.314121Z,kodecs-mediafoundation,0.1.0,0,0,https://github.com/moq-dev/kodecs,Windows Media Foundation H.264 and H.265 hardware video
+2027-01-02T00:36:41.622399Z,mcb-workspace,0.9.0,0,0,https://github.com/MCB-SMART-BOY/mcb,"Shared workspace engine for mcb desktop views, owner reviews and receipt recovery"
+2027-01-02T00:37:44.336242Z,replen-knowledge,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Retrieval: fusion, budgets and provenance."
+2027-01-02T00:39:05.90592Z,zakura-header-chain-fuzz,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2027-01-02T00:39:12.154904Z,odeyoh-ibus,0.3.1,0,0,https://github.com/MohannedAbbas/odeyoh,IBus text delivery backend for odeyoh
+2027-01-02T00:39:14.676385Z,odeyoh-fcitx,0.3.1,0,0,https://github.com/MohannedAbbas/odeyoh,Fcitx5 text delivery backend for odeyoh
+2027-01-02T00:39:17.325415Z,odeyoh-portal,0.3.1,0,0,https://github.com/MohannedAbbas/odeyoh,xdg-desktop-portal RemoteDesktop text delivery backend for odeyoh
+2027-01-02T00:39:53.474688Z,arduino-mkr,0.1.0,0,0,https://github.com/clemkraw/arduino-mkr-rs,"Embedded Rust for Arduino MKR boards, the easy way: pins by their silkscreen names, USB serial (usb-device or embassy-usb), analog in and out (PWM, DAC), SPI, I2C, Serial1, pin interrupts, Embassy ti…"
+2027-01-02T00:40:34.654803Z,ironclad-memory,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"SQLite-backed memory for IronClad: sessions and chat history, missions, claims and beliefs, knowledge graph, skill distillation, episodic memory, retention, and mesh gossip"
+2027-01-02T00:41:19.683418Z,dozenal-core,0.1.1,0,0,https://github.com/zircote/dozenal,"Exact duodecimal (base-12) conversion, text-number word translation, string-blob rewriting, arithmetic, and dozenal utilities"
+2027-01-02T00:42:57.204259Z,agent-framework-rust-hosting-openai,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Offer agents of Agent Framework for Rust in the form of the APIs of OpenAI: Responses, Conversations and Chat Completions"
+2027-01-02T00:44:54.395996Z,fernim-video,0.1.0,0,0,https://github.com/thaleoo/fernim,"Videos inside the scenes of fernim, with their sound"
+2027-01-02T00:46:50.598711Z,replen-tools,0.1.0,0,0,https://github.com/replen-harness/replen-base,Native capabilities behind the `ai` bridge.
+2027-01-02T00:46:54.457948Z,persian-text,0.1.0,0,0,https://github.com/mpzadmin/persian-text,"Conservative Persian text normalization for storage, search and comparison, with digit conversion and number reading"
+2027-01-02T00:47:19.908394Z,mcb-desktop,0.10.0,0,0,https://github.com/MCB-SMART-BOY/mcb-desktop,"Native Linux desktop for managing mcb products, workspaces, documents and plugin views"
+2027-01-02T00:50:07.937072Z,zakura-one-time-ivk-scenarios,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2027-01-02T00:51:52.424713Z,ironclad-skills,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"Built-in IronClad skills: filesystem, shell, web, browser, git, memory, orchestration, media and research tools"
+2027-01-02T00:53:26.086655Z,memlab,0.0.0,0,0,https://github.com/meta/memlab,Reserved for potential future Rust development of MemLab's heap analysis capabilities. No implementation is available yet.
+2027-01-02T00:53:42.444367Z,agent-framework-rust-foundry-hosting-responses,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"The Responses protocol for hosted agents of Microsoft Foundry, for Agent Framework for Rust"
+2027-01-02T00:55:56.142432Z,fernim-player,0.1.0,0,0,https://github.com/thaleoo/fernim,"The preview window of fernim, a math animation engine"
+2027-01-02T00:56:45.237903Z,mcb-todo-graph,0.8.0,0,0,https://github.com/MCB-SMART-BOY/mcb-todo,"Meros graph for task dependencies, project membership and pinned references in mcb Todo"
+2027-01-02T00:57:46.964858Z,uad,0.4.1,0,0,https://github.com/theunal/uad-macros,"Batteries-included Axum framework: attribute routing, controllers, authorization, validation and runtime glue"
+2027-01-02T00:59:54.630222Z,rsc-boundary,0.1.0,0,0,https://github.com/lifeofcapo/rsc-boundary,Static analyzer that catches Next.js App Router Server/Client Component boundary mistakes before your build or runtime does
+2027-01-02T01:00:15.271644Z,rabi,0.1.0,0,0,https://github.com/qompassai/rabi,"Name reservation for rabi, a forthcoming remote desktop viewer. This release is a placeholder and contains no functionality."
+2027-01-02T01:01:26.894935Z,zakura-p2p-fuzz,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2027-01-02T01:02:47.368391Z,replen-base,0.1.0,0,0,https://github.com/replen-harness/replen-base,Headless embedding facade for the Replen harness.
+2027-01-02T01:02:58.452417Z,ironclad-react,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"IronClad ReAct execution engine: loop state machine, lookahead/MCTS action search, cognitive models, session checkpoints and prompt grammar"
+2027-01-02T01:03:52.635854Z,agent-framework-rust-hosting-telegram,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Offer agents of Agent Framework for Rust as a bot of Telegram
+2027-01-02T01:04:16.380147Z,quarb-save,0.81.0,0,0,https://gitlab.com/quarb/engine,"The writers of a Quarb save: a result as a JSON document, a delimited file, an archive or a directory of files, or a SQLite table"
+2027-01-02T01:04:56.774179Z,hydragen,0.0.1,0,0,https://github.com/hydratic-applications/hydragen,Build distinct projects from shared layers
+2027-01-02T01:06:44.333975Z,mcb-todo-time,0.8.0,0,0,https://github.com/MCB-SMART-BOY/mcb-todo,"Task schedules, bounded recurrence and time zone-aware calendar projections"
+2027-01-02T01:06:49.943126Z,fernim-slides,0.1.0,0,0,https://github.com/thaleoo/fernim,"Presents the slides of a scene of fernim, a math animation engine"
+2027-01-02T01:08:00.029142Z,replen-cli,0.1.0,0,0,https://github.com/replen-harness/replen-daemon,The `replen` command.
+2027-01-02T01:08:59.867443Z,dizge-contract-types,0.0.1,0,0,https://github.com/DizgeLabs/dizge-contracts,The Rust types that the packages of all dizge contracts share
+2027-01-02T01:09:55.151843Z,quarb-cli,0.81.0,0,0,https://gitlab.com/quarb/engine,"qua and quai, the command line and the session of Quarb, in one install: both programs from one build"
+2027-01-02T01:12:29.181438Z,zakura-primitives-fuzz,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2027-01-02T01:12:40.310351Z,agent-framework-rust-orchestrations,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Teams of agents for Agent Framework for Rust: sequential, concurrent, group chat, handoff, Magentic"
+2027-01-02T01:14:07.611247Z,configurant-gui-app,0.0.0,0,0,https://github.com/ThinkersJournal/configurant,Placeholder for ConfigurAnt's window program. No code yet.
+2027-01-02T01:14:15.736054Z,configurant-scan-cli,0.0.0,0,0,https://github.com/ThinkersJournal/configurant,Placeholder for the ConfigurAnt source scan program. No code yet.
+2027-01-02T01:14:22.894476Z,ironclad-planner,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"IronClad task planner: multi-strategy decomposition facade (MCTS, DAG, beam search, loop agent), goal arbitration and durable plan library"
+2027-01-02T01:14:32.912231Z,persistant-migrate-core,0.0.0,0,0,https://github.com/ciresnave/PersistAnt,Placeholder for the library behind the persistant-migrate command. No code yet.
+2027-01-02T01:15:15.812891Z,kage-assist,4.2.1,0,0,https://github.com/bitbytelabio/kage,"Assistants for test flows: a 2Captcha (API v2) client with widget detection and task builders, mail parsing (codes, links) and the fumi Pull API client"
+2027-01-02T01:15:16.493976Z,kage-charset,4.2.1,0,0,https://github.com/bitbytelabio/kage,Charset of HTTP bodies: a Rust port of jsdom/html-encoding-sniffer (WHATWG prescan) plus kage's decode helpers
+2027-01-02T01:15:17.061489Z,kage-http,4.2.1,0,0,https://github.com/bitbytelabio/kage,"HTTP header-name canonicalization, HPACK encoding and editable HTTP/1 message text shared by kage crates"
+2027-01-02T01:15:18.161191Z,kage-mime,4.2.1,0,0,https://github.com/bitbytelabio/kage,"Kage's fork of mimetype-detector: magic-number detection of ~610 formats, plus the Content-Type and extension lookups and the text/binary body verdict kage uses"
+2027-01-02T01:15:19.154036Z,kage-oast,4.2.1,0,0,https://github.com/bitbytelabio/kage,"Pure-Rust Interactsh v1 client: register, poll and decrypt out-of-band interactions, deregister"
+2027-01-02T01:16:22.889113Z,phylors-core,0.1.0,0,0,https://github.com/nobodyD3bug/phylors,High-performance data-oriented phylogenetic tree engine in pure Rust
+2027-01-02T01:16:47.397847Z,mcb-todo,0.8.0,0,0,https://github.com/MCB-SMART-BOY/mcb-todo,"Work items, task snapshots and authorized document references for mcb Todo clients"
+2027-01-02T01:16:48.698749Z,replen-tui,0.1.0,0,0,https://github.com/replen-harness/replen-tui,Cell-grid Rust terminal client for Replen.
+2027-01-02T01:16:57.691934Z,phylors-cli,0.1.0,0,0,https://github.com/nobodyD3bug/phylors,Blazing-fast CLI for giant phylogenetic trees (Newick/Nexus)
+2027-01-02T01:17:55.602914Z,fernim-algorithms,0.1.0,0,0,https://github.com/thaleoo/fernim,"Sorting, trees, lists, graphs and mazes for fernim"
