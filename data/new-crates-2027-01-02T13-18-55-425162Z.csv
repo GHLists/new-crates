@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T12:24:08.313589Z,tessera-formats,0.1.0-alpha.1,0,0,https://github.com/hold-my-keyboard/tessera,"Tessera's format providers and registry: content sniffing for every format, PNG decode and encode"
+2027-01-02T12:25:20.795077Z,moggy,0.1.0,0,0,https://github.com/dignifiedquire/opurs,"Pure Rust port of libogg, the reference library for the Ogg container"
+2027-01-02T12:25:23.101493Z,opurs-cli,0.1.0,0,0,https://github.com/dignifiedquire/opurs,"Inspects, decodes and encodes .opus files, without a C library"
+2027-01-02T12:27:51.520817Z,yukari_connection,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/yukari,Yukari NAT traversal protocol and connection capabilities
+2027-01-02T12:28:51.646905Z,beluga-core,0.1.0,0,0,https://github.com/Latias94/beluga,"Deterministic, renderer-agnostic, no_std 2D/2.5D skeletal and parametric animation runtime."
+2027-01-02T12:29:04.101057Z,beluga-schema,0.1.0,0,0,https://github.com/Latias94/beluga,Canonical deterministic .blg.ron authoring schema and stable CanvasSpace identity model for Beluga.
+2027-01-02T12:29:19.608901Z,beluga-cook,0.1.0,0,0,https://github.com/Latias94/beluga,"Offline asset compiler, static linter, and BLG1 emitter for Beluga."
+2027-01-02T12:29:34.447231Z,beluga-cli,0.1.0,0,0,https://github.com/Latias94/beluga,"Headless CLI for validating, formatting, cooking, linting, and previewing Beluga 2D/2.5D rigs."
+2027-01-02T12:29:49.780303Z,beluga-wgpu,0.1.0,0,0,https://github.com/Latias94/beluga,"Standalone, plug-and-play wgpu 2D/2.5D GPU renderer for Beluga rigs."
+2027-01-02T12:30:12.221789Z,trel-proto,0.1.0,0,0,https://github.com/Yunshiro/trel,Line-delimited JSON session protocol over local sockets for Trel.
+2027-01-02T12:31:35.475843Z,perennial-core-model,0.10.0,0,0,https://github.com/suleymanozkeskin/perennial,"What the things of Perennial are: names, codes, declarations, manifests, refusals and the codecs. Internal to Perennial"
+2027-01-02T12:33:07.912777Z,perennial-core-telemetry,0.10.0,0,0,https://github.com/suleymanozkeskin/perennial,"How a process of Perennial reports itself: metrics, labels, span records and logs. Internal to Perennial"
+2027-01-02T12:34:25.385828Z,perennial-core-db,0.10.0,0,0,https://github.com/suleymanozkeskin/perennial,"One PostgreSQL connection, statement and transaction of Perennial, and how each can fail. Internal to Perennial"
+2027-01-02T12:35:47.700366Z,effect-stm-ir,0.1.0,0,0,https://github.com/ytakano/effect_stm,Intermediate representation and verifier for EffectSTM transactions
+2027-01-02T12:35:48.465591Z,effect-stm-spi,0.1.0,0,0,https://github.com/ytakano/effect_stm,Backend traits and transaction log interfaces for EffectSTM
+2027-01-02T12:35:48.814877Z,effect-stm-sync,0.1.0,0,0,https://github.com/ytakano/effect_stm,Heap-free try-lock for EffectSTM management operations
+2027-01-02T12:35:51.216639Z,effect-stm-compiler,0.1.0,0,0,https://github.com/ytakano/effect_stm,"Parser, type checker and Rust code generator for the EffectSTM transaction DSL"
+2027-01-02T12:35:53.357627Z,effect-stm-macros,0.1.0,0,0,https://github.com/ytakano/effect_stm,Procedural macro for declaring EffectSTM shared state and transactions
+2027-01-02T12:36:00.28293Z,perennial-core-store,0.10.0,0,0,https://github.com/suleymanozkeskin/perennial,"The stored state of Perennial, and each atomic change of it. Internal to Perennial"
+2027-01-02T12:37:51.576306Z,yukari_hole_punching,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/yukari,Client and entity hole punching over multipath QUIC
+2027-01-02T12:38:11.057109Z,perennial-core-operations,0.10.0,0,0,https://github.com/suleymanozkeskin/perennial,"One call of Perennial: its request, its run, its repair, its answer or refusal. Internal to Perennial"
+2027-01-02T12:40:39.087494Z,perennial-core-durable,0.10.0,0,0,https://github.com/suleymanozkeskin/perennial,"The run of a user body of Perennial: replay, steps, waits and the host contract. Internal to Perennial"
+2027-01-02T12:41:57.780398Z,axum-oauth2,1.0.0,0,0,https://github.com/blackcubeio/axum-oauth2,"Blackcube OAuth 2.1 authorization server for axum: the discovery documents, the authorization request and its code, PKCE, the exchange of the code for a token and the bearer challenge — the clients,…"
+2027-01-02T12:44:04.296377Z,trel-render-html,0.1.0,0,0,https://github.com/Yunshiro/trel,Render Trel semantic trees to self-contained HTML/CSS previews.
+2027-01-02T12:44:16.222382Z,omni-cowsay,0.1.0,0,0,https://github.com/Zukioralian/omni-cowsay,"cowsay in Rust, with the whole herd built in"
+2027-01-02T12:46:05.820262Z,effect-stm-core,0.1.0,0,0,https://github.com/ytakano/effect_stm,Heap-free runtime for generated EffectSTM transactions
+2027-01-02T12:47:09.666982Z,kubectl-plugin-ext,0.0.5,0,0,https://github.com/rkubectl/kubectl-plugin-rs,KubectlExt trait with helpers
+2027-01-02T12:47:50.001774Z,hatate_qpack,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/hatate,QPACK field sections and instruction streams for HTTP/3 (RFC 9204)
+2027-01-02T12:49:21.526658Z,microsim-esp,0.1.0,0,0,https://github.com/microsim-project/microsim,Espressif microcontrollers for Microsim: the ESP32-C3
+2027-01-02T12:49:22.929597Z,microsim-lpc,0.1.0,0,0,https://github.com/microsim-project/microsim,NXP's LPC microcontrollers for Microsim: the LPC55S69
+2027-01-02T12:49:25.443328Z,microsim-nrf,0.1.0,0,0,https://github.com/microsim-project/microsim,Nordic microcontrollers for Microsim: the nRF52840
+2027-01-02T12:49:37.57766Z,microsim-ch32,0.1.0,0,0,https://github.com/microsim-project/microsim,WCH's CH32V microcontrollers for Microsim: the CH32V003
+2027-01-02T12:49:40.246587Z,servo-speech-traits,0.0.1,0,0,https://github.com/servo/servo,Placeholder version to prepare for the actual publishing during the next servo release.
+2027-01-02T12:51:48.164681Z,servo-webrtc,0.0.1,0,0,https://github.com/servo/servo,Placeholder version to prepare for the actual publishing during the next servo release.
+2027-01-02T12:52:26.895738Z,perennial-core-worker,0.10.0,0,0,https://github.com/suleymanozkeskin/perennial,"The worker process of Perennial: it claims work, starts children and recovers. Internal to Perennial"
+2027-01-02T12:53:26.28297Z,vedro-types,0.0.1,0,0,https://github.com/servo/servo,Placeholder version to prepare for the actual publishing during the next servo release.
+2027-01-02T12:53:42.675029Z,statcore-engine,0.1.0-alpha.1,0,0,https://github.com/wauprianto/StatCore,Experimental allocation-conscious statistical computation kernels for StatCore
+2027-01-02T12:53:47.741701Z,inkdown,0.1.0,0,0,https://github.com/Zukioralian/inkdown,"Convert documents to Markdown. Unofficial, independent Rust implementation inspired by MarkItDown."
+2027-01-02T12:54:41.326469Z,vedro,0.0.1,0,0,https://github.com/servo/servo,Placeholder version to prepare for the actual publishing during the next servo release.
+2027-01-02T12:55:33.860707Z,trel-spec,0.1.0,0,0,https://github.com/Yunshiro/trel,"app.toml fact model, validation diagnostics and fingerprinting for Trel."
+2027-01-02T12:56:05.73354Z,effect-stm-backends,0.1.0,0,0,https://github.com/ytakano/effect_stm,Heap-free concurrency control algorithms for EffectSTM
+2027-01-02T12:56:09.071833Z,vedro-sql,0.0.1,0,0,https://github.com/servo/servo,Placeholder version to prepare for the actual publishing during the next servo release.
+2027-01-02T12:57:28.010555Z,vedro-sqlite,0.0.1,0,0,https://github.com/servo/servo,Placeholder version to prepare for the actual publishing during the next servo release.
+2027-01-02T12:57:33.675873Z,hasard-executor-noatomic,0.1.0,0,0,https://github.com/jorgeandrecastro/Hasard,Minimal no-atomic async executor for BK7238/thumbv5te (Hasard).
+2027-01-02T12:57:50.811497Z,hatate_wire_qpack,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/hatate,"QPACK settings, stream types, error codes and critical streams for HTTP/3 (RFC 9204)"
+2027-01-02T12:59:45.960202Z,regit-codec-xbrl,1.0.0,0,0,https://github.com/org-regit-io/regit-codec-xbrl,"Pure-Rust OIM 1.0 codec for XBRL 2.1 XML, xBRL-JSON 1.0, xBRL-CSV 1.0, and XBRL Report Packages 1.0 (.xbr)"
+2027-01-02T12:59:59.99797Z,tiira,0.0.1,0,0,https://github.com/tiira-ide,"Tiira IDE: a fast, light IDE for AI coding agents. This crate holds the name; the program is an app, not a library."
+2027-01-02T13:06:07.749393Z,effect-stm-alloc,0.1.0,0,0,https://github.com/ytakano/effect_stm,Storage segment allocation and reclamation for EffectSTM
+2027-01-02T13:06:57.264064Z,trel-test,0.1.0,0,0,https://github.com/Yunshiro/trel,"Headless TestApp driver, semantic snapshots and assertions for Trel."
+2027-01-02T13:07:51.495555Z,hatate_wire,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/hatate,"HTTP/3 frames, settings and unidirectional stream types (RFC 9114)"
+2027-01-02T13:08:24.440946Z,adaptif-gatotkaca-snap,0.4.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-snap,"A desktop-oriented mock runtime for Gatotkaca products, built for short compile times"
+2027-01-02T13:10:29.252848Z,certval-pkcs12,0.1.0-rc.1,0,0,https://github.com/carl-wallace/certval-pkcs12,"Builds and parses PKCS #12 (RFC 7292) objects: a private key and its certificate, with optional additional certificates, under password-based encryption and a password-based MAC."
+2027-01-02T13:12:11.878315Z,certval-tsp,0.1.0-rc.1,0,0,https://github.com/carl-wallace/certval-tsp,"RFC 3161 timestamps for certval. Builds and sends timestamp requests, verifies a timestamp token's signature and its authority's certification path in a caller-supplied certval environment, and retur…"
+2027-01-02T13:13:14.555048Z,alternate-certificates,0.1.0-rc.1,0,0,https://github.com/carl-wallace/certval-rustls,"Rebuilds the alternate certificates embedded in an end entity certificate, per draft-davidben-lamps-turducken-certs. Experimental."
+2027-01-02T13:13:33.569249Z,getread,0.1.0,0,0,https://github.com/getreadcom/getread-rust,Async Rust client for the getread email API and signed webhooks
+2027-01-02T13:14:17.69588Z,certval-rustls,0.1.0-rc.1,0,0,https://github.com/carl-wallace/certval-rustls,"Certificate verifiers for rustls, backed by certval, for TLS clients and servers: RFC 5280 path building and validation, with experimental support for alternate certificates."
+2027-01-02T13:16:05.866583Z,effect-stm-host,0.1.0,0,0,https://github.com/ytakano/effect_stm,Standard library support for waiting on EffectSTM transactions
+2027-01-02T13:17:50.739782Z,hatate_wire_extended_connect,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/hatate,The SETTINGS_ENABLE_CONNECT_PROTOCOL setting for Extended CONNECT over HTTP/3 (RFC 9220)
+2027-01-02T13:18:43.704436Z,trel,0.1.0,0,0,https://github.com/Yunshiro/trel,"Facade crate for Trel: semantic-tree UI components, deterministic runtime, HTML preview and test macros."

@@ -8,65 +8,73 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 12:21 UTC
+## Latest list — 2027-01-02 13:18 UTC
 
-New crates published between 2027-01-02 11:20 UTC and 2027-01-02 12:21 UTC.
+New crates published between 2027-01-02 12:21 UTC and 2027-01-02 13:18 UTC.
 
-[Full CSV](data/new-crates-2027-01-02T12-21-39-829354Z.csv)
+[Full CSV](data/new-crates-2027-01-02T13-18-55-425162Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-02 11:23:05 | [klsoft-actix-web-auth](https://crates.io/crates/klsoft-actix-web-auth) | 1.2.0 | 0 | The package provides Actix Web authentication middleware and a set of traits th… |
-| 2027-01-02 11:24:08 | [encre-capi](https://crates.io/crates/encre-capi) | 0.3.0-alpha.1 | 0 | The stable C ABI (1.0) of encre for C and C++ hosts: header encre.h, library en… |
-| 2027-01-02 11:24:10 | [dreamvm-gpui-core](https://crates.io/crates/dreamvm-gpui-core) | 0.1.0 | 0 | Zero-GPUI protocol, bounded UiNode AST, multi-window bridge, OTP lifecycle sess… |
-| 2027-01-02 11:24:17 | [klsoft-actix-web-auth-jwt](https://crates.io/crates/klsoft-actix-web-auth-jwt) | 1.1.0 | 0 | The package provides an authentication method based on a JWT token for Actix Web |
-| 2027-01-02 11:24:26 | [psx-card](https://crates.io/crates/psx-card) | 0.1.0 | 0 | Reads and writes PlayStation memory cards, on the console or as raw images: fra… |
-| 2027-01-02 11:25:59 | [mcp-config-lock](https://crates.io/crates/mcp-config-lock) | 0.1.1 | 0 | Deterministic auditor and lockfile tool for MCP server configurations |
-| 2027-01-02 11:27:42 | [decision-shadow](https://crates.io/crates/decision-shadow) | 0.1.0 | 0 | Non-blocking shadow mirroring for decision requests: bounded queue, PII scrubbi… |
-| 2027-01-02 11:27:54 | [sakuya_endpoint_v1](https://crates.io/crates/sakuya_endpoint_v1) | 0.1.0-alpha.2 | 0 | QUIC endpoint routing, address validation, Retry and Version Negotiation for sa… |
-| 2027-01-02 11:29:17 | [klsoft-actix-web-autz](https://crates.io/crates/klsoft-actix-web-autz) | 1.0.0 | 0 | The package provides Actix Web authorization middleware and a trait that define… |
-| 2027-01-02 11:29:49 | [yoru-glass](https://crates.io/crates/yoru-glass) | 0.1.0 | 0 | Glass widgets for the yoru GUI framework: see-through, blurred and bent |
-| 2027-01-02 11:30:04 | [kern-lang](https://crates.io/crates/kern-lang) | 0.1.0 | 0 | kern — a small scripting language with a prl-generated parser and tree-walking… |
-| 2027-01-02 11:33:16 | [sub-roomdsp-core](https://crates.io/crates/sub-roomdsp-core) | 0.3.1 | 0 | SubRoomDSP: no_std zero-allocation coupled GFDN reverberator, SDN, directional… |
-| 2027-01-02 11:33:20 | [sub-animpack-core](https://crates.io/crates/sub-animpack-core) | 0.3.1 | 0 | SubAnimPack: no_std + alloc skeleton-agnostic animation and robotic joint-traje… |
-| 2027-01-02 11:33:23 | [chyabrung-source](https://crates.io/crates/chyabrung-source) | 0.4.1 | 0 | Reads the models, migrations and handlers of an app made with the Chyabrung web… |
-| 2027-01-02 11:33:24 | [sub-texpack-core](https://crates.io/crates/sub-texpack-core) | 0.3.1 | 0 | SubTexPack: pure-Rust no_std + alloc supercompressed GPU texture and PBR atlas… |
-| 2027-01-02 11:33:28 | [chyabrung-ws](https://crates.io/crates/chyabrung-ws) | 0.4.1 | 0 | WebSockets for the Chyabrung web framework |
-| 2027-01-02 11:33:30 | [sub-voxelpack-core](https://crates.io/crates/sub-voxelpack-core) | 0.3.1 | 0 | SubVoxelPack: no_std + alloc sparse multi-material SVDAG/brick voxel codec, Ant… |
-| 2027-01-02 11:33:33 | [chyabrung-graphql](https://crates.io/crates/chyabrung-graphql) | 0.4.1 | 0 | GraphQL APIs for the Chyabrung web framework |
-| 2027-01-02 11:33:33 | [chyabrung-grpc](https://crates.io/crates/chyabrung-grpc) | 0.4.1 | 0 | Messages between services over gRPC for the Chyabrung web framework |
-| 2027-01-02 11:33:34 | [sub-hydroflow-core](https://crates.io/crates/sub-hydroflow-core) | 0.3.1 | 0 | Pure-Rust no_std + alloc terrain hydrology, MUSCL-Hancock 2D SWE, horizon/SVF m… |
-| 2027-01-02 11:33:38 | [chyabrung-notifications](https://crates.io/crates/chyabrung-notifications) | 0.4.1 | 0 | Notifications by email, in the database and through your own channels, for the… |
-| 2027-01-02 11:34:10 | [dreamvm-gpui](https://crates.io/crates/dreamvm-gpui) | 0.1.0 | 0 | Direct upstream GPUI (=0.3.0) + embedded DreamVM runtime bridge, optional gpui-… |
-| 2027-01-02 11:34:42 | [tessera-core](https://crates.io/crates/tessera-core) | 0.1.0-alpha.1 | 0 | Tessera core types, deterministic image ops, ICC colour management, EXIF/ISOBMF… |
-| 2027-01-02 11:34:43 | [psx-exec](https://crates.io/crates/psx-exec) | 0.1.0 | 0 | Runs PlayStation R3000A code on any host and counts the cycles it costs, GTE in… |
-| 2027-01-02 11:37:53 | [decision-cascade](https://crates.io/crates/decision-cascade) | 0.1.0 | 0 | Bundle loading with SHA-256/approval verification and the deterministic decisio… |
-| 2027-01-02 11:37:53 | [sakuya_connection_address_discovery](https://crates.io/crates/sakuya_connection_address_discovery) | 0.1.0-alpha.2 | 0 | Discover peer-observed addresses on QUIC connections with OBSERVED_ADDRESS |
-| 2027-01-02 11:41:00 | [trel-core](https://crates.io/crates/trel-core) | 0.1.0 | 0 | Core semantic tree, actions, effects and error types for Trel. |
-| 2027-01-02 11:41:07 | [trel-macros](https://crates.io/crates/trel-macros) | 0.1.0 | 0 | Procedural macros (#[trel::test]) for Trel test suites. |
-| 2027-01-02 11:41:16 | [trel-platform-linux](https://crates.io/crates/trel-platform-linux) | 0.1.0 | 0 | Linux desktop platform integration primitives for native Trel hosts. |
-| 2027-01-02 11:41:23 | [trel-platform-macos](https://crates.io/crates/trel-platform-macos) | 0.1.0 | 0 | macOS desktop platform integration primitives for native Trel hosts. |
-| 2027-01-02 11:41:30 | [trel-store](https://crates.io/crates/trel-store) | 0.1.0 | 0 | Storage abstraction, in-memory store and safe project-relative store paths for… |
-| 2027-01-02 11:41:55 | [chyabrung-diagram](https://crates.io/crates/chyabrung-diagram) | 0.4.1 | 0 | Diagrams of an app made with the Chyabrung web framework: its tables, and its r… |
-| 2027-01-02 11:43:48 | [sub-wirefec-core](https://crates.io/crates/sub-wirefec-core) | 0.3.1 | 0 | SubWireFEC: zero-alloc no_std Tetrys, SW-RLNC early-eviction, Reed-Solomon, and… |
-| 2027-01-02 11:44:08 | [tessera-jpeg](https://crates.io/crates/tessera-jpeg) | 0.1.0-alpha.1 | 0 | libjpeg-turbo built from source and linked statically, behind a safe decoder, e… |
-| 2027-01-02 11:46:04 | [solmath-hash](https://crates.io/crates/solmath-hash) | 0.1.0 | 0 | Poseidon2 hashing for ZK proofs on Solana, engineered for low compute-unit cost… |
-| 2027-01-02 11:47:54 | [sakuya_sync_std](https://crates.io/crates/sakuya_sync_std) | 0.1.0-alpha.2 | 0 | Standard library synchronization for sharing sakuya connections and endpoints a… |
-| 2027-01-02 11:54:07 | [tessera-webp](https://crates.io/crates/tessera-webp) | 0.1.0-alpha.1 | 0 | libwebp's encoder, animation encoder and mux built from source and linked stati… |
-| 2027-01-02 11:56:03 | [krisix-search](https://crates.io/crates/krisix-search) | 0.3.0 | 0 | Bounded, deterministic no_std tactical beam, minimax and expectimax search for… |
-| 2027-01-02 11:58:25 | [trel-store-sqlite](https://crates.io/crates/trel-store-sqlite) | 0.1.0 | 0 | SQLite persistence backend for Trel (rusqlite with bundled SQLite). |
-| 2027-01-02 11:59:15 | [yukari_address](https://crates.io/crates/yukari_address) | 0.1.0-alpha.1 | 0 | External address tracking and shared candidate addresses for NAT traversal |
-| 2027-01-02 12:03:28 | [tenmoku](https://crates.io/crates/tenmoku) | 0.1.0 | 0 | Builds TIMES model input (dd and run files) from CSV tables of TIMES sets and p… |
-| 2027-01-02 12:04:07 | [tessera-av1](https://crates.io/crates/tessera-av1) | 0.1.0-alpha.1 | 0 | The AV1 decoder (rav1d, portable build) behind a safe interface |
-| 2027-01-02 12:05:16 | [bevy_paper](https://crates.io/crates/bevy_paper) | 0.1.1 | 0 | Articulated paper characters with independent animation, sockets, and planar IK… |
-| 2027-01-02 12:07:49 | [yukari_wire](https://crates.io/crates/yukari_wire) | 0.1.0-alpha.1 | 0 | QUIC frames, transport parameters and error codes for Yukari NAT traversal |
-| 2027-01-02 12:12:27 | [openhrt-pk-kernel](https://crates.io/crates/openhrt-pk-kernel) | 1.1.1 | 0 | Zero-dependency multi-drug & multi-route HRT PK/PD, multi-ligand SHBG equilibri… |
-| 2027-01-02 12:13:07 | [secretant-cli](https://crates.io/crates/secretant-cli) | 0.0.0 | 0 | Placeholder: reserved for the command line of SecretAnt, an encrypted secret st… |
-| 2027-01-02 12:13:10 | [secretant-mcp-server](https://crates.io/crates/secretant-mcp-server) | 0.0.0 | 0 | Placeholder: reserved for the MCP server of SecretAnt, an encrypted secret stor… |
-| 2027-01-02 12:14:09 | [tessera-textures](https://crates.io/crates/tessera-textures) | 0.1.0-alpha.1 | 0 | Texture encoders and the Basis transcoder: ARM astc-encoder, bc7enc_rdo, etcpak… |
-| 2027-01-02 12:17:50 | [yukari_address_discovery](https://crates.io/crates/yukari_address_discovery) | 0.1.0-alpha.1 | 0 | External address observations from a QUIC address discovery connection |
-| 2027-01-02 12:18:31 | [trel-runtime](https://crates.io/crates/trel-runtime) | 0.1.0 | 0 | Deterministic headless runtime for Trel: sessions, virtual clock, undo and obse… |
-| 2027-01-02 12:18:45 | [trel-theme](https://crates.io/crates/trel-theme) | 0.1.0 | 0 | Design tokens, theme parsing and CSS variables for Trel (Trel Zinc default, Gei… |
+| 2027-01-02 12:24:08 | [tessera-formats](https://crates.io/crates/tessera-formats) | 0.1.0-alpha.1 | 0 | Tessera's format providers and registry: content sniffing for every format, PNG… |
+| 2027-01-02 12:25:20 | [moggy](https://crates.io/crates/moggy) | 0.1.0 | 0 | Pure Rust port of libogg, the reference library for the Ogg container |
+| 2027-01-02 12:25:23 | [opurs-cli](https://crates.io/crates/opurs-cli) | 0.1.0 | 0 | Inspects, decodes and encodes .opus files, without a C library |
+| 2027-01-02 12:27:51 | [yukari_connection](https://crates.io/crates/yukari_connection) | 0.1.0-alpha.1 | 0 | Yukari NAT traversal protocol and connection capabilities |
+| 2027-01-02 12:28:51 | [beluga-core](https://crates.io/crates/beluga-core) | 0.1.0 | 0 | Deterministic, renderer-agnostic, no_std 2D/2.5D skeletal and parametric animat… |
+| 2027-01-02 12:29:04 | [beluga-schema](https://crates.io/crates/beluga-schema) | 0.1.0 | 0 | Canonical deterministic .blg.ron authoring schema and stable CanvasSpace identi… |
+| 2027-01-02 12:29:19 | [beluga-cook](https://crates.io/crates/beluga-cook) | 0.1.0 | 0 | Offline asset compiler, static linter, and BLG1 emitter for Beluga. |
+| 2027-01-02 12:29:34 | [beluga-cli](https://crates.io/crates/beluga-cli) | 0.1.0 | 0 | Headless CLI for validating, formatting, cooking, linting, and previewing Belug… |
+| 2027-01-02 12:29:49 | [beluga-wgpu](https://crates.io/crates/beluga-wgpu) | 0.1.0 | 0 | Standalone, plug-and-play wgpu 2D/2.5D GPU renderer for Beluga rigs. |
+| 2027-01-02 12:30:12 | [trel-proto](https://crates.io/crates/trel-proto) | 0.1.0 | 0 | Line-delimited JSON session protocol over local sockets for Trel. |
+| 2027-01-02 12:31:35 | [perennial-core-model](https://crates.io/crates/perennial-core-model) | 0.10.0 | 0 | What the things of Perennial are: names, codes, declarations, manifests, refusa… |
+| 2027-01-02 12:33:07 | [perennial-core-telemetry](https://crates.io/crates/perennial-core-telemetry) | 0.10.0 | 0 | How a process of Perennial reports itself: metrics, labels, span records and lo… |
+| 2027-01-02 12:34:25 | [perennial-core-db](https://crates.io/crates/perennial-core-db) | 0.10.0 | 0 | One PostgreSQL connection, statement and transaction of Perennial, and how each… |
+| 2027-01-02 12:35:47 | [effect-stm-ir](https://crates.io/crates/effect-stm-ir) | 0.1.0 | 0 | Intermediate representation and verifier for EffectSTM transactions |
+| 2027-01-02 12:35:48 | [effect-stm-spi](https://crates.io/crates/effect-stm-spi) | 0.1.0 | 0 | Backend traits and transaction log interfaces for EffectSTM |
+| 2027-01-02 12:35:48 | [effect-stm-sync](https://crates.io/crates/effect-stm-sync) | 0.1.0 | 0 | Heap-free try-lock for EffectSTM management operations |
+| 2027-01-02 12:35:51 | [effect-stm-compiler](https://crates.io/crates/effect-stm-compiler) | 0.1.0 | 0 | Parser, type checker and Rust code generator for the EffectSTM transaction DSL |
+| 2027-01-02 12:35:53 | [effect-stm-macros](https://crates.io/crates/effect-stm-macros) | 0.1.0 | 0 | Procedural macro for declaring EffectSTM shared state and transactions |
+| 2027-01-02 12:36:00 | [perennial-core-store](https://crates.io/crates/perennial-core-store) | 0.10.0 | 0 | The stored state of Perennial, and each atomic change of it. Internal to Perenn… |
+| 2027-01-02 12:37:51 | [yukari_hole_punching](https://crates.io/crates/yukari_hole_punching) | 0.1.0-alpha.1 | 0 | Client and entity hole punching over multipath QUIC |
+| 2027-01-02 12:38:11 | [perennial-core-operations](https://crates.io/crates/perennial-core-operations) | 0.10.0 | 0 | One call of Perennial: its request, its run, its repair, its answer or refusal.… |
+| 2027-01-02 12:40:39 | [perennial-core-durable](https://crates.io/crates/perennial-core-durable) | 0.10.0 | 0 | The run of a user body of Perennial: replay, steps, waits and the host contract… |
+| 2027-01-02 12:41:57 | [axum-oauth2](https://crates.io/crates/axum-oauth2) | 1.0.0 | 0 | Blackcube OAuth 2.1 authorization server for axum: the discovery documents, the… |
+| 2027-01-02 12:44:04 | [trel-render-html](https://crates.io/crates/trel-render-html) | 0.1.0 | 0 | Render Trel semantic trees to self-contained HTML/CSS previews. |
+| 2027-01-02 12:44:16 | [omni-cowsay](https://crates.io/crates/omni-cowsay) | 0.1.0 | 0 | cowsay in Rust, with the whole herd built in |
+| 2027-01-02 12:46:05 | [effect-stm-core](https://crates.io/crates/effect-stm-core) | 0.1.0 | 0 | Heap-free runtime for generated EffectSTM transactions |
+| 2027-01-02 12:47:09 | [kubectl-plugin-ext](https://crates.io/crates/kubectl-plugin-ext) | 0.0.5 | 0 | KubectlExt trait with helpers |
+| 2027-01-02 12:47:50 | [hatate_qpack](https://crates.io/crates/hatate_qpack) | 0.1.0-alpha.1 | 0 | QPACK field sections and instruction streams for HTTP/3 (RFC 9204) |
+| 2027-01-02 12:49:21 | [microsim-esp](https://crates.io/crates/microsim-esp) | 0.1.0 | 0 | Espressif microcontrollers for Microsim: the ESP32-C3 |
+| 2027-01-02 12:49:22 | [microsim-lpc](https://crates.io/crates/microsim-lpc) | 0.1.0 | 0 | NXP's LPC microcontrollers for Microsim: the LPC55S69 |
+| 2027-01-02 12:49:25 | [microsim-nrf](https://crates.io/crates/microsim-nrf) | 0.1.0 | 0 | Nordic microcontrollers for Microsim: the nRF52840 |
+| 2027-01-02 12:49:37 | [microsim-ch32](https://crates.io/crates/microsim-ch32) | 0.1.0 | 0 | WCH's CH32V microcontrollers for Microsim: the CH32V003 |
+| 2027-01-02 12:49:40 | [servo-speech-traits](https://crates.io/crates/servo-speech-traits) | 0.0.1 | 0 | Placeholder version to prepare for the actual publishing during the next servo… |
+| 2027-01-02 12:51:48 | [servo-webrtc](https://crates.io/crates/servo-webrtc) | 0.0.1 | 0 | Placeholder version to prepare for the actual publishing during the next servo… |
+| 2027-01-02 12:52:26 | [perennial-core-worker](https://crates.io/crates/perennial-core-worker) | 0.10.0 | 0 | The worker process of Perennial: it claims work, starts children and recovers.… |
+| 2027-01-02 12:53:26 | [vedro-types](https://crates.io/crates/vedro-types) | 0.0.1 | 0 | Placeholder version to prepare for the actual publishing during the next servo… |
+| 2027-01-02 12:53:42 | [statcore-engine](https://crates.io/crates/statcore-engine) | 0.1.0-alpha.1 | 0 | Experimental allocation-conscious statistical computation kernels for StatCore |
+| 2027-01-02 12:53:47 | [inkdown](https://crates.io/crates/inkdown) | 0.1.0 | 0 | Convert documents to Markdown. Unofficial, independent Rust implementation insp… |
+| 2027-01-02 12:54:41 | [vedro](https://crates.io/crates/vedro) | 0.0.1 | 0 | Placeholder version to prepare for the actual publishing during the next servo… |
+| 2027-01-02 12:55:33 | [trel-spec](https://crates.io/crates/trel-spec) | 0.1.0 | 0 | app.toml fact model, validation diagnostics and fingerprinting for Trel. |
+| 2027-01-02 12:56:05 | [effect-stm-backends](https://crates.io/crates/effect-stm-backends) | 0.1.0 | 0 | Heap-free concurrency control algorithms for EffectSTM |
+| 2027-01-02 12:56:09 | [vedro-sql](https://crates.io/crates/vedro-sql) | 0.0.1 | 0 | Placeholder version to prepare for the actual publishing during the next servo… |
+| 2027-01-02 12:57:28 | [vedro-sqlite](https://crates.io/crates/vedro-sqlite) | 0.0.1 | 0 | Placeholder version to prepare for the actual publishing during the next servo… |
+| 2027-01-02 12:57:33 | [hasard-executor-noatomic](https://crates.io/crates/hasard-executor-noatomic) | 0.1.0 | 0 | Minimal no-atomic async executor for BK7238/thumbv5te (Hasard). |
+| 2027-01-02 12:57:50 | [hatate_wire_qpack](https://crates.io/crates/hatate_wire_qpack) | 0.1.0-alpha.1 | 0 | QPACK settings, stream types, error codes and critical streams for HTTP/3 (RFC… |
+| 2027-01-02 12:59:45 | [regit-codec-xbrl](https://crates.io/crates/regit-codec-xbrl) | 1.0.0 | 0 | Pure-Rust OIM 1.0 codec for XBRL 2.1 XML, xBRL-JSON 1.0, xBRL-CSV 1.0, and XBRL… |
+| 2027-01-02 12:59:59 | [tiira](https://crates.io/crates/tiira) | 0.0.1 | 0 | Tiira IDE: a fast, light IDE for AI coding agents. This crate holds the name; t… |
+| 2027-01-02 13:06:07 | [effect-stm-alloc](https://crates.io/crates/effect-stm-alloc) | 0.1.0 | 0 | Storage segment allocation and reclamation for EffectSTM |
+| 2027-01-02 13:06:57 | [trel-test](https://crates.io/crates/trel-test) | 0.1.0 | 0 | Headless TestApp driver, semantic snapshots and assertions for Trel. |
+| 2027-01-02 13:07:51 | [hatate_wire](https://crates.io/crates/hatate_wire) | 0.1.0-alpha.1 | 0 | HTTP/3 frames, settings and unidirectional stream types (RFC 9114) |
+| 2027-01-02 13:08:24 | [adaptif-gatotkaca-snap](https://crates.io/crates/adaptif-gatotkaca-snap) | 0.4.0 | 0 | A desktop-oriented mock runtime for Gatotkaca products, built for short compile… |
+| 2027-01-02 13:10:29 | [certval-pkcs12](https://crates.io/crates/certval-pkcs12) | 0.1.0-rc.1 | 0 | Builds and parses PKCS #12 (RFC 7292) objects: a private key and its certificat… |
+| 2027-01-02 13:12:11 | [certval-tsp](https://crates.io/crates/certval-tsp) | 0.1.0-rc.1 | 0 | RFC 3161 timestamps for certval. Builds and sends timestamp requests, verifies… |
+| 2027-01-02 13:13:14 | [alternate-certificates](https://crates.io/crates/alternate-certificates) | 0.1.0-rc.1 | 0 | Rebuilds the alternate certificates embedded in an end entity certificate, per… |
+| 2027-01-02 13:13:33 | [getread](https://crates.io/crates/getread) | 0.1.0 | 0 | Async Rust client for the getread email API and signed webhooks |
+| 2027-01-02 13:14:17 | [certval-rustls](https://crates.io/crates/certval-rustls) | 0.1.0-rc.1 | 0 | Certificate verifiers for rustls, backed by certval, for TLS clients and server… |
+| 2027-01-02 13:16:05 | [effect-stm-host](https://crates.io/crates/effect-stm-host) | 0.1.0 | 0 | Standard library support for waiting on EffectSTM transactions |
+| 2027-01-02 13:17:50 | [hatate_wire_extended_connect](https://crates.io/crates/hatate_wire_extended_connect) | 0.1.0-alpha.1 | 0 | The SETTINGS_ENABLE_CONNECT_PROTOCOL setting for Extended CONNECT over HTTP/3 (… |
+| 2027-01-02 13:18:43 | [trel](https://crates.io/crates/trel) | 0.1.0 | 0 | Facade crate for Trel: semantic-tree UI components, deterministic runtime, HTML… |
 
 ## Data source
 
