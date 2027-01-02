@@ -1,0 +1,64 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T01:19:42.518102Z,ratfolio-core,0.1.0,0,0,https://github.com/NetoTTT/ratfolio,"Your GitHub contributions as a spinning 3D terminal chart, rendered with ratatui and exportable to SVG/WebP for your profile README"
+2027-01-02T01:20:20.798058Z,kage-diff,4.2.1,0,0,https://github.com/bitbytelabio/kage,"Response similarity for replay comparison and authorization checks: masked JSON paths, token shingles"
+2027-01-02T01:20:50.486252Z,ratfolio,0.1.0,0,0,https://github.com/NetoTTT/ratfolio,"Your GitHub contributions as a spinning 3D terminal chart, rendered with ratatui and exportable to SVG/WebP for your profile README"
+2027-01-02T01:23:04.834349Z,agent-framework-rust,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"Build AI agents in Rust with the behavior of Microsoft Agent Framework: agents, tools, sessions, workflows and many services"
+2027-01-02T01:23:31.177534Z,zakura-rpc-fuzz,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2027-01-02T01:24:06.812534Z,manifold-installer-core,0.2.70,0,0,https://github.com/ShamanicArts/manifold,"MIT-clean generic packaging factory, plug-in installer engine, and OS preflight diagnostics for Manifold."
+2027-01-02T01:24:16.182838Z,manifold-installer-host,0.2.70,0,0,https://github.com/ShamanicArts/manifold,"Generic, reusable installer host adapters for Manifold: zero-WebView native egui CPU-framebuffer window host, stock utility UI, headless CLI, and optional wry WebView JSON-RPC bridge."
+2027-01-02T01:24:16.2065Z,manifold-ydsp,0.2.70,0,0,https://github.com/ShamanicArts/manifold,Pure-MIT opt-in adapter bridging YUP YDSP (yup_dsp_jit) live JIT recompilation into Manifold CustomNode / manifold-node-v1.
+2027-01-02T01:26:03.103882Z,kodecs-mediacodec,0.1.0,0,0,https://github.com/moq-dev/kodecs,Android MediaCodec H.264 and H.265 hardware video
+2027-01-02T01:26:17.428371Z,ironclad-orchestrator,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"IronClad orchestrator: LLM message fan-out, QA review loop, model routing and the task orchestrator, plus the multi-agent swarm coordinator"
+2027-01-02T01:26:53.117792Z,mcb-todo-import,0.8.0,0,0,https://github.com/MCB-SMART-BOY/mcb-todo,Offline import of mcbtodo workspace exports and legacy Markdown tasks into mcb Todo
+2027-01-02T01:30:24.031394Z,kage-query,4.2.1,0,0,https://github.com/bitbytelabio/kage,"The history query language shared by kaged and the desktop: key:value terms, AND/OR/NOT, header and body leaves"
+2027-01-02T01:32:34.237586Z,haxball-rs,0.1.0,0,0,https://github.com/SoyNeo12/haxball-rs,"Haxball room logic and physics in Rust, with a haxball.js-like API"
+2027-01-02T01:34:06.422727Z,fast-amrwb,0.1.0,0,0,https://github.com/lpi/fast-amrwb,"AMR-WB (G.722.2) speech codec with NEON, I8MM, SVE and AVX2 kernels: a Rust port of opencore-amr (decoder) and vo-amrwbenc (encoder)"
+2027-01-02T01:34:33.133392Z,zakura-scheduler,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2027-01-02T01:36:54.473708Z,mcb-todo-ui,0.8.0,0,0,https://github.com/MCB-SMART-BOY/mcb-todo,Native workspace views and planner interactions for the mcb Todo client
+2027-01-02T01:38:15.098569Z,ironclad-pulse,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"IronClad pulse scheduler: cron-based autonomous task execution, job health tracking, spine arbitration and workers"
+2027-01-02T01:39:10.447492Z,nessie-tree,0.6.0,0,0,https://github.com/Gilamonster-Foundation/nessie-store,"The content-addressed tree of a nessie-store volume's trunk: one id names every file, and each part is fetched and checked by its own id."
+2027-01-02T01:39:19.660044Z,py2nium-sdk,0.1.0-beta.2,0,0,https://github.com/rinnn31/py2nium-sdk,Synchronous Rust client SDK for the Py2nium Android automation server
+2027-01-02T01:40:25.608204Z,kage-quic,4.2.1,0,0,https://github.com/bitbytelabio/kage,"QUIC primitives (RFC 9001 packet protection, client Initial parsing, transport parameters), HTTP/3 and QPACK for kage"
+2027-01-02T01:40:56.28786Z,nessie-nefs,0.6.0,0,0,https://github.com/Gilamonster-Foundation/nessie-store,"nefs, the client that keeps a nessie-store volume as a plain local folder: works offline, and sends and fetches over ssh."
+2027-01-02T01:41:14.35678Z,fernim-bio,0.1.0,0,0,https://github.com/thaleoo/fernim,"DNA, inheritance, trees of life and plants for fernim"
+2027-01-02T01:42:09.47479Z,seutu_trees,0.1.0,0,0,https://github.com/seutu/seutu_trees,"Procedurally grown trees for Bevy: species as RON files, meshes up close, impostors far away"
+2027-01-02T01:42:44.067547Z,toshi-providers,0.2.0,0,0,https://github.com/toshicloud/providers,"Pure-Rust, #![forbid(unsafe_code)] LLM provider catalog, models.dev snapshot parser, model-ref resolver, and allowlist policy engine"
+2027-01-02T01:43:22.912449Z,fernim-chemistry,0.1.0,0,0,https://github.com/thaleoo/fernim,"Molecules, orbitals, atoms and reactions for fernim"
+2027-01-02T01:43:46.012777Z,fernim-circuits,0.1.0,0,0,https://github.com/thaleoo/fernim,Electric circuits and logic gates for fernim
+2027-01-02T01:43:54.325436Z,aur-checkout,1.0.0,0,0,https://github.com/pfeifferj/aur-checkout,"Fetch, review and merge AUR package repositories"
+2027-01-02T01:45:23.476982Z,pathfabric,0.1.0,0,0,https://github.com/MatthewK84/PathFabric,"Monte Carlo option pricing with variance reduction, Greeks and a bit-exact model of an FPGA pricer"
+2027-01-02T01:45:35.324089Z,zakura-sim,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2027-01-02T01:47:12.006842Z,mcb-todo-host,0.8.0,0,0,https://github.com/MCB-SMART-BOY/mcb-todo,"Local task storage, planning and the mcb-todo command-line application"
+2027-01-02T01:47:16.586989Z,fern-sim-test-1981,0.1.0,0,0,,A fern simulation project
+2027-01-02T01:50:15.430805Z,mcpref-core,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,"Shared types, provider traits, and safety rules for the server"
+2027-01-02T01:50:19.639255Z,dozenal-cli,0.1.1,0,0,https://github.com/zircote/dozenal,Command-line duodecimal (base-12) converter powered by dozenal-core
+2027-01-02T01:50:25.844301Z,mcpref-tools,0.1.1,0,0,https://github.com/zircote/dozenal,"The tool registry, argument checks, limits, and pages"
+2027-01-02T01:50:27.609931Z,ironclad-runtime,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"ReAct execution engine, multi-strategy planner, skills, sandbox, MCP, Pulse scheduler, and swarm orchestrator for IronClad"
+2027-01-02T01:50:32.351511Z,mcpref-stdio,0.1.1,0,0,https://github.com/zircote/dozenal,The standard input and output transport
+2027-01-02T01:50:35.292625Z,kage-rewrite,4.2.1,0,0,https://github.com/bitbytelabio/kage,"Rewrite rules of the capture proxy: model, validation and engine"
+2027-01-02T01:50:44.913043Z,mcpref-http,0.1.1,0,0,https://github.com/zircote/dozenal,The Streamable HTTP transport
+2027-01-02T01:51:16.269721Z,howfar,1.0.0,0,0,https://github.com/fernandodilland/howfar,"How far a matrix result is from the right one, with proof: SVD, eigenvalues, linear systems and least squares"
+2027-01-02T01:52:49.59735Z,confirmations,1.0.0,0,0,https://github.com/fernandodilland/confirmations,"How many confirmations a proof-of-work payment needs: the exact chance that an attacker with a share of the hashrate reverses it, also once the blocks' times are known."
+2027-01-02T01:53:26.07694Z,guard-policy,0.1.1,0,0,https://github.com/DustinEwan/guard-tools,"Shared governance ratchets, permanent waivers, expiring deferment bundles, ISO dates, and ignore/glob matching for the Guard suite."
+2027-01-02T01:53:28.232601Z,guard-output,0.1.0,0,0,https://github.com/DustinEwan/guard-tools,"Shared CI-native output formatters (GitHub PR annotations, SARIF 2.1.0, Markdown diff tables) for the Guard suite."
+2027-01-02T01:53:30.089907Z,guard-resolve,0.1.0,0,0,https://github.com/DustinEwan/guard-tools,"Shared multi-language import and include path resolvers (TypeScript/JS, Rust, Python, Go, C/C++) for the Guard suite."
+2027-01-02T01:53:33.026197Z,guard-scan,0.1.1,0,0,https://github.com/DustinEwan/guard-tools,"Shared repository scanner, language & test-file detection, ordered parallel worker pool, git-ref materializer, and framed LZ4 incremental cache for the Guard suite."
+2027-01-02T01:56:12.006636Z,gesta-iac-macros,0.5.0-alpha.2,0,0,https://github.com/gesta-rs/gesta-iac,Derive named component outputs for gesta-iac.
+2027-01-02T01:56:18.975406Z,fernim-dynamics,0.1.0,0,0,https://github.com/thaleoo/fernim,"Differential equations, pendulums, springs and maps for fernim"
+2027-01-02T01:56:30.299728Z,mcb-mail-address,0.10.0,0,0,https://github.com/MCB-SMART-BOY/mcb-mail,"Mailbox address validation shared by mcb Mail composition, account setup and SMTP"
+2027-01-02T01:56:37.56374Z,zakura-sim-fuzz,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2027-01-02T02:00:19.444026Z,kage-rpc,4.2.1,0,0,https://github.com/bitbytelabio/kage,"kaged wire protocol: the frozen kage.v0 Bootstrap service, the versioned kage.v1 API, Unix-socket transport, error metadata and the daemon registry layout"
+2027-01-02T02:02:34.469941Z,ironclad-web,0.7.0,0,0,https://github.com/overcrash66/IronClad-AI-Agent,"Headless Axum REST API, OpenAI-compatible gateway, and Localhost Web Dashboard for IronClad"
+2027-01-02T02:02:48.636315Z,noncecheck,1.0.0,0,0,https://github.com/fernandodilland/noncecheck,"Tests that a signer's nonces are even and never repeat: signs with a test key, solves each ECDSA, BIP 340 or Ed25519 signature for its nonce and looks for bias."
+2027-01-02T02:03:27.55939Z,blind-entitlement,0.1.0,0,0,https://github.com/blackward-llc/blind-entitlement,"Unlinkable subscription entitlement tokens built on RFC 9474 randomized blind RSA signatures, cohort key-epoch pinning, and bounded replay protection."
+2027-01-02T02:05:37.014093Z,conjunction,1.0.0,0,0,https://github.com/fernandodilland/conjunction,"The days when the Sun gets in the way of a planet, and how long light takes to reach it, without data files"
+2027-01-02T02:06:30.618457Z,mcb-mail-transport,0.10.0,0,0,https://github.com/MCB-SMART-BOY/mcb-mail,Cancellable implicit TLS connections for the mcb Mail IMAP and SMTP clients
+2027-01-02T02:07:06.479777Z,fernim-fourier,0.1.0,0,0,https://github.com/thaleoo/fernim,"Figures drawn by vectors that turn, their Fourier series, for fernim"
+2027-01-02T02:07:39.5287Z,zakura-storage,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2027-01-02T02:10:23.45159Z,kage-scope,4.2.1,0,0,https://github.com/bitbytelabio/kage,"Target scope primitives for kage embedders: normalized targets, reserved addresses, DNS resolver and cache, and the ScopeGate policy trait"
+2027-01-02T02:10:29.176439Z,mcpref-content,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,Safe reading of a mounted folder
+2027-01-02T02:10:30.279816Z,mcpref-https,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,"Requests to other systems over HTTPS, with root certificates that the operator can add"
+2027-01-02T02:11:14.940427Z,guard-cli,0.1.0,0,0,https://github.com/DustinEwan/guard-tools,"Shared stdio JSON-RPC 2.0 MCP server runtime, composable Git pre-commit hooks, and bundled Agent Skills installer for the Guard suite."
+2027-01-02T02:16:22.760605Z,noverflow,1.0.0,0,0,https://github.com/fernandodilland/noverflow,"Checks, for every input at once, that integer arithmetic does not overflow: runs generic code such as an NTT on ranges and reports each operation that can."
+2027-01-02T02:16:34.319241Z,mcb-mail,0.10.0,0,0,https://github.com/MCB-SMART-BOY/mcb-mail,"Offline message parsing, reading and MIME composition for mcb Mail clients"
+2027-01-02T02:17:48.99467Z,fernim-geo,0.1.0,0,0,https://github.com/thaleoo/fernim,Maps of the world and a globe for fernim
