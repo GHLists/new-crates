@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T11:23:05.416223Z,klsoft-actix-web-auth,1.2.0,0,0,https://github.com/klsoft-web/actix-web-auth,The package provides Actix Web authentication middleware and a set of traits that define necessary authentication behaviors
+2027-01-02T11:24:08.913764Z,encre-capi,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"The stable C ABI (1.0) of encre for C and C++ hosts: header encre.h, library encre_capi"
+2027-01-02T11:24:10.173097Z,dreamvm-gpui-core,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-gpui,"Zero-GPUI protocol, bounded UiNode AST, multi-window bridge, OTP lifecycle session, and headless TestGpui backend for dreamvm-gpui"
+2027-01-02T11:24:17.706094Z,klsoft-actix-web-auth-jwt,1.1.0,0,0,https://github.com/klsoft-web/actix-web-auth-jwt,The package provides an authentication method based on a JWT token for Actix Web
+2027-01-02T11:24:26.598568Z,psx-card,0.1.0,0,0,https://github.com/magne4000/psx-crates,"Reads and writes PlayStation memory cards, on the console or as raw images: frames, directory, files and formatting."
+2027-01-02T11:25:59.723765Z,mcp-config-lock,0.1.1,0,0,https://github.com/Krampus-Protocol-Labs/mcp-lock,Deterministic auditor and lockfile tool for MCP server configurations
+2027-01-02T11:27:42.349859Z,decision-shadow,0.1.0,0,0,https://github.com/Gravity-3d/xgboost-infer,"Non-blocking shadow mirroring for decision requests: bounded queue, PII scrubbing, append-only JSONL ledger, drop counters."
+2027-01-02T11:27:54.212624Z,sakuya_endpoint_v1,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,"QUIC endpoint routing, address validation, Retry and Version Negotiation for sakuya"
+2027-01-02T11:29:17.9002Z,klsoft-actix-web-autz,1.0.0,0,0,https://github.com/klsoft-web/actix-web-autz,The package provides Actix Web authorization middleware and a trait that defines how identity access rights are verified
+2027-01-02T11:29:49.137221Z,yoru-glass,0.1.0,0,0,https://github.com/metehan120/yoru,"Glass widgets for the yoru GUI framework: see-through, blurred and bent"
+2027-01-02T11:30:04.100982Z,kern-lang,0.1.0,0,0,https://github.com/jsinger67/kern,kern — a small scripting language with a prl-generated parser and tree-walking interpreter
+2027-01-02T11:33:16.779468Z,sub-roomdsp-core,0.3.1,0,0,https://git.exil.es/algo/SubRoomDSP,"SubRoomDSP: no_std zero-allocation coupled GFDN reverberator, SDN, directional early reflections, HOA1-HOA3 ACN/SN3D bus, and Masked-MagLS/iMagLS/VBAP decoders"
+2027-01-02T11:33:20.307595Z,sub-animpack-core,0.3.1,0,0,https://git.exil.es/algo/SubAnimPack,SubAnimPack: no_std + alloc skeleton-agnostic animation and robotic joint-trajectory codec
+2027-01-02T11:33:23.095689Z,chyabrung-source,0.4.1,0,0,https://github.com/Chyabrung/chyabrung,"Reads the models, migrations and handlers of an app made with the Chyabrung web framework"
+2027-01-02T11:33:24.116235Z,sub-texpack-core,0.3.1,0,0,https://git.exil.es/algo/SubTexPack,SubTexPack: pure-Rust no_std + alloc supercompressed GPU texture and PBR atlas codec (STP1)
+2027-01-02T11:33:28.91517Z,chyabrung-ws,0.4.1,0,0,https://github.com/Chyabrung/chyabrung,WebSockets for the Chyabrung web framework
+2027-01-02T11:33:30.848625Z,sub-voxelpack-core,0.3.1,0,0,https://git.exil.es/algo/SubVoxelPack,"SubVoxelPack: no_std + alloc sparse multi-material SVDAG/brick voxel codec, Antipodal GWN voxelizer, Surface Nets and greedy meshers, and Recoil rANS"
+2027-01-02T11:33:33.257646Z,chyabrung-graphql,0.4.1,0,0,https://github.com/Chyabrung/chyabrung,GraphQL APIs for the Chyabrung web framework
+2027-01-02T11:33:33.816756Z,chyabrung-grpc,0.4.1,0,0,https://github.com/Chyabrung/chyabrung,Messages between services over gRPC for the Chyabrung web framework
+2027-01-02T11:33:34.659993Z,sub-hydroflow-core,0.3.1,0,0,https://git.exil.es/algo/SubHydroFlow,"Pure-Rust no_std + alloc terrain hydrology, MUSCL-Hancock 2D SWE, horizon/SVF microclimate, river flowmap, and Eikonal shoaling library"
+2027-01-02T11:33:38.609253Z,chyabrung-notifications,0.4.1,0,0,https://github.com/Chyabrung/chyabrung,"Notifications by email, in the database and through your own channels, for the Chyabrung web framework"
+2027-01-02T11:34:10.058288Z,dreamvm-gpui,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-gpui,"Direct upstream GPUI (=0.3.0) + embedded DreamVM runtime bridge, optional gpui-component reconciler, native Rust slots, and Phoenix.PubSub helpers"
+2027-01-02T11:34:42.210007Z,tessera-core,0.1.0-alpha.1,0,0,https://github.com/hold-my-keyboard/tessera,"Tessera core types, deterministic image ops, ICC colour management, EXIF/ISOBMFF/TIFF containers, GPU texture data (DDS/KTX2), and WGSL shaders"
+2027-01-02T11:34:43.324602Z,psx-exec,0.1.0,0,0,https://github.com/magne4000/psx-crates,"Runs PlayStation R3000A code on any host and counts the cycles it costs, GTE included."
+2027-01-02T11:37:53.587291Z,decision-cascade,0.1.0,0,0,https://github.com/Gravity-3d/xgboost-infer,"Bundle loading with SHA-256/approval verification and the deterministic decision cascade (policy floors, OOD gate, pure-Rust inference, confidence escalation)."
+2027-01-02T11:37:53.604837Z,sakuya_connection_address_discovery,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Discover peer-observed addresses on QUIC connections with OBSERVED_ADDRESS
+2027-01-02T11:41:00.344939Z,trel-core,0.1.0,0,0,https://github.com/Yunshiro/trel,"Core semantic tree, actions, effects and error types for Trel."
+2027-01-02T11:41:07.548977Z,trel-macros,0.1.0,0,0,https://github.com/Yunshiro/trel,Procedural macros (#[trel::test]) for Trel test suites.
+2027-01-02T11:41:16.736591Z,trel-platform-linux,0.1.0,0,0,https://github.com/Yunshiro/trel,Linux desktop platform integration primitives for native Trel hosts.
+2027-01-02T11:41:23.550446Z,trel-platform-macos,0.1.0,0,0,https://github.com/Yunshiro/trel,macOS desktop platform integration primitives for native Trel hosts.
+2027-01-02T11:41:30.360629Z,trel-store,0.1.0,0,0,https://github.com/Yunshiro/trel,"Storage abstraction, in-memory store and safe project-relative store paths for Trel."
+2027-01-02T11:41:55.379643Z,chyabrung-diagram,0.4.1,0,0,https://github.com/Chyabrung/chyabrung,"Diagrams of an app made with the Chyabrung web framework: its tables, and its routes and what answers them"
+2027-01-02T11:43:48.861879Z,sub-wirefec-core,0.3.1,0,0,https://git.exil.es/algo/SubWireFEC,"SubWireFEC: zero-alloc no_std Tetrys, SW-RLNC early-eviction, Reed-Solomon, and RaptorQ packet erasure FEC"
+2027-01-02T11:44:08.212398Z,tessera-jpeg,0.1.0-alpha.1,0,0,https://github.com/hold-my-keyboard/tessera,"libjpeg-turbo built from source and linked statically, behind a safe decoder, encoder and lossless transform"
+2027-01-02T11:46:04.215478Z,solmath-hash,0.1.0,0,0,https://github.com/DJBarker87/solmath,"Poseidon2 hashing for ZK proofs on Solana, engineered for low compute-unit cost and proved in Lean 4"
+2027-01-02T11:47:54.128193Z,sakuya_sync_std,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Standard library synchronization for sharing sakuya connections and endpoints across threads
+2027-01-02T11:54:07.887851Z,tessera-webp,0.1.0-alpha.1,0,0,https://github.com/hold-my-keyboard/tessera,"libwebp's encoder, animation encoder and mux built from source and linked statically, behind a safe interface"
+2027-01-02T11:56:03.730513Z,krisix-search,0.3.0,0,0,https://github.com/Latias94/krisix,"Bounded, deterministic no_std tactical beam, minimax and expectimax search for Krisix"
+2027-01-02T11:58:25.611711Z,trel-store-sqlite,0.1.0,0,0,https://github.com/Yunshiro/trel,SQLite persistence backend for Trel (rusqlite with bundled SQLite).
+2027-01-02T11:59:15.01178Z,yukari_address,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/yukari,External address tracking and shared candidate addresses for NAT traversal
+2027-01-02T12:03:28.017397Z,tenmoku,0.1.0,0,0,https://github.com/EnergySystemsModellingLab/tenmoku,Builds TIMES model input (dd and run files) from CSV tables of TIMES sets and parameters
+2027-01-02T12:04:07.731142Z,tessera-av1,0.1.0-alpha.1,0,0,https://github.com/hold-my-keyboard/tessera,"The AV1 decoder (rav1d, portable build) behind a safe interface"
+2027-01-02T12:05:16.004259Z,bevy_paper,0.1.1,0,0,https://github.com/greysquirr3l/bevy-paper,"Articulated paper characters with independent animation, sockets, and planar IK in Bevy"
+2027-01-02T12:07:49.417588Z,yukari_wire,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/yukari,"QUIC frames, transport parameters and error codes for Yukari NAT traversal"
+2027-01-02T12:12:27.142349Z,openhrt-pk-kernel,1.1.1,0,0,https://github.com/ShintoKosei/OpenHRT-PK-Kernel,"Zero-dependency multi-drug & multi-route HRT PK/PD, multi-ligand SHBG equilibrium, and Fisher-gated Bayesian calibration kernel for Rust, C-FFI, JNI, Swift, and WebAssembly."
+2027-01-02T12:13:07.233663Z,secretant-cli,0.0.0,0,0,https://github.com/ThinkersJournal/secretant,"Placeholder: reserved for the command line of SecretAnt, an encrypted secret store. Use a later version."
+2027-01-02T12:13:10.511564Z,secretant-mcp-server,0.0.0,0,0,https://github.com/ThinkersJournal/secretant,"Placeholder: reserved for the MCP server of SecretAnt, an encrypted secret store. Use a later version."
+2027-01-02T12:14:09.087725Z,tessera-textures,0.1.0-alpha.1,0,0,https://github.com/hold-my-keyboard/tessera,"Texture encoders and the Basis transcoder: ARM astc-encoder, bc7enc_rdo, etcpak and Basis Universal built from source and linked statically behind a safe API"
+2027-01-02T12:17:50.949707Z,yukari_address_discovery,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/yukari,External address observations from a QUIC address discovery connection
+2027-01-02T12:18:31.581419Z,trel-runtime,0.1.0,0,0,https://github.com/Yunshiro/trel,"Deterministic headless runtime for Trel: sessions, virtual clock, undo and observation."
+2027-01-02T12:18:45.337107Z,trel-theme,0.1.0,0,0,https://github.com/Yunshiro/trel,"Design tokens, theme parsing and CSS variables for Trel (Trel Zinc default, Geist compatibility)."
