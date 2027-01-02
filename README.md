@@ -8,71 +8,70 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 03:18 UTC
+## Latest list — 2027-01-02 04:19 UTC
 
-New crates published between 2027-01-02 02:18 UTC and 2027-01-02 03:18 UTC.
+New crates published between 2027-01-02 03:18 UTC and 2027-01-02 04:19 UTC.
 
-[Full CSV](data/new-crates-2027-01-02T03-18-38-713529Z.csv)
+[Full CSV](data/new-crates-2027-01-02T04-19-08-285781Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-02 02:20:25 | [kage-shardx](https://crates.io/crates/kage-shardx) | 4.2.1 | 0 | Kage's fork of noruma-shardx (ShardX anti-detect engine launcher): launches wit… |
-| 2027-01-02 02:25:36 | [marque](https://crates.io/crates/marque) | 0.1.0 | 0 | Track text spans, cursor positions and derivation across edits |
-| 2027-01-02 02:26:34 | [mcb-mail-google](https://crates.io/crates/mcb-mail-google) | 0.10.0 | 0 | Google desktop OAuth authorization and account verification for mcb Mail |
-| 2027-01-02 02:27:31 | [irsa](https://crates.io/crates/irsa) | 1.0.0 | 0 | How many devices can share a channel without taking turns, if each one repeats… |
-| 2027-01-02 02:28:31 | [fernim-physics](https://crates.io/crates/fernim-physics) | 0.1.0 | 0 | Collisions, light and electric charges for fernim |
-| 2027-01-02 02:30:31 | [kage-browser](https://crates.io/crates/kage-browser) | 4.2.1 | 0 | Kage browser profiles on kage-shardx: launch through the capture proxy with CA… |
-| 2027-01-02 02:35:15 | [kubee-hcloud-api](https://crates.io/crates/kubee-hcloud-api) | 0.1.0 | 0 | Client for the Hetzner Cloud API, generated from Hetzner's OpenAPI specification |
-| 2027-01-02 02:35:17 | [kubee-node](https://crates.io/crates/kubee-node) | 0.1.0 | 0 | The program Kubee installs on its nodes: updates the operating system, checks t… |
-| 2027-01-02 02:35:19 | [kubee-ssh](https://crates.io/crates/kubee-ssh) | 0.1.0 | 0 | Asynchronous SSH client built on russh, used by Kubee |
-| 2027-01-02 02:35:21 | [kubee-state](https://crates.io/crates/kubee-state) | 0.1.0 | 0 | Document storage on S3-compatible object storage with optimistic concurrency, u… |
-| 2027-01-02 02:35:24 | [kubee-core](https://crates.io/crates/kubee-core) | 0.1.0 | 0 | Core of Kubee: cluster definitions, the planner and the engines that create a K… |
-| 2027-01-02 02:36:34 | [mcb-mail-imap](https://crates.io/crates/mcb-mail-imap) | 0.10.0 | 0 | IMAP client for fetching mail and managing mailboxes over implicit TLS in mcb M… |
-| 2027-01-02 02:38:31 | [cop1](https://crates.io/crates/cop1) | 1.0.0 | 0 | The procedure that delivers commands to a spacecraft in order, without gaps or… |
-| 2027-01-02 02:40:24 | [fernim-rubik](https://crates.io/crates/fernim-rubik) | 0.1.0 | 0 | The cube of Rubik for fernim |
-| 2027-01-02 02:40:25 | [kage-sys](https://crates.io/crates/kage-sys) | 4.2.1 | 0 | The few OS calls kage needs that take unsafe code (macOS pf state lookup) |
-| 2027-01-02 02:40:37 | [constraint-tile](https://crates.io/crates/constraint-tile) | 0.1.0 | 0 | Compare an exact constraint boundary with an NVFP4 pack of the same values. |
-| 2027-01-02 02:41:39 | [routeros-rs](https://crates.io/crates/routeros-rs) | 0.1.0-alpha.1 | 0 | Independent Rust SDK for the MikroTik RouterOS REST API |
-| 2027-01-02 02:42:04 | [llvmbpf-compiler](https://crates.io/crates/llvmbpf-compiler) | 0.1.0 | 0 | Pure Rust eBPF to LLVM IR and native object compiler |
-| 2027-01-02 02:42:06 | [llvmbpf-runtime](https://crates.io/crates/llvmbpf-runtime) | 0.1.0 | 0 | Linux loader and C ABI for trusted llvmbpf native images |
-| 2027-01-02 02:42:09 | [llvmbpf-cli](https://crates.io/crates/llvmbpf-cli) | 0.1.0 | 0 | Command-line eBPF AOT compiler and native image runner |
-| 2027-01-02 02:43:55 | [kubee-dns-cloudflare](https://crates.io/crates/kubee-dns-cloudflare) | 0.1.0 | 0 | Cloudflare DNS provider for Kubee |
-| 2027-01-02 02:45:21 | [roka-docker](https://crates.io/crates/roka-docker) | 0.3.0 | 0 | Optional local Docker Engine API adapter for the Roka rootless runtime |
-| 2027-01-02 02:46:33 | [mcb-mail-smtp](https://crates.io/crates/mcb-mail-smtp) | 0.10.0 | 0 | Single-message SMTP submission over authenticated implicit TLS for mcb Mail |
-| 2027-01-02 02:49:17 | [blocklength](https://crates.io/crates/blocklength) | 1.0.0 | 0 | The best that any error-correcting code can do with short messages: limits on i… |
-| 2027-01-02 02:50:35 | [kage-toolkit-engine](https://crates.io/crates/kage-toolkit-engine) | 4.2.1 | 0 | kage proxy engine: MITM HTTP/HTTPS/WebSocket interception and certificate handl… |
-| 2027-01-02 02:50:36 | [seutu_buildings](https://crates.io/crates/seutu_buildings) | 0.1.0 | 0 | Procedural buildings for Bevy: masses refined into walls, windows and roofs by… |
-| 2027-01-02 02:50:54 | [dyadic-view](https://crates.io/crates/dyadic-view) | 0.1.0 | 0 | Reconstruct spasim observe records at named resolutions: exact, f32, and f16. |
-| 2027-01-02 02:51:13 | [fernim-stats](https://crates.io/crates/fernim-stats) | 0.1.0 | 0 | Distributions, histograms, box plots and a Galton board for fernim |
-| 2027-01-02 02:52:18 | [anda_tts_core](https://crates.io/crates/anda_tts_core) | 0.1.0 | 0 | Pure-Rust GGUF v3 reader, Q8_0/Q4_1/F16/F32 weight expansion, and SIMD kernels… |
-| 2027-01-02 02:52:20 | [anda_tts_en](https://crates.io/crates/anda_tts_en) | 0.1.0 | 0 | Pure-Rust American English TTS frontend (en-l1-1) for anda_tts |
-| 2027-01-02 02:52:23 | [anda_tts_acoustic](https://crates.io/crates/anda_tts_acoustic) | 0.1.0 | 0 | Pure-Rust Transformer acoustic model, FiLM v1 voice adapter, and mixed-phase so… |
-| 2027-01-02 02:52:28 | [anda_tts_zh](https://crates.io/crates/anda_tts_zh) | 0.1.0 | 0 | Pure-Rust Mandarin Chinese TTS frontend (zh-l1-1) with optional neural polyphon… |
-| 2027-01-02 02:53:01 | [anda_tts](https://crates.io/crates/anda_tts) | 0.1.0 | 0 | Pure-Rust, Apache-2.0, single-speaker bilingual (Mandarin + English) streaming… |
-| 2027-01-02 02:53:55 | [kubee-provider-hetzner](https://crates.io/crates/kubee-provider-hetzner) | 0.1.0 | 0 | Hetzner Cloud provider for Kubee |
-| 2027-01-02 02:55:42 | [reddb-io-topology](https://crates.io/crates/reddb-io-topology) | 1.67.0 | 0 | Pure, zero-Tokio, zero-IO cluster topology, membership, range ownership, failur… |
-| 2027-01-02 02:55:53 | [fobwatch](https://crates.io/crates/fobwatch) | 0.1.0 | 0 | A schedule manager for Laravel for Rust, a Rust alternative to Laravel Totem |
-| 2027-01-02 02:56:33 | [zapui](https://crates.io/crates/zapui) | 0.1.0 | 0 | A small CPU-rendered GUI library that only redraws what changed |
-| 2027-01-02 02:56:38 | [mcb-mail-owner](https://crates.io/crates/mcb-mail-owner) | 0.10.0 | 0 | Owner workflows for mcb Mail accounts, drafts, delivery approvals and receipt r… |
-| 2027-01-02 02:59:53 | [photonbits](https://crates.io/crates/photonbits) | 1.0.0 | 0 | How many bits fit in a few photons: the exact capacity of pulse-position modula… |
-| 2027-01-02 03:00:23 | [kage-toolkit-session](https://crates.io/crates/kage-toolkit-session) | 4.2.1 | 0 | Personas: per-identity headers and cookie jars applied to replays, with singlef… |
-| 2027-01-02 03:01:11 | [exact-fast-split](https://crates.io/crates/exact-fast-split) | 0.1.0 | 0 | Typed split between an exact reconstruction lane and a fast NVFP4 payload lane. |
-| 2027-01-02 03:01:23 | [vultr-rs](https://crates.io/crates/vultr-rs) | 0.1.0-alpha.1 | 0 | Independent Rust SDK for the Vultr API |
-| 2027-01-02 03:02:04 | [fernim-waves](https://crates.io/crates/fernim-waves) | 0.1.0 | 0 | Fourier series of functions, spectra and the winding machine for fernim |
-| 2027-01-02 03:03:55 | [kubee-provider-mock](https://crates.io/crates/kubee-provider-mock) | 0.1.0 | 0 | In-memory cloud provider for Kubee, for tests and demos |
-| 2027-01-02 03:04:34 | [fernim](https://crates.io/crates/fernim) | 0.1.0 | 0 | Math animation engine: record a scene in Rust, render it to MP4, GIF, WebM or P… |
-| 2027-01-02 03:06:47 | [mcb-mail-host](https://crates.io/crates/mcb-mail-host) | 0.10.0 | 0 | Local mailbox and account host with the mcb-mail CLI for IMAP, SMTP and offline… |
-| 2027-01-02 03:10:32 | [kage-verdict](https://crates.io/crates/kage-verdict) | 4.2.1 | 0 | What repeated probes prove: verdicts of timing and SQL injection tests, proved… |
-| 2027-01-02 03:11:18 | [dioxus-cedar](https://crates.io/crates/dioxus-cedar) | 0.0.0 | 0 | Cedar integration for Dioxus (name reservation) |
-| 2027-01-02 03:11:19 | [dioxus-react](https://crates.io/crates/dioxus-react) | 0.0.0 | 0 | React components in Dioxus (name reservation) |
-| 2027-01-02 03:11:19 | [typstform](https://crates.io/crates/typstform) | 0.0.0 | 0 | Forms for Typst documents (name reservation) |
-| 2027-01-02 03:11:34 | [origin-tile](https://crates.io/crates/origin-tile) | 0.1.0 | 0 | Pack origin-relative NVFP4 tiles. The origin is exact. The payload is approxima… |
-| 2027-01-02 03:12:17 | [proxmox-rs](https://crates.io/crates/proxmox-rs) | 0.1.0-alpha.1 | 0 | Transport-independent Rust types for the Proxmox VE API |
-| 2027-01-02 03:13:02 | [fecmargin](https://crates.io/crates/fecmargin) | 1.0.0 | 0 | How close an error-correcting code is to failing, from what it has corrected so… |
-| 2027-01-02 03:13:56 | [kubee](https://crates.io/crates/kubee) | 0.1.0 | 0 | Library entry point of Kubee: declarative RKE2 Kubernetes clusters on cloud inf… |
-| 2027-01-02 03:16:36 | [mcb-legacy](https://crates.io/crates/mcb-legacy) | 0.10.0 | 0 | Offline inventory of legacy mcbtodo backups, mailbox copies and document collec… |
-| 2027-01-02 03:17:30 | [tpm-seal](https://crates.io/crates/tpm-seal) | 0.1.1 | 0 | Seals a small secret with a TPM 2.0, over an encrypted session |
-| 2027-01-02 03:18:00 | [consigliere-cli](https://crates.io/crates/consigliere-cli) | 0.1.1 | 0 | A launcher that gives each service its connection to the secrets broker |
+| 2027-01-02 03:20:24 | [kage-view](https://crates.io/crates/kage-view) | 4.2.1 | 0 | Agent views of captured traffic: clipping, grep, ranges, line wrapping, untrust… |
+| 2027-01-02 03:21:35 | [jibe-tool](https://crates.io/crates/jibe-tool) | 0.2.1 | 0 | The interface between jibe and the SysML tools that check models |
+| 2027-01-02 03:21:36 | [jibe-opensysml](https://crates.io/crates/jibe-opensysml) | 0.2.1 | 0 | Lets jibe check models with OpenSysML |
+| 2027-01-02 03:21:38 | [jibe](https://crates.io/crates/jibe) | 0.2.1 | 0 | A test runner for SysML v2 |
+| 2027-01-02 03:21:51 | [view-digest](https://crates.io/crates/view-digest) | 0.1.0 | 0 | Hash a reconstructed observe view together with viewpoint, resolution, and orig… |
+| 2027-01-02 03:23:46 | [multiwinner](https://crates.io/crates/multiwinner) | 1.0.0 | 0 | Elects several winners that represent the voters in proportion, from ballots th… |
+| 2027-01-02 03:23:55 | [kubee-cli](https://crates.io/crates/kubee-cli) | 0.1.0 | 0 | Kubee, a command-line tool that creates and maintains RKE2 Kubernetes clusters… |
+| 2027-01-02 03:26:43 | [mcb-migrate](https://crates.io/crates/mcb-migrate) | 0.10.0 | 0 | CLI to inspect legacy backups and rehearse mail migrations in an isolated mcb V… |
+| 2027-01-02 03:27:28 | [orbit-ui](https://crates.io/crates/orbit-ui) | 0.1.3 | 0 | Standalone GPUI DevTools UI component library and theme token engine |
+| 2027-01-02 03:30:17 | [id_vprogram](https://crates.io/crates/id_vprogram) | 0.1.0 | 0 | The program edge every id_v* tool shares: stdout/stderr/exit/stdin capabilities… |
+| 2027-01-02 03:30:26 | [kage-vault](https://crates.io/crates/kage-vault) | 4.2.1 | 0 | kage's account vault for security testing: identities, secrets, HOTP/TOTP, a be… |
+| 2027-01-02 03:30:59 | [iss-motion](https://crates.io/crates/iss-motion) | 0.4.0 | 0 | Framer-Motion-grade analytical spring physics, FLIP layout transitions, presenc… |
+| 2027-01-02 03:32:09 | [viewpoint-slice](https://crates.io/crates/viewpoint-slice) | 0.1.0 | 0 | Viewpoint inverse maps for holographic reconstruction from anywhere. |
+| 2027-01-02 03:34:37 | [ghostdag](https://crates.io/crates/ghostdag) | 1.0.0 | 0 | Which blocks count, and in what order, when many are produced at the same time:… |
+| 2027-01-02 03:34:55 | [kodecs-vkvideo](https://crates.io/crates/kodecs-vkvideo) | 0.1.0 | 0 | Runtime-loaded Vulkan Video encoding with cross-vendor H.264 and H.265 on verif… |
+| 2027-01-02 03:40:16 | [kage-hook](https://crates.io/crates/kage-hook) | 4.2.1 | 0 | Sandboxed Rhai tamper hooks for captured proxy traffic |
+| 2027-01-02 03:44:52 | [uad-openapi](https://crates.io/crates/uad-openapi) | 0.4.2 | 0 | Build-time OpenAPI 3.1 schema scanner for the uad Axum framework |
+| 2027-01-02 03:45:34 | [swap-or-not](https://crates.io/crates/swap-or-not) | 1.0.0 | 0 | The swap-or-not shuffle and the validator lotteries of Ethereum: committees, pr… |
+| 2027-01-02 03:48:28 | [typed-tls-macros](https://crates.io/crates/typed-tls-macros) | 1.3.0 | 0 | Optional scoped trait adapters for typed-tls |
+| 2027-01-02 03:48:59 | [checkvalve-core](https://crates.io/crates/checkvalve-core) | 0.1.0 | 0 | Pure domain engine for checkvalve: policy, secret firewall, MCP schema pinning,… |
+| 2027-01-02 03:49:03 | [checkvalve-adapters](https://crates.io/crates/checkvalve-adapters) | 0.1.0 | 0 | Modular AI coding agent adapters (Cursor, Claude Code, Codex CLI, Cline, Zed) a… |
+| 2027-01-02 03:49:04 | [checkvalve-storage](https://crates.io/crates/checkvalve-storage) | 0.1.0 | 0 | Local redaction-first persistence layer for checkvalve: append-only JSONL audit… |
+| 2027-01-02 03:49:09 | [checkvalve-proxy](https://crates.io/crates/checkvalve-proxy) | 0.1.0 | 0 | Protocol-agnostic runtime interception engine for checkvalve: Axum HTTP/SSE LLM… |
+| 2027-01-02 03:49:12 | [checkvalve-cli](https://crates.io/crates/checkvalve-cli) | 0.1.0 | 0 | Single-binary CLI for checkvalve: local-first AI agent runtime security proxy,… |
+| 2027-01-02 03:49:32 | [cotl-c](https://crates.io/crates/cotl-c) | 0.2.4 | 0 | The C interface of the language cotl: cotl.h and a library, for a program in C,… |
+| 2027-01-02 03:50:30 | [kage-api](https://crates.io/crates/kage-api) | 4.2.1 | 0 | API clients for pentesting: gRPC (reflection, protobuf, gRPC-Web, Connect) and… |
+| 2027-01-02 03:55:48 | [newest-only](https://crates.io/crates/newest-only) | 0.1.0 | 0 | Keep each instrument's newest reading and stop using it once it is too old. |
+| 2027-01-02 03:56:12 | [leader-schedule](https://crates.io/crates/leader-schedule) | 1.0.0 | 0 | Who produces each block of Solana, and the path that each piece of it follows,… |
+| 2027-01-02 03:57:35 | [openmoat-protocol](https://crates.io/crates/openmoat-protocol) | 0.33.0 | 0 | The messages an OpenMoat machine may send to or read from OpenMoat Cloud (ADR-1… |
+| 2027-01-02 03:58:05 | [r15r-core](https://crates.io/crates/r15r-core) | 0.0.1 | 0 | Hardware-agnostic no_std core traits and timekeeping primitives for r15r (Rust… |
+| 2027-01-02 03:58:44 | [r15r](https://crates.io/crates/r15r) | 0.0.1 | 0 | Rust Quartz Caliber — Open-source, ultra-low-power Rust firmware architecture f… |
+| 2027-01-02 03:59:30 | [jprcs-core](https://crates.io/crates/jprcs-core) | 0.1.0 | 0 | Zero-dependency core for Japan Plane Rectangular Coordinate System (Zones 1-19,… |
+| 2027-01-02 03:59:47 | [jprcs-cli](https://crates.io/crates/jprcs-cli) | 0.1.0 | 0 | Streaming CLI for Japan Plane Rectangular Coordinate System (Zones 1-19, 2D JGD… |
+| 2027-01-02 04:00:21 | [laravel-rust-oauth-provider-macros](https://crates.io/crates/laravel-rust-oauth-provider-macros) | 0.1.1 | 0 | Procedural handler attribute macros for laravel-rust-oauth-provider. |
+| 2027-01-02 04:00:22 | [kage-scan](https://crates.io/crates/kage-scan) | 4.2.1 | 0 | Passive scanner: sandboxed Rhai scripts over recorded exchanges |
+| 2027-01-02 04:00:24 | [laravel-rust-oauth-provider](https://crates.io/crates/laravel-rust-oauth-provider) | 0.1.1 | 0 | Headless OAuth 2.1 & MCP Authorization Server plugin with CIMD, grant-level rev… |
+| 2027-01-02 04:00:36 | [openmoat-check](https://crates.io/crates/openmoat-check) | 0.33.0 | 0 | OpenMoat's checks of a change and of a repository (ADR-050, ADR-165), from byte… |
+| 2027-01-02 04:02:12 | [openmoat-api](https://crates.io/crates/openmoat-api) | 0.33.0 | 0 | The local console's HTTP API (ADR-157): what `openmoat serve` answers on loopba… |
+| 2027-01-02 04:06:56 | [proposer-priority](https://crates.io/crates/proposer-priority) | 1.0.0 | 0 | Who proposes the next block in CometBFT: the exact proposer priority rotation,… |
+| 2027-01-02 04:07:01 | [liboliphaunt-wasix-aot-x86_64-pc-windows-msvc-part-001](https://crates.io/crates/liboliphaunt-wasix-aot-x86_64-pc-windows-msvc-part-001) | 0.4.0 | 0 | Internal Oliphaunt V8 AOT payload part |
+| 2027-01-02 04:07:03 | [liboliphaunt-wasix-aot-x86_64-pc-windows-msvc-part-002](https://crates.io/crates/liboliphaunt-wasix-aot-x86_64-pc-windows-msvc-part-002) | 0.4.0 | 0 | Internal Oliphaunt V8 AOT payload part |
+| 2027-01-02 04:07:05 | [liboliphaunt-wasix-aot-x86_64-pc-windows-msvc-part-003](https://crates.io/crates/liboliphaunt-wasix-aot-x86_64-pc-windows-msvc-part-003) | 0.4.0 | 0 | Internal Oliphaunt V8 AOT payload part |
+| 2027-01-02 04:07:06 | [doc-bench](https://crates.io/crates/doc-bench) | 0.1.0 | 0 | Offline document parsing benchmarks for Rust |
+| 2027-01-02 04:07:07 | [oliphaunt-wasmer-v8-windows-x64-msvc-part-001](https://crates.io/crates/oliphaunt-wasmer-v8-windows-x64-msvc-part-001) | 0.4.0 | 0 | Internal Oliphaunt Windows engine carrier |
+| 2027-01-02 04:07:08 | [doc-bench-cli](https://crates.io/crates/doc-bench-cli) | 0.1.0 | 0 | Command-line evaluation of JASyn document parsing predictions |
+| 2027-01-02 04:07:09 | [oliphaunt-wasmer-v8-windows-x64-msvc-part-002](https://crates.io/crates/oliphaunt-wasmer-v8-windows-x64-msvc-part-002) | 0.4.0 | 0 | Internal Oliphaunt Windows engine carrier |
+| 2027-01-02 04:10:12 | [kage-script](https://crates.io/crates/kage-script) | 4.2.1 | 0 | kage's function registry (names, parameters, docs, effects, JSON handlers) and,… |
+| 2027-01-02 04:10:33 | [tensa-cpu-kernels](https://crates.io/crates/tensa-cpu-kernels) | 0.20.0 | 0 | Zero-dependency, zero-libm, #![forbid(unsafe_code)] pure-slice CPU & wasm32+sim… |
+| 2027-01-02 04:11:33 | [autopilot-nvim](https://crates.io/crates/autopilot-nvim) | 0.1.0 | 0 | Rust completion engine for the autopilot.nvim Neovim plugin |
+| 2027-01-02 04:13:49 | [canonic-agent-kit-files](https://crates.io/crates/canonic-agent-kit-files) | 0.21.0 | 0 | Configuration codecs, file snapshots and durable replacement |
+| 2027-01-02 04:13:50 | [canonic-agent-kit-worktree](https://crates.io/crates/canonic-agent-kit-worktree) | 0.21.0 | 0 | Git worktree evidence, checkpoint and review operations |
+| 2027-01-02 04:13:52 | [canonic-agent-kit-terminal](https://crates.io/crates/canonic-agent-kit-terminal) | 0.21.0 | 0 | Native terminal observations, output and input encoding |
+| 2027-01-02 04:13:53 | [canonic-agent-kit-protocol](https://crates.io/crates/canonic-agent-kit-protocol) | 0.21.0 | 0 | Coding agent protocol identities, errors and frame observations |
+| 2027-01-02 04:13:55 | [canonic-agent-kit-acp](https://crates.io/crates/canonic-agent-kit-acp) | 0.21.0 | 0 | Agent Client Protocol sessions and native transport |
+| 2027-01-02 04:15:35 | [mcb-operation-derive](https://crates.io/crates/mcb-operation-derive) | 0.10.0 | 0 | Derive typed dispatch for mcb product operations |
+| 2027-01-02 04:17:50 | [oneurl](https://crates.io/crates/oneurl) | 1.0.0 | 0 | Accepts only the http and https URLs that parsers read the same way, so that th… |
 
 ## Data source
 

@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T03:20:24.731439Z,kage-view,4.2.1,0,0,https://github.com/bitbytelabio/kage,"Agent views of captured traffic: clipping, grep, ranges, line wrapping, untrusted fences, header redaction, secret masks, the kage:// handle grammar, body pretty-printing, the message inspector and h…"
+2027-01-02T03:21:35.179073Z,jibe-tool,0.2.1,0,0,https://github.com/thinkse-dev/jibe,The interface between jibe and the SysML tools that check models
+2027-01-02T03:21:36.963001Z,jibe-opensysml,0.2.1,0,0,https://github.com/thinkse-dev/jibe,Lets jibe check models with OpenSysML
+2027-01-02T03:21:38.811959Z,jibe,0.2.1,0,0,https://github.com/thinkse-dev/jibe,A test runner for SysML v2
+2027-01-02T03:21:51.927872Z,view-digest,0.1.0,0,0,https://github.com/SuperInstance/view-digest,"Hash a reconstructed observe view together with viewpoint, resolution, and origin."
+2027-01-02T03:23:46.848245Z,multiwinner,1.0.0,0,0,https://github.com/fernandodilland/multiwinner,"Elects several winners that represent the voters in proportion, from ballots that approve any number of candidates: Phragmén, Equal Shares and Thiele, in exact numbers"
+2027-01-02T03:23:55.454406Z,kubee-cli,0.1.0,0,0,https://github.com/RemiKalbe/kubee,"Kubee, a command-line tool that creates and maintains RKE2 Kubernetes clusters from a YAML definition"
+2027-01-02T03:26:43.891297Z,mcb-migrate,0.10.0,0,0,https://github.com/MCB-SMART-BOY/mcb-mail,CLI to inspect legacy backups and rehearse mail migrations in an isolated mcb Vault
+2027-01-02T03:27:28.842234Z,orbit-ui,0.1.3,0,0,https://github.com/vantoan1511/orbit-ui,Standalone GPUI DevTools UI component library and theme token engine
+2027-01-02T03:30:17.851627Z,id_vprogram,0.1.0,0,0,https://github.com/Industrial/id_vprogram,"The program edge every id_v* tool shares: stdout/stderr/exit/stdin capabilities and start, EPIPE-safe output, XDG base directories, atomic file writes"
+2027-01-02T03:30:26.748676Z,kage-vault,4.2.1,0,0,https://github.com/bitbytelabio/kage,"kage's account vault for security testing: identities, secrets, HOTP/TOTP, a bendable software passkey authenticator, masking, audit and placeholders"
+2027-01-02T03:30:59.331548Z,iss-motion,0.4.0,0,0,https://github.com/worldssmalleststudio/iss,"Framer-Motion-grade analytical spring physics, FLIP layout transitions, presence lifecycle, and tactile gestures for ISS & Iced 0.14 at 0% idle CPU"
+2027-01-02T03:32:09.29473Z,viewpoint-slice,0.1.0,0,0,https://github.com/SuperInstance/viewpoint-slice,Viewpoint inverse maps for holographic reconstruction from anywhere.
+2027-01-02T03:34:37.629791Z,ghostdag,1.0.0,0,0,https://github.com/fernandodilland/ghostdag,"Which blocks count, and in what order, when many are produced at the same time: the GHOSTDAG rule of Kaspa"
+2027-01-02T03:34:55.092493Z,kodecs-vkvideo,0.1.0,0,0,https://github.com/moq-dev/kodecs,Runtime-loaded Vulkan Video encoding with cross-vendor H.264 and H.265 on verified AMD RADV hardware
+2027-01-02T03:40:16.520646Z,kage-hook,4.2.1,0,0,https://github.com/bitbytelabio/kage,Sandboxed Rhai tamper hooks for captured proxy traffic
+2027-01-02T03:44:52.033117Z,uad-openapi,0.4.2,0,0,https://github.com/theunal/uad-macros,Build-time OpenAPI 3.1 schema scanner for the uad Axum framework
+2027-01-02T03:45:34.061615Z,swap-or-not,1.0.0,0,0,https://github.com/fernandodilland/swap-or-not,"The swap-or-not shuffle and the validator lotteries of Ethereum: committees, proposers, sync committees and payload committees"
+2027-01-02T03:48:28.377458Z,typed-tls-macros,1.3.0,0,0,https://github.com/rclongloaf/typed-tls,Optional scoped trait adapters for typed-tls
+2027-01-02T03:48:59.879758Z,checkvalve-core,0.1.0,0,0,https://github.com/GautamSharma-coder/checkvalve,"Pure domain engine for checkvalve: policy, secret firewall, MCP schema pinning, token pricing, budget governor, and plain-English UX alerts."
+2027-01-02T03:49:03.153762Z,checkvalve-adapters,0.1.0,0,0,https://github.com/GautamSharma-coder/checkvalve,"Modular AI coding agent adapters (Cursor, Claude Code, Codex CLI, Cline, Zed) and zero-signup local risk-check scanner."
+2027-01-02T03:49:04.852566Z,checkvalve-storage,0.1.0,0,0,https://github.com/GautamSharma-coder/checkvalve,"Local redaction-first persistence layer for checkvalve: append-only JSONL audit ledger, SHA-256 MCP pin store, daily spend state, and offline HTML Safety & Cost Receipt generator."
+2027-01-02T03:49:09.340133Z,checkvalve-proxy,0.1.0,0,0,https://github.com/GautamSharma-coder/checkvalve,"Protocol-agnostic runtime interception engine for checkvalve: Axum HTTP/SSE LLM proxy, sliding-window SSE token meter, MCP stdio wrapper, and Streamable HTTP MCP proxy."
+2027-01-02T03:49:12.578772Z,checkvalve-cli,0.1.0,0,0,https://github.com/GautamSharma-coder/checkvalve,"Single-binary CLI for checkvalve: local-first AI agent runtime security proxy, token cost governor, and MCP sandbox."
+2027-01-02T03:49:32.199575Z,cotl-c,0.2.4,0,0,https://github.com/nowa/cotl,"The C interface of the language cotl: cotl.h and a library, for a program in C, C++, Swift, C#, Go, Python or any other language that can call a C function."
+2027-01-02T03:50:30.286583Z,kage-api,4.2.1,0,0,https://github.com/bitbytelabio/kage,"API clients for pentesting: gRPC (reflection, protobuf, gRPC-Web, Connect) and GraphQL (introspection, fingerprint, schema recovery)"
+2027-01-02T03:55:48.615015Z,newest-only,0.1.0,0,0,https://github.com/SuperInstance/newest-only,Keep each instrument's newest reading and stop using it once it is too old.
+2027-01-02T03:56:12.478101Z,leader-schedule,1.0.0,0,0,https://github.com/fernandodilland/leader-schedule,"Who produces each block of Solana, and the path that each piece of it follows, from the stake of its validators"
+2027-01-02T03:57:35.675119Z,openmoat-protocol,0.33.0,0,0,https://github.com/crocodile-labs/openmoat,"The messages an OpenMoat machine may send to or read from OpenMoat Cloud (ADR-152): decision events, inventory, checkpoints, enrolment, approvals and team bundles, with their JSON Schemas."
+2027-01-02T03:58:05.439217Z,r15r-core,0.0.1,0,0,https://github.com/dip8labs/r15r,Hardware-agnostic no_std core traits and timekeeping primitives for r15r (Rust Quartz Caliber) digital watches
+2027-01-02T03:58:44.849029Z,r15r,0.0.1,0,0,https://github.com/dip8labs/r15r,"Rust Quartz Caliber — Open-source, ultra-low-power Rust firmware architecture for digital watches"
+2027-01-02T03:59:30.377255Z,jprcs-core,0.1.0,0,0,https://github.com/soratochi/jprcs,"Zero-dependency core for Japan Plane Rectangular Coordinate System (Zones 1-19, 2D JGD2024/JGD2011, EPSG 6669-6687, GRS80)"
+2027-01-02T03:59:47.970294Z,jprcs-cli,0.1.0,0,0,https://github.com/soratochi/jprcs,"Streaming CLI for Japan Plane Rectangular Coordinate System (Zones 1-19, 2D JGD2024/JGD2011, EPSG 6669-6687)"
+2027-01-02T04:00:21.189485Z,laravel-rust-oauth-provider-macros,0.1.1,0,0,https://github.com/nalejandroveron/laravel-rust-oauth-provider,Procedural handler attribute macros for laravel-rust-oauth-provider.
+2027-01-02T04:00:22.686522Z,kage-scan,4.2.1,0,0,https://github.com/bitbytelabio/kage,Passive scanner: sandboxed Rhai scripts over recorded exchanges
+2027-01-02T04:00:24.106599Z,laravel-rust-oauth-provider,0.1.1,0,0,https://github.com/nalejandroveron/laravel-rust-oauth-provider,"Headless OAuth 2.1 & MCP Authorization Server plugin with CIMD, grant-level revocation, and RFC 7662 introspection for Laravel for Rust."
+2027-01-02T04:00:36.967849Z,openmoat-check,0.33.0,0,0,https://github.com/crocodile-labs/openmoat,"OpenMoat's checks of a change and of a repository (ADR-050, ADR-165), from bytes and paths to findings: no git, no audit store, no process, no network."
+2027-01-02T04:02:12.124824Z,openmoat-api,0.33.0,0,0,https://github.com/crocodile-labs/openmoat,"The local console's HTTP API (ADR-157): what `openmoat serve` answers on loopback, built from this machine's audit log, inventory, approvals, policy and MCP pins, in the shapes of the console's data…"
+2027-01-02T04:06:56.435256Z,proposer-priority,1.0.0,0,0,https://github.com/fernandodilland/proposer-priority,"Who proposes the next block in CometBFT: the exact proposer priority rotation, with validators that join, leave and change their power"
+2027-01-02T04:07:01.711908Z,liboliphaunt-wasix-aot-x86_64-pc-windows-msvc-part-001,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Internal Oliphaunt V8 AOT payload part
+2027-01-02T04:07:03.686609Z,liboliphaunt-wasix-aot-x86_64-pc-windows-msvc-part-002,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Internal Oliphaunt V8 AOT payload part
+2027-01-02T04:07:05.865454Z,liboliphaunt-wasix-aot-x86_64-pc-windows-msvc-part-003,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Internal Oliphaunt V8 AOT payload part
+2027-01-02T04:07:06.089074Z,doc-bench,0.1.0,0,0,https://github.com/hachiware-labs/doc-bench-rs,Offline document parsing benchmarks for Rust
+2027-01-02T04:07:07.730696Z,oliphaunt-wasmer-v8-windows-x64-msvc-part-001,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Internal Oliphaunt Windows engine carrier
+2027-01-02T04:07:08.513614Z,doc-bench-cli,0.1.0,0,0,https://github.com/hachiware-labs/doc-bench-rs,Command-line evaluation of JASyn document parsing predictions
+2027-01-02T04:07:09.832446Z,oliphaunt-wasmer-v8-windows-x64-msvc-part-002,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Internal Oliphaunt Windows engine carrier
+2027-01-02T04:10:12.616543Z,kage-script,4.2.1,0,0,https://github.com/bitbytelabio/kage,"kage's function registry (names, parameters, docs, effects, JSON handlers) and, behind the `engine` feature, the Rhai exec engine with persistent sessions, budgets and the `ref` index"
+2027-01-02T04:10:33.433269Z,tensa-cpu-kernels,0.20.0,0,0,https://github.com/tyrchen/tensa,"Zero-dependency, zero-libm, #![forbid(unsafe_code)] pure-slice CPU & wasm32+simd128 compute microkernels for tensa and edge inference"
+2027-01-02T04:11:33.367418Z,autopilot-nvim,0.1.0,0,0,https://github.com/vimlinuz/autopilot.nvim,Rust completion engine for the autopilot.nvim Neovim plugin
+2027-01-02T04:13:49.806141Z,canonic-agent-kit-files,0.21.0,0,0,https://github.com/canonic2/canonic,"Configuration codecs, file snapshots and durable replacement"
+2027-01-02T04:13:50.442146Z,canonic-agent-kit-worktree,0.21.0,0,0,https://github.com/canonic2/canonic,"Git worktree evidence, checkpoint and review operations"
+2027-01-02T04:13:52.621564Z,canonic-agent-kit-terminal,0.21.0,0,0,https://github.com/canonic2/canonic,"Native terminal observations, output and input encoding"
+2027-01-02T04:13:53.909399Z,canonic-agent-kit-protocol,0.21.0,0,0,https://github.com/canonic2/canonic,"Coding agent protocol identities, errors and frame observations"
+2027-01-02T04:13:55.599196Z,canonic-agent-kit-acp,0.21.0,0,0,https://github.com/canonic2/canonic,Agent Client Protocol sessions and native transport
+2027-01-02T04:15:35.016557Z,mcb-operation-derive,0.10.0,0,0,https://github.com/MCB-SMART-BOY/mcb,Derive typed dispatch for mcb product operations
+2027-01-02T04:17:50.902097Z,oneurl,1.0.0,0,0,https://github.com/fernandodilland/oneurl,"Accepts only the http and https URLs that parsers read the same way, so that the host you check is the host that gets the request"
