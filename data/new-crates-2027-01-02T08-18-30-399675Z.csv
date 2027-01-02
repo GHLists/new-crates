@@ -1,0 +1,81 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T07:19:02.663739Z,dreamvm-grain-postgres,0.2.0,0,0,https://github.com/erly-dreamer/dreamvm,PostgreSQL storage for DREAM durable grains
+2027-01-02T07:19:03.339964Z,dreamvm-process,0.2.0,0,0,https://github.com/erly-dreamer/dreamvm,Shared DREAM process types and optional stackful coroutine support
+2027-01-02T07:19:31.462751Z,rust-pdf,0.1.0,0,0,https://github.com/advancedynamic/rust-pdf,"Create, read, edit, sign, encrypt and render PDF files, and convert HTML and Office files"
+2027-01-02T07:21:10.123801Z,hmk-tiny-skia-path,0.12.0-alpha.1,0,0,https://github.com/hold-my-keyboard/tiny-skia,A tiny-skia Bezier path implementation (Hold My Keyboard fork)
+2027-01-02T07:21:44.524191Z,regrow,0.1.0,0,0,https://github.com/fernandodilland/regrow,"Lists that can rebuild a damaged or missing line, with the parity hidden in the order of the others"
+2027-01-02T07:22:28.941204Z,kagari-core-image,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Verified executable evidence for the bundled Kagari core and alloc sources
+2027-01-02T07:22:40.341032Z,hmk-tiny-skia,0.12.0-alpha.1,0,0,https://github.com/hold-my-keyboard/tiny-skia,A tiny Skia subset ported to Rust (Hold My Keyboard fork)
+2027-01-02T07:23:30.308858Z,mold-elf-ppc64v2be,3.2.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for ppc64v2be"
+2027-01-02T07:23:38.050669Z,hmk-exr,1.74.3-alpha.1,0,0,https://github.com/hold-my-keyboard/exrs,Read and write OpenEXR files without any unsafe code (Hold My Keyboard fork)
+2027-01-02T07:25:21.676117Z,hmk-jxl-macros,0.8.0-alpha.1,0,0,https://github.com/hold-my-keyboard/jxl-rs,High performance Rust implementation of a JPEG XL decoder - supporting macros (Hold My Keyboard fork)
+2027-01-02T07:28:39.320406Z,sakuya_wire_v2,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,QUIC version 2 long headers and shared v1/v2 header recognition (RFC 9369)
+2027-01-02T07:31:54.026941Z,router-connect-rs,1.1.1,0,0,https://github.com/slieberth/router-connect-rs,Asynchronous multi-vendor network CLI automation
+2027-01-02T07:32:09.795375Z,pgrepo,0.9.0,0,0,,"A Rust, Actix Web–based resource framework that provides convention-driven CRUD APIs over database entities, with layered ViewSet → Service → Repository architecture, validation/hooks, pagination, fi…"
+2027-01-02T07:32:12.674131Z,kagari-package,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Package discovery and dependency resolution for Kagari
+2027-01-02T07:32:34.928371Z,passclock,0.1.0,0,0,https://github.com/fernandodilland/passclock,"What day and time it is, from one satellite pass heard at a known place"
+2027-01-02T07:33:30.579852Z,mold-macho-arm64e,3.2.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its Mach-O linker for arm64e"
+2027-01-02T07:34:03.929437Z,synra-testkit-alloc,0.3.1,0,0,https://github.com/synra-rs/synra-core,"A counting global allocator, so `synra-testkit` can measure allocations"
+2027-01-02T07:34:07.910904Z,hmk-jxl-simd,0.8.0-alpha.1,0,0,https://github.com/hold-my-keyboard/jxl-rs,High performance Rust implementation of a JPEG XL decoder - SIMD support code (Hold My Keyboard fork)
+2027-01-02T07:34:21.415912Z,synra-testkit,0.3.1,0,0,https://github.com/synra-rs/synra-core,"Test fixtures: a mock clock, an allocation counter, and in-memory transports"
+2027-01-02T07:34:28.041317Z,synra-fetch,0.3.1,0,0,https://github.com/synra-rs/synra-core,Host HTTP client for Synra plugins with request limits and network policy checks
+2027-01-02T07:34:30.025644Z,synra-plugin-cli,0.3.1,0,0,https://github.com/synra-rs/synra-core,"The plugin author's tool: scaffold, build, verify, sign and publish"
+2027-01-02T07:36:13.965855Z,dreamvm-pubsub,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Typed Rust :pg PubSub and Elixir Phoenix.PubSub client for DreamVM
+2027-01-02T07:37:00.641317Z,oime-imc,0.0.1-alpha.1,0,0,https://github.com/zaoangod/oime-imc,Zero-dependency parser and typed conversion for the Imc configuration format
+2027-01-02T07:37:12.668619Z,dreamvm-excel,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Pure-Rust streaming Excel/ODS reader and in-memory XLSX writer for DreamVM and BEAM
+2027-01-02T07:37:13.356559Z,dreamvm-fs-search,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Parallel .gitignore-aware filesystem walking and ripgrep-grade search for DreamVM and BEAM applications
+2027-01-02T07:37:14.238462Z,dreamvm-grain-redb,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Pure-Rust single-file redb storage for DreamVM durable grains
+2027-01-02T07:37:49.932991Z,sakuya_wire_version_negotiation,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,QUIC version_information transport parameter and VERSION_NEGOTIATION_ERROR code (RFC 9368)
+2027-01-02T07:42:29.81461Z,kagari-lint,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Lint rules for Kagari programs
+2027-01-02T07:43:22.35204Z,orbitcheck,0.1.0,0,0,https://github.com/fernandodilland/orbitcheck,Whether a satellite could really be where its GPS receiver says
+2027-01-02T07:44:13.114644Z,hmk-jxl-transforms,0.8.0-alpha.1,0,0,https://github.com/hold-my-keyboard/jxl-rs,High performance Rust implementation of a JPEG XL decoder - Transforms (Hold My Keyboard fork)
+2027-01-02T07:44:15.731528Z,strukto,0.1.0-alpha.1,0,0,,"Async Rust SDK for Strukto connections, workspaces and tools"
+2027-01-02T07:44:16.792587Z,dreamvm-grain-redis,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Redis and Valkey storage and cluster membership for DreamVM durable grains
+2027-01-02T07:47:50.278211Z,sakuya_packet_protection_v2,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,QUIC version 2 packet protection labels and constants for sakuya (RFC 9369)
+2027-01-02T07:48:54.95995Z,canonic-agent-kit-claude,0.21.0,0,0,https://github.com/canonic2/canonic,"Claude Code conversation, task and transcript adapters"
+2027-01-02T07:48:55.557113Z,canonic-agent-kit-opencode-client,0.21.0,0,0,https://github.com/canonic2/canonic,"OpenCode server operations, model selection and native tools"
+2027-01-02T07:48:56.097221Z,canonic-agent-kit-t3,0.21.0,0,0,https://github.com/canonic2/canonic,"T3 Code threads, projects and workflow integration"
+2027-01-02T07:48:57.119192Z,canonic-agent-kit-history,0.21.0,0,0,https://github.com/canonic2/canonic,"Native conversation history, discovery and Pi session continuity"
+2027-01-02T07:48:57.680558Z,canonic-agent-kit-opencode,0.21.0,0,0,https://github.com/canonic2/canonic,"OpenCode SDK, CLI and agent integrations"
+2027-01-02T07:48:58.160382Z,rnkit-game-host,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"Window host, touch controls and frame management for RNKit games"
+2027-01-02T07:49:01.169745Z,rnkit-game-inspect,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Bounded frame traces and percentile summaries for RNKit games
+2027-01-02T07:49:05.846688Z,rnkit-game-windows,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Native WinUI game surfaces and frame scheduling for RNKit
+2027-01-02T07:50:27.21741Z,eggnet-sign,0.1.0,0,0,https://github.com/eggstack/eggserve,Transport-neutral domain-bound post-quantum signature policy
+2027-01-02T07:51:22.274329Z,tracelect,0.1.0,0,0,https://github.com/pr0d1r2/tracelect,"A strict, reference-only findings record format (JSON Lines)"
+2027-01-02T07:51:25.872318Z,vouchlith,0.1.0,0,0,https://github.com/pr0d1r2/vouchlith,"Approve exact content once, by hand, and ask again when it changes"
+2027-01-02T07:52:32.516259Z,pioneer,0.1.0,0,0,https://github.com/christianschleifer/pioneer,Higher-level orchestration harness for coding agents.
+2027-01-02T07:52:46.858671Z,kagari-compiler,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Kagari compiler and bytecode emission
+2027-01-02T07:53:03.922886Z,abacist,0.1.1,0,0,https://github.com/Avarok-Cybersecurity/abacist,"Evaluates formulas with numbers, strings, booleans, tuples, variables and functions. A drop-in replacement for evalexpr 11.3.1, the last MIT release, that compiles a formula to a flat program. No dep…"
+2027-01-02T07:53:14.585276Z,network-bdd-rs,1.1.1,0,0,https://github.com/slieberth/network-bdd-rs,Behavior-driven network test automation in Rust
+2027-01-02T07:53:32.206412Z,mdrs,0.1.0-alpha.20270102.1,0,0,https://github.com/farhnkrnapratma/mdrs,"Renderer for MDRS (Markdown Rich Syntax), a superset of Markdown with callouts, tabs, math, diagrams and variables"
+2027-01-02T07:53:43.365167Z,rnkit-physics2d,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"Swept 2D collisions, platform movement and optional Rapier integration"
+2027-01-02T07:54:06.962563Z,hmk-jack-sys,0.7.0-alpha.1,0,0,https://github.com/hold-my-keyboard/cpal,Low-level binding to the JACK audio API (Hold My Keyboard fork)
+2027-01-02T07:54:15.059415Z,pulsarfix,0.1.0,0,0,https://github.com/fernandodilland/pulsarfix,"Every place where a spacecraft can be, from the phases of a few pulsars"
+2027-01-02T07:54:29.279963Z,dreamvm-grain-s3,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,"S3, R2, MinIO, GCS, and Azure Blob conditional-PUT storage for DreamVM durable grains"
+2027-01-02T07:54:43.929465Z,jgeolic-core,0.1.1,0,0,https://github.com/soratochi/jgeolic,Offline license evaluation and schema validation for Japanese public geospatial data
+2027-01-02T07:55:16.042665Z,canonic-agent-kit-plugins,0.21.0,0,0,https://github.com/canonic2/canonic,SDK bridges and hosted JavaScript plugins
+2027-01-02T07:55:17.301597Z,jgeolic-registry-data,0.1.1,0,0,https://github.com/soratochi/jgeolic,Embedded registry of Japanese public geospatial data usage terms for jgeolic
+2027-01-02T07:55:59.045248Z,jgeolic,0.1.1,0,0,https://github.com/soratochi/jgeolic,Offline license checker and attribution generator for Japanese public geospatial data
+2027-01-02T07:57:45.586947Z,super-agent-loop,0.1.0,0,0,https://github.com/Super-Solution/super-protocol,"The agent loop as a sans-IO state machine, plus tool-argument repair, checked against the shared conformance data of Super Protocol."
+2027-01-02T07:57:51.606456Z,sakuya_receive_buffer_paged,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Paged reassembly for QUIC stream and CRYPTO data in sakuya
+2027-01-02T07:58:40.891049Z,super-harness-core,0.1.0,0,0,https://github.com/Super-Solution/super-harness,"Super Harness's portable half in Rust: the agent definition, the workspace contract and tools, permissions, project instructions and verification."
+2027-01-02T07:58:47.486943Z,nmea-route,0.1.0,0,0,https://github.com/SuperInstance/nmea-route,"Send each NMEA 0183 sentence to the lifter that reads it, with one id counter and one fact type."
+2027-01-02T07:59:05.158139Z,protomux,0.1.0,0,0,https://github.com/datrs/protomux,"Many protocols over one stream of messages, compatible with JavaScript's protomux"
+2027-01-02T07:59:43.5601Z,super-harness-server,0.1.0,0,0,https://github.com/Super-Solution/super-harness,"Run agents on long tasks in a workspace: the durable runner, stores, HTTP API, MCP, schedules and webhooks of Super Harness, in Rust."
+2027-01-02T08:00:02.089753Z,super-ics-mcp,0.1.0,0,0,https://github.com/Super-Solution/super-ics,super-ics as an MCP server: an agent passes events and gets an iCalendar file back.
+2027-01-02T08:02:29.611507Z,kagari-runtime,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,"Virtual machine, garbage collector and host bindings for Kagari"
+2027-01-02T08:03:43.149004Z,rnkit-physics3d,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Third person movement and Rapier world queries for RNKit games
+2027-01-02T08:03:47.0255Z,nexaccess-windows,0.1.0,0,0,https://github.com/thirawat27/nexaccess,"Windows (UI Automation) adapter for AccessKit programs, with more of UI Automation than accesskit_windows"
+2027-01-02T08:03:59.485693Z,hmk-jxl,0.8.0-alpha.1,0,0,https://github.com/hold-my-keyboard/jxl-rs,High performance Rust implementation of a JPEG XL decoder (Hold My Keyboard fork)
+2027-01-02T08:04:17.19178Z,dreamvm-grain-sqlite,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Embedded SQLite WAL durable grain storage and single-host cluster membership for DreamVM
+2027-01-02T08:05:02.002751Z,epochlog,1.0.0,0,0,https://github.com/fernandodilland/epochlog,"A log that shows if someone changed it or cut its end, even with the keys that the machine still has"
+2027-01-02T08:07:14.565962Z,pivro,0.1.0,0,0,,Track concurrent host calls and drain execution sessions with scoped permits
+2027-01-02T08:09:59.704094Z,sakuya_stream_receive_buffer_fragmented,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,A QUIC stream receive buffer that stores non-overlapping fragments by offset
+2027-01-02T08:12:24.085645Z,bareapk-vulkan,0.2.0,0,0,https://github.com/loruorg/bareapk,"Vulkan for the machine code of Android apps, drawn by the Vulkan of the computer, in pure Rust."
+2027-01-02T08:12:30.156539Z,kagari-stdlib,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Standard library providers and host adapters for Kagari
+2027-01-02T08:13:42.428363Z,rnkit-render,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"World cameras, quality budgets and LOD selection for RNKit games"
+2027-01-02T08:14:08.26876Z,hmk-jixel,0.5.15-alpha.1,0,0,https://github.com/hold-my-keyboard/jixel,"JPEG XL encoder (Hold My Keyboard fork: scalar code with bit-exact AVX2 kernels, libm maths, host-lent threads)"
+2027-01-02T08:14:16.050527Z,dreamvm-highlight,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,"Pure-Rust cached syntax highlighting (HTML, CSS classes, ANSI, and token spans) for DreamVM and BEAM applications"
+2027-01-02T08:14:29.18958Z,cyphr-rs,0.1.1,0,0,https://github.com/mata-my/cyphr,Pure-Rust cryptographic and digital trust library (profile-gated facade)
+2027-01-02T08:17:06.78873Z,operand,1.0.0,0,0,https://github.com/fernandodilland/operand,Builds the arguments of another program so that a value from outside is never taken for one of its options
+2027-01-02T08:17:49.736583Z,sakuya_stream_reset_stream_at,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Send and receive state for QUIC stream resets with a reliably delivered prefix
