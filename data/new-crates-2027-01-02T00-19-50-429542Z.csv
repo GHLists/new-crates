@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-01T23:20:06.197823Z,molap-sys,2027.1.0,0,0,https://github.com/macrofocus/molap,"The C API of MOLAP (molap.h), declared by hand; links libmolap, the C library of MOLAP"
+2027-01-01T23:20:17.206532Z,molap,2027.1.0,0,0,https://github.com/macrofocus/molap,"Data frames: CSV, JSON and Parquet, filters, computed columns, grouping, joins, pivots and SQL, over the C library of MOLAP"
+2027-01-01T23:21:27.68174Z,azforge,0.1.7,0,0,https://github.com/monk-eee/azforge,Local GitHub and Azure Repos emulation backed by Git
+2027-01-01T23:21:31.27194Z,wcol-datafusion,0.3.0,0,0,https://github.com/davidgtonge/wcol,"Makes DataFusion's queries over Parquet files faster, with one line: WCOL does the parts that it is faster at"
+2027-01-01T23:21:50.348726Z,wakeonlan,0.1.0,0,0,https://github.com/ssg/wakeonlan,Send Wake-on-LAN (WoL) magic packets from command-line
+2027-01-01T23:22:22.731649Z,drain-core,0.1.0,0,0,https://github.com/StegailoDev/drain,"Backups of PostgreSQL, MySQL, MariaDB, MongoDB, SQLite, Redis and Valkey (the library behind drain)"
+2027-01-01T23:22:29.778169Z,drain-cli,0.1.0,0,0,https://github.com/StegailoDev/drain,"Backups of PostgreSQL, MySQL, MariaDB, MongoDB, SQLite, Redis and Valkey with one command"
+2027-01-01T23:22:57.778679Z,agent-framework-rust-ag-ui,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"The AG-UI protocol for Agent Framework for Rust: an agent for a user interface, and the client of such an agent"
+2027-01-01T23:27:30.89967Z,fita,0.1.0,0,0,https://github.com/Fita-data/fita,The fita command line tool
+2027-01-01T23:28:23.14886Z,dnsr-axp,0.1.0,0,0,https://github.com/mata-my/dnsr,"Shared administrative command contracts, role enforcement, capability inventory, and redacted diagnostics for dnsr."
+2027-01-01T23:31:21.062019Z,mcb-vault-graph,0.1.0,0,0,https://github.com/MCB-SMART-BOY/mcb-vault,Read-only Meros graph of documents and revisions in an mcb Vault snapshot
+2027-01-01T23:31:48.124089Z,mcb-vault-typst,0.1.0,0,0,https://github.com/MCB-SMART-BOY/mcb-vault,Static parser for mcb declarations in Typst documents without evaluating the source
+2027-01-01T23:32:06.035185Z,mcb-vault,0.1.0,0,0,https://github.com/MCB-SMART-BOY/mcb-vault,"Single-owner storage for versioned documents, original files and transaction receipts on Linux"
+2027-01-01T23:33:04.473253Z,sonicgit,0.1.0,0,0,https://github.com/0x10sanju/sonicgit,"A Git-compatible CLI, being rewritten in Rust"
+2027-01-01T23:33:18.459534Z,replen-vault,0.1.0,0,0,https://github.com/replen-harness/replen-base,"The Obsidian vault: parse, index, write, export."
+2027-01-01T23:33:26.155477Z,agent-framework-rust-azure-storage,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Keeps the sessions of Agent Framework for Rust in Azure Blob Storage
+2027-01-01T23:33:46.046242Z,veripack-derive,0.1.0,0,0,https://github.com/nfoldx/VeriPack,Derive macro for VeriPack canonical float-free Merkleizable wire/storage codec
+2027-01-01T23:34:03.321564Z,veripack,0.1.0,0,0,https://github.com/nfoldx/VeriPack,"Canonical, float-free, SSZ-style Merkleizable wire/storage codec (veripack.schema.v1)"
+2027-01-01T23:34:05.043961Z,bookir,0.1.0,0,0,https://github.com/cbz-tools/bookir,"Application-neutral book data from EPUB, KEPUB, and Kindle files"
+2027-01-01T23:34:27.097225Z,verivm,0.1.0,0,0,https://github.com/nfoldx/VeriVM,Deterministic metered Wasm runtime wrapping stock wasmtime with optional wasmi reference oracle
+2027-01-01T23:35:00.785615Z,veritrie,0.1.0,0,0,https://github.com/nfoldx/VeriTrie,"Verifiable COW-ART storage engine with SAL/DWAL, ExitCritical pinning, and veritrie.{state,diff}_proof.v1"
+2027-01-01T23:38:20.129524Z,exact32,0.1.1,0,0,,"Exact integer arithmetic built from 32-bit operations only, so a CPU, CUDA and WGSL (which has no 64-bit integers) produce the same bits: full 32x32->64 products from 16-bit limbs, Q16.16 multiply, a…"
+2027-01-01T23:38:23.527491Z,dnsr-authoritative,0.1.0,0,0,https://github.com/mata-my/dnsr,Runtime-independent authoritative DNS query engine for dnsr.
+2027-01-01T23:38:29.532613Z,hl7hippo-core,0.1.3,0,0,https://github.com/Data-Hippo/hl7hippo,"SIMD-accelerated, zero-allocation HL7 v2.x parser, tape indexer, path query engine, and builder."
+2027-01-01T23:38:47.221755Z,hl7hippo-mllp,0.1.3,0,0,https://github.com/Data-Hippo/hl7hippo,"Zero-copy streaming MLLP (Minimum Lower Layer Protocol) framer, sync/async transport, and sub-microsecond HL7 header router."
+2027-01-01T23:38:50.739362Z,hl7hippo-fhir,0.1.3,0,0,https://github.com/Data-Hippo/hl7hippo,"High-performance bidirectional HL7 v2 <-> FHIR R4/R5 converter, parser, and validator."
+2027-01-01T23:38:54.864391Z,hl7hippo-arrow,0.1.3,0,0,https://github.com/Data-Hippo/hl7hippo,Zero-copy Apache Arrow and Parquet batch extraction engine for HL7 v2 archives.
+2027-01-01T23:38:58.092621Z,hl7hippo,0.1.3,0,0,https://github.com/Data-Hippo/hl7hippo,"SIMD-accelerated, zero-allocation HL7 v2 & FHIR R4/R5 engine for Rust and Python with zero-copy Arrow/Parquet support."
+2027-01-01T23:40:34.371841Z,replen-coverage,0.1.0,0,0,https://github.com/replen-harness/replen-base,"Claims, semantic hashes, statuses and the lockfile."
+2027-01-01T23:43:55.002674Z,agent-framework-rust-azurefunctions,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Durable agents and workflows of Agent Framework for Rust as an Azure Functions app
+2027-01-01T23:44:01.313501Z,rupti,0.1.0,0,0,https://github.com/eunomia-bpf/rupti,"Formally verified Linux CUDA profiling, graph timing and OpenRM sampling"
+2027-01-01T23:47:35.266566Z,mycelr-retroot,0.0.1,0,0,,"Holds the name for the Rust version of Retroot, not released yet. JavaScript: @mycelr/retroot on npm"
+2027-01-01T23:47:45.151219Z,replen-vault-tools,0.1.0,0,0,https://github.com/replen-harness/replen-base,"The `ai.vault` annotation capabilities, over the vault's disk store."
+2027-01-01T23:48:23.495085Z,dnsr-service,0.1.0,0,0,https://github.com/mata-my/dnsr,Runtime-independent DNS query service composition layer for dnsr.
+2027-01-01T23:48:26.011547Z,shard-sum,0.1.0,0,0,,"An order-free 256-bit state digest for replicas, GPUs and audits: the lane-wise sum of a per-cell term over eight u32 lanes. Any summation order or shard split gives the same bits, a cell update cost…"
+2027-01-01T23:48:38.483634Z,dloop,0.1.1,0,0,https://github.com/druntime/dloop,Render loop timing tools.
+2027-01-01T23:53:08.328382Z,kodecs-webrtc,0.1.0,0,0,https://github.com/moq-dev/kodecs,"Sans-IO WebRTC sessions: ICE, DTLS-SRTP, RTP, RTCP, SDP, packetization and shared fanout"
+2027-01-01T23:53:39.809103Z,agent-framework-rust-devui,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,A screen for developers of Agent Framework for Rust: run agents and workflows on your own computer and see each event
+2027-01-01T23:55:31.974178Z,webservant-cli,0.0.0,0,0,https://github.com/ThinkersJournal/webservant,Placeholder for the webservant program package; the program is in `webservant` until the first real release here
+2027-01-01T23:55:39.295275Z,editant-mcp,0.0.0,0,0,https://github.com/ThinkersJournal/editant,Placeholder for the library of the editant MCP server. No functionality yet.
+2027-01-01T23:55:43.68343Z,user-request-cli,0.0.0,0,0,https://github.com/ThinkersJournal/consent,Placeholder: reserved for the user-request program of ThinkersJournal/consent. No code yet.
+2027-01-01T23:55:43.981305Z,license-activation,0.1.0,0,0,https://github.com/naviapps/license-activation,"License keys for desktop applications with activation, offline grace and recovery"
+2027-01-01T23:55:47.264837Z,with-secret-cli,0.0.0,0,0,https://github.com/ThinkersJournal/consent,Placeholder: reserved for the with-secret program of ThinkersJournal/consent. No code yet.
+2027-01-01T23:56:06.26429Z,ciss,0.3.0,0,0,https://github.com/aimansam/ciss,Binary vulnerability inspection & reverse engineering CLI for security research
+2027-01-01T23:58:27.766517Z,dnsr-server,0.1.0,0,0,https://github.com/mata-my/dnsr,"Versioned TOML configuration, atomic reload, readiness, and async runtime for dnsr."
+2027-01-01T23:58:37.127831Z,settle-tape,0.1.0,0,0,,"Deterministic ticks fed by many producers: inputs keyed (tick, lane, seq) so state depends on the input set and never on arrival order; late inputs repaired by rollback; each tick Settled, Provisiona…"
+2027-01-02T00:00:18.859917Z,configurant-cli,0.0.0,0,0,https://github.com/ThinkersJournal/configurant,Placeholder for the configurant program. No code yet.
+2027-01-02T00:00:22.523036Z,configurant-tui-app,0.0.0,0,0,https://github.com/ThinkersJournal/configurant,Placeholder for ConfigurAnt's terminal program. No code yet.
+2027-01-02T00:01:18.628378Z,proc-io,0.1.0,0,0,https://github.com/jamesgober/proc-io,"Start, watch, measure and stop another program and everything it started, on Windows and Linux. The program outlives the one that started it and can be found again."
+2027-01-02T00:04:14.993684Z,agent-framework-rust-foundry-hosting,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,Runs agents and workflows of Agent Framework for Rust as hosted agents of Microsoft Foundry
+2027-01-02T00:04:21.584005Z,replen-wasm,0.1.0,0,0,https://github.com/replen-harness/replen-base,The WASM component host and its host functions.
+2027-01-02T00:05:00.467117Z,license-activation-polar,0.1.0,0,0,https://github.com/naviapps/license-activation-polar,"Activate, validate and deactivate Polar license keys with the license-activation crate"
+2027-01-02T00:07:36.506344Z,hl7hippo-ffi,0.1.3,0,0,https://github.com/Data-Hippo/hl7hippo,"C99, CGo, Node.js FFI, and direct JNI bindings for hl7hippo-core."
+2027-01-02T00:07:39.678044Z,replen-workflow-host,0.1.0,0,0,https://github.com/replen-harness/replen-base,The production workflow host shared by the daemon and `replen run`.
+2027-01-02T00:08:02.375882Z,verihook,0.1.0,0,0,https://github.com/eunomia-bpf/verihook,In-process entry and return callbacks for Linux and macOS on x86-64 and AArch64
+2027-01-02T00:08:23.377119Z,dnsr,0.1.0,0,0,https://github.com/mata-my/dnsr,Public facade for the dnsr modular DNS infrastructure framework.
+2027-01-02T00:10:26.181548Z,quarb-doc,0.81.0,0,0,https://gitlab.com/quarb/engine,"Legacy Word (.doc, Word 97–2003) adapter for Quarb: the document in Word's own model — sections, paragraphs, tables, notes, comments, styles"
+2027-01-02T00:10:56.51493Z,antspawn-cli,0.0.0,0,0,https://github.com/ThinkersJournal/antspawn,"Placeholder: the command line programs of AntSpawn, a sandboxed job runner. Use a later version."
+2027-01-02T00:11:23.845046Z,derv,0.1.1,0,0,https://github.com/gonokie/derv,A small key-value store that does not lose saved data in a crash
+2027-01-02T00:13:47.686602Z,whiplash,0.0.1,0,0,,A compiler
+2027-01-02T00:13:51.162606Z,agent-framework-rust-foundry-hosting-a2a,0.1.0,0,0,https://github.com/ElyzeSolutions/agent-framework-rust,"The A2A protocol for hosted agents of Microsoft Foundry, for Agent Framework for Rust"
+2027-01-02T00:14:35.335646Z,mcb-protocol,0.9.0,0,0,https://github.com/MCB-SMART-BOY/mcb,Wire types and validation for the local mcb client protocol
+2027-01-02T00:14:54.440574Z,mcb-client,0.9.0,0,0,https://github.com/MCB-SMART-BOY/mcb,Synchronous Rust SDK and reference CLI for mcb clients on an authenticated channel
+2027-01-02T00:15:43.083276Z,mcb,0.9.0,0,0,https://github.com/MCB-SMART-BOY/mcb,"Local package manager, plugin supervisor and owner CLI for mcb on Linux"
+2027-01-02T00:16:29.421802Z,mcb-local-core,0.9.0,0,0,https://github.com/MCB-SMART-BOY/mcb,"Local runtime for selecting programs, opening data sources and connecting to the mcb supervisor"
+2027-01-02T00:16:59.667854Z,mcb-local-owner,0.9.0,0,0,https://github.com/MCB-SMART-BOY/mcb,"Owner operations for reviewing mcb proposals, managing plugins and reconciling receipts"
+2027-01-02T00:17:25.557376Z,mcb-local-channel,0.9.0,0,0,https://github.com/MCB-SMART-BOY/mcb,Owner-side handling of mcb client sessions bound to an approved grant and data source
+2027-01-02T00:18:24.067301Z,dnsrd,0.1.0,0,0,https://github.com/mata-my/dnsr,"Standalone authoritative, forwarding, and protective DNS server daemon for dnsr."

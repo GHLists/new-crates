@@ -8,86 +8,82 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 23:18 UTC
+## Latest list — 2027-01-02 00:19 UTC
 
-New crates published between 2027-01-01 22:21 UTC and 2027-01-01 23:18 UTC.
+New crates published between 2027-01-01 23:18 UTC and 2027-01-02 00:19 UTC.
 
-[Full CSV](data/new-crates-2027-01-01T23-18-43-261849Z.csv)
+[Full CSV](data/new-crates-2027-01-02T00-19-50-429542Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-01 22:22:17 | [dnsr-proto](https://crates.io/crates/dnsr-proto) | 0.1.0 | 0 | Runtime-independent DNS fundamental types, resource limits, and wire protocol p… |
-| 2027-01-01 22:22:19 | [dnsr-testkit](https://crates.io/crates/dnsr-testkit) | 0.1.0 | 0 | Deterministic testing infrastructure for dnsr: virtual clock, seeded RNG, event… |
-| 2027-01-01 22:22:24 | [dnsr-cache](https://crates.io/crates/dnsr-cache) | 0.1.0 | 0 | Runtime-independent positive, RFC 2308 negative, and RFC 9520 failure DNS cache… |
-| 2027-01-01 22:22:32 | [dnsr-dnssec](https://crates.io/crates/dnsr-dnssec) | 0.1.0 | 0 | DNSSEC and RFC 8945 TSIG cryptographic authentication primitives for dnsr. |
-| 2027-01-01 22:22:40 | [dnsr-net](https://crates.io/crates/dnsr-net) | 0.1.0 | 0 | DNS transport contracts, RFC 7766 TCP framing, async UDP transport, and determi… |
-| 2027-01-01 22:23:51 | [agent-framework-rust-workflows](https://crates.io/crates/agent-framework-rust-workflows) | 0.1.0 | 0 | Graph workflows of Agent Framework for Rust: executors, edges, rounds, checkpoi… |
-| 2027-01-01 22:23:58 | [crake-browser](https://crates.io/crates/crake-browser) | 0.1.0-alpha.1 | 0 | Web pages in the system's own browser, without leaving the app. |
-| 2027-01-01 22:25:43 | [fita-survive](https://crates.io/crates/fita-survive) | 0.1.0 | 0 | Survivorship and golden record values for Fita |
-| 2027-01-01 22:28:07 | [refine-demand](https://crates.io/crates/refine-demand) | 0.1.0 | 0 | Build an occupancy-boundary demand set, refine only named tiles, and receipt th… |
-| 2027-01-01 22:28:23 | [dnsr-observe](https://crates.io/crates/dnsr-observe) | 0.1.0 | 0 | Lock-free DNS metrics, bounded operational events, and Prometheus exposition fo… |
-| 2027-01-01 22:30:14 | [wcol-exec](https://crates.io/crates/wcol-exec) | 0.3.0 | 0 | Internal to WCOL, with no promises. Execution: the stream pool's tasks, the ker… |
-| 2027-01-01 22:32:40 | [lingocon](https://crates.io/crates/lingocon) | 0.0.1 | 0 | Languages made on LingoCon, the studio for constructed languages, in Rust. Hold… |
-| 2027-01-01 22:32:42 | [agent-framework-rust-a2a](https://crates.io/crates/agent-framework-rust-a2a) | 0.1.0 | 0 | The A2A protocol for Agent Framework for Rust: remote agents, and agents that o… |
-| 2027-01-01 22:33:03 | [aur-resolver](https://crates.io/crates/aur-resolver) | 1.0.0 | 0 | Dependency resolution and update checks for Arch Linux repositories, PKGBUILDs… |
-| 2027-01-01 22:33:22 | [replen-routing](https://crates.io/crates/replen-routing) | 0.1.0 | 0 | Model selection from criteria, with a recorded reason. |
-| 2027-01-01 22:34:32 | [crake-background](https://crates.io/crates/crake-background) | 0.1.0-alpha.1 | 0 | Work that the system wakes the app up for, while nobody has it open. |
-| 2027-01-01 22:35:36 | [sortnet-mlir](https://crates.io/crates/sortnet-mlir) | 1.0.0 | 0 | A fast drop-in replacement for sort_unstable on slices of integers and floats,… |
-| 2027-01-01 22:35:56 | [fita-config](https://crates.io/crates/fita-config) | 0.1.0 | 0 | Loads and validates Fita projects |
-| 2027-01-01 22:38:23 | [dnsr-policy](https://crates.io/crates/dnsr-policy) | 0.1.0 | 0 | Runtime-independent protective DNS policy compiler, exact/suffix/CIDR matcher,… |
-| 2027-01-01 22:38:31 | [tile-splat](https://crates.io/crates/tile-splat) | 0.1.0 | 0 | Splat occupancy and constraint cells into NVFP4 VEC16_UE4M3 tile shape on CPU. |
-| 2027-01-01 22:38:50 | [kyno-tun](https://crates.io/crates/kyno-tun) | 0.6.0 | 0 | Kyno tunnel protocol and client: QUIC, with a WebSocket/TCP fallback |
-| 2027-01-01 22:40:32 | [wcol-plan](https://crates.io/crates/wcol-plan) | 0.3.0 | 0 | Internal to WCOL, with no promises. WCOL coordinator planner (SQL parser, logic… |
-| 2027-01-01 22:40:34 | [replen-shell](https://crates.io/crates/replen-shell) | 0.1.0 | 0 | The shell parser: what the shell will actually run. |
-| 2027-01-01 22:42:48 | [agent-framework-rust-declarative](https://crates.io/crates/agent-framework-rust-declarative) | 0.1.0 | 0 | Agents and workflows from YAML for Agent Framework for Rust |
-| 2027-01-01 22:45:06 | [crake-mapbox](https://crates.io/crates/crake-mapbox) | 0.1.0-alpha.1 | 0 | A wrapper around Mapbox's iOS SDK. |
-| 2027-01-01 22:46:16 | [fita-export](https://crates.io/crates/fita-export) | 0.1.0 | 0 | Export of Fita golden records to Parquet, Excel, CSV and dbt |
-| 2027-01-01 22:47:54 | [replen-skills](https://crates.io/crates/replen-skills) | 0.1.0 | 0 | The SKILL.toml catalog, overlays and clean room. |
-| 2027-01-01 22:48:24 | [dnsr-zone](https://crates.io/crates/dnsr-zone) | 0.1.0 | 0 | Zone data model, RRset invariants, master file parsing, validation, and immutab… |
-| 2027-01-01 22:48:57 | [nmea-course](https://crates.io/crates/nmea-course) | 0.1.0 | 0 | Lift NMEA 0183 VTG, HDT, and GLL sentences into ground facts with source identi… |
-| 2027-01-01 22:49:18 | [dunlin-providers](https://crates.io/crates/dunlin-providers) | 0.1.0 | 0 | The provider gateway of Zeroth: one adapter per wire, the model catalog and the… |
-| 2027-01-01 22:50:46 | [wcol-host](https://crates.io/crates/wcol-host) | 0.3.0 | 0 | Internal to WCOL, with no promises. The native host: runs one planned graph's t… |
-| 2027-01-01 22:50:50 | [veynt](https://crates.io/crates/veynt) | 0.1.2 | 0 | Veynt customer access, release delivery and server SDK |
-| 2027-01-01 22:50:56 | [kitfox-derive](https://crates.io/crates/kitfox-derive) | 0.1.0 | 0 | Proc-macro derives and attributes for kitfox |
-| 2027-01-01 22:51:58 | [mtlsmgr](https://crates.io/crates/mtlsmgr) | 0.1.0 | 0 | mTLS client cert manager |
-| 2027-01-01 22:52:00 | [kitfox](https://crates.io/crates/kitfox) | 0.1.0 | 0 | Type-safe dependency injection with cyclic dependency support |
-| 2027-01-01 22:52:24 | [networkwatch](https://crates.io/crates/networkwatch) | 0.2.0 | 0 | Desktop connection monitor and per-peer firewall controls for Linux |
-| 2027-01-01 22:52:47 | [dunlin-context](https://crates.io/crates/dunlin-context) | 0.1.0 | 0 | The pure conversation context assembly for Zeroth |
-| 2027-01-01 22:53:19 | [dunlin-tools-bash](https://crates.io/crates/dunlin-tools-bash) | 0.1.0 | 0 | The bash tool family: commands, sessions and their live output |
-| 2027-01-01 22:53:28 | [agent-framework-rust-durable](https://crates.io/crates/agent-framework-rust-durable) | 0.1.0 | 0 | Durable agents and workflows on the Durable Task Scheduler for Agent Framework… |
-| 2027-01-01 22:53:45 | [snelsort](https://crates.io/crates/snelsort) | 1.0.0 | 0 | A faster drop-in replacement for the sort of uutils coreutils on Linux. |
-| 2027-01-01 22:55:08 | [teksilo-gpu](https://crates.io/crates/teksilo-gpu) | 0.34.0 | 0 | GpuView for Teksilo: a widget an application draws with wgpu, in the window's o… |
-| 2027-01-01 22:55:32 | [teksilo-gpu-kit](https://crates.io/crates/teksilo-gpu-kit) | 0.34.0 | 0 | Cameras, lines, meshes, picking and input for an application that draws in Teks… |
-| 2027-01-01 22:55:40 | [crake-health](https://crates.io/crates/crake-health) | 0.1.0-alpha.1 | 0 | A wrapper around Apple's HealthKit and WorkoutKit. |
-| 2027-01-01 22:56:24 | [fita-match](https://crates.io/crates/fita-match) | 0.1.0 | 0 | Matching and clustering for Fita |
-| 2027-01-01 22:56:33 | [rustycop](https://crates.io/crates/rustycop) | 0.0.1 | 0 | A very fast RuboCop replacement with a plugin API for custom cops |
-| 2027-01-01 22:58:23 | [dnsr-proxy](https://crates.io/crates/dnsr-proxy) | 0.1.0 | 0 | Runtime-independent DNS traffic proxy with backend pools, routing policies, hea… |
-| 2027-01-01 22:59:12 | [dunlin-kernel](https://crates.io/crates/dunlin-kernel) | 0.1.0 | 0 | The sealed reply protocol of Zeroth |
-| 2027-01-01 22:59:21 | [nmea-mwv](https://crates.io/crates/nmea-mwv) | 0.1.0 | 0 | Lift NMEA 0183 MWV wind sentences into ground facts with source identity. |
-| 2027-01-01 23:01:00 | [odeyohd](https://crates.io/crates/odeyohd) | 0.2.0 | 0 | Resident dictation daemon and control socket for odeyoh |
-| 2027-01-01 23:01:03 | [wcol-engine](https://crates.io/crates/wcol-engine) | 0.3.0 | 0 | An embeddable SQL query engine over Parquet, CSV and Arrow, within a memory bud… |
-| 2027-01-01 23:03:12 | [replen-store](https://crates.io/crates/replen-store) | 0.1.0 | 0 | The append-only event store, projections and replay. |
-| 2027-01-01 23:03:46 | [agent-framework-rust-cosmos](https://crates.io/crates/agent-framework-rust-cosmos) | 0.1.0 | 0 | Chat history, memory, checkpoints and vectors in Azure Cosmos DB for Agent Fram… |
-| 2027-01-01 23:06:41 | [fita-engine](https://crates.io/crates/fita-engine) | 0.1.0 | 0 | Runs Fita projects end to end |
-| 2027-01-01 23:08:09 | [replen-session](https://crates.io/crates/replen-session) | 0.1.0 | 0 | Session state as a projection, and resume. |
-| 2027-01-01 23:08:24 | [dnsr-recursor](https://crates.io/crates/dnsr-recursor) | 0.1.0 | 0 | Deterministic iterative DNS recursor with RFC 9156 QNAME minimisation, caching,… |
-| 2027-01-01 23:08:40 | [dunlin](https://crates.io/crates/dunlin) | 0.1.0 | 0 | An embeddable agent core: sessions, tools and model transports, without a termi… |
-| 2027-01-01 23:10:00 | [s3-memory](https://crates.io/crates/s3-memory) | 0.1.0 | 0 | In-memory S3-compatible HTTP server for tests |
-| 2027-01-01 23:10:21 | [transcribe-mock](https://crates.io/crates/transcribe-mock) | 0.1.0 | 0 | Loopback deterministic speech fixture standing in for AWS Transcribe |
-| 2027-01-01 23:11:17 | [wcol-arrow](https://crates.io/crates/wcol-arrow) | 0.3.0 | 0 | WCOL's answers as record batches of the `arrow` crates |
-| 2027-01-01 23:11:19 | [shine-gui](https://crates.io/crates/shine-gui) | 0.0.1 | 0 | A small, composable native GUI framework for Rust |
-| 2027-01-01 23:11:39 | [soundkit-gif](https://crates.io/crates/soundkit-gif) | 0.14.0 | 0 | Clean-room, zero-unsafe, high-throughput multi-threaded GIF87a/GIF89a decoder f… |
-| 2027-01-01 23:12:19 | [roadhouse](https://crates.io/crates/roadhouse) | 0.1.0 | 0 | Provisioning, backup, health check and remote control tools for an always-on ho… |
-| 2027-01-01 23:12:58 | [agent-framework-rust-hosting](https://crates.io/crates/agent-framework-rust-hosting) | 0.1.0 | 0 | The parts that each server around an agent of Agent Framework for Rust needs: o… |
-| 2027-01-01 23:16:30 | [checking-protocol](https://crates.io/crates/checking-protocol) | 0.1.0 | 0 | Wire format of the telemetry frames that the sender sends to the GUI |
-| 2027-01-01 23:16:31 | [checking-fuel](https://crates.io/crates/checking-fuel) | 0.1.0 | 0 | Fuel strategy calculations |
-| 2027-01-01 23:16:32 | [checking-iracingio](https://crates.io/crates/checking-iracingio) | 0.1.0 | 0 | Read iRacing telemetry from shared memory and send it over TCP |
-| 2027-01-01 23:16:34 | [checking-cli](https://crates.io/crates/checking-cli) | 0.1.0 | 0 | GUI for iRacing fuel strategy |
-| 2027-01-01 23:16:58 | [fita-mcp](https://crates.io/crates/fita-mcp) | 0.1.0 | 0 | The MCP server of Fita: golden records for AI agents, read only |
-| 2027-01-01 23:17:08 | [fita-tui](https://crates.io/crates/fita-tui) | 0.1.0 | 0 | The terminal review screen of Fita |
-| 2027-01-01 23:17:49 | [replen-ui](https://crates.io/crates/replen-ui) | 0.1.0 | 0 | Shared Rust UI model: scene tree, themes, layout and semantic actions. |
-| 2027-01-01 23:18:24 | [dnsr-resolver](https://crates.io/crates/dnsr-resolver) | 0.1.0 | 0 | Embedded stub/forwarding DNS resolver with profile isolation, upstream failover… |
-| 2027-01-01 23:18:39 | [dunlin-acp](https://crates.io/crates/dunlin-acp) | 0.1.0 | 0 | ACP (Agent Client Protocol) adapter for the dunlin agent core |
+| 2027-01-01 23:20:06 | [molap-sys](https://crates.io/crates/molap-sys) | 2027.1.0 | 0 | The C API of MOLAP (molap.h), declared by hand; links libmolap, the C library o… |
+| 2027-01-01 23:20:17 | [molap](https://crates.io/crates/molap) | 2027.1.0 | 0 | Data frames: CSV, JSON and Parquet, filters, computed columns, grouping, joins,… |
+| 2027-01-01 23:21:27 | [azforge](https://crates.io/crates/azforge) | 0.1.7 | 0 | Local GitHub and Azure Repos emulation backed by Git |
+| 2027-01-01 23:21:31 | [wcol-datafusion](https://crates.io/crates/wcol-datafusion) | 0.3.0 | 0 | Makes DataFusion's queries over Parquet files faster, with one line: WCOL does… |
+| 2027-01-01 23:21:50 | [wakeonlan](https://crates.io/crates/wakeonlan) | 0.1.0 | 0 | Send Wake-on-LAN (WoL) magic packets from command-line |
+| 2027-01-01 23:22:22 | [drain-core](https://crates.io/crates/drain-core) | 0.1.0 | 0 | Backups of PostgreSQL, MySQL, MariaDB, MongoDB, SQLite, Redis and Valkey (the l… |
+| 2027-01-01 23:22:29 | [drain-cli](https://crates.io/crates/drain-cli) | 0.1.0 | 0 | Backups of PostgreSQL, MySQL, MariaDB, MongoDB, SQLite, Redis and Valkey with o… |
+| 2027-01-01 23:22:57 | [agent-framework-rust-ag-ui](https://crates.io/crates/agent-framework-rust-ag-ui) | 0.1.0 | 0 | The AG-UI protocol for Agent Framework for Rust: an agent for a user interface,… |
+| 2027-01-01 23:27:30 | [fita](https://crates.io/crates/fita) | 0.1.0 | 0 | The fita command line tool |
+| 2027-01-01 23:28:23 | [dnsr-axp](https://crates.io/crates/dnsr-axp) | 0.1.0 | 0 | Shared administrative command contracts, role enforcement, capability inventory… |
+| 2027-01-01 23:31:21 | [mcb-vault-graph](https://crates.io/crates/mcb-vault-graph) | 0.1.0 | 0 | Read-only Meros graph of documents and revisions in an mcb Vault snapshot |
+| 2027-01-01 23:31:48 | [mcb-vault-typst](https://crates.io/crates/mcb-vault-typst) | 0.1.0 | 0 | Static parser for mcb declarations in Typst documents without evaluating the so… |
+| 2027-01-01 23:32:06 | [mcb-vault](https://crates.io/crates/mcb-vault) | 0.1.0 | 0 | Single-owner storage for versioned documents, original files and transaction re… |
+| 2027-01-01 23:33:04 | [sonicgit](https://crates.io/crates/sonicgit) | 0.1.0 | 0 | A Git-compatible CLI, being rewritten in Rust |
+| 2027-01-01 23:33:18 | [replen-vault](https://crates.io/crates/replen-vault) | 0.1.0 | 0 | The Obsidian vault: parse, index, write, export. |
+| 2027-01-01 23:33:26 | [agent-framework-rust-azure-storage](https://crates.io/crates/agent-framework-rust-azure-storage) | 0.1.0 | 0 | Keeps the sessions of Agent Framework for Rust in Azure Blob Storage |
+| 2027-01-01 23:33:46 | [veripack-derive](https://crates.io/crates/veripack-derive) | 0.1.0 | 0 | Derive macro for VeriPack canonical float-free Merkleizable wire/storage codec |
+| 2027-01-01 23:34:03 | [veripack](https://crates.io/crates/veripack) | 0.1.0 | 0 | Canonical, float-free, SSZ-style Merkleizable wire/storage codec (veripack.sche… |
+| 2027-01-01 23:34:05 | [bookir](https://crates.io/crates/bookir) | 0.1.0 | 0 | Application-neutral book data from EPUB, KEPUB, and Kindle files |
+| 2027-01-01 23:34:27 | [verivm](https://crates.io/crates/verivm) | 0.1.0 | 0 | Deterministic metered Wasm runtime wrapping stock wasmtime with optional wasmi… |
+| 2027-01-01 23:35:00 | [veritrie](https://crates.io/crates/veritrie) | 0.1.0 | 0 | Verifiable COW-ART storage engine with SAL/DWAL, ExitCritical pinning, and veri… |
+| 2027-01-01 23:38:20 | [exact32](https://crates.io/crates/exact32) | 0.1.1 | 0 | Exact integer arithmetic built from 32-bit operations only, so a CPU, CUDA and… |
+| 2027-01-01 23:38:23 | [dnsr-authoritative](https://crates.io/crates/dnsr-authoritative) | 0.1.0 | 0 | Runtime-independent authoritative DNS query engine for dnsr. |
+| 2027-01-01 23:38:29 | [hl7hippo-core](https://crates.io/crates/hl7hippo-core) | 0.1.3 | 0 | SIMD-accelerated, zero-allocation HL7 v2.x parser, tape indexer, path query eng… |
+| 2027-01-01 23:38:47 | [hl7hippo-mllp](https://crates.io/crates/hl7hippo-mllp) | 0.1.3 | 0 | Zero-copy streaming MLLP (Minimum Lower Layer Protocol) framer, sync/async tran… |
+| 2027-01-01 23:38:50 | [hl7hippo-fhir](https://crates.io/crates/hl7hippo-fhir) | 0.1.3 | 0 | High-performance bidirectional HL7 v2 <-> FHIR R4/R5 converter, parser, and val… |
+| 2027-01-01 23:38:54 | [hl7hippo-arrow](https://crates.io/crates/hl7hippo-arrow) | 0.1.3 | 0 | Zero-copy Apache Arrow and Parquet batch extraction engine for HL7 v2 archives. |
+| 2027-01-01 23:38:58 | [hl7hippo](https://crates.io/crates/hl7hippo) | 0.1.3 | 0 | SIMD-accelerated, zero-allocation HL7 v2 & FHIR R4/R5 engine for Rust and Pytho… |
+| 2027-01-01 23:40:34 | [replen-coverage](https://crates.io/crates/replen-coverage) | 0.1.0 | 0 | Claims, semantic hashes, statuses and the lockfile. |
+| 2027-01-01 23:43:55 | [agent-framework-rust-azurefunctions](https://crates.io/crates/agent-framework-rust-azurefunctions) | 0.1.0 | 0 | Durable agents and workflows of Agent Framework for Rust as an Azure Functions… |
+| 2027-01-01 23:44:01 | [rupti](https://crates.io/crates/rupti) | 0.1.0 | 0 | Formally verified Linux CUDA profiling, graph timing and OpenRM sampling |
+| 2027-01-01 23:47:35 | [mycelr-retroot](https://crates.io/crates/mycelr-retroot) | 0.0.1 | 0 | Holds the name for the Rust version of Retroot, not released yet. JavaScript: @… |
+| 2027-01-01 23:47:45 | [replen-vault-tools](https://crates.io/crates/replen-vault-tools) | 0.1.0 | 0 | The `ai.vault` annotation capabilities, over the vault's disk store. |
+| 2027-01-01 23:48:23 | [dnsr-service](https://crates.io/crates/dnsr-service) | 0.1.0 | 0 | Runtime-independent DNS query service composition layer for dnsr. |
+| 2027-01-01 23:48:26 | [shard-sum](https://crates.io/crates/shard-sum) | 0.1.0 | 0 | An order-free 256-bit state digest for replicas, GPUs and audits: the lane-wise… |
+| 2027-01-01 23:48:38 | [dloop](https://crates.io/crates/dloop) | 0.1.1 | 0 | Render loop timing tools. |
+| 2027-01-01 23:53:08 | [kodecs-webrtc](https://crates.io/crates/kodecs-webrtc) | 0.1.0 | 0 | Sans-IO WebRTC sessions: ICE, DTLS-SRTP, RTP, RTCP, SDP, packetization and shar… |
+| 2027-01-01 23:53:39 | [agent-framework-rust-devui](https://crates.io/crates/agent-framework-rust-devui) | 0.1.0 | 0 | A screen for developers of Agent Framework for Rust: run agents and workflows o… |
+| 2027-01-01 23:55:31 | [webservant-cli](https://crates.io/crates/webservant-cli) | 0.0.0 | 0 | Placeholder for the webservant program package; the program is in `webservant`… |
+| 2027-01-01 23:55:39 | [editant-mcp](https://crates.io/crates/editant-mcp) | 0.0.0 | 0 | Placeholder for the library of the editant MCP server. No functionality yet. |
+| 2027-01-01 23:55:43 | [user-request-cli](https://crates.io/crates/user-request-cli) | 0.0.0 | 0 | Placeholder: reserved for the user-request program of ThinkersJournal/consent.… |
+| 2027-01-01 23:55:43 | [license-activation](https://crates.io/crates/license-activation) | 0.1.0 | 0 | License keys for desktop applications with activation, offline grace and recove… |
+| 2027-01-01 23:55:47 | [with-secret-cli](https://crates.io/crates/with-secret-cli) | 0.0.0 | 0 | Placeholder: reserved for the with-secret program of ThinkersJournal/consent. N… |
+| 2027-01-01 23:56:06 | [ciss](https://crates.io/crates/ciss) | 0.3.0 | 0 | Binary vulnerability inspection & reverse engineering CLI for security research |
+| 2027-01-01 23:58:27 | [dnsr-server](https://crates.io/crates/dnsr-server) | 0.1.0 | 0 | Versioned TOML configuration, atomic reload, readiness, and async runtime for d… |
+| 2027-01-01 23:58:37 | [settle-tape](https://crates.io/crates/settle-tape) | 0.1.0 | 0 | Deterministic ticks fed by many producers: inputs keyed (tick, lane, seq) so st… |
+| 2027-01-02 00:00:18 | [configurant-cli](https://crates.io/crates/configurant-cli) | 0.0.0 | 0 | Placeholder for the configurant program. No code yet. |
+| 2027-01-02 00:00:22 | [configurant-tui-app](https://crates.io/crates/configurant-tui-app) | 0.0.0 | 0 | Placeholder for ConfigurAnt's terminal program. No code yet. |
+| 2027-01-02 00:01:18 | [proc-io](https://crates.io/crates/proc-io) | 0.1.0 | 0 | Start, watch, measure and stop another program and everything it started, on Wi… |
+| 2027-01-02 00:04:14 | [agent-framework-rust-foundry-hosting](https://crates.io/crates/agent-framework-rust-foundry-hosting) | 0.1.0 | 0 | Runs agents and workflows of Agent Framework for Rust as hosted agents of Micro… |
+| 2027-01-02 00:04:21 | [replen-wasm](https://crates.io/crates/replen-wasm) | 0.1.0 | 0 | The WASM component host and its host functions. |
+| 2027-01-02 00:05:00 | [license-activation-polar](https://crates.io/crates/license-activation-polar) | 0.1.0 | 0 | Activate, validate and deactivate Polar license keys with the license-activatio… |
+| 2027-01-02 00:07:36 | [hl7hippo-ffi](https://crates.io/crates/hl7hippo-ffi) | 0.1.3 | 0 | C99, CGo, Node.js FFI, and direct JNI bindings for hl7hippo-core. |
+| 2027-01-02 00:07:39 | [replen-workflow-host](https://crates.io/crates/replen-workflow-host) | 0.1.0 | 0 | The production workflow host shared by the daemon and `replen run`. |
+| 2027-01-02 00:08:02 | [verihook](https://crates.io/crates/verihook) | 0.1.0 | 0 | In-process entry and return callbacks for Linux and macOS on x86-64 and AArch64 |
+| 2027-01-02 00:08:23 | [dnsr](https://crates.io/crates/dnsr) | 0.1.0 | 0 | Public facade for the dnsr modular DNS infrastructure framework. |
+| 2027-01-02 00:10:26 | [quarb-doc](https://crates.io/crates/quarb-doc) | 0.81.0 | 0 | Legacy Word (.doc, Word 97–2003) adapter for Quarb: the document in Word's own… |
+| 2027-01-02 00:10:56 | [antspawn-cli](https://crates.io/crates/antspawn-cli) | 0.0.0 | 0 | Placeholder: the command line programs of AntSpawn, a sandboxed job runner. Use… |
+| 2027-01-02 00:11:23 | [derv](https://crates.io/crates/derv) | 0.1.1 | 0 | A small key-value store that does not lose saved data in a crash |
+| 2027-01-02 00:13:47 | [whiplash](https://crates.io/crates/whiplash) | 0.0.1 | 0 | A compiler |
+| 2027-01-02 00:13:51 | [agent-framework-rust-foundry-hosting-a2a](https://crates.io/crates/agent-framework-rust-foundry-hosting-a2a) | 0.1.0 | 0 | The A2A protocol for hosted agents of Microsoft Foundry, for Agent Framework fo… |
+| 2027-01-02 00:14:35 | [mcb-protocol](https://crates.io/crates/mcb-protocol) | 0.9.0 | 0 | Wire types and validation for the local mcb client protocol |
+| 2027-01-02 00:14:54 | [mcb-client](https://crates.io/crates/mcb-client) | 0.9.0 | 0 | Synchronous Rust SDK and reference CLI for mcb clients on an authenticated chan… |
+| 2027-01-02 00:15:43 | [mcb](https://crates.io/crates/mcb) | 0.9.0 | 0 | Local package manager, plugin supervisor and owner CLI for mcb on Linux |
+| 2027-01-02 00:16:29 | [mcb-local-core](https://crates.io/crates/mcb-local-core) | 0.9.0 | 0 | Local runtime for selecting programs, opening data sources and connecting to th… |
+| 2027-01-02 00:16:59 | [mcb-local-owner](https://crates.io/crates/mcb-local-owner) | 0.9.0 | 0 | Owner operations for reviewing mcb proposals, managing plugins and reconciling… |
+| 2027-01-02 00:17:25 | [mcb-local-channel](https://crates.io/crates/mcb-local-channel) | 0.9.0 | 0 | Owner-side handling of mcb client sessions bound to an approved grant and data… |
+| 2027-01-02 00:18:24 | [dnsrd](https://crates.io/crates/dnsrd) | 0.1.0 | 0 | Standalone authoritative, forwarding, and protective DNS server daemon for dnsr. |
 
 ## Data source
 
