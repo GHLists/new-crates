@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T09:21:38.310691Z,sakuya_wire_address_discovery,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,QUIC OBSERVED_ADDRESS frames and the address_discovery transport parameter
+2027-01-02T09:23:42.363833Z,rnkit-shader-compiler,0.4.5,0,0,https://github.com/rust-native-kit/rust-native-kit,"Inspect WGSL and export SPIR-V, Metal and HLSL artifacts"
+2027-01-02T09:24:08.102147Z,encre-format,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"The encre archive format v2: validated .mtsd font and .mtsp pack reader, streaming writer, merging, PACKED codec, calibration constants and paint reference"
+2027-01-02T09:24:11.172104Z,dreamvm-tauri,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,"Single-binary Tauri v2 desktop windows, declarative menus, OS dialogs, path-confined reveal-in-folder, and OTP lifecycle bridge with headless TestDesktop for DreamVM"
+2027-01-02T09:27:26.851969Z,rustchem-smirnoff,0.6.0,0,0,https://gitlab.com/CrtomirP/rustchem,"OpenFF (SMIRNOFF) force fields: parameters by SMARTS, energies, and topologies for GROMACS, AMBER and OpenMM"
+2027-01-02T09:28:47.645054Z,rustchem-thermo,0.6.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Vibrational frequencies from the MMFF94 Hessian, point groups and symmetry numbers from 3D coordinates, and the free energy of a conformer"
+2027-01-02T09:29:09.31866Z,urcl,0.1.0,0,0,https://github.com/mice-labs/urcl-rs,"Parse a command line into a URCL: its program, Path, Action and Flags."
+2027-01-02T09:31:51.129024Z,rustchem-mmgbsa,0.6.0,0,0,https://gitlab.com/CrtomirP/rustchem,"MM-GBSA binding free energies: the ligand-receptor interaction energy, Generalized Born solvation and the surface term, per complex and per residue"
+2027-01-02T09:31:52.364331Z,forkc,0.1.0,0,0,https://github.com/kauchyorg/forkc,"Forkable rustc incremental compilation wrapper for Git branches, worktrees, parallel agents, and CI."
+2027-01-02T09:31:59.177693Z,rustchem-screen,0.6.0,0,0,https://gitlab.com/CrtomirP/rustchem,"From a structure to a score: preparing a target, docking a library into it, rescoring the poses and estimating the binding free energy, as one call"
+2027-01-02T09:33:46.928941Z,sakuya_connection_handshake,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Client and server TLS handshakes for sakuya QUIC connections using kasen
+2027-01-02T09:33:49.262955Z,rnkit-studio,0.4.5,0,0,https://github.com/rust-native-kit/rust-native-kit,RNKit scene authoring and isolated 2D and 3D play preview
+2027-01-02T09:34:07.926713Z,encre-msdfgen,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"Vendored msdfgen 1.13 behind a guarded C++ shim, with a safe Rust API for multi-channel and true signed distance fields"
+2027-01-02T09:34:12.522734Z,dreamvm-telemetry,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Library-only metrics and OpenTelemetry export bridge for DreamVM runtime snapshots
+2027-01-02T09:35:11.995939Z,turnet,0.1.0,0,0,https://github.com/Umukka/Turnet,"Streaming turbulence onset prediction, training and embedded inference"
+2027-01-02T09:35:13.971731Z,turnet_app,0.1.0,0,0,https://github.com/Umukka/Turnet,Desktop and command-line tools for preparing Turnet datasets and training models
+2027-01-02T09:36:39.845011Z,replen-tui-mcp,0.1.0,0,0,https://github.com/replen-harness/replen-tui,Headless MCP server and path explorer for the Replen TUI.
+2027-01-02T09:37:51.513369Z,sakuya_connection_id_strategy_checks,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Contract checks for QUIC destination connection ID strategies
+2027-01-02T09:42:44.523Z,structured-signature,0.1.0,0,0,https://github.com/structured-world/xml-sec,"Validate signed documents with one call: integrity, trust, timestamps, baseline level and what is missing"
+2027-01-02T09:44:08.303643Z,encre-shaders,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"The shaders of the encre renderer as data: WGSL, entry points, pairs and bind group layouts, without a graphics API"
+2027-01-02T09:44:15.507699Z,dreamvm-tokens,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,"Pure-Rust LLM BPE tokenization, token counting, UTF-8-safe truncation, and overlap-aware chunking for DreamVM and BEAM applications"
+2027-01-02T09:45:53.457506Z,openbim-pointcloud,0.1.0,0,0,https://github.com/openbimrs/pointcloud,"Reads and writes point clouds: LAS, LAZ and E57, streamed, in pure Rust"
+2027-01-02T09:47:51.886289Z,sakuya_connection_keep_alive,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Request periodic PINGs on active QUIC paths to prevent idle timeout
+2027-01-02T09:49:05.681236Z,lopy-inject,0.1.2,0,0,https://github.com/RobiAbebe/lopy,Window-context-aware text injection with clipboard snapshot/restore
+2027-01-02T09:49:06.532Z,lopy-proto,0.1.2,0,0,https://github.com/RobiAbebe/lopy,"Shared IPC protocol, pipeline state machine and metrics types for Lopy"
+2027-01-02T09:49:09.049544Z,lopy-core,0.1.2,0,0,https://github.com/RobiAbebe/lopy,"Audio capture, VAD, transcription and post-processing engine for Lopy"
+2027-01-02T09:49:10.73667Z,lopy-overlay,0.1.2,0,0,https://github.com/RobiAbebe/lopy,Floating layer-shell dictation pill for the Lopy daemon
+2027-01-02T09:49:13.348013Z,lopy-cli,0.1.2,0,0,https://github.com/RobiAbebe/lopy,Command-line client for the Lopy dictation daemon
+2027-01-02T09:52:27.649131Z,lattice-encoder,0.25.0,0,0,https://github.com/ohdearquant/lattice,"Kernels, file reading and checks that the sentence encoders without outside packages share"
+2027-01-02T09:52:57.868185Z,jones-polynomial,0.1.0,0,0,https://github.com/nawarnoori/jones-polynomial,"Fast Jones polynomials of closed braids and link diagrams, over the integers and modulo m, with programs for table scans and braid searches."
+2027-01-02T09:53:06.03374Z,lattice-encoder-embeddinggemma2,0.25.0,0,0,https://github.com/ohdearquant/lattice,"The EmbeddingGemma 2 text encoder on the CPU, with no outside packages"
+2027-01-02T09:53:08.339004Z,cebolla-bundle,0.0.1,0,0,https://github.com/crowecawcaw/cebolla,Packages a cebolla binary into a signed macOS app with an embedded File Provider extension
+2027-01-02T09:53:08.767789Z,cebolla-files,0.0.1,0,0,https://github.com/crowecawcaw/cebolla,"Implement one async trait, get an OS-native cloud-files integration (macOS File Provider; Windows Cloud Files API; Linux FUSE)"
+2027-01-02T09:54:08.616351Z,encre-acquire,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"Fonts and emoji packs by name for encre: a verified source store, the pinned emoji pack registry and the Google Fonts catalog, with an optional rustls-only HTTP transport"
+2027-01-02T09:54:18.447853Z,dreamvm-tower,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,Tower HTTP middleware and Service adapters for DreamVM actors and grains
+2027-01-02T09:56:38.539661Z,excel-document-macro,0.1.0,0,0,https://github.com/yuenxillar/next-web,Derive macro for excel-document: #[excel_property] annotation-style row mapping
+2027-01-02T09:56:55.972765Z,excel-document,0.1.0,0,0,https://github.com/yuenxillar/next-web,"Fesod-style Excel toolkit for Rust: streaming xlsx read/write, template fill, CSV, styles, dates"
+2027-01-02T09:57:51.135803Z,sakuya_connection_migration,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Client migration to a QUIC server's preferred address
+2027-01-02T09:59:24.282742Z,lopy-daemon,0.1.2,0,0,https://github.com/RobiAbebe/lopy,Headless Lopy dictation daemon (Unix socket IPC)
+2027-01-02T10:01:25.519666Z,openslide-zune-core,0.5.1,0,0,https://github.com/henriksson-lab/openslide-rs/tree/main/vendor/zune-core,OpenSlide patched fork of zune-core with JPEG decoder options
+2027-01-02T10:01:32.875354Z,openslide-zune-jpeg,0.5.15,0,0,https://github.com/henriksson-lab/openslide-rs/tree/main/vendor/zune-jpeg,OpenSlide patched fork of zune-jpeg with TIFF JPEG assembly and region decode helpers
+2027-01-02T10:04:08.655407Z,encre-art,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"Colour art as resolved quadratic paths: SVG files and COLR glyphs as layered entries, the path pack writer and the CPU reference the drawing tests compare with"
+2027-01-02T10:04:14.589479Z,dreamvm-axum,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,"Thin Axum extractors, error mapping, health probes, and graceful shutdown for DreamVM"
+2027-01-02T10:07:52.185323Z,sakuya_qlog_v1,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Write QUIC connection events to a qlog JSON text sequence
+2027-01-02T10:10:39.751678Z,postext-verovio,6.4.1,0,0,https://github.com/drnachio/postext,"The Verovio music engraver as a WebAssembly module for an interpreter, used by the postext crate."
+2027-01-02T10:10:43.422543Z,ifc-lite,0.0.1,0,0,https://github.com/LTplus-AG/ifc-lite,Early name of the coming ifc-lite package; for now it passes on ifc-lite-core.
+2027-01-02T10:11:04.68473Z,replen-daemon,0.1.0,0,0,https://github.com/replen-harness/replen-daemon,"Library-first workspace daemon, web backend and CLI for Replen."
+2027-01-02T10:11:52.161165Z,solti-runtime,0.1.0,0,0,https://github.com/soltiHQ/sdk,Typed workloads and composable output on Tenure
+2027-01-02T10:12:01.484545Z,solti-process,0.1.0,0,0,https://github.com/soltiHQ/sdk,Managed Unix process groups and bounded sanitized output
+2027-01-02T10:12:06.120879Z,solti-cli,0.1.0,0,0,https://github.com/soltiHQ/sdk,"Common agent commands, configuration and shutdown signals"
+2027-01-02T10:12:07.893621Z,solti-secrets,0.1.0,0,0,https://github.com/soltiHQ/sdk,Host secret providers and explicit secret exposure
+2027-01-02T10:12:17.760391Z,solti-test,0.1.0,0,0,https://github.com/soltiHQ/sdk,Standalone workload tests and controllable doubles
+2027-01-02T10:14:07.981984Z,encre-bundle-hyphenation,0.3.0-alpha.1,0,0,https://github.com/hold-my-keyboard/encre,"Hyphenation dictionaries for encre: Liang pattern sets compiled into .mthy, each with its licence recorded, as data only"
+2027-01-02T10:14:10.579078Z,dreamvm-axum-plug,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-contrib,"In-process Axum-to-Plug and WebSock adapter for running Elixir Plug, Phoenix, and LiveView alongside Rust Axum routes on one port"
+2027-01-02T10:17:52.641793Z,sakuya_connection_datagram,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Send and receive unreliable application datagrams over QUIC (RFC 9221)
