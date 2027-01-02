@@ -1,0 +1,83 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T14:19:08.440272Z,lune-ui-platform,0.8.5,0,0,https://github.com/lune-rs/luneui,"OS layer of the glass UI toolkit: the glass effect behind a transparent window, the tray item, the popover window, app services, and the phone and browser layers"
+2027-01-02T14:20:00.229138Z,envproof,0.7.0,0,0,https://github.com/anguswu529-prog/envproof,"Zero-value-exposure, agent-friendly cross-file environment variable contract auditor"
+2027-01-02T14:21:46.067483Z,cumulusbeam-rs,0.1.0-alpha.1,0,0,https://github.com/cumulusbeam-rs/cumulusbeam-rs,Independent lightweight Rust SDK for the Cloudflare API
+2027-01-02T14:22:16.257751Z,merry-provider-gemini,0.3.0,0,0,https://github.com/locez/merry,Google Gemini GenerateContent and Files API provider adapter for the Merry agent runtime.
+2027-01-02T14:22:32.612734Z,rustscape-solve,0.1.0,0,0,https://github.com/vanedaltro/rustscape,"Initialisation, time integration and events for rustscape"
+2027-01-02T14:24:52.024474Z,kado-occt-sys,0.1.0,0,0,https://github.com/wenyuzhao/kado,Static OpenCASCADE (OCCT 7.8.1) C++17 FFI bindings and codegen for Kado CAD
+2027-01-02T14:24:56.691444Z,kado-renderer,0.1.0,0,0,https://github.com/wenyuzhao/kado,OCCT-free shared Studio PBR renderer for Kado CAD scenes (native rlib + browser WebGPU/WebGL2 wasm32 cdylib)
+2027-01-02T14:25:31.03383Z,kado-core,0.1.0,0,0,https://github.com/wenyuzhao/kado,"Core IR, in-process Pkl evaluator, OCCT DAG engine, CSS topology selectors, and CAD exporters for Kado"
+2027-01-02T14:25:34.636297Z,ucslabs-asr-release,0.5.0,0,0,https://github.com/UCSLabs/asr,ASR release check: is the running program the one the signed Release lists
+2027-01-02T14:25:48.036677Z,kado,0.1.0,0,0,https://github.com/wenyuzhao/kado,Agent-first declarative parametric CAD in Pkl & OpenCASCADE
+2027-01-02T14:26:48.65766Z,wataridori,0.6.0,0,0,https://github.com/RiceaRaul/wataridori,"Fluent, async database migrations"
+2027-01-02T14:26:55.674244Z,ll2-osm-roads,1.5.0,0,0,https://github.com/hakuturu583/simple_lanelet2,"Writes a Lanelet2 map as a plain OpenStreetMap road network (highway ways, junction nodes)"
+2027-01-02T14:27:32.300345Z,fuyu-contracts-ai,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu contracts between plugins: ai
+2027-01-02T14:27:35.634666Z,pet-core,0.1.2,0,0,https://github.com/pet-rust/pet-rust,Static and dynamic PET images with frame timing and spatial metadata
+2027-01-02T14:27:52.225983Z,hatate_quic_sakuya,0.1.0-alpha.1,0,0,https://github.com/opengensokyonet/hatate,QUIC adapter for running hatate HTTP/3 over an established sakuya connection
+2027-01-02T14:28:08.256266Z,hntr,0.1.1,0,0,https://github.com/climech/hntr,Hacker News Terminal Reader
+2027-01-02T14:29:12.79471Z,pet-import,0.1.2,0,0,https://github.com/pet-rust/pet-rust,Read reconstructed classic DICOM PET stacks and ECAT7 volumes
+2027-01-02T14:29:34.155023Z,pet-fake,0.1.2,0,0,https://github.com/pet-rust/pet-rust,Reproducible synthetic PET phantoms
+2027-01-02T14:29:55.237129Z,pet-nifti,0.1.2,0,0,https://github.com/pet-rust/pet-rust,Read and write single-file NIfTI-1 PET volumes
+2027-01-02T14:30:07.985771Z,pet-process,0.1.2,0,0,https://github.com/pet-rust/pet-rust,Time-activity curves and duration-weighted means for PET scans
+2027-01-02T14:30:10.681442Z,lune-ui-wgpu,0.8.5,0,0,https://github.com/lune-rs/luneui,"wgpu renderer for the glass UI toolkit: one shared GPU, per-target frame renderers, window surfaces, glyph rasterizing and rendering"
+2027-01-02T14:32:55.714227Z,rustscape-analysis,0.1.0,0,0,https://github.com/vanedaltro/rustscape,"Operating points, parameter studies, linear analyses, sensitivities and fitting for rustscape"
+2027-01-02T14:34:15.574629Z,ct-core,0.2.0,0,0,https://github.com/ct-rust/ct-rust,Three-dimensional CT volumes and spatial metadata
+2027-01-02T14:35:56.087644Z,ucslabs-asr-seal,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR frame sealing: AES-256-GCM-SIV under one key for each direction of a channel and a counter as the nonce, with no signing code"
+2027-01-02T14:36:20.854914Z,vpflux-io,0.6.0,0,0,https://github.com/alwinw/vpflux,File serialisation for VPFlux
+2027-01-02T14:37:16.533228Z,wataridori-firebird,0.6.0,0,0,https://github.com/RiceaRaul/wataridori,Firebird provider of the wataridori library
+2027-01-02T14:37:25.552842Z,ll2-viz,1.5.0,0,0,https://github.com/hakuturu583/simple_lanelet2,"Renderer-agnostic visualisation of Lanelet2 maps, with an SVG backend"
+2027-01-02T14:37:38.894791Z,fuyu-contracts-clipboard,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu contracts between plugins: clipboard
+2027-01-02T14:39:20.542328Z,rustshelf,0.1.0,0,0,https://github.com/ivlev8721-blip/rustshelf,"RustShelf — каталог и менеджер open-source программ на Rust (имя зарезервировано, разработка в процессе)"
+2027-01-02T14:39:31.375739Z,appsdk-table-engine,0.2.0,0,0,https://github.com/Jasonzhangf/appsdk,Deterministic single-PDP table engine for AppSDK
+2027-01-02T14:39:55.679706Z,pipeline_runtime,0.2.0,0,0,https://github.com/Jasonzhangf/appsdk,Deterministic DAG runtime SDK with a graph governance CLI
+2027-01-02T14:40:44.762043Z,lune-ui-winit,0.8.5,0,0,https://github.com/lune-rs/luneui,"winit adapter for the glass UI toolkit: window attributes, input translation and output application"
+2027-01-02T14:41:16.480612Z,appsdk-chip-compiler,0.2.0,0,0,https://github.com/Jasonzhangf/appsdk,Compile-time chip DAG validation proc-macro for AppSDK
+2027-01-02T14:42:15.357671Z,appsdk,0.2.0,0,0,https://github.com/Jasonzhangf/appsdk,Compiled AppSDK governance CLI
+2027-01-02T14:42:31.990617Z,cp2k-wignernj-sys,2026.2.4,0,0,https://gitlab.git.nrw/uni-ms/ag-salinga/cp2k-rs,Static libwignernj build for cp2k-rs
+2027-01-02T14:43:19.121278Z,rustscape-lang,0.1.0,0,0,https://github.com/vanedaltro/rustscape,The Scape modelling language and its Simscape-compatible profile
+2027-01-02T14:45:16.379642Z,hexglance-sense,0.1.0,0,0,https://github.com/engrmnaveed/hexglance,"Measures what a computer is doing, for Hexglance"
+2027-01-02T14:45:19.107724Z,hexglance-app,0.1.0,0,0,https://github.com/engrmnaveed/hexglance,"Knows which apps and agents the processes of a computer belong to, for Hexglance"
+2027-01-02T14:45:28.34264Z,hexglance-tui,0.1.0,0,0,https://github.com/engrmnaveed/hexglance,Draws Hexglance in a terminal
+2027-01-02T14:45:31.262983Z,hexglance,0.1.0,0,0,https://github.com/engrmnaveed/hexglance,"See what your computer is doing, and who is doing it. A light, live monitor for the terminal"
+2027-01-02T14:46:17.052706Z,ucslabs-asr-secrets,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR Hardened Secret Protection System: classified secrets, opaque handles, encrypted objects, sealing"
+2027-01-02T14:46:19.751164Z,mystia_transport_sakuya,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/mystia,Thin Raw QUIC (sakuya) adapter for mystia_transport
+2027-01-02T14:47:48.102884Z,fuyu-contracts-island,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu contracts between plugins: island
+2027-01-02T14:47:55.965835Z,ll2-routing,1.5.0,0,0,https://github.com/hakuturu583/simple_lanelet2,Routing graph for a Lanelet2-compatible library
+2027-01-02T14:48:06.831071Z,mystia_transport_hatate,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/mystia,Thin WebTransport over HTTP/3 (hatate) adapter for mystia_transport
+2027-01-02T14:49:00.595809Z,confium-tc-hqc,0.10.47,0,0,https://github.com/confium/confium,Threshold HQC (FIPS 207) — dealer sharing of the key-generation seed and T-of-N controlled decapsulation for HQC-128/192/256
+2027-01-02T14:49:57.827394Z,lune-ui,0.8.5,0,0,https://github.com/lune-rs/luneui,"App-agnostic glass UI toolkit: immediate-mode painter on wgpu, widgets, OS materials, window helpers"
+2027-01-02T14:51:59.710347Z,fermux,0.5.0,0,0,https://github.com/antoine-olivier/fermux,"Memory-safe pure-Rust container demuxers (MP4, fMP4, Matroska/WebM, MPEG-TS) with C-ABI and FFmpeg 9.1 avformat-63 drop-in ABI"
+2027-01-02T14:53:42.181958Z,rustscape-fmi,0.1.0,0,0,https://github.com/vanedaltro/rustscape,Exchange of models with other tools as FMI units (an internal part of rustscape)
+2027-01-02T14:55:25.081024Z,av1-tracer,0.4.0,0,0,https://github.com/Xzpy909/av1-tracer,"An AV1 video and AVIF image decoder and encoder in pure Rust, with no dependencies."
+2027-01-02T14:56:40.920736Z,ucslabs-asr-storage,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR storage: one vault per folder, written atomically, with its counters and a state record that catches a keyring out of step"
+2027-01-02T14:57:55.867788Z,fuyu-contracts-media,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu contracts between plugins: media
+2027-01-02T15:00:07.917583Z,av2-tracer,0.1.0,0,0,https://github.com/Xzpy909/av2-tracer,"An AV2 video and AVIF image decoder and encoder in pure Rust, with no dependencies."
+2027-01-02T15:00:27.092921Z,veto-guard,1.1.0,0,0,https://github.com/OpenAgenticFlow/openveto,"Hardcoded <100 LOC HITL, bind-host, CDP loopback, and untrusted output guard for OpenVeto."
+2027-01-02T15:00:27.641316Z,ll2-rerun,1.5.0,0,0,https://github.com/hakuturu583/simple_lanelet2,"Logs Lanelet2 maps into Rerun, for viewing in a Spatial3D view"
+2027-01-02T15:01:09.114897Z,veto-firewall,1.1.0,0,0,https://github.com/OpenAgenticFlow/openveto,"Rust linear-time local tripwire rules, Output DLP, Privacy Receipt PII detection, session threat intel, 9-agent hook engine, scanner and scorecard for OpenVeto."
+2027-01-02T15:01:47.62971Z,veto-mcp-proxy,1.1.0,0,0,https://github.com/OpenAgenticFlow/openveto,"Rust MCP stdio JSON-RPC 2.0 action proxy with TOFU rug-pull lockfile (RP-001/RP-002), batch-frame fail-close, and Output DLP."
+2027-01-02T15:02:15.166551Z,veto-sandbox,1.1.0,0,0,https://github.com/OpenAgenticFlow/openveto,Rust OS-kernel Safe YOLO sandbox wrapper (macOS Seatbelt / Linux Bubblewrap) and zeroize-backed RAM-only LLM Cloak Vault.
+2027-01-02T15:02:47.751791Z,veto-rs,1.1.0,0,0,https://github.com/OpenAgenticFlow/openveto,"Pure-Rust OpenVeto daemon and CLI: HHP v1.0 approval handoff, state binding and receipts, zeroize vault, <100 LOC guard, 9-agent setup/hook engine, and MCP server."
+2027-01-02T15:04:05.299897Z,rustscape-realtime,0.1.0,0,0,https://github.com/vanedaltro/rustscape,Steps with a fixed cost for real-time simulation with rustscape (an internal part of rustscape)
+2027-01-02T15:04:56.242791Z,taiz-cache,0.1.6,0,0,https://github.com/tarek780/taiz,"Engine-neutral HTTP cache engine, L1 LRU store, single-flight, tiered orchestration, and L3 disk store for Taiz"
+2027-01-02T15:05:00.130082Z,taiz-extensions-wasmtime,0.1.6,0,0,https://github.com/tarek780/taiz,"Sandboxed Wasmtime WebAssembly extension runtime, default-deny host capabilities, and versioned ABI v1 for Taiz"
+2027-01-02T15:05:06.84991Z,nix-path-info,0.1.0,0,0,,"Pure Rust Nix store path metadata, fingerprints, signature verification and store-object-info JSON"
+2027-01-02T15:07:06.039817Z,ucslabs-asr-tpm,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR TPM: a root key sealed to the host's TPM 2.0 with symmetric keys only, and a counter that an old store cannot pass"
+2027-01-02T15:08:03.352051Z,fuyu-contracts-messages,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu contracts between plugins: messages
+2027-01-02T15:09:04.850818Z,op2ki,3.0.0,0,0,https://github.com/fefi-byte/op2-ki,"Computer opponent for the 1997 strategy game Outpost 2, written against a trait that any engine can implement (unofficial, ships no game data)"
+2027-01-02T15:11:03.359587Z,ll2-wasm,1.5.0,0,0,https://github.com/hakuturu583/simple_lanelet2,WebAssembly bindings for loading and visualising Lanelet2 maps
+2027-01-02T15:11:45.552774Z,nexar-core,0.4.0,0,0,https://github.com/mata-my/nexar,"Core pure types, protocol definitions, and identity primitives for Nexar"
+2027-01-02T15:11:47.765593Z,nexar-transport,0.4.0,0,0,https://github.com/mata-my/nexar,"Pure-Rust encrypted QUIC, TCP+TLS, HTTP/2 tunnel, IPC, and Happy Eyeballs transport layer for Nexar"
+2027-01-02T15:11:50.401146Z,nexar-session,0.4.0,0,0,https://github.com/mata-my/nexar,"Authenticated sessions, storm-protected hubs, 4-mode RPC, BLAKE3 verified streaming, and relay routing for Nexar"
+2027-01-02T15:11:53.067784Z,nexar-cluster,0.4.0,0,0,https://github.com/mata-my/nexar,"Cluster membership, topology, and coordination for Nexar"
+2027-01-02T15:13:37.64423Z,tuisko,0.0.1,0,0,,Placeholder for the Tuisko
+2027-01-02T15:14:28.126676Z,rustscape-codegen-c,0.1.0,0,0,https://github.com/vanedaltro/rustscape,C source for fixed-cost steps of rustscape models (an internal part of rustscape)
+2027-01-02T15:14:38.206422Z,kubectl-plugin-cache,0.0.6,0,0,https://github.com/rkubectl/kubectl-plugin-rs,Kubectl API Cache helpers
+2027-01-02T15:15:05.490375Z,dappi,0.1.0,0,0,https://github.com/Microck/dappi,"A tiny, zero-TLS cross-OS auto-updater for Rust CLIs and desktop apps"
+2027-01-02T15:17:31.394223Z,ucslabs-asr-attest,0.5.0,0,0,https://github.com/UCSLabs/asr,"ASR attestation: a host proves to a verifier that you run how it started, and gets the part that opens its root key"
+2027-01-02T15:18:11.214948Z,fuyu-contracts-planner,0.1.0,0,0,https://github.com/TixXin/fuyu,Fuyu contracts between plugins: planner
+2027-01-02T15:18:43.25122Z,hodlfs-core,0.2.0,0,0,https://github.com/seuros/hodlfs,"Hodl content-addressed storage engine: CAS, namespace index, and the FsBackend trait"
+2027-01-02T15:18:47.404834Z,rama-x-s3,0.2.0,0,0,https://github.com/seuros/hodlfs,"S3 protocol layer for rama: SigV4 verification, routing, XML, and the S3Storage backend trait"
+2027-01-02T15:18:52.458166Z,hodlfs-apfs,0.2.0,0,0,https://github.com/seuros/hodlfs,Hodl FsBackend for APFS (clonefile copy-on-write)
+2027-01-02T15:19:01.412096Z,hodlfs-cas,0.2.0,0,0,https://github.com/seuros/hodlfs,"Bearer-authenticated, streaming CAS protocol face for Hodl"
+2027-01-02T15:19:07.799223Z,hodlfs-mcp,0.2.0,0,0,https://github.com/seuros/hodlfs,Bearer-authenticated MCP protocol face for Hodl

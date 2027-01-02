@@ -8,114 +8,96 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 14:18 UTC
+## Latest list — 2027-01-02 15:19 UTC
 
-New crates published between 2027-01-02 13:18 UTC and 2027-01-02 14:18 UTC.
+New crates published between 2027-01-02 14:18 UTC and 2027-01-02 15:19 UTC.
 
-[Full CSV](data/new-crates-2027-01-02T14-18-56-930176Z.csv)
+[Full CSV](data/new-crates-2027-01-02T15-19-08-10313Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2027-01-02 13:20:45 | [omochabox-bot](https://crates.io/crates/omochabox-bot) | 0.2.0 | 0 | Computer opponents for omochabox games: one shape for bots, lookahead search, a… |
-| 2027-01-02 13:22:22 | [pressa-screen](https://crates.io/crates/pressa-screen) | 0.1.0 | 0 | Lossless screen-sharing compression: changed tiles, scroll copies, a tile cache… |
-| 2027-01-02 13:23:46 | [pressa](https://crates.io/crates/pressa) | 0.1.0 | 0 | A fast lossless compression library and tool |
-| 2027-01-02 13:26:10 | [effect-stm-delegation](https://crates.io/crates/effect-stm-delegation) | 0.1.0 | 0 | Synchronous and asynchronous transaction delegation for EffectSTM |
-| 2027-01-02 13:26:58 | [karina](https://crates.io/crates/karina) | 0.0.1 | 0 | High-performance shared-nothing async runtime and server framework for Linux io… |
-| 2027-01-02 13:27:01 | [yoona](https://crates.io/crates/yoona) | 0.0.1 | 0 | Yoona — upcoming Rust systems library. |
-| 2027-01-02 13:27:49 | [hatate_wire_datagram](https://crates.io/crates/hatate_wire_datagram) | 0.1.0-alpha.1 | 0 | HTTP/3 datagram payloads and the SETTINGS_H3_DATAGRAM setting (RFC 9297) |
-| 2027-01-02 13:30:07 | [trel-codegen](https://crates.io/crates/trel-codegen) | 0.1.0 | 0 | Generate deterministic Rust apps, capability manifests and tests from Trel spec… |
-| 2027-01-02 13:33:21 | [katar](https://crates.io/crates/katar) | 0.1.0 | 0 | portable simd abstraction with runtime dispatch. |
-| 2027-01-02 13:34:03 | [chanx-grpc](https://crates.io/crates/chanx-grpc) | 201.1.0 | 0 | Serve chanx consumers over gRPC with tonic: the same JSON frames on one bidirec… |
-| 2027-01-02 13:36:15 | [effect-stm](https://crates.io/crates/effect-stm) | 0.1.0 | 0 | Bounded software transactional memory with a checked transaction DSL |
-| 2027-01-02 13:36:40 | [nudge-autocomplete](https://crates.io/crates/nudge-autocomplete) | 1.0.3 | 0 | Popup autocomplete and inline documentation for bash, zsh, and fish |
-| 2027-01-02 13:37:19 | [solarix-macros](https://crates.io/crates/solarix-macros) | 0.3.0 | 0 | Solarix rsx! procedural macro |
-| 2027-01-02 13:39:00 | [hatate_wire_web_transport](https://crates.io/crates/hatate_wire_web_transport) | 0.1.0-alpha.1 | 0 | WebTransport over HTTP/3 settings, stream headers and error codes (draft-ietf-w… |
-| 2027-01-02 13:39:26 | [origami-macros](https://crates.io/crates/origami-macros) | 0.6.0-alpha.1 | 0 | Procedural macros for Origami: #[element] automatic hook derivation, #[track] c… |
-| 2027-01-02 13:40:47 | [origami-ui](https://crates.io/crates/origami-ui) | 0.6.0-alpha.1 | 0 | GPU-accelerated CSS, layout, animation, custom-element UI engine, HTML pack, Ta… |
-| 2027-01-02 13:41:42 | [origami-check](https://crates.io/crates/origami-check) | 0.6.0-alpha.1 | 0 | The build step of Origami documents: packs the sources, checks them against the… |
-| 2027-01-02 13:41:48 | [origami-kit](https://crates.io/crates/origami-kit) | 0.6.0-alpha.1 | 0 | Desktop widget kit, symbolic GPU icon pack, virtualized collections, live DevTo… |
-| 2027-01-02 13:42:48 | [origami-app](https://crates.io/crates/origami-app) | 0.6.0-alpha.1 | 0 | Turnkey multi-window desktop application host for Origami: backend-agnostic Win… |
-| 2027-01-02 13:43:28 | [wordsieve](https://crates.io/crates/wordsieve) | 0.1.0 | 0 | Spell checking and fast suggestions with Hunspell dictionaries. A drop-in repla… |
-| 2027-01-02 13:43:50 | [ucslabs-asr-core](https://crates.io/crates/ucslabs-asr-core) | 0.5.0 | 0 | ASR core: errors, capability discovery, lifecycle state machine, telemetry even… |
-| 2027-01-02 13:43:53 | [ucslabs-asr-inspect](https://crates.io/crates/ucslabs-asr-inspect) | 0.5.0 | 0 | ASR compiled-artefact inspection: ELF, PE and Mach-O hardening properties |
-| 2027-01-02 13:43:54 | [ucslabs-asr-memory](https://crates.io/crates/ucslabs-asr-memory) | 0.5.0 | 0 | ASR memory: owned secret buffers, zeroisation, memory locking, guard pages, sec… |
-| 2027-01-02 13:43:54 | [ucslabs-asr-primitives](https://crates.io/crates/ucslabs-asr-primitives) | 0.5.0 | 0 | ASR primitives without keys: SHA-384 and the operating system's CSPRNG, with no… |
-| 2027-01-02 13:43:54 | [pageful](https://crates.io/crates/pageful) | 0.1.0 | 0 | Read a PDF page into letters, words, lines and boxes. |
-| 2027-01-02 13:43:54 | [ucslabs-asr-vault-protocol](https://crates.io/crates/ucslabs-asr-vault-protocol) | 0.5.0 | 0 | ASR vault protocol: the frames between a product and its vault process, and the… |
-| 2027-01-02 13:44:32 | [trel-platform-windows](https://crates.io/crates/trel-platform-windows) | 0.1.0 | 0 | Windows desktop platform integration primitives for native Trel hosts. |
-| 2027-01-02 13:44:35 | [tako-rs-proto](https://crates.io/crates/tako-rs-proto) | 3.0.0-rc.1 | 0 | Internal runtime-independent protocol engines for tako-rs. Use the `tako-rs` um… |
-| 2027-01-02 13:44:37 | [tako-rs-io](https://crates.io/crates/tako-rs-io) | 3.0.0-rc.1 | 0 | Internal bodies, timers and HTTP connections on Tokio and Compio for tako-rs. U… |
-| 2027-01-02 13:44:46 | [tako-rs-grpc](https://crates.io/crates/tako-rs-grpc) | 3.0.0-rc.1 | 0 | Internal gRPC implementation for tako-rs. Use the `tako-rs` umbrella crate inst… |
-| 2027-01-02 13:44:48 | [tako-rs-ws](https://crates.io/crates/tako-rs-ws) | 3.0.0-rc.1 | 0 | Internal WebSocket implementation for tako-rs. Use the `tako-rs` umbrella crate… |
-| 2027-01-02 13:44:53 | [tako-rs-graphql](https://crates.io/crates/tako-rs-graphql) | 3.0.0-rc.1 | 0 | Internal GraphQL implementation for tako-rs. Use the `tako-rs` umbrella crate i… |
-| 2027-01-02 13:46:15 | [totem](https://crates.io/crates/totem) | 0.2.4 | 0 | Build-time .rbxm prefab links for Rojo without Roblox Packages or runtime scrip… |
-| 2027-01-02 13:47:31 | [buff-lang](https://crates.io/crates/buff-lang) | 0.2.0 | 0 | A programming language for games that compiles to fast native code |
-| 2027-01-02 13:47:51 | [hatate_connection](https://crates.io/crates/hatate_connection) | 0.1.0-alpha.1 | 0 | HTTP/3 connection driver and request and response handles over a QUIC interface… |
-| 2027-01-02 13:48:00 | [sdrconnect](https://crates.io/crates/sdrconnect) | 0.1.0 | 0 | WebSocket client for SDRconnect and nRSP-ST receivers |
-| 2027-01-02 13:48:23 | [birdr-rs](https://crates.io/crates/birdr-rs) | 0.1.0-alpha.2 | 0 | Independent Rust SDK for the Vultr API |
-| 2027-01-02 13:48:30 | [lunecrypto-core](https://crates.io/crates/lunecrypto-core) | 1.1.1 | 0 | Core types of lunecrypto: errors, secrets, typed keys, algorithm traits and wir… |
-| 2027-01-02 13:48:34 | [lunecrypto-backend-rustcrypto](https://crates.io/crates/lunecrypto-backend-rustcrypto) | 1.1.1 | 0 | RustCrypto backend of lunecrypto. Use the `lunecrypto` crate. |
-| 2027-01-02 13:48:36 | [lunecrypto-mls](https://crates.io/crates/lunecrypto-mls) | 1.1.1 | 0 | MLS (RFC 9420) groups of lunecrypto, over openmls. Use the `lunecrypto` crate w… |
-| 2027-01-02 13:48:37 | [lunecrypto-session](https://crates.io/crates/lunecrypto-session) | 1.1.1 | 0 | End-to-end 1:1 sessions of lunecrypto (PQXDH and the Double Ratchet). Use the `… |
-| 2027-01-02 13:48:41 | [lunecrypto](https://crates.io/crates/lunecrypto) | 1.1.1 | 0 | Cryptography that is hard to misuse: encryption, hashing, passwords, post-quant… |
-| 2027-01-02 13:49:37 | [ruflow-core](https://crates.io/crates/ruflow-core) | 0.1.0 | 0 | Entities, errors, search DSL and store interfaces for ru-flow, an MLflow-compat… |
-| 2027-01-02 13:49:40 | [ruflow-store](https://crates.io/crates/ruflow-store) | 0.1.0 | 0 | SQLite tracking/registry store (MLflow-compatible schema) and local artifact re… |
-| 2027-01-02 13:49:41 | [origami-tessera](https://crates.io/crates/origami-tessera) | 0.6.0-alpha.1 | 0 | Turnkey Tessera image and inline-SVG bridge for Origami and origami-app, sharin… |
-| 2027-01-02 13:49:43 | [ruflow-client](https://crates.io/crates/ruflow-client) | 0.1.0 | 0 | Rust client for MLflow-compatible tracking servers: MlflowClient + fluent run A… |
-| 2027-01-02 13:49:44 | [ruflow-server](https://crates.io/crates/ruflow-server) | 0.1.0 | 0 | MLflow-compatible REST tracking server (tracking, registry, artifacts, traces)… |
-| 2027-01-02 13:49:49 | [ruflow-ui](https://crates.io/crates/ruflow-ui) | 0.1.0 | 0 | Native desktop UI for ru-flow, an MLflow-compatible experiment tracker (egui, n… |
-| 2027-01-02 13:53:32 | [recto](https://crates.io/crates/recto) | 0.1.0 | 0 | A simple 2d game framework to render rotated rectangles and handle input. |
-| 2027-01-02 13:54:22 | [ucslabs-asr-crypto](https://crates.io/crates/ucslabs-asr-crypto) | 0.5.0 | 0 | ASR software crypto provider: AES-256-GCM-SIV, SHA-384, HMAC/HKDF-SHA-384, ML-D… |
-| 2027-01-02 13:55:04 | [wataridori-core](https://crates.io/crates/wataridori-core) | 0.6.0 | 0 | Operations, traits and runner of the wataridori library, without any database d… |
-| 2027-01-02 13:55:07 | [wataridori-macros](https://crates.io/crates/wataridori-macros) | 0.6.0 | 0 | Macros of the wataridori library |
-| 2027-01-02 13:55:16 | [wataridori-conformance](https://crates.io/crates/wataridori-conformance) | 0.6.0 | 0 | Checks that a provider of the wataridori library does what the library promises |
-| 2027-01-02 13:55:24 | [wataridori-sqlx](https://crates.io/crates/wataridori-sqlx) | 0.6.0 | 0 | SQLite, PostgreSQL and MySQL providers of the wataridori library |
-| 2027-01-02 13:55:31 | [wataridori-cli](https://crates.io/crates/wataridori-cli) | 0.6.0 | 0 | Command line of the wataridori library |
-| 2027-01-02 13:56:59 | [trel-render-wgpu](https://crates.io/crates/trel-render-wgpu) | 0.1.0 | 0 | Self-hosted wgpu/Taffy/cosmic-text native renderer for Trel semantic trees. |
-| 2027-01-02 13:58:27 | [wlq](https://crates.io/crates/wlq) | 0.2.0 | 0 | Remote into your Omarchy / Hyprland Wayland desktop over WebTransport/QUIC (nat… |
-| 2027-01-02 13:58:29 | [hatate_connection_extended_connect](https://crates.io/crates/hatate_connection_extended_connect) | 0.1.0-alpha.1 | 0 | Extended CONNECT negotiation and request handling for HTTP/3 (RFC 9220) |
-| 2027-01-02 13:59:18 | [prox-rs](https://crates.io/crates/prox-rs) | 0.1.0-alpha.3 | 0 | Transport-independent Rust types for the Proxmox VE API |
-| 2027-01-02 14:03:07 | [ruflow](https://crates.io/crates/ruflow) | 0.1.0 | 0 | MLflow-compatible experiment tracker: tracking server, native desktop UI and CL… |
-| 2027-01-02 14:03:34 | [madder-tables](https://crates.io/crates/madder-tables) | 0.1.0 | 0 | PDF and OCR table layout, guide, and extraction engine. |
-| 2027-01-02 14:04:47 | [ucslabs-asr-policy](https://crates.io/crates/ucslabs-asr-policy) | 0.5.0 | 0 | ASR security policy: versioned schema, product profiles, signed policies, no-we… |
-| 2027-01-02 14:05:22 | [sub-tensorpack-core](https://crates.io/crates/sub-tensorpack-core) | 0.3.1 | 0 | SubTensorPack: no_std + alloc GEMM-aligned lossless rANS, exponent-mantissa spl… |
-| 2027-01-02 14:05:56 | [wataridori-mssql](https://crates.io/crates/wataridori-mssql) | 0.6.0 | 0 | SQL Server provider of the wataridori library |
-| 2027-01-02 14:06:55 | [fuyu-view](https://crates.io/crates/fuyu-view) | 0.1.0 | 0 | Types of the UI tree a Fuyu plugin sends to the app |
-| 2027-01-02 14:06:58 | [fuyu-api](https://crates.io/crates/fuyu-api) | 0.1.0 | 0 | Base of Fuyu plugin contracts: services, errors and host messages |
-| 2027-01-02 14:07:02 | [fuyu-plugin](https://crates.io/crates/fuyu-plugin) | 0.1.0 | 0 | Write Fuyu plugins in Rust |
-| 2027-01-02 14:07:07 | [fuyu-system-base](https://crates.io/crates/fuyu-system-base) | 0.1.0 | 0 | Fuyu system contracts: Blobs, timers and OS permissions |
-| 2027-01-02 14:07:09 | [fuyu-libs-edits](https://crates.io/crates/fuyu-libs-edits) | 0.1.0 | 0 | Small edits to somebody else's settings file that keep its comments and layout |
-| 2027-01-02 14:07:51 | [hatate_connection_datagram](https://crates.io/crates/hatate_connection_datagram) | 0.1.0-alpha.1 | 0 | HTTP Datagrams on the request streams of an HTTP/3 connection (RFC 9297) |
-| 2027-01-02 14:07:58 | [amane](https://crates.io/crates/amane) | 0.1.4 | 0 | A framework for building Wayland desktop shells purely in Rust |
-| 2027-01-02 14:08:50 | [trel-cli](https://crates.io/crates/trel-cli) | 0.1.0 | 0 | CLI toolchain for Trel apps: scaffold, generate, check, test and interactive pr… |
-| 2027-01-02 14:10:25 | [lunethreads](https://crates.io/crates/lunethreads) | 0.1.0 | 0 | Global allocator with per-thread slabs for blocks of up to 128 KiB and a fallba… |
-| 2027-01-02 14:10:50 | [rosalyn-rs](https://crates.io/crates/rosalyn-rs) | 0.1.0-alpha.3 | 0 | Independent Rust SDK for the MikroTik RouterOS REST API |
-| 2027-01-02 14:12:00 | [rustscape-units](https://crates.io/crates/rustscape-units) | 0.1.0 | 0 | Physical dimensions, units and conversion for rustscape |
-| 2027-01-02 14:12:02 | [rustscape-ir](https://crates.io/crates/rustscape-ir) | 0.1.0 | 0 | Language-neutral equation model for rustscape |
-| 2027-01-02 14:12:05 | [rustscape-compile](https://crates.io/crates/rustscape-compile) | 0.1.0 | 0 | Structural analysis, index reduction and simplification for rustscape |
-| 2027-01-02 14:12:07 | [rustscape-digital](https://crates.io/crates/rustscape-digital) | 0.1.0 | 0 | Event-driven digital engine with four-state logic, and waveform files (an inter… |
-| 2027-01-02 14:12:09 | [rustscape-pkg](https://crates.io/crates/rustscape-pkg) | 0.1.0 | 0 | Packages of models with versions, checksums and a lock file (an internal part o… |
-| 2027-01-02 14:12:42 | [lune-ui-core](https://crates.io/crates/lune-ui-core) | 0.8.5 | 0 | Pure core of the glass UI toolkit: painter, display list, widgets, theme and th… |
-| 2027-01-02 14:13:22 | [klinegp-agg](https://crates.io/crates/klinegp-agg) | 0.10.0 | 0 | Tick-to-OHLCV aggregation for KLineGP with fixed-duration and calendar buckets. |
-| 2027-01-02 14:14:00 | [catenin-core](https://crates.io/crates/catenin-core) | 0.4.1 | 0 | Renderer-agnostic semantic UI platform core, tokens, errors, and backend SPI fo… |
-| 2027-01-02 14:14:13 | [ray-rust-core-macros-impl](https://crates.io/crates/ray-rust-core-macros-impl) | 0.2.0 | 0 | Macro expansion logic for ray-rust-core actors and tasks |
-| 2027-01-02 14:14:13 | [ray-rust-core-sys](https://crates.io/crates/ray-rust-core-sys) | 0.2.0 | 0 | C++ bindings for Ray tasks and actors used by ray-rust-core |
-| 2027-01-02 14:14:14 | [ray-rust-core-macros](https://crates.io/crates/ray-rust-core-macros) | 0.2.0 | 0 | Actor and task attribute macros for ray-rust-core |
-| 2027-01-02 14:14:16 | [ray-rust-core](https://crates.io/crates/ray-rust-core) | 0.2.0 | 0 | Typed Rust actors and tasks on Ray, with no Python |
-| 2027-01-02 14:15:01 | [catenin-base](https://crates.io/crates/catenin-base) | 0.4.1 | 0 | Renderer-agnostic base semantic component contracts and text boundary engine fo… |
-| 2027-01-02 14:15:14 | [ucslabs-asr-policy-tool](https://crates.io/crates/ucslabs-asr-policy-tool) | 0.5.0 | 0 | ASR policy tool: validate, sign offline and verify product security policies |
-| 2027-01-02 14:15:50 | [ll2-core](https://crates.io/crates/ll2-core) | 1.5.0 | 0 | Core data model and geometry for a Lanelet2-compatible library |
-| 2027-01-02 14:15:54 | [ll2-projection](https://crates.io/crates/ll2-projection) | 1.5.0 | 0 | Geodetic projections for a Lanelet2-compatible library |
-| 2027-01-02 14:16:01 | [ll2-traffic-rules](https://crates.io/crates/ll2-traffic-rules) | 1.5.0 | 0 | Traffic rules for a Lanelet2-compatible library |
-| 2027-01-02 14:16:05 | [catenin-base-gpui](https://crates.io/crates/catenin-base-gpui) | 0.4.1 | 0 | GPUI 0.3.0 production backend adapter for Catenin core and base components. |
-| 2027-01-02 14:16:08 | [ll2-io](https://crates.io/crates/ll2-io) | 1.5.0 | 0 | OSM map reading and writing for a Lanelet2-compatible library |
-| 2027-01-02 14:16:13 | [ll2-matching](https://crates.io/crates/ll2-matching) | 1.5.0 | 0 | Matching objects to lanelets for a Lanelet2-compatible library |
-| 2027-01-02 14:16:22 | [wataridori-oracle](https://crates.io/crates/wataridori-oracle) | 0.6.0 | 0 | Oracle provider of the wataridori library |
-| 2027-01-02 14:16:38 | [catenin-base-headless](https://crates.io/crates/catenin-base-headless) | 0.4.1 | 0 | Deterministic headless test backend for Catenin. |
-| 2027-01-02 14:17:24 | [fuyu-contracts-agents](https://crates.io/crates/fuyu-contracts-agents) | 0.1.0 | 0 | Fuyu contracts between plugins: agents |
-| 2027-01-02 14:17:51 | [hatate_connection_web_transport](https://crates.io/crates/hatate_connection_web_transport) | 0.1.0-alpha.1 | 0 | WebTransport sessions, streams and datagrams over HTTP/3 (draft-ietf-webtrans-h… |
-| 2027-01-02 14:18:08 | [structurizr-parser](https://crates.io/crates/structurizr-parser) | 0.1.0 | 0 | Located syntax and semantic validation for a Structurizr DSL subset |
-| 2027-01-02 14:18:13 | [catenin-gpui-family](https://crates.io/crates/catenin-gpui-family) | 0.4.1 | 0 | Application-facing facade crate and version anchor for the Catenin GPUI backend… |
+| 2027-01-02 14:19:08 | [lune-ui-platform](https://crates.io/crates/lune-ui-platform) | 0.8.5 | 0 | OS layer of the glass UI toolkit: the glass effect behind a transparent window,… |
+| 2027-01-02 14:20:00 | [envproof](https://crates.io/crates/envproof) | 0.7.0 | 0 | Zero-value-exposure, agent-friendly cross-file environment variable contract au… |
+| 2027-01-02 14:21:46 | [cumulusbeam-rs](https://crates.io/crates/cumulusbeam-rs) | 0.1.0-alpha.1 | 0 | Independent lightweight Rust SDK for the Cloudflare API |
+| 2027-01-02 14:22:16 | [merry-provider-gemini](https://crates.io/crates/merry-provider-gemini) | 0.3.0 | 0 | Google Gemini GenerateContent and Files API provider adapter for the Merry agen… |
+| 2027-01-02 14:22:32 | [rustscape-solve](https://crates.io/crates/rustscape-solve) | 0.1.0 | 0 | Initialisation, time integration and events for rustscape |
+| 2027-01-02 14:24:52 | [kado-occt-sys](https://crates.io/crates/kado-occt-sys) | 0.1.0 | 0 | Static OpenCASCADE (OCCT 7.8.1) C++17 FFI bindings and codegen for Kado CAD |
+| 2027-01-02 14:24:56 | [kado-renderer](https://crates.io/crates/kado-renderer) | 0.1.0 | 0 | OCCT-free shared Studio PBR renderer for Kado CAD scenes (native rlib + browser… |
+| 2027-01-02 14:25:31 | [kado-core](https://crates.io/crates/kado-core) | 0.1.0 | 0 | Core IR, in-process Pkl evaluator, OCCT DAG engine, CSS topology selectors, and… |
+| 2027-01-02 14:25:34 | [ucslabs-asr-release](https://crates.io/crates/ucslabs-asr-release) | 0.5.0 | 0 | ASR release check: is the running program the one the signed Release lists |
+| 2027-01-02 14:25:48 | [kado](https://crates.io/crates/kado) | 0.1.0 | 0 | Agent-first declarative parametric CAD in Pkl & OpenCASCADE |
+| 2027-01-02 14:26:48 | [wataridori](https://crates.io/crates/wataridori) | 0.6.0 | 0 | Fluent, async database migrations |
+| 2027-01-02 14:26:55 | [ll2-osm-roads](https://crates.io/crates/ll2-osm-roads) | 1.5.0 | 0 | Writes a Lanelet2 map as a plain OpenStreetMap road network (highway ways, junc… |
+| 2027-01-02 14:27:32 | [fuyu-contracts-ai](https://crates.io/crates/fuyu-contracts-ai) | 0.1.0 | 0 | Fuyu contracts between plugins: ai |
+| 2027-01-02 14:27:35 | [pet-core](https://crates.io/crates/pet-core) | 0.1.2 | 0 | Static and dynamic PET images with frame timing and spatial metadata |
+| 2027-01-02 14:27:52 | [hatate_quic_sakuya](https://crates.io/crates/hatate_quic_sakuya) | 0.1.0-alpha.1 | 0 | QUIC adapter for running hatate HTTP/3 over an established sakuya connection |
+| 2027-01-02 14:28:08 | [hntr](https://crates.io/crates/hntr) | 0.1.1 | 0 | Hacker News Terminal Reader |
+| 2027-01-02 14:29:12 | [pet-import](https://crates.io/crates/pet-import) | 0.1.2 | 0 | Read reconstructed classic DICOM PET stacks and ECAT7 volumes |
+| 2027-01-02 14:29:34 | [pet-fake](https://crates.io/crates/pet-fake) | 0.1.2 | 0 | Reproducible synthetic PET phantoms |
+| 2027-01-02 14:29:55 | [pet-nifti](https://crates.io/crates/pet-nifti) | 0.1.2 | 0 | Read and write single-file NIfTI-1 PET volumes |
+| 2027-01-02 14:30:07 | [pet-process](https://crates.io/crates/pet-process) | 0.1.2 | 0 | Time-activity curves and duration-weighted means for PET scans |
+| 2027-01-02 14:30:10 | [lune-ui-wgpu](https://crates.io/crates/lune-ui-wgpu) | 0.8.5 | 0 | wgpu renderer for the glass UI toolkit: one shared GPU, per-target frame render… |
+| 2027-01-02 14:32:55 | [rustscape-analysis](https://crates.io/crates/rustscape-analysis) | 0.1.0 | 0 | Operating points, parameter studies, linear analyses, sensitivities and fitting… |
+| 2027-01-02 14:34:15 | [ct-core](https://crates.io/crates/ct-core) | 0.2.0 | 0 | Three-dimensional CT volumes and spatial metadata |
+| 2027-01-02 14:35:56 | [ucslabs-asr-seal](https://crates.io/crates/ucslabs-asr-seal) | 0.5.0 | 0 | ASR frame sealing: AES-256-GCM-SIV under one key for each direction of a channe… |
+| 2027-01-02 14:36:20 | [vpflux-io](https://crates.io/crates/vpflux-io) | 0.6.0 | 0 | File serialisation for VPFlux |
+| 2027-01-02 14:37:16 | [wataridori-firebird](https://crates.io/crates/wataridori-firebird) | 0.6.0 | 0 | Firebird provider of the wataridori library |
+| 2027-01-02 14:37:25 | [ll2-viz](https://crates.io/crates/ll2-viz) | 1.5.0 | 0 | Renderer-agnostic visualisation of Lanelet2 maps, with an SVG backend |
+| 2027-01-02 14:37:38 | [fuyu-contracts-clipboard](https://crates.io/crates/fuyu-contracts-clipboard) | 0.1.0 | 0 | Fuyu contracts between plugins: clipboard |
+| 2027-01-02 14:39:20 | [rustshelf](https://crates.io/crates/rustshelf) | 0.1.0 | 0 | RustShelf — каталог и менеджер open-source программ на Rust (имя зарезервирован… |
+| 2027-01-02 14:39:31 | [appsdk-table-engine](https://crates.io/crates/appsdk-table-engine) | 0.2.0 | 0 | Deterministic single-PDP table engine for AppSDK |
+| 2027-01-02 14:39:55 | [pipeline_runtime](https://crates.io/crates/pipeline_runtime) | 0.2.0 | 0 | Deterministic DAG runtime SDK with a graph governance CLI |
+| 2027-01-02 14:40:44 | [lune-ui-winit](https://crates.io/crates/lune-ui-winit) | 0.8.5 | 0 | winit adapter for the glass UI toolkit: window attributes, input translation an… |
+| 2027-01-02 14:41:16 | [appsdk-chip-compiler](https://crates.io/crates/appsdk-chip-compiler) | 0.2.0 | 0 | Compile-time chip DAG validation proc-macro for AppSDK |
+| 2027-01-02 14:42:15 | [appsdk](https://crates.io/crates/appsdk) | 0.2.0 | 0 | Compiled AppSDK governance CLI |
+| 2027-01-02 14:42:31 | [cp2k-wignernj-sys](https://crates.io/crates/cp2k-wignernj-sys) | 2026.2.4 | 0 | Static libwignernj build for cp2k-rs |
+| 2027-01-02 14:43:19 | [rustscape-lang](https://crates.io/crates/rustscape-lang) | 0.1.0 | 0 | The Scape modelling language and its Simscape-compatible profile |
+| 2027-01-02 14:45:16 | [hexglance-sense](https://crates.io/crates/hexglance-sense) | 0.1.0 | 0 | Measures what a computer is doing, for Hexglance |
+| 2027-01-02 14:45:19 | [hexglance-app](https://crates.io/crates/hexglance-app) | 0.1.0 | 0 | Knows which apps and agents the processes of a computer belong to, for Hexglance |
+| 2027-01-02 14:45:28 | [hexglance-tui](https://crates.io/crates/hexglance-tui) | 0.1.0 | 0 | Draws Hexglance in a terminal |
+| 2027-01-02 14:45:31 | [hexglance](https://crates.io/crates/hexglance) | 0.1.0 | 0 | See what your computer is doing, and who is doing it. A light, live monitor for… |
+| 2027-01-02 14:46:17 | [ucslabs-asr-secrets](https://crates.io/crates/ucslabs-asr-secrets) | 0.5.0 | 0 | ASR Hardened Secret Protection System: classified secrets, opaque handles, encr… |
+| 2027-01-02 14:46:19 | [mystia_transport_sakuya](https://crates.io/crates/mystia_transport_sakuya) | 0.1.0-alpha.2 | 0 | Thin Raw QUIC (sakuya) adapter for mystia_transport |
+| 2027-01-02 14:47:48 | [fuyu-contracts-island](https://crates.io/crates/fuyu-contracts-island) | 0.1.0 | 0 | Fuyu contracts between plugins: island |
+| 2027-01-02 14:47:55 | [ll2-routing](https://crates.io/crates/ll2-routing) | 1.5.0 | 0 | Routing graph for a Lanelet2-compatible library |
+| 2027-01-02 14:48:06 | [mystia_transport_hatate](https://crates.io/crates/mystia_transport_hatate) | 0.1.0-alpha.2 | 0 | Thin WebTransport over HTTP/3 (hatate) adapter for mystia_transport |
+| 2027-01-02 14:49:00 | [confium-tc-hqc](https://crates.io/crates/confium-tc-hqc) | 0.10.47 | 0 | Threshold HQC (FIPS 207) — dealer sharing of the key-generation seed and T-of-N… |
+| 2027-01-02 14:49:57 | [lune-ui](https://crates.io/crates/lune-ui) | 0.8.5 | 0 | App-agnostic glass UI toolkit: immediate-mode painter on wgpu, widgets, OS mate… |
+| 2027-01-02 14:51:59 | [fermux](https://crates.io/crates/fermux) | 0.5.0 | 0 | Memory-safe pure-Rust container demuxers (MP4, fMP4, Matroska/WebM, MPEG-TS) wi… |
+| 2027-01-02 14:53:42 | [rustscape-fmi](https://crates.io/crates/rustscape-fmi) | 0.1.0 | 0 | Exchange of models with other tools as FMI units (an internal part of rustscape) |
+| 2027-01-02 14:55:25 | [av1-tracer](https://crates.io/crates/av1-tracer) | 0.4.0 | 0 | An AV1 video and AVIF image decoder and encoder in pure Rust, with no dependenc… |
+| 2027-01-02 14:56:40 | [ucslabs-asr-storage](https://crates.io/crates/ucslabs-asr-storage) | 0.5.0 | 0 | ASR storage: one vault per folder, written atomically, with its counters and a… |
+| 2027-01-02 14:57:55 | [fuyu-contracts-media](https://crates.io/crates/fuyu-contracts-media) | 0.1.0 | 0 | Fuyu contracts between plugins: media |
+| 2027-01-02 15:00:07 | [av2-tracer](https://crates.io/crates/av2-tracer) | 0.1.0 | 0 | An AV2 video and AVIF image decoder and encoder in pure Rust, with no dependenc… |
+| 2027-01-02 15:00:27 | [veto-guard](https://crates.io/crates/veto-guard) | 1.1.0 | 0 | Hardcoded <100 LOC HITL, bind-host, CDP loopback, and untrusted output guard fo… |
+| 2027-01-02 15:00:27 | [ll2-rerun](https://crates.io/crates/ll2-rerun) | 1.5.0 | 0 | Logs Lanelet2 maps into Rerun, for viewing in a Spatial3D view |
+| 2027-01-02 15:01:09 | [veto-firewall](https://crates.io/crates/veto-firewall) | 1.1.0 | 0 | Rust linear-time local tripwire rules, Output DLP, Privacy Receipt PII detectio… |
+| 2027-01-02 15:01:47 | [veto-mcp-proxy](https://crates.io/crates/veto-mcp-proxy) | 1.1.0 | 0 | Rust MCP stdio JSON-RPC 2.0 action proxy with TOFU rug-pull lockfile (RP-001/RP… |
+| 2027-01-02 15:02:15 | [veto-sandbox](https://crates.io/crates/veto-sandbox) | 1.1.0 | 0 | Rust OS-kernel Safe YOLO sandbox wrapper (macOS Seatbelt / Linux Bubblewrap) an… |
+| 2027-01-02 15:02:47 | [veto-rs](https://crates.io/crates/veto-rs) | 1.1.0 | 0 | Pure-Rust OpenVeto daemon and CLI: HHP v1.0 approval handoff, state binding and… |
+| 2027-01-02 15:04:05 | [rustscape-realtime](https://crates.io/crates/rustscape-realtime) | 0.1.0 | 0 | Steps with a fixed cost for real-time simulation with rustscape (an internal pa… |
+| 2027-01-02 15:04:56 | [taiz-cache](https://crates.io/crates/taiz-cache) | 0.1.6 | 0 | Engine-neutral HTTP cache engine, L1 LRU store, single-flight, tiered orchestra… |
+| 2027-01-02 15:05:00 | [taiz-extensions-wasmtime](https://crates.io/crates/taiz-extensions-wasmtime) | 0.1.6 | 0 | Sandboxed Wasmtime WebAssembly extension runtime, default-deny host capabilitie… |
+| 2027-01-02 15:05:06 | [nix-path-info](https://crates.io/crates/nix-path-info) | 0.1.0 | 0 | Pure Rust Nix store path metadata, fingerprints, signature verification and sto… |
+| 2027-01-02 15:07:06 | [ucslabs-asr-tpm](https://crates.io/crates/ucslabs-asr-tpm) | 0.5.0 | 0 | ASR TPM: a root key sealed to the host's TPM 2.0 with symmetric keys only, and… |
+| 2027-01-02 15:08:03 | [fuyu-contracts-messages](https://crates.io/crates/fuyu-contracts-messages) | 0.1.0 | 0 | Fuyu contracts between plugins: messages |
+| 2027-01-02 15:09:04 | [op2ki](https://crates.io/crates/op2ki) | 3.0.0 | 0 | Computer opponent for the 1997 strategy game Outpost 2, written against a trait… |
+| 2027-01-02 15:11:03 | [ll2-wasm](https://crates.io/crates/ll2-wasm) | 1.5.0 | 0 | WebAssembly bindings for loading and visualising Lanelet2 maps |
+| 2027-01-02 15:11:45 | [nexar-core](https://crates.io/crates/nexar-core) | 0.4.0 | 0 | Core pure types, protocol definitions, and identity primitives for Nexar |
+| 2027-01-02 15:11:47 | [nexar-transport](https://crates.io/crates/nexar-transport) | 0.4.0 | 0 | Pure-Rust encrypted QUIC, TCP+TLS, HTTP/2 tunnel, IPC, and Happy Eyeballs trans… |
+| 2027-01-02 15:11:50 | [nexar-session](https://crates.io/crates/nexar-session) | 0.4.0 | 0 | Authenticated sessions, storm-protected hubs, 4-mode RPC, BLAKE3 verified strea… |
+| 2027-01-02 15:11:53 | [nexar-cluster](https://crates.io/crates/nexar-cluster) | 0.4.0 | 0 | Cluster membership, topology, and coordination for Nexar |
+| 2027-01-02 15:13:37 | [tuisko](https://crates.io/crates/tuisko) | 0.0.1 | 0 | Placeholder for the Tuisko |
+| 2027-01-02 15:14:28 | [rustscape-codegen-c](https://crates.io/crates/rustscape-codegen-c) | 0.1.0 | 0 | C source for fixed-cost steps of rustscape models (an internal part of rustscap… |
+| 2027-01-02 15:14:38 | [kubectl-plugin-cache](https://crates.io/crates/kubectl-plugin-cache) | 0.0.6 | 0 | Kubectl API Cache helpers |
+| 2027-01-02 15:15:05 | [dappi](https://crates.io/crates/dappi) | 0.1.0 | 0 | A tiny, zero-TLS cross-OS auto-updater for Rust CLIs and desktop apps |
+| 2027-01-02 15:17:31 | [ucslabs-asr-attest](https://crates.io/crates/ucslabs-asr-attest) | 0.5.0 | 0 | ASR attestation: a host proves to a verifier that you run how it started, and g… |
+| 2027-01-02 15:18:11 | [fuyu-contracts-planner](https://crates.io/crates/fuyu-contracts-planner) | 0.1.0 | 0 | Fuyu contracts between plugins: planner |
+| 2027-01-02 15:18:43 | [hodlfs-core](https://crates.io/crates/hodlfs-core) | 0.2.0 | 0 | Hodl content-addressed storage engine: CAS, namespace index, and the FsBackend… |
+| 2027-01-02 15:18:47 | [rama-x-s3](https://crates.io/crates/rama-x-s3) | 0.2.0 | 0 | S3 protocol layer for rama: SigV4 verification, routing, XML, and the S3Storage… |
+| 2027-01-02 15:18:52 | [hodlfs-apfs](https://crates.io/crates/hodlfs-apfs) | 0.2.0 | 0 | Hodl FsBackend for APFS (clonefile copy-on-write) |
+| 2027-01-02 15:19:01 | [hodlfs-cas](https://crates.io/crates/hodlfs-cas) | 0.2.0 | 0 | Bearer-authenticated, streaming CAS protocol face for Hodl |
+| 2027-01-02 15:19:07 | [hodlfs-mcp](https://crates.io/crates/hodlfs-mcp) | 0.2.0 | 0 | Bearer-authenticated MCP protocol face for Hodl |
 
 ## Data source
 
