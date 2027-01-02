@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2027-01-02T05:22:18.916606Z,kagari-exec,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Executable contracts and calling conventions for Kagari
+2027-01-02T05:22:29.928414Z,ngui-window,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,ngui window provider: contract re-exports and backend selection
+2027-01-02T05:22:41.51155Z,wom,0.1.0,0,0,https://github.com/fernandodilland/wom,A number that can be rewritten thousands of times in flash memory between two erases
+2027-01-02T05:23:42.646524Z,rnkit-particles,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Bounded particle simulation for RNKit 2D and 3D games
+2027-01-02T05:23:50.423441Z,mcpref-auth,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,Checks the access tokens of callers over HTTP
+2027-01-02T05:27:22.628446Z,psefo-core,0.20.0,0,0,https://github.com/psefias/psefo,"What decides in Psefo: a claim and frozen rows in, a verdict out"
+2027-01-02T05:28:28.047194Z,vedika,0.1.0,0,0,,The Rust client for the Vedika astrology API
+2027-01-02T05:28:55.078395Z,requote,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/requote,"Quote and unquote strings the way a shell writes them: escape() and unescape(). A drop-in replacement for the snailquote crate 0.3 with no dependencies, no unsafe, no_std."
+2027-01-02T05:29:06.193426Z,cyphr-identity,0.1.0,0,0,https://github.com/mata-my/cyphr,"Distinct identity dimensions, SPIFFE IDs, SPKI pins, and trust policies for cyphr"
+2027-01-02T05:30:23.068737Z,oliphaunt-wasmer-wasix-types,0.4.0,0,0,https://github.com/wasmerio/wasmer,WASI and WASIX types for Wasmer WebAssembly runtime
+2027-01-02T05:30:32.259967Z,format198x-mattel-aquarius-caq,0.1.0,0,0,https://github.com/format198x/format198x,"Mattel Aquarius .caq cassette images, holding BASIC programs and arrays: read and write, with no dependencies."
+2027-01-02T05:31:40.003338Z,trus,0.1.1,0,0,https://github.com/yasuo-ozu/trus-crate,Library crate for the trus programming language
+2027-01-02T05:32:16.326343Z,kagari-syntax,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Lossless syntax trees and parser for Kagari
+2027-01-02T05:32:59.659308Z,ngui-core,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,"ngui core: context, arena, styles, events, window loop"
+2027-01-02T05:33:26.466214Z,uncron,0.1.0,0,0,https://github.com/fernandodilland/uncron,From the times when something ran to the cron expression that scheduled it
+2027-01-02T05:33:36.695873Z,canonic-agent-kit-codex,0.21.0,0,0,https://github.com/canonic2/canonic,"Codex app-server operations, account and thread control"
+2027-01-02T05:33:42.424478Z,rnkit-game-scene,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"Scene data, map validation, editing and import for RNKit games"
+2027-01-02T05:33:46.340484Z,canonic-connection-kit-providers,0.2.0,0,0,https://github.com/canonic2/canonic,Typed secret references and host-controlled provider adapters
+2027-01-02T05:34:18.573642Z,mcpref-prompts,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,Prompts from a mounted folder
+2027-01-02T05:36:11.583545Z,clamda,1.0.0-beta.1,0,0,https://github.com/justdeeevin/clamda,C++-style closure capture method specification
+2027-01-02T05:39:25.435938Z,cyphr-jose,0.1.0,0,0,https://github.com/mata-my/cyphr,"Pure-Rust no_std JWS, JWT, and JWKS with strict RFC 8259 JSON and RFC 9964 AKP ML-DSA"
+2027-01-02T05:40:23.123676Z,oliphaunt-wasmer-journal,0.4.0,0,0,https://github.com/wasmerio/wasmer,Journaling functionality used by Wasmer to save and restore WASM state
+2027-01-02T05:40:41.564559Z,antmon,1.0.0-alpha.1,0,0,https://github.com/justdeeevin/antmon,Cross-platform asynchronous global input monitoring
+2027-01-02T05:42:08.936418Z,kagari-std-source,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Authored Kagari standard library sources for frontends
+2027-01-02T05:43:18.524458Z,ngui-themes,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,Built-in themes for ngui
+2027-01-02T05:43:43.156908Z,rnkit-game-story,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"Dialogue, items, quests and translations for RNKit games"
+2027-01-02T05:44:17.21957Z,unstep,0.1.0,0,0,https://github.com/fernandodilland/unstep,"Simulations that run backwards to the exact bit where they started, without saving their history"
+2027-01-02T05:44:59.046319Z,mcpref-resources,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,Resources and templates from a mounted folder
+2027-01-02T05:45:38.648659Z,code-vad-rs,2026.1.2,0,0,https://github.com/lamnguyenx/code-vad-rs,"Bit-exact Rust port of code-vad, a streaming voice activity detector with the same C ABI"
+2027-01-02T05:49:44.727352Z,cyphr-dnssec,0.1.0,0,0,https://github.com/mata-my/cyphr,"Pure-Rust DNSSEC, DS, NSEC3, ZONEMD, and TSIG cryptographic adapters for cyphr"
+2027-01-02T05:50:04.572454Z,homeworks-client,0.1.0,0,0,https://github.com/andywarfield/homeworks-client,Unofficial async client and simulator for Lutron HomeWorks Illumination lighting processors
+2027-01-02T05:50:11.378708Z,anyway-ntp,0.1.0-beta.2,0,0,https://github.com/Anyway-Audio/anyway-clock,"NTPv4 (RFC 5905) in Rust, clean room: the packet codec with RFC 7822 extension fields, the on-wire calculations, and a client exchange. The base of Anyway's own NTP daemon."
+2027-01-02T05:50:13.000623Z,anyway-clock-core,0.1.0-beta.2,0,0,https://github.com/Anyway-Audio/anyway-clock,"Reads, ranks and steers a linuxptp grandmaster honestly: pmc, chronyc, gpsd and ts2phc parsers, clock quality, config rendering, pinned roles, metrics"
+2027-01-02T05:50:23.187685Z,oliphaunt-wasmer-wasix,0.4.0,0,0,https://github.com/wasmerio/wasmer,WASI and WASIX implementation library for Wasmer WebAssembly runtime
+2027-01-02T05:50:32.41701Z,uasift,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/uasift,"User-agent parser: browser, engine, OS, device, CPU and bots, with the results of ua-parser-js 2.0.11. no_std, no unsafe, no dependencies, tables built at compile time. MIT OR Apache-2.0."
+2027-01-02T05:52:05.650761Z,kagari-core-source,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Authored Kagari core library sources for embedded frontends
+2027-01-02T05:53:44.24115Z,rnkit-shader,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"WGSL validation, interface reflection and offline export for RNKit"
+2027-01-02T05:55:03.173943Z,keyway,0.1.0,0,0,https://github.com/al8n/keyway,"What the parts of a storage engine have to agree on: the order of keys, how values become bytes, how a cursor moves, and how damage is found"
+2027-01-02T05:55:07.052503Z,replayguard,0.1.0,0,0,https://github.com/fernandodilland/replayguard,"Reject repeated commands, also after a power cut or a reset, without writing to flash for each one"
+2027-01-02T05:55:12.542646Z,ngui-util,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,ngui utils and helpers
+2027-01-02T05:55:47.950744Z,mcpref-server-card,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,The Server Cards extension: what a client can read before it connects
+2027-01-02T05:56:41.832612Z,ijevim,0.4.5,0,0,https://github.com/ijevim-org/ijevim,A minimal Vim-like TUI editor written in Rust
+2027-01-02T05:57:40.701144Z,tensa-zoo-rt,0.3.0,0,0,https://github.com/tyrchen/tensa-zoo,"Shared zero-dependency, zero-libm pure-Rust wasm32+simd128 runtime facade built on tensa-cpu-kernels for Tensa-Zoo edge models"
+2027-01-02T05:57:44.581867Z,tensa-zoo-pack,0.3.0,0,0,https://github.com/tyrchen/tensa-zoo,"Pure-Rust, zero-third-party-dependency checkpoint inspector, manifest verifier, and Safetensors-to-Tensa-Zoo weight packer"
+2027-01-02T06:00:10.821757Z,cyphr-tls,0.1.0,0,0,https://github.com/mata-my/cyphr,Pure-Rust TLS 1.3 and QUIC CryptoProvider for rustls backed by cyphr
+2027-01-02T06:02:25.864006Z,kagari-mir,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Typed control flow and optimization passes for Kagari
+2027-01-02T06:03:45.901763Z,rnkit-asset-compiler,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,Compile RNKit game content into indexed target packages
+2027-01-02T06:04:46.563034Z,thin-rust-par,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,"Structured parallelism on a caller-owned pool, with ordered results and an in-order WebAssembly path; the first usable version follows"
+2027-01-02T06:05:32.098688Z,stepward,0.1.0,0,0,https://github.com/nixnado/stepward,"Checkpoint, rewind, fork and diff AI agent workspaces, with secret redaction and contained execution"
+2027-01-02T06:05:32.765703Z,ngui-text-editor,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,Standard text editor widget for ngui
+2027-01-02T06:05:57.362846Z,dopplerfix,0.1.0,0,0,https://github.com/fernandodilland/dopplerfix,"Where you are, from the Doppler shift of one satellite pass"
+2027-01-02T06:06:53.842429Z,format198x-commodore-amiga-dms,0.1.0,0,0,https://github.com/format198x/format198x,"Amiga DMS (Disk Masher) archives: unpack one into a disk image, in every compression mode, with every checksum verified and no dependencies."
+2027-01-02T06:07:49.854771Z,sakuya_link,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Transport interfaces for binding local addresses and exchanging datagrams with peers in sakuya
+2027-01-02T06:09:40.465813Z,mcpref-skills,0.1.0,0,0,https://github.com/modeled-information-format/modelcontextprotocol-reference,Skills from a mounted folder
+2027-01-02T06:09:55.599675Z,branchlet-flow,0.1.0,0,0,https://github.com/Eatgrapes/branchlet,Optional expression analysis for branchlet
+2027-01-02T06:10:02.738988Z,branchlet,0.1.0,0,0,https://github.com/Eatgrapes/branchlet,"Small, typed shortcuts for field groups, decisions, and state updates"
+2027-01-02T06:10:36.668055Z,cyphr-quic,0.1.0,0,0,https://github.com/mata-my/cyphr,Pure-Rust quinn-proto crypto adapter backed by cyphr-tls and cyphr-primitives
+2027-01-02T06:12:01.344718Z,ngesend,1.0.0,0,0,https://github.com/ngesend/ngesend-rust,Official Rust SDK for the ngesend transactional email API.
+2027-01-02T06:12:14.929318Z,kagari-codegen,0.1.0-alpha.1,0,0,https://github.com/kagari-lang/kagari,Shared native code generation for Kagari
+2027-01-02T06:13:43.269881Z,rnkit-game-ai,0.4.4,0,0,https://github.com/rust-native-kit/rust-native-kit,"Perception, pursuit, attack and interruption for RNKit game agents"
+2027-01-02T06:14:59.623264Z,sakuya_udp_macos,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,macOS network events and interface MTUs for sakuya UDP links
+2027-01-02T06:15:10.351647Z,sakuya_udp_windows,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,Safe Windows socket and network adapter APIs for sakuya UDP links
+2027-01-02T06:15:22.681071Z,sakuya_wire,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,"Version-independent QUIC headers, connection IDs and Version Negotiation packets (RFC 8999)"
+2027-01-02T06:15:39.026787Z,sakuya_udp_tokio,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,UDP bindings and links for sakuya on the Tokio runtime
+2027-01-02T06:15:42.196436Z,ngui-widgets,0.1.0,0,0,https://github.com/vi-is-ramen/ngui,Standard widget set for ngui
+2027-01-02T06:16:50.69659Z,honeywords,0.1.0,0,0,https://github.com/fernandodilland/honeywords,"Experimental: stored passwords that also accept false ones, so that using a stolen table gives the thief away"
+2027-01-02T06:17:50.329396Z,sakuya_wire_v1,0.1.0-alpha.2,0,0,https://github.com/opengensokyonet/sakuya,"QUIC version 1 packet headers, frames and transport parameters (RFC 9000)"
+2027-01-02T06:19:42.331952Z,canonic-agent-kit-dispatch,0.21.0,0,0,https://github.com/canonic2/canonic,"Agent conversation scheduling, tasks and durable workflows"
+2027-01-02T06:19:42.895359Z,canonic-agent-kit-relay,0.21.0,0,0,https://github.com/canonic2/canonic,"Foreground relays, process supervision and connected control"
+2027-01-02T06:19:46.300488Z,canonic-connection-kit-credentials,0.2.0,0,0,https://github.com/canonic2/canonic,"Scoped, revocable grants for host-managed credentials"
